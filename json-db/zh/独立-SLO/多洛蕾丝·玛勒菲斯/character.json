@@ -18,20 +18,19 @@
   "终结技_致命降临_殡葬仪式.json",
   "风格_恐惧.json",
   "风格_恶习.json",
+  "风格_仆从.json",
   "风格_折磨.json",
-  "风格_狂躁.json",
   "风格_痛苦.json"
  ],
  "机制名": "<i-sb>翅膀</i-sb>",
  "英文": "Dolores Malephaise",
- "角标分配": {
+  "角标分配": {
   "痛苦": "<red-diamond>",
   "恐惧": "<orange-pentagon>",
-  "狂躁": "<yellow-hexagon>",
   "折磨": "<green-tri-down>",
   "恶习": "<blue-circle>"
  },
  "来源": "官方实卡(TTS图包)",
  "角色": "多洛蕾丝·玛勒菲斯",
- "备注": "来源注记:2026-11-24用户拍照录入;英文实卡译文,中文措辞待核;画面模糊处以占位符标出;2026-11-24用户补读:五风格=Painful/Terror/MANIC/Tormented/Vice(黄名按用户截图读作MANIC[轻待核]);黄距离3~4*绝对值不受修正;专属招式仅Barbs(1~6/1/3/3),原专属招式×2系误读已删;UA=Unfurl the Wings=展翼。全部译名暂定待官方中文。；行289来源校正:非DEV无实体卡,用户仅有TTS图包(2026-11-28口径),官方实卡→官方实卡(TTS图包)"
+ "备注": "来源注记:2026-11-24用户拍照录入;英文实卡译文,中文措辞待核;画面模糊处以占位符标出;2026-11-24用户补读:五风格=Painful/Terror/MINION/Tormented/Vice(黄名Minion曾误读为MANIC,2026-11-29图证TTS实卡5张风格=Painful/Terror/Minion/Tormented/Vice,无Manic,已删狂躁);黄距离3~4*绝对值不受修正;专属招式仅Barbs(1~6/1/3/3),原专属招式×2系误读已删;UA=Unfurl the Wings=展翼。全部译名暂定待官方中文。；行289来源校正:非DEV无实体卡,用户仅有TTS图包(2026-11-28口径),官方实卡→官方实卡(TTS图包);2026-11-29行:Tormented(折磨)韧性-2→+2(图证+官方RulesPal一致);删Manic/狂躁(用户裁定,系Minion误读重复)"
 }

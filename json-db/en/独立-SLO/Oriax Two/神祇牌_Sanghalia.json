@@ -1,0 +1,22 @@
+{
+ "角色": "Oriax Two",
+ "角标": "<gray-moon>",
+ "名称": "Sanghalia",
+ "卡类": "神祇牌",
+ "系列": "独立-SLO",
+ "数值": "N/A",
+ "效果": [
+  {
+   "时点": "展示",
+   "条件": "",
+   "效果": "<b>Reveal:</b> <i-sb>Armor 2</i-sb>."
+  },
+  {
+   "时点": "命中",
+   "条件": "Desperation",
+   "效果": "<r-b>Hit, <i-sb>Desperation</i-sb>:</r-b> Regain 2 Life."
+  }
+ ],
+ "备注": "来源注记:RulesPal规则书转录;页脚ORIAX (DEITY CARD)·SLO;卡类\"神祇牌\"；行297补录:英文以RulesPal规则书为主来源,TTS图包冲突时以TTS为准,待实卡终审",
+ "来源": "规则书转录(RulesPal)"
+}

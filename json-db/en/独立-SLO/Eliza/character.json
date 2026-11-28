@@ -5,15 +5,21 @@
  "系列": "独立-SLO",
  "角标": "N/A",
  "卡牌清单": [
+  "专属招式_Genre Cross.json",
   "专属招式_Worldbook.json",
   "流派牌_The Beyond.json",
+  "流派牌_The Frontier.json",
   "流派牌_The Grim.json",
+  "流派牌_The Wonder.json",
   "终结技_Between the Lines.json",
   "风格_Anthology.json",
   "风格_Exhaustive.json",
   "风格_Indexing.json",
   "风格_Literary.json",
-  "风格_Serial.json"
+  "风格_Serial.json",
+  "参考牌_Bases.json",
+  "参考牌_Finishers.json",
+  "特技(UA)_Realm Bound.json"
  ],
  "备注": "来源注记:TTS图包;deck47格20角色卡;SLO强化版；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
  "来源": "官方实卡(TTS图包)",

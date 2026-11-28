@@ -1,0 +1,32 @@
+{
+ "角色": "Andrus Dochartaigh",
+ "角标": "",
+ "名称": "Twin Blades",
+ "卡类": "特技(UA)",
+ "系列": "独立-SLO",
+ "效果": [
+  {
+   "时点": "初始设置",
+   "条件": "",
+   "效果": "<g-b>Setup:</g-b> You have both <i-sb>Blades</i-sb>."
+  },
+  {
+   "时点": "投注",
+   "条件": "",
+   "效果": "<p-b>Ante:</p-b> Use a <i-sb>Blade</i-sb>."
+  },
+  {
+   "时点": "循环",
+   "条件": "",
+   "效果": "<g-b>Recycle:</g-b> Regain any <i-sb>Blades</i-sb> in Discard Pile 2. Put any <i-sb>Blades</i-sb> in Discard Pile 1 into Discard Pile 2. Put any <i-sb>Blades</i-sb> in depletion into Discard Pile 1."
+  }
+ ],
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": "N/A",
+  "韧性": "N/A"
+ },
+ "备注": "来源注记:output/tts-cards/slo/andrus/andrus_ua_twin_blades.png(TTS图包)+Qwen2.5-VL识别;Andrus有两张Blade卡,投注时使用；名称:考据拟译v1[待核]；行297补录:英文以TTS图包识别为主,RulesPal无UA章节,待实卡终审",
+ "来源": "官方实卡(TTS图包)"
+}

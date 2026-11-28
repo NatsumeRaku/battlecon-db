@@ -1,0 +1,32 @@
+{
+ "角色": "Merjoram Alexian",
+ "角标": "",
+ "名称": "Battlefield Tactics",
+ "卡类": "特技(UA)",
+ "系列": "独立-SLO",
+ "效果": [
+  {
+   "时点": "初始设置",
+   "条件": "",
+   "效果": "<g-b>Setup:</g-b> Merjoram has two Tactics cards and begins the duel with both of them."
+  },
+  {
+   "时点": "限定投注",
+   "条件": "",
+   "效果": "<p-b>Limited Ante:</p-b> She can ante one of them each Beat face-down (so the opponent does not know which has been anted until the Reveal step)."
+  },
+  {
+   "时点": "结束",
+   "条件": "",
+   "效果": "<g-b>End:</g-b> These cards return to her Supply at the end of each beat."
+  }
+ ],
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": "N/A",
+  "韧性": "N/A"
+ },
+ "备注": "来源注记:indines.fandom转录(Battlefield Tactics,Original版本);Merjoram有两张战术牌,每Beat可暗置一张,对手在Reveal前不知情,回合结束返回Supply；名称:考据拟译v1[待核]；行297补录:英文以规则书/fandom为主来源,TTS图包冲突时以TTS为准,待实卡终审",
+ "来源": "规则书转录(RulesPal)"
+}

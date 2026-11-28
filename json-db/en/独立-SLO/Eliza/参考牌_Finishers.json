@@ -1,0 +1,11 @@
+{
+ "角色": "Eliza",
+ "名称": "Finishers",
+ "卡类": "参考牌",
+ "系列": "独立-SLO",
+ "角标": "",
+ "数值": {},
+ "效果": "Reveal: Spend Force equal to Life to replace your attack with your Finisher. End: Regain a Force. You may switch your Finisher. Whenever you deactivate a Genre, +1 Power. Hit: Deactivate all your Genres for +3 Power per Genre deactivated this way. Eliza has 4 distinct Genre Cards. These have various triggers on them. Each time Eliza activates one of these triggers, she deactivates the Genre, and must reactivate it again before she can make use of its effects. Eliza can activate a Genre if she is not hit during a beat.",
+ "备注": "来源注记:TTS图包;页脚ELIZA (TINKERER) (ADVANCED)·SLO;参考牌栏目名直译(行204);卡文'4 distinct Genre Cards'与character.json备注'6 distinct'不符,挂账待实卡终审(行270)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
+ "来源": "官方实卡(TTS图包)"
+}
