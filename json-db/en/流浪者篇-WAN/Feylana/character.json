@@ -1,10 +1,10 @@
 {
  "卡类": "角色",
  "名称": "Feylana",
- "角色": "Feylana Chorgitz[待核]",
+ "角色": "Feylana Chorgitz",
  "系列": "流浪者篇-WAN",
  "来源": "官方实卡(TTS图包)",
- "备注": "deck3_c3专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格15空、f05格16空、f05格17空、f05格18空、f05格19空;行254五风格正名PROFESSIONAL/METICULOUS/LAWFUL/SERIOUS/ATHLETIC=专家/细致/法定/庄严/矫健;行255:真UA+β入档,旧UA误标已正名为终结技α",
+ "备注": "deck3_c3专属招式录入时建档;行303:英文全名Feylana Chorgitz实卡(reference_3)实锤,称号Regulamancer；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格15空、f05格16空、f05格17空、f05格18空、f05格19空;行254五风格正名PROFESSIONAL/METICULOUS/LAWFUL/SERIOUS/ATHLETIC=专家/细致/法定/庄严/矫健;行255:真UA+β入档,旧UA误标已正名为终结技α",
  "卡牌清单": [
   "专属招式_Objection.json",
   "专属招式_Verdict.json",
@@ -18,7 +18,7 @@
   "风格_Serious.json"
  ],
  "中文名": "菲拉娜·乔吉茨",
- "英文全名": "Feylana Chorgitz[待核]",
+ "英文全名": "Feylana Chorgitz",
  "称号": "Regulamancer",
  "机制名": "Geas/Conviction"
 }
