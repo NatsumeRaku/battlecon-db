@@ -1,6 +1,6 @@
 {
  "角色": "Kalo Mekai",
- "角标": "",
+ "角标": "<green-tri-down>",
  "名称": "Mysterious",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
@@ -8,12 +8,12 @@
   {
    "时点": "",
    "条件": "",
-   "效果": "Ignore Guard, Ignore Armor"
+   "效果": "<b>Ignore Guard, Ignore Armor</b>"
   },
   {
    "时点": "展示",
-   "条件": "",
-   "效果": "Reveal, Perplexed: +3 Guard KAI"
+   "条件": "Perplexed",
+   "效果": "<b>Reveal, <i-sb>Perplexed</i-sb>:</b> <i-sb>+3 Guard</i-sb>."
   }
  ],
  "数值": {
@@ -22,6 +22,6 @@
   "速度": "+0",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格28;页脚KAI·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格28;页脚KAI·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入；行303按TTS实卡(kai_style_9)复核:补绿倒三角角标;Reveal段补条件、删页脚KAI",
  "来源": "官方实卡(TTS图包)"
 }
