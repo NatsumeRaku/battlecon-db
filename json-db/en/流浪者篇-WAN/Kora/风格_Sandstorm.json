@@ -1,6 +1,6 @@
 {
  "角色": "Kora Sey Traxae[待核]",
- "角标": "",
+ "角标": "<blue-circle>",
  "名称": "Sandstorm",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
@@ -8,12 +8,12 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "Reveal: Armor 1 per Thorn depleted this beat."
+   "效果": "<b>Reveal:</b> <b>Armor 1</b> per <i-sb>Thorn</i-sb> depleted this beat."
   },
   {
    "时点": "后置",
    "条件": "",
-   "效果": "After: Teleport to any space. KORA"
+   "效果": "<bl-b>After:</bl-b> Teleport to any space."
   }
  ],
  "数值": {
@@ -22,6 +22,6 @@
   "速度": "-2",
   "韧性": "+3"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格34;页脚KORA·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格34;页脚KORA·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入；行303按TTS实卡复核:补角标<blue-circle>；删页脚KORA;补标签",
  "来源": "官方实卡(TTS图包)"
 }

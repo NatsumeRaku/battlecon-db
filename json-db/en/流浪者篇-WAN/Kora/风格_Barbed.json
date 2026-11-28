@@ -1,6 +1,6 @@
 {
  "角色": "Kora Sey Traxae[待核]",
- "角标": "",
+ "角标": "<orange-pentagon>",
  "名称": "Barbed",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
@@ -8,12 +8,12 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "Reveal: +1 Power per Thorn depleted this beat."
+   "效果": "<b>Reveal:</b> <i-sb>+1 Power</i-sb> per <i-sb>Thorn</i-sb> depleted this beat."
   },
   {
    "时点": "开始",
    "条件": "",
-   "效果": "Start: Pull 1. KORA"
+   "效果": "<g-b>Start:</g-b> Pull 1."
   }
  ],
  "数值": {
@@ -22,6 +22,6 @@
   "速度": "+1",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格31;页脚KORA·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格31;页脚KORA·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入；行303按TTS实卡复核:补角标<orange-pentagon>；删页脚KORA;补标签",
  "来源": "官方实卡(TTS图包)"
 }
