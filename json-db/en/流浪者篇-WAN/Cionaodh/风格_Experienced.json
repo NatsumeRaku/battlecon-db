@@ -1,6 +1,6 @@
 {
  "角色": "Cionaodh O'Ciaominh",
- "角标": "",
+ "角标": "<yellow-hexagon>",
  "名称": "Experienced",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
@@ -8,7 +8,7 @@
   {
    "时点": "结束",
    "条件": "",
-   "效果": "End, Optional: Reverse the direction of the Motorcycle."
+   "效果": "<g-b>End, Optional:</g-b> Reverse the direction of the <i-sb>Motorcycle</i-sb>."
   }
  ],
  "数值": {
@@ -17,6 +17,6 @@
   "速度": "+1",
   "韧性": "+1"
  },
- "备注": "来源注记:TTS图包;deck2(F_16)格c07;页脚CIONAO;实卡照录;行269补录[待核:角标未辨]",
+ "备注": "来源注记:TTS图包;页脚CIONAODH·WAN;行303按TTS实卡(cionaodh_style_3)逐张重录角标与数值;行303:补黄绿六边形角标(原空,实卡六边形);加End标签;行239录入原档;PaddleOCR照录",
  "来源": "官方实卡(TTS图包)"
 }
