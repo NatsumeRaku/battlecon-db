@@ -8,12 +8,16 @@
   {
    "时点": "前置",
    "条件": "",
-   "效果": "Before, Optional: Advance or Retreat 1-6. If you moved past the Opponent, your Range becomes 1~6*.",
-   "可选": true
+   "效果": "Before: Move any number of spaces."
+  },
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "This attack hits if you switched sides with the opponent."
   }
  ],
  "数值": {
-  "距离": "N/A",
+  "距离": "X",
   "威力": 3,
   "速度": 4,
   "韧性": 0

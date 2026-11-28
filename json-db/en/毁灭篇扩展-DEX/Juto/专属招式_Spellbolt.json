@@ -8,12 +8,12 @@
   {
    "时点": "命中",
    "条件": "",
-   "效果": "Hit, Choose One: Pull 1-2. / Armor 2."
+   "效果": "Hit: You may choose to either pull the opponent 1 or 2 spaces, or give the opponent -2 Power."
   }
  ],
  "数值": {
   "距离": "2~6",
-  "威力": 3,
+  "威力": 2,
   "速度": 3,
   "韧性": 0
  },

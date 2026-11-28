@@ -8,7 +8,7 @@
   {
    "时点": "持续",
    "条件": "",
-   "效果": "The Opponent cannot enter spaces adjacent to you.",
+   "效果": "Opponents cannot move into the spaces adjacent to you this turn (but may still move out of these spaces).",
    "背景": "灰底"
   }
  ],

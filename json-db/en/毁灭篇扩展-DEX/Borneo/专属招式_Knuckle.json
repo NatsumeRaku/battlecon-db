@@ -6,9 +6,14 @@
  "系列": "毁灭篇扩展-DEX",
  "效果": [
   {
+   "时点": "",
+   "条件": "",
+   "效果": "This attack ignores Soak."
+  },
+  {
    "时点": "命中",
    "条件": "",
-   "效果": "Hit: Advance or Retreat 1. Next beat, the Opponent is Vulnerable."
+   "效果": "Hit: Move 1 space."
   }
  ],
  "数值": {

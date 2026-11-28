@@ -8,13 +8,12 @@
   {
    "时点": "",
    "条件": "",
-   "效果": "(This attack's Range is 1~5 and cannot be modified by any other effect or your Style.)"
+   "效果": "This attack ignores the style's range modifier."
   },
   {
    "时点": "命中",
    "条件": "",
-   "效果": "Hit, Optional: Push or Pull 1.",
-   "可选": true
+   "效果": "Hit: Move the opponent up to 1 space."
   }
  ],
  "数值": {

@@ -8,21 +8,21 @@
   {
    "时点": "",
    "条件": "",
-   "效果": "(This attack's Range is 1~6 and cannot be modified by any other effect or your Style.)"
+   "效果": "This attack's Range is the space occupied by the nearest opponent."
+  },
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "This attack does not stun opponents."
   },
   {
    "时点": "命中",
    "条件": "",
-   "效果": "Hit: The Opponent gains Stun Immunity."
-  },
-  {
-   "时点": "命中",
-   "条件": "",
-   "效果": "Hit: Push or Pull 1. The Opponent cannot Advance or Retreat."
+   "效果": "Hit: Move the opponent up to 1 space, and he cannot activate triggered effects for the rest of the beat."
   }
  ],
  "数值": {
-  "距离": "1~6*",
+  "距离": "X",
   "威力": 3,
   "速度": 3,
   "韧性": 0
