@@ -1,6 +1,6 @@
 {
  "角色": "John Strong Stevenson",
- "角标": "",
+ "角标": "<blue-circle>",
  "名称": "Landslide",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
@@ -8,7 +8,7 @@
   {
    "时点": "开始",
    "条件": "",
-   "效果": "Start: Advance 1. JOHN"
+   "效果": "<g-b>Start:</g-b> Advance 1."
   }
  ],
  "数值": {
@@ -17,6 +17,6 @@
   "速度": "+1",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格24;页脚JOHN·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格24;页脚JOHN·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入；行303按TTS实卡(john_style_5)复核:补蓝圆角标;加Start标签;删页脚JOHN",
  "来源": "官方实卡(TTS图包)"
 }

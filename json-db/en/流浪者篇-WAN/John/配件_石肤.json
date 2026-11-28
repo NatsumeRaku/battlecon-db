@@ -4,9 +4,9 @@
  "卡类": "配件",
  "系列": "流浪者篇-WAN",
  "类别": "指示物",
- "效果": "使用 1 石肤，使你或对手获得<b>护甲 2</b>，并获得“当该斗士本回合首次将要移动时，阻止该移动。”",
+ "效果": "<i-sb>Stoneskin</i-sb>: Use a Stoneskin to give yourself or the Opponent <b>Armor 2</b> and \"<b>When</b> this fighter would move for the first time this beat, prevent that movement.\"",
  "数量": 1,
  "形状": "圆形",
  "来源": "官方实卡(TTS图包)",
- "备注": "行263建档;来源注记:TTS图包;英文原词=Stoneskin;UA\"Stoneskin Tokens\";行154实锤;效果非空;数量无明示;[待核:数量无明示,取单数1占位]"
+ "备注": "行263建档;来源注记:TTS图包;英文原词=Stoneskin;UA\"Stoneskin Tokens\";行154实锤;效果非空;数量无明示;[待核:数量无明示,取单数1占位]；行303:en树效果原为中文,按UA卡(john_reference_1)英文原文改写"
 }
