@@ -14,9 +14,9 @@
  "数值": {
   "距离": "1~6",
   "威力": 38,
-  "速度": 0,
+  "速度": "0<initiative>",
   "韧性": 0
  },
- "备注": "来源注记:2026-11-24用户供图录入;quote:THIS BAD BOY WILL KILL PRETTY MUCH ANYBODY...WELP, HERE GOES NUTHIN.;TTS模拟器截图,图糊随缘录入；名称:考据拟译v1[待核](行204)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
+ "备注": "来源注记:2026-11-24用户供图录入;quote:THIS BAD BOY WILL KILL PRETTY MUCH ANYBODY...WELP, HERE GOES NUTHIN.;TTS模拟器截图,图糊随缘录入；名称:考据拟译v1[待核](行204)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)；行299速度0→0<initiative>(RulesPal官方文本0▲补破局标记)",
  "来源": "官方实卡(TTS图包)"
 }
