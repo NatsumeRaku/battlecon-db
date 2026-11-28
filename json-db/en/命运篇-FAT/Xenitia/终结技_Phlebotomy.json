@@ -1,0 +1,33 @@
+{
+ "角色": "Xenitia",
+ "角标": "<star8-alpha>",
+ "名称": "Phlebotomy",
+ "卡类": "终结技",
+ "系列": "命运篇-FAT",
+ "台词": "A life is a terrible thing to waste.",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<b>Armor ⚙</b>"
+  },
+  {
+   "时点": "命中",
+   "条件": "",
+   "效果": "<r-b>Hit:</r-b> Trash any amount of Force to regain <i-sb>1</i-sb> life each."
+  },
+  {
+   "时点": "伤害",
+   "条件": "",
+   "效果": "<r-b>Damage:</r-b> Trash up to <i-sb>5</i-sb> Force from the Opponent. Regain that much Force."
+  }
+ ],
+ "数值": {
+  "距离": "⚙",
+  "威力": 5,
+  "速度": 5,
+  "韧性": 0
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303拆单面:FAT终结技为两张独立单面卡(实卡badge均为α=彩色正面,无β面);原误并入双面JSON、把第二张卡当β面(角标误标star8-beta)已纠正;两张均标star8-alpha"
+}

@@ -13,8 +13,9 @@
  "卡牌清单": [
   "专属招式_Field.json",
   "特技(UA)_Holoprojection.json",
-  "终结技_Ritherwhyte_Infusion_Fulminating_Vortex.json",
   "状态效果牌_Ritherwhyte Infused.json",
+  "终结技_Fulminating Vortex.json",
+  "终结技_Ritherwhyte Infusion.json",
   "风格_Hollow.json",
   "风格_Implosion.json",
   "风格_Locus.json",

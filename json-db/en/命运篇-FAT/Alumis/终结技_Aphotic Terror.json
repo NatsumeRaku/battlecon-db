@@ -1,0 +1,23 @@
+{
+ "角色": "Alumis",
+ "角标": "<star8-alpha>",
+ "名称": "Aphotic Terror",
+ "卡类": "终结技",
+ "系列": "命运篇-FAT",
+ "台词": "Are you afraid of your own shadow?",
+ "效果": [
+  {
+   "时点": "前置",
+   "条件": "Opponent on the Shadow",
+   "效果": "<bl-b>Before, Opponent on the Shadow:</bl-b> Your Range becomes <i-sb>N/A</i-sb>."
+  }
+ ],
+ "数值": {
+  "距离": "1~6",
+  "威力": 7,
+  "速度": 4,
+  "韧性": 3
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303拆单面:FAT终结技为两张独立单面卡(实卡badge均为α=彩色正面,无β面);原误并入双面JSON、把第二张卡当β面(角标误标star8-beta)已纠正;两张均标star8-alpha"
+}

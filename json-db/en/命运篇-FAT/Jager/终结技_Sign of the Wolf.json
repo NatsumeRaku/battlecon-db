@@ -1,0 +1,23 @@
+{
+ "角色": "Jager",
+ "角标": "<star8-alpha>",
+ "名称": "Sign of the Wolf",
+ "卡类": "终结技",
+ "系列": "命运篇-FAT",
+ "台词": "I've been looking forward to this!",
+ "效果": [
+  {
+   "时点": "展示",
+   "条件": "",
+   "效果": "<p-b>Reveal, Optional:</p-b> Recover any <b>Signature Move</b>. Replace this attack with a <b>Signature Move</b> of your choice."
+  }
+ ],
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": 9,
+  "韧性": 0
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303拆单面:FAT终结技为两张独立单面卡(实卡badge均为α=彩色正面,无β面);原误并入双面JSON、把第二张卡当β面(角标误标star8-beta)已纠正;两张均标star8-alpha"
+}

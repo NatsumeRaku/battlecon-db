@@ -1,0 +1,33 @@
+{
+ "角色": "Eustace",
+ "角标": "<star8-alpha>",
+ "名称": "Rime Blitzer",
+ "卡类": "终结技",
+ "系列": "命运篇-FAT",
+ "台词": "Your skill is admirable. Do come 'round for tea... when you wake up.",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<b>Armor 2</b>."
+  },
+  {
+   "时点": "展示",
+   "条件": "",
+   "效果": "<p-b>Reveal:</p-b> Negate <i-sb>Power</i-sb> and <b>Armor</b> bonuses from <i-sb>Frostflow</i-sb>."
+  },
+  {
+   "时点": "前置",
+   "条件": "",
+   "效果": "<bl-b>Before:</bl-b> Advance <i-sb>1-2</i-sb>."
+  }
+ ],
+ "数值": {
+  "距离": 1,
+  "威力": 8,
+  "速度": 3,
+  "韧性": 0
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303拆单面:FAT终结技为两张独立单面卡(实卡badge均为α=彩色正面,无β面);原误并入双面JSON、把第二张卡当β面(角标误标star8-beta)已纠正;两张均标star8-alpha"
+}
