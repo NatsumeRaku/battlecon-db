@@ -1,0 +1,51 @@
+{
+ "角色": "Himel Nine",
+ "名称": {
+  "α面": "Take the Shot",
+  "β面": "I.K. 38"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "独立-SLO",
+ "台词": {
+  "α面": "SERIOUSLY? CAN YOU NOT DO ANYTHING YOURSELF?",
+  "β面": "THIS BAD BOY WILL KILL PRETTY MUCH ANYBODY...WELP, HERE GOES NUTHIN."
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "前置",
+    "条件": "the Opponent did not move",
+    "效果": "<bl-b>Before, the Opponent did not move:</bl-b> Your Range becomes 1~6*."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Vulnerable."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "N/A",
+   "威力": 7,
+   "速度": "0<initiative>",
+   "韧性": 6
+  },
+  "β面": {
+   "距离": "1~6",
+   "威力": 38,
+   "速度": "0<initiative>",
+   "韧性": 0
+  }
+ },
+ "来源": "官方实卡(TTS图包)",
+ "α面": "<star8-alpha>",
+ "β面": "<star8-beta>",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "备注": "来源注记:2026-11-24用户供图录入,图糊随缘；名称:考据拟译v1[待核](行204)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)；行299速度修正:0→0<initiative>(RulesPal官方0▲)；行300双面合并:Take the Shot(α)+I.K.38(β)合并为终结技双面(RulesPal Finishers卡明确2个block=α/β标,原分别误录为风格/单面终结技)"
+}

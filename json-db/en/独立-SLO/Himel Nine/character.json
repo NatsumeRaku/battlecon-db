@@ -9,15 +9,16 @@
  "备注": "来源注记:2026-11-24用户供图录入;中文名海梅尔九号;套件来自TTS截图,Take the Shot数值存疑;TTS模拟器截图,图糊随缘录入；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
  "来源": "官方实卡(TTS图包)",
  "卡牌清单": [
+  "特技(UA)_Invincible Armor.json",
+  "专属招式_Cannonade.json",
   "状态效果牌_Exposed.json",
   "状态效果牌_Invincible.json",
-  "终结技_IK 38.json",
+  "终结技_Take the Shot_I.K. 38.json",
   "风格_Decompression.json",
   "风格_Detonation.json",
   "风格_Danger.json",
   "风格_Insurmountable.json",
-  "风格_Sentinel.json",
-  "风格_Take the Shot.json"
+  "风格_Sentinel.json"
  ],
  "中文名": "海梅尔九号"
 }
