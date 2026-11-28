@@ -11,13 +11,13 @@
  "卡牌清单": [
   "状态效果牌_Exposed.json",
   "状态效果牌_Invincible.json",
-  "终结技_IK 38.json",
+  "终结技_Take_the_Shot_IK_38.json",
+  "专属招式_Cannonade.json",
   "风格_Decompression.json",
   "风格_Detonation.json",
   "风格_Danger.json",
   "风格_Insurmountable.json",
-  "风格_Sentinel.json",
-  "风格_Take the Shot.json"
+  "风格_Sentinel.json"
  ],
  "中文名": "海梅尔九号"
 }
