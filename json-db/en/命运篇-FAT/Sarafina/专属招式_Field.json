@@ -1,0 +1,27 @@
+{
+ "角色": "Sarafina",
+ "角标": "<gray-moon>",
+ "名称": "Field",
+ "卡类": "专属招式",
+ "系列": "命运篇-FAT",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<i-sb>X</i-sb> is on or adjacent to the Projection."
+  },
+  {
+   "时点": "命中",
+   "条件": "",
+   "效果": "<r-b>Hit:</r-b> Regain <i-sb>2 Force</i-sb>. The Opponent cannot Advance or Retreat."
+  }
+ ],
+ "数值": {
+  "距离": "X",
+  "威力": 4,
+  "速度": 4,
+  "韧性": 0
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303核对:以TTS图包实卡(输出tts-cards/fat/sarafina)逐字为准;卡类终结技→专属招式;威力Wiki记3,实卡为4,依实卡"
+}

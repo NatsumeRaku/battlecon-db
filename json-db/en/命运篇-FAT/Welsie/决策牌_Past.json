@@ -1,0 +1,22 @@
+{
+ "角色": "Welsie",
+ "角标": "",
+ "名称": "Past",
+ "卡类": "决策牌",
+ "系列": "命运篇-FAT",
+ "效果": [
+  {
+   "时点": "展示",
+   "条件": "",
+   "效果": "Reveal: If your <b>Discard Pile 2</b> has one or more <i-sb>Recursions</i-sb>, exactly <i-sb>1</i-sb> Style, and exactly <i-sb>1</i-sb> Base that does not have a Range of <i-sb>N/A</i-sb>, swap your set Attack with that Attack."
+  }
+ ],
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": "N/A",
+  "韧性": "N/A"
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303新增:Welsie决策牌(Present/Past/Future),按TTS实卡逐字重录;卡类\"决策牌\"为新登记值域[待核]"
+}

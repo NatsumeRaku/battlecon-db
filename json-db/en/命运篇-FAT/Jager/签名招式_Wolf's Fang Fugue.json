@@ -1,0 +1,23 @@
+{
+ "角色": "Jager",
+ "角标": "<star8-alpha>",
+ "名称": "Wolf's Fang Fugue",
+ "卡类": "签名招式",
+ "系列": "命运篇-FAT",
+ "台词": "“One good cut deserves another.”",
+ "效果": [
+  {
+   "时点": "命中",
+   "条件": "",
+   "效果": "<r-b>Hit:</r-b> Advance or Retreat <i-sb>1-2</i-sb>."
+  }
+ ],
+ "数值": {
+  "距离": "1~2",
+  "威力": 5,
+  "速度": 4,
+  "韧性": 0
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303二核:按TTS签名招式卡逐字重录;威力3→5;补台词;原\"Move 1 space and repeat this attack\"作废"
+}

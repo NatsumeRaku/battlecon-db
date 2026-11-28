@@ -1,0 +1,29 @@
+{
+ "角色": "Larimore",
+ "角标": "<blue-circle>",
+ "名称": "Incinerating",
+ "卡类": "风格",
+ "系列": "命运篇-FAT",
+ "效果": [
+  {
+   "时点": "命中",
+   "条件": "",
+   "效果": "<r-b>Hit, Optional:</r-b> Spend <i-sb>3 Firepower</i-sb> for <i-sb>Ignore Guard</i-sb> and <i-sb>Ignore Armor</i-sb>.",
+   "可选": true
+  },
+  {
+   "时点": "伤害",
+   "条件": "",
+   "效果": "<r-b>Damage, Optional:</r-b> Spend <i-sb>1~2 Firepower</i-sb> for Push <i-sb>1</i-sb> each.",
+   "可选": true
+  }
+ ],
+ "数值": {
+  "距离": "+0~1",
+  "威力": "+1",
+  "速度": "+0",
+  "韧性": "+0"
+ },
+ "备注": "行303二核:卡类由\"招式\"更正为\"风格\"(TTS蓝色圆形角标风格牌),文本/数值与实卡一致;本卡在f16风格总表Larimore第五列",
+ "来源": "官方实卡(TTS图包)"
+}

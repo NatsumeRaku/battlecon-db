@@ -1,0 +1,27 @@
+{
+ "角色": "Jager",
+ "角标": "<blue-circle>",
+ "名称": "Blood Moon",
+ "卡类": "风格",
+ "系列": "命运篇-FAT",
+ "效果": [
+  {
+   "时点": "当",
+   "条件": "the Opponent Advances past you",
+   "效果": "<p-b>When the Opponent Advances past you,</p-b> your Range becomes <i-sb>N/A</i-sb>."
+  },
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<b>Armor 2</b>, Avoid attacks at Range <i-sb>4+</i-sb>"
+  }
+ ],
+ "数值": {
+  "距离": "+0",
+  "威力": "+1",
+  "速度": "-2",
+  "韧性": "+2"
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303二核:按TTS实卡逐字重录(原稿Stun Guard 2/Soak 2等作废);韧性+2取自实卡GUARD栏"
+}

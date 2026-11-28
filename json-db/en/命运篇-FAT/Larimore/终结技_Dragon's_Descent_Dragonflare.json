@@ -1,0 +1,56 @@
+{
+ "角色": "Larimore",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Dragon's Descent",
+  "β面": "Dragonflare"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "命运篇-FAT",
+ "台词": {
+  "α面": "Enough games!",
+  "β面": "If you won't stand aside, you leave me no choice."
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Avoid attacks from Opponents who have not moved."
+   },
+   {
+    "时点": "前置",
+    "条件": "",
+    "效果": "<bl-b>Before:</bl-b> Teleport to a space adjacent to the Opponent."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "前置",
+    "条件": "Optional",
+    "效果": "<bl-b>Before, Optional:</bl-b> Spend <i-sb>5 Firepower</i-sb> for <i-sb>+12 Power</i-sb>."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": 1,
+   "威力": 7,
+   "速度": 1,
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "2~4",
+   "威力": 0,
+   "速度": 5,
+   "韧性": 0
+  }
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303补录:原库缺双面终结技(误将唯一Base Might记作终结技);α=Dragon's Descent 1/7/1▲/0,β=Dragonflare 2~4/0/5▲/0;α/β归属按finisher切片序[待核]",
+ "α面": "<star8-alpha>",
+ "β面": "<star8-beta>"
+}

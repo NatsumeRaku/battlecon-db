@@ -1,0 +1,29 @@
+{
+ "角色": "Baenvier",
+ "卡类": "特技(UA)",
+ "名称": "Spellbreaker",
+ "系列": "命运篇-FAT",
+ "机制概述": "Baenvier has 3 Spellbreaker Tokens and begins a duel with all of them. He can ante them to return set style cards to all players' hands. There is no way to regain Spellbreaker Tokens.",
+ "效果": [
+  {
+   "时点": "初始设置",
+   "条件": "",
+   "效果": "You have 3 Spellbreakers."
+  },
+  {
+   "时点": "限定投注",
+   "条件": "",
+   "效果": "Use a Spellbreaker (Return set Style cards to all players' hands. This includes set Special Action and Striker cards)."
+  }
+ ],
+ "台词": "",
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303补录:Baenvier UA Spellbreaker(Wiki官方原文),原缺UA；名称:考据拟译v1[待核](行204)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
+ "角标": "",
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": "N/A",
+  "韧性": "N/A"
+ }
+}

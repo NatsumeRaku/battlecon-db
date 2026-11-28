@@ -1,0 +1,29 @@
+{
+ "角色": "Sarafina",
+ "角标": "",
+ "名称": "Holoprojection",
+ "卡类": "特技(UA)",
+ "系列": "命运篇-FAT",
+ "台词": "",
+ "效果": [
+  {
+   "时点": "结束",
+   "条件": "",
+   "效果": "End of Beat: You may optionally place or move your Projection Marker into the space at your style's Projection Range from Sarafina. The Marker may be placed in the same space as an opponent."
+  },
+  {
+   "时点": "限定投注",
+   "条件": "",
+   "效果": "Once per beat: remove your Projection Marker to move your Standup to its position. If you do not, the Marker stays where it is."
+  }
+ ],
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": "N/A",
+  "韧性": "N/A"
+ },
+ "来源": "待核验",
+ "备注": "行303补录:Sarafina UA(Wiki Ability表Original版逐字照录),原缺UA;Projection=全息投影(行290术语)",
+ "机制概述": "Each of Sarafina's styles has a Projection Range. As an End of Beat Trigger, you may optionally place or move your Projection Marker into the space at this range from Sarafina. The Projection Marker may be placed in the same space as an opponent. Once per beat as an ante, you may remove your Projection Marker to move your Standup to its position. If you do not, the marker stays in its current place. You can only have 1 Projection active at a time."
+}

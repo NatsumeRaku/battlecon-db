@@ -11,12 +11,14 @@
  "英文": "Baenvier Marlgrove",
  "称号": "Knight Commander",
  "卡牌清单": [
-  "招式_Crescent.json",
+  "专属招式_Spire.json",
   "状态效果牌_Hot Hot Hot!.json",
-  "终结技_Spire.json",
-  "风格_Cure.json",
+  "终结技_Spellbreak_Felfire.json",
+  "特技(UA)_Spellbreaker.json",
+  "风格_Crescent.json",
+  "风格_Curse.json",
   "风格_Destruction.json",
-  "风格_Ranc.json",
+  "风格_Runic.json",
   "风格_Spellforge.json"
  ],
  "中文名": "班维尔·马格罗夫"
