@@ -1,5 +1,5 @@
 {
- "角色": "Ser Vekyl Voroos",
+ "角色": "Ser Vekyl Voróos",
  "角标": {
   "α面": "<star8-alpha>",
   "β面": "<star8-beta>"
@@ -10,29 +10,28 @@
  },
  "卡类": "终结技(双面)",
  "系列": "流浪者篇-WAN",
+ "台词": {
+  "α面": "In time, you'll serve too...",
+  "β面": "Kneel before the master's voice!"
+ },
  "效果": {
   "α面": [
    {
     "时点": "",
     "条件": "",
-    "效果": "In time, you'll serve too.... X is on a Wisp's space."
+    "效果": "X is on a <i-sb>Wisp</i-sb>'s space."
    },
    {
     "时点": "命中",
     "条件": "",
-    "效果": "Hit: Push or Pull 0-4. +2 Power per Wisp's space the opponent. left during this movement. a VEKYL"
+    "效果": "<r-b>Hit:</r-b> Push or Pull <i-sb>0-4</i-sb>. <i-sb>+2 Power</i-sb> per <i-sb>Wisp</i-sb>'s space the opponent left during this movement."
    }
   ],
   "β面": [
    {
-    "时点": "",
-    "条件": "",
-    "效果": "\"Kneel before the master's voice!\"[待核]"
-   },
-   {
     "时点": "前置",
     "条件": "",
-    "效果": "Before: +0~2 Range and +3 Power per Wisp between you and the opponent.[待核]"
+    "效果": "<bl-b>Before:</bl-b> <i-sb>+0~2 Range</i-sb> and <i-sb>+3 Power</i-sb> per <i-sb>Wisp</i-sb> between you and the opponent."
    }
   ]
  },
@@ -40,7 +39,7 @@
   "α面": {
    "距离": "X",
    "威力": 3,
-   "速度": 4,
+   "速度": "4<initiative>",
    "韧性": 0
   },
   "β面": {
@@ -50,8 +49,6 @@
    "韧性": 0
   }
  },
- "来源": "官方实卡(TTS图包)",
- "备注": "行303合并:α面+β面按行255背表结论合成一份双面终结技(α=Spectral Assault,β=TRANSFIX);原两文件拆分存储;数值/文本待TTS逐张复核",
- "α面": "<star8-alpha>",
- "β面": "<star8-beta>"
+ "备注": "行303合并;行303按TTS实卡(F_20_c33 α)重录:α X/3/4▲/0(▲补<initiative>);β卡本批TTS切片未覆盖,数值2~4/3/4/0保留[待核],台词与Before段按b07背表录入;台词移入台词字段",
+ "来源": "官方实卡(TTS图包)"
 }

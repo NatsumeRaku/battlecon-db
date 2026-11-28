@@ -1,6 +1,6 @@
 {
  "角色": "Ser Vekyl Voroos",
- "角标": "",
+ "角标": "<orange-pentagon>",
  "名称": "Undead",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
@@ -8,7 +8,7 @@
   {
    "时点": "伤害",
    "条件": "",
-   "效果": "Damage: Push 1 per damage dealt, as far as possible. Chip 1 for each Wisp's space the Opponent enters during this movement. VEKYL"
+   "效果": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible. <b>Chip 1</b> for each <i-sb>Wisp</i-sb>'s space the Opponent enters during this movement."
   }
  ],
  "数值": {
@@ -17,6 +17,6 @@
   "速度": "+0",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格41;页脚VEKYL·WAN;PaddleOCR照录,装饰字体卡名含疑;行239录入;行247:卡名VL重识+人工复核定案Undead[待核]->Undead",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格41;页脚VEKYL·WAN;PaddleOCR照录,装饰字体卡名含疑;行239录入;行247:卡名VL重识+人工复核定案Undead[待核]->Undead；行303按TTS实卡(F_16_c41)复核:补橙五边形角标;删页脚VEKYL",
  "来源": "官方实卡(TTS图包)"
 }
