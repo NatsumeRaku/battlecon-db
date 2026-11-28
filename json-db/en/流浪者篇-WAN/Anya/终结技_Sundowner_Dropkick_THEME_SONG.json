@@ -1,0 +1,62 @@
+{
+ "角色": "Anya",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Sundowner Dropkick",
+  "β面": "THEME SONG"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "流浪者篇-WAN",
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "\"No evildoer can outrun the Shadow of Justice!'"
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "Hit: Push as far as possible Close as far as possible"
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "\"Judgment flies on golden wings, as the shadow falls, the tempest sings!\"[待核]"
+   },
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Ignore Guard"
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "Hit: For the rest of the duel, when you become Grounded or Flying, Advance or Retreat 0-3."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": "N/A",
+   "韧性": "N/A"
+  },
+  "β面": {
+   "距离": "1~2",
+   "威力": 1,
+   "速度": 6,
+   "韧性": 0
+  }
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303合并:α=Sundowner Dropkick、β=THEME SONG(行255背表);两文件合一份;α数值N/A待补[待核]",
+ "α面": "<star8-alpha>",
+ "β面": "<star8-beta>"
+}

@@ -1,0 +1,57 @@
+{
+ "角色": "Ser Vekyl Voroos",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Spectral Assault",
+  "β面": "TRANSFIX"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "流浪者篇-WAN",
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "In time, you'll serve too.... X is on a Wisp's space."
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "Hit: Push or Pull 0-4. +2 Power per Wisp's space the opponent. left during this movement. a VEKYL"
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "\"Kneel before the master's voice!\"[待核]"
+   },
+   {
+    "时点": "前置",
+    "条件": "",
+    "效果": "Before: +0~2 Range and +3 Power per Wisp between you and the opponent.[待核]"
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "X",
+   "威力": 3,
+   "速度": 4,
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "2~4",
+   "威力": 3,
+   "速度": 4,
+   "韧性": 0
+  }
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行303合并:α面+β面按行255背表结论合成一份双面终结技(α=Spectral Assault,β=TRANSFIX);原两文件拆分存储;数值/文本待TTS逐张复核",
+ "α面": "<star8-alpha>",
+ "β面": "<star8-beta>"
+}
