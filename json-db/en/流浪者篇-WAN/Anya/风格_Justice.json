@@ -1,24 +1,24 @@
 {
  "角色": "Anya Southwind",
- "角标": "",
+ "角标": "<orange-pentagon>",
  "名称": "Justice",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
  "效果": [
   {
    "时点": "展示",
-   "条件": "",
-   "效果": "Reveal, Flying:+2 Priority"
+   "条件": "Flying",
+   "效果": "<p-b>Reveal, Flying:</p-b> <i-sb>+2 Priority</i-sb>."
   },
   {
    "时点": "展示",
-   "条件": "",
-   "效果": "Reveal, Grounded +3 Guard and Armor 1"
+   "条件": "Grounded",
+   "效果": "<p-b>Reveal, Grounded:</p-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
   },
   {
    "时点": "前置",
    "条件": "",
-   "效果": "Before: Advance 1-2 ANYA"
+   "效果": "<bl-b>Before:</bl-b> Advance <i-sb>1-2</i-sb>."
   }
  ],
  "数值": {
@@ -27,6 +27,6 @@
   "速度": "+0",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格2;页脚ANYA·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入",
+ "备注": "行303核:补角标(原为空);效果按TTS实卡重排时点/条件,清理OCR残留(原文本尾缀\"ANYA\")",
  "来源": "官方实卡(TTS图包)"
 }

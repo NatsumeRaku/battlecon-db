@@ -1,19 +1,19 @@
 {
  "角色": "Anya Southwind",
- "角标": "",
+ "角标": "<yellow-hexagon>",
  "名称": "Liftoff",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
  "效果": [
   {
    "时点": "开始",
-   "条件": "",
-   "效果": "Start, Flying: Advance or Retreat 1."
+   "条件": "Flying",
+   "效果": "<g-b>Start, Flying:</g-b> Advance or Retreat <i-sb>1</i-sb>."
   },
   {
    "时点": "命中",
-   "条件": "",
-   "效果": "Hit, Grounded: +2 Power. Become Flying. Advance or Retreat 0-1."
+   "条件": "Grounded",
+   "效果": "<r-b>Hit, Grounded:</r-b> <i-sb>+2 Power</i-sb>. Become <i-sb>Flying</i-sb>. Advance or Retreat <i-sb>0-1</i-sb>."
   }
  ],
  "数值": {
@@ -22,6 +22,6 @@
   "速度": "+1",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;deck2(F_16)格c01;页脚ANYA;实卡照录;行269补录[待核:角标未辨]",
+ "备注": "行303核:补角标(原为空);效果按TTS实卡重排时点/条件,清理OCR残留(原文本尾缀\"ANYA\")",
  "来源": "官方实卡(TTS图包)"
 }

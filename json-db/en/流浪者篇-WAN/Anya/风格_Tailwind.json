@@ -1,19 +1,19 @@
 {
  "角色": "Anya Southwind",
- "角标": "",
+ "角标": "<blue-circle>",
  "名称": "Tailwind",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
  "效果": [
   {
    "时点": "命中",
-   "条件": "",
-   "效果": "Hit, you moved: +2 Power."
+   "条件": "you moved",
+   "效果": "<r-b>Hit, you moved:</r-b> <i-sb>+2 Power</i-sb>."
   },
   {
    "时点": "命中",
    "条件": "",
-   "效果": "Hit: Push or Pull 1 ANYA"
+   "效果": "<r-b>Hit:</r-b> Push or Pull <i-sb>1</i-sb>."
   }
  ],
  "数值": {
@@ -22,6 +22,6 @@
   "速度": "+1",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格4;页脚ANYA·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入;行247:卡名VL重识+人工复核定案Alwnd->Tailwind",
+ "备注": "行303核:补角标(原为空);效果按TTS实卡重排时点/条件,清理OCR残留(原文本尾缀\"ANYA\")",
  "来源": "官方实卡(TTS图包)"
 }
