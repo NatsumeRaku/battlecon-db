@@ -1,22 +1,8 @@
 {
- "卡类": "角色",
- "名称": "Rin",
  "角色": "Rin Coldwater",
- "英文全名": "Rin Coldwater",
- "称号": "Northlands Ninja",
- "机制名": "Frost",
+ "名称": "Rin",
+ "卡类": "角色",
  "系列": "流浪者篇-WAN",
- "来源": "官方实卡(TTS图包)",
- "卡牌清单": [
-  "招式_SHARD.json",
-  "特技(UA)_FROSTBITE.json",
-  "终结技_Deep_Freeze_THE_DRAGON'S_FROZEN_CLAW.json",
-  "配件_冻霜.json",
-  "风格_Freezing.json",
-  "风格_Frost Art.json",
-  "风格_Nimblest.json",
-  "风格_Ninja Mist.json",
-  "风格_Stealthiest.json"
- ],
- "备注": "；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格35空、f05格36空、f05格37空、f05格38空、f05格39空;行255:真UA+β入档,旧UA误标已正名为终结技α"
+ "备注": "；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格35空、f05格36空、f05格37空、f05格38空、f05格39空;行255:真UA+β入档,旧UA误标已正名为终结技α；行303:英文全名Rin Coldwater/称号Northlands Ninja实卡(rin_reference_3)实锤;SHARD归专属招式；行303注:TTS卡页脚实为•DEV(deck3),系列归属挂账待用户裁定(对照表锚点亦记DEV)",
+ "来源": "官方实卡(TTS图包)"
 }

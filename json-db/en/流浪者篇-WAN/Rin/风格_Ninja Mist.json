@@ -1,27 +1,28 @@
 {
  "角色": "Rin Coldwater",
- "角标": "",
+ "角标": "<blue-circle>",
  "名称": "Ninja Mist",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
  "效果": [
   {
-   "时点": "",
-   "条件": "",
-   "效果": "When you are hit, Regain a Frost."
+   "时点": "当",
+   "条件": "you are hit",
+   "背景": "灰底",
+   "效果": "<p-b>When you are hit,</p-b> Regain a <i-sb>Frost</i-sb>."
   },
   {
    "时点": "",
    "条件": "",
-   "效果": "<i-sb>Stun Immunity</i-sb>"
+   "效果": "<b>Stun Immunity</b>"
   }
  ],
  "数值": {
   "距离": "+0~1",
   "威力": "-1",
   "速度": "+1",
-  "韧性": "N/A"
+  "韧性": "<stun-shield>"
  },
- "备注": "来源注记:TTS图包;deck2(F_16)格c39;页脚RIN;实卡照录;行269补录[待核:角标未辨]",
+ "备注": "来源注记:TTS图包;deck2(F_16)格c39;页脚RIN;实卡照录;行269补录[待核:角标未辨]；行303按TTS实卡(rin_style_4)复核:补蓝圆角标;韧性N/A→<stun-shield>(卡面盾形=眩晕免疫);When句归「当」时点并补条件；行303注:TTS卡页脚实为•DEV(deck3),系列归属挂账待用户裁定(对照表锚点亦记DEV)",
  "来源": "官方实卡(TTS图包)"
 }
