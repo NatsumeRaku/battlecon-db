@@ -1,6 +1,6 @@
 {
  "角色": "潘卓罗斯·斯卡拉",
- "角标": "<crescent-moon>",
+ "角标": "<gray-moon>",
  "名称": "Haymaker",
  "卡类": "专属招式",
  "系列": "毁灭篇-DEV",
@@ -25,5 +25,5 @@
  ],
  "来源": "官方实卡",
  "英文状态": "TTS图包官方原文(F_00_c43)",
- "备注": "来源注记:TTS图包;效果数值按TTS卡面英文OCR;行207:en树只存官方英文原文;名称:OCR HAYMAKER实读(原名Hammer系误录,行287纠);数值按OCR:威力4(原5系误录),韧性OCR GUARD栏无数字→0;灰月角标<crescent-moon>(卡面右上月牙);原档备份backup/pendros-ub-2026-11-28/"
+ "备注": "来源注记:TTS图包;效果数值按TTS卡面英文OCR;行207:en树只存官方英文原文;名称:OCR HAYMAKER实读(原名Hammer系误录,行287纠);数值按OCR:威力4(原5系误录),韧性OCR GUARD栏无数字→0;灰月角标<gray-moon>(专属招式图标,卡面右上月牙);原档备份backup/pendros-ub-2026-11-28/"
 }
