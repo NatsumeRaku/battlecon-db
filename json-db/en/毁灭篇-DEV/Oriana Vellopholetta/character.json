@@ -1,0 +1,24 @@
+{
+ "卡类": "角色",
+ "类别": "斗士",
+ "名称": "Oriana Vellopholetta",
+ "系列": "毁灭篇-DEV",
+ "英文": "Oriana=Valfarada",
+ "称号": "群星征服者",
+ "类型": "法师型",
+ "难度": "初级",
+ "机制名": "混沌魔法",
+ "机制概述": "魔力计数物×6(四个1魔力+两个3魔力,无固有效果,卡牌触发使用);混沌=投注时支付的魔力和/或能量合计;限定投注:支付任意数量魔力和/或能量;命中:回收2魔力",
+ "卡牌清单": [
+  "专属招式_Meteor.json",
+  "终结技_Galaxy Conduit.json"
+ ],
+ "来源": "待核验",
+ "角标分配": "灾祸=红<red-diamond>/易变=橙<orange-pentagon>/天体=黄<yellow-hexagon>/恒星=绿<green-triangle>/超魔=蓝<blue-circle>;终结=α/β",
+ "id": "毁灭篇-DEV-奥莉安娜=瓦伦法拉妲",
+ "角色": "Oriana Vellopholetta",
+ "英文全名": "Oriana Vellopholettta",
+ "称号_en": "Astral Conqueror",
+ "备注": "来源注记:2026-11-22从ZH复制;;deck48格8角色卡TTS实卡录入;deck48斗士卡批次C;姓氏卡面字形VELLOPHOLETTA[待核]；中文名:DEV官译夹名回填",
+ "中文名": "奥莉安娜=瓦伦法拉妲"
+}

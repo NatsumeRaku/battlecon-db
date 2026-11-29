@@ -1,0 +1,34 @@
+{
+ "名称": "[待补]",
+ "中文名": "调试",
+ "角色": "Runika Zenanen",
+ "卡类": "风格",
+ "系列": "毁灭篇-DEV",
+ "角标": "<blue-circle>",
+ "数值": {
+  "距离": "+0",
+  "威力": "+1",
+  "速度": "+1",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "When you are hit, you choose which <i-sb>Artifact</i-sb> to deactivate instead of the opponent."
+  },
+  {
+   "时点": "开始",
+   "条件": "",
+   "效果": "<g-b>Start:</g-b> Activate an <i-sb>Artifact</i-sb>."
+  },
+  {
+   "时点": "结束",
+   "条件": "",
+   "效果": "<g-b>End:</g-b> Deactivate an <i-sb>Artifact</i-sb>."
+  }
+ ],
+ "来源": "官方实卡",
+ "英文状态": "TTS图包官方原文(deck48_格27)；卡名装饰字体OCR实读CNZELmD无法复原,待实卡/速查卡",
+ "备注": "来源注记:TTS图包;deck19_c2x(deck48图版);官中直取(zh树实拍2026-11-23):风格数值/角标按zh实拍,效果按TTS卡面英文原文;行207:en树只存官方英文原文;名称:OCR实读CNZELmD[待补],禁回译;数值与zh实拍+0/+1/+1/+0一致(合印卡4826交叉验证);常驻段卡面When为紫斜体=每当,zh'每当'对应,按Steeled先例置常驻"
+}

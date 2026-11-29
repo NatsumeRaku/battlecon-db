@@ -1,0 +1,32 @@
+{
+ "名称": "Eligor Larington",
+ "中文名": "埃力格·拉灵顿",
+ "卡类": "角色",
+ "类别": "斗士",
+ "系列": "毁灭篇-DEV",
+ "称号": "Successor to Saint Kelbran",
+ "类型": "强攻型",
+ "难度": "初级",
+ "机制概述": "",
+ "机制名": "",
+ "卡牌清单": [
+  "特技(UA)_报仇之刃.json",
+  "专属招式_Aegis.json",
+  "风格_Chained.json",
+  "风格_Counter.json",
+  "风格_Martial.json",
+  "风格_Retribution.json",
+  "风格_Vengeful.json",
+  "终结技_闪电加护_甜美的复仇.json",
+  "状态效果牌_Lightning Struck.json",
+  "状态效果牌_Vital Silver Rush.json"
+ ],
+ "id": "毁灭篇-DEV-埃力格·拉灵顿",
+ "英文状态": "名称/称号已核实(deck42_c54实读);机制概述/机制名待补",
+ "来源": "官方实卡",
+ "角色": "Eligor Larington",
+ "英文全名": "Eligor Larington",
+ "称号_en": "Successor to Saint Kelbran",
+ "台词": "\"I will have my revenge...\"",
+ "备注": "来源注记:仅名称源自中文实卡);其余待核验;deck42角色卡实读"
+}

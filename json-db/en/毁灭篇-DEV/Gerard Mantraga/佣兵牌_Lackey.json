@@ -1,0 +1,25 @@
+{
+ "卡类": "佣兵牌",
+ "名称": "Lackey",
+ "角色": "Gerard Mantraga",
+ "系列": "毁灭篇-DEV",
+ "角标": "",
+ "数值": {
+  "金币费用": 7
+ },
+ "台词": "\"Um... Mr. Gerard... are you sure that's a good ideaaaaa—\"",
+ "效果": [
+  {
+   "时点": "持续",
+   "条件": "",
+   "效果": "<b>Armor 5</b>"
+  },
+  {
+   "时点": "结束",
+   "条件": "",
+   "效果": "<g-b>End:</g-b> Trash this card."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;deck45_c14;页脚GERARD (MERCENARY CARD) •DEV;行278新建"
+}

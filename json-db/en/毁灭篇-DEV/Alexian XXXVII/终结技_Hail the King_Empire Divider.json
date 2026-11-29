@@ -1,0 +1,65 @@
+{
+ "角色": "Alexian XXXVII",
+ "名称": {
+  "α面": "Hail the King",
+  "β面": "Empire Divider"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "毁灭篇-DEV",
+ "台词": {
+  "α面": "\"There will be no retreat! Now die with honor!\"",
+  "β面": "\"A worthy challenge, but a fool none the less!\""
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Armor 6"
+   },
+   {
+    "时点": "前置",
+    "条件": "",
+    "效果": "<bl-b>Before:</bl-b> Advance 1-5. +1 Power per space moved. +1 Power per damage prevented by your Armor."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "<i-sb>Armor 4</i-sb>, <i-sb>Stun Immunity</i-sb>"
+   },
+   {
+    "时点": "展示",
+    "条件": "",
+    "效果": "<b>Reveal:</b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "<r-b>Hit:</r-b> Regain all <i-sb>Chivalry</i-sb>."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": 1,
+   "威力": 0,
+   "速度": "0<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "1~2",
+   "威力": 7,
+   "速度": "4<initiative>",
+   "韧性": "<stun-shield>"
+  }
+ },
+ "来源": "官方实卡",
+ "英文状态": "α/β两面均为TTS图包官方英文原文(dev/alexian/alexian_finisher_a.png / alexian_finisher_b.png)",
+ "备注": "行305用户裁定按TTS交换α/β归属:α面HAIL THE KING(RANGE1/POWER0/PRIORITY0▲/GUARD0;Armor6;Before Advance1-5,+1 Power/移动格,+1 Power/护甲每防1伤;右下ⓐ)取自alexian_finisher_a.png;原α记DIVIDER系把专属招式误挂终结技,已移入专属招式_重斩;β面EMPIRE DIVIDER(RANGE1~2/POWER7/PRIORITY4▲/GUARD盾;Armor4,Stun Immunity;Reveal取消Chivalry威力与速度强化;Hit回收全部Chivalry)取自alexian_finisher_b.png,行304纠正威力速度互换;α面原zh实拍记0/2/0/0与卡面1/0/0▲/0不符,按行305以TTS为准并挂[待核]",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ }
+}

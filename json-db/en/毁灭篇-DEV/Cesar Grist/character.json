@@ -1,0 +1,37 @@
+{
+ "名称": "Cesar Grist",
+ "中文名": "塞萨尔·格里斯特",
+ "卡类": "角色",
+ "类别": "斗士",
+ "系列": "毁灭篇-DEV",
+ "称号": "圣柜猎人",
+ "类型": "强攻型",
+ "难度": "中级",
+ "台词": "\"I will not waver.\"",
+ "机制概述": "塞萨尔会在每个回合中获得威胁。随着威胁的上升，他会获得额外的威力与防御，逐渐变得势不可挡。当他的威胁上升到最高时，就会跌回零并失去当前回合。管理好你的威胁等级，利用你的强弱节奏来压制敌人吧！",
+ "机制名": "威胁等级",
+ "角标分配": {
+  "堡垒": "<red-diamond>",
+  "推进": "<orange-pentagon>",
+  "方阵": "<yellow-hexagon>",
+  "无阻": "<green-tri-down>",
+  "必然": "<blue-circle>"
+ },
+ "卡牌清单": [
+  "专属招式_Suppression.json",
+  "风格_Bulwark.json",
+  "风格_Fueled.json",
+  "风格_Invulnerable.json",
+  "风格_Phalanx.json",
+  "风格_Unstoppable.json",
+  "终结技_Endless Vigil.json",
+  "状态效果牌_Inevitability.json"
+ ],
+ "id": "毁灭篇-DEV-塞萨尔·格里斯特",
+ "英文状态": "英文卡面未入库，卡文暂存中文原文，待官方英文卡录入覆写",
+ "来源": "官方实卡",
+ "角色": "Cesar Grist",
+ "英文全名": "Cesar Grist",
+ "称号_en": "Reliquary Hunter",
+ "备注": "来源注记:中文);英文待核验;deck42角色卡实读"
+}

@@ -1,0 +1,26 @@
+{
+ "卡类": "使魔牌",
+ "名称": "Salamander",
+ "角色": "Lesandra Machan",
+ "系列": "毁灭篇-DEV",
+ "角标": "",
+ "数值": {
+  "威力": "+1"
+ },
+ "鲜血费用": 7,
+ "台词": "Child of fire, hear my voice and serve my will!",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<i-sb>+1 Power</i-sb>."
+  },
+  {
+   "时点": "投注",
+   "条件": "",
+   "效果": "<o-b>Ante:</o-b> Trash this for Ignore Guard and Ignore Armor."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;deck45_c57;页脚LESANDRA •FAMILIAR CARDS •DEV;行276c新建"
+}

@@ -1,0 +1,54 @@
+{
+ "角色": "Eligor Larington",
+ "名称": {
+  "α面": "Lightning Struck",
+  "β面": "Sweet Revenge"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "毁灭篇-DEV",
+ "台词": {
+  "β面": "\"I will have my revenge...\""
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "[待核]"
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Your life cannot fall below 1. (You still take all damage dealt.)"
+   },
+   {
+    "时点": "开始",
+    "条件": "",
+    "效果": "<g-b>Start:</g-b> +X Power. X is 3 times the printed Power of the Opponent's Style and Base."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "3~6",
+   "威力": 5,
+   "速度": "6<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "1~2",
+   "威力": 0,
+   "速度": "0<initiative>",
+   "韧性": 3
+  }
+ },
+ "来源": "官方实卡",
+ "英文状态": "β面为TTS图包官方原文(deck42_c55)；α面卡图缺失，效果待补",
+ "备注": "[待核] α面效果无官方英文源(TTS deck42 无α卡,仅β面与状态牌)；α面数值沿用zh实卡",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ }
+}

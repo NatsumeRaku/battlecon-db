@@ -1,0 +1,29 @@
+{
+ "名称": "Eco",
+ "中文名": "生态",
+ "角色": "Pendros Schalla",
+ "卡类": "风格",
+ "系列": "毁灭篇-DEV",
+ "角标": "<blue-circle>",
+ "数值": {
+  "距离": "+0",
+  "威力": "+0",
+  "速度": "+0",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "命中",
+   "条件": "Optional:",
+   "效果": "<r-b>Hit, Optional:</r-b> Push 1-2."
+  },
+  {
+   "时点": "后置",
+   "条件": "Optional:",
+   "效果": "<bl-b>After, Optional:</bl-b> Advance 1-2. Regain 1 life if you entered an Environment's space."
+  }
+ ],
+ "来源": "官方实卡",
+ "英文状态": "TTS图包官方原文(F_19_c16)",
+ "备注": "来源注记:TTS图包;效果数值按TTS卡面英文OCR;卡名待用户补录;行207:en树只存官方英文原文;名称:OCR Eco;数值与合印卡4818一致"
+}

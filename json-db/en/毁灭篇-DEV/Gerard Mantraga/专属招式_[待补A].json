@@ -1,0 +1,27 @@
+{
+ "卡类": "专属招式",
+ "名称": "[待补]",
+ "角色": "Gerard Mantraga",
+ "系列": "毁灭篇-DEV",
+ "角标": "<gray-moon>",
+ "数值": {
+  "距离": 1,
+  "威力": 1,
+  "速度": 3,
+  "韧性": 3
+ },
+ "效果": [
+  {
+   "时点": "前置",
+   "条件": "",
+   "效果": "<bl-b>Before:</bl-b> Pull 1. Advance 1. <i-sb>+3 Power</i-sb> if you advanced past the Opponent."
+  },
+  {
+   "时点": "伤害",
+   "条件": "",
+   "效果": "<r-b>Damage:</r-b> Regain 2 <i>Gold</i>."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;数据抄自deck45_c12 BASES速查卡;页脚GERARD •DEV;行278新建;实体卡未见于模组,卡名待补(zh侧作「盗窃」)"
+}

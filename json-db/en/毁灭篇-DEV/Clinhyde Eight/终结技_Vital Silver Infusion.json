@@ -1,0 +1,28 @@
+{
+ "卡类": "终结技",
+ "名称": "Vital Silver Infusion",
+ "角色": "Clinhyde Eight",
+ "系列": "毁灭篇-DEV",
+ "角标": "<star8-alpha>",
+ "数值": {
+  "距离": "1~2",
+  "威力": 3,
+  "速度": "3<initiative>",
+  "韧性": "<stun-shield>"
+ },
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "Stun Immunity, Ignore Guard"
+  },
+  {
+   "时点": "后置",
+   "条件": "",
+   "效果": "<bl-b>After:</bl-b> Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have Armor 3."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;deck42_c36(整页F_13,3750x3675,格375x525);行305按卡面重录:RANGE1~2(原记1~3误)、POWER3、PRIORITY3▲(原缺initiative标记)、GUARD盾形<stun-shield>(原记0);卡名卡面实读VITAL SILVER INFUSION,原档误作Vital Silencer Infusion,依zh树官中名活化银注射校正;行305卡类由专属招式改终结技——白八芒星双角标+右下ⓐ,与adjenna_finisher_1同款终结技版式,非专属招式;β面(zh:瑞泽怀特注射)无TTS切片,挂账[待补];行273b记的deck42_c35为全幅立绘卡(角色卡),非本卡",
+ "台词": "\"It's only a half-life, but I'll take what I can get!\""
+}

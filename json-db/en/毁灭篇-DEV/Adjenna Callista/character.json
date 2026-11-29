@@ -1,0 +1,29 @@
+{
+ "名称": "Adjenna Callista",
+ "中文名": "阿德婕娜·卡莉丝塔",
+ "卡类": "角色",
+ "类别": "斗士",
+ "系列": "毁灭篇-DEV",
+ "称号": "",
+ "类型": "法师型",
+ "难度": "中级",
+ "机制概述": "",
+ "机制名": "",
+ "卡牌清单": [
+  "专属招式_Gaze.json",
+  "风格_Alluring.json",
+  "风格_Arresting.json",
+  "风格_Beckoning.json",
+  "风格_Irresistible.json",
+  "风格_Pacing.json",
+  "终结技_冰晶_蛇怪凝视.json"
+ ],
+ "id": "毁灭篇-DEV-阿德婕娜·卡莉丝塔",
+ "英文状态": "名称已核实;称号/机制概述/机制名待补官方原文",
+ "来源": "官方实卡",
+ "角色": "Adjenna Callista",
+ "英文全名": "Adjenna Callista",
+ "称号_en": "Queen of the Dragons",
+ "台词": "\"Join my collection, mortal...\"",
+ "备注": "来源注记:仅名称源自中文实卡);其余待核验;deck42角色卡实读"
+}

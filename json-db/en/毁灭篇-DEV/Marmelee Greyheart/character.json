@@ -1,0 +1,30 @@
+{
+ "名称": "Marmelee Greyheart",
+ "中文名": "玛玫莉·朽心",
+ "卡类": "角色",
+ "类别": "斗士",
+ "系列": "毁灭篇-DEV",
+ "称号": "Princess of the Dragons",
+ "类型": "法师型",
+ "难度": "初级",
+ "机制概述": "",
+ "机制名": "",
+ "卡牌清单": [
+  "特技(UA)_专注.json",
+  "专属招式_Meditation.json",
+  "风格_Barrier.json",
+  "风格_Magnificent.json",
+  "风格_Nullifying.json",
+  "风格_Petrifying.json",
+  "风格_Sorceress.json",
+  "终结技_Astral Barrier.json",
+  "配件_专注.json"
+ ],
+ "id": "毁灭篇-DEV-玛玫莉·朽心",
+ "英文状态": "名称/称号已核实(TTS角色卡);UA/配件待补",
+ "来源": "官方实卡",
+ "角色": "Marmelee Greyheart",
+ "英文全名": "Marmelee Greyheart",
+ "称号_en": "Princess of the Dragons",
+ "备注": "来源注记:仅名称源自中文实卡);其余待核验;;deck48格0角色卡TTS实卡录入;deck48斗士卡批次C;盒照识别(66050/66052);Marmelee Greyheart,DEV规则书30人名单;骨架占位,卡面内容待TTS图包识别后补录"
+}

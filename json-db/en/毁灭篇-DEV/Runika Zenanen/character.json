@@ -1,0 +1,33 @@
+{
+ "名称": "Runika Zenanen",
+ "中文名": "茹妮卡·泽纳宁",
+ "卡类": "角色",
+ "类别": "斗士",
+ "系列": "毁灭篇-DEV",
+ "称号": "",
+ "类型": "工匠型",
+ "难度": "高级",
+ "机制概述": "",
+ "机制名": "",
+ "卡牌清单": [
+  "专属招式_Tinker.json",
+  "风格_冲撞.json",
+  "风格_引爆.json",
+  "风格_维护.json",
+  "风格_调试.json",
+  "风格_过载.json",
+  "终结技_犹斯塔光束_炼器之强欲.json",
+  "神器牌_Autodeflector.json",
+  "神器牌_Battlefist.json",
+  "神器牌_Hover Boots.json",
+  "神器牌_Phase Amulet.json",
+  "神器牌_Shield Prism.json"
+ ],
+ "id": "毁灭篇-DEV-茹妮卡·泽纳宁",
+ "英文状态": "名称已核实;称号/机制概述/机制名待补官方原文",
+ "来源": "官方实卡",
+ "角色": "Runika Zenanen",
+ "英文全名": "Runika Zenanen",
+ "称号_en": "Artificer Extraordinaire",
+ "备注": "来源注记:仅名称源自中文实卡);其余待核验;;deck48格24角色卡TTS实卡录入;deck48斗士卡批次C;盒照识别(66050/66052);Runika Zenanen,DEV规则书30人名单;骨架占位,卡面内容待TTS图包识别后补录"
+}

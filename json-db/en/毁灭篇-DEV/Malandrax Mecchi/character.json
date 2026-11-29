@@ -1,0 +1,14 @@
+{
+ "卡类": "角色",
+ "名称": "Malandrax Mecchi",
+ "角色": "Malandrax Mecchi",
+ "系列": "毁灭篇-DEV",
+ "来源": "官方实卡",
+ "备注": "来源注记:2026-11-26用户盒照(66214.jpg)官译裁定;来源注记:TTS图包;deck40专属招式录入时建档,角色卡待deck42录入；中文名:DEV官译夹名回填",
+ "卡牌清单": [
+  "专属招式_Master Plan.json",
+  "状态效果牌_Mastermind Plot.json",
+  "状态效果牌_Plots in Motion.json"
+ ],
+ "中文名": "马兰德拉克斯"
+}
