@@ -30,7 +30,7 @@
   "α面": {
    "距离": "2~4",
    "威力": 3,
-   "速度": 5,
+   "速度": "5<initiative>",
    "韧性": 0
   },
   "β面": {
@@ -45,5 +45,5 @@
   "α面": "<star8-alpha>",
   "β面": "<star8-beta>"
  },
- "备注": "行274翻译;英文原卡:α面Between the Lines/β面Genre Cross；来源注记:TTS图包;α面deck47格21,β面output/tts-cards/slo/eliza/eliza_finisher_b.png；名称:考据拟译v1[待核](无官方先例+官方文本可覆写)；行291来源校正:非DEV无实体卡,用户仅有TTS图包(2026-11-28口径),官方实卡→官方实卡(TTS图包)；行299双面化:β面Genre Cross补录(原误归专属招式)"
+ "备注": "行274翻译;英文原卡:α面Between the Lines/β面Genre Cross；来源注记:TTS图包;α面deck47格21,β面output/tts-cards/slo/eliza/eliza_finisher_b.png；名称:考据拟译v1[待核](无官方先例+官方文本可覆写)；行291来源校正:非DEV无实体卡,用户仅有TTS图包(2026-11-28口径),官方实卡→官方实卡(TTS图包)；行299双面化:β面Genre Cross补录(原误归专属招式)；行304核对:速度按实卡补▲(破局)标记"
 }

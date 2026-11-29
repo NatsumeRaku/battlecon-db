@@ -7,14 +7,14 @@
  "卡牌清单": [
   "专属招式_Tempest.json",
   "特技(UA)_Gale Force.json",
-  "终结技_Autumn's Advance.json",
+  "终结技_Autumns_Advance_Wind_Crash.json",
   "风格_Blast.json",
   "风格_Cyclone.json",
   "风格_Downdraft.json",
   "风格_Headwind.json",
   "风格_Hurricane.json"
  ],
- "备注": "来源注记:TTS图包;deck47格12角色卡;SLO强化版；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
+ "备注": "来源注记:TTS图包;deck47格12角色卡;SLO强化版；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)；行304双面化:终结技补β面改卡类终结技(双面)",
  "来源": "官方实卡(TTS图包)",
  "中文名": "克劳斯与温德尔"
 }

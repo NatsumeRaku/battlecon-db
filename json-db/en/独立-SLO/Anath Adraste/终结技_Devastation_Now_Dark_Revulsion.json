@@ -1,0 +1,59 @@
+{
+ "角色": "Anath Adraste",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Devastation Now",
+  "β面": "Dark Revulsion"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "独立-SLO",
+ "台词": {
+  "α面": "“The world has grown weary. Indines demands rest from the burden of your kind.”",
+  "β面": "“You will be wiped away by the wrath of the true god.”"
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "<i-sb>Armor 1</i-sb>"
+   },
+   {
+    "时点": "后置",
+    "条件": "",
+    "效果": "<bl-b>After:</bl-b> For the rest of the duel, <i-sb>+4 Power</i-sb> and gain “<g-b>Start:</g-b> Suffer <i-sb>Chip 2</i-sb>.”"
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "(This attack’s Range is 1 and is not modified by any other effect, your Style or your Aspect.)"
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "<r-b>Hit:</r-b> The Opponent’s Life cannot fall below 1 this beat. Push as far as possible (they still take full damage)."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": "1<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "1*",
+   "威力": 13,
+   "速度": "13<initiative>",
+   "韧性": 0
+  }
+ },
+ "备注": "来源注记:TTS图包;α面deck47格1,β面output/tts-cards/slo/anath/anath_finisher_b.png(页脚ANATH·SLO,右下β标,RANGE印1*,速度印13▲已放大复核非OCR误读)；名称:考据拟译v1[待核](行204)；行207回退:en树只存官方英文原文；行291来源校正:官方实卡(TTS图包)；行304双面化:β面Dark Revulsion补录",
+ "来源": "官方实卡(TTS图包)"
+}

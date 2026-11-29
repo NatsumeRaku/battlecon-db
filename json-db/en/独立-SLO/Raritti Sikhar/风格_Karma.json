@@ -1,5 +1,5 @@
 {
- "角色": "Raritti",
+ "角色": "Raritti Sikhar",
  "角标": "<red-diamond>",
  "名称": "Karma",
  "卡类": "风格",
@@ -17,6 +17,6 @@
    "效果": "<p-b>When</p-b> you are hit, <i-sb>+2 Power</i-sb> and look at the face side of an inactive <i-sb>Fate</i-sb> in your Spread."
   }
  ],
- "备注": "来源注记:TTS图包;deck45格50;页脚RARITTI·SLO；风格名考据拟译v1[待核](行203)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
+ "备注": "来源注记:TTS图包;deck45格50;页脚RARITTI·SLO；风格名考据拟译v1[待核](行203)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)；行304字段统一:角色字段由简称改全名(与character.json一致)",
  "来源": "官方实卡(TTS图包)"
 }

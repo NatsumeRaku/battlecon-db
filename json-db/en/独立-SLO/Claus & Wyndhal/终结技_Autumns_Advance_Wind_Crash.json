@@ -1,0 +1,59 @@
+{
+ "角色": "Claus & Wyndhal",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Autumn's Advance",
+  "β面": "Wind Crash"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "独立-SLO",
+ "台词": {
+  "α面": "“Wait! Wyndhal! I’m not so sure about—”",
+  "β面": "“Let my winds be your shield!”"
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "前置",
+    "条件": "",
+    "效果": "<bl-b>Before:</bl-b> Close 3. <i-sb>+2 Power</i-sb> per space moved."
+   },
+   {
+    "时点": "命中",
+    "条件": "the Opponent is on an edge of the arena",
+    "效果": "<r-b>Hit, the Opponent is on an edge of the arena:</r-b> <i-sb>+2 Power</i-sb>."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Avoid attacks at Range 3-4. The Opponent cannot Retreat."
+   },
+   {
+    "时点": "开始",
+    "条件": "Range 1",
+    "效果": "<g-b>Start, Range 1:</g-b> Push 1-2."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": 1,
+   "威力": 1,
+   "速度": "5<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "3~4",
+   "威力": 7,
+   "速度": "1<initiative>",
+   "韧性": 3
+  }
+ },
+ "备注": "来源注记:TTS图包;α面deck47格13,β面output/tts-cards/slo/claus/claus_finisher_b.png(页脚CLAUS·WYNDHAL·SLO,右下β标,速度1▲)；名称:考据拟译v1[待核](行204)；行207回退:en树只存官方英文原文；行291来源校正:官方实卡(TTS图包)；行304双面化:β面Wind Crash补录",
+ "来源": "官方实卡(TTS图包)"
+}
