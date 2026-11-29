@@ -1,0 +1,28 @@
+{
+ "卡类": "风格",
+ "名称": "Relentless",
+ "角色": "Joal Kalmor",
+ "系列": "毁灭篇-DEV",
+ "角标": "<blue-circle>",
+ "数值": {
+  "距离": "+0",
+  "威力": "+0",
+  "速度": "-1",
+  "韧性": "+3"
+ },
+ "效果": [
+  {
+   "时点": "每当",
+   "条件": "you would take more than 5 damage",
+   "背景": "灰底",
+   "效果": "<p-b>Whenever</p-b> you would take more than 5 damage, take 5 damage instead."
+  },
+  {
+   "时点": "前置",
+   "条件": "5+ damage taken",
+   "效果": "<bl-b>Before, 5+ damage taken:</bl-b> <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/joal/joal_style_5.png;页脚JOAL •DEV;行321新建(en侧原缺,zh侧对应「风格_无情」);数值与zh侧逐项一致;本条常驻行卡面为紫粗 Whenever+灰底,zh侧照录作无时点常驻句(未译 Whenever),两侧时点字段因此不一致,以各自卡面为准"
+}

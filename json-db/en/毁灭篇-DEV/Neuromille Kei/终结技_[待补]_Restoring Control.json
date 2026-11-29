@@ -1,0 +1,52 @@
+{
+ "卡类": "终结技(双面)",
+ "名称": {
+  "α面": "[待补]",
+  "β面": "Restoring Control"
+ },
+ "角色": "Neuromille Kei",
+ "系列": "毁灭篇-DEV",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "数值": {
+  "α面": {
+   "距离": "[待补]",
+   "威力": "[待补]",
+   "速度": "[待补]",
+   "韧性": "[待补]"
+  },
+  "β面": {
+   "距离": "X",
+   "威力": 1,
+   "速度": "5<initiative>",
+   "韧性": 0
+  }
+ },
+ "台词": {
+  "β面": "\"I must confess to feeling a tad parched, dear fellow...\""
+ },
+ "效果": {
+  "α面": [],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "X is a space containing <i-sb>Gel</i-sb>."
+   },
+   {
+    "时点": "前置",
+    "条件": "",
+    "效果": "<bl-b>Before:</bl-b> <i-sb>+3 Power</i-sb> per <i-sb>Gel</i-sb> in the Opponent's space."
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End:</g-b> Withdraw all <i-sb>Gel</i-sb>."
+   }
+  ]
+ },
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/neuromille/neuromille_accessory_1,2.png(β重复1份);页脚KEI •DEV;行321新建(仅β面);α面(zh侧「脱水」)图包未见,数值与效果全部[待补],未从zh回译;β面数值与zh侧(X/1/5▲/0)一致"
+}

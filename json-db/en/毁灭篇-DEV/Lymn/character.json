@@ -4,9 +4,43 @@
  "角色": "Lymn",
  "系列": "毁灭篇-DEV",
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck40专属招式录入时建档,角色卡待deck42录入；中文名:考据拟译v1[待核](行202,对照表考据节)",
+ "备注": "来源注记:TTS图包;deck40专属招式录入时建档,角色卡待deck42录入；中文名:考据拟译v1[待核](行202,对照表考据节);行321:en侧补5风格+专属招式Visions+双面终结技Conceit/Megrim(按TTS misc/lymn 卡面实读);称号按角色卡实印 DREAM WITHIN A DREAM 回填;类型/难度/机制名/机制概述图包无载体,留空或[待补];UA(定义Δ来源)未获取",
  "卡牌清单": [
-  "专属招式_Vigor.json"
+  "特技(UA)_[待补].json",
+  "专属招式_Vigor.json",
+  "专属招式_Visions.json",
+  "风格_Surreal.json",
+  "风格_Fathomless.json",
+  "风格_Maddening.json",
+  "风格_Chimeric.json",
+  "风格_Reverie.json",
+  "终结技_Conceit_Megrim.json"
  ],
- "中文名": "莉敏"
+ "中文名": "莉敏",
+ "称号": "Dream Within a Dream",
+ "类型": "",
+ "难度": "",
+ "机制名": "",
+ "机制概述": "[待补]",
+ "英文全名": "Lymn",
+ "角标分配": {
+  "<red-diamond>": [
+   "Surreal"
+  ],
+  "<orange-pentagon>": [
+   "Fathomless"
+  ],
+  "<yellow-hexagon>": [
+   "Maddening"
+  ],
+  "<green-tri-down>": [
+   "Chimeric"
+  ],
+  "<blue-circle>": [
+   "Reverie"
+  ],
+  "<gray-moon>": [
+   "Visions"
+  ]
+ }
 }

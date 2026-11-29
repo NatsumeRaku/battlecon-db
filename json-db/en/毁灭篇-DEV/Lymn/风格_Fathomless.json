@@ -1,0 +1,32 @@
+{
+ "卡类": "风格",
+ "名称": "Fathomless",
+ "角色": "Lymn",
+ "系列": "毁灭篇-DEV",
+ "角标": "<orange-pentagon>",
+ "数值": {
+  "距离": "+0~1",
+  "威力": "-1",
+  "速度": "-2",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "开始",
+   "条件": "Δ ≥ 3",
+   "效果": "<g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>."
+  },
+  {
+   "时点": "开始",
+   "条件": "Δ ≥ 5",
+   "效果": "<g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
+  },
+  {
+   "时点": "开始",
+   "条件": "Δ ≥ 7",
+   "效果": "<g-b>Start, Δ ≥ 7:</g-b> Become Active Player and Teleport to any space."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/lymn/lymn_style_2.png;页脚LYMN •DEV;行321新建(en侧原缺,zh侧亦无,两侧同缺);Δ为卡面原印变量符号,按《数值规范》变量str照录"
+}

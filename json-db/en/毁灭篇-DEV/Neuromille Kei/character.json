@@ -18,11 +18,19 @@
   "结晶": "<blue-circle>"
  },
  "卡牌清单": [
-  "专属招式_Reconstitution.json"
+  "特技(UA)_[待补].json",
+  "专属招式_Reconstitution.json",
+  "风格_Divergent.json",
+  "风格_Splattering.json",
+  "风格_Spiking.json",
+  "风格_Tentacular.json",
+  "风格_Crystal.json",
+  "终结技_[待补]_Restoring Control.json",
+  "配件_[待补].json"
  ],
  "id": "毁灭篇-DEV-神经算脑·楷",
  "来源": "官方实卡",
  "角色": "Neuromille Kei",
- "备注": "来源注记:2026-11-24用户拍照录入;盒面全称“神经算脑·楷”，简名“楷”；卡面页脚印“楷”。UA卡面印官方时点“限定投注”，照录原文（实卡印刷时点，非自造）。；中文名:DEV官译夹名回填",
+ "备注": "来源注记:2026-11-24用户拍照录入;盒面全称“神经算脑·楷”，简名“楷”；卡面页脚印“楷”。UA卡面印官方时点“限定投注”，照录原文（实卡印刷时点，非自造）。；中文名:DEV官译夹名回填;行321:en侧补5风格(Divergent/Splattering/Spiking/Tentacular/Crystal,按TTS misc/neuromille 卡面实读)+终结技β面Restoring Control;α面(zh侧「脱水」)图包未见,暂[待补];UA「凝胶形态」与配件「凝胶」标记×6图包无载体;另记:专属招式Reconstitution 效果文本作'Withdraw all Go on and adjacent to the Opponent',其中'Go'疑为'Gel'的OCR误识(同卡其余处均作Gel),按封闭规则未擅改,待实卡复核",
  "中文名": "神经算脑·楷"
 }

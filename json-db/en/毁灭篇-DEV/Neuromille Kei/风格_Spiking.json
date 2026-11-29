@@ -1,0 +1,22 @@
+{
+ "卡类": "风格",
+ "名称": "Spiking",
+ "角色": "Neuromille Kei",
+ "系列": "毁灭篇-DEV",
+ "角标": "<yellow-hexagon>",
+ "数值": {
+  "距离": "+0",
+  "威力": "+0",
+  "速度": "+0",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "命中",
+   "条件": "Optional",
+   "效果": "<r-b>Hit, Optional:</r-b> Place <i-sb>1</i-sb> or <i-sb>2 Gel</i-sb> into different spaces behind the Opponent for <i-sb>+1 Power</i-sb> each."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/neuromille/neuromille_style_2.png;页脚KEI •DEV;行321新建(en侧原缺,zh侧对应「风格_射钉」);数值与zh角标分配一致;卡面右下角印弃牌堆标记②(方块数字2,非角标位),不录角标字段"
+}

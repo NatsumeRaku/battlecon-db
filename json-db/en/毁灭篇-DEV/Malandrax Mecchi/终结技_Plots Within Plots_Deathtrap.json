@@ -1,0 +1,61 @@
+{
+ "卡类": "终结技(双面)",
+ "名称": {
+  "α面": "Plots Within Plots",
+  "β面": "Deathtrap"
+ },
+ "角色": "Malandrax Mecchi",
+ "系列": "毁灭篇-DEV",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "数值": {
+  "α面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": "2<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": "0<initiative>",
+   "韧性": 0
+  }
+ },
+ "台词": {
+  "α面": "\"You're just playing into my hands!\"",
+  "β面": "\"Let's see what's behind door number 2...\""
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "每当",
+    "条件": "you Spring a Trap",
+    "背景": "灰底",
+    "效果": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, Chip 3 and avoid attacks."
+   },
+   {
+    "时点": "后置",
+    "条件": "",
+    "效果": "<bl-b>After:</bl-b> For the rest of the duel, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "每当",
+    "条件": "you Spring a Trap",
+    "背景": "灰底",
+    "效果": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, inflict 6 damage and avoid attacks."
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End:</g-b> Teleport to any space."
+   }
+  ]
+ },
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/malandrax/malandrax_accessory_11.png(α)/malandrax_accessory_1,6.png(β重复1份);页脚MALANDRAX •DEV;行321新建(en侧原缺,zh侧亦缺);图包accessory_2~5,7~10,12 共8张为无牌框纯插画(角色立绘,非牌),另见挂账"
+}

@@ -1,0 +1,22 @@
+{
+ "卡类": "风格",
+ "名称": "Cutthroat",
+ "角色": "Joal Kalmor",
+ "系列": "毁灭篇-DEV",
+ "角标": "<orange-pentagon>",
+ "数值": {
+  "距离": "+0",
+  "威力": "+0",
+  "速度": "+1",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "开始",
+   "条件": "",
+   "效果": "<g-b>Start:</g-b> Advance 1. If you moved past the Opponent, <b>Ignore Guard</b>."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/joal/joal_style_1.png;页脚JOAL •DEV;行321新建(en侧原缺,zh侧对应「风格_割喉」);数值与zh侧逐项一致"
+}

@@ -1,0 +1,59 @@
+{
+ "卡类": "终结技(双面)",
+ "名称": {
+  "α面": "Conceit",
+  "β面": "Megrim"
+ },
+ "角色": "Lymn",
+ "系列": "毁灭篇-DEV",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "数值": {
+  "α面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": "6<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": "1<initiative>",
+   "韧性": 0
+  }
+ },
+ "台词": {
+  "α面": "\"Climb with me as high as your hope.\"",
+  "β面": "\"Dive with me even deeper than your despair.\""
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "开始",
+    "条件": "Δ ≥ 3",
+    "效果": "<g-b>Start, Δ ≥ 3:</g-b> Avoid attacks."
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End:</g-b> Chip Δ."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "开始",
+    "条件": "Δ ≥ 3",
+    "效果": "<g-b>Start, Δ ≥ 3:</g-b> Avoid attacks."
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End:</g-b> Chip Δ."
+   }
+  ]
+ },
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/lymn/lymn_accessory_3,4.png(α)/lymn_accessory_1,2.png(β);页脚LYMN •DEV;行321新建(en侧原缺,zh侧亦无);双面数值除速度(6▲/1▲)外均为N/A,效果两面同文"
+}

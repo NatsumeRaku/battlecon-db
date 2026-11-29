@@ -18,6 +18,7 @@
   "无情": "<blue-circle>"
  },
  "卡牌清单": [
+  "特技(UA)_[待补].json",
   "专属招式_Binding Knife.json",
   "专属招式_Hand Canon.json",
   "专属招式_Ironstar.json",
@@ -25,6 +26,12 @@
   "专属招式_Marbles.json",
   "专属招式_Rifleblade.json",
   "专属招式_Transposition.json",
+  "风格_Cutthroat.json",
+  "风格_Dual Wield.json",
+  "风格_Warded.json",
+  "风格_Slayer's.json",
+  "风格_Relentless.json",
+  "终结技_Annihilator_Neutralizer.json",
   "状态效果牌_Arcane Binding.json",
   "状态效果牌_Cannon Follow-Up.json",
   "状态效果牌_Innervating Runes.json",
@@ -34,6 +41,6 @@
  "id": "毁灭篇-DEV-乔尔·卡尔莫",
  "来源": "官方实卡",
  "角色": "Joal Kalmor",
- "备注": "来源注记:2026-11-24用户拍照录入;UA卡提示乔尔拥有5张独有招式并在对决开始前构筑手牌（选7张组成初始手牌，其余入武器库），故专属招式记5张；旧档乔尔·格瑞福(陷阱主题)与实拍完全不符，全数删除重录。；中文名:DEV官译夹名回填",
+ "备注": "来源注记:2026-11-24用户拍照录入;UA卡提示乔尔拥有5张独有招式并在对决开始前构筑手牌（选7张组成初始手牌，其余入武器库），故专属招式记5张；旧档乔尔·格瑞福(陷阱主题)与实拍完全不符，全数删除重录。；中文名:DEV官译夹名回填;行321:en侧补5风格(Cutthroat/Dual Wield/Warded/Slayer's/Relentless,按TTS misc/joal 卡面实读,数值与zh逐项一致)+双面终结技Annihilator/Neutralizer;UA「武器大师」图包无载体卡,清单记[待补]",
  "中文名": "乔尔·卡尔莫"
 }

@@ -1,0 +1,22 @@
+{
+ "角色": "Malandrax Mecchi",
+ "名称": "Smasher Trap",
+ "卡类": "陷阱牌",
+ "系列": "毁灭篇-DEV",
+ "数值": "N/A",
+ "台词": "\"I promise you this one's a real hit!\"",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<p-b>Trigger:</p-b> The Opponent concludes their attack, having not moved this beat."
+  },
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<b>Spring:</b> Inflict 2 damage."
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "来源注记:TTS图包misc/malandrax/malandrax_trapcard_3,8.png(同图重复2份);页脚MALANDRAX (TRAP CARD);行321新建(en侧原仅Wall Spike Trap 1档);卡类「陷阱牌」为行315用户裁定确认的封闭值"
+}
