@@ -2,7 +2,7 @@
  "角色": "Hepzibah Culotre",
  "卡类": "终结技(双面)",
  "名称": {
-  "α面": "Seal the Past",
+  "α面": "Seal the Pact",
   "β面": "Altazzar"
  },
  "系列": "战争篇-WAR",
@@ -55,5 +55,5 @@
   "β面": "\"Ancient of shadows, heed my sacrifice and reveal to this world once more your limitless power!\""
  },
  "来源": "官方实卡(TTS图包)",
- "备注": "来源注记:TTS图包;quote:I could put your life to such good use...;TTS模组仅含α面,β面[待核]；名称:考据定案[待核](行200)回填(行204)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准;β面来源注记:TTS图包deck2卡背格实读(2026-11-27,原图3750x3675,RapidOCR+目识双核);行236；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)"
+ "备注": "来源注记:TTS图包;quote:I could put your life to such good use...;TTS模组仅含α面,β面[待核]；名称:考据定案[待核](行200)回填(行204)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准;β面来源注记:TTS图包deck2卡背格实读(2026-11-27,原图3750x3675,RapidOCR+目识双核);行236；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步) 2026-11-30 WAR校正:α面名称Seal the Past→Seal the Pact(TTS图hepzibah_accessory_7放大实读SEAL THE PACT,历史疑笔误坐实)"
 }
