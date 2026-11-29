@@ -21,7 +21,7 @@
    "距离": 1,
    "威力": 4,
    "速度": "3<initiative>",
-   "韧性": "4<stun-shield>"
+   "韧性": 4
   }
  },
  "效果": {
@@ -40,16 +40,16 @@
   ],
   "β面": [
    {
-    "时点": "持续",
-    "条件": "",
+    "时点": "每当",
+    "条件": "the Opponent would perform a trigger",
     "效果": "Each time the Opponent would perform a trigger, prevent that trigger and regain a Time."
    }
   ]
  },
  "台词": {
-  "α面": "",
+  "α面": "\"This time, there's no way out for you!\"",
   "β面": "\"Stasis Field, activate!\""
  },
  "来源": "官方实卡(TTS图包)",
- "备注": "来源注记:TTS图包;quote:This time, there's no way out for you!;TTS模组仅含α面,β面[待核]；名称:考据定案[待核](行200)回填(行204)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准;β面来源注记:TTS图包deck2卡背格实读(2026-11-27,原图3750x3675,RapidOCR+目识双核);行236；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)"
+ "备注": "来源注记:TTS图包;quote:This time, there's no way out for you!;TTS模组仅含α面,β面[待核]；名称:考据定案[待核](行200)回填(行204)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准;β面来源注记:TTS图包deck2卡背格实读(2026-11-27,原图3750x3675,RapidOCR+目识双核);行236；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步) WAR校正2026-11-30:按TTS图misc/luc/luc_accessory_2(α)与luc_accessory_1(β)实读:β韧性4<stun-shield>→4(无盾图标);α台词补录;β灰底Each time按每当+条件归类"
 }
