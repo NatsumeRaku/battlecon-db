@@ -6,7 +6,7 @@
  "来源": "官方实卡(TTS图包)",
  "备注": "deck3_c2专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格10空、f05格11空、f05格12空、f05格13空、f05格14空;行255:真UA+β入档,旧UA误标已正名为终结技α;行260用户裁定:中文名统一=达奎(旧达金·妮达拉留档);行323:补6张愿望牌(Grant Me Strength/Flight/Swiftness/Toughness、Change My Past、Reveal My Future,页脚 DAJIIN (WISH CARD))与2张形态牌(Powerless/Empowered,页脚 DAJIIN (FORM CARD)),卡图原在 misc/nofooter 兜底目录,已归位;卡面角色名印作 DAJIIN(三个i)",
  "卡牌清单": [
-  "专属招式_Boon.json",
+  "独有招式_Boon.json",
   "特技(UA)_WISHFUL THINKING.json",
   "终结技_Wish_Granted_PRICE_OF_POWER.json",
   "风格_Almighty.json",

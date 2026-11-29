@@ -10,7 +10,7 @@
  "机制概述": "Heketch has a Shadowstep Token. He can ante it for +3 Priority and a teleport adjacent to the Opponent; he regains it at End while at Range 3+.",
  "机制名": "Shadowstep",
  "卡牌清单": [
-  "专属招式_King's.json",
+  "独有招式_King's.json",
   "特技(UA)_Shadowstep.json",
   "状态效果牌_Hamstrung.json",
   "状态效果牌_Nightmarsh.json",

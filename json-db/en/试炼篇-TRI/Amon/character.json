@@ -9,7 +9,7 @@
  "备注": "来源注记:TTS图包;盒照识别(66050/66052);Amon Elcela,TVTropes Trials名单;骨架占位,卡面内容待TTS图包识别后补录;2026-11-26 TTS deck33/34录入:风格×4+招式×1+终结技×1(Cindra另有凤凰形态套5张);deck32格40角色卡补全称号；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)；行304二核:五风格补第5张Impenetrable(蓝圆)、Wall改专属招式、终结技合双面(Code Black/Lockdown)、四形态牌按卡面重录",
  "来源": "官方实卡(TTS图包)",
  "卡牌清单": [
-  "专属招式_Wall.json",
+  "独有招式_Wall.json",
   "特技(UA)_Damage Control.json",
   "终结技_Code_Black_LOCKDOWN.json",
   "形态牌_Code White.json",

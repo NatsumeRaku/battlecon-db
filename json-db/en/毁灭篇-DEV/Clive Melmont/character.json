@@ -11,8 +11,8 @@
  "英文": "Clive",
  "机制名": "模块化系统",
  "卡牌清单": [
-  "专属招式_System Reboot.json",
-  "专属招式_Wrench.json",
+  "独有招式_System Reboot.json",
+  "独有招式_Wrench.json",
   "模块牌_Afterburner.json",
   "模块牌_Atomic Reactor.json",
   "模块牌_Auto-Repair.json",

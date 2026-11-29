@@ -10,7 +10,7 @@
  "机制概述": "Cherri has an Insight Token. She can ante it to force a Clash; she regains it by clashing or taking 3+ damage in a beat.",
  "机制名": "Insight",
  "卡牌清单": [
-  "专属招式_Stare.json",
+  "独有招式_Stare.json",
   "特技(UA)_Nightmarish Visions.json",
   "状态效果牌_Watched.json",
   "终结技_Soul Gaze.json",

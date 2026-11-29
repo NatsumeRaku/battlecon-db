@@ -7,7 +7,7 @@
  "备注": "deck3_c1专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格5空、f05格6空、f05格7空、f05格8空、f05格9空;行255:真UA+β入档,旧UA误标已正名为终结技α；行304:大胆一博/Daring卡类复原为状态效果牌(用户重申风格产生的状态效果牌),已清角标;行328:自 _待定/ 补入状态效果牌 2 张(_Daring Gamble、_Got Away With It);行328:清单悬空引用 状态效果牌_Daring.json 移除(行305 该档已改回 风格_Daring.json,清单未同步),本次补入 风格_Daring.json 并新增 状态效果牌_Daring Gamble/Got Away With It 两张",
  "卡牌清单": [
   "风格_Daring.json",
-  "专属招式_Stunt.json",
+  "独有招式_Stunt.json",
   "特技(UA)_RIDE OF A LIFETIME.json",
   "终结技_Stealth_Takedown_THE_GETAWAY.json",
   "配件_摩托.json",

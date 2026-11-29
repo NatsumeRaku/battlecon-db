@@ -11,9 +11,9 @@
  "英文全名": "Rheye Cal",
  "称号": "Celestial Sojourner",
  "卡牌清单": [
- "专属招式_Smite.json",
- "特技(UA)_Sacred Seal.json",
- "状态效果牌_Chains.json",
+  "独有招式_Smite.json",
+  "特技(UA)_Sacred Seal.json",
+  "状态效果牌_Chains.json",
   "状态效果牌_Might.json",
   "状态效果牌_Retribution.json",
   "状态效果牌_Silence.json",

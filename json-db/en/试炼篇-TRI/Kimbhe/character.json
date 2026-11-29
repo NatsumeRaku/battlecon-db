@@ -9,7 +9,7 @@
  "备注": "来源注记:TTS图包;盒照识别(66050/66052);Uleyle Kimbhe,TVTropes Trials名单;骨架占位,卡面内容待TTS图包识别后补录;2026-11-26 TTS deck33/34录入:风格×4+招式×1+终结技×1(Cindra另有凤凰形态套5张);deck32格43角色卡补全称号；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)；行304二核:第5风格(蓝圆)由招式改风格、灰月档改专属招式、终结技合双面并补β;卡牌清单按目录重建",
  "来源": "官方实卡(TTS图包)",
  "卡牌清单": [
-  "专属招式_Caster.json",
+  "独有招式_Caster.json",
   "特技(UA)_Archmage's Staff.json",
   "终结技_Mage_Hunter_ARCHMAGES_AMBITION.json",
   "配件_法杖.json",

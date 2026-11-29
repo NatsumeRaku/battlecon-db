@@ -1,25 +1,25 @@
 {
-  "卡类": "角色",
-  "名称": "Kaitlyn van Sorrel",
-  "角色": "凯特琳·韦佛",
-  "英文全名": "Kaitlyn van Sorrel",
-  "系列": "毁灭篇-DEV",
-  "来源": "待核验",
-  "备注": "",
-  "卡牌清单": [
-    "特技(UA)_人偶.json",
-    "专属招式_Claw.json",
-    "风格_喜剧.json",
-    "风格_悲剧.json",
-    "风格_戏剧.json",
-    "风格_提线.json",
-    "风格_舞蹈.json",
-    "终结技_木偶戏_谢幕.json",
-    "状态效果牌_无尽威力.json",
-    "状态效果牌_无尽速度.json",
-    "状态效果牌_未定式.json"
-  ],
-  "英文": "",
-  "称号": "Grand Marshal of the Planestalkers",
-  "中文名": "凯特琳·韦佛"
+ "卡类": "角色",
+ "名称": "Kaitlyn van Sorrel",
+ "角色": "凯特琳·韦佛",
+ "英文全名": "Kaitlyn van Sorrel",
+ "系列": "毁灭篇-DEV",
+ "来源": "待核验",
+ "备注": "",
+ "卡牌清单": [
+  "特技(UA)_人偶.json",
+  "独有招式_Claw.json",
+  "风格_喜剧.json",
+  "风格_悲剧.json",
+  "风格_戏剧.json",
+  "风格_提线.json",
+  "风格_舞蹈.json",
+  "终结技_木偶戏_谢幕.json",
+  "状态效果牌_无尽威力.json",
+  "状态效果牌_无尽速度.json",
+  "状态效果牌_未定式.json"
+ ],
+ "英文": "",
+ "称号": "Grand Marshal of the Planestalkers",
+ "中文名": "凯特琳·韦佛"
 }
