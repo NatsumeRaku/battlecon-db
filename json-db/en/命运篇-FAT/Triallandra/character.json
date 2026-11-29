@@ -6,18 +6,24 @@
  "系列": "命运篇-FAT",
  "效果": [],
  "数值": {},
- "备注": "来源注记:TTS图包;卡面已自TTS补录,骨架备注失效;2026-11-26 TTS deck38格69角色卡补全英文/称号;deck37格10-59补录风格/招式;2026-11-26 TTS deck39补录状态效果牌/Charge计数卡；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步);行303二核:Magical招式→风格、Starlight终结技→专属招式;缺双面终结技/Facade形态牌/UA,待TTS其它页补录",
+ "备注": "来源注记:TTS图包;卡面已自TTS补录,骨架备注失效;2026-11-26 TTS deck38格69角色卡补全英文/称号;deck37格10-59补录风格/招式;2026-11-26 TTS deck39补录状态效果牌/Charge计数卡；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步);行303二核:Magical招式→风格、Starlight终结技→专属招式;行324自TTS图包misc/irilandradayamorella/补齐双面终结技(Limit Exceed/Final Galaxy Spear Atamos)、Facade形态牌(Knight Form/Cosmic Form)、UA(Starlight Change!)",
  "来源": "官方实卡(TTS图包)",
  "英文": "Irialandradayamorella",
  "称号": "Star Knight",
  "卡牌清单": [
-  "专属招式_Starlight.json",
-  "状态效果牌_Limit Exceeded.json",
+  "特技(UA)_Starlight Change.json",
+  "形态牌_Cosmic Form.json",
+  "形态牌_Knight Form.json",
   "风格_Astral.json",
   "风格_Aurora.json",
   "风格_Comet.json",
   "风格_Galactic.json",
-  "风格_Magical.json"
+  "风格_Magical.json",
+  "专属招式_Starlight.json",
+  "终结技_Limit Exceed_Final Galaxy Spear Atamos.json",
+  "状态效果牌_Limit Exceeded.json"
  ],
- "中文名": "崔兰德拉"
+ "中文名": "崔兰德拉",
+ "类型": "Mage",
+ "难度": "Advanced"
 }

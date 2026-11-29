@@ -1,0 +1,27 @@
+{
+ "卡类": "风格",
+ "名称": "Valiant",
+ "角色": "Tanis Trilives",
+ "系列": "毁灭篇-DEV",
+ "角标": "<yellow-hexagon>",
+ "数值": {
+  "距离": "+1",
+  "威力": "+0",
+  "速度": "-1",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "当",
+   "条件": "you are hit",
+   "效果": "<p-b>When you are hit,</p-b> <i-sb>+2 Guard</i-sb> and <b>Armor 2</b> if <i-sb>Loki</i-sb> is between you and the Opponent."
+  },
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "You and the Opponent cannot enter <i-sb>Loki</i-sb>'s space."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包misc/tanis/tanis_style_3.png;页脚TANIS •DEV;行324新建(en侧原缺,zh侧已有风格_勇敢);角标卡面实印黄绿六边形,非zh档所记<orange-pentagon>②(见挂账);右下角印②标记(非角标位)"
+}
