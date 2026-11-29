@@ -1,12 +1,12 @@
 {
  "角色": "Cadenza",
- "名称": "护盾",
+ "名称": "Shield",
  "卡类": "配件",
  "系列": "战争篇-WAR",
  "类别": "指示物",
- "效果": "使用 1 护盾（获得眩晕免疫）。被命中时可消耗 1 护盾获得 <i-sb>+99 韧性</i-sb>。",
+ "效果": "Use a Shield (to gain Stun Immunity). Whenever you are hit, you may spend a Shield for +99 Guard.",
  "数量": 3,
  "形状": "圆形",
  "来源": "官方实卡(TTS图包)",
- "备注": "行263建档;来源注记:TTS图包;英文原词=Shield;UA\"You have 3 Shields. Use a Shield\";行110用户裁定"
+ "备注": "行263建档;来源注记:TTS图包;英文原词=Shield;UA\"You have 3 Shields. Use a Shield\";行110用户裁定 WAR校正2026-11-30:en树误存中文名与中文效果,按TTS卡背Iron Body原文改为英文名Shield与英文效果"
 }
