@@ -1,0 +1,60 @@
+{
+ "角色": "Lesandra Machan",
+ "名称": {
+  "α面": "Mazzaroth",
+  "β面": "Invoke Duskstalker"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "毁灭篇-DEV",
+ "台词": {
+  "α面": "\"Dark Master, let the pact be fulfilled and spill your wrath upon this world!\"",
+  "β面": "\"Master of life and death, take your due and grant my desire!\""
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "开始",
+    "条件": "",
+    "效果": "<g-b>Start:</g-b> Your life becomes 1. Trash all active <i>Familiars</i> for <b>Armor 1</b> each."
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End:</g-b> At the end of the next beat, eliminate the Opponent."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "开始",
+    "条件": "",
+    "效果": "<g-b>Start:</g-b> Spend as much life as possible for <i-sb>+1 Power</i-sb> each."
+   },
+   {
+    "时点": "伤害",
+    "条件": "",
+    "效果": "<r-b>Damage:</r-b> Regain life equal to the damage dealt."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": "1<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "1~2",
+   "威力": 2,
+   "速度": "5<initiative>",
+   "韧性": 0
+  }
+ },
+ "来源": "官方实卡",
+ "英文状态": "α/β两面均为TTS图包官方英文原文(dev/lesandra/lesandra_finisher_3.png / lesandra_finisher_4.png)",
+ "备注": "行306按TTS切片重定:α面MAZZAROTH右下ⓐ(N/A,N/A,1▲,0),取自lesandra_finisher_3.png(与lesandra_accessory_13.png同图);β面INVOKE DUSKSTALKER右下Ⓑ(1~2,2,5▲,0),取自lesandra_finisher_4.png(与lesandra_accessory_7.png同图)。原档α面记[待补]、β面记Mazzaroth属α/β错位,zh侧\"恭请薄暮巡者\"即本档β面,待zh树独立核对。lesandra_finisher_1.png为提示卡(MAZZAROTH COMES...),lesandra_finisher_2.png为立绘重复",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ }
+}

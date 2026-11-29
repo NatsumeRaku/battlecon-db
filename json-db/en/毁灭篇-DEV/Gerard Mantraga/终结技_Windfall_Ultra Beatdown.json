@@ -1,0 +1,55 @@
+{
+ "角色": "Gerard Mantraga",
+ "名称": {
+  "α面": "Windfall",
+  "β面": "Ultra Beatdown"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "毁灭篇-DEV",
+ "台词": {
+  "α面": "\"Time to cash out!\"",
+  "β面": "\"What am I paying you for anyway? Get rid of this loser!\""
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "前置",
+    "条件": "",
+    "效果": "<bl-b>Before:</bl-b> Advance 1-2."
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "<r-b>Hit:</r-b> Regain 2 <i>Gold</i>. <i-sb>+1 Power</i-sb> per <i>Gold</i> you have."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "<r-b>Hit:</r-b> Deactivate up to 4 <i>Mercenaries</i> for <i-sb>+2 Power</i-sb> each."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": 1,
+   "威力": 0,
+   "速度": "5<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "1~3",
+   "威力": 2,
+   "速度": "4<initiative>",
+   "韧性": 4
+  }
+ },
+ "来源": "官方实卡",
+ "英文状态": "α/β两面均为TTS图包官方英文原文(dev/gerard/gerard_finisher_1.png / gerard_accessory_11.png)",
+ "备注": "行306补β面ULTRA BEATDOWN(1~3/2/4▲/4;Hit:Deactivate up to 4 Mercenaries for +2 Power each)取自gerard_accessory_11.png,与gerard_finisher_2.png同图;α面WINDFALL取自gerard_finisher_1.png(与gerard_accessory_20.png同图);原β面[待补]已销账",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ }
+}
