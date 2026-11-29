@@ -1,23 +1,23 @@
 {
- "卡类": "角色",
- "名称": "Arec Zane",
- "角色": "艾瑞克",
- "英文全名": "Arec Zane",
- "称号_en": "Prodigal Sorcerer",
- "系列": "毁灭篇-DEV",
- "来源": "官方实卡",
- "备注": "来源注记:2026-11-26用户盒照(66214.jpg)官译裁定;角色档占位(2026-11-26);中文译名[待核]不起名避免错名归并,实卡到手后git mv正名;卡面待录；行276d en占位:名称暂用英文,待译",
- "卡牌清单": [
-  "专属招式_Dominate Person.json",
-  "专属招式_Hex.json",
-  "风格_Manipulate.json",
-  "风格_Mirrored.json",
-  "风格_Perceptional.json",
-  "风格_Phantom.json",
-  "风格_Returning.json",
-  "终结技_Dominate Person.json"
- ],
- "英文": "Arec Zane",
- "称号": "Prodigal Sorcerer",
- "中文名": "艾瑞克"
+  "卡类": "角色",
+  "名称": "Arec Zane",
+  "角色": "艾瑞克",
+  "英文全名": "Arec Zane",
+  "称号_en": "Prodigal Sorcerer",
+  "系列": "毁灭篇-DEV",
+  "来源": "待核验",
+  "备注": "",
+  "卡牌清单": [
+    "专属招式_Dominate Person.json",
+    "专属招式_Hex.json",
+    "风格_Manipulate.json",
+    "风格_Mirrored.json",
+    "风格_Perceptional.json",
+    "风格_Phantom.json",
+    "风格_Returning.json",
+    "终结技_Dominate Person.json"
+  ],
+  "英文": "Arec Zane",
+  "称号": "Prodigal Sorcerer",
+  "中文名": "艾瑞克"
 }
