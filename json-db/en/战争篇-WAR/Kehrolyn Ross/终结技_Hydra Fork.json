@@ -14,14 +14,14 @@
   "α面": {
    "距离": "1~3",
    "威力": 6,
-   "速度": 0,
+   "速度": "0<initiative>",
    "韧性": "4<stun-shield>"
   },
   "β面": {
    "距离": "1~2",
    "威力": 4,
    "速度": "5<initiative>",
-   "韧性": "2<stun-shield>"
+   "韧性": 2
   }
  },
  "效果": {
@@ -46,14 +46,14 @@
    {
     "时点": "伤害",
     "条件": "",
-    "效果": "Trash a Style in your hand and that Style's listed Morph. For the rest of the duel, apply the trashed Morph's stats and effects to your attack."
+    "效果": "<r-b>Damage:</r-b> Trash a Style in your hand and that Style's listed <i-sb>Morph</i-sb>. For the rest of the duel, apply the trashed <i-sb>Morph</i-sb>'s stats and effects to your attack."
    }
   ]
  },
  "台词": {
-  "α面": "",
+  "α面": "\"Did you think it was going to be that easy?\"",
   "β面": "\"If I must become a monster to survive, then so be it!\""
  },
  "来源": "官方实卡(TTS图包)",
- "备注": "来源注记:TTS图包;quote:Did you think it was going to be that easy?;TTS模组仅含α面,β面[待核]；名称:考据定案[待核](行200)回填(行204)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准;β面来源注记:TTS图包deck2卡背格实读(2026-11-27,原图3750x3675,RapidOCR+目识双核);行236；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)"
+ "备注": "来源注记:TTS图包;quote:Did you think it was going to be that easy?;TTS模组仅含α面,β面[待核]；名称:考据定案[待核](行200)回填(行204)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准;β面来源注记:TTS图包deck2卡背格实读(2026-11-27,原图3750x3675,RapidOCR+目识双核);行236；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步) WAR校正2026-11-30:按TTS图new_kehrolyn_accessory_8(α)/accessory_7(β)实读:α速度0▲补initiative;β韧性盾误读改2;α台词补录;β Damage前缀补齐"
 }
