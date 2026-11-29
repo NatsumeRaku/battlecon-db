@@ -8,7 +8,7 @@
   {
    "时点": "命中",
    "条件": "",
-   "效果": "<r-b>Hit:</r-b> Teleport to any space. Push or Pull 1~6."
+   "效果": "<r-b>Hit:</r-b> Teleport to any space. Push or Pull 1-6."
   },
   {
    "时点": "后置",

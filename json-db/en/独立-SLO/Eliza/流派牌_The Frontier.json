@@ -9,13 +9,13 @@
   {
    "时点": "命中",
    "条件": "",
-   "效果": "<r-b>Hit, Optional:</r-b> Pull 0~3, as far as possible. Deactivate this <i-sb>Genre</i-sb>.",
+   "效果": "<r-b>Hit, Optional:</r-b> Pull 0-3, as far as possible. Deactivate this <i-sb>Genre</i-sb>.",
    "可选": true
   },
   {
    "时点": "结束",
    "条件": "you are not stunned",
-   "效果": "<g-b>End, Optional, you are not stunned:</g-b> Advance or Retreat 1~2. Deactivate this <i-sb>Genre</i-sb>.",
+   "效果": "<g-b>End, Optional, you are not stunned:</g-b> Advance or Retreat 1-2. Deactivate this <i-sb>Genre</i-sb>.",
    "可选": true
   }
  ],

@@ -14,7 +14,7 @@
     {
       "时点": "命中",
       "条件": "Choose One",
-      "效果": "<r-b>Hit, Choose One:</r-b> Range 1: Push 1~5. Range 2+: Pull 1~2."
+      "效果": "<r-b>Hit, Choose One:</r-b> Range 1: Push 1-5. Range 2+: Pull 1-2."
     }
   ],
   "来源": "待核验",

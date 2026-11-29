@@ -8,12 +8,12 @@
   {
    "时点": "前置",
    "条件": "",
-   "效果": "<bl-b>Before:</bl-b> Advance 2~3. If you Advanced past the Opponent, this attack's Range becomes 1~6*."
+   "效果": "<bl-b>Before:</bl-b> Advance 2-3. If you Advanced past the Opponent, this attack's Range becomes 1~6*."
   },
   {
    "时点": "伤害",
    "条件": "",
-   "效果": "<r-b>Damage, Optional:</r-b> Pull 1~2.",
+   "效果": "<r-b>Damage, Optional:</r-b> Pull 1-2.",
    "可选": true
   }
  ],

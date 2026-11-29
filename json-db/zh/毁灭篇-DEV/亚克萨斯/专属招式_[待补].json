@@ -14,7 +14,7 @@
     {
       "时点": "开始",
       "条件": "",
-      "效果": "<g-b>Start:</g-b> Advance or Retreat 1~3. If you moved past the Opponent, avoid attacks."
+      "效果": "<g-b>Start:</g-b> Advance or Retreat 1-3. If you moved past the Opponent, avoid attacks."
     }
   ],
   "来源": "待核验",

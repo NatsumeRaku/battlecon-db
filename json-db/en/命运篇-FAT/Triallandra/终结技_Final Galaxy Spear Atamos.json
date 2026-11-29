@@ -1,0 +1,23 @@
+{
+ "角色": "Triallandra",
+ "角标": "<star8-alpha>",
+ "名称": "Final Galaxy Spear Atamos",
+ "卡类": "终结技",
+ "系列": "命运篇-FAT",
+ "台词": "Get ready for a universe of pain!",
+ "效果": [
+  {
+   "时点": "展示",
+   "条件": "",
+   "效果": "<gy-b>Reveal:</gy-b> Gain bonuses based on your active <i-sb>Facade</i-sb>:<br>• <i-sb>Magical</i-sb>: <i-sb>-1~0 Range</i-sb>, <i-sb>+2 Priority</i-sb><br>• <i-sb>Knight</i-sb>: <i-sb>+2 Power</i-sb>, <i-sb>+4 Guard</i-sb><br>• <i-sb>Cosmic</i-sb>: Avoid attacks at Range 4+."
+  }
+ ],
+ "数值": {
+  "距离": "3~6",
+  "威力": 6,
+  "速度": 2,
+  "韧性": 0
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "来源注记:TTS图包misc/irilandradayamorella/;页脚IRIALANDRADAYAMORELLA •FAT;行324新建;行325按FAT系列惯例拆单面(FAT终结技为两张独立单面卡,实卡badge均为α=彩色正面,无β面;参照Welsie/Jager/Thessala 2026-11-29抽检结论);速度按FAT同系列惯例记int不带▲标签;图源irilandradayamorella_finisher_b.png"
+}

@@ -19,7 +19,7 @@
   {
    "时点": "后置",
    "条件": "this attack hit or you were hit",
-   "效果": "<bl-b>After, this attack hit or you were hit:</bl-b> Advance 1~2."
+   "效果": "<bl-b>After, this attack hit or you were hit:</bl-b> Advance 1-2."
   },
   {
    "时点": "后置",

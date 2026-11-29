@@ -20,8 +20,9 @@
   "风格_Galactic.json",
   "风格_Magical.json",
   "专属招式_Starlight.json",
-  "终结技_Limit Exceed_Final Galaxy Spear Atamos.json",
-  "状态效果牌_Limit Exceeded.json"
+  "状态效果牌_Limit Exceeded.json",
+  "终结技_Limit Exceed.json",
+  "终结技_Final Galaxy Spear Atamos.json"
  ],
  "中文名": "崔兰德拉",
  "类型": "Mage",

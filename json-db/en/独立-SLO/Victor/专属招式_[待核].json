@@ -19,7 +19,7 @@
   {
    "时点": "前置",
    "条件": "trashed a Suggestion this beat",
-   "效果": "<bl-b>Before, trashed a <i-sb>Suggestion</i-sb> this beat, Optional:</bl-b> Advance or Retreat 1~2.",
+   "效果": "<bl-b>Before, trashed a <i-sb>Suggestion</i-sb> this beat, Optional:</bl-b> Advance or Retreat 1-2.",
    "可选": true
   },
   {

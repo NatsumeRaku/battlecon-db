@@ -13,7 +13,7 @@
   {
    "时点": "开始",
    "条件": "Range 1",
-   "效果": "<g-b>Start, Range 1:</g-b> Push 1~2."
+   "效果": "<g-b>Start, Range 1:</g-b> Push 1-2."
   }
  ],
  "数值": {

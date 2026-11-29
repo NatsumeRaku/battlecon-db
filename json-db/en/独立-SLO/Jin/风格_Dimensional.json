@@ -14,7 +14,7 @@
   {
    "时点": "开始",
    "条件": "",
-   "效果": "<g-b>Start:</g-b> Retreat 1~3. Shift a <i-sb>Scouter</i-sb> 1 per space Retreated this way."
+   "效果": "<g-b>Start:</g-b> Retreat 1-3. Shift a <i-sb>Scouter</i-sb> 1 per space Retreated this way."
   },
   {
    "时点": "前置",
