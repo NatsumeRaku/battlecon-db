@@ -1,0 +1,26 @@
+{
+ "角色": "Cionaodh O'Ciaominh",
+ "角标": "",
+ "名称": "Daring",
+ "卡类": "状态效果牌",
+ "系列": "流浪者篇-WAN",
+ "效果": [
+  {
+   "时点": "后置",
+   "条件": "",
+   "效果": "<bl-b>After:</bl-b> Your opponent chooses a Style in your hand. If you reveal that Style next beat, <i-sb>+2 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+  }
+ ],
+ "数值": {
+  "距离": "+1~3",
+  "威力": "+1",
+  "速度": "+0",
+  "韧性": "+0"
+ },
+ "目标": "自己",
+ "公开性": "公开",
+ "生成自": "[待核:granting Style]",
+ "移除条件": "[待核:end of next beat?]",
+ "备注": "来源注记:TTS图包;页脚CIONAODH·WAN;行303按TTS实卡(cionaodh_style_4)逐张重录角标与数值;行304用户重申卡类=状态效果牌(风格产生的状态效果牌),卡类由风格改回、清角标;卡面四栏修正值与绿倒三角照录;生成自/移除条件待实卡补",
+ "来源": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,18 @@
+{
+ "角色": "Kai",
+ "角标": "",
+ "名称": "KNOB",
+ "卡类": "嵌板",
+ "系列": "流浪者篇-WAN",
+ "台词": "“One good turn can change everything.”",
+ "效果": [
+  {
+   "时点": "前置",
+   "条件": "可选",
+   "效果": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "数值": {},
+ "备注": "行304新建(卡类「嵌板」=Function Card新增项,用户裁定同饮品牌体例):页脚KAI (FUNCTION CARD)·WAN;TTS切片kai_style_1..5;卡面仅一条修正值或一条效果,无完整四栏(未印者不入数值);UA「PUZZLING BOX」投注机制:暗选后对手猜名,猜错则激活；无修正值栏;名称拟译[待核]",
+ "来源": "官方实卡(TTS图包)"
+}
