@@ -21,7 +21,7 @@
 | 多人模式 | Multiplayer | — |
 | 通用招式 | Universal Attacks | — |
 
-## 二、毁灭篇-DEV 角色（35 项，行305 已改 29+2 项）
+## 二、毁灭篇-DEV 角色（37 项，行305 已改 29+2 项，行319/320 补 2 项）
 
 | zh 目录 | en 目录（现） | 依据 | 状态 |
 |---|---|---|---|
@@ -35,11 +35,13 @@
 | 克莱夫·梅尔蒙特 | Clive Melmont | TTS 对照表（clive） | 已改 |
 | 埃力格·拉灵顿 | Eligor Larington | TTS 页脚 | 已改 |
 | 安德伯特 | Endrbyt | TTS 页脚（卡面作 Enderbyt，角色卡作 Endrbyt） | 已改 |
+| 伽尔 | Gar | TTS 页脚（misc/gar 角色卡实印 GAR · GUIDE TO THE SIX PATHS）；行319 补登 | 已改 |
 | 加斯帕·戈顿 | Gaspar Geddon | TTS 页脚（原挂账误记为「加斯帕·德雷文」，实为戈顿＝Geddon） | 已改 |
 | 杰拉德·马特兰加 | Gerard Mantraga | TTS 页脚（char.json 旧记 Matranga） | 已改 |
 | 乔尔·卡尔莫 | Joal Kalmor | TTS 对照表（joal） | 已改 |
 | 卡琳·布兰德福德 | Karin Brandtford | TTS 页脚 | 已改 |
 | 凯特琳·韦佛 | Kaitlyn van Sorrel | TTS 页脚 | 已改 |
+| 卡迦·塞蒂·柳 | Kajia Septie Salix | TTS 角色卡实印（misc/kaija portrait）；行320 新建 en 目录 | 已改 |
 | 莱姗德拉·玛楚 | Lesandra Machan | TTS 页脚 | 已改 |
 | 勒桑卓·文 | Lesandra Vance | 库内 character.json（与 Machan 为不同人） | 已改 |
 | 马兰德拉克斯 | Malandrax Mecchi | TTS 对照表（malandrax） | 已改 |

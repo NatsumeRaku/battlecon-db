@@ -1,0 +1,47 @@
+{
+ "名称": "Kajia Septie Salix",
+ "角色": "Kajia Septie Salix",
+ "称号": "Forest Guardian",
+ "卡类": "角色",
+ "系列": "毁灭篇-DEV",
+ "类型": "殴斗型",
+ "难度": "中级",
+ "机制名": "飞虫",
+ "机制概述": "[待补]",
+ "来源": "官方实卡",
+ "角标分配": {
+  "<red-diamond>": [
+   "Burrowing"
+  ],
+  "<orange-pentagon>": [
+   "Biting"
+  ],
+  "<yellow-hexagon>": [
+   "Stinging"
+  ],
+  "<green-tri-down>": [
+   "Swarming"
+  ],
+  "<blue-circle>": [
+   "Parasitic"
+  ],
+  "<gray-moon>": [
+   "Mandibles"
+  ]
+ },
+ "卡牌清单": [
+  "特技(UA)_[待补].json",
+  "专属招式_Mandibles.json",
+  "风格_Burrowing.json",
+  "风格_Biting.json",
+  "风格_Stinging.json",
+  "风格_Swarming.json",
+  "风格_Parasitic.json",
+  "终结技_Wormwood_Imago Emergence.json",
+  "配件_[待补].json"
+ ],
+ "中文名": "卡迦·塞蒂·柳",
+ "名称_en": "Kajia Septie Salix",
+ "角色_en": "Kajia Septie Salix",
+ "备注": "来源注记:TTS图包misc/kaija(4张角色卡+5风格+1专属招式+终结技αβ);页脚KAJIA •DEV;行320新建(en侧整角色原缺,zh侧2026-11-24实拍已建档);机制概述英文原文未见于图包,留[待补];UA「飞虫横行」与配件「飞虫」计数物图包无载体,清单标[待补]"
+}
