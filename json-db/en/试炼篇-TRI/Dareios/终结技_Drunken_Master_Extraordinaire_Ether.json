@@ -6,7 +6,7 @@
  },
  "名称": {
   "α面": "Drunken Master",
-  "β面": "Extraordinary Ether"
+  "β面": "Extraordinaire Ether"
  },
  "卡类": "终结技(双面)",
  "系列": "试炼篇-TRI",
@@ -54,6 +54,6 @@
    "韧性": 0
   }
  },
- "备注": "行304新增档:原库缺Dareios终结技(挂账项2),按TTS实卡补齐双面;α DRUNKEN MASTER 1/7/4▲/4(F_12/c09,右下α标),β EXTRAORDINARY ETHER 1~2/4/5▲/0(B_42/c09镜背,右下β标);台词移入台词字段;β面效果二为End,Optional;α面'1+ active Drinks'为条件,附加次数按每张active Drink叠加",
+ "备注": "行304新增档:原库缺Dareios终结技(挂账项2),按TTS实卡补齐双面;α DRUNKEN MASTER 1/7/4▲/4(F_12/c09,右下α标),β EXTRAORDINARY ETHER 1~2/4/5▲/0(B_42/c09镜背,右下β标);台词移入台词字段;β面效果二为End,Optional;α面'1+ active Drinks'为条件,附加次数按每张active Drink叠加;行351(2026-11-29):β面卡名Extraordinary→Extraordinaire(图accessory_2实为EXTRAORDINAIRE ETHER,法语拼写,Extraordinary系误读)",
  "来源": "官方实卡(TTS图包)"
 }

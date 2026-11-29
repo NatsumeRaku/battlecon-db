@@ -5,7 +5,7 @@
   "β面": "<star8-beta>"
  },
  "名称": {
-  "α面": "Slipstream",
+  "α面": "Jetstream",
   "β面": "THE BLACK WIND"
  },
  "卡类": "终结技(双面)",
@@ -16,11 +16,6 @@
  },
  "效果": {
   "α面": [
-   {
-    "时点": "",
-    "条件": "",
-    "效果": ""
-   },
    {
     "时点": "展示",
     "条件": "",
@@ -70,6 +65,6 @@
    "韧性": 0
   }
  },
- "备注": "行304合并:原 单面Slipstream(误),按TTS实卡(finisher_1/2)并为双面;β THE BLACK WIND {'距离': '1~4', '威力': 4, '速度': '5<initiative>', '韧性': 0}新增档",
+ "备注": "行304合并:原 单面Slipstream(误),按TTS实卡(finisher_1/2)并为双面;β THE BLACK WIND {'距离': '1~4', '威力': 4, '速度': '5<initiative>', '韧性': 0}新增档;行351(2026-11-29):α面卡名Slipstream→Jetstream(图finisher_1实为JETSTREAM,Slipstream系误读)+删空条目",
  "来源": "官方实卡(TTS图包)"
 }

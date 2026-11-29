@@ -1,0 +1,59 @@
+{
+ "角色": "Dravil",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "BLUE DRAGON'S SCALDING BREATH",
+  "β面": "Blue Dragon's Slicing Teeth"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "试炼篇-TRI",
+ "台词": {
+  "α面": "“Let me tell you a story in the old tongue...”",
+  "β面": "“And then, when victory seemed impossible, the patient dragon struck. Just... like... this!”"
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "展示",
+    "条件": "Ice",
+    "效果": "<gy-b>Reveal, <i-sb>Ice</i-sb>:</gy-b> You are stunned."
+   },
+   {
+    "时点": "前置",
+    "条件": "可选",
+    "效果": "<bl-b>Before, Optional:</bl-b> Retreat 1."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "<b>Armor 4</b>"
+   },
+   {
+    "时点": "展示",
+    "条件": "Steam",
+    "效果": "<gy-b>Reveal, <i-sb>Steam</i-sb>:</gy-b> You are stunned."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "3~6",
+   "威力": 5,
+   "速度": "7<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "1~2",
+   "威力": 7,
+   "速度": "1<initiative>",
+   "韧性": 2
+  }
+ },
+ "备注": "行304合并:原 单面Blue Dragon's Slicing Test(误),按TTS实卡(finisher_1/2)并为双面;β BLUE DRAGON'S SCALDING BREATH {'距离': '3~6', '威力': 5, '速度': '7<initiative>', '韧性': 0}新增档;行351(2026-11-29):Dravil终结技α/β对调纠错——图β=SLICING TEETH(1~2/7/1▲/2)、图α=SCALING BREATH(3~6/5/7▲/0),原JSON两面全反+名称Test系Teeth误读",
+ "来源": "官方实卡(TTS图包)"
+}

@@ -17,11 +17,6 @@
  "效果": {
   "α面": [
    {
-    "时点": "",
-    "条件": "",
-    "效果": ""
-   },
-   {
     "时点": "开始",
     "条件": "",
     "效果": "<g-b>Start:</g-b> Close 5. <i-sb>+2 Power</i-sb> per space moved."
@@ -64,6 +59,6 @@
    "韧性": "<stun-shield>"
   }
  },
- "备注": "行304合并:原 单面Pain Train(误),按TTS实卡(finisher_1/2)并为双面;β DOUBLE MUSTACHE BUSTER {'距离': 'N/A', '威力': 10, '速度': '8<initiative>', '韧性': '<stun-shield>'}新增档",
+ "备注": "行304合并:原 单面Pain Train(误),按TTS实卡(finisher_1/2)并为双面;β DOUBLE MUSTACHE BUSTER {'距离': 'N/A', '威力': 10, '速度': '8<initiative>', '韧性': '<stun-shield>'}新增档;行351(2026-11-29):删α面冗余空条目",
  "来源": "官方实卡(TTS图包)"
 }
