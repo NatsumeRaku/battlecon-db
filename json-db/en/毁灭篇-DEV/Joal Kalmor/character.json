@@ -18,7 +18,6 @@
   "无情": "<blue-circle>"
  },
  "卡牌清单": [
-  "特技(UA)_[待补].json",
   "专属招式_Binding Knife.json",
   "专属招式_Hand Canon.json",
   "专属招式_Ironstar.json",
@@ -41,6 +40,6 @@
  "id": "毁灭篇-DEV-乔尔·卡尔莫",
  "来源": "官方实卡",
  "角色": "Joal Kalmor",
- "备注": "来源注记:2026-11-24用户拍照录入;UA卡提示乔尔拥有5张独有招式并在对决开始前构筑手牌（选7张组成初始手牌，其余入武器库），故专属招式记5张；旧档乔尔·格瑞福(陷阱主题)与实拍完全不符，全数删除重录。；中文名:DEV官译夹名回填;行321:en侧补5风格(Cutthroat/Dual Wield/Warded/Slayer's/Relentless,按TTS misc/joal 卡面实读,数值与zh逐项一致)+双面终结技Annihilator/Neutralizer;UA「武器大师」图包无载体卡,清单记[待补]",
+ "备注": "来源注记:2026-11-24用户拍照录入;UA卡提示乔尔拥有5张独有招式并在对决开始前构筑手牌（选7张组成初始手牌，其余入武器库），故专属招式记5张；旧档乔尔·格瑞福(陷阱主题)与实拍完全不符，全数删除重录。；中文名:DEV官译夹名回填;行321:en侧补5风格(Cutthroat/Dual Wield/Warded/Slayer's/Relentless,按TTS misc/joal 卡面实读,数值与zh逐项一致)+双面终结技Annihilator/Neutralizer;UA「武器大师」图包无载体卡,清单记[待补] 行335:卡牌清单断链按台账销账项同步(改名/删档),共1条;无源[待补]条目已移除。",
  "中文名": "乔尔·卡尔莫"
 }

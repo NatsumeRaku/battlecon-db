@@ -10,13 +10,13 @@
  "机制概述": "",
  "机制名": "",
  "卡牌清单": [
-  "专属招式_Hail the King.json",
+  "专属招式_Divider.json",
   "风格_Gestalt.json",
   "风格_Mighty.json",
   "风格_Regal.json",
   "风格_Stalwart.json",
   "风格_Steeled.json",
-  "终结技_重斩_帝国斩击.json"
+  "终结技_Hail the King_Empire Divider.json"
  ],
  "id": "毁灭篇-DEV-亚历克希安三十七世",
  "英文状态": "名称已核实;称号/机制概述/机制名待补官方原文",
@@ -25,5 +25,5 @@
  "英文全名": "Alexian XXXVII",
  "称号_en": "Dynastic King of Jeffreys",
  "台词": "\"There will be no retreat! Now is our time!\"",
- "备注": "来源注记:仅名称源自中文实卡);其余待核验;deck42角色卡实读"
+ "备注": "来源注记:仅名称源自中文实卡);其余待核验;deck42角色卡实读 行335:卡牌清单断链按台账销账项同步(改名/删档),共2条;无源[待补]条目已移除。"
 }

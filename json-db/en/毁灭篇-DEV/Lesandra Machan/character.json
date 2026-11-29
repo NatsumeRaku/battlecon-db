@@ -28,7 +28,7 @@
   "风格_Invocation.json",
   "风格_Pactbreaker.json",
   "风格_Window.json",
-  "终结技_Mazzaroth.json",
+  "终结技_Mazzaroth_Invoke Duskstalker.json",
   "使魔牌_Boreo.json",
   "使魔牌_Raven Guide.json",
   "使魔牌_Rune Knight.json",
@@ -36,5 +36,5 @@
   "使魔牌_Wyvern.json"
  ],
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck45_c50角色卡;页脚LESANDRA MACHAN •APPRENTICE SUMMONER •DEV;行276c重建(en侧原为zh复制占位);机制名/概述卡面无印待规则书补;terminationα面待B图版"
+ "备注": "来源注记:TTS图包;deck45_c50角色卡;页脚LESANDRA MACHAN •APPRENTICE SUMMONER •DEV;行276c重建(en侧原为zh复制占位);机制名/概述卡面无印待规则书补;terminationα面待B图版 行335:卡牌清单断链按台账销账项同步(改名/删档),共1条;无源[待补]条目已移除。"
 }

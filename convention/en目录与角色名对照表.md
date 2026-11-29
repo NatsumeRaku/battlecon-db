@@ -17,7 +17,7 @@
 | 流浪者篇-WAN | Wanderers of Indines | WAN |
 | 独立-SLO | Solo / Standalone | SLO |
 | 试炼篇-TRI | Trials of Indines | TRI |
-| 超载模式-Overload | Overload | — |
+| 超载板块-Overload | Overload（板块/base 类卡；2026-11-29 由「超载模式」改名统一） | — |
 | 多人模式 | Multiplayer | — |
 | 通用招式 | Universal Attacks | — |
 

@@ -30,7 +30,6 @@
   ]
  },
  "卡牌清单": [
-  "特技(UA)_[待补].json",
   "专属招式_Path.json",
   "专属招式_Fire.json",
   "专属招式_Lunge.json",
@@ -48,6 +47,6 @@
  "英文全名": "Gar",
  "名称_en": "Gar",
  "角色_en": "Gar",
- "备注": "来源注记:2026-11-23用户拍照录入);EN名Gar;zh树伽尔完整套件并入en树(2026-11-26);DEV重制版新增斗士(Gaminglib双证)；中文名:DEV官译夹名回填;行319:en侧补齐6张纯数值专属招式(Fire/Lunge/Step/Hurl/Eruption/Smash)+双面终结技Trailblazer/Six Paths' Backstep+5风格;UA「六道」(Six Paths)图包未见载体卡,清单标[待补]",
+ "备注": "来源注记:2026-11-23用户拍照录入);EN名Gar;zh树伽尔完整套件并入en树(2026-11-26);DEV重制版新增斗士(Gaminglib双证)；中文名:DEV官译夹名回填;行319:en侧补齐6张纯数值专属招式(Fire/Lunge/Step/Hurl/Eruption/Smash)+双面终结技Trailblazer/Six Paths' Backstep+5风格;UA「六道」(Six Paths)图包未见载体卡,清单标[待补] 行335:卡牌清单断链按台账销账项同步(改名/删档),共1条;无源[待补]条目已移除。",
  "中文名": "伽尔"
 }

@@ -2,6 +2,10 @@
 
 > 2026-11-22 清洗重组：删除对话内容/冗余注释，JSON只存卡面数据，准则独立归档
 
+> **鉴别登记（2026-11-29 起）**：用户说「○○目录已鉴别」的目录会被锁定进 `鉴别登记/`（时间戳 + 全文件 sha256）。
+> 已鉴别目录内的任何改动都需用户审核。开工前跑 `python _verify_dir.py check`，看覆盖率跑 `python _verify_dir.py status json-db/en`。
+> 细则见 `鉴别登记/README.md`，准则见 `常驻指令-v2.md` §十 与 `convention/最高铁律.md` 第6条。
+
 ## 目录结构
 
 ```
@@ -23,6 +27,8 @@ battlecon-diy-zh/
 │   └── 卡面印刷规范.md
 ├── rulebook/                # 规则书中译abc + 模式指南（4个文件）
 ├── bases/                   # 通用招式库
+├── 鉴别登记/                # 【只读区登记册】manifest.json（时间戳+全文件sha256）/ INDEX.md / README.md
+├── _verify_dir.py           # 鉴别登记校验脚本（mark / check / status / list / unmark）
 └── *.py                     # 引擎文件×4
 ```
 

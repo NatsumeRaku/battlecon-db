@@ -19,7 +19,7 @@
   "风格_Vengeful.json",
   "终结技_闪电加护_甜美的复仇.json",
   "状态效果牌_Lightning Struck.json",
-  "状态效果牌_Vital Silver Rush.json"
+  "状态效果牌_Lightning Struck.json"
  ],
  "id": "毁灭篇-DEV-埃力格·拉灵顿",
  "英文状态": "名称/称号已核实(deck42_c54实读);机制概述/机制名待补",
@@ -28,5 +28,5 @@
  "英文全名": "Eligor Larington",
  "称号_en": "Successor to Saint Kelbran",
  "台词": "\"I will have my revenge...\"",
- "备注": "来源注记:仅名称源自中文实卡);其余待核验;deck42角色卡实读"
+ "备注": "来源注记:仅名称源自中文实卡);其余待核验;deck42角色卡实读 行335:卡牌清单断链按台账销账项同步(改名/删档),共1条;无源[待补]条目已移除。"
 }

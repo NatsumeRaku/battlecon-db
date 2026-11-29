@@ -10,7 +10,6 @@
  "机制概述": "",
  "机制名": "Influence",
  "卡牌清单": [
-  "专属招式_Dominate Person.json",
   "专属招式_Hex.json",
   "风格_Manipulate.json",
   "风格_Mirrored.json",
@@ -26,5 +25,5 @@
  "英文全名": "Arec Zane",
  "称号_en": "Prodigal Sorcerer",
  "台词": "\"You're about to be out-voted!\"",
- "备注": "来源注记:2026-11-26用户盒照(66214.jpg)官译裁定;来源注记:TTS图包;deck42角色卡实读；中文名:DEV官译夹名回填"
+ "备注": "来源注记:2026-11-26用户盒照(66214.jpg)官译裁定;来源注记:TTS图包;deck42角色卡实读；中文名:DEV官译夹名回填 行335:卡牌清单断链按台账销账项同步(改名/删档),共1条;无源[待补]条目已移除。"
 }
