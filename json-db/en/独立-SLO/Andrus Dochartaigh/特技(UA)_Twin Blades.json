@@ -6,14 +6,19 @@
  "系列": "独立-SLO",
  "效果": [
   {
+   "时点": "",
+   "条件": "",
+   "效果": "<i-sb>Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair.</i-sb>"
+  },
+  {
    "时点": "初始设置",
    "条件": "",
-   "效果": "<g-b>Setup:</g-b> You have both <i-sb>Blades</i-sb>."
+   "效果": "<b>Setup:</b> You have both <i-sb>Blades</i-sb>."
   },
   {
    "时点": "投注",
    "条件": "",
-   "效果": "<p-b>Ante:</p-b> Use a <i-sb>Blade</i-sb>."
+   "效果": "<p-b>Ante:</p-b> Use a <i-sb>Blade</i-sb>.<br>• <b>Rimehazard:</b> <i-sb>+0~1 Range</i-sb> and \"<r-b>Hit:</r-b> <i-sb>Armor 2</i-sb>.\"<br>• <b>Demonclaw:</b> <i-sb>+2 Power</i-sb> and \"<r-b>Hit:</r-b> You have <i-sb>+1 Priority</i-sb> next beat.\""
   },
   {
    "时点": "循环",
@@ -27,6 +32,6 @@
   "速度": "N/A",
   "韧性": "N/A"
  },
- "备注": "来源注记:output/tts-cards/slo/andrus/andrus_ua_twin_blades.png(TTS图包)+Qwen2.5-VL识别;Andrus有两张Blade卡,投注时使用；名称:考据拟译v1[待核]；行297补录:英文以TTS图包识别为主,RulesPal无UA章节,待实卡终审",
+ "备注": "来源注记:output/tts-cards/slo/andrus/andrus_ua_twin_blades.png(TTS图包,375x525,3倍放大逐字实读);页脚ANDRUS DOCHART AIGH (BRAWLER / NOVICE) •SLO;行326补全:原档缺斜体引导语与 <b>Ante:</b> 下 Rimehazard/Demonclaw 两枚标记的分支效果(原仅录 Setup/Ante/Recycle 三行),今按卡面逐字补录;两枚 Blade 标记为圆形成对(青 Rimehazard / 红 Demonclaw),图见本卡右下角内嵌,不作独立配件建档;名称:考据拟译v1[待核]",
  "来源": "官方实卡(TTS图包)"
 }
