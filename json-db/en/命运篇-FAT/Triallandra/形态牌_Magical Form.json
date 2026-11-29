@@ -1,0 +1,33 @@
+{
+ "卡类": "形态牌",
+ "名称": "Magical Form",
+ "角色": "Triallandra",
+ "系列": "命运篇-FAT",
+ "角标": "",
+ "数值": {
+  "Transform": {
+   "威力": "-1",
+   "速度": "+2"
+  },
+  "Stabilize": {
+   "距离": "+0~1"
+  },
+  "Exceed": {
+   "威力": "+1",
+   "韧性": "+2"
+  }
+ },
+ "效果": {
+  "Transform": [],
+  "Stabilize": [
+   {
+    "时点": "命中",
+    "条件": "距离 3+",
+    "效果": "<r-b>Hit, Range 3+:</r-b> Gain <i-sb>+1 Power</i-sb>."
+   }
+  ],
+  "Exceed": []
+ },
+ "来源": "官方实卡(TTS图包)",
+ "备注": "来源注记:TTS图包misc/irilandradayamorella/irilandradayamorella_facadeform_3.png(原误置于该目录 重复卡/nofooter_style_15.png,经全树 md5 审计发现其非任何现存图的副本,375x525 实读确认);页脚IRIALANDRADAYAMORELLA (FACADE FORM) •FAT;行328建档——销 FAT 挂账「Magical Form 卡图缺」;三栏结构 Transform/Stabilize/Exceed,栏名用卡面英文原词(《数值规范》多区卡条款);色条→数值对应经本卡与 Knight/Cosmic 两卡交叉验证固定:蓝=距离 红=威力 黄=速度 绿=韧性;Transform 红-1/黄+2(威力-1、速度+2)、Stabilize 蓝+0~1(距离+0~1)、Exceed 红+1/绿+2(威力+1、韧性+2);Transform 与 Exceed 两栏仅印数值与插画、无文字(8倍放大确认);Stabilize 文本为 Hit, Range 3+: Gain +1 Power——此前据 UA 缩略图拟读作 Reveal, Range 1~2,已按本卡更正"
+}

@@ -4,7 +4,7 @@
  "角色": "John",
  "系列": "流浪者篇-WAN",
  "来源": "官方实卡(TTS图包)",
- "备注": "deck3_c5专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格20空、f05格21空、f05格22空、f05格23空、f05格24空;行255:真UA+β入档,旧UA误标已正名为终结技α；行303:英文全名John Strong Stevenson/称号Adventurer, Explorer, Scholar实卡(reference_3)实锤",
+ "备注": "deck3_c5专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格20空、f05格21空、f05格22空、f05格23空、f05格24空;行255:真UA+β入档,旧UA误标已正名为终结技α；行303:英文全名John Strong Stevenson/称号Adventurer, Explorer, Scholar实卡(reference_3)实锤;行328:自 _待定/ 补入状态效果牌 2 张(_Basalt Skin、_Sandstone Skin)",
  "卡牌清单": [
   "专属招式_Figure.json",
   "特技(UA)_MARRIJANI CURSE.json",
@@ -14,7 +14,9 @@
   "风格_Granite.json",
   "风格_Hammering.json",
   "风格_Landslide.json",
-  "风格_Solid.json"
+  "风格_Solid.json",
+  "状态效果牌_Basalt Skin.json",
+  "状态效果牌_Sandstone Skin.json"
  ],
  "中文名": "约翰·斯特朗·史蒂文森",
  "英文全名": "John Strong Stevenson",

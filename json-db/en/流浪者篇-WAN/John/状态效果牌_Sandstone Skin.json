@@ -1,0 +1,21 @@
+{
+ "卡类": "状态效果牌",
+ "名称": "Sandstone Skin",
+ "角色": "John",
+ "系列": "流浪者篇-WAN",
+ "角标": "<star8-alpha>",
+ "数值": "N/A",
+ "目标": "对手",
+ "公开性": "公开",
+ "生成自": "John·Flesh to Stone",
+ "移除条件": "Rest of the duel",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<i>(Stoneskin provides the opponent with no Armor, instead of the usual 2).</i>"
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "来源注记:TTS图包wan/john/john_statecard_2.png(484x744全尺寸,3倍放大逐字实读);无页脚(状态效果牌无页脚);生成自 John 终结技α面 Flesh to Stone 的 After 效果「For the rest of the duel, Stoneskin provides no Armor to the opponent.」,该句对对手生效;效果作用于对手,故 目标 记 对手(库内第2例);行328建档:原列 output/tts-cards/_待定/ 无主卡,经卡面文字与库内生成源逐字比对锁定归属;卡文整体括注且斜体,照录;数值 N/A(状态牌无数值栏);目标/公开性/生成自/移除条件 参照 Jager 状态效果牌_Hounded 字段集"
+}

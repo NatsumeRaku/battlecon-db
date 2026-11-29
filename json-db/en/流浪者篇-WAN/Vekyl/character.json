@@ -3,6 +3,18 @@
  "名称": "Vekyl",
  "卡类": "角色",
  "系列": "流浪者篇-WAN",
- "备注": "deck3_c9专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格40空、f05格41空、f05格42空、f05格43空、f05格44空;行255:真UA+β入档,旧UA误标已正名为终结技α；行303:英文全名Ser Vekyl Voróos/称号Revenant Knight实卡(vekyl_reference_2)实锤",
- "来源": "官方实卡(TTS图包)"
+ "备注": "deck3_c9专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格40空、f05格41空、f05格42空、f05格43空、f05格44空;行255:真UA+β入档,旧UA误标已正名为终结技α；行303:英文全名Ser Vekyl Voróos/称号Revenant Knight实卡(vekyl_reference_2)实锤;行328:自 _待定/ 补入状态效果牌 1 张(_Loyal Unto Death);行328:原档无 卡牌清单,按目录实建10项;新增 状态效果牌_Loyal Unto Death(生成自 风格_Loyal)",
+ "来源": "官方实卡(TTS图包)",
+ "卡牌清单": [
+  "特技(UA)_ETERNAL SERVITUDE.json",
+  "配件_魂奴.json",
+  "风格_Ghastly.json",
+  "风格_Ghost Form.json",
+  "风格_Haunted.json",
+  "风格_Loyal.json",
+  "风格_Undead.json",
+  "专属招式_Doom Blade.json",
+  "终结技_Spectral_Assault_TRANSFIX.json",
+  "状态效果牌_Loyal Unto Death.json"
+ ]
 }

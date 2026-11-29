@@ -48,6 +48,9 @@ for f in sorted(files,key=order):
             for e in eff[side]:
                 if e.get('效果') or e.get('时点'): out.append(row(e)+"\n")
             out.append("\n")
+    elif isinstance(eff,str):
+        if isinstance(v,dict): out.append(f"{stat(v)}\n\n")
+        out.append((md(eff) if eff.strip() else "（无效果文本）")+"\n\n")
     else:
         if isinstance(v,dict): out.append(f"{stat(v)}\n\n")
         out.append("| 时点 | 条件/背景 | 效果 |\n|---|---|---|\n")

@@ -1,0 +1,27 @@
+{
+ "角色": "Takeshi",
+ "角标": "",
+ "名称": "ARMED TO THE TEETH",
+ "卡类": "特技(UA)",
+ "系列": "独立-SLO",
+ "数值": "N/A",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<i-sb>Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases.</i-sb>"
+  },
+  {
+   "时点": "初始设置",
+   "条件": "",
+   "效果": "<b>Setup:</b> Select one <i-sb>Weapon</i-sb> and activate it. The rest are inactive."
+  },
+  {
+   "时点": "当",
+   "条件": "you are stunned",
+   "效果": "<p-b>When you are stunned,</p-b> trash all active <i-sb>Weapons</i-sb>. Then, activate a <i-sb>Weapon</i-sb> (you can only be stunned once per beat)."
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "来源注记:TTS图包slo/takeshi/takeshi_ua_armed_to_the_teeth.png(原误置于该目录 重复卡/takeshi_portrait_2.png,375x525,3倍放大逐字实读);页脚TAKESHI KAMIKAZE (TINKERER / INTERMEDIATE) •SLO;行328建档——本角色原无 UA 档,全库 0 命中 ARMED TO THE TEETH;卡文分三段:整段斜体引导语 / Setup / 紫字 When(挂灰底),照录;When 时点按《时点词表》记 当(单次触发),条件 you are stunned;该 UA 即 8 张武器牌的启用规则,与 武器牌_*.json 8 档、角色卡背面 WEAPONS 两栏相互印证"
+}
