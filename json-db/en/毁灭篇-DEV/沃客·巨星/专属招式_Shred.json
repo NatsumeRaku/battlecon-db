@@ -13,15 +13,15 @@
  "效果": [
   {
    "时点": "开始",
-   "条件": "",
-   "效果": "<g-b>Start:</g-b> +2 Zombies in the arena: +2 Power."
+   "条件": "5+ Zombies in the arena",
+   "效果": "<g-b>Start, 5+ <i-sb>Zombies</i-sb> in the arena:</g-b> <i-sb>+2 Power</i-sb>."
   },
   {
    "时点": "结束",
    "条件": "",
-   "效果": "<g-b>End:</g-b> Place 3 Zombies in 3 different spaces."
+   "效果": "<g-b>End:</g-b> Place 3 <i-sb>Zombies</i-sb> in 3 different spaces."
   }
  ],
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck40_c40；名称:考据拟译v1[待核](行204)；用户确认(行205#16)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准；行273时点按图版实读修复(原值误置样式标签)"
+ "备注": "来源注记:TTS图包;deck40_c40；名称:考据拟译v1[待核](行204)；用户确认(行205#16)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准；行273时点按图版实读修复(原值误置样式标签)；行304核对:原效果\"+2 Zombies in the arena\"为转录残缺,按TTS卡面改\"Start, 5+ Zombies in the arena: +2 Power\""
 }
