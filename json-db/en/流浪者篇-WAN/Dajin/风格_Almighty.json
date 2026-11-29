@@ -7,8 +7,8 @@
  "效果": [
   {
    "时点": "展示",
-   "条件": "",
-   "效果": "Reveal, Wish not anted: +0~1 Range, +2 Power, and +1 Priority."
+   "条件": "Wish not anted",
+   "效果": "<b>Reveal, <i-sb>Wish not anted</i-sb>:</b> <i-sb>+0~1 Range</i-sb>, <i-sb>+2 Power</i-sb>, and <i-sb>+1 Priority</i-sb>."
   }
  ],
  "数值": {
@@ -17,6 +17,6 @@
   "速度": "+0",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格10;页脚DAJIIN·WAN,红菱角标;行245识图补录(此前漏录)",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格10;页脚DAJIIN·WAN,红菱角标;行245识图补录(此前漏录)；行303按TTS实卡(dajin_style_5)复核:红菱形角标已对;补条件",
  "来源": "官方实卡(TTS图包)"
 }

@@ -1,6 +1,6 @@
 {
  "角色": "Dajiin Nidala",
- "角标": "",
+ "角标": "<orange-pentagon>",
  "名称": "Overpowering",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
@@ -8,12 +8,12 @@
   {
    "时点": "",
    "条件": "",
-   "效果": "Armor 1 You cannot be Pushed or Pulled."
+   "效果": "<b>Armor 1</b>. You cannot be Pushed or Pulled."
   },
   {
    "时点": "展示",
-   "条件": "",
-   "效果": "Reveal, Wish anted: The opponent cannot Advance or Retreat. DAJIIN"
+   "条件": "Wish anted",
+   "效果": "<b>Reveal, <i-sb>Wish anted</i-sb>:</b> The opponent cannot Advance or Retreat."
   }
  ],
  "数值": {
@@ -22,6 +22,6 @@
   "速度": "-3",
   "韧性": "+4"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格11;页脚DAJIN·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格11;页脚DAJIN·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入；行303按TTS实卡(dajin_style_1)复核:补橙五边形角标;Armor1时点持续→空串;Reveal补条件、删页脚DAJIIN",
  "来源": "官方实卡(TTS图包)"
 }
