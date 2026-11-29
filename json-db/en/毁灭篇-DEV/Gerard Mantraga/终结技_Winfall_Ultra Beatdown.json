@@ -1,7 +1,7 @@
 {
  "角色": "Gerard Mantraga",
  "名称": {
-  "α面": "Windfall",
+  "α面": "Winfall",
   "β面": "Ultra Beatdown"
  },
  "卡类": "终结技(双面)",
@@ -47,7 +47,7 @@
  },
  "来源": "官方实卡",
  "英文状态": "α/β两面均为TTS图包官方英文原文(dev/gerard/gerard_finisher_1.png / gerard_accessory_11.png)",
- "备注": "行306补β面ULTRA BEATDOWN(1~3/2/4▲/4;Hit:Deactivate up to 4 Mercenaries for +2 Power each)取自gerard_accessory_11.png,与gerard_finisher_2.png同图;α面WINDFALL取自gerard_finisher_1.png(与gerard_accessory_20.png同图);原β面[待补]已销账",
+ "备注": "行306补β面ULTRA BEATDOWN(1~3/2/4▲/4;Hit:Deactivate up to 4 Mercenaries for +2 Power each)取自gerard_accessory_11.png,与gerard_finisher_2.png同图;α面WINDFALL取自gerard_finisher_1.png(与gerard_accessory_20.png同图);原β面[待补]已销账；行311卡名纠正:Windfall→Winfall(gerard_finisher_1.png放大实读WINFALL,7字母)",
  "角标": {
   "α面": "<star8-alpha>",
   "β面": "<star8-beta>"
