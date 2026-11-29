@@ -7,8 +7,8 @@
  "卡类": "终结技(双面)",
  "系列": "独立-SLO",
  "台词": {
-  "α面": "\u201cSeriously? Can you not do anything yourself?\u201d",
-  "β面": "\u201cThis bad boy will kill pretty much anybody... welp, here goes nuthin.\u201d"
+  "α面": "“Seriously? Can you not do anything yourself?”",
+  "β面": "“This bad boy will kill pretty much anybody... welp, here goes nuthin.”"
  },
  "效果": {
   "α面": [
@@ -40,12 +40,10 @@
    "韧性": 0
   }
  },
- "来源": "官方实卡(TTS图包)",
- "α面": "<star8-alpha>",
- "β面": "<star8-beta>",
+ "来源": "官方实卡(扫描图)",
  "角标": {
   "α面": "<star8-alpha>",
   "β面": "<star8-beta>"
  },
- "备注": "来源注记:RulesPal官方文本;Take the Shot右下角标α、I.K. 38右下角标β,故合并为双面终结技;Take the Shot数值N/A/7/0▲/6、I.K. 38数值1~6/38/0▲/0;非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)；行301合并:原风格_Take the Shot(误)与终结技_IK 38合并为双面终结技"
+ "备注": "来源注记:RulesPal官方文本;Take the Shot右下角标α、I.K. 38右下角标β,故合并为双面终结技;Take the Shot数值N/A/7/0▲/6、I.K. 38数值1~6/38/0▲/0;非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)；行301合并:原风格_Take the Shot(误)与终结技_IK 38合并为双面终结技;行000(2026-11-29)扫描图复核:来源升级扫描图"
 }
