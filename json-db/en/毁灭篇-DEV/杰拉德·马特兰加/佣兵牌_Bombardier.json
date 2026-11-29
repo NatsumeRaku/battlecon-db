@@ -1,20 +1,20 @@
 {
-  "卡类": "佣兵牌",
-  "名称": "Bombardier",
-  "角色": "杰拉德·马特兰加",
-  "系列": "毁灭篇-DEV",
-  "角标": "",
-  "数值": {
-    "金币费用": 3
-  },
-  "台词": "\"I hear you're looking to make a bit of a bang...\"",
-  "效果": [
-    {
-      "时点": "后置",
-      "条件": "距离 5~6",
-      "效果": "<bl-b>After, Range 5~6:</bl-b> <b>Chip 1</b>."
-    }
-  ],
-  "来源": "官方实卡",
-  "备注": "来源注记:TTS图包;deck45_c17;页脚GERARD (MERCENARY CARD) •DEV;行278新建"
+ "卡类": "佣兵牌",
+ "名称": "Bombardier",
+ "角色": "杰拉德·马特兰加",
+ "系列": "毁灭篇-DEV",
+ "角标": "",
+ "数值": {
+  "金币费用": 3
+ },
+ "台词": "\"I hear you're looking to make a bit of a bang...\"",
+ "效果": [
+  {
+   "时点": "后置",
+   "条件": "距离 5~6",
+   "效果": "<bl-b>After, Range 5~6:</bl-b> <b>Chip 1</b>."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;deck45_c17;页脚GERARD (MERCENARY CARD) •DEV;行278新建"
 }

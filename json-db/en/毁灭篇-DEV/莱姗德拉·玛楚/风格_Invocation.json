@@ -1,27 +1,27 @@
 {
-  "卡类": "风格",
-  "名称": "Invocation",
-  "角色": "莱姗德拉·玛楚",
-  "系列": "毁灭篇-DEV",
-  "角标": "<yellow-hexagon>",
-  "数值": {
-    "距离": "+1~3",
-    "威力": "+2",
-    "速度": "-2",
-    "韧性": "+0"
+ "卡类": "风格",
+ "名称": "Invocation",
+ "角色": "莱姗德拉·玛楚",
+ "系列": "毁灭篇-DEV",
+ "角标": "<yellow-hexagon>",
+ "数值": {
+  "距离": "+1~3",
+  "威力": "+2",
+  "速度": "-2",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "开始",
+   "条件": "可选",
+   "效果": "<g-b>Start, Optional:</g-b> Deactivate a <i>Familiar</i> for <b>Armor 2</b>."
   },
-  "效果": [
-    {
-      "时点": "开始",
-      "条件": "可选",
-      "效果": "<g-b>Start, Optional:</g-b> Deactivate a <i>Familiar</i> for <b>Armor 2</b>."
-    },
-    {
-      "时点": "前置",
-      "条件": "受到2+伤害",
-      "效果": "<bl-b>Before, 2+ damage taken:</bl-b> <i-sb>-2 Power</i-sb>."
-    }
-  ],
-  "来源": "官方实卡",
-  "备注": "来源注记:TTS图包;deck44_c47;页脚LESANDRA •DEV;行276c新建"
+  {
+   "时点": "前置",
+   "条件": "受到2+伤害",
+   "效果": "<bl-b>Before, 2+ damage taken:</bl-b> <i-sb>-2 Power</i-sb>."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;deck44_c47;页脚LESANDRA •DEV;行276c新建"
 }

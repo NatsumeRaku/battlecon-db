@@ -12,8 +12,8 @@
  "角标分配": "对人=红<red-diamond>/赛博=橙<orange-pentagon>/爆破=黄<yellow-hexagon>/回跃=绿<green-triangle>/掩蔽=蓝<blue-circle>;终结=α/β",
  "卡牌清单": [
   "专属招式_Shotgun.json",
-  "状态效果牌_Double Tap.json",
-  "终结技_Extreme Prejudice.json"
+  "终结技_Extreme Prejudice.json",
+  "状态效果牌_Double Tap.json"
  ],
  "来源": "待核验",
  "id": "毁灭篇-DEV-奥塔维亚·六",

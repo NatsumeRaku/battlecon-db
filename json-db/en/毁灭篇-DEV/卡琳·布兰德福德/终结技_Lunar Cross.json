@@ -1,37 +1,37 @@
 {
-  "卡类": "终结技(双面)",
-  "名称": {
-    "α面": "Lunar Cross",
-    "β面": "[待补]"
+ "卡类": "终结技(双面)",
+ "名称": {
+  "α面": "Lunar Cross",
+  "β面": "[待补]"
+ },
+ "角色": "卡琳·布兰德福德",
+ "系列": "毁灭篇-DEV",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "数值": {
+  "α面": {
+   "距离": "N/A",
+   "威力": 6,
+   "速度": "5<initiative>",
+   "韧性": 0
   },
-  "角色": "卡琳·布兰德福德",
-  "系列": "毁灭篇-DEV",
-  "角标": {
-    "α面": "<star8-alpha>",
-    "β面": "<star8-beta>"
-  },
-  "数值": {
-    "α面": {
-      "距离": "N/A",
-      "威力": "6",
-      "速度": "5<initiative>",
-      "韧性": "0"
-    },
-    "β面": {
-      "距离": "[待补]",
-      "威力": "[待补]",
-      "速度": "[待补]",
-      "韧性": "[待补]"
-    }
-  },
-  "台词": "\"There's no escape now…\"",
-  "效果": [
-    {
-      "时点": "前置",
-      "条件": "",
-      "效果": "<bl-b>Before:</bl-b> Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*."
-    }
-  ],
-  "来源": "官方实卡",
-  "备注": "来源注记:TTS图包(仅α面);deck45_c43;页脚KARIN •DEV;行276新建;β面需B图版,暂[待补],zh侧\"血月狂怒\"数值(1/0/12/0)未回译"
+  "β面": {
+   "距离": "[待补]",
+   "威力": "[待补]",
+   "速度": "[待补]",
+   "韧性": "[待补]"
+  }
+ },
+ "台词": "\"There's no escape now…\"",
+ "效果": [
+  {
+   "时点": "前置",
+   "条件": "",
+   "效果": "<bl-b>Before:</bl-b> Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包(仅α面);deck45_c43;页脚KARIN •DEV;行276新建;β面需B图版,暂[待补],zh侧\"血月狂怒\"数值(1/0/12/0)未回译"
 }

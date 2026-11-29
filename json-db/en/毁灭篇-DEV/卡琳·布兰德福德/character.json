@@ -1,35 +1,35 @@
 {
-  "卡类": "角色",
-  "名称": "Karin Brandtford",
-  "角色": "卡琳·布兰德福德",
-  "系列": "毁灭篇-DEV",
-  "角标": "",
-  "数值": {},
-  "效果": [],
-  "英文全名": "Karin Brandtford",
-  "称号": "Werewolf & Twin",
-  "称号_en": "Werewolf & Twin",
-  "中文名": "卡琳·布兰德福德",
-  "类型": "",
-  "难度": "",
-  "机制名": "",
-  "机制概述": "",
-  "角标分配": {
-    "满月": "<red-diamond>",
-    "野性": "<orange-pentagon>",
-    "嗥啸": "<yellow-hexagon>",
-    "连携": "<green-tri-down>",
-    "双子": "<blue-circle>"
-  },
-  "卡牌清单": [
-    "专属招式_Claw.json",
-    "终结技_Lunar Cross.json",
-    "风格_Coordinated.json",
-    "风格_Dual.json",
-    "风格_Feral.json",
-    "风格_Full Moon.json",
-    "风格_Howling.json"
-  ],
-  "来源": "官方实卡",
-  "备注": "来源注记:TTS图包;deck45_c42角色卡;页脚KARIN •DEV;行276重建(en侧原为zh复制占位);英文名卡面实印BRANDTFORD(库内旧作Brandford,已更正);机制名/概述卡面无印,待规则书补;UA卡英文名待补"
+ "卡类": "角色",
+ "名称": "Karin Brandtford",
+ "角色": "卡琳·布兰德福德",
+ "系列": "毁灭篇-DEV",
+ "角标": "",
+ "数值": {},
+ "效果": [],
+ "英文全名": "Karin Brandtford",
+ "称号": "Werewolf & Twin",
+ "称号_en": "Werewolf & Twin",
+ "中文名": "卡琳·布兰德福德",
+ "类型": "",
+ "难度": "",
+ "机制名": "",
+ "机制概述": "",
+ "角标分配": {
+  "满月": "<red-diamond>",
+  "野性": "<orange-pentagon>",
+  "嗥啸": "<yellow-hexagon>",
+  "连携": "<green-tri-down>",
+  "双子": "<blue-circle>"
+ },
+ "卡牌清单": [
+  "专属招式_Claw.json",
+  "风格_Coordinated.json",
+  "风格_Dual.json",
+  "风格_Feral.json",
+  "风格_Full Moon.json",
+  "风格_Howling.json",
+  "终结技_Lunar Cross.json"
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;deck45_c42角色卡;页脚KARIN •DEV;行276重建(en侧原为zh复制占位);英文名卡面实印BRANDTFORD(库内旧作Brandford,已更正);机制名/概述卡面无印,待规则书补;UA卡英文名待补"
 }

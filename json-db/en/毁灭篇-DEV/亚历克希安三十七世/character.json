@@ -11,13 +11,12 @@
  "机制名": "",
  "卡牌清单": [
   "专属招式_Hail the King.json",
-  "终结技_Diver[待核].json",
-  "终结技_重斩_帝国斩击.json",
   "风格_Gestalt.json",
   "风格_Mighty.json",
   "风格_Regal.json",
   "风格_Stalwart.json",
-  "风格_Steeled.json"
+  "风格_Steeled.json",
+  "终结技_重斩_帝国斩击.json"
  ],
  "id": "毁灭篇-DEV-亚历克希安三十七世",
  "英文状态": "名称已核实;称号/机制概述/机制名待补官方原文",

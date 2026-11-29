@@ -10,14 +10,13 @@
  "机制概述": "",
  "机制名": "",
  "卡牌清单": [
-  "专属招式_Focalize.json",
   "专属招式_Gaze.json",
-  "终结技_冰晶_蛇怪凝视.json",
   "风格_Alluring.json",
   "风格_Arresting.json",
   "风格_Beckoning.json",
   "风格_Irresistible.json",
-  "风格_Pacing.json"
+  "风格_Pacing.json",
+  "终结技_冰晶_蛇怪凝视.json"
  ],
  "id": "毁灭篇-DEV-阿德婕娜·卡莉丝塔",
  "英文状态": "名称已核实;称号/机制概述/机制名待补官方原文",

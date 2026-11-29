@@ -21,12 +21,12 @@
  "卡牌清单": [
   "专属招式_Frenzy.json",
   "专属招式_Vital Silencer Infusion.json",
-  "状态效果牌_Ritherwhyte Rush.json",
   "风格_Diffusion.json",
   "风格_Gravity.json",
   "风格_Pulse.json",
   "风格_Shock.json",
-  "风格_Toxic.json"
+  "风格_Toxic.json",
+  "状态效果牌_Ritherwhyte Rush.json"
  ],
  "id": "毁灭篇-DEV-克林海德·八",
  "来源": "官方实卡",

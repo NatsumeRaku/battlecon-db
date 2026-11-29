@@ -11,14 +11,14 @@
  "机制名": "",
  "卡牌清单": [
   "专属招式_Smoke.json",
-  "专属招式_Soul Trap.json",
-  "状态效果牌_Faceless Shadow.json",
-  "终结技_灵魂陷阱_灵魂之门.json",
   "风格_Breathless.json",
   "风格_Deathless.json",
   "风格_Faceless.json",
   "风格_Heartless.json",
-  "风格_Soulless.json"
+  "风格_Soulless.json",
+  "终结技_Soul Trap.json",
+  "终结技_灵魂陷阱_灵魂之门.json",
+  "状态效果牌_Faceless Shadow.json"
  ],
  "id": "毁灭篇-DEV-拜伦·克兰",
  "英文状态": "名称已核实;称号/机制概述/机制名待补官方原文",

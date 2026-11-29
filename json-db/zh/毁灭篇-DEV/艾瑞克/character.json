@@ -10,12 +10,12 @@
  "卡牌清单": [
   "专属招式_Dominate Person.json",
   "专属招式_Hex.json",
-  "终结技_Dominate Person.json",
   "风格_Manipulate.json",
   "风格_Mirrored.json",
   "风格_Perceptional.json",
   "风格_Phantom.json",
-  "风格_Returning.json"
+  "风格_Returning.json",
+  "终结技_Dominate Person.json"
  ],
  "英文": "Arec Zane",
  "称号": "Prodigal Sorcerer",

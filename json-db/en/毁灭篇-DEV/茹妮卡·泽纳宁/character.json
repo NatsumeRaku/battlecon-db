@@ -11,13 +11,17 @@
  "机制名": "",
  "卡牌清单": [
   "专属招式_Tinker.json",
-  "神器牌_Autodeflector.json",
-  "神器牌_Battlefist.json",
-  "神器牌_Phase Amulet.json",
-  "终结技_犹斯塔光束_炼器之强欲.json",
   "风格_冲撞.json",
   "风格_引爆.json",
-  "风格_过载.json"
+  "风格_维护.json",
+  "风格_调试.json",
+  "风格_过载.json",
+  "终结技_犹斯塔光束_炼器之强欲.json",
+  "神器牌_Autodeflector.json",
+  "神器牌_Battlefist.json",
+  "神器牌_Hover Boots.json",
+  "神器牌_Phase Amulet.json",
+  "神器牌_Shield Prism.json"
  ],
  "id": "毁灭篇-DEV-茹妮卡·泽纳宁",
  "英文状态": "名称已核实;称号/机制概述/机制名待补官方原文",

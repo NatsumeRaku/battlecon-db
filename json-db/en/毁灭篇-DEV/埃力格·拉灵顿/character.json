@@ -10,16 +10,16 @@
  "机制概述": "",
  "机制名": "",
  "卡牌清单": [
-  "专属招式_Aegis.json",
   "特技(UA)_报仇之刃.json",
-  "状态效果牌_Lightning Struck.json",
-  "状态效果牌_Vital Silver Rush.json",
-  "终结技_闪电加护_甜美的复仇.json",
+  "专属招式_Aegis.json",
   "风格_Chained.json",
   "风格_Counter.json",
   "风格_Martial.json",
   "风格_Retribution.json",
-  "风格_Vengeful.json"
+  "风格_Vengeful.json",
+  "终结技_闪电加护_甜美的复仇.json",
+  "状态效果牌_Lightning Struck.json",
+  "状态效果牌_Vital Silver Rush.json"
  ],
  "id": "毁灭篇-DEV-埃力格·拉灵顿",
  "英文状态": "名称/称号已核实(deck42_c54实读);机制概述/机制名待补",

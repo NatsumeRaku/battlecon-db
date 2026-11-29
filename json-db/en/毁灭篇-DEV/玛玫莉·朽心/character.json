@@ -10,15 +10,15 @@
  "机制概述": "",
  "机制名": "",
  "卡牌清单": [
-  "专属招式_Meditation.json",
   "特技(UA)_专注.json",
-  "终结技_Astral Barrier.json",
-  "配件_专注.json",
+  "专属招式_Meditation.json",
   "风格_Barrier.json",
   "风格_Magnificent.json",
   "风格_Nullifying.json",
   "风格_Petrifying.json",
-  "风格_Sorceress.json"
+  "风格_Sorceress.json",
+  "终结技_Astral Barrier.json",
+  "配件_专注.json"
  ],
  "id": "毁灭篇-DEV-玛玫莉·朽心",
  "英文状态": "名称/称号已核实(TTS角色卡);UA/配件待补",

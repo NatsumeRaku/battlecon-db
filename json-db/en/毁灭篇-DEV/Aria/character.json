@@ -8,13 +8,13 @@
  "卡牌清单": [
   "专属招式_Reconfiguration.json",
   "专属招式_[待补].json",
-  "状态效果牌_Synchro Power.json",
-  "终结技_Laser Lattice.json",
   "风格_Catalyst.json",
   "风格_Dimensional.json",
   "风格_Ionic.json",
   "风格_Laser.json",
-  "风格_Photovoltaic.json"
+  "风格_Photovoltaic.json",
+  "终结技_Laser Lattice.json",
+  "状态效果牌_Synchro Power.json"
  ],
  "英文全名": "Aria",
  "称号_en": "Prototype Planestalker",

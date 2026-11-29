@@ -13,9 +13,13 @@
  "卡牌清单": [
   "专属招式_System Reboot.json",
   "专属招式_Wrench.json",
-  "模块牌_升级.json",
-  "状态效果牌_Dispelling Error.json",
+  "风格_Burnout.json",
+  "风格_Leaping.json",
+  "风格_Megaton.json",
+  "风格_Rocket.json",
   "终结技_System Reset.json",
+  "状态效果牌_Dispelling Error.json",
+  "模块牌_升级.json",
   "配件_Afterburner.json",
   "配件_Atomic Reactor.json",
   "配件_Auto-Repair.json",
@@ -23,11 +27,7 @@
   "配件_Extending Arms.json",
   "配件_Force Gloves.json",
   "配件_Rocket Boots.json",
-  "配件_Swarm Boost.json",
-  "风格_Burnout.json",
-  "风格_Leaping.json",
-  "风格_Megaton.json",
-  "风格_Rocket.json"
+  "配件_Swarm Boost.json"
  ],
  "角标分配": {
   "兆吨": "<red-diamond>",

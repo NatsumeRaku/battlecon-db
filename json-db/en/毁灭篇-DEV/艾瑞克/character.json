@@ -12,12 +12,12 @@
  "卡牌清单": [
   "专属招式_Dominate Person.json",
   "专属招式_Hex.json",
-  "终结技_Dominate Person.json",
   "风格_Manipulate.json",
   "风格_Mirrored.json",
   "风格_Perceptional.json",
   "风格_Phantom.json",
-  "风格_Returning.json"
+  "风格_Returning.json",
+  "终结技_Dominate Person.json"
  ],
  "id": "毁灭篇-DEV-艾瑞克",
  "英文状态": "名称/称号/五风格/α终结技已据TTS官方模组卡面核实录入;UA/β终结技/专属招式模组未含,待补",

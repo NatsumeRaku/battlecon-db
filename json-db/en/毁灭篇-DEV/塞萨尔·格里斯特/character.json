@@ -19,13 +19,13 @@
  },
  "卡牌清单": [
   "专属招式_Suppression.json",
-  "状态效果牌_Inevitability.json",
-  "终结技_Endless Vigil.json",
   "风格_Bulwark.json",
   "风格_Fueled.json",
   "风格_Invulnerable.json",
   "风格_Phalanx.json",
-  "风格_Unstoppable.json"
+  "风格_Unstoppable.json",
+  "终结技_Endless Vigil.json",
+  "状态效果牌_Inevitability.json"
  ],
  "id": "毁灭篇-DEV-塞萨尔·格里斯特",
  "英文状态": "英文卡面未入库，卡文暂存中文原文，待官方英文卡录入覆写",

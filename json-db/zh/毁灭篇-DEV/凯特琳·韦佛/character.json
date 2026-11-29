@@ -7,17 +7,17 @@
  "来源": "官方实卡",
  "备注": "角色档占位(2026-11-26);译名源自用户盒照/会话暂定,实卡录入时核对;卡面待录；行276d en占位:名称暂用英文,待译;行296实卡核对:用户立绘包Kaitlyn van Sorrel.png(Grand Marshal of the Planestalkers);旧名Kaitlyn Vannevar系盒照误读按实卡勘正;中文名凯特琳·韦佛系按误读名音译,按van Sorrel应作范·索雷尔[待核],目录名沿用待拍板",
  "卡牌清单": [
-  "专属招式_Claw.json",
   "特技(UA)_人偶.json",
-  "状态效果牌_无尽威力.json",
-  "状态效果牌_无尽速度.json",
-  "状态效果牌_未定式.json",
-  "终结技_木偶戏_谢幕.json",
+  "专属招式_Claw.json",
   "风格_喜剧.json",
   "风格_悲剧.json",
   "风格_戏剧.json",
   "风格_提线.json",
-  "风格_舞蹈.json"
+  "风格_舞蹈.json",
+  "终结技_木偶戏_谢幕.json",
+  "状态效果牌_无尽威力.json",
+  "状态效果牌_无尽速度.json",
+  "状态效果牌_未定式.json"
  ],
  "英文": "",
  "称号": "Grand Marshal of the Planestalkers",

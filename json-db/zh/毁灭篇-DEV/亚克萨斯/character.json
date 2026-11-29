@@ -24,17 +24,17 @@
  "卡牌清单": [
   "专属招式_Plane Step.json",
   "专属招式_[待补].json",
-  "位面牌_Entropy Field.json",
-  "位面牌_Gravity Field.json",
-  "位面牌_Singularity Field.json",
-  "位面牌_Solar Field.json",
-  "位面牌_Temporal Field.json",
-  "终结技_Seize Control.json",
   "风格_Diffuse.json",
   "风格_Exemplary.json",
   "风格_Folding.json",
   "风格_Minimized.json",
-  "风格_Seism.json"
+  "风格_Seism.json",
+  "终结技_Seize Control.json",
+  "位面牌_Entropy Field.json",
+  "位面牌_Gravity Field.json",
+  "位面牌_Singularity Field.json",
+  "位面牌_Solar Field.json",
+  "位面牌_Temporal Field.json"
  ],
  "来源": "官方实卡",
  "备注": "来源注记:TTS图包;deck45_c21角色卡;页脚IAXUS THE SHATTERED •THE ANCIENT OF THE GATE •DEV;行277重建(原为骨架占位);机制名/概述卡面无印待规则书补;Plane 机制已有5张位面牌,另见BASES速查卡所列第二张base(实体卡未收录,已建占位)；行277 en占位:名称暂用英文待译"
