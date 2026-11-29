@@ -1,0 +1,27 @@
+{
+ "角色": "通用",
+ "角标": "",
+ "名称": "Dodge",
+ "卡类": "普通招式",
+ "系列": "通用招式",
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": "3<initiative>",
+  "韧性": 0
+ },
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "This attack does not hit Opponents."
+  },
+  {
+   "时点": "开始",
+   "条件": "",
+   "效果": "<g-b>Start:</g-b> Advance or Retreat 1–3. If you moved past the Opponent, avoid the Opponent's attack."
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行342(2026-11-29):en补录普通招式(TTS图包_通用/common_*.png逐字核对,页脚BASES·DEV)"
+}
