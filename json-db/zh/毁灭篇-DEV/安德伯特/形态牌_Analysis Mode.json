@@ -17,9 +17,9 @@
       "效果": "<o-b>Ante:</o-b> Spend 2 Energy to add an Endrbyt Style from outside the game to your hand."
     },
     {
-      "时点": "每当",
-      "条件": "",
-      "效果": "When you take damage, regain 1 Energy per damage taken."
+      "时点": "当",
+      "条件": "you take damage",
+      "效果": "<p-b>When</p-b> you take damage, regain 1 Energy per damage taken."
     }
   ],
   "来源": "待核验",
