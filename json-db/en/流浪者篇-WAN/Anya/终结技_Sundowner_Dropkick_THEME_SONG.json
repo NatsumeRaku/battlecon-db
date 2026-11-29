@@ -1,5 +1,5 @@
 {
- "角色": "Anya",
+ "角色": "Anya Southwind",
  "角标": {
   "α面": "<star8-alpha>",
   "β面": "<star8-beta>"
@@ -10,53 +10,45 @@
  },
  "卡类": "终结技(双面)",
  "系列": "流浪者篇-WAN",
+ "台词": {
+  "α面": "No evildoer can outrun the Shadow of Justice!",
+  "β面": "Judgment flies on golden wings, as the shadow falls, the tempest sings!"
+ },
  "效果": {
   "α面": [
    {
-    "时点": "",
-    "条件": "",
-    "效果": "\"No evildoer can outrun the Shadow of Justice!'"
-   },
-   {
     "时点": "命中",
     "条件": "",
-    "效果": "Hit: Push as far as possible Close as far as possible"
+    "效果": "<r-b>Hit:</r-b> Push as far as possible. Close as far as possible."
    }
   ],
   "β面": [
    {
     "时点": "",
     "条件": "",
-    "效果": "\"Judgment flies on golden wings, as the shadow falls, the tempest sings!\"[待核]"
-   },
-   {
-    "时点": "",
-    "条件": "",
-    "效果": "Ignore Guard"
+    "效果": "<b>Ignore Guard</b>"
    },
    {
     "时点": "命中",
     "条件": "",
-    "效果": "Hit: For the rest of the duel, when you become Grounded or Flying, Advance or Retreat 0-3."
+    "效果": "<r-b>Hit:</r-b> For the rest of the duel, when you become <i-sb>Grounded</i-sb> or <i-sb>Flying</i-sb>, Advance or Retreat 0-3."
    }
   ]
  },
  "数值": {
   "α面": {
-   "距离": "N/A",
-   "威力": "N/A",
-   "速度": "N/A",
-   "韧性": "N/A"
+   "距离": "3~4",
+   "威力": 6,
+   "速度": "6<initiative>",
+   "韧性": 0
   },
   "β面": {
    "距离": "1~2",
    "威力": 1,
-   "速度": 6,
+   "速度": "6<initiative>",
    "韧性": 0
   }
  },
- "来源": "官方实卡(TTS图包)",
- "备注": "行303合并:α=Sundowner Dropkick、β=THEME SONG(行255背表);两文件合一份;α数值N/A待补[待核]",
- "α面": "<star8-alpha>",
- "β面": "<star8-beta>"
+ "备注": "行303合并(α=Sundowner Dropkick,β=THEME SONG);行303按TTS实卡(anya_reference_4/2)重录:α 3~4/6/6▲/0(原全N/A)、β 1~2/1/6▲/0(速度补▲);台词移入台词字段;补Hit句断;页脚ANYA SOUTHWIND(DISTURBER/NOVICE)·WAN",
+ "来源": "官方实卡(TTS图包)"
 }
