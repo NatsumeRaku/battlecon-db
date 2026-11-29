@@ -1,6 +1,6 @@
 {
  "角色": "Burgundy",
- "名称": "颜料",
+ "名称": "Paint Marker",
  "卡类": "配件",
  "系列": "试炼篇-TRI",
  "类别": "标记",
@@ -8,5 +8,5 @@
  "数量": 5,
  "形状": "正方形",
  "来源": "官方实卡(TTS图包)",
- "备注": "行264建档;来源注记:TTS图包TRI UA切片UA_cell47;英文原词=Paint Marker;UA\"You have 5 Paint\"+flavor\"attacks from Paint Markers\";每格限一枚;名称:颜料无官方先例+官方文本可覆写[待核]"
+ "备注": "行264建档;来源注记:TTS图包TRI UA切片UA_cell47;英文原词=Paint Marker;UA\"You have 5 Paint\"+flavor\"attacks from Paint Markers\";每格限一枚;名称:颜料无官方先例+官方文本可覆写[待核] 机械修正2026-11-30:en树配件名称误存中文,按备注英文原词改颜料→Paint Marker(文件名保留未改)"
 }

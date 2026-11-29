@@ -1,6 +1,6 @@
 {
  "角色": "Tatsumi Nuoc & Juto",
- "名称": "朱托",
+ "名称": "Juto",
  "卡类": "配件",
  "系列": "战争篇-WAR",
  "类别": "标记",
@@ -8,5 +8,5 @@
  "数量": 1,
  "形状": "正方形",
  "来源": "官方实卡(TTS图包)",
- "备注": "行270建档;来源注记:TTS图包UA卡背;英文原词=Juto;UA\"Tatsumi has a Juto marker. Place Juto in your space.\";实物未见图包,名称与数量1据UA文本推断;marker=标记/形状正方形按术语三分"
+ "备注": "行270建档;来源注记:TTS图包UA卡背;英文原词=Juto;UA\"Tatsumi has a Juto marker. Place Juto in your space.\";实物未见图包,名称与数量1据UA文本推断;marker=标记/形状正方形按术语三分 机械修正2026-11-30:en树配件名称误存中文,按备注英文原词改朱托→Juto(文件名保留未改)"
 }
