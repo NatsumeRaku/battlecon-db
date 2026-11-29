@@ -7,14 +7,14 @@
  "卡牌清单": [
   "专属招式_Reforging.json",
   "特技(UA)_Tactical Warfare.json",
-  "终结技_Siphon.json",
+  "终结技_Siphon_Robobomb.json",
   "风格_Ambitious.json",
   "风格_Dimensional.json",
   "风格_Engineered.json",
   "风格_Shocking.json",
   "风格_Split-Second.json"
  ],
- "备注": "来源注记:TTS图包;deck47格32角色卡;SLO强化版；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
+ "备注": "来源注记:TTS图包;deck47格32角色卡;SLO强化版；中文名:考据拟译v1[待核](行202,对照表考据节)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步);行323:终结技补全为双面并改名",
  "来源": "官方实卡(TTS图包)",
  "中文名": "金",
  "名称": "Jin"

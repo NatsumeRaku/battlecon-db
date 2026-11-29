@@ -1,0 +1,25 @@
+{
+ "卡类": "形态牌",
+ "名称": "Empowered",
+ "角色": "Dajin",
+ "系列": "流浪者篇-WAN",
+ "角标": "",
+ "数值": {
+  "威力": "+1",
+  "速度": "+1"
+ },
+ "效果": [
+  {
+   "时点": "限定投注",
+   "条件": "对手",
+   "效果": "<p-b>[Opponent] Limited Ante:</p-b> Deactivate a <i-sb>Wish</i-sb> (<i>flip it face-down</i>) to perform its <i-sb>Granted</i-sb> effect."
+  },
+  {
+   "时点": "结束",
+   "条件": "",
+   "效果": "<g-b>End:</g-b> If you have 3 or fewer active <i-sb>Wishes</i-sb>, become <i-sb>Powerless</i-sb>."
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包 misc/nofooter/nofooter_style_4 → wan/dajin/dajin_formcard_2.png(行323 从 nofooter 归位);页脚 DAJIIN (FORM CARD) •WAN;行323新建;卡面右侧印 POWER +1 / PRIORITY +1(形态牌数值修正),按修正值录为 威力+1/速度+1(速度栏=Priority);与 Powerless 互转(End 条件)"
+}

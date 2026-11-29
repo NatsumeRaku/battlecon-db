@@ -1,7 +1,7 @@
 {
  "卡类": "终结技(双面)",
  "名称": {
-  "α面": "[待补]",
+  "α面": "Dehydrate",
   "β面": "Restoring Control"
  },
  "角色": "Neuromille Kei",
@@ -12,10 +12,10 @@
  },
  "数值": {
   "α面": {
-   "距离": "[待补]",
-   "威力": "[待补]",
-   "速度": "[待补]",
-   "韧性": "[待补]"
+   "距离": 1,
+   "威力": 3,
+   "速度": "6<initiative>",
+   "韧性": 3
   },
   "β面": {
    "距离": "X",
@@ -25,10 +25,17 @@
   }
  },
  "台词": {
+  "α面": "\"I must say I do prefer a more sophisticated fluid, but I'm not going to be choosy or anything...\"",
   "β面": "\"I must confess to feeling a tad parched, dear fellow...\""
  },
  "效果": {
-  "α面": [],
+  "α面": [
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "<r-b>Hit:</r-b> Withdraw all <i-sb>Gel</i-sb> for <i-sb>+1 Power</i-sb> each."
+   }
+  ],
   "β面": [
    {
     "时点": "",
@@ -48,5 +55,5 @@
   ]
  },
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包misc/neuromille/neuromille_accessory_1,2.png(β重复1份);页脚KEI •DEV;行321新建(仅β面);α面(zh侧「脱水」)图包未见,数值与效果全部[待补],未从zh回译;β面数值与zh侧(X/1/5▲/0)一致"
+ "备注": "来源注记:α面 TTS图包 misc/neuromille × 现 output/tts-cards/misc/neuromille/neuromille_finisher_a.png(原 misc/nofooter/nofooter_accessory_134,154 重复1份,行323 从 nofooter 归位);β面 misc/nofooter/nofooter_accessory_1,2 → neuromille_finisher 系列;页脚 KEI •DEV;行323补α面(en侧原[待补],zh侧「脱水」数值1/3/6▲/3 与卡面逐项一致);α效果 Hit: Withdraw all Gel for +1 Power each 逐字照录"
 }

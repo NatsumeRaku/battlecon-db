@@ -1,0 +1,18 @@
+{
+ "卡类": "愿望牌",
+ "名称": "Grant Me Swiftness!",
+ "角色": "Dajin",
+ "系列": "流浪者篇-WAN",
+ "角标": "",
+ "数值": {},
+ "台词": "\"Such a speed, to outmatch even the wind!\"",
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<b>Granted:</b> <i-sb>+4 Priority</i-sb>"
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包 misc/nofooter/nofooter_style_10 → wan/dajin/dajin_wishcard_3.png(行323 从 nofooter 归位);页脚 DAJIIN (WISH CARD) •WAN;行323新建(en侧原缺,zh侧「愿望牌」2026-11-24 已建档但效果文本[待核],现补英文原文);Granted 行为愿望被对手 ante 时翻面结算的效果;卡面角色名印作 DAJIIN(三个 i),字符照录"
+}
