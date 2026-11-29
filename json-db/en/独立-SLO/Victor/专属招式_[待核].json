@@ -1,8 +1,8 @@
 {
  "角色": "Victor",
- "角标": "<blue-circle>",
- "名称": "[待核]",
- "卡类": "招式",
+ "角标": "<gray-moon>",
+ "名称": "?",
+ "卡类": "专属招式",
  "系列": "独立-SLO",
  "数值": {
   "距离": "2~3",
@@ -28,6 +28,6 @@
    "效果": "<g-b>End, your attack hit:</g-b> Activate a <i-sb>Suggestion</i-sb>. It is not discarded this beat."
   }
  ],
- "备注": "来源注记:TTS图包;deck50格33+deck44格23两处实读,卡名均印\"?\"[待核];页脚VICTOR·SLO;Guard栏为盾图标未印数值;面板下半为通用Dodge(略)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)",
+ "备注": "来源注记:TTS图包;deck50格33+deck44格23两处实读,卡名均印\"?\"[待核];页脚VICTOR·SLO;Guard栏为盾图标未印数值;面板下半为通用Dodge(略)；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步)；行304改正:按TTS实卡(slo/victor/victor_unique_1)右上为灰新月→卡类由招式改专属招式,角标改<gray-moon>,卡名照录问号(Victor专属招式卡名未印)",
  "来源": "官方实卡(TTS图包)"
 }
