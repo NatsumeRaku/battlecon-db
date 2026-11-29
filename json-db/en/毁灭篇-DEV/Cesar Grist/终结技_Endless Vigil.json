@@ -1,28 +1,54 @@
 {
- "卡类": "终结技",
- "名称": "Endless Vigil",
+ "卡类": "终结技(双面)",
+ "名称": {
+  "α面": "Endless Vigil",
+  "β面": "Level 4 Protocol"
+ },
  "角色": "Cesar Grist",
  "系列": "毁灭篇-DEV",
- "角标": "<star8-alpha>",
  "数值": {
-  "距离": "N/A",
-  "威力": "N/A",
-  "速度": 0,
-  "韧性": 0
- },
- "效果": [
-  {
-   "时点": "",
-   "条件": "",
-   "效果": "Armor 4"
+  "α面": {
+   "距离": "N/A",
+   "威力": "N/A",
+   "速度": 0,
+   "韧性": 0
   },
-  {
-   "时点": "结束",
-   "条件": "",
-   "效果": "<g-b>End:</g-b> Deplete all Threat. For the rest of the duel, double <i>Threat Bonuses</i> from your UA. The next time you have 4+ <i>Threat</i>, you are eliminated."
+  "β面": {
+   "距离": 1,
+   "威力": 7,
+   "速度": "11<initiative>",
+   "韧性": "<stun-shield>"
   }
- ],
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Armor 4"
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End:</g-b> Deplete all Threat. For the rest of the duel, double <i>Threat Bonuses</i> from your UA. The next time you have 4+ <i>Threat</i>, you are eliminated."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Stun Immunity <i>(You can't be stunned, even by the Start trigger on your UA.)</i>"
+   }
+  ]
+ },
+ "台词": {
+  "α面": "\"No rest for the wicked... no rest for me.\"",
+  "β面": "\"Don't underestimate me, child.\""
+ },
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck42_c31；名称:考据拟译v1[待核](行204)；官中名但卡类与zh树不同,疑同卡[待核](行205)；卡类裁定:雪花角标即终结技(行205#9);官中双面终结技为无尽守夜_等级4协议,此卡同名单面[待核]；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准；行213同卡确认=官中双面终结技无尽守夜_等级4协议之α面(护甲4/消耗所有威胁/威胁强化加倍/4+威胁消灭,逐条对应);残留冲突挂账:韧性en=4 vs 官中α=0;行216:d42_c31全卡实读GUARD=0(原录4为误读),与官中α=0一致,B4残留挂账销账；行273时点按图版实读修复(原值误置样式标签)；行273时点修复:原值误置i-sb(卡面斜体小字),改常驻空串/按卡文时点词还原；行311按F_13整页复读(deck42,格375x525)",
- "台词": "\"No rest for the wicked... no rest for me.\""
+ "备注": "来源注记:TTS图包;deck42_c31；名称:考据拟译v1[待核](行204)；官中名但卡类与zh树不同,疑同卡[待核](行205)；行207回退:en树只存官方英文原文(README建库原则1),中文名以对照表考据节为准；行213同卡确认=官中双面终结技无尽守夜_等级4协议之α面;残留冲突挂账:韧性en=4 vs 官中α=0;行216:d42_c31全卡实读GUARD=0;B4残留挂账销账；行273时点按图版实读修复；行311按F_13整页复读(deck42,格375x525);2026-11-30抽检:β面Level 4 Protocol补全(图misc/cesar/cesar_finisher_2,右下β标,1/7/11▲/盾),原单面改双面",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ }
 }
