@@ -5,7 +5,7 @@
   "β面": "<star8-beta>"
  },
  "名称": {
-  "α面": "Wet the Jaws",
+  "α面": "Whet the Jaws",
   "β面": "Embalming Extraction"
  },
  "卡类": "终结技(双面)",
@@ -54,6 +54,6 @@
    "韧性": "<stun-shield>"
   }
  },
- "备注": "行304合并:原 终结技_Wet the Jaws(α单面)与 终结技_Embalming Extraction(β单面)并为双面;同格证据=F_12/c04(misc/luc,α标)与B_42/c04镜像背(β标);α WET THE JAWS 1/5/4▲/0(台词'Such a delicate morsel...'),β EMBALMING EXTRACTION 1/13/0▲/盾(台词'Let's lighten your load...');原α档首条空效果(台词误入)删除,台词移入台词字段;β面Before条件'you were not hit'",
+ "备注": "行304合并:原 终结技_Wet the Jaws(α单面)与 终结技_Embalming Extraction(β单面)并为双面;同格证据=F_12/c04(misc/luc,α标)与B_42/c04镜像背(β标);α WHET THE JAWS 1/5/4▲/0(台词'Such a delicate morsel...'),β EMBALMING EXTRACTION 1/13/0▲/盾(台词'Let's lighten your load...');原α档首条空效果(台词误入)删除,台词移入台词字段;β面Before条件'you were not hit';行353卡名笔误修正:Wet→Whet(实卡图 tts-cards_old tri/lucida/lucida_finisher_1 读作 WHET THE JAWS,磨牙,wet语义不通),zh垂涎磨牙待核",
  "来源": "官方实卡(TTS图包)"
 }
