@@ -14,9 +14,9 @@
   {
    "时点": "命中",
    "条件": "Choose One",
-   "效果": "<r-b>Hit, Choose One:</r-b> Range 1: Push 1~5. Range 2+: Pull 1~2."
+   "效果": "<r-b>Hit, Choose One:</r-b> Range 1: Push 1-5. Range 2+: Pull 1-2."
   }
  ],
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck44_c17;页脚IAXUS •DEV;行277新建"
+ "备注": "来源注记:TTS图包;deck44_c17;页脚IAXUS •DEV;行277新建；行313 deck44(F_09)复读核对:卡名/角标/四值/效果逐字与卡面一致"
 }
