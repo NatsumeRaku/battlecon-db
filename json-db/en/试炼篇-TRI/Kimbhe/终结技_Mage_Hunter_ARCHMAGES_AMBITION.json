@@ -1,0 +1,54 @@
+{
+ "角色": "Kimbhe",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Mage Hunter",
+  "β面": "ARCHMAGE'S AMBITION"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "试炼篇-TRI",
+ "台词": {
+  "α面": "“There was only one end to this fight!”",
+  "β面": "“Better than expected, but still no match for me!”"
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "X is on the <i-sb>Staff</i-sb>."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "<b>Stun Immunity</b>"
+   },
+   {
+    "时点": "前置",
+    "条件": "you are on the Staff",
+    "效果": "<bl-b>Before, you are on the <i-sb>Staff</i-sb>:</bl-b> This attack's Range becomes <i-sb>1~4*</i-sb>."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": "X",
+   "威力": 9,
+   "速度": "9<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "N/A",
+   "威力": 9,
+   "速度": "1<initiative>",
+   "韧性": "<stun-shield>"
+  }
+ },
+ "备注": "行304合并:原 单面Mage Hunter(误),按TTS实卡(finisher_1/2)并为双面;β ARCHMAGE'S AMBITION {'距离': 'N/A', '威力': 9, '速度': '1<initiative>', '韧性': '<stun-shield>'}新增档",
+ "来源": "官方实卡(TTS图包)"
+}
