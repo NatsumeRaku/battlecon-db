@@ -1,0 +1,22 @@
+{
+ "角色": "Gaspar Geddon",
+ "角标": "<green-tri-down>",
+ "名称": "Replicated",
+ "卡类": "风格",
+ "系列": "毁灭篇-DEV",
+ "数值": {
+  "距离": "+0",
+  "威力": "-1",
+  "速度": "-1",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "后置",
+   "条件": "Duplicated inactive, Clone's space unoccupied",
+   "效果": "<bl-b>After, <i-sb>Duplicated</i-sb> inactive, <i-sb>Clone</i-sb>'s space unoccupied:</bl-b> Activate <i-sb>Duplicated</i-sb> and move the Base from this attack to it. <i-sb>Clone</i-sb> becomes an allied fighter that performs the <i-sb>Duplicated</i-sb> Attack Pair after this Attack Step ends."
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行343(2026-11-29):Gaspar旧死灵盗墓卡组系错挂(行1684证伪),删错挂5风格+补克隆机制英文(TTS图dev/gaspar/style_1~7逐字)"
+}
