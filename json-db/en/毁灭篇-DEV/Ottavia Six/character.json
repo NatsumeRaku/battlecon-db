@@ -9,11 +9,16 @@
  "难度": "初级",
  "机制名": "瞄准目标",
  "机制概述": "投注:选择一个数字作为瞄准目标(取代之前的选择)。若对手的下一次投注跳过,投注阶段/步骤结束。锁定目标:当对手的印刷速度与你的瞄准目标相同时,你就锁定目标。展示,锁定目标:+10▲速度。对手不能回避攻击。(若发生一或多次激斗,奥塔维亚能尝试对每一次连续展示步骤中对手展示的每个速度进行锁定目标。)",
- "角标分配": "对人=红<red-diamond>/赛博=橙<orange-pentagon>/爆破=黄<yellow-hexagon>/回跃=绿<green-triangle>/掩蔽=蓝<blue-circle>;终结=α/β",
+ "角标分配": "对人=红<red-diamond>/赛博=橙<orange-pentagon>/爆破=绿<green-tri-down>/回跃=黄<yellow-hexagon>/掩蔽=蓝<blue-circle>;终结=α/β",
  "卡牌清单": [
   "独有招式_Shooter.json",
   "终结技_Extreme Prejudice.json",
-  "状态效果牌_Double Tap.json"
+  "状态效果牌_Double Tap.json",
+  "风格_Anti-Personnel.json",
+  "风格_Snapback.json",
+  "风格_Demolition.json",
+  "风格_Cover.json",
+  "风格_Cybernetic.json"
  ],
  "来源": "待核验",
  "id": "毁灭篇-DEV-奥塔维亚·六",
