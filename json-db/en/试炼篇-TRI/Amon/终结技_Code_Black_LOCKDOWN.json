@@ -1,0 +1,64 @@
+{
+ "角色": "Amon Elcela",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Code Black",
+  "β面": "LOCKDOWN"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "试炼篇-TRI",
+ "台词": {
+  "α面": "I'm moving to Code Black.",
+  "β面": "Sorry, but that's going in the locker."
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "<b>Armor 4</b>"
+   },
+   {
+    "时点": "后置",
+    "条件": "",
+    "效果": "<bl-b>After:</bl-b> Regain 1 Life per point of damage prevented by your Armor."
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End:</g-b> Activate <i-sb>Code Yellow</i-sb> (Lvl 2)."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "<b>Ignore Guard</b>"
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "<r-b>Hit:</r-b> Choose and trash a Style or Base in the Opponent's hand or Discard Pile."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": 1,
+   "威力": 6,
+   "速度": "1<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": "2~5",
+   "威力": 3,
+   "速度": "6<initiative>",
+   "韧性": 0
+  }
+ },
+ "备注": "行304合并:原 终结技_Code Black 单面(误),按TTS实卡(amon_finisher_1/2)并为双面;α 1/6/1▲/0(台'Im moving to Code Black.'),β LOCKDOWN 2~5/3/6▲/0(新增档,台'Sorry, but that's going in the locker.');台词移入台词字段;β为灰八角星=背面",
+ "来源": "官方实卡(TTS图包)"
+}
