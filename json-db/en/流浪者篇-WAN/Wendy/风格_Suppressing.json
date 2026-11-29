@@ -1,19 +1,25 @@
 {
  "角色": "Wendy Thrystle",
- "角标": "",
+ "角标": "<green-tri-down>",
  "名称": "Suppressing",
  "卡类": "风格",
  "系列": "流浪者篇-WAN",
  "效果": [
   {
+   "时点": "当",
+   "条件": "the opponent enters a Target's space",
+   "背景": "灰底",
+   "效果": "<p-b>When the opponent enters a <i-sb>Target</i-sb>'s space,</p-b> <b>Chip 2</b>."
+  },
+  {
    "时点": "",
    "条件": "",
-   "效果": "When the opponent enters a Target's space, Chip 2.. Targets do not Chip when shifting or being placed.."
+   "效果": "<i-sb>Targets</i-sb> do not <b>Chip</b> when shifting or being placed."
   },
   {
    "时点": "结束",
    "条件": "",
-   "效果": "End: Place a Target. WENDY"
+   "效果": "<g-b>End:</g-b> Place a <i-sb>Target</i-sb>."
   }
  ],
  "数值": {
@@ -22,6 +28,6 @@
   "速度": "+1",
   "韧性": "+0"
  },
- "备注": "来源注记:TTS图包;WAN卡表B(f05)格48;页脚WENDY·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入",
+ "备注": "来源注记:TTS图包;WAN卡表B(f05)格48;页脚WENDY·WAN;PaddleOCR照录,装饰字体卡名无疑;行239录入；行303按TTS实卡(F_16_c48)复核:补绿倒三角角标;When段与常驻段拆条、删双句号与页脚WENDY",
  "来源": "官方实卡(TTS图包)"
 }

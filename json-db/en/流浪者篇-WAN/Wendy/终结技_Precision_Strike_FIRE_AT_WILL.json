@@ -6,38 +6,37 @@
  },
  "名称": {
   "α面": "Precision Strike",
-  "β面": "FIRE AT WILL"
+  "β面": "FIRE AT WILL!"
  },
  "卡类": "终结技(双面)",
  "系列": "流浪者篇-WAN",
+ "台词": {
+  "α面": "Three degrees left, and fire!",
+  "β面": "Where's my air support?!"
+ },
  "效果": {
   "α面": [
    {
     "时点": "",
     "条件": "",
-    "效果": "degrees left, and fire!' Stun Immunity, X is a space containing 2 Targets."
+    "效果": "<b>Stun Immunity</b>, X is a space containing <i-sb>2 Targets</i-sb>."
    },
    {
     "时点": "前置",
     "条件": "",
-    "效果": "Before: The opponent cannot Advance or Retreat. a Shift a Target 0-1. WENDY"
+    "效果": "<bl-b>Before:</bl-b> The opponent cannot Advance or Retreat. Shift a <i-sb>Target</i-sb> 0-1."
    }
   ],
   "β面": [
    {
     "时点": "",
     "条件": "",
-    "效果": "\"Where's my air support?!\""
-   },
-   {
-    "时点": "",
-    "条件": "",
-    "效果": "Armor 2. Targets inflict Chip 2 (instead of the usual Chip 1)."
+    "效果": "<b>Armor 2</b>, <i-sb>Targets</i-sb> inflict <b>Chip 2</b> (instead of the usual <b>Chip 1</b>)."
    },
    {
     "时点": "前置",
     "条件": "",
-    "效果": "Before: Place Target C on you. Shift each Target 1-2."
+    "效果": "<bl-b>Before:</bl-b> Place Target C on you. Shift each <i-sb>Target</i-sb> 1-2."
    }
   ]
  },
@@ -45,18 +44,16 @@
   "α面": {
    "距离": "X",
    "威力": 9,
-   "速度": 4,
-   "韧性": "'Three"
+   "速度": "4<initiative>",
+   "韧性": "<stun-shield>"
   },
   "β面": {
    "距离": "N/A",
    "威力": "N/A",
-   "速度": "N/A",
-   "韧性": 2
+   "速度": "2<initiative>",
+   "韧性": 1
   }
  },
- "来源": "官方实卡(TTS图包)",
- "备注": "行303合并:α面+β面按行255背表结论合成一份双面终结技(α=Precision Strike,β=FIRE AT WILL);原两文件拆分存储;数值/文本待TTS逐张复核",
- "α面": "<star8-alpha>",
- "β面": "<star8-beta>"
+ "备注": "行303合并;行303按TTS实卡(F_20_c37 α / accessory_1 β)重录:α X/9/4▲/<stun-shield>(原韧性误存引文碎片'Three、速度4补▲)、β N/A/N/A/2▲/1(原韧性2错);台词移入台词字段;删页脚a WENDY",
+ "来源": "官方实卡(TTS图包)"
 }

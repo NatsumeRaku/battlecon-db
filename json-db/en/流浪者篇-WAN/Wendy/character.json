@@ -1,23 +1,8 @@
 {
- "卡类": "角色",
- "名称": "Wendy",
  "角色": "Wendy Thrystle",
+ "名称": "Wendy",
+ "卡类": "角色",
  "系列": "流浪者篇-WAN",
- "来源": "官方实卡(TTS图包)",
- "备注": "deck3_c10专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格45空、f05格46空、f05格47空、f05格48空、f05格49空;行255:真UA+β入档,旧UA误标已正名为终结技α",
- "卡牌清单": [
-  "专属招式_Spanner.json",
-  "特技(UA)_AIR SUPPORT.json",
-  "终结技_Precision_Strike_FIRE_AT_WILL.json",
-  "配件_目标.json",
-  "风格_Mortar.json",
-  "风格_Sprinting.json",
-  "风格_Suppressing.json",
-  "风格_Targeted.json",
-  "风格_Warning.json"
- ],
- "中文名": "温蒂·瑟斯特",
- "英文全名": "Wendy Thrystle",
- "称号": "Airship Engineer",
- "机制名": "Targets"
+ "备注": "deck3_c10专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格45空、f05格46空、f05格47空、f05格48空、f05格49空;行255:真UA+β入档,旧UA误标已正名为终结技α；行303:英文全名Wendy Thrystle/称号Airship Engineer实卡(F_20_c36)实锤",
+ "来源": "官方实卡(TTS图包)"
 }

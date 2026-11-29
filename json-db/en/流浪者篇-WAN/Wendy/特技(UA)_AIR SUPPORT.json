@@ -8,30 +8,30 @@
   {
    "时点": "",
    "条件": "",
-   "效果": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning."
+   "效果": "Wendy has <i-sb>3 distinct Target Markers</i-sb>. She moves these around the arena to damage opponents and control their positioning."
   },
   {
-   "时点": "",
+   "时点": "初始设置",
    "条件": "",
-   "效果": "Setup: Place Target A on the center of the arena, Target B on the far edge of the arena (behind the opponent), Place Target C in your Depiction Area. It can be placed only by the effect of your Finisher.[待核]"
+   "效果": "Setup: Place Target A on the center of the arena, Target B on the far edge of the arena (behind the opponent), Place Target C in your Depiction Area. It can be placed only by the effect of your Finisher."
   },
   {
-   "时点": "",
-   "条件": "",
-   "效果": "Whenever a Target enters the Opponent's space, the Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, Chip 1."
+   "时点": "每当",
+   "条件": "a Target enters the Opponent's space",
+   "效果": "<p-b>Whenever a Target enters the Opponent's space,</p-b> the Opponent may Advance or Retreat 1 in the direction the <i-sb>Target</i-sb> moved (away from the space the <i-sb>Target</i-sb> left). After this, if the opponent is on a <i-sb>Target</i-sb>, <b>Chip 1</b>."
   },
   {
    "时点": "结束",
    "条件": "",
-   "效果": "End: Shift a Target 1. (Multiple Targets may occupy the same space.)"
+   "效果": "<g-b>End:</g-b> Shift a <i-sb>Target</i-sb> 1. (Multiple <i-sb>Targets</i-sb> may occupy the same space.)"
   }
  ],
- "来源": "官方实卡(TTS图包)",
- "备注": "行255补录(真UA,b07背表实锤);英文卡名装饰字体实读",
  "数值": {
   "距离": "N/A",
   "威力": "N/A",
   "速度": "N/A",
   "韧性": "N/A"
- }
+ },
+ "备注": "行255补录(真UA,b07背表实锤);行303复核:时点归位(初始设置/每当/结束),删[待核]",
+ "来源": "官方实卡(TTS图包)"
 }
