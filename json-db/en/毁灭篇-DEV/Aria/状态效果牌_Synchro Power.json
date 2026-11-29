@@ -19,6 +19,7 @@
    "效果": "<i>(You have <i-sb>+1 Power</i-sb> and <i-sb>+1 Guard</i-sb> for the rest of the duel.)</i>"
   }
  ],
- "备注": "来源注记:TTS图包;deck43_c13;页脚ARIA •DEV;行279新建(zh侧对应「状态效果牌_能量同步」)；行312 deck43(F_22)复读；行331:图包正名——dev/aria/aria_style_6.png 实为本状态牌正面(非风格牌)、aria_accessory_1.png 为其卡背(纯插画中央暗八角星徽记),已改名 aria_statecard_1.png / _卡背/aria_statecard_1_back_art.png;br行331补字段:角标<star8-beta>(卡面左中深灰八角星,取生成源Laser Lattice β面角标)、目标/公开性/移除条件(卡面「for the rest of the duel」),生成自据卡面文本与Laser Lattice β面Start「Trash any number of Droids … for +1 Power and +1 Guard each for the rest of the duel」逐字对应",
- "来源": "官方实卡"
+ "备注": "来源注记:TTS图包;deck43_c13;页脚ARIA •DEV;行279新建(zh侧对应「状态效果牌_能量同步」)；行312 deck43(F_22)复读；行331:图包正名——dev/aria/aria_style_6.png 实为本状态牌正面(非风格牌)、aria_accessory_1.png 为其卡背(纯插画中央暗八角星徽记),已改名 aria_statecard_1.png / _卡背/aria_statecard_1_back_art.png;br行331补字段:角标<star8-beta>(卡面左中深灰八角星,取生成源Laser Lattice β面角标)、目标/公开性/移除条件(卡面「for the rest of the duel」),生成自据卡面文本与Laser Lattice β面Start「Trash any number of Droids … for +1 Power and +1 Guard each for the rest of the duel」逐字对应;行346(2026-11-29):补数量字段(用户裁定:配件含标记/计数物/指示物均须记数量);状态效果牌同名3张(移除一个无人机获得一个对应效果,咏叹特例)",
+ "来源": "官方实卡",
+ "数量": 3
 }
