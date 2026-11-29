@@ -24,14 +24,14 @@
    {
     "时点": "展示",
     "条件": "Steam",
-    "效果": "<b>Reveal, <i-sb>Steam</i-sb>:</b> You are stunned."
+    "效果": "<gy-b>Reveal, <i-sb>Steam</i-sb>:</gy-b> You are stunned."
    }
   ],
   "β面": [
    {
     "时点": "展示",
     "条件": "Ice",
-    "效果": "<b>Reveal, <i-sb>Ice</i-sb>:</b> You are stunned."
+    "效果": "<gy-b>Reveal, <i-sb>Ice</i-sb>:</gy-b> You are stunned."
    },
    {
     "时点": "前置",

@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "Elemental",
-   "效果": "<b>Reveal, Elemental:</b> <i-sb>+0~1 Range</i-sb> and <i-sb>+1 Priority</i-sb>."
+   "效果": "<gy-b>Reveal, Elemental:</gy-b> <i-sb>+0~1 Range</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
    "时点": "后置",

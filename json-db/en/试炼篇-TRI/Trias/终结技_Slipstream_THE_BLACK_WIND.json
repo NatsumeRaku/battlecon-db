@@ -24,7 +24,7 @@
    {
     "时点": "展示",
     "条件": "",
-    "效果": "<b>Reveal:</b> <i-sb>Ignore</i-sb> Priority penalties applied by your Unique Ability."
+    "效果": "<gy-b>Reveal:</gy-b> <i-sb>Ignore</i-sb> Priority penalties applied by your Unique Ability."
    },
    {
     "时点": "前置",
@@ -42,7 +42,7 @@
    {
     "时点": "展示",
     "条件": "",
-    "效果": "<b>Reveal:</b> Deactivate all <i-sb>Embellishments</i-sb>."
+    "效果": "<gy-b>Reveal:</gy-b> Deactivate all <i-sb>Embellishments</i-sb>."
    },
    {
     "时点": "后置",

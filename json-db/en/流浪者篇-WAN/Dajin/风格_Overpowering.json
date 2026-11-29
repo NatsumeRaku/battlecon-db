@@ -13,7 +13,7 @@
   {
    "时点": "展示",
    "条件": "Wish anted",
-   "效果": "<b>Reveal, <i-sb>Wish anted</i-sb>:</b> The opponent cannot Advance or Retreat."
+   "效果": "<gy-b>Reveal, <i-sb>Wish anted</i-sb>:</gy-b> The opponent cannot Advance or Retreat."
   }
  ],
  "数值": {

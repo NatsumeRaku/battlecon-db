@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal, Foresight, Optional:</b> Discard your Base and set a new one from your hand face-up. Continue resolving this attack using the new Base.",
+   "效果": "<gy-b>Reveal, Foresight, Optional:</gy-b> Discard your Base and set a new one from your hand face-up. Continue resolving this attack using the new Base.",
    "可选": true
   }
  ],

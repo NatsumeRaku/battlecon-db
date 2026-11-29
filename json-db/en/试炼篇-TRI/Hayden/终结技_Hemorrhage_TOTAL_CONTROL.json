@@ -24,12 +24,12 @@
    {
     "时点": "展示",
     "条件": "",
-    "效果": "<b>Reveal:</b> <i-sb>+2 Power</i-sb> per held <i-sb>Fury</i-sb>."
+    "效果": "<gy-b>Reveal:</gy-b> <i-sb>+2 Power</i-sb> per held <i-sb>Fury</i-sb>."
    },
    {
     "时点": "展示",
     "条件": "",
-    "效果": "<b>Reveal:</b> <b>Armor 2</b> per held <i-sb>Control</i-sb>."
+    "效果": "<gy-b>Reveal:</gy-b> <b>Armor 2</b> per held <i-sb>Control</i-sb>."
    }
   ],
   "β面": [

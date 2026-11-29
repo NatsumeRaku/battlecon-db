@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "Human",
-   "效果": "<b>Reveal, Human:</b> <i-sb>+3 Priority</i-sb> and suffer <b>Chip 3</b>."
+   "效果": "<gy-b>Reveal, Human:</gy-b> <i-sb>+3 Priority</i-sb> and suffer <b>Chip 3</b>."
   },
   {
    "时点": "结束",

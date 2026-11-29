@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "you are on the Staff",
-   "效果": "<b>Reveal, you are on the <i-sb>Staff</i-sb>:</b> <i-sb>+2 Priority</i-sb>."
+   "效果": "<gy-b>Reveal, you are on the <i-sb>Staff</i-sb>:</gy-b> <i-sb>+2 Priority</i-sb>."
   },
   {
    "时点": "前置",

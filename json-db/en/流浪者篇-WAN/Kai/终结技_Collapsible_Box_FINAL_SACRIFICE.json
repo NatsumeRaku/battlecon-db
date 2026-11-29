@@ -41,7 +41,7 @@
    {
     "时点": "展示",
     "条件": "5 Functions Active",
-    "效果": "<b>Reveal, 5 <i-sb>Functions</i-sb> Active:</b> <i-sb>+15 Power</i-sb>."
+    "效果": "<gy-b>Reveal, 5 <i-sb>Functions</i-sb> Active:</gy-b> <i-sb>+15 Power</i-sb>."
    },
    {
     "时点": "前置",

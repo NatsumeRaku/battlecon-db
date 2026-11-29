@@ -8,12 +8,12 @@
   {
    "时点": "展示",
    "条件": "Conviction",
-   "效果": "<b>Reveal, Conviction:</b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+   "效果": "<gy-b>Reveal, Conviction:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
    "时点": "展示",
    "条件": "no Conviction",
-   "效果": "<b>Reveal, no Conviction:</b> <i-sb>+0~2 Range</i-sb>."
+   "效果": "<gy-b>Reveal, no Conviction:</gy-b> <i-sb>+0~2 Range</i-sb>."
   }
  ],
  "数值": {

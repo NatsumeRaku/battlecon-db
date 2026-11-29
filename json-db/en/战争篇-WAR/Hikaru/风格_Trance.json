@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> Negate bonuses from <i-sb>Elements</i-sb> and return the anted <i-sb>Elements</i-sb> to your supply."
+   "效果": "<gy-b>Reveal:</gy-b> Negate bonuses from <i-sb>Elements</i-sb> and return the anted <i-sb>Elements</i-sb> to your supply."
   },
   {
    "时点": "结束",

@@ -13,7 +13,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> <i-sb>+1 Power</i-sb> and <i-sb>-1 Priority</i-sb> per <i-sb>Recursion</i-sb> on this attack."
+   "效果": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>-1 Priority</i-sb> per <i-sb>Recursion</i-sb> on this attack."
   }
  ],
  "数值": {

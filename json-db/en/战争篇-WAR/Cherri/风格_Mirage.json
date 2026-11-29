@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> The Opponent's <i-sb>Style</i-sb> has <i-sb>+0 Priority</i-sb> instead of its printed value."
+   "效果": "<gy-b>Reveal:</gy-b> The Opponent's <i-sb>Style</i-sb> has <i-sb>+0 Priority</i-sb> instead of its printed value."
   },
   {
    "时点": "后置",

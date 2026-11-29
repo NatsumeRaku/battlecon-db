@@ -14,7 +14,7 @@
   {
    "时点": "展示",
    "条件": "Gold 多于生效佣兵",
-   "效果": "<b>Reveal:</b> If you have more <i>Gold</i> than active <i>Mercenaries</i>, <b>Armor 2</b>. Otherwise, <i-sb>+4 Guard</i-sb>."
+   "效果": "<gy-b>Reveal:</gy-b> If you have more <i>Gold</i> than active <i>Mercenaries</i>, <b>Armor 2</b>. Otherwise, <i-sb>+4 Guard</i-sb>."
   },
   {
    "时点": "前置",

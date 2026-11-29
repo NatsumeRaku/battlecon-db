@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "Priority 4 or less",
-   "效果": "<b>Reveal, Priority 4 or less:</b> Your Priority becomes <i-sb>4</i-sb>."
+   "效果": "<gy-b>Reveal, Priority 4 or less:</gy-b> Your Priority becomes <i-sb>4</i-sb>."
   },
   {
    "时点": "开始",

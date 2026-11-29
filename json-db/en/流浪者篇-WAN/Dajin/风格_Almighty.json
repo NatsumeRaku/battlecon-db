@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "Wish not anted",
-   "效果": "<b>Reveal, <i-sb>Wish not anted</i-sb>:</b> <i-sb>+0~1 Range</i-sb>, <i-sb>+2 Power</i-sb>, and <i-sb>+1 Priority</i-sb>."
+   "效果": "<gy-b>Reveal, <i-sb>Wish not anted</i-sb>:</gy-b> <i-sb>+0~1 Range</i-sb>, <i-sb>+2 Power</i-sb>, and <i-sb>+1 Priority</i-sb>."
   }
  ],
  "数值": {

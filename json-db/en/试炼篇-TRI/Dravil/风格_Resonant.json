@@ -8,12 +8,12 @@
   {
    "时点": "展示",
    "条件": "Ice",
-   "效果": "<b>Reveal, <i-sb>Ice</i-sb>:</b> <i-sb>+1 Power</i-sb> per space between you and the Opponent."
+   "效果": "<gy-b>Reveal, <i-sb>Ice</i-sb>:</gy-b> <i-sb>+1 Power</i-sb> per space between you and the Opponent."
   },
   {
    "时点": "展示",
    "条件": "Steam",
-   "效果": "<b>Reveal, <i-sb>Steam</i-sb>:</b> <i-sb>+1 Priority</i-sb> per space between you and the Opponent."
+   "效果": "<gy-b>Reveal, <i-sb>Steam</i-sb>:</gy-b> <i-sb>+1 Priority</i-sb> per space between you and the Opponent."
   },
   {
    "时点": "命中",

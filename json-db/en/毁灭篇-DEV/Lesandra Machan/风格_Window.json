@@ -14,7 +14,7 @@
   {
    "时点": "展示",
    "条件": "1+ 生效使魔",
-   "效果": "<b>Reveal, 1+ active Familiars:</b> <i-sb>+0~2 Range</i-sb>."
+   "效果": "<gy-b>Reveal, 1+ active Familiars:</gy-b> <i-sb>+0~2 Range</i-sb>."
   },
   {
    "时点": "伤害",

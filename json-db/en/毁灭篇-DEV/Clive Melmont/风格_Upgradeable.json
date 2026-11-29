@@ -14,7 +14,7 @@
   {
    "时点": "展示",
    "条件": "3+ 模块生效",
-   "效果": "<b>Reveal, 3+ <i>Modules</i> active:</b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>."
+   "效果": "<gy-b>Reveal, 3+ <i>Modules</i> active:</gy-b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>."
   },
   {
    "时点": "前置",

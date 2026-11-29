@@ -31,7 +31,7 @@
    {
     "时点": "展示",
     "条件": "3+ Frost held",
-    "效果": "<b>Reveal, 3+ <i-sb>Frost</i-sb> held:</b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+    "效果": "<gy-b>Reveal, 3+ <i-sb>Frost</i-sb> held:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
    },
    {
     "时点": "前置",

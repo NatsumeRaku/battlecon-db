@@ -8,12 +8,12 @@
   {
    "时点": "展示",
    "条件": "Active Player",
-   "效果": "<b>Reveal, Active Player:</b> <b>Ignore Armor</b>."
+   "效果": "<gy-b>Reveal, Active Player:</gy-b> <b>Ignore Armor</b>."
   },
   {
    "时点": "展示",
    "条件": "Reactive Player",
-   "效果": "<b>Reveal, Reactive Player:</b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>."
+   "效果": "<gy-b>Reveal, Reactive Player:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>."
   }
  ],
  "数值": {

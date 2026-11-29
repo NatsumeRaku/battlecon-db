@@ -20,7 +20,7 @@
    {
     "时点": "展示",
     "条件": "",
-    "效果": "<b>Reveal:</b> Deactivate all active <i-sb>Deities</i-sb>. Ignore their effects this beat."
+    "效果": "<gy-b>Reveal:</gy-b> Deactivate all active <i-sb>Deities</i-sb>. Ignore their effects this beat."
    },
    {
     "时点": "结束",

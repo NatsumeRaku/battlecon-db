@@ -8,12 +8,12 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> The Opponent's <i-sb>Style</i-sb> has <i-sb>+0 Range</i-sb>, <i-sb>+0 Power</i-sb>, <i-sb>+0 Priority</i-sb>, and <i-sb>+0 Guard</i-sb> instead of its printed values."
+   "效果": "<gy-b>Reveal:</gy-b> The Opponent's <i-sb>Style</i-sb> has <i-sb>+0 Range</i-sb>, <i-sb>+0 Power</i-sb>, <i-sb>+0 Priority</i-sb>, and <i-sb>+0 Guard</i-sb> instead of its printed values."
   },
   {
    "时点": "展示",
    "条件": "1 Mirror held",
-   "效果": "<b>Reveal, 1 Mirror held:</b> <i-sb>+0 Priority</i-sb>, <b>Ignore Armor</b>."
+   "效果": "<gy-b>Reveal, 1 Mirror held:</gy-b> <i-sb>+0 Priority</i-sb>, <b>Ignore Armor</b>."
   }
  ],
  "数值": {

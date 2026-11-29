@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> Apply the effects of all <i-sb>Rend</i-sb> tokens applied to the Opponent again."
+   "效果": "<gy-b>Reveal:</gy-b> Apply the effects of all <i-sb>Rend</i-sb> tokens applied to the Opponent again."
   }
  ],
  "数值": {

@@ -2,7 +2,7 @@
 import io,json,os,sys
 name=sys.argv[1]
 R='json-db/zh/战争篇-WAR'
-TAG={'<p-b>':'**','</p-b>':'**','<g-b>':'**','</g-b>':'**','<bl-b>':'**','</bl-b>':'**','<r-b>':'**','</r-b>':'**','<o-b>':'**','</o-b>':'**','<b>':'**','</b>':'**','<i-sb>':'*','</i-sb>':'*','<i>':'*','</i>':'*'}
+TAG={'<gy-b>':'**','</gy-b>':'**','<p-b>':'**','</p-b>':'**','<g-b>':'**','</g-b>':'**','<bl-b>':'**','</bl-b>':'**','<r-b>':'**','</r-b>':'**','<o-b>':'**','</o-b>':'**','<b>':'**','</b>':'**','<i-sb>':'*','</i-sb>':'*','<i>':'*','</i>':'*'}
 DISP={'<red-diamond>':'◇','<orange-pentagon>':'⬠','<yellow-hexagon>':'⬡','<green-tri-down>':'▽','<blue-circle>':'○','<gray-moon>':'⬣','<star8-alpha>':'✳','<star8-beta>':'✴','<initiative>':'▲','<stun-shield>':'⬡'}
 def md(s):
     s=str(s)

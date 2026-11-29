@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "3+ Frost held",
-   "效果": "<b>Reveal, 3+ <i-sb>Frost</i-sb> held:</b> The opponent cannot Advance or Retreat."
+   "效果": "<gy-b>Reveal, 3+ <i-sb>Frost</i-sb> held:</gy-b> The opponent cannot Advance or Retreat."
   },
   {
    "时点": "开始",

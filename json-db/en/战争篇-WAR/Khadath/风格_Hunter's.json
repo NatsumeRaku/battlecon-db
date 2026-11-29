@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "Opponent on or adjacent to the Gate",
-   "效果": "<b>Reveal, Opponent on or adjacent to the Gate:</b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+   "效果": "<gy-b>Reveal, Opponent on or adjacent to the Gate:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
   }
  ],
  "数值": {

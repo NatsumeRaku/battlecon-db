@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> <b>Armor 1</b> per <i-sb>Thorn</i-sb> depleted this beat."
+   "效果": "<gy-b>Reveal:</gy-b> <b>Armor 1</b> per <i-sb>Thorn</i-sb> depleted this beat."
   },
   {
    "时点": "后置",

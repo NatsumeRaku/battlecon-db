@@ -19,7 +19,7 @@
    {
     "时点": "展示",
     "条件": "",
-    "效果": "<b>Reveal:</b> Avoid attacks with <i-sb>Priority 5+</i-sb>."
+    "效果": "<gy-b>Reveal:</gy-b> Avoid attacks with <i-sb>Priority 5+</i-sb>."
    },
    {
     "时点": "伤害",

@@ -14,7 +14,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> Cause a Clash. <i-sb>Chip 2</i-sb> if you could not."
+   "效果": "<gy-b>Reveal:</gy-b> Cause a Clash. <i-sb>Chip 2</i-sb> if you could not."
   },
   {
    "时点": "结束",

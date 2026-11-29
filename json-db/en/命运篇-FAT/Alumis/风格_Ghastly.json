@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "You are on the Shadow",
-   "效果": "<b>Reveal, you are on the Shadow:</b> <i-sb>+2 Power</i-sb>."
+   "效果": "<gy-b>Reveal, you are on the Shadow:</gy-b> <i-sb>+2 Power</i-sb>."
   }
  ],
  "数值": {

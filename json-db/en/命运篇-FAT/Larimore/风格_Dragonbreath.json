@@ -13,7 +13,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> -X Guard, where X is your <i-sb>Charge</i-sb>."
+   "效果": "<gy-b>Reveal:</gy-b> -X Guard, where X is your <i-sb>Charge</i-sb>."
   },
   {
    "时点": "结束",

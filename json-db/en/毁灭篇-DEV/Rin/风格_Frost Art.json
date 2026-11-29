@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "",
-   "效果": "<b>Reveal:</b> <i-sb>+1 Priority</i-sb> per <i-sb>Frost</i-sb> in your supply."
+   "效果": "<gy-b>Reveal:</gy-b> <i-sb>+1 Priority</i-sb> per <i-sb>Frost</i-sb> in your supply."
   },
   {
    "时点": "命中",

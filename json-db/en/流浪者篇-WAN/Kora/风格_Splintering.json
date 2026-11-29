@@ -8,7 +8,7 @@
   {
    "时点": "展示",
    "条件": "1+ Thorns depleted this beat",
-   "效果": "<b>Reveal, 1+ <i-sb>Thorns</i-sb> depleted this beat:</b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+   "效果": "<gy-b>Reveal, 1+ <i-sb>Thorns</i-sb> depleted this beat:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
   },
   {
    "时点": "命中",
