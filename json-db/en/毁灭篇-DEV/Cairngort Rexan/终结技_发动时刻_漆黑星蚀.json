@@ -2,12 +2,13 @@
  "角色": "Cairngort Rexan",
  "名称": {
   "α面": "Zero Hour",
-  "β面": ""
+  "β面": "Black Eclipse"
  },
  "卡类": "终结技(双面)",
  "系列": "毁灭篇-DEV",
  "台词": {
-  "α面": "“My curse will consume you!”"
+  "α面": "“My curse will consume you!”",
+  "β面": "“In darkness, all are made equal.”"
  },
  "效果": {
   "α面": [
@@ -24,9 +25,9 @@
   ],
   "β面": [
    {
-    "时点": "",
+    "时点": "命中",
     "条件": "",
-    "效果": "[待核]"
+    "效果": "<r-b>Hit:</r-b> For the rest of the duel, the Opponent's Styles have <i-sb>+0 Range</i-sb>, <i-sb>+0 Power</i-sb>, <i-sb>+0 Priority</i-sb>, and <i-sb>+0 Guard</i-sb> instead of their printed values."
    }
   ]
  },
@@ -39,13 +40,13 @@
   },
   "β面": {
    "距离": 1,
-   "威力": "N/A",
-   "速度": "5<initiative>",
+   "威力": 3,
+   "速度": "7<initiative>",
    "韧性": 0
   }
  },
  "来源": "官方实卡",
- "英文状态": "α面为TTS图包官方原文(F_18_c21);β面(漆黑星蚀)英文名与效果无官方英文源,待补",
+ "英文状态": "α面为TTS图包官方原文(F_18_c21);β面英文名Black Eclipse+效果已补(图cairngort_finisher_2实读2026-11-30),β面数值按图修正威力3速度7(原N/A/5为zh实拍误)",
  "备注": "来源注记:α面TTS图包F_18_c21(行287并入);α面数值N/A/N/A/0<initiative>/0按卡面(速度0-复原为0<initiative>);β面数值沿用zh实拍(埃力格先例);β面英文名[待补]禁回译;行207:en树只存官方英文原文;原单面档终结技_Zero Hour.json已并入本档(行287,备份backup/cairngort-fin-2026-11-28/)",
  "角标": {
   "α面": "<star8-alpha>",

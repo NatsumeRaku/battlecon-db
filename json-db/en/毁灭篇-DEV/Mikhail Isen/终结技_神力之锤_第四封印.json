@@ -2,12 +2,13 @@
  "角色": "Mikhail Isen",
  "名称": {
   "α面": "Magnus Malleus",
-  "β面": ""
+  "β面": "The Fourth Seal"
  },
  "卡类": "终结技(双面)",
  "系列": "毁灭篇-DEV",
  "台词": {
-  "α面": "“No mortal may escape the reach of the Celestials—or of me.”"
+  "α面": "“No mortal may escape the reach of the Celestials—or of me.”",
+  "β面": "“…and thus was heaven torn asunder.”"
  },
  "效果": {
   "α面": [
@@ -20,9 +21,9 @@
   ],
   "β面": [
    {
-    "时点": "",
-    "条件": "",
-    "效果": "[待核]"
+    "时点": "前置",
+    "条件": "no Seals held",
+    "效果": "<bl-b>Before, no Seals held:</bl-b> <i-sb>+7 Power</i-sb>."
    }
   ]
  },
@@ -41,7 +42,7 @@
   }
  },
  "来源": "官方实卡",
- "英文状态": "α面为TTS图包官方原文(deck48_c05,F_18切片视觉复核2026-11-28);β面(第四封印)英文名与效果无官方英文源,待补",
+ "英文状态": "α面为TTS图包官方原文(deck48_c05,F_18切片视觉复核2026-11-28);β面英文名The Fourth Seal+效果已补(图mikhail_finisher_2实读2026-11-30)",
  "备注": "来源注记:α面TTS图包deck48_c05+F_18切片视觉复核(行287并入);α面数值按卡面实读2~4/2/5<initiative>/5(旧单面档速度漏<initiative>已补);【数值冲突挂账】zh实拍α面记1~2/2/5▲/0与TTS卡面2~4/2/5▲/5不符(距离1~2vs2~4、韧性0vs5)——待用户实卡裁定;β面数值沿用zh实拍2026-11-23(埃力格先例);β面英文名[待补]禁回译;行207:en树只存官方英文原文;原单面档终结技_Magnus Malleus.json已并入本档(行287,备份backup/mikhail-fin-2026-11-28/)",
  "角标": {
   "α面": "<star8-alpha>",
