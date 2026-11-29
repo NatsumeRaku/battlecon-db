@@ -1,23 +1,16 @@
 {
  "角色": "Eligor Larington",
  "名称": {
-  "α面": "Lightning Struck",
-  "β面": "Sweet Revenge"
+  "α面": "Sweet Revenge",
+  "β面": "Lightning Struck"
  },
  "卡类": "终结技(双面)",
  "系列": "毁灭篇-DEV",
  "台词": {
-  "β面": "\"I will have my revenge...\""
+  "α面": "\"I will have my revenge...\""
  },
  "效果": {
   "α面": [
-   {
-    "时点": "命中",
-    "条件": "",
-    "效果": "[待核]"
-   }
-  ],
-  "β面": [
    {
     "时点": "",
     "条件": "",
@@ -28,25 +21,32 @@
     "条件": "",
     "效果": "<g-b>Start:</g-b> +X Power. X is 3 times the printed Power of the Opponent's Style and Base."
    }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "[待核]"
+   }
   ]
  },
  "数值": {
   "α面": {
-   "距离": "3~6",
-   "威力": 5,
-   "速度": "6<initiative>",
-   "韧性": 0
-  },
-  "β面": {
    "距离": "1~2",
    "威力": 0,
    "速度": "0<initiative>",
    "韧性": 3
+  },
+  "β面": {
+   "距离": "3~6",
+   "威力": 5,
+   "速度": "6<initiative>",
+   "韧性": 0
   }
  },
  "来源": "官方实卡",
- "英文状态": "β面为TTS图包官方原文(deck42_c55)；α面卡图缺失，效果待补",
- "备注": "[待核] α面效果无官方英文源(TTS deck42 无α卡,仅β面与状态牌)；α面数值沿用zh实卡",
+ "英文状态": "α面为TTS图包官方原文(deck42_c55,右下ⓐ实读SWEET REVENGE)；β面(Lightning Struck)卡图缺失,数值沿用zh实卡,效果待补",
+ "备注": "行311按F_13/c55复读纠正α/β归属:原档误记α=Lightning Struck、β=Sweet Revenge;实拍右下ⓐ=SWEET REVENGE(1~2/0/0▲/3),故α=Sweet Revenge、β=Lightning Struck(3~6/5/6▲/0,[待核])",
  "角标": {
   "α面": "<star8-alpha>",
   "β面": "<star8-beta>"
