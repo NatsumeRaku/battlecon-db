@@ -13,7 +13,7 @@
  "效果": [
   {
    "时点": "命中",
-   "效果": "Spend <i-sb>2 Life</i-sb> for <i-sb>+1 Power</i-sb> and regain <i-sb>Wings</i-sb>.",
+   "效果": "<r-b>Hit, Optional:</r-b> Spend <i-sb>2 Life</i-sb> for <i-sb>+1 Power</i-sb> and regain <i-sb>Wings</i-sb>.",
    "可选": true,
    "条件": ""
   }

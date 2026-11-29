@@ -1,0 +1,59 @@
+{
+ "角色": "Lucida Malephaise",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Wet the Jaws",
+  "β面": "Embalming Extraction"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "试炼篇-TRI",
+ "台词": {
+  "α面": "Such a delicate morsel...",
+  "β面": "Let's lighten your load..."
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "开始",
+    "条件": "",
+    "效果": "<g-b>Start:</g-b> Advance 2."
+   },
+   {
+    "时点": "命中",
+    "条件": "",
+    "效果": "<r-b>Hit:</r-b> Regain all <i-sb>Rend</i-sb>."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "<b>Stun Immunity</b>"
+   },
+   {
+    "时点": "前置",
+    "条件": "you were not hit",
+    "效果": "<bl-b>Before, you were not hit:</bl-b> Advance 1-2."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": 1,
+   "威力": 5,
+   "速度": "4<initiative>",
+   "韧性": 0
+  },
+  "β面": {
+   "距离": 1,
+   "威力": 13,
+   "速度": "0<initiative>",
+   "韧性": "<stun-shield>"
+  }
+ },
+ "备注": "行304合并:原 终结技_Wet the Jaws(α单面)与 终结技_Embalming Extraction(β单面)并为双面;同格证据=F_12/c04(misc/luc,α标)与B_42/c04镜像背(β标);α WET THE JAWS 1/5/4▲/0(台词'Such a delicate morsel...'),β EMBALMING EXTRACTION 1/13/0▲/盾(台词'Let's lighten your load...');原α档首条空效果(台词误入)删除,台词移入台词字段;β面Before条件'you were not hit'",
+ "来源": "官方实卡(TTS图包)"
+}

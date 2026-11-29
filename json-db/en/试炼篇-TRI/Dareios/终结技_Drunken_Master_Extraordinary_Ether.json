@@ -1,0 +1,59 @@
+{
+ "角色": "Dareios Kuel",
+ "角标": {
+  "α面": "<star8-alpha>",
+  "β面": "<star8-beta>"
+ },
+ "名称": {
+  "α面": "Drunken Master",
+  "β面": "Extraordinary Ether"
+ },
+ "卡类": "终结技(双面)",
+ "系列": "试炼篇-TRI",
+ "台词": {
+  "α面": "And for one moment, everything seems to align so completely.",
+  "β面": "Who's ready for another round?!"
+ },
+ "效果": {
+  "α面": [
+   {
+    "时点": "",
+    "条件": "",
+    "效果": "Triggers on your active <i-sb>Drinks</i-sb> are <i-sb>Optional</i-sb> this beat."
+   },
+   {
+    "时点": "前置",
+    "条件": "1+ active <i-sb>Drinks</i-sb>",
+    "效果": "<bl-b>Before:</bl-b> Advance or Retreat 1. Perform this effect an additional time for each active <i-sb>Drink</i-sb>."
+   }
+  ],
+  "β面": [
+   {
+    "时点": "开始",
+    "条件": "",
+    "效果": "<g-b>Start:</g-b> Put any number of <i-sb>Drinks</i-sb> from your Discard Piles into your Supply."
+   },
+   {
+    "时点": "结束",
+    "条件": "",
+    "效果": "<g-b>End, Optional:</g-b> Recover 1-2 <i-sb>Drinks</i-sb> (return them from out of play)."
+   }
+  ]
+ },
+ "数值": {
+  "α面": {
+   "距离": 1,
+   "威力": 7,
+   "速度": "4<initiative>",
+   "韧性": 4
+  },
+  "β面": {
+   "距离": "1~2",
+   "威力": 4,
+   "速度": "5<initiative>",
+   "韧性": 0
+  }
+ },
+ "备注": "行304新增档:原库缺Dareios终结技(挂账项2),按TTS实卡补齐双面;α DRUNKEN MASTER 1/7/4▲/4(F_12/c09,右下α标),β EXTRAORDINARY ETHER 1~2/4/5▲/0(B_42/c09镜背,右下β标);台词移入台词字段;β面效果二为End,Optional;α面'1+ active Drinks'为条件,附加次数按每张active Drink叠加",
+ "来源": "官方实卡(TTS图包)"
+}
