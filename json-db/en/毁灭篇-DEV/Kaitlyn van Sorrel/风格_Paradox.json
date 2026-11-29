@@ -1,0 +1,27 @@
+{
+ "角色": "Kaitlyn van Sorrel",
+ "角标": "<orange-pentagon>",
+ "名称": "Paradox",
+ "卡类": "风格",
+ "系列": "毁灭篇-DEV",
+ "数值": {
+  "距离": "+0~1",
+  "威力": "+0",
+  "速度": "-1",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "每当",
+   "条件": "the Opponent would Advance or Retreat",
+   "效果": "<p-b>Whenever</p-b> the Opponent would Advance or Retreat, they do the other instead."
+  },
+  {
+   "时点": "结束",
+   "条件": "",
+   "效果": "<g-b>End:</g-b> Place a <i-sb>Wormhole</i-sb> in your space. Retreat 1."
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行345(2026-11-29):Kaitlyn虫洞机制纠错——删木偶师错挂(5风格+人偶+Claw)+补虫洞5风格(TTS图dev/kaitlyn/style_1~5)"
+}

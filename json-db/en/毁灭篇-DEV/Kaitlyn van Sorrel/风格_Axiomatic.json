@@ -1,0 +1,22 @@
+{
+ "角色": "Kaitlyn van Sorrel",
+ "角标": "<blue-circle>",
+ "名称": "Axiomatic",
+ "卡类": "风格",
+ "系列": "毁灭篇-DEV",
+ "数值": {
+  "距离": "+1~3",
+  "威力": "+0",
+  "速度": "+1",
+  "韧性": "+0"
+ },
+ "效果": [
+  {
+   "时点": "命中",
+   "条件": "",
+   "效果": "<r-b>Hit:</r-b> Advance or Retreat 1. If you Advanced, place a <i-sb>Wormhole</i-sb> in an unoccupied space."
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "行345(2026-11-29):Kaitlyn虫洞机制纠错——删木偶师错挂(5风格+人偶+Claw)+补虫洞5风格(TTS图dev/kaitlyn/style_1~5)"
+}
