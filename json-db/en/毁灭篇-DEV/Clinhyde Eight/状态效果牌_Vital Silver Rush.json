@@ -1,0 +1,22 @@
+{
+ "卡类": "状态效果牌",
+ "名称": "Vital Silver Rush",
+ "角色": "Clinhyde Eight",
+ "系列": "毁灭篇-DEV",
+ "角标": "",
+ "数值": {
+  "距离": "N/A",
+  "威力": "N/A",
+  "速度": "N/A",
+  "韧性": "shield"
+ },
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<i>(<b>Armor 3</b> for the rest of the duel.)</i>"
+  }
+ ],
+ "来源": "官方实卡",
+ "备注": "来源注记:TTS图包;deck43_c18;装饰字体卡名实读；行209误判已纠:行210用户裁定c19=埃力格·拉灵顿;行267图证:TTS图包deck43_c18标题带放大4-6倍逐字目识;卡面实读VITAL SILVER RUSH,旧OCR误作Vital Silcer Rush；行273时点修复:原值误置<i-sb>(卡面斜体小字),改常驻空串/按卡文时点词还原;疑错置；行312 deck43(F_22)复读；行312归属纠正:Eligor Larington→Clinhyde Eight。依据:卡文「Armor 3 for the rest of the duel」与Clinhyde终结技Vital Silver Infusion的后置「For the rest of the duel, you have Armor 3.」逐字一致;Enligor侧仅Lightning Struck一张状态牌"
+}

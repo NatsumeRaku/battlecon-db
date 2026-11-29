@@ -1,0 +1,22 @@
+{
+ "卡类": "状态效果牌",
+ "名称": "Ritherwhyte Rush",
+ "角色": "Sarafina",
+ "系列": "毁灭篇-DEV",
+ "角标": "",
+ "数值": {
+  "距离": "+0~2",
+  "威力": "N/A",
+  "速度": "N/A",
+  "韧性": "N/A"
+ },
+ "效果": [
+  {
+   "时点": "",
+   "条件": "",
+   "效果": "<i>(<i-sb>+0~2 Range</i-sb> for the rest of the duel.)</i>"
+  }
+ ],
+ "来源": "官方实卡(TTS图包)",
+ "备注": "来源注记:TTS图包;deck43_c17;卡名未识读(rapidocr旧名Kiteredge Rush),效果照录PaddleOCR;行267图证:TTS图包deck43_c17标题带放大4-6倍逐字目识;卡面实读RITHERWHYTE RUSH,旧OCR误作Kiteredge Rush；行273时点修复:原值误置<i-sb>(卡面斜体小字),改常驻空串/按卡文时点词还原；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步);行295归属归位:自多人模式迁入;判据:效果与zh克林海德「瑞泽怀特急涌」逐字吻合(+0~2距离/整场对决),炼金烧瓶立绘；行312 deck43(F_22)复读；行312归属纠正:Clinhyde Eight→Sarafina。依据:卡文「+0~2 Range for the rest of the duel」与Sarafina终结技Ritherwhyte Infusion的后置效果逐字一致(For the rest of the duel, +0~2 Range...),且本条与Sarafina已有状态牌Ritherwhyte Infused同源"
+}

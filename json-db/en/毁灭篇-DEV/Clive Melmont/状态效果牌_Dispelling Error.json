@@ -14,9 +14,9 @@
   {
    "时点": "",
    "条件": "",
-   "效果": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers."
+   "效果": "<i>(Next beat, prevent all of the Opponent's <g-b>Start</g-b>, <bl-b>Before</bl-b>, <r-b>Hit</r-b>, <r-b>Damage</r-b>, and <bl-b>After</bl-b> triggers.)</i>"
   }
  ],
  "来源": "官方实卡(TTS图包)",
- "备注": "来源注记:TTS图包;deck43_c20;PaddleOCR实读(原rapidocr误读Dwelling Error)；行273时点修复:原值误置<i-sb>(卡面斜体小字),改常驻空串/按卡文时点词还原；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步);行295归属归位:自多人模式迁入;判据:机械装甲立绘;System Reboot/模块牌体系,防触发主题"
+ "备注": "来源注记:TTS图包;deck43_c20;PaddleOCR实读(原rapidocr误读Dwelling Error)；行273时点修复:原值误置<i-sb>(卡面斜体小字),改常驻空串/按卡文时点词还原；行291来源校正:非DEV无实体卡只有TTS图包,官方实卡→官方实卡(TTS图包)(与zh树同步);行295归属归位:自多人模式迁入;判据:机械装甲立绘;System Reboot/模块牌体系,防触发主题；行312 deck43(F_22)复读"
 }

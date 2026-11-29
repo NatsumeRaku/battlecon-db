@@ -12,9 +12,9 @@
   {
    "时点": "",
    "条件": "",
-   "效果": "(You have <i-sb>+1 Power</i-sb> and <i-sb>+1 Guard</i-sb> for the rest of the duel.)"
+   "效果": "<i>(You have <i-sb>+1 Power</i-sb> and <i-sb>+1 Guard</i-sb> for the rest of the duel.)</i>"
   }
  ],
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck43_c13;页脚ARIA •DEV;行279新建(zh侧对应「状态效果牌_能量同步」)"
+ "备注": "来源注记:TTS图包;deck43_c13;页脚ARIA •DEV;行279新建(zh侧对应「状态效果牌_能量同步」)；行312 deck43(F_22)复读"
 }
