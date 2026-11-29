@@ -18,7 +18,7 @@
    },
    {
     "时点": "当",
-    "条件": "",
+    "条件": "you are hit",
     "效果": "<p-b>When</p-b> you are hit, regain a <i>Petrify</i>."
    },
    {
