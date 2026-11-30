@@ -1,6 +1,6 @@
 {
  "卡类": "风格",
- "名称": "Drinking Rain",
+ "名称": "Driving Rain",
  "角色": "Gar",
  "系列": "毁灭篇-DEV",
  "角标": "<orange-pentagon>",
@@ -18,5 +18,5 @@
   }
  ],
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck44_c01;页脚GAR •DEV;行314新建(en侧原缺,zh侧对应「风格_驾雨」)"
+ "备注": "来源注记:TTS图包;deck44_c01;页脚GAR •DEV;行314新建(en侧原缺,zh侧对应「风格_驾雨」) 2026-11-30 DEV风格核验:卡名Drinking Rain→Driving Rain(图gar_style_1实读DRIVING RAIN,OCR+目识双核)"
 }

@@ -1,6 +1,6 @@
 {
  "卡类": "风格",
- "名称": "Seism",
+ "名称": "Seismic",
  "角色": "Iaxus the Shattered",
  "系列": "毁灭篇-DEV",
  "角标": "<green-tri-down>",
@@ -18,5 +18,5 @@
   }
  ],
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck44_c18;页脚IAXUS •DEV;行277新建；行313 deck44(F_09)复读核对:卡名/角标/四值/效果逐字与卡面一致"
+ "备注": "来源注记:TTS图包;deck44_c18;页脚IAXUS •DEV;行277新建；行313 deck44(F_09)复读核对:卡名/角标/四值/效果逐字与卡面一致 2026-11-30 DEV风格核验:卡名Seism→Seismic(图iaxus_style_4实读SEISMIC,OCR+目识双核)"
 }
