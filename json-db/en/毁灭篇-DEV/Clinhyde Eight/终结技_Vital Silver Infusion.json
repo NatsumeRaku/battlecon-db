@@ -2,7 +2,7 @@
  "卡类": "终结技(双面)",
  "名称": {
   "α面": "Vital Silver Infusion",
-  "β面": "Ritherwyte Infusion"
+  "β面": "Ritherwhyte Infusion"
  },
  "角色": "Clinhyde Eight",
  "系列": "毁灭篇-DEV",
@@ -51,7 +51,7 @@
   "β面": "\"Psionics boost... this one's my last resort.\""
  },
  "来源": "官方实卡",
- "备注": "来源注记:TTS图包;deck42_c36(整页F_13,3750x3675,格375x525);行305按卡面重录:RANGE1~2/POWER3/PRIORITY3▲/GUARD盾形;卡名卡面实读VITAL SILVER INFUSION,原档误作Vital Silencer Infusion;行305卡类由专属招式改终结技;2026-11-30抽检:β面Ritherwyte Infusion补全(图misc/clinhyde/clinhyde_finisher_2,右下β标,1~2/3/4▲/盾),原单面改双面;注:FAT Sarafina同名卡拼作Ritherwhyte(whyte),此处卡面实读RITHERWYTE(wyte)拼写互异[待核]",
+ "备注": "来源注记:TTS图包;deck42_c36(整页F_13,3750x3675,格375x525);行305按卡面重录:RANGE1~2/POWER3/PRIORITY3▲/GUARD盾形;卡名卡面实读VITAL SILVER INFUSION,原档误作Vital Silencer Infusion;行305卡类由专属招式改终结技;2026-11-30抽检:β面Ritherwhyte Infusion补全(图misc/clinhyde/clinhyde_finisher_2,右下β标,1~2/3/4▲/盾),原单面改双面;拼写核实:卡名逐字母实读RITHERWHYTE(有h,视觉两次一致),页脚CLINHYDE·DEV,效果含Deactivate all Stims确认属Clinhyde,更正原录Ritherwyte(无h)笔误;注:FAT Sarafina亦有终结技Ritherwhyte Infusion(1~3/3/4/0,效果Regain 2 life),两角色同名不同卡,系设计,勿判重",
  "角标": {
   "α面": "<star8-alpha>",
   "β面": "<star8-beta>"
