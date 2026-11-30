@@ -20,15 +20,16 @@
  },
  "卡牌清单": [
   "独有招式_Frenzy.json",
-  "刺激剂牌_Crizma Infusion.json",
-  "刺激剂牌_Ehrlite Infusion.json",
-  "刺激剂牌_Hyaline Infusion.json",
-  "终结技_Vital Silver Infusion.json",
   "风格_Diffusion.json",
   "风格_Gravity.json",
   "风格_Phase.json",
   "风格_Shock.json",
-  "风格_Toxic.json"
+  "风格_Toxic.json",
+  "终结技_Vital Silver Infusion.json",
+  "状态效果牌_Vital Silver Rush.json",
+  "刺激剂牌_Crizma Infusion.json",
+  "刺激剂牌_Ehrlite Infusion.json",
+  "刺激剂牌_Hyaline Infusion.json"
  ],
  "id": "毁灭篇-DEV-克林海德·八",
  "来源": "官方实卡",

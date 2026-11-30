@@ -1,6 +1,6 @@
 {
   "卡类": "切换牌",
-  "名称": "Endrbyt's Switch",
+  "名称": "安德伯特之切换",
   "角色": "安德伯特",
   "系列": "毁灭篇-DEV",
   "角标": "<purple-star>",
@@ -12,16 +12,16 @@
   },
   "效果": [
     {
-      "时点": "持续",
+      "时点": "展示",
       "条件": "",
-      "效果": "Spend Force equal to your life to replace your attack with your Finisher, remove this card from play and pick up your Base."
+      "效果": "<gy-b>展示：</gy-b>支付与你生命相等的 <i-sb>能量</i-sb>，以你的 <i-sb>终结技</i-sb>替换本次攻击，将此牌移除游戏，并拾取你的 <i-sb>招式</i-sb>。"
     },
     {
       "时点": "结束",
       "条件": "",
-      "效果": "<g-b>End:</g-b> Regain a Force. You may flip both your Finisher and Mode to their reverse sides."
+      "效果": "<g-b>结束：</g-b>回收一个 <i-sb>能量</i-sb>。你可以将你的 <i-sb>终结技</i-sb>和 <i-sb>形态</i-sb>都翻到反面。"
     }
   ],
-  "来源": "待核验",
-  "备注": ""
+  "来源": "考据拟译",
+  "备注": "2026-11-30翻译:英文原卡Endrbyt's Switch,名称安德伯特之切换(行204拟译[待核]),效果照译;首条时点持续→展示(对齐en侧,卡印Reveal)"
 }

@@ -4,5 +4,16 @@
  "卡类": "角色",
  "系列": "流浪者篇-WAN",
  "备注": "deck3_c7专属招式录入时建档;英文全名/称号待补；中文名:考据拟译v1[待核](行202,对照表考据节)；行239:TTS图包(f04/f05)补录英文全名/称号/UA/风格,缺名格:f05格30空、f05格31空、f05格32空、f05格33空、f05格34空;行255:真UA+β入档,旧UA误标已正名为终结技α；行303:英文全名Kora Sev Travae实卡(kora_reference_1页脚)实锤;专属招式卡名Tares正名(原Japes误录)",
- "来源": "官方实卡(TTS图包)"
+ "来源": "官方实卡(TTS图包)",
+ "卡牌清单": [
+  "特技(UA)_DESERT'S EMBRACE.json",
+  "独有招式_Tares.json",
+  "风格_Barbed.json",
+  "风格_Bristling.json",
+  "风格_Poisonous.json",
+  "风格_Sandstorm.json",
+  "风格_Splintering.json",
+  "终结技_Desert_Rose_QUEEN_OF_PAIN.json",
+  "配件_毒刺.json"
+ ]
 }

@@ -11,16 +11,17 @@
  "英文": "Sarafina Vanedran",
  "称号": "Magister",
  "卡牌清单": [
-  "独有招式_Field.json",
   "特技(UA)_Holoprojection.json",
-  "状态效果牌_Ritherwhyte Infused.json",
-  "终结技_Fulminating Vortex.json",
-  "终结技_Ritherwhyte Infusion.json",
+  "独有招式_Field.json",
   "风格_Hollow.json",
   "风格_Implosion.json",
   "风格_Locus.json",
   "风格_Silver.json",
-  "风格_Tactical.json"
+  "风格_Tactical.json",
+  "终结技_Fulminating Vortex.json",
+  "终结技_Ritherwhyte Infusion.json",
+  "状态效果牌_Ritherwhyte Infused.json",
+  "状态效果牌_Ritherwhyte Rush.json"
  ],
  "中文名": "萨拉菲娜·范纳德兰"
 }
