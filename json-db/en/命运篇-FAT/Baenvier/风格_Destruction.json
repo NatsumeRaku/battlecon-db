@@ -14,9 +14,9 @@
  "数值": {
   "距离": "+0",
   "威力": "+1",
-  "速度": "+1",
+  "速度": "+0",
   "韧性": "+0"
  },
- "备注": "行303二核:按TTS实卡逐字重录(原稿\"ignores Soak and Stun Guard\"作废);本卡在切片中被归为accessory_1",
+ "备注": "行303二核:按TTS实卡逐字重录(原稿\"ignores Soak and Stun Guard\"作废);本卡在切片中被归为accessory_1 2026-11-30 SLO/TRI/FAT风格核验:速度+1→+0(图baenvier_style_5 OCR实读PRIORITY+0)",
  "来源": "官方实卡(TTS图包)"
 }
