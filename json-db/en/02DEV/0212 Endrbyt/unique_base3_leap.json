@@ -5,8 +5,8 @@
  "series": "DEV",
  "crest": "<gray-moon>",
  "stats": {
-  "range": "3~5",
-  "power": 4,
+  "range": "3~5*",
+  "power": 3,
   "speed": 2,
   "guard": 3
  },

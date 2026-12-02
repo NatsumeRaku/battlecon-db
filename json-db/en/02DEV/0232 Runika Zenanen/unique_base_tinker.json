@@ -7,7 +7,7 @@
  "stats": {
   "range": 1,
   "power": 3,
-  "speed": 5,
+  "speed": 3,
   "guard": 3
  },
  "effects": [

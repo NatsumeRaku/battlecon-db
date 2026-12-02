@@ -7,8 +7,8 @@
  "stats": {
   "range": 1,
   "power": 4,
-  "speed": 4,
-  "guard": "shield"
+  "speed": 0,
+  "guard": "<stun-shield>"
  },
  "effects": [
   {

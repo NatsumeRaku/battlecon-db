@@ -6,7 +6,7 @@
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~5",
-  "power": 5,
+  "power": 3,
   "speed": 3,
   "guard": 2
  },
