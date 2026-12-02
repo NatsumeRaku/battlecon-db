@@ -16,7 +16,7 @@
    "text": "<g-b>End:</g-b> Activate a Fate in your Spread. If you do, perform its Flip Trigger. After this, if 6 Fates are active, shufle all Fates from your Spread, except the one you just activated, into your Fate Deck. Then, deal 5 new cards in a line into your Spread, in whichever positions you choose. They are inactive."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Raritti and Opponents cannot look at the face sides of her inactive Fates or the cards remaining in her Fate Deck unless told to do so. Raritti cannot rearrange her Fates unless told to do so."
   }

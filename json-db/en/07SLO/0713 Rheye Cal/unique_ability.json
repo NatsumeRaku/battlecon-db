@@ -17,12 +17,12 @@
    "background": "Orange Bar"
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "If an Opponent enters a Talisman's space, turn it face-up, perform its effect, then trash it."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Opponents cannot look at Talismans in your supply or face-down Talismans on the board."
   }

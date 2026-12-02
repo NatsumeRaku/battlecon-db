@@ -16,7 +16,7 @@
    "text": "<gy-b>Recycle:</gy-b> Put any Suggestions in Discard Pile 2 into your supply. Put any Suggestions in Discard Pile 1 into Discard Pile 2. Put any active Suggestions into Discard Pile 1. Then, you may activate a Suggestion."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "While a Suggestion is in your discard piles, it is inactive and cannot be activated. Suggestions put into your supply are inactive."
   }

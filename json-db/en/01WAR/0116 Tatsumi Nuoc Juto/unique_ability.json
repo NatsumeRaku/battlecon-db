@@ -11,7 +11,7 @@
    "text": "<b>Setup:</b> Place Juto in your space."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Tatsumi gains stats and effects passively based on Juto's positioning on the arena. · Behind Tatsumi: +0~1 Range, <i-sb>+1 Power</i-sb>. On Tatsumi's space: <b>Armor 3</b>. · Between Tatsumi and Opponent: <i-sb>+4 Guard</i-sb>. On or behind Opponent: <i-sb>+1 Priority</i-sb>."
   },
@@ -22,7 +22,7 @@
    "background": "Gray Bar"
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "(In Multiplayer, it is possible that Juto may provide multiple bonuses simultaneously.)"
   }

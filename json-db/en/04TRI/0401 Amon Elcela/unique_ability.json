@@ -12,7 +12,7 @@
    "text": "<b>Setup:</b> Activate Code White (Lvl 0). Your other Danger Levels are inactive."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one."
   },

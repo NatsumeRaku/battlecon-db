@@ -11,7 +11,7 @@
    "text": "<b>Setup:</b> Activate Level 0. Your other Levels are inactive. Deplete all Trance."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Level Up: Level Up by activating g the next Level in sequence (o → 1 > 2 →3 > 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one."
   },

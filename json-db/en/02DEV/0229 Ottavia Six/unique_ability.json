@@ -12,7 +12,7 @@
    "background": "Orange Bar"
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Locked On: While the Opponent's printed Priority matches your Target Lock, you are Locked On."
   },
@@ -22,7 +22,7 @@
    "text": "<gy-b>Reveal, Locked On:</gy-b> +10- Priority. The opponent cannot avoid attacks."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)."
   }

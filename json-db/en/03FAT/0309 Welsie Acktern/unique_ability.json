@@ -22,7 +22,7 @@
    "text": "<r-b>Hit:</r-b> Regain a Recursion, placing it on your Attack."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Recursion: P Recursion cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your Decisions, Recursions on that pair follow the cards."
   }

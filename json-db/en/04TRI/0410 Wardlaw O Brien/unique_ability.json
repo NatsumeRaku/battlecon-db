@@ -10,12 +10,12 @@
    "text": "<b>Setup:</b> Laugh raucously and insult the Opponent."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, <b>Chip 2</b>."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead <b>Chip 2</b>."
   },

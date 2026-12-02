@@ -17,7 +17,7 @@
    "background": "Orange Bar"
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: <i-sb>-2 Guard</i-sb> (treat negative Guard as 0). Evil Wind: 1 Priority. Evil Fire: 1 Power."
   }

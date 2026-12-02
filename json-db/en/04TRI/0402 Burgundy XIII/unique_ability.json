@@ -22,7 +22,7 @@
    "text": "<g-b>End:</g-b> Place a Paint in your current space. (Limit of one Paint per space)."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "I"
   }

@@ -22,7 +22,7 @@
    "text": "<g-b>End:</g-b> Withdraw a Wisp on an opponent for <b>Chip 1</b>. Starting With the Wisp nearest to the opponent, shift each Wisp 1 towards the opponent, but not onto another Wisp."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "ASIN dSIM"
   }

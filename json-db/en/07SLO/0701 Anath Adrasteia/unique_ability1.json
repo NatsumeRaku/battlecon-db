@@ -16,7 +16,7 @@
    "text": "<gy-b>Recycle:</gy-b> Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive."
   }

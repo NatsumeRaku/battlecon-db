@@ -11,7 +11,7 @@
    "text": "<b>Setup:</b> You have all of your Unique Bases. Select 7 Bases to form your initial hand. The remaining Bases are put into your Stockpile."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles."
   }

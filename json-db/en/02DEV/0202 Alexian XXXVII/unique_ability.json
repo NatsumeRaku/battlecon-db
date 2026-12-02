@@ -11,7 +11,7 @@
    "text": "<b>Setup:</b> You have 1 Chivalry. Deplete all remaining Chivalry."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "[Opponent] Ante: Spend one of Alexian's Chivalry for <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
   },

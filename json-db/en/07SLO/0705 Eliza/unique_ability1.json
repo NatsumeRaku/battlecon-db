@@ -11,12 +11,12 @@
    "text": "<b>Setup:</b> All of your Genres are active."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "You cannot activate a Genre that was deactivated this beat."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Your attacks have the triggers on your active Genres."
   },

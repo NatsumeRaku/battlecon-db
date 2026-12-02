@@ -22,12 +22,12 @@
    "text": "<g-b>End, Wings Depleted, Choose One:</g-b>"
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "· Regain 1 Force."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "Spend 3 Force to regain your Wings."
   }

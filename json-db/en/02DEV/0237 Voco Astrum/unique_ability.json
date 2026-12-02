@@ -11,7 +11,7 @@
    "text": "<b>Setup:</b> All Zombies are in your supply. You are Playing Solo."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "(Each space can contain only one Zombie.)"
   }

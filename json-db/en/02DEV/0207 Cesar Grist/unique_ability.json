@@ -16,22 +16,22 @@
    "text": "<g-b>Start:</g-b> Perform an effect based on the amount of Threat you have."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "0 Threat: No benefits."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "1 Threat: <i-sb>+1 Power</i-sb>, <i-sb>+2 Guard</i-sb> 2 Threat: <i-sb>+2 Power</i-sb>, <i-sb>+4 Guard</i-sb>."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "3 Threat: <i-sb>+3 Power</i-sb>, Stun Immunity."
   },
   {
-   "timing": "持续",
+   "timing": "Ongoing",
    "condition": "",
    "text": "4+ Threat: You cannot avoid attacks. Become stunned."
   },
