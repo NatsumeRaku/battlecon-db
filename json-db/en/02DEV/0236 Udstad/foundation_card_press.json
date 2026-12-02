@@ -1,10 +1,10 @@
 {
  "fighter": "Udstad",
- "name": "Swift",
+ "name": "Press",
  "category": "Foundation Card",
  "series": "DEV",
  "stats": {
-  "range": "1~4",
+  "range": "1~2",
   "power": 1,
   "speed": 0,
   "guard": 0
@@ -13,7 +13,7 @@
   {
    "timing": "",
    "condition": "",
-   "text": "<i-sb>Ignore Guard</i-sb>"
+   "text": "<i-sb>Limited Ante:</i-sb> Trash 1 Force to give a Platform +2 Guard."
   }
  ],
  "source": "Official Card (Scan)"

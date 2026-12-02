@@ -7,7 +7,7 @@
   "range": "+0",
   "power": "+2",
   "speed": "3<initiative>",
-  "guard": 0
+  "guard": 4
  },
  "effects": [
   {

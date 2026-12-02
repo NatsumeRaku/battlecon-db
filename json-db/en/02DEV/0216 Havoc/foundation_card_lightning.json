@@ -4,7 +4,7 @@
  "category": "Foundation Card",
  "series": "DEV",
  "stats": {
-  "range": "3~6",
+  "range": "3~6*",
   "power": "+2"
  },
  "effects": [

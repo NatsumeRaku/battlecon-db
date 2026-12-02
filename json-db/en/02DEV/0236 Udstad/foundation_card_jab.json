@@ -5,7 +5,7 @@
  "series": "DEV",
  "stats": {
   "range": "1~2",
-  "power": 5,
+  "power": 3,
   "speed": 0,
   "guard": 0
  },

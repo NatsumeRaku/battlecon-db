@@ -9,7 +9,7 @@
   "range": "0~1",
   "power": 1,
   "speed": "3<initiative>",
-  "guard": "N/A"
+  "guard": "<stun-shield>"
  },
  "effects": [
   {
