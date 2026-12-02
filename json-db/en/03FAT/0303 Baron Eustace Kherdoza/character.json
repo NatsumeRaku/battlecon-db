@@ -10,15 +10,16 @@
  "name_en": "Lord Eustace",
  "title": "The Frozen Baron",
  "card_list": [
-  "style2_cross|030307.json",
+  "unique_base_cross|030311.json",
   "unique_ability|030301b.json",
   "finisher_a_bone_breaker|030305.json",
   "style3_barons|030308.json",
   "style5_elementary|030310.json",
   "style1_frigid|030306.json",
-  "_风格_Frostbite.json",
+  "style2_frostbite|030307.json",
   "style4_ivory|030309.json",
-  "finisher_b_rime_blitzer_back|030305b.json"
+  "finisher_b_rime_blitzer_back|030305b.json",
+  "_noncard_component_Frostflow.json"
  ],
  "name_zh": "尤斯提斯勋爵",
  "id": "0303"
