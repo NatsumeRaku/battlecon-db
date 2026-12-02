@@ -21,7 +21,7 @@
   "range": "X",
   "power": 5,
   "speed": 1,
-  "guard": "St."
+  "guard": "<stun-shield>"
  },
  "source": "Official Card (TTS Mod)",
  "id": "040911"
