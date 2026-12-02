@@ -3,10 +3,10 @@
  "name": "Thorn",
  "category": "Noncard Component",
  "series": "WAN",
- "kind": "Marker",
+ "kind": "Counter",
  "effects": "",
  "count": 3,
- "shape": "Square",
+ "shape": "Pentagon",
  "source": "Official Card (TTS Mod)",
  "id": "050798"
 }

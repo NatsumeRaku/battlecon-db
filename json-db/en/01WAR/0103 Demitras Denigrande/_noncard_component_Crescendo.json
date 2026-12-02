@@ -3,10 +3,10 @@
  "name": "Crescendo",
  "category": "Noncard Component",
  "series": "WAR",
- "kind": "Counter",
+ "kind": "Token",
  "effects": "",
  "count": 2,
- "shape": "Pentagon",
+ "shape": "Round",
  "source": "Official Card (TTS Mod)",
  "id": "010398"
 }

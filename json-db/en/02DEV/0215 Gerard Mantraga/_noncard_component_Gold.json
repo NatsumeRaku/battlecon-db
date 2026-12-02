@@ -3,10 +3,10 @@
  "name": "Gold",
  "category": "Noncard Component",
  "series": "DEV",
- "kind": "Token",
+ "kind": "Counter",
  "effects": "",
  "count": 4,
- "shape": "Round",
+ "shape": "Pentagon",
  "source": "Official Card (TTS Mod)",
  "id": "021598"
 }

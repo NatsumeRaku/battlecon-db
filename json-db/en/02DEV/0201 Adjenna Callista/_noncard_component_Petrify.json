@@ -3,10 +3,10 @@
  "name": "Petrify",
  "category": "Noncard Component",
  "series": "DEV",
- "kind": "Token",
+ "kind": "Counter",
  "effects": "",
  "count": 6,
- "shape": "Round",
+ "shape": "Pentagon",
  "source": "Official Card (TTS Mod)",
  "id": "020198"
 }

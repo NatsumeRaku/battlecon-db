@@ -10,7 +10,9 @@
  "mechanic_summary": "木偶标记物×3(厄里斯/洛基/梅菲斯特);初始设置:立像两相邻格各放1木偶,第3个在供应区;供应区木偶视为被操控;循环:撤回未占据格木偶→供应区木偶放到所在格→瞬移至撤回格;被操控木偶赋予风格不同效果",
  "id": "0234",
  "card_list": [
-  "_noncard_component_木偶.json",
+  "_noncard_component_Eris.json",
+  "_noncard_component_Loki.json",
+  "_noncard_component_Mephisto.json",
   "style1_playful|023406.json",
   "style2_storyteller|023407.json",
   "style3_valiant|023408.json",

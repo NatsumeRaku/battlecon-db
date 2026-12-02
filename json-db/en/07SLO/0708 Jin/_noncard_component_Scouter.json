@@ -3,10 +3,10 @@
  "name": "Scouter",
  "category": "Noncard Component",
  "series": "SLO",
- "kind": "Token",
+ "kind": "Marker",
  "effects": "",
  "count": 2,
- "shape": "Round",
+ "shape": "Square",
  "source": "Official Card (TTS Mod)",
  "id": "070898"
 }

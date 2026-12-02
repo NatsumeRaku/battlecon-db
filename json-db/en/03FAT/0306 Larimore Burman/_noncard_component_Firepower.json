@@ -3,7 +3,7 @@
  "name": "Firepower",
  "category": "Noncard Component",
  "series": "FAT",
- "kind": "Token",
+ "kind": "Counter",
  "effects": "",
  "count": 5,
  "shape": "Pentagon",

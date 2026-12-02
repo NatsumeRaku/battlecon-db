@@ -3,10 +3,10 @@
  "name": "Projection",
  "category": "Noncard Component",
  "series": "FAT",
- "kind": "Token",
+ "kind": "Marker",
  "effects": "",
  "count": 1,
- "shape": "Round",
+ "shape": "Square",
  "source": "Official Card (TTS Mod)",
  "id": "030798"
 }

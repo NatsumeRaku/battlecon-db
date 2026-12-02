@@ -3,10 +3,10 @@
  "name": "Mask",
  "category": "Noncard Component",
  "series": "DEV",
- "kind": "Token",
+ "kind": "Counter",
  "effects": "",
  "count": 5,
- "shape": "Round",
+ "shape": "Pentagon",
  "source": "Official Card (TTS Mod)",
  "id": "020598"
 }
