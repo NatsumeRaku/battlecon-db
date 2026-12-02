@@ -1,0 +1,10 @@
+{
+ "id": "010597",
+ "name": "Elemental Earth",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<b>Armor 3</b>.",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "0601",
+ "name": "Borneo",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Oddly Familiar",
+ "mechanic_summary": "Uses 7 Unique Bases from other fighters in Devastation of Indines; added to hand at setup, no Standard Bases.",
+ "special_mechanic": "Borrowed Bases",
+ "title": "Team Mascot",
+ "fighting_styles": "Brawler/Novice",
+ "level": "Novice",
+ "component_list": [
+  "060101b",
+  "060103",
+  "060104",
+  "060106",
+  "060107",
+  "060108",
+  "060109",
+  "060110",
+  "060111",
+  "060112",
+  "060113",
+  "060114",
+  "060115",
+  "060116",
+  "060117",
+  "060118",
+  "060119",
+  "060199"
+ ]
+}

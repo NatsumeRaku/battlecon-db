@@ -1,0 +1,27 @@
+{
+ "id": "023707",
+ "name": "Hellraising",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1-2. Armor 2 if you are on a Zombie after this movement",
+   "text": "<g-b>Start:</g-b> Retreat 1-2. <i-sb>Armor 2</i-sb> if you are on a <i-sb>Zombie</i-sb> after this movement."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Zombie in any space",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Zombie</i-sb> in any space."
+  }
+ ],
+ "source": "Official Card"
+}

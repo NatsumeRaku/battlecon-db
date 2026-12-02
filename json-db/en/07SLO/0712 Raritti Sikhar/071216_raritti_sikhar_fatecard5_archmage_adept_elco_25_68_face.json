@@ -1,0 +1,17 @@
+{
+ "id": "071216",
+ "name": "Archmage Adept Elco",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "“Behold! A power even more mysterious!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+2 Priority next beat per adjacent active Fate",
+   "text": "Flip: <i-sb>+2 Priority</i-sb> next beat per adjacent active <i-sb>Fate</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

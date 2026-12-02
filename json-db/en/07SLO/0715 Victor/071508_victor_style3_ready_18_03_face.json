@@ -1,0 +1,28 @@
+{
+ "id": "071508",
+ "name": "Ready",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "The Opponent Advances",
+   "effect": "+3 Guard",
+   "text": "<p-b>When the Opponent Advances,</p-b> <i-sb>+3 Guard</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "The Opponent Retreated",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>Before, the Opponent Retreated, Optional:</bl-b> Advance or Retreat <i-sb>1</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

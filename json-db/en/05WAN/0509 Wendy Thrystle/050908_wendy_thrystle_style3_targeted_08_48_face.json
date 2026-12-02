@@ -1,0 +1,27 @@
+{
+ "id": "050908",
+ "name": "Targeted",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Shift a Target 1. Shift a Target 1. Shift a Target 1",
+   "text": "<r-b>Hit:</r-b> Shift a <i-sb>Target</i-sb> 1. Shift a <i-sb>Target</i-sb> 1. Shift a <i-sb>Target</i-sb> 1."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "040605",
+ "name": "Hemorrhage",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "speed": "2<initiative>",
+  "guard": 2
+ },
+ "flavor": "“Alright then, no more holding back!”",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+2 Power per held Fury",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+2 Power</i-sb> per held <i-sb>Fury</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 2 per held Control",
+   "text": "<gy-b>Reveal:</gy-b> <b>Armor 2</b> per held <i-sb>Control</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040605b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

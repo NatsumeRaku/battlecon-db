@@ -1,0 +1,32 @@
+{
+ "id": "011305",
+ "name": "Fully Automatic",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~6",
+  "power": 2,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Time to go all-out!\"",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate all bonuses and effects from Ammo",
+   "text": "<gy-b>Reveal:</gy-b> Negate all bonuses and effects from <i-sb>Ammo</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend all Ammo for +2 Power each",
+   "text": "<r-b>Hit:</r-b> Spend all <i-sb>Ammo</i-sb> for <i-sb>+2 Power</i-sb> each."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011305b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

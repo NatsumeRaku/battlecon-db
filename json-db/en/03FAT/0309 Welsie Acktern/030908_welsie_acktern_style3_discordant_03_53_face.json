@@ -1,0 +1,27 @@
+{
+ "id": "030908",
+ "name": "Discordant",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+2~5",
+  "power": "+0",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>Ignore Guard</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power and -1 Priority per Recursion on this attack",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>-1 Priority</i-sb> per <i-sb>Recursion</i-sb> on this attack."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

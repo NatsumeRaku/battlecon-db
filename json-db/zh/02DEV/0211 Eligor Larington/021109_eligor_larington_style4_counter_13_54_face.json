@@ -1,0 +1,28 @@
+{
+ "id": "021109",
+ "name": "Counter",
+ "name_zh": "反攻",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "Stun the Opponent",
+   "text": "<g-b>开始，对手的 <i-sb>招式</i-sb>与你的同名：</g-b>眩晕对手。"
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "Advance 1-3",
+   "text": "<bl-b>前置，你被命中：</bl-b>前进 1-3。"
+  }
+ ],
+ "source": "Official Card"
+}

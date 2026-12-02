@@ -1,0 +1,28 @@
+{
+ "id": "010906",
+ "name": "Venomous",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance 1.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Next beat, +2 Priority",
+   "text": "<r-b>Hit:</r-b> Next beat, <i-sb>+2 Priority</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

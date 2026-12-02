@@ -1,0 +1,14 @@
+{
+ "id": "0405",
+ "name": "Dravil",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "EBBING TIDE",
+ "full_name": "Dravil Coldwater",
+ "title": "Chronicler from the North",
+ "component_list": [
+  "040597",
+  "040598",
+  "040599"
+ ]
+}

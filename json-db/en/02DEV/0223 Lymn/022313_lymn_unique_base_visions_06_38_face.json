@@ -1,0 +1,33 @@
+{
+ "id": "022313",
+ "name": "Visions",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Δ ≥ 2",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before, Δ ≥ 2:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Δ ≥ 4",
+   "effect": "+2 Power",
+   "text": "<r-b>Hit, Δ ≥ 4:</r-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>Damage:</r-b> Push or Pull 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

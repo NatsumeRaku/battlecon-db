@@ -1,0 +1,23 @@
+{
+ "id": "0501",
+ "name": "Anya",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "TAKE FLIGHT",
+ "special_mechanic": "Flying/Grounded",
+ "full_name": "Anya Southwind",
+ "title": "Defender of Justice",
+ "component_list": [
+  "050101b",
+  "050105",
+  "050105b",
+  "050107",
+  "050108",
+  "050109",
+  "050110",
+  "050111",
+  "050112",
+  "050113",
+  "050199"
+ ]
+}

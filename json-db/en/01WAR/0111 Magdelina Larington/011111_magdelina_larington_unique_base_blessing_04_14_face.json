@@ -1,0 +1,21 @@
+{
+ "id": "011111",
+ "name": "Blessing",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": "N/A",
+  "speed": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "And the Opponent regain 3 life. Regain a Trance",
+   "text": "<r-b>Hit:</r-b> You and the Opponent regain 3 life. Regain a <i-sb>Trance</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

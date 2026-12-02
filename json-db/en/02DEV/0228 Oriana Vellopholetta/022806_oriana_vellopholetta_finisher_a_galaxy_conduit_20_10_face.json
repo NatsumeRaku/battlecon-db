@@ -1,0 +1,32 @@
+{
+ "id": "022806",
+ "name": "Galaxy Conduit",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Behold, my true form!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>Ignore Guard</i-sb>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain all Magic",
+   "text": "<bl-b>After:</bl-b> Regain all <i-sb>Magic</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "022806b"
+ },
+ "source": "Official Card"
+}

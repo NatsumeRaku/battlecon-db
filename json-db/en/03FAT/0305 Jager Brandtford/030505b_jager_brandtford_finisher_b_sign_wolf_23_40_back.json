@@ -1,0 +1,26 @@
+{
+ "id": "030505b",
+ "name": "Sign of the Wolf",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": 9,
+  "guard": 0
+ },
+ "flavor": "I've been looking forward to this!",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Recover any Signature Move. Replace this attack with a Signature Move of your choice",
+   "text": "<p-b>Reveal, Optional:</p-b> Recover any <b>Signature Move</b>. Replace this attack with a <b>Signature Move</b> of your choice."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030505"
+ },
+ "source": "Official Card (TTS Mod)"
+}

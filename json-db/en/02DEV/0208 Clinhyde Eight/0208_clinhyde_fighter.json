@@ -1,0 +1,25 @@
+{
+ "id": "0208",
+ "name": "Clinhyde",
+ "category": "Fighter",
+ "flavor": "\"I can't stop here.\"",
+ "source": "Official Card",
+ "unique_ability": "Powersuit",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "[blank]",
+ "full_name": "Clinhyde Eight",
+ "title": "Special Operative",
+ "fighting_styles": "Disruptor",
+ "level": "Intermediate",
+ "component_list": [
+  "020805",
+  "020805b",
+  "020806",
+  "020807",
+  "020808",
+  "020809",
+  "020810",
+  "020811",
+  "020899"
+ ]
+}

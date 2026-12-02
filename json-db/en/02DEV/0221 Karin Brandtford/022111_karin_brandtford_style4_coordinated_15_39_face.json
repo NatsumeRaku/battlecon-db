@@ -1,0 +1,21 @@
+{
+ "id": "022111",
+ "name": "Coordinated",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "[blank]",
+   "effect": "Chip 2, Armor 1, and stop the Opponent's movement",
+   "text": "When the Opponent enters Jager's space, <b>Chip 2</b>, <b>Armor 1</b>, and stop the Opponent's movement."
+  }
+ ],
+ "source": "Official Card"
+}

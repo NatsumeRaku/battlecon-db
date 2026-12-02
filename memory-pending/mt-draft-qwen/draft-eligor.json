@@ -1,0 +1,156 @@
+[
+ {
+  "file": "021101b_eligor_larington_unique_ability_24_55_back.json",
+  "field": "text",
+  "idx": 0,
+  "en": "<b>Setup:</b> You have 2 Vengeance. Deplete all remaining Vengeance.",
+  "zh": "<b>初始设置：</b>你有2次报仇。消耗所有剩余的报仇。"
+ },
+ {
+  "file": "021101b_eligor_larington_unique_ability_24_55_back.json",
+  "field": "text",
+  "idx": 1,
+  "en": "<o-b>Ante:</o-b> Use a Vengeance for <i-sb>+2 Guard</i-sb>. If you have used 5 Vengeance this beat, Stun Immunity.",
+  "zh": "<o-b>投注：</o-b>消耗一个报仇，获得<i-sb>+2 韧性</i-sb>。如果你本回合已消耗了5个报仇，获得眩晕免疫。"
+ },
+ {
+  "file": "021101b_eligor_larington_unique_ability_24_55_back.json",
+  "field": "text",
+  "idx": 2,
+  "en": "<p-b>Whenever you take damage,</p-b> regain 1 Vengeance per damage taken.",
+  "zh": "<p-b>每当受到伤害时，</p-b> 每次受到伤害回收 1 报仇。"
+ },
+ {
+  "file": "021105_eligor_larington_finisher_a_sweet_revenge_24_56_face.json",
+  "field": "text",
+  "idx": 0,
+  "en": "Your life cannot fall below 1. (You still take all damage dealt.)",
+  "zh": "<b-Life>不低于1：</b-Life>你依然承受所有伤害。"
+ },
+ {
+  "file": "021105_eligor_larington_finisher_a_sweet_revenge_24_56_face.json",
+  "field": "text",
+  "idx": 1,
+  "en": "<g-b>Start:</g-b> +X Power. X is 3 times the printed Power of the Opponent's Style and Base.",
+  "zh": "<g-b>开始：</g-b> +X 威力。X 是对手的风格和招式印刷威力的3倍。"
+ },
+ {
+  "file": "021105_eligor_larington_finisher_a_sweet_revenge_24_56_face.json",
+  "field": "flavor",
+  "idx": 0,
+  "en": "\"I will have my revenge...\"",
+  "zh": "<i-sb>2 报仇</i-sb>。"
+ },
+ {
+  "file": "021105b_eligor_larington_finisher_b_sheet_lightning_24_56_back.json",
+  "field": "text",
+  "idx": 0,
+  "en": "<r-b>Hit:</r-b> Close 6. The Opponent cannot move next beat.",
+  "zh": "<r-b>命中：</r-b> 迫近 6。对手下回合不能移动。"
+ },
+ {
+  "file": "021105b_eligor_larington_finisher_b_sheet_lightning_24_56_back.json",
+  "field": "flavor",
+  "idx": 0,
+  "en": "\"You're unworthy to be a part of my legend.\"",
+  "zh": "\"你配不上成为我传奇的一部分。\""
+ },
+ {
+  "file": "021106_eligor_larington_style1_retribution_13_51_face.json",
+  "field": "text",
+  "idx": 0,
+  "en": "<p-b>When you are hit,</p-b> regain <i-sb>2 Vengeance</i-sb>.",
+  "zh": "<p-b>当您被命中时，</p-b> 回收 <i-sb>2 报仇</i-sb>。"
+ },
+ {
+  "file": "021106_eligor_larington_style1_retribution_13_51_face.json",
+  "field": "text",
+  "idx": 1,
+  "en": "<b>Armor 2</b>",
+  "zh": "<b>护甲 2</b>"
+ },
+ {
+  "file": "021106_eligor_larington_style1_retribution_13_51_face.json",
+  "field": "text",
+  "idx": 2,
+  "en": "<bl-b>Before, you were hit:</bl-b> Close 6.",
+  "zh": "<bl-b>前置，你被命中:</bl-b> 迫近 6."
+ },
+ {
+  "file": "021107_eligor_larington_style2_chained_13_52_face.json",
+  "field": "text",
+  "idx": 0,
+  "en": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Vengeance</i-sb> for Pull 1 each.",
+  "zh": "<bl-b>前置，可选：</bl-b> 消耗任意数量的<i-sb>报仇</i-sb>进行拉动1次。"
+ },
+ {
+  "file": "021108_eligor_larington_style3_vengeful_13_53_face.json",
+  "field": "text",
+  "idx": 0,
+  "en": "You cannot be Pushed or Pulled.",
+  "zh": "你不能被推动或拉动。"
+ },
+ {
+  "file": "021108_eligor_larington_style3_vengeful_13_53_face.json",
+  "field": "text",
+  "idx": 1,
+  "en": "<bl-b>Before:</bl-b> Advance 1.",
+  "zh": "<bl-b>前置:</bl-b> 前进 1."
+ },
+ {
+  "file": "021108_eligor_larington_style3_vengeful_13_53_face.json",
+  "field": "text",
+  "idx": 2,
+  "en": "<r-b>Hit:</r-b> Regain <i-sb>2 Vengeance</i-sb>.",
+  "zh": "<r-b>命中：</r-b> 回收 <i-sb>2 报仇</i-sb>。"
+ },
+ {
+  "file": "021109_eligor_larington_style4_counter_13_54_face.json",
+  "field": "text",
+  "idx": 0,
+  "en": "<g-b>Start, the Opponent's <i-sb>Base</i-sb> has the same name as yours:</g-b> Stun the Opponent.",
+  "zh": "<g-b>开始，对手的基式名称与你的相同：</g-b>眩晕对手。"
+ },
+ {
+  "file": "021109_eligor_larington_style4_counter_13_54_face.json",
+  "field": "text",
+  "idx": 1,
+  "en": "<bl-b>Before, you were hit:</bl-b> Advance 1-3.",
+  "zh": "<bl-b>前置，你被命中：</bl-b> 前进 1-3。"
+ },
+ {
+  "file": "021110_eligor_larington_style5_martial_13_55_face.json",
+  "field": "text",
+  "idx": 0,
+  "en": "<bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>.",
+  "zh": "<bl-b>前置，你被命中时：</bl-b> <i-sb>+2 威力</i-sb>。"
+ },
+ {
+  "file": "021110_eligor_larington_style5_martial_13_55_face.json",
+  "field": "text",
+  "idx": 1,
+  "en": "<bl-b>Before, 5 <i-sb>Vengeance</i-sb>:</bl-b> <i-sb>+2 Power</i-sb>.",
+  "zh": "<bl-b>前置, 5 报仇:</bl-b> +2 威力。"
+ },
+ {
+  "file": "021111_eligor_larington_unique_base_aegis_06_19_face.json",
+  "field": "text",
+  "idx": 0,
+  "en": "<g-b>Start:</g-b> +X Power. X is the printed Power of the Opponent's Style and Base. (It does not copy a Finisher's Power.)",
+  "zh": "<g-b>开始：</g-b> +X 威力。X 是对手的风格和基招印刷的威力值。（不会复制终结技的威力。）"
+ },
+ {
+  "file": "021111_eligor_larington_unique_base_aegis_06_19_face.json",
+  "field": "text",
+  "idx": 1,
+  "en": "<g-b>Start:</g-b> Armor 1 per Vengeance anted.",
+  "zh": "<g-b>开始：</g-b>每1报仇投注1护甲。"
+ },
+ {
+  "file": "0211_eligor_fighter.json",
+  "field": "flavor",
+  "idx": 0,
+  "en": "\"I will have my revenge...\"",
+  "zh": "<i-sb>2 报仇</i-sb>"
+ }
+]

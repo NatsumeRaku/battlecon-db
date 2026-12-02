@@ -1,0 +1,24 @@
+{
+ "id": "0223",
+ "name": "Lymn",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Dreamscape Madness",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "",
+ "full_name": "Lymn",
+ "title": "Dream Within a Dream",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "022306b",
+  "022307",
+  "022308",
+  "022309",
+  "022310",
+  "022311",
+  "022312",
+  "022313",
+  "022399"
+ ]
+}

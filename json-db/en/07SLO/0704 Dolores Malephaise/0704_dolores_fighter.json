@@ -1,0 +1,23 @@
+{
+ "id": "0704",
+ "name": "Dolores",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Unfurl the Wings",
+ "full_name": "Dolores Malephaise",
+ "title": "Mother of Monsters",
+ "component_list": [
+  "070401b",
+  "070405",
+  "070405b",
+  "070406",
+  "070407",
+  "070408",
+  "070409",
+  "070410",
+  "070411",
+  "070498",
+  "070499"
+ ]
+}

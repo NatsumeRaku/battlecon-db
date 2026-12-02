@@ -1,0 +1,27 @@
+{
+ "id": "011508",
+ "name": "Compelling",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<bl-b>Before:</bl-b> Push or Pull 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<bl-b>After:</bl-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

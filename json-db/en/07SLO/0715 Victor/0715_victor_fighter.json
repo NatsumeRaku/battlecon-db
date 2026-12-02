@@ -1,0 +1,28 @@
+{
+ "id": "0715",
+ "name": "Victor",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Inner Fears",
+ "title": "Master of Terror",
+ "component_list": [
+  "071501b",
+  "071505",
+  "071505b",
+  "071506",
+  "071507",
+  "071508",
+  "071509",
+  "071510",
+  "071512",
+  "071513",
+  "071514",
+  "071515",
+  "071516",
+  "071517b",
+  "071599"
+ ]
+}

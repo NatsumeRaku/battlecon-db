@@ -1,0 +1,33 @@
+{
+ "id": "020608",
+ "name": "Unyielding",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "3 Curses held:",
+   "effect": "Avoid attacks",
+   "text": "<g-b>Reveal, 3 Curses held:</g-b> Avoid attacks."
+  },
+  {
+   "timing": "Before",
+   "condition": "1+ Curses anted:",
+   "effect": "+0~5 Range",
+   "text": "<bl-b>Before, 1+ Curses anted:</bl-b> +0~5 Range and +2 Power."
+  },
+  {
+   "timing": "Before",
+   "condition": "1+ Curses anted:",
+   "effect": "+2 Power",
+   "text": "<bl-b>Before, 1+ Curses anted:</bl-b> +0~5 Range and +2 Power."
+  }
+ ],
+ "source": "Official Card"
+}

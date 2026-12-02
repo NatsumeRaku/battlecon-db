@@ -1,0 +1,38 @@
+{
+ "id": "010505b",
+ "name": "Four Winds",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Here goes nothing!\"",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate bonuses from Elements",
+   "text": "Negate bonuses from Elements."
+  },
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance 1",
+   "text": "Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Elements. +2 Power per Element regained",
+   "text": "Regain all Elements. +2 Power per Element regained."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010505"
+ },
+ "source": "Official Card (TTS Mod)"
+}

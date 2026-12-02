@@ -1,0 +1,19 @@
+{
+ "id": "040813",
+ "name": "Truly+",
+ "category": "Embellishment Card",
+ "crest": "",
+ "stats": {
+  "guard": "+2"
+ },
+ "flavor": "“You dare stand before the great Trias? Prepare for defeat!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "040608",
+ "name": "Reckless",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Spend 3 Fury for +4 Power if you have more Fury than Control. Otherwise, spend 3 Control for +4 Priority",
+   "text": "<gy-b>Reveal:</gy-b> Spend 3 <i-sb>Fury</i-sb> for <i-sb>+4 Power</i-sb> if you have more <i-sb>Fury</i-sb> than <i-sb>Control</i-sb>. Otherwise, spend 3 <i-sb>Control</i-sb> for <i-sb>+4 Priority</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<g-b>End:</g-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "021108",
+ "name": "Vengeful",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot be Pushed or Pulled",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 Vengeance",
+   "text": "<r-b>Hit:</r-b> Regain <i-sb>2 Vengeance</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

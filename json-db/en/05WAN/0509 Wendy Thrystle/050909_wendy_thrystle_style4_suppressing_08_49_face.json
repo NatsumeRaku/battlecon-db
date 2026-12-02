@@ -1,0 +1,34 @@
+{
+ "id": "050909",
+ "name": "Suppressing",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the opponent enters a Target's space",
+   "effect": "Chip 2",
+   "text": "<p-b>When the opponent enters a <i-sb>Target</i-sb>'s space,</p-b> <b>Chip 2</b>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Targets do not Chip when shifting or being placed",
+   "text": "<i-sb>Targets</i-sb> do not <b>Chip</b> when shifting or being placed."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Target",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Target</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

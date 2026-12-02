@@ -1,0 +1,21 @@
+{
+ "id": "070808",
+ "name": "Split-Second",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "Teleport to a Scouter. If you did, place that Scouter in the space you left (you are still hit and may then withdraw Scouters with your UA)",
+   "text": "<p-b>When</p-b> you are hit, you may teleport to a <i-sb>Scouter</i-sb>. If you did, place that <i-sb>Scouter</i-sb> in the space you left (you are still hit and may then withdraw <i-sb>Scouters</i-sb> with your UA)."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

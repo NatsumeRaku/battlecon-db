@@ -1,0 +1,29 @@
+{
+ "id": "020301b",
+ "name": "Subtle Influence",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Influences",
+   "text": "<b>Setup:</b> You have all Influences."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · Fear: Prevent Start triggers. Hesitation: Prevent Before and After triggers. Mercy: Prevent Hit and Damage triggers. · Determination: Stun Immunity",
+   "text": "<o-b>Limited Ante:</o-b> Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · Fear: Prevent Start triggers. Hesitation: Prevent Before and After triggers. Mercy: Prevent Hit and Damage triggers. · Determination: Stun Immunity",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Arec has 4 distinct Influence Tokens. He uses these to negate triggers on both himself and the Opponent."
+}

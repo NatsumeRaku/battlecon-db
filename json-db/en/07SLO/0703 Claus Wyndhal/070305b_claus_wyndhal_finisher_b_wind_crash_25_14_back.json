@@ -1,0 +1,32 @@
+{
+ "id": "070305b",
+ "name": "Wind Crash",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~4",
+  "power": 7,
+  "speed": "1<initiative>",
+  "guard": 3
+ },
+ "flavor": "“Let my winds be your shield!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 3-4. The Opponent cannot Retreat",
+   "text": "Avoid attacks at Range 3-4. The Opponent cannot Retreat."
+  },
+  {
+   "timing": "Start",
+   "condition": "Range 1",
+   "effect": "Push 1-2",
+   "text": "<g-b>Start, Range 1:</g-b> Push 1-2."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070305"
+ },
+ "source": "Official Card (TTS Mod)"
+}

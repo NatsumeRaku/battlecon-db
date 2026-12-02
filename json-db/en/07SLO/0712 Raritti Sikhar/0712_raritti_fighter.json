@@ -1,0 +1,33 @@
+{
+ "id": "0712",
+ "name": "Raritti",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Heart of the Cards",
+ "special_mechanic": "Fates",
+ "full_name": "Raritti Sikhar",
+ "title": "Cartomancer",
+ "component_list": [
+  "071201b",
+  "071205",
+  "071205b",
+  "071206",
+  "071207",
+  "071208",
+  "071209",
+  "071210",
+  "071211",
+  "071212",
+  "071213",
+  "071214",
+  "071215",
+  "071216",
+  "071217",
+  "071218",
+  "071219",
+  "071220",
+  "071221",
+  "071299"
+ ]
+}

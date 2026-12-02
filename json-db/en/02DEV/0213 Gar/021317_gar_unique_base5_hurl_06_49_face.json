@@ -1,0 +1,14 @@
+{
+ "id": "021317",
+ "name": "Hurl",
+ "category": "Unique Base",
+ "crest": "",
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "speed": 6,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card"
+}

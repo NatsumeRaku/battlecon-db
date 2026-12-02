@@ -1,0 +1,26 @@
+{
+ "id": "030805",
+ "name": "Deadlock",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 6,
+  "guard": 0
+ },
+ "flavor": "I'll show you why I'm the ultimate being!",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Deplete all Trackers. Regain 8 Trackers, divided among Traits however you choose",
+   "text": "<r-b>Hit:</r-b> Deplete all <b>Trackers</b>. Regain <i-sb>8 Trackers</i-sb>, divided among <b>Traits</b> however you choose."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030805b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

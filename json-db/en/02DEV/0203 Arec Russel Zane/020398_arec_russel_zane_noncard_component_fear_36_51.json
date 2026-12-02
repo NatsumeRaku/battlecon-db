@@ -1,0 +1,10 @@
+{
+ "id": "020398",
+ "name": "Fear",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "Prevent Start.",
+ "source": "Official Card (TTS Mod)"
+}

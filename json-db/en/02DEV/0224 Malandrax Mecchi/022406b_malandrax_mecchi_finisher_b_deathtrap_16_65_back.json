@@ -1,0 +1,33 @@
+{
+ "id": "022406b",
+ "name": "Deathtrap",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Let's see what's behind door number 2...\"",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you Spring a Trap",
+   "effect": "Inflict 6 damage and avoid attacks",
+   "text": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, inflict 6 damage and avoid attacks.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<g-b>End:</g-b> Teleport to any space."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022407"
+ },
+ "source": "Official Card"
+}

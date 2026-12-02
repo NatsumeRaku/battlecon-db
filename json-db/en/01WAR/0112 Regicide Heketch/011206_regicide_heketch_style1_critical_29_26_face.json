@@ -1,0 +1,28 @@
+{
+ "id": "011206",
+ "name": "Critical",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "Spend Shadowstep for +3 Power",
+   "text": "<r-b>Hit, Range 1, Optional:</r-b> Spend <i-sb>Shadowstep</i-sb> for <i-sb>+3 Power</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

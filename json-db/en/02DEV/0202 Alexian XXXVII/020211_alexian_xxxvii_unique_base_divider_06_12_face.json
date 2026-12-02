@@ -1,0 +1,40 @@
+{
+ "id": "020211",
+ "name": "Divider",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 2,
+  "guard": "<stun-shield>"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "Stun Immunity, Armor 2"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "Stun Immunity, Armor 2"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "effect": "Push 1-3",
+   "text": "<r-b>Hit:</r-b> Push 1-3."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 Chivalry",
+   "text": "<g-b>End:</g-b> Regain 1 Chivalry."
+  }
+ ],
+ "source": "Official Card"
+}

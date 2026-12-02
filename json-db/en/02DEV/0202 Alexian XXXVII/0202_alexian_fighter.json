@@ -1,0 +1,26 @@
+{
+ "id": "0202",
+ "name": "Alexian XXXVII",
+ "category": "Fighter",
+ "flavor": "\"There will be no retreat! Now is our time!\"",
+ "source": "Official Card",
+ "unique_ability": "Chivalry",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Alexian XXXVII",
+ "title": "Dynastic King of Jeffreys",
+ "fighting_styles": "Slugger",
+ "level": "Novice",
+ "component_list": [
+  "020205",
+  "020205b",
+  "020206",
+  "020207",
+  "020208",
+  "020209",
+  "020210",
+  "020211",
+  "020298",
+  "020299"
+ ]
+}

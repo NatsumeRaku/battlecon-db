@@ -1,0 +1,27 @@
+{
+ "id": "022408",
+ "name": "Calculated",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Chip 3 if the damage dealt equals your Range to the Opponent",
+   "text": "<r-b>Damage:</r-b> Chip 3 if the damage dealt equals your Range to the Opponent."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card"
+}

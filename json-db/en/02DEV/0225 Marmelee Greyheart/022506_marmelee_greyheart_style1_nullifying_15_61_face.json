@@ -1,0 +1,27 @@
+{
+ "id": "022506",
+ "name": "Nullifying",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "effect": "Spend 1-5 Concentration for Armor 1 each",
+   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for Armor 1 each."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "022410",
+ "name": "Plotting",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "You may set one additional Trap",
+   "text": "<g-b>End:</g-b> Next beat, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

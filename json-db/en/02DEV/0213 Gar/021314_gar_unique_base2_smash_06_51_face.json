@@ -1,0 +1,14 @@
+{
+ "id": "021314",
+ "name": "Smash",
+ "category": "Unique Base",
+ "crest": "",
+ "stats": {
+  "range": "1",
+  "power": 5,
+  "speed": 3,
+  "guard": 4
+ },
+ "effects": [],
+ "source": "Official Card"
+}

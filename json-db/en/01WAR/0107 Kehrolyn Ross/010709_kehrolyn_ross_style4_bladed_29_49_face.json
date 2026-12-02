@@ -1,0 +1,21 @@
+{
+ "id": "010709",
+ "name": "Bladed",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Morph: Blades",
+   "text": "<i-sb>Morph</i-sb>: <i-sb>Blades</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

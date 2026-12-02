@@ -1,0 +1,24 @@
+{
+ "id": "0402",
+ "name": "Burgundy XIII",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "COLOR BURN",
+ "title": "The Color Out of Space",
+ "component_list": [
+  "040201b",
+  "040205",
+  "040205b",
+  "040206",
+  "040207",
+  "040208",
+  "040209",
+  "040210",
+  "040211",
+  "040298",
+  "040299"
+ ]
+}

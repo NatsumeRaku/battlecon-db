@@ -1,0 +1,30 @@
+{
+ "id": "021101b",
+ "name": "",
+ "name_zh": "[blank]",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "2 Vengeance. Deplete all remaining Vengeance",
+   "text": "<b>初始设置：</b>你拥有 2 报仇。消耗所有剩余的报仇。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Use a Vengeance for +2 Guard. If you have used 5 Vengeance this beat, Stun Immunity",
+   "text": "<o-b>投注：</o-b>使用一个报仇来 <i-sb>+2 韧性</i-sb>。若你本回合使用了 5 报仇，眩晕免疫。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you take damage",
+   "effect": "Regain 1 Vengeance per damage taken",
+   "text": "<p-b>每当</p-b>你受到伤害时，每受到伤害回收 1 报仇。",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Pending Verification",
+ "mechanic_summary": "Eligor has 5 Vengeance Tokens. He gains these tokens when taking damage, and uses them to increase his Guard. Retaliate effectively to recharge Vengeance while landing powerful attacks against the opponent."
+}

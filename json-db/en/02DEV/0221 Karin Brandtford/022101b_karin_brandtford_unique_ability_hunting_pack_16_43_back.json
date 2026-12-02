@@ -1,0 +1,23 @@
+{
+ "id": "022101b",
+ "name": "Hunting Pack",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place Jager in the center of the arena",
+   "text": "<b>Setup:</b> Place Jager in the center of the arena."
+  },
+  {
+   "timing": "End",
+   "condition": "Optional, you are not stunned",
+   "effect": "Shift Jager 1-2",
+   "text": "<g-b>End, Optional, you are not stunned:</g-b> Shift Jager 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Karin has a Jager Marker. Karin's attacks involve her Jager Marker in various ways such as moving him, attacking from his position, or gaining bonuses based onhis position. Players may share Jager's space and cannot attack or damage Jager."
+}

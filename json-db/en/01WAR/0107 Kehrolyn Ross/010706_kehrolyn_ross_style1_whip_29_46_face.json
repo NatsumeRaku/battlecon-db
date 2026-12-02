@@ -1,0 +1,27 @@
+{
+ "id": "010706",
+ "name": "Whip",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Morph: Whiplash",
+   "text": "<i-sb>Morph</i-sb>: <i-sb>Whiplash</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Ignore Guard if the Opponent is at Range 1. Otherwise, Pull 1",
+   "text": "<r-b>Hit:</r-b> <b>Ignore Guard</b> if the Opponent is at Range 1. Otherwise, Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

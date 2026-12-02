@@ -1,0 +1,32 @@
+{
+ "id": "0602",
+ "name": "Juto",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Strangely Familiar",
+ "mechanic_summary": "Uses 7 Unique Bases from other fighters in War of Indines; added to hand at setup, no Standard Bases.",
+ "special_mechanic": "Borrowed Bases",
+ "title": "Team Mascot",
+ "fighting_styles": "Brawler/Novice",
+ "level": "Novice",
+ "component_list": [
+  "060201b",
+  "060203",
+  "060204",
+  "060206",
+  "060207",
+  "060208",
+  "060209",
+  "060210",
+  "060211",
+  "060212",
+  "060213",
+  "060214",
+  "060215",
+  "060216",
+  "060217",
+  "060218",
+  "060219",
+  "060299"
+ ]
+}

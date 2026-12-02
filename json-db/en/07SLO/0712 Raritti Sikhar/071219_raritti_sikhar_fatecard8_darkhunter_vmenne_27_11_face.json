@@ -1,0 +1,17 @@
+{
+ "id": "071219",
+ "name": "Darkhunter Vmenne",
+ "category": "Fate Card",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "flavor": "“I attack that darkness!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent discards a Base per adjacent active Fate",
+   "text": "<b>Flip:</b> The Opponent discards a <i-sb>Base</i-sb> per adjacent active <i-sb>Fate</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

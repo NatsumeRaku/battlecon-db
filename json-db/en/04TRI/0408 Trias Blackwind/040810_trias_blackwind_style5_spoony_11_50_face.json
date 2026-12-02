@@ -1,0 +1,21 @@
+{
+ "id": "040810",
+ "name": "Spoony",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Priority penalties from your Unique Ability. The Opponent has +1 Power per active Embellishment",
+   "text": "<gy-b>Reveal:</gy-b> Negate Priority penalties from your Unique Ability. The Opponent has <i-sb>+1 Power</i-sb> per active <i-sb>Embellishment</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

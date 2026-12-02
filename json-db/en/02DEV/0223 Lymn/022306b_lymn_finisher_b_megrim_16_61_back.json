@@ -1,0 +1,32 @@
+{
+ "id": "022306b",
+ "name": "Megrim",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "1<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Dive with me even deeper than your despair.\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 3",
+   "effect": "Avoid attacks",
+   "text": "<g-b>Start, Δ ≥ 3:</g-b> Avoid attacks."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Chip Δ",
+   "text": "<g-b>End:</g-b> Chip Δ."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022307"
+ },
+ "source": "Official Card"
+}

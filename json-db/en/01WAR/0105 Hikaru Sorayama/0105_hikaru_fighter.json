@@ -1,0 +1,29 @@
+{
+ "id": "0105",
+ "name": "Hikaru",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Geomantic Assault",
+ "mechanic_summary": "",
+ "special_mechanic": "Element",
+ "full_name": "Hikaru Sorayama",
+ "title": "Geomancer",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010501b",
+  "010505",
+  "010505b",
+  "010506",
+  "010507",
+  "010508",
+  "010509",
+  "010510",
+  "010511",
+  "010595",
+  "010596",
+  "010597",
+  "010598",
+  "010599"
+ ]
+}

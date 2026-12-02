@@ -1,0 +1,38 @@
+{
+ "id": "040104",
+ "name": "Code Black",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "speed": "1<initiative>",
+  "guard": 0
+ },
+ "flavor": "I'm moving to Code Black.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 4",
+   "text": "<b>Armor 4</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 1 Life per prevented damage",
+   "text": "<bl-b>After:</bl-b> Regain 1 Life per point of damage prevented by your Armor."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Activate Code Yellow (Lvl 2)",
+   "text": "<g-b>End:</g-b> Activate <i-sb>Code Yellow</i-sb> (Lvl 2)."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

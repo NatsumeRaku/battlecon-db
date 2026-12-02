@@ -1,0 +1,42 @@
+{
+ "id": "022701b",
+ "name": "Gelatinous Form",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Gel is in your supply",
+   "text": "<b>Setup:</b> All Gel is in your supply."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Gel: Unlike other Markers, multiple Gel may occupy the same space",
+   "text": "Gel: Unlike other Markers, multiple Gel may occupy the same space."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Place 1-2 Gel into different spaces between you and the Opponent for +0~1 Range each",
+   "text": "<o-b>Limited Ante:</o-b> Place 1-2 Gel into different spaces between you and the Opponent for +0~1 Range each.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you enter a space with Gel",
+   "effect": "Withdraw 1 Gel from that space",
+   "text": "<p-b>Whenever you enter a space with Gel,</p-b> withdraw 1 Gel from that space.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kei has 6 Gel Markers, which it uses to extend its range. It picks up Gel by moving around the board and using its styles."
+}

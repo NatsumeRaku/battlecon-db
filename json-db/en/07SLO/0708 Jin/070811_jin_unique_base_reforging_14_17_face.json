@@ -1,0 +1,27 @@
+{
+ "id": "070811",
+ "name": "Reforging",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1 If a Scouter would be withdrawn, instead it remains on the board (you still gain Armor)",
+   "text": "<i-sb>Armor 1</i-sb> If a <i-sb>Scouter</i-sb> would be withdrawn, instead it remains on the board (you still gain <i-sb>Armor</i-sb>)."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Scouter in any space",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Scouter</i-sb> in any space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

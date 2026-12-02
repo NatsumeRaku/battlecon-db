@@ -1,0 +1,22 @@
+{
+ "id": "022415",
+ "name": "Electroshock Trap",
+ "category": "Trap Card",
+ "stats": {},
+ "flavor": "\"What a shocking turn of events...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent enters the center space of the arena",
+   "text": "<p-b>Trigger:</p-b> The Opponent enters the center space of the arena."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+2 Power. The Opponent has -2 Power",
+   "text": "<b>Spring:</b> <i-sb>+2 Power</i-sb>. The Opponent has <i-sb>-2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

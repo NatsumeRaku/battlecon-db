@@ -1,0 +1,32 @@
+{
+ "id": "022905b",
+ "name": "Double Barrel",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Activating T.O. Visor Mod, forward offset at 0.1 seconds.”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push as far as possible",
+   "text": "<r-b>Hit:</r-b> Push as far as possible."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "For the rest of the duel, you may specify two consecutive numbers for your Target Lock",
+   "text": "<bl-b>After:</bl-b> For the rest of the duel, you may specify two consecutive numbers for your <i-sb>Target Lock</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022905"
+ },
+ "source": "Official Card"
+}

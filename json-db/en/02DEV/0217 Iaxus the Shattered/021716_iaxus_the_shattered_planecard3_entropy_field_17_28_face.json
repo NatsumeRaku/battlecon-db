@@ -1,0 +1,22 @@
+{
+ "id": "021716",
+ "name": "Entropy Field",
+ "category": "Plane Card",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "Rift, 1~4 Growth",
+   "effect": "Chip 1. You suffer Chip 1",
+   "text": "<b>Chip 1</b>. You suffer <b>Chip 1</b>."
+  },
+  {
+   "timing": "When",
+   "condition": "Rift, 5+ Growth",
+   "effect": "Armor 2. Deplete all Growth. Trash this Plane. Activate a Plane",
+   "text": "<b>Armor 2</b>. Deplete all <i>Growth</i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0306",
+ "name": "Larimore",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Firepower",
+ "full_name": "Larimore Burman",
+ "title": "Warmage",
+ "component_list": [
+  "030605",
+  "030605b",
+  "030606",
+  "030607",
+  "030608",
+  "030609",
+  "030610",
+  "030611",
+  "030698",
+  "030699"
+ ]
+}

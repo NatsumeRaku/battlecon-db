@@ -1,0 +1,33 @@
+{
+ "id": "0217",
+ "name": "Iaxus",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card",
+ "unique_ability": "Planar Overlay",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Iaxus the Shattered",
+ "title": "The Ancient of the Gate",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "021706b",
+  "021707",
+  "021708",
+  "021709",
+  "021710",
+  "021711",
+  "021712",
+  "021713",
+  "021714",
+  "021715",
+  "021716",
+  "021717",
+  "021718",
+  "021798",
+  "021799"
+ ]
+}

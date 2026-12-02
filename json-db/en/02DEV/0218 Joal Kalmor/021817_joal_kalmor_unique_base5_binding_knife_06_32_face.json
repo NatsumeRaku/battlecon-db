@@ -1,0 +1,27 @@
+{
+ "id": "021817",
+ "name": "Binding Knife",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional:",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Armor 2. Next beat, the Opponent cannot advance",
+   "text": "<r-b>Hit:</r-b> Armor 2. Next beat, the Opponent cannot advance."
+  }
+ ],
+ "source": "Official Card"
+}

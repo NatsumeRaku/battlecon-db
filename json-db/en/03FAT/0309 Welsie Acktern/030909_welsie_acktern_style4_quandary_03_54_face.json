@@ -1,0 +1,28 @@
+{
+ "id": "030909",
+ "name": "Quandary",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Deplete any 1~4 Recursion (from this attack or your Discard Piles) for +1 Power each",
+   "text": "<r-b>Hit, Optional:</r-b> Deplete any <i-sb>1~4 Recursion</i-sb> (from this attack or your Discard Piles) for <i-sb>+1 Power</i-sb> each.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 Recursion, placing it on Discard Pile 1",
+   "text": "<g-b>End:</g-b> Regain <i-sb>1 Recursion</i-sb>, placing it on <i-sb>Discard Pile 1</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,10 @@
+{
+ "id": "040795",
+ "name": "Consume Valor",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>+2 Power</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "071512",
+ "name": "Leaving So Soon?",
+ "category": "Suggestion Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "The Opponent Retreats",
+   "effect": "Trash this Suggestion",
+   "text": "<p-b>When the Opponent Retreats,</p-b> trash this <i-sb>Suggestion</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

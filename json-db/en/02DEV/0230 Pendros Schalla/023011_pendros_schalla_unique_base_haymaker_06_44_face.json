@@ -1,0 +1,28 @@
+{
+ "id": "023011",
+ "name": "Haymaker",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 2,
+  "guard": 4
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "070111",
+ "name": "Havoc",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 2,
+  "power": 5,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 3",
+   "text": "<g-b>Start:</g-b> Advance 3."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

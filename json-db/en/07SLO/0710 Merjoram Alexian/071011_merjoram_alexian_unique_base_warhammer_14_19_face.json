@@ -1,0 +1,27 @@
+{
+ "id": "071011",
+ "name": "Warhammer",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": 3,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<i-sb>Armor 1</i-sb>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

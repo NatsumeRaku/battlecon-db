@@ -1,0 +1,21 @@
+{
+ "id": "010109",
+ "name": "Clockwork",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "speed": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>Armor 3</b>."
+  }
+ ],
+ "source": "TTS Official Mod"
+}

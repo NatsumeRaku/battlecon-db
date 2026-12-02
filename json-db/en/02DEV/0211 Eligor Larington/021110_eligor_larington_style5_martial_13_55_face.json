@@ -1,0 +1,27 @@
+{
+ "id": "021110",
+ "name": "Martial",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "+2 Power",
+   "text": "<bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "5 Vengeance",
+   "effect": "+2 Power",
+   "text": "<bl-b>Before, 5 <i-sb>Vengeance</i-sb>:</bl-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

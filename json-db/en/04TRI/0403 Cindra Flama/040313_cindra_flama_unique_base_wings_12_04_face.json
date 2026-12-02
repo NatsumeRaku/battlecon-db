@@ -1,0 +1,27 @@
+{
+ "id": "040313",
+ "name": "Wings",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "speed": 3,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 Life",
+   "text": "<r-b>Hit:</r-b> Regain 2 Life."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

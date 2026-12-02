@@ -1,0 +1,33 @@
+{
+ "id": "020611",
+ "name": "Malediction",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~6",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Curse",
+   "text": "<r-b>Hit:</r-b> Regain a Curse."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This beat, whenever you would take more than 3 damage, take 3 damage instead",
+   "text": "This beat, whenever you would take more than 3 damage, take 3 damage instead."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Pull 0-1 per held Curse",
+   "text": "<g-b>End:</g-b> Pull 0-1 per held Curse."
+  }
+ ],
+ "source": "Official Card"
+}

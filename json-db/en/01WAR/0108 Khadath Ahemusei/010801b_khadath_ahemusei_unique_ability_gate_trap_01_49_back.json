@@ -1,0 +1,42 @@
+{
+ "id": "010801b",
+ "name": "Gate Trap",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Put the Gate in your supply (it is not on the arena)",
+   "text": "<b>Setup:</b> Put the Gate in your supply (it is not on the arena)."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent enters the Gate's space",
+   "effect": "Stop the Opponent's movement",
+   "text": "<p-b>Whenever the Opponent enters the Gate's space,</p-b> stop the Opponent's movement.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Opponent on the Gate",
+   "effect": "+3 Priority",
+   "text": "<gy-b>Reveal, Opponent on the Gate:</gy-b> <i-sb>+3 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Opponent adjacent to the Gate",
+   "effect": "+1 Priority",
+   "text": "<gy-b>Reveal, Opponent adjacent to the Gate:</gy-b> <i-sb>+1 Priority</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Khadath has a Gate Marker. Opponents moving onto the marker stop their movement and grant Khadath an advantage when on or adjacent to it. Position your Gate well to hinder Opponents."
+}

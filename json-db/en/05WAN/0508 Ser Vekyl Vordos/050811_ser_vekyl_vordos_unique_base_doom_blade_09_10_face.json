@@ -1,0 +1,27 @@
+{
+ "id": "050811",
+ "name": "Doom Blade",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Place a Wisp in the nearest space behind the opponent. If the opponent is on an edge of the arena, Chip 2",
+   "text": "<r-b>Hit:</r-b> Place a <i-sb>Wisp</i-sb> in the nearest space behind the opponent. If the opponent is on an edge of the arena, <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "040705",
+ "name": "Whet the Jaws",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "Such a delicate morsel...",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 2",
+   "text": "<g-b>Start:</g-b> Advance 2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Rend",
+   "text": "<r-b>Hit:</r-b> Regain all <i-sb>Rend</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040705b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

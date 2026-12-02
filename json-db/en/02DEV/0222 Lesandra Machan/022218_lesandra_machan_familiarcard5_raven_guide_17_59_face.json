@@ -1,0 +1,24 @@
+{
+ "id": "022218",
+ "name": "Raven Guide",
+ "category": "Familiar Card",
+ "crest": "",
+ "stats": {},
+ "blood_cost": 9,
+ "flavor": "I call ye now, guide who art both servant and master to the arcane!",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "[blank]",
+   "effect": "Chip 1",
+   "text": "<bl-b>After, Range 1-2:</bl-b> Chip 1."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Trash this for +4 Priority",
+   "text": "<o-b>Ante:</o-b> Trash this for <i-sb>+4 Priority</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

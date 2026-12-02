@@ -1,0 +1,27 @@
+{
+ "id": "030606",
+ "name": "Warmage's",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Range 1",
+   "effect": "Spend any amount of Firepower for Push 1 each",
+   "text": "<g-b>Start, Range 1:</g-b> Spend any amount of <i-sb>Firepower</i-sb> for Push <i-sb>1</i-sb> each."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend any amount of Firepower for Pull 1 each",
+   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Firepower</i-sb> for Pull <i-sb>1</i-sb> each."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

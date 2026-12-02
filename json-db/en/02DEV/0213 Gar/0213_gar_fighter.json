@@ -1,0 +1,30 @@
+{
+ "id": "0213",
+ "name": "Gar",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "The Six Paths",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "[blank]",
+ "full_name": "Gar",
+ "title": "[blank]",
+ "fighting_styles": "Brawler",
+ "level": "Novice",
+ "component_list": [
+  "021306b",
+  "021307",
+  "021308",
+  "021309",
+  "021310",
+  "021311",
+  "021312",
+  "021313",
+  "021314",
+  "021315",
+  "021316",
+  "021317",
+  "021318",
+  "021319",
+  "021399"
+ ]
+}

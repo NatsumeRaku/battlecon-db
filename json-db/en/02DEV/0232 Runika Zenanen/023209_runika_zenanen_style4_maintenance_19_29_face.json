@@ -1,0 +1,27 @@
+{
+ "id": "023209",
+ "name": "Maintenance",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "[blank]",
+   "effect": "Armor 3",
+   "text": "<g-b>Reveal, 2+ <i-sb>Artifacts</i-sb> inactive:</g-b> Armor 3."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<bl-b>After:</bl-b> Retreat 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

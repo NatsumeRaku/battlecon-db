@@ -1,0 +1,27 @@
+{
+ "id": "071423",
+ "name": "Butter Knife",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>Hit:</r-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "Damage",
+   "condition": "Range 3+",
+   "effect": "Trash this Weapon",
+   "text": "<r-b>Damage, Range 3+:</r-b> Trash this <i-sb>Weapon</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

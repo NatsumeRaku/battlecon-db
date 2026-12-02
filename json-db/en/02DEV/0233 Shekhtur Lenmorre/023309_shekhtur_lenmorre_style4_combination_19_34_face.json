@@ -1,0 +1,39 @@
+{
+ "id": "023309",
+ "name": "Combination",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "hit the opponent last beat:",
+   "effect": "+1 Power",
+   "text": "Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "hit the opponent last beat:",
+   "effect": "+1 Priority",
+   "text": "Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Priority 7+:",
+   "effect": "Ignore Armor",
+   "text": "<g-b>Start, Priority 7+:</g-b> Ignore Armor."
+  },
+  {
+   "timing": "Before",
+   "condition": "Range 3+:",
+   "effect": "This attack does not hit the opponent",
+   "text": "<bl-b>Before, Range 3+:</bl-b> This attack does not hit the opponent."
+  }
+ ],
+ "source": "Official Card"
+}

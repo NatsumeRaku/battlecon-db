@@ -1,0 +1,27 @@
+{
+ "id": "070608",
+ "name": "Pure Evil",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+1 Power per depleted Evil Element",
+   "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per depleted <i-sb>Evil Element</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "Maximum Range greater than the Opponent",
+   "effect": "Regain an Evil Element (ignore if their Range is X)",
+   "text": "<g-b>End, Maximum Range greater than the Opponent:</g-b> Regain an <i-sb>Evil Element</i-sb> (ignore if their Range is X)."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

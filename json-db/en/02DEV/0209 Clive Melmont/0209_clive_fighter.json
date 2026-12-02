@@ -1,0 +1,31 @@
+{
+ "id": "0209",
+ "name": "Clive",
+ "category": "Fighter",
+ "flavor": "I can fix that!",
+ "source": "Official Card",
+ "unique_ability": "Modular Systems",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "[blank]",
+ "full_name": "Clive Melmont",
+ "title": "The Hero's Apprentice",
+ "fighting_styles": "Tinkerer",
+ "level": "Advanced",
+ "component_list": [
+  "020905",
+  "020905b",
+  "020906",
+  "020907",
+  "020908",
+  "020909",
+  "020910",
+  "020911",
+  "020912",
+  "020913",
+  "020915",
+  "020916",
+  "020917",
+  "020918",
+  "020999"
+ ]
+}

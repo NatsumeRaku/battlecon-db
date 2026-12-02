@@ -1,0 +1,35 @@
+{
+ "id": "020801b",
+ "name": "Powersuit",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Stims are inactive",
+   "text": "<b>Setup:</b> All Stims are inactive."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Activate a Stim. Perform the Rush trigger on that Stim",
+   "text": "<o-b>Limited Ante:</o-b> Activate a Stim. Perform the Rush trigger on that Stim.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Perform the Sustain trigger on each active Stim",
+   "text": "<g-b>End:</g-b> Perform the Sustain trigger on each active Stim."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life."
+}

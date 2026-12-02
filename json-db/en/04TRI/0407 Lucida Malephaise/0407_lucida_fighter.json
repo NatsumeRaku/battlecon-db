@@ -1,0 +1,28 @@
+{
+ "id": "0407",
+ "name": "Lucida",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "JAWS OF MALEPHAISE",
+ "full_name": "Lucida Malephaise",
+ "title": "The Devourer",
+ "component_list": [
+  "040701b",
+  "040705",
+  "040705b",
+  "040706",
+  "040707",
+  "040708",
+  "040709",
+  "040710",
+  "040711",
+  "040795",
+  "040796",
+  "040797",
+  "040798",
+  "040799"
+ ]
+}

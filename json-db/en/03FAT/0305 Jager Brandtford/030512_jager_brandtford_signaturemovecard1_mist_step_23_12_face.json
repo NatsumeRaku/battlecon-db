@@ -1,0 +1,28 @@
+{
+ "id": "030512",
+ "name": "Mist Step Massacre",
+ "category": "Signature Move Card",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 1,
+  "guard": 0
+ },
+ "flavor": "“Nothing personal.”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 5+",
+   "text": "Avoid attacks at Range <i-sb>5+</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to a space adjacent to the Opponent",
+   "text": "<bl-b>Before:</bl-b> Teleport to a space adjacent to the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "0705",
+ "name": "Eliza",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Realm Bound",
+ "full_name": "Eliza",
+ "title": "Storyteller",
+ "component_list": [
+  "070501b",
+  "070503b",
+  "070504b",
+  "070505",
+  "070505b",
+  "070506",
+  "070507",
+  "070508",
+  "070509",
+  "070510",
+  "070511",
+  "070512",
+  "070513",
+  "070514",
+  "070515",
+  "070599"
+ ]
+}

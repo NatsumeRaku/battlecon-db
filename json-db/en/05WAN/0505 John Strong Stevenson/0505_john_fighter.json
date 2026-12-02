@@ -1,0 +1,21 @@
+{
+ "id": "0505",
+ "name": "John",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "MARRIJANI CURSE",
+ "special_mechanic": "Stoneskin",
+ "full_name": "John Strong Stevenson",
+ "title": "Adventurer, Explorer, Scholar",
+ "component_list": [
+  "050501b",
+  "050505",
+  "050505b",
+  "050506",
+  "050508",
+  "050509",
+  "050512",
+  "050598",
+  "050599"
+ ]
+}

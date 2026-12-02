@@ -1,0 +1,27 @@
+{
+ "id": "050610",
+ "name": "Strange",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "2+ Functions active",
+   "effect": "Swap your active and inactive Functions",
+   "text": "<gy-b>Reveal, 2+ Functions active:</gy-b> Swap your active and inactive <i-sb>Functions</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Perplexed",
+   "effect": "Your Priority penalties become bonuses instead (all -X Priority becomes +X Priority)",
+   "text": "<gy-b>Reveal, <i-sb>Perplexed</i-sb>:</gy-b> Your Priority penalties become bonuses instead (all <i-sb>-X Priority</i-sb> becomes <i-sb>+X Priority</i-sb>)."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

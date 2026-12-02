@@ -1,0 +1,27 @@
+{
+ "id": "011411",
+ "name": "Staff",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 4,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1",
+   "text": "<r-b>Hit:</r-b> Push 1."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain Mirror",
+   "text": "<g-b>End:</g-b> Regain <i-sb>Mirror</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

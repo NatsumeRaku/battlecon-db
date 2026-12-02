@@ -1,0 +1,32 @@
+{
+ "id": "010305b",
+ "name": "Accelerando",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Now we come to the grand finale...\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-6, as far as possible",
+   "text": "<r-b>Before:</r-b> Advance 1-6, as far as possible."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend any amount of Crescendo for +2 Power each",
+   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Crescendo</i-sb> for <i-sb>+2 Power</i-sb> each."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010305"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "011001b",
+ "name": "Temporal Battery",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "2 Time. Deplete the rest",
+   "text": "<b>Setup:</b> You have 2 Time. Deplete the rest."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Spend any amount of Time for no effect (your Unique Ability's triggers are affected by how much Time is spent using this ante)",
+   "text": "<o-b>Limited Ante:</o-b> Spend any amount of Time for no effect (your Unique Ability's triggers are affected by how much Time is spent using this ante).",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "1-2 Time anted",
+   "effect": "+1 Priority",
+   "text": "<g-b>Reveal, 1-2 Time anted:</g-b> <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "3 4 Time anted, Optional",
+   "effect": "Advance 1-2",
+   "text": "<g-b>Start, 3-4 Time anted, Optional:</g-b> Advance 1-2."
+  },
+  {
+   "timing": "Start",
+   "condition": "5 Time anted",
+   "effect": "Become Active Player",
+   "text": "<g-b>Start, 5 Time anted:</g-b> Become Active Player."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 Time",
+   "text": "<g-b>End:</g-b> Regain 1 Time."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend theseto activatehis Temporal Battery's power. The more Time he uses, the better the effects become."
+}

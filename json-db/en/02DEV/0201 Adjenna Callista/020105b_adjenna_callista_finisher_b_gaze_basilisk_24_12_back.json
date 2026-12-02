@@ -1,0 +1,38 @@
+{
+ "id": "020105b",
+ "name": "Gaze of the Basilisk",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "speed": "6<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"Come closer... look into my eyes...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "Stun Immunity, Armor 2"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "Stun Immunity, Armor 2"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Petrify",
+   "text": "<r-b>Hit:</r-b> Regain a <i>Petrify</i>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "020105"
+ },
+ "source": "Official Card"
+}

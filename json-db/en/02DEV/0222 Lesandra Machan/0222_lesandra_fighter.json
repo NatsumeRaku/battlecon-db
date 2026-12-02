@@ -1,0 +1,31 @@
+{
+ "id": "0222",
+ "name": "Lesandra",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card",
+ "unique_ability": "Blood Pact",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Lesandra Machan",
+ "title": "Apprentice Summoner",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "022206b",
+  "022207",
+  "022208",
+  "022209",
+  "022210",
+  "022211",
+  "022212",
+  "022213",
+  "022215",
+  "022216",
+  "022217",
+  "022218",
+  "022299"
+ ]
+}

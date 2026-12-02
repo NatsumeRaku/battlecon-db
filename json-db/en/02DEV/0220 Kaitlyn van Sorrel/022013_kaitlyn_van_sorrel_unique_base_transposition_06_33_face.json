@@ -1,0 +1,27 @@
+{
+ "id": "022013",
+ "name": "Transposition",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 0,
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack's damage does not stun the Opponent",
+   "text": "This attack's damage does not stun the Opponent."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 3. +2 Power if a Wormhole was withdrawn due to this movement",
+   "text": "<r-b>Hit:</r-b> Push or Pull 3. <i-sb>+2 Power</i-sb> if a <i-sb>Wormhole</i-sb> was withdrawn due to this movement."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

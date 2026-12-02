@@ -1,0 +1,25 @@
+{
+ "id": "0710",
+ "name": "Merjoram",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Battlefield Tactics",
+ "full_name": "Merjoram Alexian",
+ "component_list": [
+  "071001b",
+  "071005",
+  "071005b",
+  "071006",
+  "071007",
+  "071008",
+  "071009",
+  "071010",
+  "071011",
+  "071012",
+  "071013",
+  "071099"
+ ]
+}

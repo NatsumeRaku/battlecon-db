@@ -1,0 +1,32 @@
+{
+ "id": "071105b",
+ "name": "Fallen Heart",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Where are your gods now?”",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "effect": "Trash an inactive Deity to stun the Opponent",
+   "text": "<g-b>Start, Optional:</g-b> Trash an inactive <i-sb>Deity</i-sb> to stun the Opponent."
+  },
+  {
+   "timing": "End",
+   "condition": "Range 1~2",
+   "effect": "Trash an inactive Deity for Armor 3 next beat",
+   "text": "<g-b>End, Range 1~2:</g-b> Trash an inactive <i-sb>Deity</i-sb> for <i-sb>Armor 3</i-sb> next beat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071105"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "022710",
+ "name": "Spiking",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Place 1 or 2 Gel into different spaces behind the Opponent for +1 Power each",
+   "text": "<r-b>Hit, Optional:</r-b> Place <i-sb>1</i-sb> or <i-sb>2 Gel</i-sb> into different spaces behind the Opponent for <i-sb>+1 Power</i-sb> each."
+  }
+ ],
+ "source": "Official Card"
+}

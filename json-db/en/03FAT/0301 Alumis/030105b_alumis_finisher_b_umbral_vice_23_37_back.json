@@ -1,0 +1,26 @@
+{
+ "id": "030105b",
+ "name": "Umbral Vice",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~5",
+  "power": 7,
+  "speed": 1,
+  "guard": 0
+ },
+ "flavor": "You'll become my new puppet!",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent may not leave spaces adjacent to the Shadow, except to enter the Shadow's space",
+   "text": "<p-b>Reveal:</p-b> The Opponent may not leave spaces adjacent to the <i-sb>Shadow</i-sb>, except to enter the <i-sb>Shadow</i-sb>'s space."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030105"
+ },
+ "source": "Official Card (TTS Mod)"
+}

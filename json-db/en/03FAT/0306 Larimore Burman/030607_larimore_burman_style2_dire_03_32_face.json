@@ -1,0 +1,21 @@
+{
+ "id": "030607",
+ "name": "Dire",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Priority 0 or less",
+   "effect": "Stun Immunity",
+   "text": "<g-b>Start, Priority <i-sb>0</i-sb> or less:</g-b> <i-sb>Stun Immunity</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

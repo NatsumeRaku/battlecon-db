@@ -1,0 +1,27 @@
+{
+ "id": "0101",
+ "name": "Cadenza",
+ "name_zh": "华彩乐段",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Iron Body",
+ "mechanic_summary": "Cadenza has 3 Shield Tokens he can use to gain 99 Guard or Stun Immunity. Use these along with his already great defenses to strike back at the Opponent with overwhelming force.",
+ "special_mechanic": "Iron Body",
+ "full_name": "Cadenza",
+ "title": "发条骑士[待核]",
+ "fighting_styles": "强攻型",
+ "level": "初级",
+ "component_list": [
+  "010101b",
+  "010105",
+  "010105b",
+  "010106",
+  "010107",
+  "010108",
+  "010109",
+  "010110",
+  "010111",
+  "010198",
+  "010199"
+ ]
+}

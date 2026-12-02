@@ -1,0 +1,15 @@
+{
+ "id": "070113",
+ "name": "Aspect of Hate",
+ "category": "Aspect Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "flavor": "“Know my hatred, and feel my wrath!”",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

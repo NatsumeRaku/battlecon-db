@@ -1,0 +1,26 @@
+{
+ "id": "022107",
+ "name": "Lunar Cross",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 6,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"There's no escape now…\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*",
+   "text": "<bl-b>Before:</bl-b> Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "022106b"
+ },
+ "source": "Official Card"
+}

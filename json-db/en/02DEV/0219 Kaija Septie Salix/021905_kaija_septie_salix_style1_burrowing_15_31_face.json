@@ -1,0 +1,27 @@
+{
+ "id": "021905",
+ "name": "Burrowing",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power and +1 Priority per discard pile containing depleted Insects",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb> per discard pile containing depleted <i-sb>Insects</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card"
+}

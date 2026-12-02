@@ -1,0 +1,14 @@
+{
+ "id": "050112",
+ "name": "Grounded",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "“The sky's the limit!”",
+ "effects": [],
+ "linked": {
+  "side": "face",
+  "id": "050113"
+ },
+ "source": "Official Card (TTS Mod)"
+}

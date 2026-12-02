@@ -1,0 +1,10 @@
+{
+ "id": "010598",
+ "name": "Elemental Fire",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>+3 Power</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

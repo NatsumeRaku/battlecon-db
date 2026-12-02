@@ -1,0 +1,28 @@
+{
+ "id": "0218",
+ "name": "Joal",
+ "category": "Fighter",
+ "flavor": "[blank]",
+ "source": "Official Card",
+ "unique_ability": "Weapon Master",
+ "mechanic_summary": "[blank]",
+ "full_name": "Joal Kalmor",
+ "title": "[blank]",
+ "fighting_styles": "Brawler",
+ "level": "Intermediate",
+ "component_list": [
+  "021806b",
+  "021807",
+  "021808",
+  "021809",
+  "021810",
+  "021811",
+  "021812",
+  "021813",
+  "021814",
+  "021815",
+  "021816",
+  "021817",
+  "021899"
+ ]
+}

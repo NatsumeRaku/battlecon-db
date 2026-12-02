@@ -1,0 +1,27 @@
+{
+ "id": "050710",
+ "name": "Barbed",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power per Thorn depleted this beat",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> per <i-sb>Thorn</i-sb> depleted this beat."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<g-b>Start:</g-b> Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010911",
+ "name": "Lance",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 2,
+  "power": 3,
+  "speed": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "The Opponent cannot enter spaces adjacent to you",
+   "text": "The Opponent cannot enter spaces adjacent to you."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

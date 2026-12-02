@@ -1,0 +1,33 @@
+{
+ "id": "022809",
+ "name": "Celestial",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-4",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "Stun Immunity"
+  },
+  {
+   "timing": "Start",
+   "condition": "3+ <i-sb>Chaos</i-sb>",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "7+ <i-sb>Chaos</i-sb>",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

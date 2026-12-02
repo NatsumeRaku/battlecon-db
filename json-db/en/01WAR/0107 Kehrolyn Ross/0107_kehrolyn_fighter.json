@@ -1,0 +1,30 @@
+{
+ "id": "0107",
+ "name": "Kehrolyn",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Shapeshifting",
+ "mechanic_summary": "",
+ "special_mechanic": "Morph",
+ "full_name": "Kehrolyn Ross",
+ "title": "Shapeshifter",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010701b",
+  "010705",
+  "010705b",
+  "010706",
+  "010708",
+  "010709",
+  "010710",
+  "010711",
+  "010712",
+  "010713",
+  "010714",
+  "010715",
+  "010716",
+  "010717",
+  "010799"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0211",
+ "name": "Eligor",
+ "category": "Fighter",
+ "flavor": "\"I will have my revenge...\"",
+ "source": "Official Card",
+ "unique_ability": "[blank]",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Eligor Larington",
+ "title": "Successor to Saint Kelbran",
+ "fighting_styles": "Slugger",
+ "level": "Novice",
+ "component_list": [
+  "021101b",
+  "021105",
+  "021105b",
+  "021106",
+  "021107",
+  "021108",
+  "021109",
+  "021110",
+  "021111",
+  "021198",
+  "021199"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0220",
+ "name": "Kaitlyn",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Spatial Manipulation",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Kaitlyn van Sorrel",
+ "title": "Grand Marshal of the Planestalkers",
+ "fighting_styles": "Disruptor",
+ "level": "Advanced",
+ "component_list": [
+  "022006b",
+  "022007",
+  "022008",
+  "022009",
+  "022010",
+  "022011",
+  "022012",
+  "022013",
+  "022098",
+  "022099"
+ ]
+}

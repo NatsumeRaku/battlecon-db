@@ -1,0 +1,39 @@
+{
+ "id": "022109",
+ "name": "Feral",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<g-b>Start:</g-b> Advance 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Retreat 2",
+   "text": "<r-b>Hit:</r-b> Retreat 2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "[blank]",
+   "effect": "Stun the Opponent",
+   "text": "<r-b>Hit, Opponent on Jager:</r-b> Stun the Opponent."
+  },
+  {
+   "timing": "End",
+   "condition": "[blank]",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card"
+}

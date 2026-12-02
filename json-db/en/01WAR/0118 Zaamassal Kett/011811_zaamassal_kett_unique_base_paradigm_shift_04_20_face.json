@@ -1,0 +1,22 @@
+{
+ "id": "011811",
+ "name": "Paradigm Shift",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Become a Paradigm of your choice",
+   "text": "<bl-b>After, Optional:</bl-b> Become a <i-sb>Paradigm</i-sb> of your choice.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

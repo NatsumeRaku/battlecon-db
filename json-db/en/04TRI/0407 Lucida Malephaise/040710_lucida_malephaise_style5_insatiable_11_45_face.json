@@ -1,0 +1,27 @@
+{
+ "id": "040710",
+ "name": "Insatiable",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit at Range 1",
+   "effect": "Stun Immunity",
+   "text": "<p-b>When</p-b> you are hit at Range 1, <i-sb>Stun Immunity</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 3",
+   "text": "<g-b>Start:</g-b> Advance 3."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

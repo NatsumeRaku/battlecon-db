@@ -1,0 +1,35 @@
+{
+ "id": "011107",
+ "name": "Excelsus",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1.",
+   "optional": true
+  },
+  {
+   "timing": "Before",
+   "condition": "Range 3+",
+   "effect": "This attack does not hit",
+   "text": "<bl-b>Before, Range 3+:</bl-b> This attack does not hit."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Level 2+",
+   "effect": "Push 1-2",
+   "text": "<r-b>Hit, Level 2+, Optional:</r-b> Push 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

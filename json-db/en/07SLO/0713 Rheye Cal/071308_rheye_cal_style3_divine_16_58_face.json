@@ -1,0 +1,27 @@
+{
+ "id": "071308",
+ "name": "Divine",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If a Talisman would be trashed, it remains in play face-up instead. A Talisman’s effect cannot be performed twice during the same beat",
+   "text": "If a <i-sb>Talisman</i-sb> would be trashed, it remains in play face-up instead. A <i-sb>Talisman</i-sb>’s effect cannot be performed twice during the same beat."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<i-sb>Armor 1</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "030605b",
+ "name": "Dragonflare",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "speed": 5,
+  "guard": 0
+ },
+ "flavor": "If you won't stand aside, you leave me no choice.",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Spend 5 Firepower for +12 Power",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend <i-sb>5 Firepower</i-sb> for <i-sb>+12 Power</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030605"
+ },
+ "source": "Official Card (TTS Mod)"
+}

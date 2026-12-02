@@ -1,0 +1,27 @@
+{
+ "id": "023711",
+ "name": "Shred",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "5+ Zombies in the arena",
+   "effect": "+2 Power",
+   "text": "<g-b>Start, 5+ <i-sb>Zombies</i-sb> in the arena:</g-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place 3 Zombies in 3 different spaces",
+   "text": "<g-b>End:</g-b> Place 3 <i-sb>Zombies</i-sb> in 3 different spaces."
+  }
+ ],
+ "source": "Official Card"
+}

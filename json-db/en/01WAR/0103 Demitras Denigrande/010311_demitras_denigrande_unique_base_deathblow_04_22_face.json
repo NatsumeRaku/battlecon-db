@@ -1,0 +1,28 @@
+{
+ "id": "010311",
+ "name": "Deathblow",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": 8,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "Spend any amount of Crescendo for +2 Power each",
+   "text": "<r-b>Hit, Range 1, Optional:</r-b> Spend any amount of <i-sb>Crescendo</i-sb> for <i-sb>+2 Power</i-sb> each.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "this attack hit",
+   "effect": "Regain a Crescendo",
+   "text": "<bl-b>After, this attack hit:</bl-b> Regain a <i-sb>Crescendo</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

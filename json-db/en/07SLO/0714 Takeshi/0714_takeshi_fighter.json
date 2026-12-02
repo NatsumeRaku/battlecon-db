@@ -1,0 +1,32 @@
+{
+ "id": "0714",
+ "name": "Takeshi",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "ARMED TO THE TEETH",
+ "full_name": "Takeshi Kamikaze",
+ "title": "Weapon Summoner",
+ "fighting_styles": "Tinkerer",
+ "level": "Intermediate",
+ "component_list": [
+  "071403b",
+  "071415",
+  "071415b",
+  "071416",
+  "071417",
+  "071418",
+  "071419",
+  "071420",
+  "071421",
+  "071422",
+  "071423",
+  "071424",
+  "071425",
+  "071426",
+  "071427",
+  "071428",
+  "071429",
+  "071499"
+ ]
+}

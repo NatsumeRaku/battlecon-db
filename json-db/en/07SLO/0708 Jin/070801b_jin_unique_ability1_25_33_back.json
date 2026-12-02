@@ -1,0 +1,29 @@
+{
+ "id": "070801b",
+ "name": "Tactical Warfare",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place your Scouters on the two opposite edge spaces of the arena",
+   "text": "<b>Setup:</b> Place your Scouters on the two opposite edge spaces of the arena."
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit by an Opponent",
+   "effect": "Withdraw each Scouter between you and that Opponent. Armor 2 per Scouter withdrawn this way",
+   "text": "<p-b>When you are hit by an Opponent,</p-b> withdraw each Scouter between you and that Opponent. <b>Armor 2</b> per Scouter withdrawn this way.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Jin has 2 Scouter Markers. These will block damage for him but are easily destroyed. He can also use them to set up ranges for his attacks and to increase his mobility."
+}

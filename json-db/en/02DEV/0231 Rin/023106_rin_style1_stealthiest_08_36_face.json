@@ -1,0 +1,33 @@
+{
+ "id": "023106",
+ "name": "Stealthiest",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Teleport to the nearest space behind the opponent",
+   "text": "<g-b>Start:</g-b> Teleport to the nearest space behind the opponent."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Retreat 1-2",
+   "text": "<r-b>Hit, Optional:</r-b> Retreat 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Frost 2+",
+   "effect": "Armor 2",
+   "text": "<r-b>Hit, <i-sb>Frost</i-sb> 2+:</r-b> <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "071213",
+ "name": "Gale Summoner Hailey",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "“The winds move at my command!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+0~1 Range next beat per adjacent active Fate",
+   "text": "Flip: <i-sb>+0~1 Range</i-sb> next beat per adjacent active <i-sb>Fate</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

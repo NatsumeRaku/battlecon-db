@@ -1,0 +1,49 @@
+{
+ "id": "010301b",
+ "name": "Crescendo",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "2 Crescendo. Deplete the rest",
+   "text": "<b>Setup:</b> You have 2 Crescendo. Deplete the rest."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use a Crescendo",
+   "text": "<o-b>Limited Ante:</o-b> Use a Crescendo.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Deplete a Crescendo",
+   "text": "<p-b>When you are hit,</p-b> deplete a Crescendo.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Priority per held Crescendo",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Priority</i-sb> per held Crescendo."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Crescendo",
+   "text": "<r-b>Hit:</r-b> Regain a Crescendo."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Demitras has 4 Crescendo Tokens. He has more Priority while he holds them, but can also ante them for Power. Choose between speed and offense at the right moment to gain the upper hand."
+}

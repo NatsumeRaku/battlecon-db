@@ -1,0 +1,17 @@
+{
+ "id": "071217",
+ "name": "Florian, Keeper of the Grove",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "“Nature cannot be stopped!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1 next beat per adjacent active Fate",
+   "text": "Flip: <b>Armor 1</b> next beat per adjacent active <i-sb>Fate</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

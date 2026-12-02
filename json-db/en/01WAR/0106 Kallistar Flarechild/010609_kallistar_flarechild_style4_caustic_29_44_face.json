@@ -1,0 +1,27 @@
+{
+ "id": "010609",
+ "name": "Caustic",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Elemental",
+   "effect": "Ignore Guard",
+   "text": "<g-b>Start, Elemental:</g-b> <b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Human",
+   "effect": "Armor 2",
+   "text": "<g-b>Start, Human:</g-b> <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

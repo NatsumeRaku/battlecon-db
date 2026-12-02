@@ -1,0 +1,26 @@
+{
+ "id": "030505",
+ "name": "Blood Hunt",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 7,
+  "speed": 4,
+  "guard": 0
+ },
+ "flavor": "I've got your scent...",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1-4. If you Advanced past the Opponent, your Range becomes 1~6*",
+   "text": "<g-b>Start:</g-b> Advance <i-sb>1-4</i-sb>. If you Advanced past the Opponent, your Range becomes <i-sb>1~6*</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030505b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

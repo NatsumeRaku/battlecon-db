@@ -1,0 +1,41 @@
+{
+ "id": "040401b",
+ "name": "DIPSOMANIA",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Your Drinks are inactive",
+   "text": "<b>Setup:</b> Your Drinks are inactive."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Activate a Drink",
+   "text": "<o-b>Limited Ante:</o-b> Activate a Drink.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles",
+   "text": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put any active Drinks into Discard Pile 1",
+   "text": "<gy-b>Recycle:</gy-b> Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put any active Drinks into Discard Pile 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Dareios has S Drink Cards that give him both a bonus and a penalty. They remain active until they leave his Discard Piles and then are gone for good, sO careful use of his intoxicants is key."
+}

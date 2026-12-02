@@ -1,0 +1,33 @@
+{
+ "id": "021810",
+ "name": "Warded",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Reactive Player",
+   "effect": "+2 Guard",
+   "text": "<g-b>Start, Reactive Player:</g-b> <i-sb>+2 Guard</i-sb>, <b>Armor 1</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Reactive Player",
+   "effect": "Armor 1",
+   "text": "<g-b>Start, Reactive Player:</g-b> <i-sb>+2 Guard</i-sb>, <b>Armor 1</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Active Player",
+   "effect": "+1 Power. The Opponent Discards a Base",
+   "text": "<r-b>Hit, Active Player:</r-b> <i-sb>+1 Power</i-sb>. The Opponent Discards a Base."
+  }
+ ],
+ "source": "Official Card"
+}

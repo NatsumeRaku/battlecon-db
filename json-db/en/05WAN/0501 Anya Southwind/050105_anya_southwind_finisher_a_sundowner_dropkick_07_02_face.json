@@ -1,0 +1,26 @@
+{
+ "id": "050105",
+ "name": "Sundowner Dropkick",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~4",
+  "power": 6,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"No evildoer can outrun the Shadow of Justice!\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push as far as possible. Close as far as possible",
+   "text": "<r-b>Hit:</r-b> Push as far as possible. Close as far as possible."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050105b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

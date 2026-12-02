@@ -1,0 +1,26 @@
+{
+ "id": "0117",
+ "name": "Vanaah",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Divine Rush",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Vanaah Kalmor",
+ "title": "Desert Paladin",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011701b",
+  "011705",
+  "011705b",
+  "011706",
+  "011707",
+  "011708",
+  "011709",
+  "011710",
+  "011711",
+  "011798",
+  "011799"
+ ]
+}

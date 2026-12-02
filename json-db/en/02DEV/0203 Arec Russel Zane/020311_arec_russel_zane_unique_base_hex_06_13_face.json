@@ -1,0 +1,33 @@
+{
+ "id": "020311",
+ "name": "Hex",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~6*",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack's Range is 1~6 and cannot be modified by any other effect or your Style",
+   "text": "This attack's Range is 1~6 and cannot be modified by any other effect or your Style."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>Hit:</r-b> the Opponent gains Stun Immunity."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1. Regain an Influence",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1. Regain an Influence."
+  }
+ ],
+ "source": "Official Card"
+}

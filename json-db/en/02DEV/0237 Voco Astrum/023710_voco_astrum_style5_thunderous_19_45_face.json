@@ -1,0 +1,28 @@
+{
+ "id": "023710",
+ "name": "Thunderous",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Place a Zombie in your space. If you did, Advance 2",
+   "text": "<g-b>Start:</g-b> Place a <i-sb>Zombie</i-sb> in your space. If you did, Advance 2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "[blank]",
+   "effect": "Push 1-2",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card"
+}

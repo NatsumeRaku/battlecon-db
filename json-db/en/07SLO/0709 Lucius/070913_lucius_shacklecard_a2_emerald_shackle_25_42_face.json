@@ -1,0 +1,22 @@
+{
+ "id": "070913",
+ "name": "Emerald Shackle",
+ "category": "Shackle Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": {
+  "active": "",
+  "inactive": "“A spirit strong through adversity...”"
+ },
+ "effects": {
+  "active": [
+   {
+    "timing": "Bind",
+    "condition": "",
+    "text": "<i-sb>Bind:</i-sb> Armor 3."
+   }
+  ],
+  "inactive": []
+ },
+ "source": "Official Card (TTS Mod)"
+}

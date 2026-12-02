@@ -1,0 +1,30 @@
+{
+ "id": "030201b",
+ "name": "Spellbreaker",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "3 Spellbreaker",
+   "text": "<b>Setup:</b> You have 3 Spellbreaker."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use a Spellbreaker (Return set Styles to a players' hand. In this case,fighters will execute only their Bases, and any effects that would care about a Style's stats see them as + 0)",
+   "text": "<o-b>Limited Ante:</o-b> Use a Spellbreaker (Return set Styles to a players' hand. In this case,fighters will execute only their Bases, and any effects that would care about a Style's stats see them as + 0).",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Baenvier has 3 Spellbreakers, which cause both players to return their Styles to their hands. With only fundamental tactics fighters must match wits and strength directly, never relying too much on their special tricks."
+}

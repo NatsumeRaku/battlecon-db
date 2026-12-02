@@ -1,0 +1,10 @@
+{
+ "id": "011393",
+ "name": "Impact Ammo",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "Hit: Push 2.",
+ "source": "Official Card (TTS Mod)"
+}

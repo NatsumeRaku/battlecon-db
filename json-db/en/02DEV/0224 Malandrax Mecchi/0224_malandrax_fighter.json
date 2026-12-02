@@ -1,0 +1,23 @@
+{
+ "id": "0224",
+ "name": "Malandrax",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Perfect Planning",
+ "full_name": "Malandrax Mecchi",
+ "component_list": [
+  "022406b",
+  "022407",
+  "022408",
+  "022409",
+  "022410",
+  "022411",
+  "022412",
+  "022413",
+  "022414",
+  "022415",
+  "022416",
+  "022417",
+  "022499"
+ ]
+}

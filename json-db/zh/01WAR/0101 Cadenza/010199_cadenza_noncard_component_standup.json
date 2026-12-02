@@ -1,0 +1,11 @@
+{
+ "id": "010199",
+ "name": "Cadenza",
+ "name_zh": "华彩乐段",
+ "category": "Noncard Component",
+ "kind": "Standup",
+ "shape": "Arch",
+ "count": 1,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

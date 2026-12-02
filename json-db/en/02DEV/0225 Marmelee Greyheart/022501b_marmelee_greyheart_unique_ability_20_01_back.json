@@ -1,0 +1,28 @@
+{
+ "id": "022501b",
+ "name": "",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "2 Concentration. Deplete all remaining Concentration",
+   "text": "<b>Setup:</b> You have 2 Concentration. Deplete all remaining Concentration."
+  },
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "effect": "Deplete 3 Concentration (or as much as possible, if you have less than 3)",
+   "text": "<p-b>When you are stunned,</p-b> deplete 3 Concentration (or as much as possible, if you have less than 3).",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Regain a Concentration",
+   "text": "<gy-b>Recycle:</gy-b> Regain a Concentration."
+  }
+ ],
+ "source": "Pending Verification",
+ "mechanic_summary": "Marmelee has 5 Concentration Counters. Marmelee's Styles, Finishers, and Unique Base allow her to spend Concentration for various bonuses. When she is stunned, she loses some of her Concentration."
+}

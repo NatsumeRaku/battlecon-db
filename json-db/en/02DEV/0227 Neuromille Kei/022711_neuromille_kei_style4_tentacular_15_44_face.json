@@ -1,0 +1,21 @@
+{
+ "id": "022711",
+ "name": "Tentacular",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-2. Withdraw all Gel in the Opponent's space",
+   "text": "<r-b>Hit:</r-b> Push 1-2. Withdraw all <i-sb>Gel</i-sb> in the Opponent's space."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "040312",
+ "name": "Phoenix",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Chip 1 per space the Opponent has moved",
+   "text": "<r-b>Hit:</r-b> <b>Chip 1</b> per space the Opponent has moved."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

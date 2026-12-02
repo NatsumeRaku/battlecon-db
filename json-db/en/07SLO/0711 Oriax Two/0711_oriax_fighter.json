@@ -1,0 +1,29 @@
+{
+ "id": "0711",
+ "name": "Oriax",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Godlike Power",
+ "special_mechanic": "Deities",
+ "full_name": "Oriax Two",
+ "title": "Godhacker",
+ "component_list": [
+  "071101b",
+  "071105",
+  "071105b",
+  "071106",
+  "071107",
+  "071108",
+  "071109",
+  "071110",
+  "071111",
+  "071112",
+  "071113",
+  "071114",
+  "071115",
+  "071116",
+  "071117",
+  "071199"
+ ]
+}

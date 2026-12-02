@@ -1,0 +1,10 @@
+{
+ "id": "050598",
+ "name": "Stoneskin",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 2,
+ "effects": "<i-sb>Stoneskin</i-sb>: Use a Stoneskin to give yourself or the Opponent <b>Armor 2</b> and \"<b>When</b> this fighter would move for the first time this beat, prevent that movement.\"",
+ "source": "Official Card (TTS Mod)"
+}

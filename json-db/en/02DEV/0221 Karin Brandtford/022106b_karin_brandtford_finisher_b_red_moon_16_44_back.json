@@ -1,0 +1,26 @@
+{
+ "id": "022106b",
+ "name": "Red Moon Rage",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "speed": "12<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"It's time.\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Jager in nearest space behind the Opponent",
+   "effect": "+10 Power",
+   "text": "<bl-b>Before,</bl-b> Jager in nearest space behind the Opponent: <b>+10 Power</b>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022107"
+ },
+ "source": "Official Card"
+}

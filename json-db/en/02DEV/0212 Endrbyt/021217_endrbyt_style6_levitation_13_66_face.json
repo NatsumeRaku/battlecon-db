@@ -1,0 +1,27 @@
+{
+ "id": "021217",
+ "name": "Levitation",
+ "category": "Style",
+ "crest": "<black-spade>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "effect": "Spend 2 Energy to Close 2",
+   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> to Close 2."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Spend 1 Energy to Retreat 1-2",
+   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Retreat 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

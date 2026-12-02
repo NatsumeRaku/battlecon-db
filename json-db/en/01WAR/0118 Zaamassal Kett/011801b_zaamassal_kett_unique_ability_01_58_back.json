@@ -1,0 +1,30 @@
+{
+ "id": "011801b",
+ "name": "Subjective Reality",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Are Tranquil (other Paradigms remain inactive). Gate Opened is inactive",
+   "text": "<b>Setup:</b> You are Tranquil (other Paradigms remain inactive). Gate Opened is inactive."
+  },
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "effect": "Become Tranquil",
+   "text": "<p-b>When you are stunned,</p-b> become Tranquil.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Zaamassal has 5 Paradigm Cards. His active Paradigm gives him bonuses, but he loses it if he is stunned."
+}

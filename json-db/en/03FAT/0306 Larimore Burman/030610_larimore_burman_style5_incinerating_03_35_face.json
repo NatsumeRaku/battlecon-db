@@ -1,0 +1,29 @@
+{
+ "id": "030610",
+ "name": "Incinerating",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 3 Firepower for Ignore Guard and Ignore Armor",
+   "text": "<r-b>Hit, Optional:</r-b> Spend <i-sb>3 Firepower</i-sb> for <i-sb>Ignore Guard</i-sb> and <i-sb>Ignore Armor</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Spend 1~2 Firepower for Push 1 each",
+   "text": "<r-b>Damage, Optional:</r-b> Spend <i-sb>1~2 Firepower</i-sb> for Push <i-sb>1</i-sb> each.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

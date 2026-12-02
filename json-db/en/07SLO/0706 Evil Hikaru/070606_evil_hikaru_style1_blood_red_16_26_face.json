@@ -1,0 +1,27 @@
+{
+ "id": "070606",
+ "name": "Blood Red",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1 per depleted Evil Element",
+   "text": "<bl-b>Before:</bl-b> Advance 1 per depleted <i-sb>Evil Element</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "Power greater than the Opponent",
+   "effect": "Regain an Evil Element (N/A is treated as 0)",
+   "text": "<g-b>End, <i-sb>Power</i-sb> greater than the Opponent:</g-b> Regain an <i-sb>Evil Element</i-sb> (N/A is treated as 0)."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

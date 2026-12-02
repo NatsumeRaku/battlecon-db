@@ -1,0 +1,27 @@
+{
+ "id": "023709",
+ "name": "Metal",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "[blank]",
+   "effect": "Place a Zombie in that space",
+   "text": "<p-b>Whenever</p-b> you leave a space that does not contain a <i-sb>Zombie</i-sb>, place a <i-sb>Zombie</i-sb> in that space."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 2",
+   "text": "<bl-b>Before:</bl-b> Advance 2."
+  }
+ ],
+ "source": "Official Card"
+}

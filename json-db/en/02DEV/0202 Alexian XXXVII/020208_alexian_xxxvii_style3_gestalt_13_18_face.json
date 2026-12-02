@@ -1,0 +1,33 @@
+{
+ "id": "020208",
+ "name": "Gestalt",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>Ignore Armor</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot be Pushed or Pulled",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "effect": "Advance 1",
+   "text": "<g-b>Start, Optional:</g-b> Advance 1."
+  }
+ ],
+ "source": "Official Card"
+}

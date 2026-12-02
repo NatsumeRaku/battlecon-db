@@ -1,0 +1,25 @@
+{
+ "id": "0115",
+ "name": "Seth",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Beyond Eyes",
+ "mechanic_summary": "",
+ "special_mechanic": "Foresight",
+ "full_name": "Seth Cremmul",
+ "title": "Oracle",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011501b",
+  "011505",
+  "011505b",
+  "011506",
+  "011507",
+  "011508",
+  "011509",
+  "011510",
+  "011511",
+  "011599"
+ ]
+}

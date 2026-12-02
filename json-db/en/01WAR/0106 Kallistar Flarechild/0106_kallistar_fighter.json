@@ -1,0 +1,27 @@
+{
+ "id": "0106",
+ "name": "Kallistar",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Form of Disaster",
+ "mechanic_summary": "",
+ "special_mechanic": "Elemental",
+ "full_name": "Kallistar Flarechild",
+ "title": "Fire Elemental",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010601b",
+  "010605",
+  "010605b",
+  "010606",
+  "010607",
+  "010608",
+  "010609",
+  "010610",
+  "010611",
+  "010612",
+  "010613",
+  "010699"
+ ]
+}

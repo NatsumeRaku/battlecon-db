@@ -1,0 +1,26 @@
+{
+ "id": "050315",
+ "name": "Powerless",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(The opponent cannot ante Wishes.)",
+   "text": "(<i>The opponent cannot ante Wishes.</i>)"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "If you have 4 or more active Wishes, become Empowered",
+   "text": "<g-b>End:</g-b> If you have 4 or more active <i-sb>Wishes</i-sb>, become <i-sb>Empowered</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050312"
+ },
+ "source": "Official Card"
+}

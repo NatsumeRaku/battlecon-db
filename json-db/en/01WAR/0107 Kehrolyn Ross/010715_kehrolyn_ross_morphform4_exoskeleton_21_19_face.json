@@ -1,0 +1,19 @@
+{
+ "id": "010715",
+ "name": "Exoskeleton",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "guard": "+2"
+ },
+ "flavor": "“A statue, unbreakable and strong.”",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "0111",
+ "name": "Magdelina",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Divine Conduit",
+ "mechanic_summary": "",
+ "special_mechanic": "Trance",
+ "full_name": "Magdelina Larington",
+ "title": "Battle Channeler",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011101b",
+  "011105",
+  "011105b",
+  "011106",
+  "011107",
+  "011108",
+  "011109",
+  "011110",
+  "011111",
+  "011112",
+  "011113",
+  "011114",
+  "011115",
+  "011116",
+  "011117",
+  "011198",
+  "011199"
+ ]
+}

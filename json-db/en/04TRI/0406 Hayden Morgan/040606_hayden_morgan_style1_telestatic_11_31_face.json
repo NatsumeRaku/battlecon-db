@@ -1,0 +1,29 @@
+{
+ "id": "040606",
+ "name": "Telestatic",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Spend 2 Control for +1~2 Range",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend 2 <i-sb>Control</i-sb> for <i-sb>+1~2 Range</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1~2",
+   "effect": "Spend 2 Fury. If you did, the Opponent discards a Style",
+   "text": "<r-b>Hit, Range 1~2, Optional:</r-b> Spend 2 <i-sb>Fury</i-sb>. If you did, the Opponent discards a Style.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

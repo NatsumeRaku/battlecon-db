@@ -1,0 +1,33 @@
+{
+ "id": "060107",
+ "name": "Hex",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~6*",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 1~6 and cannot be modified by any other effect or your Style.)",
+   "text": "(<i>This attack's Range is <i-sb>1~6</i-sb> and cannot be modified by any other effect or your Style.</i>)"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <i-sb>Stun Immunity</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1. The Opponent cannot Advance or Retreat",
+   "text": "<r-b>Hit:</r-b> Push or Pull <i-sb>1</i-sb>. The Opponent cannot Advance or Retreat."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "021218",
+ "name": "Seizing",
+ "category": "Style",
+ "crest": "<purple-heart>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Spend 5 Energy. If you did, the Opponent cannot Advance or Retreat next beat",
+   "text": "<r-b>Hit, Optional:</r-b> Spend 5 <i-sb>Energy</i-sb>. If you did, the Opponent cannot Advance or Retreat next beat."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Spend 1 Energy to Advance or Retreat 1",
+   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card"
+}

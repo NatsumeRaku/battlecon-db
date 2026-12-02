@@ -1,0 +1,27 @@
+{
+ "id": "023206",
+ "name": "Overcharged",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Choose an active Artifact and perform its Overcharge trigger",
+   "text": "<g-b>Start:</g-b> Choose an active <i-sb>Artifact</i-sb> and perform its Overcharge trigger."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Trash the Overcharged Artifact",
+   "text": "<g-b>End:</g-b> Trash the Overcharged <i-sb>Artifact</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

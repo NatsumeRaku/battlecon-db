@@ -1,0 +1,33 @@
+{
+ "id": "020510",
+ "name": "Breathless",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+3~4",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "effect": "Teleport to any space behind the Opponent",
+   "text": "<g-b>Start, Optional:</g-b> Teleport to any space behind the Opponent."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 5",
+   "effect": "Armor 3",
+   "text": "<r-b>Hit, Range 5:</r-b> <b>Armor 3</b>, <b>Chip 2</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 5",
+   "effect": "Chip 2",
+   "text": "<r-b>Hit, Range 5:</r-b> <b>Armor 3</b>, <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card"
+}

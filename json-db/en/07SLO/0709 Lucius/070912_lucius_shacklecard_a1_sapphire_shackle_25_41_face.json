@@ -1,0 +1,22 @@
+{
+ "id": "070912",
+ "name": "Sapphire Shackle",
+ "category": "Shackle Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": {
+  "active": "",
+  "inactive": "“A spirit seeking adventure...”"
+ },
+ "effects": {
+  "active": [
+   {
+    "timing": "Bind",
+    "condition": "",
+    "text": "<i-sb>Bind:</i-sb> Advance or Retreat 1."
+   }
+  ],
+  "inactive": []
+ },
+ "source": "Official Card (TTS Mod)"
+}

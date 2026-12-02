@@ -1,0 +1,27 @@
+{
+ "id": "070210",
+ "name": "Flourishing",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Blade anted",
+   "effect": "Avoid attacks at Ranges outside this attack’s Range (ignore if your Range is N/A)",
+   "text": "<g-b>Start, <i-sb>Blade</i-sb> anted:</g-b> Avoid attacks at Ranges outside this attack’s Range (ignore if your Range is N/A)."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~1 Range",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~1 Range</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

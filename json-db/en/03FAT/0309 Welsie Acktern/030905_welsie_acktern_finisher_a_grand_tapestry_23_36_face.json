@@ -1,0 +1,32 @@
+{
+ "id": "030905",
+ "name": "Grand Tapestry",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "speed": 8,
+  "guard": 0
+ },
+ "flavor": "Old habits are so hard to break.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent discards all Styles and Bases from their hand",
+   "text": "<r-b>Hit:</r-b> The Opponent discards all Styles and Bases from their hand."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030905b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

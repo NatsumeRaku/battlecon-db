@@ -1,0 +1,26 @@
+{
+ "id": "0233",
+ "name": "Shekhtur",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "[blank]",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Shekhtur Lenmorre",
+ "title": "Cursed Heroine",
+ "fighting_styles": "Disruptor",
+ "level": "Novice",
+ "component_list": [
+  "023301b",
+  "023305",
+  "023305b",
+  "023306",
+  "023307",
+  "023308",
+  "023309",
+  "023310",
+  "023311",
+  "023398",
+  "023399"
+ ]
+}

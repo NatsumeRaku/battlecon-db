@@ -1,0 +1,31 @@
+{
+ "id": "0113",
+ "name": "Rukyuk",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Custom Ammunition",
+ "mechanic_summary": "",
+ "special_mechanic": "Ammo",
+ "full_name": "Rukyuk Amberdeen",
+ "title": "Wandering Sharpshooter",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011301b",
+  "011305",
+  "011305b",
+  "011306",
+  "011307",
+  "011308",
+  "011309",
+  "011310",
+  "011311",
+  "011393",
+  "011394",
+  "011395",
+  "011396",
+  "011397",
+  "011398",
+  "011399"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "0309",
+ "name": "Welsie",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Time Loop",
+ "full_name": "Welsie Acktern",
+ "title": "Time Traveler",
+ "component_list": [
+  "030905",
+  "030905b",
+  "030906",
+  "030907",
+  "030908",
+  "030909",
+  "030910",
+  "030911",
+  "030912",
+  "030913",
+  "030914",
+  "030998",
+  "030999"
+ ]
+}

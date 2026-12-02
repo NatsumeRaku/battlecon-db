@@ -1,0 +1,27 @@
+{
+ "id": "050110",
+ "name": "Tailwind",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "you moved",
+   "effect": "+2 Power",
+   "text": "<r-b>Hit, you moved:</r-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit:</r-b> Push or Pull <i-sb>1</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

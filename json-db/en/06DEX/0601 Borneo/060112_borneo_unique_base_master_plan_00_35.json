@@ -1,0 +1,27 @@
+{
+ "id": "060112",
+ "name": "Master Plan",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 4,
+  "speed": 0,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<i-sb>Stun Immunity</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "Opponent moved",
+   "effect": "Your Range becomes 1~6*",
+   "text": "<bl-b>Before, Opponent moved:</bl-b> Your Range becomes <i-sb>1~6*</i-sb>."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

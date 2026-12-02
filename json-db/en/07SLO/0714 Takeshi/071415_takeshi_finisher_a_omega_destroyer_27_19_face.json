@@ -1,0 +1,26 @@
+{
+ "id": "071415",
+ "name": "Omega Destroyer",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~5",
+  "power": 9,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "“I didn’t want to use this, but... ok, you got me, I was actually looking forward to it!”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Are eliminated",
+   "text": "<bl-b>After:</bl-b> You are eliminated."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071415b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

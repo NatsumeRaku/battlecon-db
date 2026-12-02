@@ -1,0 +1,19 @@
+{
+ "id": "023216",
+ "name": "Phase Amulet",
+ "category": "Artifact Card",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1"
+ },
+ "flavor": "“Victory is within my reach!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+0~2 Range, Ignore Guard",
+   "text": "<i-sb>RANGE +0~1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+0~2 Range</i-sb>, <i-sb>Ignore Guard</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

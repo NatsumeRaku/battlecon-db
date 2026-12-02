@@ -1,0 +1,17 @@
+{
+ "id": "010413",
+ "name": "Immortality",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "“Life and death are mere forces—tools to be bent to our will.”",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "071514",
+ "name": "Mind Your Manners!",
+ "category": "Suggestion Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Trash this Suggestion",
+   "text": "<g-b>Start, the Opponent’s attack has <i-sb>Power 5+</i-sb>:</g-b> Trash this <i-sb>Suggestion</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

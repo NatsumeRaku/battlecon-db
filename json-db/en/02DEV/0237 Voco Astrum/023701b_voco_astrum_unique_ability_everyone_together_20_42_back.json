@@ -1,0 +1,28 @@
+{
+ "id": "023701b",
+ "name": "Everyone Together Now!",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Zombies are in your supply. You are Playing Solo",
+   "text": "<b>Setup:</b> All Zombies are in your supply. You are Playing Solo."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "(Each space can contain only one Zombie.)",
+   "text": "(Each space can contain only one Zombie.)"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Voco has Zombie Markers. His attacks allow him to place Zombies onto the board, where he uses them to give his attacks increased range and power."
+}

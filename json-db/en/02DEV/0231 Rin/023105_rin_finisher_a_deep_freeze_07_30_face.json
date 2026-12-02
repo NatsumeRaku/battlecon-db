@@ -1,0 +1,32 @@
+{
+ "id": "023105",
+ "name": "Deep Freeze",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~3",
+  "power": 2,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "Coldwater bloodline secret arts: Frost Prison, Activate!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Frost",
+   "text": "<r-b>Hit:</r-b> Regain all <i-sb>Frost</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "023105b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "021221",
+ "name": "Terrifying",
+ "category": "Style",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "+1 Power and Chip 1 for each time you Clashed",
+   "text": "<g-b>Start:</g-b> <i-sb>+1 Power</i-sb> and <b>Chip 1</b> for each time you Clashed."
+  },
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card"
+}

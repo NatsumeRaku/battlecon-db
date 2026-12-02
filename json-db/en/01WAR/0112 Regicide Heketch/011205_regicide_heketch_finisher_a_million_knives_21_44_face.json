@@ -1,0 +1,26 @@
+{
+ "id": "011205",
+ "name": "Million Knives",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "Yes...just once more...",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power per space between you and the Opponent. Close 3",
+   "text": "<r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> per space between you and the Opponent. Close 3."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011205b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

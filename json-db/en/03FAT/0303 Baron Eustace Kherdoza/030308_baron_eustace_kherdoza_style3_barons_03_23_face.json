@@ -1,0 +1,27 @@
+{
+ "id": "030308",
+ "name": "Baron's",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent cannot Retreat. Vulnerable (The Opponent ignores your Guard and Armor)",
+   "text": "The Opponent cannot Retreat. <i-sb>Vulnerable</i-sb> (The Opponent ignores your Guard and Armor)."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 1 Frostflow",
+   "text": "<r-b>Hit:</r-b> Regain <i-sb>1 Frostflow</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

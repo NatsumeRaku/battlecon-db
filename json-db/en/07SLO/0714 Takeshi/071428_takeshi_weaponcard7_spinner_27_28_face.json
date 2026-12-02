@@ -1,0 +1,21 @@
+{
+ "id": "071428",
+ "name": "The Spinner",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+1~4",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances (regardless of how many spaces moved)",
+   "effect": "Chip 1",
+   "text": "<p-b>Whenever</p-b> the Opponent Advances (regardless of how many spaces moved), <i-sb>Chip 1</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

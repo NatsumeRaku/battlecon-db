@@ -1,0 +1,21 @@
+{
+ "id": "021412",
+ "name": "Cascading",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport or Shift Clone to any unoccupied space",
+   "text": "<bl-b>Before:</bl-b> Teleport or Shift <i-sb>Clone</i-sb> to any unoccupied space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "011505",
+ "name": "Reading Fate",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "<b>Ignore Guard</b>, <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat",
+   "text": "<r-b>Hit:</r-b> For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011505b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

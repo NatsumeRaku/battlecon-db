@@ -1,0 +1,33 @@
+{
+ "id": "050910",
+ "name": "Sprinting",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Opponent on an edge of the arena",
+   "effect": "+2 Power",
+   "text": "<r-b>Hit, Opponent on an edge of the arena:</r-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Shift a Target 1-2",
+   "text": "<bl-b>After:</bl-b> Shift a <i-sb>Target</i-sb> 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

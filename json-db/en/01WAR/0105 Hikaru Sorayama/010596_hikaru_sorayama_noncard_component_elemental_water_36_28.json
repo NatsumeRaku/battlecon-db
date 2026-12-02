@@ -1,0 +1,10 @@
+{
+ "id": "010596",
+ "name": "Elemental Water",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>-1~+1 Range</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

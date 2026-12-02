@@ -1,0 +1,27 @@
+{
+ "id": "071425",
+ "name": "Musashi",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Vulnerable (Opponents ignore your Guard and Armor)",
+   "text": "<i-sb>Vulnerable</i-sb> (Opponents ignore your Guard and Armor)"
+  },
+  {
+   "timing": "After",
+   "condition": "your attack did not hit",
+   "effect": "Trash this Weapon",
+   "text": "<bl-b>After, your attack did not hit:</bl-b> Trash this <i-sb>Weapon</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

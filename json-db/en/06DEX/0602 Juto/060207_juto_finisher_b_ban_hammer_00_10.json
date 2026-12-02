@@ -1,0 +1,28 @@
+{
+ "id": "060207",
+ "name": "Ban Hammer",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Bru-brip!\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Name a Base and a Style in the Opponent's hand. The Opponent trashes those cards",
+   "text": "Hit: Name a Base and a Style in the Opponent's hand. The Opponent trashes those cards."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "060208"
+ },
+ "source": "Official Card (TTS Mod)"
+}

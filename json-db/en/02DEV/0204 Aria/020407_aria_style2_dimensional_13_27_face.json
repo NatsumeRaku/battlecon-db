@@ -1,0 +1,33 @@
+{
+ "id": "020407",
+ "name": "Dimensional",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+2~4",
+  "power": "-1",
+  "speed": "+4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "+3 Power. Push or Pull 1",
+   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+3 Power</i-sb>. Push or Pull 1."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<g-b>End:</g-b> Teleport to any space."
+  }
+ ],
+ "source": "Official Card"
+}

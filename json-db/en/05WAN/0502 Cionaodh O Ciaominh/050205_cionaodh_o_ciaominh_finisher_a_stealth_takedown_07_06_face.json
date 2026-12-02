@@ -1,0 +1,32 @@
+{
+ "id": "050205",
+ "name": "Stealth Takedown",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": "4<initiative>",
+  "guard": 3
+ },
+ "flavor": "They'll never see it coming...",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "<b>Ignore Guard, Ignore Armor</b>"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "The opponent's Life becomes 2",
+   "text": "<r-b>Damage:</r-b> The opponent's <i-sb>Life</i-sb> becomes <i-sb>2</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050205b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "060111",
+ "name": "Scene Shift",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1~6. If you moved past the Opponent, your Range becomes 1~6*",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat <i-sb>1~6</i-sb>. If you moved past the Opponent, your Range becomes <i-sb>1~6*</i-sb>."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

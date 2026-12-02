@@ -1,0 +1,23 @@
+{
+ "id": "0708",
+ "name": "Jin",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Tactical Warfare",
+ "full_name": "Jin",
+ "title": "The Dark King",
+ "component_list": [
+  "070801b",
+  "070805",
+  "070805b",
+  "070806",
+  "070807",
+  "070808",
+  "070809",
+  "070810",
+  "070811",
+  "070898",
+  "070899"
+ ]
+}

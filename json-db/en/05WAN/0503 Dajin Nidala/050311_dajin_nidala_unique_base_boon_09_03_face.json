@@ -1,0 +1,27 @@
+{
+ "id": "050311",
+ "name": "Boon",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": 3,
+  "guard": 5
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional, Powerless:",
+   "effect": "Push 1",
+   "text": "<bl-b>Before:</bl-b> Push 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "And the opponent regain 2 life",
+   "text": "<r-b>Hit:</r-b> You and the opponent regain 2 life."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "030105",
+ "name": "Aphotic Terror",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~6",
+  "power": 7,
+  "speed": 4,
+  "guard": 3
+ },
+ "flavor": "Are you afraid of your own shadow?",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Opponent on the Shadow",
+   "effect": "Your Range becomes N/A",
+   "text": "<bl-b>Before, Opponent on the Shadow:</bl-b> Your Range becomes <i-sb>N/A</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030105b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

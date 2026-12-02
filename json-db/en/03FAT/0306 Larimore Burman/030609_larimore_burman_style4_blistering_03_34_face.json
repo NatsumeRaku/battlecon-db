@@ -1,0 +1,29 @@
+{
+ "id": "030609",
+ "name": "Blistering",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend 5 Firepower to become Active Player",
+   "text": "<g-b>Start, Optional:</g-b> Spend <i-sb>5 Firepower</i-sb> to become Active Player.",
+   "optional": true
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend 2 Firepower for +0~2 Range",
+   "text": "<g-b>Start, Optional:</g-b> Spend <i-sb>2 Firepower</i-sb> for <i-sb>+0~2 Range</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

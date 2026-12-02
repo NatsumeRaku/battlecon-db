@@ -1,0 +1,19 @@
+{
+ "id": "023214",
+ "name": "Hover Boots",
+ "category": "Artifact Card",
+ "crest": "<red-diamond>",
+ "stats": {
+  "speed": "+2"
+ },
+ "flavor": "“Too fast for you?”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Become Active Player",
+   "text": "<i-sb>PRIORITY +2</i-sb>\n<i-sb>◆Overcharge:</i-sb> Become <i-sb>Active Player</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

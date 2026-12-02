@@ -1,0 +1,25 @@
+{
+ "id": "0410",
+ "name": "Wardlaw",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Beatdown",
+ "mechanic_summary": "Gains bonuses at arena edge; movement effects that move Opponent to edge Chip 2; can Chip 2 again if Opponent already at edge; Reveal at edge: +2 Priority and Before: Advance 1",
+ "special_mechanic": "",
+ "full_name": "Wardlaw O Brien",
+ "title": "Self-Styled Villain",
+ "fighting_styles": "Slugger",
+ "level": "Intermediate",
+ "component_list": [
+  "041001b",
+  "041005",
+  "041005b",
+  "041006",
+  "041007",
+  "041008",
+  "041009",
+  "041010",
+  "041011",
+  "041099"
+ ]
+}

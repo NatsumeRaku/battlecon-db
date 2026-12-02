@@ -1,0 +1,2540 @@
+﻿id,分类,英文原文,赤鸮原译,命中词条,赤鸮用词,应译,依据,建议替换后,处理,工作表,行号
+0229,句型,Push or Pull X,击退或拉动X,push,击退,推动,规则书,推动或拉动X,已改,常用句型,15
+0251,句型,Push as far as possible if you could not.,若你无法做到，则击退尽可能远。,push,击退,推动,规则书,若你无法做到，则推动尽可能远。,已改,常用句型,37
+0262,句型,X are inactive,X处于无效,inactive,无效,失效,规则书·并列,X处于失效,已改,常用句型,48
+0263,句型,X is active,X处于激活,active,激活,生效,规则书·并列,X处于生效,另有「先手玩家」义，须看是否 Active Player,常用句型,49
+0268,句型,All other X are inactive,其余的所有X处于无效,inactive,无效,失效,规则书·并列,其余的所有X处于失效,已改,常用句型,54
+1030,核心战盒招式,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,核心战盒,10
+1035,核心战盒招式,"Reveal: Spend Force equal to your life to replace your attack with your Finisher, trash this card, and pick up your Base.",展示：支付等于你生命的能量来将你的攻击替换为你的终结技。移除本卡，并且拿取你的招式。,pick up,拿取,拿起,项目术语表,展示：支付等于你生命的能量来将你的攻击替换为你的终结技。移除本卡，并且拿起你的招式。,已改,核心战盒,15
+1035,核心战盒招式,"Reveal: Spend Force equal to your life to replace your attack with your Finisher, trash this card, and pick up your Base.",展示：支付等于你生命的能量来将你的攻击替换为你的终结技。移除本卡，并且拿取你的招式。,trash,移除,弃置,项目术语表,展示：支付等于你生命的能量来将你的攻击替换为你的终结技。弃置本卡，并且拿取你的招式。,牌=弃置／配件=移除，须看宾语,核心战盒,15
+1060,核心战盒招式,"Limited Ante: Trash
+2 Force for +1 Power.",限定投注：移除2能量来+1威力。,trash,移除,弃置,项目术语表,限定投注：弃置2能量来+1威力。,牌=弃置／配件=移除，须看宾语,核心战盒,40
+1063,核心战盒招式,"Limited Ante: Trash
+2 Force for +2 Guard.",限定投注：移除2能量来+2韧性。,trash,移除,弃置,项目术语表,限定投注：弃置2能量来+2韧性。,牌=弃置／配件=移除，须看宾语,核心战盒,43
+1066,核心战盒招式,"Limited Ante: Trash
+2 Force for +2 Priority.",限定投注：移除2能量来+2速度。,trash,移除,弃置,项目术语表,限定投注：弃置2能量来+2速度。,牌=弃置／配件=移除，须看宾语,核心战盒,46
+1078,额外模式招式·强力,"Hit: Push or Pull 1.
+After: Advance or Retreat 1.","命中：击退或拉动1。
+后置：前进或后退1。",push,击退,推动,规则书,"命中：推动或拉动1。
+后置：前进或后退1。",已改,额外模式,10
+1090,额外模式招式·超凡,"Hit: Push or Pull 1–2. Inflict 3
+damage on each other fighter
+adjacent to the Opponent.",命中：击退或拉动1-2。对位于对手相邻格的每个其余斗士造成3伤害。,push,击退,推动,规则书,命中：推动或拉动1-2。对位于对手相邻格的每个其余斗士造成3伤害。,已改,额外模式,22
+1102,额外模式招式·贝塔,Hit: Push 1 or Pull 2.,命中：击退1或拉动2。,push,击退,推动,规则书,命中：推动1或拉动2。,已改,额外模式,34
+1110,竞技场卡·正面,"[Everyone] Ante: Trash 3 Force. If you did, a Clash
+occurs after Reveal, regardless of Priority. If a Clash could not occur, you have +3 Power and flip this card.",[所有人]投注：移除3能量。若你如此做，展示阶段结束后发生一次激斗，无论速度为多少。若无法发生一次激斗，你拥有+3威力并将本牌翻转。,trash,移除,弃置,项目术语表,[所有人]投注：弃置3能量。若你如此做，展示阶段结束后发生一次激斗，无论速度为多少。若无法发生一次激斗，你拥有+3威力并将本牌翻转。,牌=弃置／配件=移除，须看宾语,竞技场,6
+1118,竞技场卡·正面,"Setup: Use the 9-space arena.
+Fighters cannot enter a space with a Force Counter.
+Whenever a fighter takes 3 or more damage, place a Force Counter from the box on the furthest space behind the player who took damage that does not contain one already.
+End: Each fighter standing on a Force Counter
+suffers Chip 2. If there are 5 or more Force Counters
+on the arena, remove them all and flip this card.","开场：使用9格战场。斗士不能进入一个存在能量记数物的格子。
+任何时候，只要一位斗士受到3或更多伤害，就从盒子里拿出1个能量记数物，将其放置到受到伤害的斗士后方的没有能量记数物的最远格中。
+结束：与能量记数物同处一格的所有斗士受到削命2。若战场中已有5或更多的能量记数物，移除所有能量记数物并翻转本牌。",counter,记数物,计数物,项目术语表,"开场：使用9格战场。斗士不能进入一个存在能量计数物的格子。
+任何时候，只要一位斗士受到3或更多伤害，就从盒子里拿出1个能量计数物，将其放置到受到伤害的斗士后方的没有能量计数物的最远格中。
+结束：与能量计数物同处一格的所有斗士受到削命2。若战场中已有5或更多的能量计数物，移除所有能量计数物并翻转本牌。",已改,竞技场,14
+1118,竞技场卡·正面,"Setup: Use the 9-space arena.
+Fighters cannot enter a space with a Force Counter.
+Whenever a fighter takes 3 or more damage, place a Force Counter from the box on the furthest space behind the player who took damage that does not contain one already.
+End: Each fighter standing on a Force Counter
+suffers Chip 2. If there are 5 or more Force Counters
+on the arena, remove them all and flip this card.","开场：使用9格战场。斗士不能进入一个存在能量记数物的格子。
+任何时候，只要一位斗士受到3或更多伤害，就从盒子里拿出1个能量记数物，将其放置到受到伤害的斗士后方的没有能量记数物的最远格中。
+结束：与能量记数物同处一格的所有斗士受到削命2。若战场中已有5或更多的能量记数物，移除所有能量记数物并翻转本牌。",setup,开场,初始设置,DEV,"初始设置：使用9格战场。斗士不能进入一个存在能量计数物的格子。
+任何时候，只要一位斗士受到3或更多伤害，就从盒子里拿出1个能量计数物，将其放置到受到伤害的斗士后方的没有能量计数物的最远格中。
+结束：与能量计数物同处一格的所有斗士受到削命2。若战场中已有5或更多的能量计数物，移除所有能量计数物并翻转本牌。",已改,竞技场,14
+1118,竞技场卡·正面,"Setup: Use the 9-space arena.
+Fighters cannot enter a space with a Force Counter.
+Whenever a fighter takes 3 or more damage, place a Force Counter from the box on the furthest space behind the player who took damage that does not contain one already.
+End: Each fighter standing on a Force Counter
+suffers Chip 2. If there are 5 or more Force Counters
+on the arena, remove them all and flip this card.","开场：使用9格战场。斗士不能进入一个存在能量记数物的格子。
+任何时候，只要一位斗士受到3或更多伤害，就从盒子里拿出1个能量记数物，将其放置到受到伤害的斗士后方的没有能量记数物的最远格中。
+结束：与能量记数物同处一格的所有斗士受到削命2。若战场中已有5或更多的能量记数物，移除所有能量记数物并翻转本牌。",whenever,任何时候,每当,规则书·并列,"开场：使用9格战场。斗士不能进入一个存在能量记数物的格子。
+每当，只要一位斗士受到3或更多伤害，就从盒子里拿出1个能量记数物，将其放置到受到伤害的斗士后方的没有能量记数物的最远格中。
+结束：与能量记数物同处一格的所有斗士受到削命2。若战场中已有5或更多的能量记数物，移除所有能量记数物并翻转本牌。",句首替换易成「每当，只要」，须改写整句,竞技场,14
+1124,竞技场卡·正面,"[Everyone] Ante: Place a Force Counter
+from your supply in an unoccupied space. Any
+fighter who enters that space suffers Chip 1.
+Whenever a fighter would move off of the edge of the arena, that fighter takes 3 damage, and flip this card.
+End: Trash all Force Counters on the arena.","[所有人]投注：从你的供应区将1个能量记数物放置到1个未占据格。进入该格的任何斗士受到削命1。
+任何时候，只要一位斗士将要离开战场边缘，该斗士就受到3伤害，并翻转本牌。
+结束：移除战场中的所有能量记数物。",counter,记数物,计数物,项目术语表,"[所有人]投注：从你的供应区将1个能量计数物放置到1个未占据格。进入该格的任何斗士受到削命1。
+任何时候，只要一位斗士将要离开战场边缘，该斗士就受到3伤害，并翻转本牌。
+结束：移除战场中的所有能量计数物。",已改,竞技场,20
+1124,竞技场卡·正面,"[Everyone] Ante: Place a Force Counter
+from your supply in an unoccupied space. Any
+fighter who enters that space suffers Chip 1.
+Whenever a fighter would move off of the edge of the arena, that fighter takes 3 damage, and flip this card.
+End: Trash all Force Counters on the arena.","[所有人]投注：从你的供应区将1个能量记数物放置到1个未占据格。进入该格的任何斗士受到削命1。
+任何时候，只要一位斗士将要离开战场边缘，该斗士就受到3伤害，并翻转本牌。
+结束：移除战场中的所有能量记数物。",whenever,任何时候,每当,规则书·并列,"[所有人]投注：从你的供应区将1个能量记数物放置到1个未占据格。进入该格的任何斗士受到削命1。
+每当，只要一位斗士将要离开战场边缘，该斗士就受到3伤害，并翻转本牌。
+结束：移除战场中的所有能量记数物。",句首替换易成「每当，只要」，须改写整句,竞技场,20
+1124,竞技场卡·正面,"[Everyone] Ante: Place a Force Counter
+from your supply in an unoccupied space. Any
+fighter who enters that space suffers Chip 1.
+Whenever a fighter would move off of the edge of the arena, that fighter takes 3 damage, and flip this card.
+End: Trash all Force Counters on the arena.","[所有人]投注：从你的供应区将1个能量记数物放置到1个未占据格。进入该格的任何斗士受到削命1。
+任何时候，只要一位斗士将要离开战场边缘，该斗士就受到3伤害，并翻转本牌。
+结束：移除战场中的所有能量记数物。",trash,移除,弃置,项目术语表,"[所有人]投注：从你的供应区将1个能量记数物放置到1个未占据格。进入该格的任何斗士受到削命1。
+任何时候，只要一位斗士将要离开战场边缘，该斗士就受到3伤害，并翻转本牌。
+结束：弃置战场中的所有能量记数物。",牌=弃置／配件=移除，须看宾语,竞技场,20
+1127,竞技场卡·背面,"Setup: Place a Force Counter on the last space on one edge of the arena. In play order, each fighter then places their standup in the unoccupied space of their choice in play order.
+End: Each fighter on a Force Counter takes 5
+damage. Each fighter adjacent to a Force Counter
+takes 3 damage. Then pull each fighter 1 space towards the Force Counter in play order.","开场：将1个能量记数物放置到战场一侧边缘的最后一格。按照玩家先后手顺序，每位玩家轮流将自己的立像放置到任意一个未占据格。
+结束：与1个能量记数物同处一格的每位斗士受到5伤害。位于1个能量记数物相邻格的每位斗士受到3伤害。然后按照玩家先后手顺序，将每位斗士向能量记数物拉动1格。",counter,记数物,计数物,项目术语表,"开场：将1个能量计数物放置到战场一侧边缘的最后一格。按照玩家先后手顺序，每位玩家轮流将自己的立像放置到任意一个未占据格。
+结束：与1个能量计数物同处一格的每位斗士受到5伤害。位于1个能量计数物相邻格的每位斗士受到3伤害。然后按照玩家先后手顺序，将每位斗士向能量计数物拉动1格。",已改,竞技场,23
+1127,竞技场卡·背面,"Setup: Place a Force Counter on the last space on one edge of the arena. In play order, each fighter then places their standup in the unoccupied space of their choice in play order.
+End: Each fighter on a Force Counter takes 5
+damage. Each fighter adjacent to a Force Counter
+takes 3 damage. Then pull each fighter 1 space towards the Force Counter in play order.","开场：将1个能量记数物放置到战场一侧边缘的最后一格。按照玩家先后手顺序，每位玩家轮流将自己的立像放置到任意一个未占据格。
+结束：与1个能量记数物同处一格的每位斗士受到5伤害。位于1个能量记数物相邻格的每位斗士受到3伤害。然后按照玩家先后手顺序，将每位斗士向能量记数物拉动1格。",setup,开场,初始设置,DEV,"初始设置：将1个能量计数物放置到战场一侧边缘的最后一格。按照玩家先后手顺序，每位玩家轮流将自己的立像放置到任意一个未占据格。
+结束：与1个能量计数物同处一格的每位斗士受到5伤害。位于1个能量计数物相邻格的每位斗士受到3伤害。然后按照玩家先后手顺序，将每位斗士向能量计数物拉动1格。",已改,竞技场,23
+1130,竞技场卡·正面,"Setup: Place 2 Force Counters in each space.
+End: Each fighter on a space with Force
+Counters gains those Counters. If there are 2 or
+fewer spaces with Force Counters, flip this.","开场：在每一格放置2个能量记数物。
+结束：所有位于能量记数物所在格的斗士获得这些记数物。若战场中只有2或更少的格子中存在能量记数物，翻转本牌。",counter,记数物,计数物,项目术语表,"开场：在每一格放置2个能量计数物。
+结束：所有位于能量计数物所在格的斗士获得这些计数物。若战场中只有2或更少的格子中存在能量计数物，翻转本牌。",已改,竞技场,26
+1130,竞技场卡·正面,"Setup: Place 2 Force Counters in each space.
+End: Each fighter on a space with Force
+Counters gains those Counters. If there are 2 or
+fewer spaces with Force Counters, flip this.","开场：在每一格放置2个能量记数物。
+结束：所有位于能量记数物所在格的斗士获得这些记数物。若战场中只有2或更少的格子中存在能量记数物，翻转本牌。",setup,开场,初始设置,DEV,"初始设置：在每一格放置2个能量计数物。
+结束：所有位于能量计数物所在格的斗士获得这些计数物。若战场中只有2或更少的格子中存在能量计数物，翻转本牌。",已改,竞技场,26
+1136,竞技场卡·正面,"Recycle: For each fighter, if there is a Force Counter
+in that fighter’s space, they suffer Chip 2. Otherwise,
+place a Force Counter in that Fighter’s space. If all
+spaces contain a Force Counter, flip this card.",循环：对于每位斗士，若该斗士位于能量记数物所在格，则其受到削命2。否则，将1个能量记数物放置到该斗士的所在格。若所有格子都包含1个能量记数物，翻转本牌。,counter,记数物,计数物,项目术语表,循环：对于每位斗士，若该斗士位于能量计数物所在格，则其受到削命2。否则，将1个能量计数物放置到该斗士的所在格。若所有格子都包含1个能量计数物，翻转本牌。,已改,竞技场,32
+1139,竞技场卡·背面,"[Everyone] Ante: Trash a Force Counter in your
+space to activate an Overload Tile. If there are
+no Force Counters in any space, flip this card.",[所有人]投注：移除位于你所在格的1个能量记数物来启动1个底牌板块。若所有格子都没有能量记数物，翻转本牌。,activate,启动,激活,规则书·并列,[所有人]投注：移除位于你所在格的1个能量记数物来激活1个底牌板块。若所有格子都没有能量记数物，翻转本牌。,已改,竞技场,35
+1139,竞技场卡·背面,"[Everyone] Ante: Trash a Force Counter in your
+space to activate an Overload Tile. If there are
+no Force Counters in any space, flip this card.",[所有人]投注：移除位于你所在格的1个能量记数物来启动1个底牌板块。若所有格子都没有能量记数物，翻转本牌。,counter,记数物,计数物,项目术语表,[所有人]投注：移除位于你所在格的1个能量计数物来激活1个底牌板块。若所有格子都没有能量计数物，翻转本牌。,已改,竞技场,35
+1139,竞技场卡·背面,"[Everyone] Ante: Trash a Force Counter in your
+space to activate an Overload Tile. If there are
+no Force Counters in any space, flip this card.",[所有人]投注：移除位于你所在格的1个能量记数物来启动1个底牌板块。若所有格子都没有能量记数物，翻转本牌。,trash,移除,弃置,项目术语表,[所有人]投注：弃置位于你所在格的1个能量记数物来启动1个底牌板块。若所有格子都没有能量记数物，翻转本牌。,牌=弃置／配件=移除，须看宾语,竞技场,35
+1142,竞技场卡·正面,"[Everyone] Ante: Trash 2 Force to add a
+copy of Strike, Grasp, Shot, Burst, or Drive
+from outside the game to your hand.",[所有人]投注：移除2能量来将一张强袭、投技、射击、轰击或猛冲的同名牌从游戏外加入到你的手牌中。,grasp,投技,抓投,规则书·并列,[所有人]投注：移除2能量来将一张强袭、抓投、射击、轰击或猛冲的同名牌从游戏外加入到你的手牌中。,已改,竞技场,38
+1142,竞技场卡·正面,"[Everyone] Ante: Trash 2 Force to add a
+copy of Strike, Grasp, Shot, Burst, or Drive
+from outside the game to your hand.",[所有人]投注：移除2能量来将一张强袭、投技、射击、轰击或猛冲的同名牌从游戏外加入到你的手牌中。,trash,移除,弃置,项目术语表,[所有人]投注：弃置2能量来将一张强袭、投技、射击、轰击或猛冲的同名牌从游戏外加入到你的手牌中。,牌=弃置／配件=移除，须看宾语,竞技场,38
+1145,竞技场卡·正面,"[Everyone] Ante: Trash 2 Force to gain Ignore Armor.
+[Everyone] Ante: Trash 2 Force to gain +0~1 Range.
+[Everyone] Ante: Trash 2 Force to Close or Retreat 1.
+[Everyone] Ante: Trash 2 Force to pick up
+your set Base and place a new one.","[所有人]投注：移除2能量来获得无视护甲。
+[所有人]投注：移除2能量来获得+0～1距离。
+[所有人]投注：移除2能量来逼近或后退1。
+[所有人]投注：移除2能量来拿回你所设置的招式，替换为另一张新的招式。",trash,移除,弃置,项目术语表,"[所有人]投注：弃置2能量来获得无视护甲。
+[所有人]投注：弃置2能量来获得+0～1距离。
+[所有人]投注：弃置2能量来逼近或后退1。
+[所有人]投注：弃置2能量来拿回你所设置的招式，替换为另一张新的招式。",牌=弃置／配件=移除，须看宾语,竞技场,41
+1148,竞技场卡·正面,"Setup: Fighters begin the game with 10 Life.
+[Everyone] Ante: Spend 2 Force to gain 2 Life, up to a maximum of 10.
+[Everyone] Hit: Take 1 Force from the Opponent.","开场：所有斗士在开始游戏时只有10生命。
+[所有人]投注：支付2能量来获得2生命，但不能让你的生命超过10。
+[所有人]命中：从对手处拿取1能量。",setup,开场,初始设置,DEV,"初始设置：所有斗士在开始游戏时只有10生命。
+[所有人]投注：支付2能量来获得2生命，但不能让你的生命超过10。
+[所有人]命中：从对手处拿取1能量。",已改,竞技场,44
+1151,竞技场卡·正面,"Setup: Place a Force Counter in the center of the
+arena. Set aside 30 Force to form a Monster Pool. The
+game ends by Time Out if this pool is depleted.
+[Everyone] Before: If the Force Counter on the arena is within range of your attack, take 2 Force from the Monster Pool.
+Recycle: A Fighter on a Force Counter suffers 5 damage. Each adjacent Fighter suffers 3 damage. Move the Force Counter 1 space towards the player with the most Force (if two players on opposite sides have the same amount of Force, it does not move).","开场：将1个能量记数物放置到战场的中央格。用30能量形成一个怪物堆。当怪物堆用完时，游戏就会时间终止。
+[所有人]前置：若能量记数物位于你攻击的距离内，从怪物堆拿取2能量。
+循环：位于1个能量记数物的所在格的一个斗士受到5伤害。位于1个能量记数物相邻格的每位斗士受到3伤害。将能量记数物向能量最多的斗士移动1格（若两位斗士位于两个方向，并且拥有同等数量的能量，它就不会移动）。",counter,记数物,计数物,项目术语表,"开场：将1个能量计数物放置到战场的中央格。用30能量形成一个怪物堆。当怪物堆用完时，游戏就会时间终止。
+[所有人]前置：若能量计数物位于你攻击的距离内，从怪物堆拿取2能量。
+循环：位于1个能量计数物的所在格的一个斗士受到5伤害。位于1个能量计数物相邻格的每位斗士受到3伤害。将能量计数物向能量最多的斗士移动1格（若两位斗士位于两个方向，并且拥有同等数量的能量，它就不会移动）。",已改,竞技场,47
+1151,竞技场卡·正面,"Setup: Place a Force Counter in the center of the
+arena. Set aside 30 Force to form a Monster Pool. The
+game ends by Time Out if this pool is depleted.
+[Everyone] Before: If the Force Counter on the arena is within range of your attack, take 2 Force from the Monster Pool.
+Recycle: A Fighter on a Force Counter suffers 5 damage. Each adjacent Fighter suffers 3 damage. Move the Force Counter 1 space towards the player with the most Force (if two players on opposite sides have the same amount of Force, it does not move).","开场：将1个能量记数物放置到战场的中央格。用30能量形成一个怪物堆。当怪物堆用完时，游戏就会时间终止。
+[所有人]前置：若能量记数物位于你攻击的距离内，从怪物堆拿取2能量。
+循环：位于1个能量记数物的所在格的一个斗士受到5伤害。位于1个能量记数物相邻格的每位斗士受到3伤害。将能量记数物向能量最多的斗士移动1格（若两位斗士位于两个方向，并且拥有同等数量的能量，它就不会移动）。",setup,开场,初始设置,DEV,"初始设置：将1个能量计数物放置到战场的中央格。用30能量形成一个怪物堆。当怪物堆用完时，游戏就会时间终止。
+[所有人]前置：若能量计数物位于你攻击的距离内，从怪物堆拿取2能量。
+循环：位于1个能量计数物的所在格的一个斗士受到5伤害。位于1个能量计数物相邻格的每位斗士受到3伤害。将能量计数物向能量最多的斗士移动1格（若两位斗士位于两个方向，并且拥有同等数量的能量，它就不会移动）。",已改,竞技场,47
+1154,竞技场卡·正面,"Setup: Randomly place an Overload Tile in each space of the arena except the center space.
+[Everyone] Limited Ante: Gain the bonus depicted on the Overload Tile in your space, without trashing Force. The Overload Tile remains in place.","开场：在除了中央格以外的所有格都随机放置1张底牌板块。
+[所有人]限定投注：获得你所在格的底牌板块上的强化，不需要移除能量。底牌板块保持在格子中。",setup,开场,初始设置,DEV,"初始设置：在除了中央格以外的所有格都随机放置1张底牌板块。
+[所有人]限定投注：获得你所在格的底牌板块上的强化，不需要移除能量。底牌板块保持在格子中。",已改,竞技场,50
+1160,竞技场卡·正面,"[Everyone] Ante: Place a Force Counter from your supply in a space without one.
+[Everyone] Before: +0~1 Range for each Force Counter between you and the Opponent.
+[Everyone] Hit, Opponent at Maximum Range: +1 Power for each Force Counter between you and the Opponent.
+End: Trash all Force Counters on the arena.","[所有人]投注：将你供应区中的1个能量记数物放置到一个没有能量的格子中。
+[所有人]前置：你与对手之间每有1个能量记数物就+0～1距离。
+[所有人]命中，对手位于最大距离处：你与对手之间每有1个能量记数物就+1威力。
+结束：移除战场中的所有能量记数物。",counter,记数物,计数物,项目术语表,"[所有人]投注：将你供应区中的1个能量计数物放置到一个没有能量的格子中。
+[所有人]前置：你与对手之间每有1个能量计数物就+0～1距离。
+[所有人]命中，对手位于最大距离处：你与对手之间每有1个能量计数物就+1威力。
+结束：移除战场中的所有能量计数物。",已改,竞技场,56
+1160,竞技场卡·正面,"[Everyone] Ante: Place a Force Counter from your supply in a space without one.
+[Everyone] Before: +0~1 Range for each Force Counter between you and the Opponent.
+[Everyone] Hit, Opponent at Maximum Range: +1 Power for each Force Counter between you and the Opponent.
+End: Trash all Force Counters on the arena.","[所有人]投注：将你供应区中的1个能量记数物放置到一个没有能量的格子中。
+[所有人]前置：你与对手之间每有1个能量记数物就+0～1距离。
+[所有人]命中，对手位于最大距离处：你与对手之间每有1个能量记数物就+1威力。
+结束：移除战场中的所有能量记数物。",trash,移除,弃置,项目术语表,"[所有人]投注：将你供应区中的1个能量记数物放置到一个没有能量的格子中。
+[所有人]前置：你与对手之间每有1个能量记数物就+0～1距离。
+[所有人]命中，对手位于最大距离处：你与对手之间每有1个能量记数物就+1威力。
+结束：弃置战场中的所有能量记数物。",牌=弃置／配件=移除，须看宾语,竞技场,56
+1185,首领卡表,"Setup: Place Burman’s standup on any space such that there are 2 unoccupied spaces behind him. Opposing fighters then place their standups, but cannot do so in those 2 unoccupied spaces. Activate a number of Platforms equal to the number of opposing fighters plus one.
+Ante: Spend 1 Force to deactivate a Platform, activate a different Platform, and move any attached Foundation from the old Platform to the new one. All Bonuses and Penalties on the old Platform are applied to the new one (other effects no longer apply).
+Burman cannot be Pushed or Pulled.
+Spaces behind Burman are considered occupied and cannot be entered by opposing fighters (Burman only occupies the space his standup is in). Burman can enter these spaces.
+During each beat, you must set your PressureFoundation on one of your Platforms.","开场：将伯尓曼的立像放置到任意一个会令他身后拥有2个未占据格的格子处。然后，敌方斗士放置他们的立像，但不能放置到伯尓曼身后的2个未占据格中。启动数量等于敌方斗士数量加一的架势。
+投注：支付1能量来停用一个架势，启动一个不同架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+伯尓曼不能被击退或拉动。
+伯尓曼身后的格子视为被占据，并且不能被敌方斗士进入（伯尓曼只占据它立像的所在格）。伯尓曼可以进入这些格子。
+在每个战节中，你必须将你的施压战式设置到你的一个架势上。",activate,启动,激活,规则书·并列,"开场：将伯尓曼的立像放置到任意一个会令他身后拥有2个未占据格的格子处。然后，敌方斗士放置他们的立像，但不能放置到伯尓曼身后的2个未占据格中。激活数量等于敌方斗士数量加一的架势。
+投注：支付1能量来停用一个架势，激活一个不同架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+伯尓曼不能被击退或拉动。
+伯尓曼身后的格子视为被占据，并且不能被敌方斗士进入（伯尓曼只占据它立像的所在格）。伯尓曼可以进入这些格子。
+在每个战节中，你必须将你的施压战式设置到你的一个架势上。",已改,1伯尓曼,11
+1185,首领卡表,"Setup: Place Burman’s standup on any space such that there are 2 unoccupied spaces behind him. Opposing fighters then place their standups, but cannot do so in those 2 unoccupied spaces. Activate a number of Platforms equal to the number of opposing fighters plus one.
+Ante: Spend 1 Force to deactivate a Platform, activate a different Platform, and move any attached Foundation from the old Platform to the new one. All Bonuses and Penalties on the old Platform are applied to the new one (other effects no longer apply).
+Burman cannot be Pushed or Pulled.
+Spaces behind Burman are considered occupied and cannot be entered by opposing fighters (Burman only occupies the space his standup is in). Burman can enter these spaces.
+During each beat, you must set your PressureFoundation on one of your Platforms.","开场：将伯尓曼的立像放置到任意一个会令他身后拥有2个未占据格的格子处。然后，敌方斗士放置他们的立像，但不能放置到伯尓曼身后的2个未占据格中。启动数量等于敌方斗士数量加一的架势。
+投注：支付1能量来停用一个架势，启动一个不同架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+伯尓曼不能被击退或拉动。
+伯尓曼身后的格子视为被占据，并且不能被敌方斗士进入（伯尓曼只占据它立像的所在格）。伯尓曼可以进入这些格子。
+在每个战节中，你必须将你的施压战式设置到你的一个架势上。",setup,开场,初始设置,DEV,"初始设置：将伯尓曼的立像放置到任意一个会令他身后拥有2个未占据格的格子处。然后，敌方斗士放置他们的立像，但不能放置到伯尓曼身后的2个未占据格中。激活数量等于敌方斗士数量加一的架势。
+投注：支付1能量来停用一个架势，激活一个不同架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+伯尓曼不能被击退或拉动。
+伯尓曼身后的格子视为被占据，并且不能被敌方斗士进入（伯尓曼只占据它立像的所在格）。伯尓曼可以进入这些格子。
+在每个战节中，你必须将你的施压战式设置到你的一个架势上。",已改,1伯尓曼,11
+1191,首领卡表,Limited Ante: Trash 1 Force to give this Platform +1~2 Range.,限定投注：移除1能量来为本架势+1～2距离。,trash,移除,弃置,项目术语表,限定投注：弃置1能量来为本架势+1～2距离。,牌=弃置／配件=移除，须看宾语,1伯尓曼,17
+1197,首领卡表,"Limited Ante: Trash 1 Force to
+give this Platform +2 Priority.",限定投注：移除1能量来为本架势+2速度。,trash,移除,弃置,项目术语表,限定投注：弃置1能量来为本架势+2速度。,牌=弃置／配件=移除，须看宾语,1伯尓曼,23
+1203,首领卡表,"Limited Ante: Trash 1 Force to
+give this Platform +3 Guard.",限定投注：移除1能量来为本架势+3韧性。,trash,移除,弃置,项目术语表,限定投注：弃置1能量来为本架势+3韧性。,牌=弃置／配件=移除，须看宾语,1伯尓曼,29
+1206,首领卡表,"Limited Ante: Trash 1 Force to
+give this Platform +2 Power.",限定投注：移除1能量来为本架势+2威力。,trash,移除,弃置,项目术语表,限定投注：弃置1能量来为本架势+2威力。,牌=弃置／配件=移除，须看宾语,1伯尓曼,32
+1212,首领卡表,"You must set this Foundation every beat.
+Break: Retreat 1, your attacks do not hit
+the Opponent who broke this attack.
+Hit: Push 1.
+After: Close 1. Inflict 5 damage
+on the Opponent at Range 1
+if you could not move.
+Recycle: Return this card to your hand.","每个战节你都必须设置本战式。
+击破：后退1，你的攻击不能命中击破本攻击的对手。
+命中：击退1。
+后置：逼近1。若你无法移动，就对距离在1的对手造成5伤害。
+循环：将本牌返回到你的手牌中。",push,击退,推动,规则书,"每个战节你都必须设置本战式。
+击破：后退1，你的攻击不能命中击破本攻击的对手。
+命中：推动1。
+后置：逼近1。若你无法移动，就对距离在1的对手造成5伤害。
+循环：将本牌返回到你的手牌中。",已改,1伯尓曼,38
+1226,首领卡表,"Hit, Each: Push or Pull 1–2.",命中，每位：击退或拉动1-2。,push,击退,推动,规则书,命中，每位：推动或拉动1-2。,已改,1伯尓曼,52
+1229,首领卡表,"Hit: Push 1–3.
+After: Pull any Opponent 1–3.","命中：击退1-3。
+后置：拉动任意一个对手1-3。",push,击退,推动,规则书,"命中：推动1-3。
+后置：拉动任意一个对手1-3。",已改,1伯尓曼,55
+1234,首领卡表,"Break: Push 0–7, as far as possible.",击破：击退0-7，尽可能远。,push,击退,推动,规则书,击破：推动0-7，尽可能远。,已改,1伯尓曼,60
+1256,首领卡表,"Setup: Activate a number of Platforms
+equal to the number of opposing fighters.
+Ante: Trash 1 Force to deactivate a
+Platform, activate a different Platform, and
+move any attached Foundation from the
+old Platform to the new one. All Bonuses
+and Penalties on the old attack are applied
+to the new one (other effects no longer apply).
+End, Optional: Close 1.
+Udstad’s attacks cannot be avoided.","开场：启动等同于敌方斗士数量的架势。
+投注：移除1能量来停用一个架势，启动一个新架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+结束，可选：逼近1。
+犹斯塔的攻击不能被回避。",activate,启动,激活,规则书·并列,"开场：激活等同于敌方斗士数量的架势。
+投注：移除1能量来停用一个架势，激活一个新架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+结束，可选：逼近1。
+犹斯塔的攻击不能被回避。",已改,2犹斯塔,11
+1256,首领卡表,"Setup: Activate a number of Platforms
+equal to the number of opposing fighters.
+Ante: Trash 1 Force to deactivate a
+Platform, activate a different Platform, and
+move any attached Foundation from the
+old Platform to the new one. All Bonuses
+and Penalties on the old attack are applied
+to the new one (other effects no longer apply).
+End, Optional: Close 1.
+Udstad’s attacks cannot be avoided.","开场：启动等同于敌方斗士数量的架势。
+投注：移除1能量来停用一个架势，启动一个新架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+结束，可选：逼近1。
+犹斯塔的攻击不能被回避。",setup,开场,初始设置,DEV,"初始设置：激活等同于敌方斗士数量的架势。
+投注：移除1能量来停用一个架势，激活一个新架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+结束，可选：逼近1。
+犹斯塔的攻击不能被回避。",已改,2犹斯塔,11
+1256,首领卡表,"Setup: Activate a number of Platforms
+equal to the number of opposing fighters.
+Ante: Trash 1 Force to deactivate a
+Platform, activate a different Platform, and
+move any attached Foundation from the
+old Platform to the new one. All Bonuses
+and Penalties on the old attack are applied
+to the new one (other effects no longer apply).
+End, Optional: Close 1.
+Udstad’s attacks cannot be avoided.","开场：启动等同于敌方斗士数量的架势。
+投注：移除1能量来停用一个架势，启动一个新架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+结束，可选：逼近1。
+犹斯塔的攻击不能被回避。",trash,移除,弃置,项目术语表,"开场：启动等同于敌方斗士数量的架势。
+投注：弃置1能量来停用一个架势，启动一个新架势，并将所有附属的战式从旧架势移动到新架势上。因其他效果而施加到旧架势上的所有强化与惩罚都会应用于新架势上（其他效果不再应用。）
+结束，可选：逼近1。
+犹斯塔的攻击不能被回避。",牌=弃置／配件=移除，须看宾语,2犹斯塔,11
+1259,首领卡表,"Limited Ante: Trash 1 Force
+to give a Platform +2 Guard.",限定投注：移除1能量来让一个架势获得+2韧性。,trash,移除,弃置,项目术语表,限定投注：弃置1能量来让一个架势获得+2韧性。,牌=弃置／配件=移除，须看宾语,2犹斯塔,14
+1262,首领卡表,"Limited Ante: Trash 1 Force to
+give a Platform +2 Priority.",限定投注：移除1能量来让一个架势获得+2速度。,trash,移除,弃置,项目术语表,限定投注：弃置1能量来让一个架势获得+2速度。,牌=弃置／配件=移除，须看宾语,2犹斯塔,17
+1268,首领卡表,"Limited Ante: Trash 1 Force to
+give a Platform +0~1 Range.",限定投注：移除1能量来让一个架势获得+0～1距离。,trash,移除,弃置,项目术语表,限定投注：弃置1能量来让一个架势获得+0～1距离。,牌=弃置／配件=移除，须看宾语,2犹斯塔,23
+1274,首领卡表,"Unbreakable
+Recycle, this attack hit: Activate an
+inactive Platform, then attach this card’s
+Foundation to it. Discard this Platform(it
+cycles normally). This Platform cannot be
+activated until it returns to your hand.","不可击破
+循环，本攻击命中：启动一个无效架势，然后将本牌的战式附属到它上面。弃置本架势（它会正常循环）。在本架势返回你手牌之前，它不能被启动。",inactive,无效,失效,规则书·并列,"不可击破
+循环，本攻击命中：启动一个失效架势，然后将本牌的战式附属到它上面。弃置本架势（它会正常循环）。在本架势返回你手牌之前，它不能被启动。",已改,2犹斯塔,29
+1274,首领卡表,"Unbreakable
+Recycle, this attack hit: Activate an
+inactive Platform, then attach this card’s
+Foundation to it. Discard this Platform(it
+cycles normally). This Platform cannot be
+activated until it returns to your hand.","不可击破
+循环，本攻击命中：启动一个无效架势，然后将本牌的战式附属到它上面。弃置本架势（它会正常循环）。在本架势返回你手牌之前，它不能被启动。",activate,启动,激活,规则书·并列,"不可击破
+循环，本攻击命中：激活一个失效架势，然后将本牌的战式附属到它上面。弃置本架势（它会正常循环）。在本架势返回你手牌之前，它不能被激活。",已改,2犹斯塔,29
+1295,首领卡表,"Hit, Each: Push 2.
+After: Advance 1.","命中，每位：击退2。
+后置：前进1。",push,击退,推动,规则书,"命中，每位：推动2。
+后置：前进1。",已改,2犹斯塔,50
+1327,首领卡表,"When her attacks are broken, Magdelina flips her attacks to their opposite side and summons a Spirit Marker onto the board. With this, she is able to throw out multiple attacks from different spaces on the board, while providing herself many effects that let her maintain her safety.
+Give yourself time using your heal effects and place your Spirits carefully to reap the massive power potential of your attacks!","当玛格莉娜的攻击被击破时，她会将自己的攻击翻面，并在战场上召唤一个英灵标识物。有了他们，她就能从战场的不同格子中发出多次攻击，同时为自己使用多种能够保持安全的效果。
+花点时间使用你的治疗效果，再谨慎放置英灵，以此发挥潜藏在你攻击之中的巨大威力！",marker,标识物,标记,项目术语表,"当玛格莉娜的攻击被击破时，她会将自己的攻击翻面，并在战场上召唤一个英灵标记。有了他们，她就能从战场的不同格子中发出多次攻击，同时为自己使用多种能够保持安全的效果。
+花点时间使用你的治疗效果，再谨慎放置英灵，以此发挥潜藏在你攻击之中的巨大威力！",已改,3玛格莉娜,7
+1331,首领卡表,"Setup: Activate a number of Spirit Platforms
+equal to the number of opposing fighters.
+Magdelina’s own Platform is always active and
+in play.
+Ante: Trash 2 Force to remove a Spirit
+from the board and activate its Spirit Platform.
+You may immediately set a Foundation on that
+Spirit Platform.
+End: For each broken Spirit Platform attack,
+place that Spirit’s marker within Range 0~1 from
+Magdelina. Flip it to its UnboundPlatform side.
+Magdelina cannot set Foundations on
+her Unbound Platforms. Unbound Platforms
+perform their attacks even if they don’t have
+a set Foundation.","开场：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是激活且在游戏中。
+投注：移除2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标识物放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",marker,标识物,标记,项目术语表,"开场：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是激活且在游戏中。
+投注：移除2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标记放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",已改,3玛格莉娜,11
+1331,首领卡表,"Setup: Activate a number of Spirit Platforms
+equal to the number of opposing fighters.
+Magdelina’s own Platform is always active and
+in play.
+Ante: Trash 2 Force to remove a Spirit
+from the board and activate its Spirit Platform.
+You may immediately set a Foundation on that
+Spirit Platform.
+End: For each broken Spirit Platform attack,
+place that Spirit’s marker within Range 0~1 from
+Magdelina. Flip it to its UnboundPlatform side.
+Magdelina cannot set Foundations on
+her Unbound Platforms. Unbound Platforms
+perform their attacks even if they don’t have
+a set Foundation.","开场：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是激活且在游戏中。
+投注：移除2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标识物放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",setup,开场,初始设置,DEV,"初始设置：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是激活且在游戏中。
+投注：移除2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标记放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",已改,3玛格莉娜,11
+1331,首领卡表,"Setup: Activate a number of Spirit Platforms
+equal to the number of opposing fighters.
+Magdelina’s own Platform is always active and
+in play.
+Ante: Trash 2 Force to remove a Spirit
+from the board and activate its Spirit Platform.
+You may immediately set a Foundation on that
+Spirit Platform.
+End: For each broken Spirit Platform attack,
+place that Spirit’s marker within Range 0~1 from
+Magdelina. Flip it to its UnboundPlatform side.
+Magdelina cannot set Foundations on
+her Unbound Platforms. Unbound Platforms
+perform their attacks even if they don’t have
+a set Foundation.","开场：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是激活且在游戏中。
+投注：移除2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标识物放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",active,激活,生效,规则书·并列,"开场：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是生效且在游戏中。
+投注：移除2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标识物放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",另有「先手玩家」义，须看是否 Active Player,3玛格莉娜,11
+1331,首领卡表,"Setup: Activate a number of Spirit Platforms
+equal to the number of opposing fighters.
+Magdelina’s own Platform is always active and
+in play.
+Ante: Trash 2 Force to remove a Spirit
+from the board and activate its Spirit Platform.
+You may immediately set a Foundation on that
+Spirit Platform.
+End: For each broken Spirit Platform attack,
+place that Spirit’s marker within Range 0~1 from
+Magdelina. Flip it to its UnboundPlatform side.
+Magdelina cannot set Foundations on
+her Unbound Platforms. Unbound Platforms
+perform their attacks even if they don’t have
+a set Foundation.","开场：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是激活且在游戏中。
+投注：移除2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标识物放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",trash,移除,弃置,项目术语表,"开场：启动等同于敌方斗士数量的英灵架势。
+玛格莉娜自己的架势总是激活且在游戏中。
+投注：弃置2能量来将一位英灵移出战场并启动它的英灵架势。你可以立即将一张战式设置到该英灵架势上。
+结束：每有一个英灵架势攻击被击破，就将对应英灵的标识物放置到玛格莉娜的距离0～1处。将其翻至它的解放架势面。
+玛格莉娜不能将战式设置到她的解放架势上。哪怕没有设置战式，解放架势也能够执行它们的攻击。",牌=弃置／配件=移除，须看宾语,3玛格莉娜,11
+1340,首领卡表,"Hit, Optional: Push or Pull 1–2.",命中，可选：击退或拉动1-2。,push,击退,推动,规则书,命中，可选：推动或拉动1-2。,已改,3玛格莉娜,20
+1348,首领卡表,"Unbreakable
+This attack calculates Range
+from St. Kelbran’s Marker.
+Hit: Magdelina gains Armor 3.","不可击破
+本攻击从圣凯尔布兰的标识物处结算距离。
+命中：玛格莉娜获得护甲3。",marker,标识物,标记,项目术语表,"不可击破
+本攻击从圣凯尔布兰的标记处结算距离。
+命中：玛格莉娜获得护甲3。",已改,3玛格莉娜,28
+1351,首领卡表,"Unbreakable
+This attack calculates Range
+from St. Velori’s Marker.
+Hit: The Opponent trashes 1
+Force. Magdelina gains 1 Force.","不可击破
+本攻击从圣沃洛里的标识物处结算距离。
+命中：对手移除1能量。玛格莉娜获得1能量。",marker,标识物,标记,项目术语表,"不可击破
+本攻击从圣沃洛里的标记处结算距离。
+命中：对手移除1能量。玛格莉娜获得1能量。",已改,3玛格莉娜,31
+1351,首领卡表,"Unbreakable
+This attack calculates Range
+from St. Velori’s Marker.
+Hit: The Opponent trashes 1
+Force. Magdelina gains 1 Force.","不可击破
+本攻击从圣沃洛里的标识物处结算距离。
+命中：对手移除1能量。玛格莉娜获得1能量。",trash,移除,弃置,项目术语表,"不可击破
+本攻击从圣沃洛里的标识物处结算距离。
+命中：对手弃置1能量。玛格莉娜获得1能量。",牌=弃置／配件=移除，须看宾语,3玛格莉娜,31
+1354,首领卡表,"Unbreakable
+This attack calculates Range
+from St. Delgado’s Marker.
+Ignore Guard","不可击破
+本攻击从圣德尔迦多的标识物处结算距离。
+无视韧性",marker,标识物,标记,项目术语表,"不可击破
+本攻击从圣德尔迦多的标记处结算距离。
+无视韧性",已改,3玛格莉娜,34
+1357,首领卡表,"Unbreakable
+This attack calculates Range
+from St. Avenlia’s Marker.
+Hit, Optional: Magdelina
+Advances or Retreats 1–2.","不可击破
+本攻击从圣阿汶莉雅的标识物处结算距离。
+命中，可选：玛格莉娜前进或后退1-2。",marker,标识物,标记,项目术语表,"不可击破
+本攻击从圣阿汶莉雅的标记处结算距离。
+命中，可选：玛格莉娜前进或后退1-2。",已改,3玛格莉娜,37
+1360,首领卡表,"Before, 1+ Unbound
+Spirits: Push or Pull 1.",前置，1+解放英灵：击退或拉动1。,push,击退,推动,规则书,前置，1+解放英灵：推动或拉动1。,已改,3玛格莉娜,40
+1366,首领卡表,"Break, this Foundation is on a
+Spirit Platform: Flip this attack’s Platform
+to its Unbound side. Place that Spirit’s
+marker at Range 0~1 from Magdelina.
+Then, perform its attack immediately.
+After: Gain 2 Force.","击破，本战式附属在一张英灵架势上：将本攻击的架势翻至解放面。将对应英灵的标识物放置到玛格莉娜的距离0～1处。
+然后，立即执行它的攻击。
+后置：获得2能量。",marker,标识物,标记,项目术语表,"击破，本战式附属在一张英灵架势上：将本攻击的架势翻至解放面。将对应英灵的标记放置到玛格莉娜的距离0～1处。
+然后，立即执行它的攻击。
+后置：获得2能量。",已改,3玛格莉娜,46
+1375,首领卡表,"After: Chip 1. Remove a Spirit
+marker from the board and activate
+its Spirit Platform. Immediately set
+this Foundation face-down on that
+Platform if it has a Priority that is
+equal to or less than this attack.",后置：削命1。将一个英灵标识物移出战场，并启动它的英灵架势。若该架势的速度等于或小于本攻击，立即将本战式面朝下设置到该架势上。,activate,启动,激活,规则书·并列,后置：削命1。将一个英灵标识物移出战场，并激活它的英灵架势。若该架势的速度等于或小于本攻击，立即将本战式面朝下设置到该架势上。,已改,3玛格莉娜,55
+1375,首领卡表,"After: Chip 1. Remove a Spirit
+marker from the board and activate
+its Spirit Platform. Immediately set
+this Foundation face-down on that
+Platform if it has a Priority that is
+equal to or less than this attack.",后置：削命1。将一个英灵标识物移出战场，并启动它的英灵架势。若该架势的速度等于或小于本攻击，立即将本战式面朝下设置到该架势上。,marker,标识物,标记,项目术语表,后置：削命1。将一个英灵标记移出战场，并激活它的英灵架势。若该架势的速度等于或小于本攻击，立即将本战式面朝下设置到该架势上。,已改,3玛格莉娜,55
+1396,首领卡表,Hit: Push or Pull 1–8.,命中：击退或拉动1-8。,push,击退,推动,规则书,命中：推动或拉动1-8。,已改,3玛格莉娜,76
+1399,首领卡表,"Before: Push or Pull any Opponent 1–4.
+Before, this Foundation is on a Spirit Platform,
+Optional: Flip this attack’s Platform to its
+Unbound side. Place that Spirit’s marker
+on any Opponent’s space and gain 1 Force
+(perform its attack in usual Priority Order,
+unless that timing has already passed).","前置：将任意一个对手击退或拉动1-4。
+前置，本战式在一张英灵架势上，可选：将本攻击的架势翻至解放面。将对应英灵的标识物放置到任意一个对手的所在格，并获得1能量（按照正常的速度顺序执行它的攻击，除非该时点已过）。",marker,标识物,标记,项目术语表,"前置：将任意一个对手击退或拉动1-4。
+前置，本战式在一张英灵架势上，可选：将本攻击的架势翻至解放面。将对应英灵的标记放置到任意一个对手的所在格，并获得1能量（按照正常的速度顺序执行它的攻击，除非该时点已过）。",已改,3玛格莉娜,79
+1399,首领卡表,"Before: Push or Pull any Opponent 1–4.
+Before, this Foundation is on a Spirit Platform,
+Optional: Flip this attack’s Platform to its
+Unbound side. Place that Spirit’s marker
+on any Opponent’s space and gain 1 Force
+(perform its attack in usual Priority Order,
+unless that timing has already passed).","前置：将任意一个对手击退或拉动1-4。
+前置，本战式在一张英灵架势上，可选：将本攻击的架势翻至解放面。将对应英灵的标识物放置到任意一个对手的所在格，并获得1能量（按照正常的速度顺序执行它的攻击，除非该时点已过）。",push,击退,推动,规则书,"前置：将任意一个对手推动或拉动1-4。
+前置，本战式在一张英灵架势上，可选：将本攻击的架势翻至解放面。将对应英灵的标记放置到任意一个对手的所在格，并获得1能量（按照正常的速度顺序执行它的攻击，除非该时点已过）。",已改,3玛格莉娜,79
+1399,首领卡表,"Before: Push or Pull any Opponent 1–4.
+Before, this Foundation is on a Spirit Platform,
+Optional: Flip this attack’s Platform to its
+Unbound side. Place that Spirit’s marker
+on any Opponent’s space and gain 1 Force
+(perform its attack in usual Priority Order,
+unless that timing has already passed).","前置：将任意一个对手击退或拉动1-4。
+前置，本战式在一张英灵架势上，可选：将本攻击的架势翻至解放面。将对应英灵的标识物放置到任意一个对手的所在格，并获得1能量（按照正常的速度顺序执行它的攻击，除非该时点已过）。",timing,时点,时间点,规则书,"前置：将任意一个对手击退或拉动1-4。
+前置，本战式在一张英灵架势上，可选：将本攻击的架势翻至解放面。将对应英灵的标识物放置到任意一个对手的所在格，并获得1能量（按照正常的速度顺序执行它的攻击，除非该时间点已过）。",库内封闭值仍为「时点」，正文口径才用「时间点」,3玛格莉娜,79
+1408,首领卡表,Type: Tactical Tinkerer,类型：战术工匠型,tinkerer,工匠型,巧匠型,规则书,类型：战术巧匠型,已改,4浩劫,6
+1413,首领卡表,"Setup: Instead of standard boss Discard Pile setup, place Platforms into each Discard Pile equal to the total number of opposing fighters minus one. The rest are in your hand. All Foundations are in your hand.
+Set: Choose and set Platforms up to the number of opposing fighters plus one (they are set face-down). Do not set Foundations.
+Reveal: Reveal all set Platforms.
+When a Platform’s turn in priority order comes up, you may trash Force equal to a Foundation’s cost to attach it from your hand to that Platform, then perform that attack (the Foundation remains attached to the Platform and cycles normally). Otherwise, gain 2 Force and return the Platform to your hand.
+End: Gain 1 Force.
+Recycle: Pickup all of your attacks (Platform and Foundation pairs) that were not broken.
+Havoc’s attacks enter his Discard Piles and cycle normally. They cannot be used until they return to his hand.","开场：在每个弃牌堆中放置数量等同于敌方斗士数量减一的架势，以取代标准的Boss弃牌堆开场设置。其余的架势位于你的手牌。所有的战式位于你的手牌。
+设置：选择并设置最多等于敌方斗士数量加一的架势（面朝下设置它们）。不要设置战式。
+展示：展示所有设置的架势。当速度顺序轮到一个架势的回合时，你可以移除等于一个你手牌中的战式费用的能量，来将其附加到该架势上，然后执行该攻击（维持战式附属于该架势，并正常进行循环）。否则，获得2能量，并将该架势返回你的手牌。
+结束：获得1能量。
+循环：拿取你所有未被击破的攻击（架势与战式组合）。
+浩劫的攻击会进入祂的弃牌堆，并正常循环。在它们返回祂的手牌之前，它们不能被使用。",setup,开场,初始设置,DEV,"初始设置：在每个弃牌堆中放置数量等同于敌方斗士数量减一的架势，以取代标准的Boss弃牌堆初始设置设置。其余的架势位于你的手牌。所有的战式位于你的手牌。
+设置：选择并设置最多等于敌方斗士数量加一的架势（面朝下设置它们）。不要设置战式。
+展示：展示所有设置的架势。当速度顺序轮到一个架势的回合时，你可以移除等于一个你手牌中的战式费用的能量，来将其附加到该架势上，然后执行该攻击（维持战式附属于该架势，并正常进行循环）。否则，获得2能量，并将该架势返回你的手牌。
+结束：获得1能量。
+循环：拿取你所有未被击破的攻击（架势与战式组合）。
+浩劫的攻击会进入祂的弃牌堆，并正常循环。在它们返回祂的手牌之前，它们不能被使用。",已改,4浩劫,11
+1413,首领卡表,"Setup: Instead of standard boss Discard Pile setup, place Platforms into each Discard Pile equal to the total number of opposing fighters minus one. The rest are in your hand. All Foundations are in your hand.
+Set: Choose and set Platforms up to the number of opposing fighters plus one (they are set face-down). Do not set Foundations.
+Reveal: Reveal all set Platforms.
+When a Platform’s turn in priority order comes up, you may trash Force equal to a Foundation’s cost to attach it from your hand to that Platform, then perform that attack (the Foundation remains attached to the Platform and cycles normally). Otherwise, gain 2 Force and return the Platform to your hand.
+End: Gain 1 Force.
+Recycle: Pickup all of your attacks (Platform and Foundation pairs) that were not broken.
+Havoc’s attacks enter his Discard Piles and cycle normally. They cannot be used until they return to his hand.","开场：在每个弃牌堆中放置数量等同于敌方斗士数量减一的架势，以取代标准的Boss弃牌堆开场设置。其余的架势位于你的手牌。所有的战式位于你的手牌。
+设置：选择并设置最多等于敌方斗士数量加一的架势（面朝下设置它们）。不要设置战式。
+展示：展示所有设置的架势。当速度顺序轮到一个架势的回合时，你可以移除等于一个你手牌中的战式费用的能量，来将其附加到该架势上，然后执行该攻击（维持战式附属于该架势，并正常进行循环）。否则，获得2能量，并将该架势返回你的手牌。
+结束：获得1能量。
+循环：拿取你所有未被击破的攻击（架势与战式组合）。
+浩劫的攻击会进入祂的弃牌堆，并正常循环。在它们返回祂的手牌之前，它们不能被使用。",trash,移除,弃置,项目术语表,"开场：在每个弃牌堆中放置数量等同于敌方斗士数量减一的架势，以取代标准的Boss弃牌堆开场设置。其余的架势位于你的手牌。所有的战式位于你的手牌。
+设置：选择并设置最多等于敌方斗士数量加一的架势（面朝下设置它们）。不要设置战式。
+展示：展示所有设置的架势。当速度顺序轮到一个架势的回合时，你可以弃置等于一个你手牌中的战式费用的能量，来将其附加到该架势上，然后执行该攻击（维持战式附属于该架势，并正常进行循环）。否则，获得2能量，并将该架势返回你的手牌。
+结束：获得1能量。
+循环：拿取你所有未被击破的攻击（架势与战式组合）。
+浩劫的攻击会进入祂的弃牌堆，并正常循环。在它们返回祂的手牌之前，它们不能被使用。",牌=弃置／配件=移除，须看宾语,4浩劫,11
+1428,首领卡表,"Whenever another Platform is
+broken, Advance or Retreat 1–2
+if this Platform is unbroken.
+Break: Advance or Retreat 1–2.","任何时候，只要另一张架势被击破，若本架势未被击破，就前进或后退1-2。
+击破：前进或后退1-2。",whenever,任何时候,每当,规则书·并列,"每当，只要另一张架势被击破，若本架势未被击破，就前进或后退1-2。
+击破：前进或后退1-2。",句首替换易成「每当，只要」，须改写整句,4浩劫,26
+1456,首领卡表,"Hit, Each: Push 1–2.",命中，每位：击退1-2。,push,击退,推动,规则书,命中，每位：推动1-2。,已改,4浩劫,54
+1467,首领卡表,Hit: Push as far as possible.,命中：击退尽可能远。,push,击退,推动,规则书,命中：推动尽可能远。,已改,4浩劫,65
+1480,斗士卡表,"Oriana has 6 Magic Counters, four 1-Magic and two 3-Magic. These have no inherent effect, but using them is a requirement for many triggers on her cards.
+Setup: Place 6 Magic in your supply, and the remaining 4 in depletion.
+Limited Ante: Spend any amount of Magic and/or Force. Your Chaos is the amount spent.
+Hit: Regain 2 Magic.","奥莉安娜拥有6个魔力记数物（四个1魔力与两个3魔力）。它们本身没有效果，但她的卡牌上拥有许多需要使用它们的触发。
+开场：将6魔力放置到你的供应区，剩余的4魔力处于消耗。
+限定投注：支付任意数量的魔力和/或能量。你的混沌等于所支付的数量。
+命中：回收2魔力。",counter,记数物,计数物,项目术语表,"奥莉安娜拥有6个魔力计数物（四个1魔力与两个3魔力）。它们本身没有效果，但她的卡牌上拥有许多需要使用它们的触发。
+开场：将6魔力放置到你的供应区，剩余的4魔力处于消耗。
+限定投注：支付任意数量的魔力和/或能量。你的混沌等于所支付的数量。
+命中：回收2魔力。",已改,1奥莉安娜,11
+1480,斗士卡表,"Oriana has 6 Magic Counters, four 1-Magic and two 3-Magic. These have no inherent effect, but using them is a requirement for many triggers on her cards.
+Setup: Place 6 Magic in your supply, and the remaining 4 in depletion.
+Limited Ante: Spend any amount of Magic and/or Force. Your Chaos is the amount spent.
+Hit: Regain 2 Magic.","奥莉安娜拥有6个魔力记数物（四个1魔力与两个3魔力）。它们本身没有效果，但她的卡牌上拥有许多需要使用它们的触发。
+开场：将6魔力放置到你的供应区，剩余的4魔力处于消耗。
+限定投注：支付任意数量的魔力和/或能量。你的混沌等于所支付的数量。
+命中：回收2魔力。",setup,开场,初始设置,DEV,"奥莉安娜拥有6个魔力计数物（四个1魔力与两个3魔力）。它们本身没有效果，但她的卡牌上拥有许多需要使用它们的触发。
+初始设置：将6魔力放置到你的供应区，剩余的4魔力处于消耗。
+限定投注：支付任意数量的魔力和/或能量。你的混沌等于所支付的数量。
+命中：回收2魔力。",已改,1奥莉安娜,11
+1486,斗士卡表,"• Regain 4 Magic.
+• Push or Pull 0–6.
+• +2 Power and
+Ignore Armor. • Chip 3.","·回收4魔力。
+·击退或拉动0-6。
+·+3威力与无视护甲。
+·削命3。",push,击退,推动,规则书,"·回收4魔力。
+·推动或拉动0-6。
+·+3威力与无视护甲。
+·削命3。",已改,1奥莉安娜,17
+1491,斗士卡表,"Before, 5+ Chaos:
+Teleport to any space.
+Hit, Optional, 2+ Chaos:
+Push or Pull 1–6.","前置，5+混沌：瞬移至任意一格。
+命中：可选，2+混沌：击退或拉动1-6。",push,击退,推动,规则书,"前置，5+混沌：瞬移至任意一格。
+命中：可选，2+混沌：推动或拉动1-6。",已改,1奥莉安娜,22
+1504,斗士卡表,"Hit: For every 2 Chaos, the Opponent must choose one:
+Regain 4 Magic; Push or Pull 0–6; +2 Power and Ignore Armor; Chip 3; Ignore Guard; Discard two Bases of Oriana’s choice","命中：每有2混沌（向下取整），对手就必须从本列表中选择一个不同的效果由你执行：
+回收4魔力；击退或拉动0-6；+2威力与无视护甲；削命3；无视韧性；弃置奥莉安娜选择的两张招式",push,击退,推动,规则书,"命中：每有2混沌（向下取整），对手就必须从本列表中选择一个不同的效果由你执行：
+回收4魔力；推动或拉动0-6；+2威力与无视护甲；削命3；无视韧性；弃置奥莉安娜选择的两张招式",已改,1奥莉安娜,35
+1506,斗士卡表,"Before, 5+ Chaos: Teleport
+to any space.
+Hit, Optional, 2+ Chaos:
+Push or Pull 1–6.","前置，5+混沌：瞬移至任意一格。
+命中：可选，2+混沌：击退或拉动1-6。",push,击退,推动,规则书,"前置，5+混沌：瞬移至任意一格。
+命中：可选，2+混沌：推动或拉动1-6。",已改,1奥莉安娜,37
+1512,斗士卡表,"Oriana has Magic Counters. These have
+no inherent effect, but using them is a
+requirement for many triggers on her cards.
+Oriana’s Chaos is the combined amount of
+Magic and/or Force she spends with her ante.","奥莉安娜拥有魔力记数物。它们本身没有效果，但她的卡牌上拥有许多需要使用它们的触发。
+奥莉安娜的混沌等于她所投注的魔力和/或能量的合计数量。",counter,记数物,计数物,项目术语表,"奥莉安娜拥有魔力计数物。它们本身没有效果，但她的卡牌上拥有许多需要使用它们的触发。
+奥莉安娜的混沌等于她所投注的魔力和/或能量的合计数量。",已改,1奥莉安娜,43
+1517,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,1奥莉安娜,48
+1530,斗士卡表,"Adjenna has 6 Petrify Counters, and these build up while she remains adjacent to the Opponent and avoids stuns. Petrify increases her power over the Opponent as it builds up and can instantly destroy the Opponent.",阿德婕娜拥有6个晶化记数物，当她与对手相邻并避免眩晕时，这些记数物就会增加。晶化越多，她就越能掌控对手，最后甚至能瞬间毁灭对手。,counter,记数物,计数物,项目术语表,阿德婕娜拥有6个晶化计数物，当她与对手相邻并避免眩晕时，这些计数物就会增加。晶化越多，她就越能掌控对手，最后甚至能瞬间毁灭对手。,已改,2阿德婕娜,11
+1531,斗士卡表,Setup: All Petrify is depleted.,开场：所有晶化处于消耗。,setup,开场,初始设置,DEV,初始设置：所有晶化处于消耗。,已改,2阿德婕娜,12
+1572,斗士卡表,"Adjenna has 6 Petrify Counters, and these build up while she remains adjacent to the Opponent and avoids stuns. Petrify increases her power over the Opponent as it builds up and can instantly destroy the Opponent.",阿德婕娜拥有6个晶化记数物，当她与对手相邻并避免眩晕时，这些记数物就会增加。晶化越多，她就越能掌控对手，最后甚至能瞬间毁灭对手。,counter,记数物,计数物,项目术语表,阿德婕娜拥有6个晶化计数物，当她与对手相邻并避免眩晕时，这些计数物就会增加。晶化越多，她就越能掌控对手，最后甚至能瞬间毁灭对手。,已改,2阿德婕娜,53
+1577,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,2阿德婕娜,58
+1584,斗士卡表,Type: Tinkerer / Difficulty: Advanced,类型：工匠型 / 难易度：高级,tinkerer,工匠型,巧匠型,规则书,类型：巧匠型 / 难易度：高级,已改,3安德伯特,6
+1589,斗士卡表,"Endrbyt has additional Styles, Bases, and Mode cards to customize his kit, as well as 5 Energy Counters. Build the perfect loadout to adapt to the situation!",安德伯特拥有额外的风格、招式及模式卡供其定制战盒，同时还有5个能源记数物。搭建完美的组合来适应当前情况吧！,counter,记数物,计数物,项目术语表,安德伯特拥有额外的风格、招式及模式卡供其定制战盒，同时还有5个能源计数物。搭建完美的组合来适应当前情况吧！,已改,3安德伯特,11
+1589,斗士卡表,"Endrbyt has additional Styles, Bases, and Mode cards to customize his kit, as well as 5 Energy Counters. Build the perfect loadout to adapt to the situation!",安德伯特拥有额外的风格、招式及模式卡供其定制战盒，同时还有5个能源记数物。搭建完美的组合来适应当前情况吧！,kit,战盒,套件,规则书,安德伯特拥有额外的风格、招式及模式卡供其定制套件，同时还有5个能源计数物。搭建完美的组合来适应当前情况吧！,已改,3安德伯特,11
+1590,斗士卡表,Setup: Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy.,开场：选择6张风格与7张招式作为你的手牌。移除其余的所有风格与招式。启动一张模式卡与一张终结技。移除其余的所有模式/终结技卡。你拥有3能源。消耗其余能源。,activate,启动,激活,规则书·并列,开场：选择6张风格与7张招式作为你的手牌。移除其余的所有风格与招式。激活一张模式卡与一张终结技。移除其余的所有模式/终结技卡。你拥有3能源。消耗其余能源。,已改,3安德伯特,12
+1590,斗士卡表,Setup: Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy.,开场：选择6张风格与7张招式作为你的手牌。移除其余的所有风格与招式。启动一张模式卡与一张终结技。移除其余的所有模式/终结技卡。你拥有3能源。消耗其余能源。,setup,开场,初始设置,DEV,初始设置：选择6张风格与7张招式作为你的手牌。移除其余的所有风格与招式。激活一张模式卡与一张终结技。移除其余的所有模式/终结技卡。你拥有3能源。消耗其余能源。,已改,3安德伯特,12
+1590,斗士卡表,Setup: Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy.,开场：选择6张风格与7张招式作为你的手牌。移除其余的所有风格与招式。启动一张模式卡与一张终结技。移除其余的所有模式/终结技卡。你拥有3能源。消耗其余能源。,trash,移除,弃置,项目术语表,开场：选择6张风格与7张招式作为你的手牌。弃置其余的所有风格与招式。启动一张模式卡与一张终结技。弃置其余的所有模式/终结技卡。你拥有3能源。消耗其余能源。,牌=弃置／配件=移除，须看宾语,3安德伯特,12
+1591,斗士卡表,ENDRBYT (TINKERER / ADVANCED),安德伯特（工匠型 / 高级）,tinkerer,工匠型,巧匠型,规则书,安德伯特（巧匠型 / 高级）,已改,3安德伯特,13
+1594,斗士卡表,"Hit, Optional: Spend 2 Energy to Push or Pull 1–2.",命中，可选：支付2能源来击退或拉动1-2。,push,击退,推动,规则书,命中，可选：支付2能源来推动或拉动1-2。,已改,3安德伯特,16
+1620,斗士卡表,"Reveal: Spend Force equal to your life to replace your attack with your Finisher, remove this card from play, and pick up your Base.",展示：支付等于你生命的能量来将你的攻击替换为你的终结技。移除本卡，并拿取你的招式。,pick up,拿取,拿起,项目术语表,展示：支付等于你生命的能量来将你的攻击替换为你的终结技。移除本卡，并拿起你的招式。,已改,3安德伯特,42
+1630,斗士卡表,"(Ignore your Style’s printed Range.)
+Hit: Advance 3. Push or Pull 1–2.","（无视你风格的印刷距离。）
+命中：前进3。击退或拉动1-2。",push,击退,推动,规则书,"（无视你风格的印刷距离。）
+命中：前进3。推动或拉动1-2。",已改,3安德伯特,52
+1677,斗士卡表,"Before, Optional:Advance or Retreat 1.
+Hit, Optional: Spend 2 Energy to Push or Pull 1–2.","前置，可选：前进或后退1。
+命中，可选：支付2能源来击退或拉动1-2。",push,击退,推动,规则书,"前置，可选：前进或后退1。
+命中，可选：支付2能源来推动或拉动1-2。",已改,3安德伯特,99
+1680,斗士卡表,"Whenever you would move, regain 1 Energy instead.",任何时候，只要你将要移动，就改为回收1能源。,whenever,任何时候,每当,规则书·并列,每当，只要你将要移动，就改为回收1能源。,句首替换易成「每当，只要」，须改写整句,3安德伯特,102
+1684,斗士卡表,"Endrbyt has additional Styles, Bases, and Mode cards to customize his kit, as well as 5 Energy Counters.
+Acquisition Mode: Regain 3 Energy when landing a hit. Ante 3 Energy for +2 Priority.
+Analysis Mode: Regain 1 Energy per damage taken. Ante 2 Energy to gain new Styles.
+Balance Mode: Regain 2 Energy each beat. Ante 4 Energy for +1 Power, Priority, and Guard.
+Reactor Mode: Regain 3 Energy each beat. Ante 3 Energy for 1 Force.
+Lockdown Mode: Regain 1 Energy per damage dealt. Ante 5 Energy for +2 Power and Stun Immunity.","安德伯特拥有额外的风格、招式及模式卡供其定制战盒，而且还有5个能量记数物。
+获取模式：当成功命中时回收3能源。投注3能源来+2速度。
+分析模式：每受到1伤害就回收1能源。投注2能量来获得新风格。
+均衡模式：每个战节回收2能源。投注4能源来+1威力、速度与韧性。
+核能模式：每个战节回收3能源。投注3能源来获得1能量。
+封锁模式：每造成1伤害就回收1能源。投注5能源来+2威力与眩晕免疫。",counter,记数物,计数物,项目术语表,"安德伯特拥有额外的风格、招式及模式卡供其定制战盒，而且还有5个能量计数物。
+获取模式：当成功命中时回收3能源。投注3能源来+2速度。
+分析模式：每受到1伤害就回收1能源。投注2能量来获得新风格。
+均衡模式：每个战节回收2能源。投注4能源来+1威力、速度与韧性。
+核能模式：每个战节回收3能源。投注3能源来获得1能量。
+封锁模式：每造成1伤害就回收1能源。投注5能源来+2威力与眩晕免疫。",已改,3安德伯特,106
+1684,斗士卡表,"Endrbyt has additional Styles, Bases, and Mode cards to customize his kit, as well as 5 Energy Counters.
+Acquisition Mode: Regain 3 Energy when landing a hit. Ante 3 Energy for +2 Priority.
+Analysis Mode: Regain 1 Energy per damage taken. Ante 2 Energy to gain new Styles.
+Balance Mode: Regain 2 Energy each beat. Ante 4 Energy for +1 Power, Priority, and Guard.
+Reactor Mode: Regain 3 Energy each beat. Ante 3 Energy for 1 Force.
+Lockdown Mode: Regain 1 Energy per damage dealt. Ante 5 Energy for +2 Power and Stun Immunity.","安德伯特拥有额外的风格、招式及模式卡供其定制战盒，而且还有5个能量记数物。
+获取模式：当成功命中时回收3能源。投注3能源来+2速度。
+分析模式：每受到1伤害就回收1能源。投注2能量来获得新风格。
+均衡模式：每个战节回收2能源。投注4能源来+1威力、速度与韧性。
+核能模式：每个战节回收3能源。投注3能源来获得1能量。
+封锁模式：每造成1伤害就回收1能源。投注5能源来+2威力与眩晕免疫。",kit,战盒,套件,规则书,"安德伯特拥有额外的风格、招式及模式卡供其定制套件，而且还有5个能量计数物。
+获取模式：当成功命中时回收3能源。投注3能源来+2速度。
+分析模式：每受到1伤害就回收1能源。投注2能量来获得新风格。
+均衡模式：每个战节回收2能源。投注4能源来+1威力、速度与韧性。
+核能模式：每个战节回收3能源。投注3能源来获得1能量。
+封锁模式：每造成1伤害就回收1能源。投注5能源来+2威力与眩晕免疫。",已改,3安德伯特,106
+1685,斗士卡表,ENDRBYT (TINKERER / ADVANCED),安德伯特（工匠型 / 高级）,tinkerer,工匠型,巧匠型,规则书,安德伯特（巧匠型 / 高级）,已改,3安德伯特,107
+1698,斗士卡表,ENDRBYT (TINKERER / ADVANCED),安德伯特（工匠型 / 高级）,tinkerer,工匠型,巧匠型,规则书,安德伯特（巧匠型 / 高级）,已改,3安德伯特,120
+1702,斗士卡表,Hit: Advance 3. Push or Pull 1–2.,命中：前进3。击退或拉动1-2。,push,击退,推动,规则书,命中：前进3。推动或拉动1-2。,已改,3安德伯特,124
+1706,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,3安德伯特,128
+1720,斗士卡表,"Karin has a Jager Marker. Karin’s attacks involve Jager in various ways such as moving him, attacking from his position, or gaining bonuses based on his position. Players may share Jager’s space and cannot attack or damage Jager.
+Setup：Place Jager in the center of the arena.
+End, Optional, you are not stunned：Shift Jager 1–2.","卡琳拥有1个雅格标识物。卡琳的攻击会以各种方式涉及到雅格，例如移动他、从他的位置发动攻击或根据他的位置获得强化。玩家可以与雅格同处一格，但不能攻击或伤害雅格。
+开场：将雅格放置到战场的中央格。
+结束，可选，你未眩晕：将雅格转移1-2。",marker,标识物,标记,项目术语表,"卡琳拥有1个雅格标记。卡琳的攻击会以各种方式涉及到雅格，例如移动他、从他的位置发动攻击或根据他的位置获得强化。玩家可以与雅格同处一格，但不能攻击或伤害雅格。
+开场：将雅格放置到战场的中央格。
+结束，可选，你未眩晕：将雅格转移1-2。",已改,4卡琳,11
+1720,斗士卡表,"Karin has a Jager Marker. Karin’s attacks involve Jager in various ways such as moving him, attacking from his position, or gaining bonuses based on his position. Players may share Jager’s space and cannot attack or damage Jager.
+Setup：Place Jager in the center of the arena.
+End, Optional, you are not stunned：Shift Jager 1–2.","卡琳拥有1个雅格标识物。卡琳的攻击会以各种方式涉及到雅格，例如移动他、从他的位置发动攻击或根据他的位置获得强化。玩家可以与雅格同处一格，但不能攻击或伤害雅格。
+开场：将雅格放置到战场的中央格。
+结束，可选，你未眩晕：将雅格转移1-2。",setup,开场,初始设置,DEV,"卡琳拥有1个雅格标记。卡琳的攻击会以各种方式涉及到雅格，例如移动他、从他的位置发动攻击或根据他的位置获得强化。玩家可以与雅格同处一格，但不能攻击或伤害雅格。
+初始设置：将雅格放置到战场的中央格。
+结束，可选，你未眩晕：将雅格转移1-2。",已改,4卡琳,11
+1731,斗士卡表,"Before: Place Jager in an unoccupied space. Push or Pull the Opponent to Jager’s space if they were on Jager before this move, .",前置：将雅格放置到一个未占据格。若本次移动前对手位于雅格所在格，拉动或击退对手到雅格所在格。,push,击退,推动,规则书,前置：将雅格放置到一个未占据格。若本次移动前对手位于雅格所在格，拉动或推动对手到雅格所在格。,已改,4卡琳,22
+1745,斗士卡表,Before: Place Jager in an unoccupied space. Push or Pull the Opponent to Jager’s space if they were on Jager before this move.,前置：将雅格放置到一个未占据格。若本次移动前对手位于雅格所在格，拉动或击退对手到雅格所在格。,push,击退,推动,规则书,前置：将雅格放置到一个未占据格。若本次移动前对手位于雅格所在格，拉动或推动对手到雅格所在格。,已改,4卡琳,36
+1750,斗士卡表,"Karin has a Jager Marker. Karin’s attacks involve Jager in various ways such as moving him, attacking from his position, or gaining bonuses based on his position. Players may share Jager’s space and cannot attack or damage Jager。",卡琳拥有1个雅格标识物。卡琳的攻击会以各种方式涉及到雅格，例如移动他、从他的位置发动攻击或根据他的位置获得强化。玩家可以与雅格同处一格，但不能攻击或伤害雅格。,marker,标识物,标记,项目术语表,卡琳拥有1个雅格标记。卡琳的攻击会以各种方式涉及到雅格，例如移动他、从他的位置发动攻击或根据他的位置获得强化。玩家可以与雅格同处一格，但不能攻击或伤害雅格。,已改,4卡琳,41
+1755,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,4卡琳,46
+1762,斗士卡表,Type: Disruptor / Difficulty: Novice,类型：干扰型 / 难易度：初级,disruptor,干扰型,扰乱型,规则书,类型：扰乱型 / 难易度：初级,已改,5谢珂图尔,6
+1767,斗士卡表,"Shekhtur has 5 Malice Tokens, which provide her with increased Priority on attacks when anted. Shekhtur regains these Tokens by dealing damage to opponents.
+Setup: You have 3 Malice. Deplete all remaining Malice.
+Ante: Use a Malice for +1 Priority.
+Damage: Regain one Malice per damage dealt.","谢珂图尔拥有5个恶意指示物，能够投注令她的攻击获得更快的速度。谢珂图尔通过对对手造成伤害来回收这些指示物。
+开场：你拥有3恶意。消耗其余恶意。
+投注：使用1恶意来+1速度。
+伤害：每造成1伤害就回收1恶意。",setup,开场,初始设置,DEV,"谢珂图尔拥有5个恶意指示物，能够投注令她的攻击获得更快的速度。谢珂图尔通过对对手造成伤害来回收这些指示物。
+初始设置：你拥有3恶意。消耗其余恶意。
+投注：使用1恶意来+1速度。
+伤害：每造成1伤害就回收1恶意。",已改,5谢珂图尔,11
+1768,斗士卡表,SHEKHTUR LENMORRE (DISRUPTOR / NOVICE),谢珂图尔·伦莫雷（干扰型 / 初级）,disruptor,干扰型,扰乱型,规则书,谢珂图尔·伦莫雷（扰乱型 / 初级）,已改,5谢珂图尔,12
+1770,斗士卡表,"Damage: Push 1 per damage dealt. Push as far as possible if you could not.
+End: Advance 1–2.","伤害：每造成1伤害就击退1。若你无法做到，则击退尽可能远。
+结束：前进1-2。",push,击退,推动,规则书,"伤害：每造成1伤害就推动1。若你无法做到，则推动尽可能远。
+结束：前进1-2。",已改,5谢珂图尔,14
+1778,斗士卡表,"Hit: Push or Pull 1.
+End: Regain a Malice.","命中：击退或拉动1。
+结束：回收1恶意。",push,击退,推动,规则书,"命中：推动或拉动1。
+结束：回收1恶意。",已改,5谢珂图尔,22
+1786,斗士卡表,"Ignore Guard
+Damage: Trash the Opponent’s Overload Tiles.","无视韧性
+伤害：移除对手的底牌版块。",trash,移除,弃置,项目术语表,"无视韧性
+伤害：弃置对手的底牌版块。",牌=弃置／配件=移除，须看宾语,5谢珂图尔,30
+1788,斗士卡表,"Damage: Push 1 per damage dealt.
+Push as far as possible if you could not.
+End: Advance 1–2.","伤害：每造成1伤害就击退1。若你无法做到，则击退尽可能远。
+结束：前进1-2。",push,击退,推动,规则书,"伤害：每造成1伤害就推动1。若你无法做到，则推动尽可能远。
+结束：前进1-2。",已改,5谢珂图尔,32
+1792,斗士卡表,"Hit: Push or Pull 1.
+End: Regain a Malice.","命中：击退或拉动1。
+结束：回收1恶意。",push,击退,推动,规则书,"命中：推动或拉动1。
+结束：回收1恶意。",已改,5谢珂图尔,36
+1796,斗士卡表,"Ignore Guard
+Damage: Trash the Opponent’s Overload Tiles.","无视韧性
+伤害：移除对手的底牌版块。",trash,移除,弃置,项目术语表,"无视韧性
+伤害：弃置对手的底牌版块。",牌=弃置／配件=移除，须看宾语,5谢珂图尔,40
+1802,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,5谢珂图尔,46
+1819,斗士卡表,"Marmelee has 5 Concentration Counters.
+Marmelee’s Styles, Finishers, and Unique Base allow her to spend Concentration for various bonuses. When she is stunned, she loses some of her Concentration.
+Setup: You have 2 Concentration. Deplete all remaining Concentration.
+When you are stunned, deplete 3 Concentration (or as much as possible, if you have less than 3).
+Recycle: Regain a Concentration.","玛玫莉拥有5个专注记数物。玛玫莉能支付专注来从风格、终结技以及独有招式上获得各种强化。当她被眩晕时，就会失去部分专注。
+开场：你拥有2专注。消耗其余专注。
+当你被眩晕时，消耗3专注（若你的专注小于3，则消耗尽可能多的专注）。
+循环：回收1专注。",counter,记数物,计数物,项目术语表,"玛玫莉拥有5个专注计数物。玛玫莉能支付专注来从风格、终结技以及独有招式上获得各种强化。当她被眩晕时，就会失去部分专注。
+开场：你拥有2专注。消耗其余专注。
+当你被眩晕时，消耗3专注（若你的专注小于3，则消耗尽可能多的专注）。
+循环：回收1专注。",已改,6玛玫莉,11
+1819,斗士卡表,"Marmelee has 5 Concentration Counters.
+Marmelee’s Styles, Finishers, and Unique Base allow her to spend Concentration for various bonuses. When she is stunned, she loses some of her Concentration.
+Setup: You have 2 Concentration. Deplete all remaining Concentration.
+When you are stunned, deplete 3 Concentration (or as much as possible, if you have less than 3).
+Recycle: Regain a Concentration.","玛玫莉拥有5个专注记数物。玛玫莉能支付专注来从风格、终结技以及独有招式上获得各种强化。当她被眩晕时，就会失去部分专注。
+开场：你拥有2专注。消耗其余专注。
+当你被眩晕时，消耗3专注（若你的专注小于3，则消耗尽可能多的专注）。
+循环：回收1专注。",setup,开场,初始设置,DEV,"玛玫莉拥有5个专注计数物。玛玫莉能支付专注来从风格、终结技以及独有招式上获得各种强化。当她被眩晕时，就会失去部分专注。
+初始设置：你拥有2专注。消耗其余专注。
+当你被眩晕时，消耗3专注（若你的专注小于3，则消耗尽可能多的专注）。
+循环：回收1专注。",已改,6玛玫莉,11
+1830,斗士卡表,"Start, Optional: Spend 3 Concentration for Stun Immunity.
+Hit, Optional: Push 1–2.","开始，可选：支付3专注来眩晕免疫。
+命中，可选：击退1-2。",push,击退,推动,规则书,"开始，可选：支付3专注来眩晕免疫。
+命中，可选：推动1-2。",已改,6玛玫莉,22
+1844,斗士卡表,"Start, Optional: Spend 3 Concentration
+for Stun Immunity.
+Hit, Optional: Push 1–2.","开始，可选：支付3专注来眩晕免疫。
+命中，可选：击退1-2。",push,击退,推动,规则书,"开始，可选：支付3专注来眩晕免疫。
+命中，可选：推动1-2。",已改,6玛玫莉,36
+1849,斗士卡表,"Marmelee has 5 Concentration Counters. Marmelee’s Styles, Finishers, and Unique Base allow her to spend Concentrationfor various bonuses. When she is stunned, she loses 3 Concentration.",玛玫莉拥有5个专注记数物。玛玫莉能支付专注来从风格、终结技以及独有招式上获得各种强化。当她被眩晕时，就会失去3专注。,counter,记数物,计数物,项目术语表,玛玫莉拥有5个专注计数物。玛玫莉能支付专注来从风格、终结技以及独有招式上获得各种强化。当她被眩晕时，就会失去3专注。,已改,6玛玫莉,41
+1854,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,6玛玫莉,46
+1866,斗士卡表,"Kaitlyn has 3 Wormhole Markers. These increase the distance between herself and her opponents, without impeding her own ranges.
+Setup: All Wormholes are in your supply.
+Wormhole: You and the Opponent have -1 Range per Wormhole between them and you. You may ignore any amount of this penalty when checking your Range.
+Whenever the Opponent enters a Wormhole’s space, withdraw the Wormhole and Armor 1.
+After, Optional: Place a Wormhole in an unoccupied space within your attack’s Range.","凯特琳拥有3个虫洞标识物。它们会拉远对手与她之间的空间，但不会影响她自己的距离。
+开场：所有虫洞都在你的供应区。
+虫洞：你与对手之间每有1虫洞，你与对手就-1距离。当检查你的距离时，你可以无视任意数量的该惩罚。
+任何时候，只要对手要进入1个虫洞的所在格，就撤回该虫洞并获得护甲1。
+后置，可选：将1个虫洞放置到你攻击距离内的一个未占据格。",marker,标识物,标记,项目术语表,"凯特琳拥有3个虫洞标记。它们会拉远对手与她之间的空间，但不会影响她自己的距离。
+开场：所有虫洞都在你的供应区。
+虫洞：你与对手之间每有1虫洞，你与对手就-1距离。当检查你的距离时，你可以无视任意数量的该惩罚。
+任何时候，只要对手要进入1个虫洞的所在格，就撤回该虫洞并获得护甲1。
+后置，可选：将1个虫洞放置到你攻击距离内的一个未占据格。",已改,7凯特琳,11
+1866,斗士卡表,"Kaitlyn has 3 Wormhole Markers. These increase the distance between herself and her opponents, without impeding her own ranges.
+Setup: All Wormholes are in your supply.
+Wormhole: You and the Opponent have -1 Range per Wormhole between them and you. You may ignore any amount of this penalty when checking your Range.
+Whenever the Opponent enters a Wormhole’s space, withdraw the Wormhole and Armor 1.
+After, Optional: Place a Wormhole in an unoccupied space within your attack’s Range.","凯特琳拥有3个虫洞标识物。它们会拉远对手与她之间的空间，但不会影响她自己的距离。
+开场：所有虫洞都在你的供应区。
+虫洞：你与对手之间每有1虫洞，你与对手就-1距离。当检查你的距离时，你可以无视任意数量的该惩罚。
+任何时候，只要对手要进入1个虫洞的所在格，就撤回该虫洞并获得护甲1。
+后置，可选：将1个虫洞放置到你攻击距离内的一个未占据格。",setup,开场,初始设置,DEV,"凯特琳拥有3个虫洞标记。它们会拉远对手与她之间的空间，但不会影响她自己的距离。
+初始设置：所有虫洞都在你的供应区。
+虫洞：你与对手之间每有1虫洞，你与对手就-1距离。当检查你的距离时，你可以无视任意数量的该惩罚。
+任何时候，只要对手要进入1个虫洞的所在格，就撤回该虫洞并获得护甲1。
+后置，可选：将1个虫洞放置到你攻击距离内的一个未占据格。",已改,7凯特琳,11
+1866,斗士卡表,"Kaitlyn has 3 Wormhole Markers. These increase the distance between herself and her opponents, without impeding her own ranges.
+Setup: All Wormholes are in your supply.
+Wormhole: You and the Opponent have -1 Range per Wormhole between them and you. You may ignore any amount of this penalty when checking your Range.
+Whenever the Opponent enters a Wormhole’s space, withdraw the Wormhole and Armor 1.
+After, Optional: Place a Wormhole in an unoccupied space within your attack’s Range.","凯特琳拥有3个虫洞标识物。它们会拉远对手与她之间的空间，但不会影响她自己的距离。
+开场：所有虫洞都在你的供应区。
+虫洞：你与对手之间每有1虫洞，你与对手就-1距离。当检查你的距离时，你可以无视任意数量的该惩罚。
+任何时候，只要对手要进入1个虫洞的所在格，就撤回该虫洞并获得护甲1。
+后置，可选：将1个虫洞放置到你攻击距离内的一个未占据格。",whenever,任何时候,每当,规则书·并列,"凯特琳拥有3个虫洞标识物。它们会拉远对手与她之间的空间，但不会影响她自己的距离。
+开场：所有虫洞都在你的供应区。
+虫洞：你与对手之间每有1虫洞，你与对手就-1距离。当检查你的距离时，你可以无视任意数量的该惩罚。
+每当，只要对手要进入1个虫洞的所在格，就撤回该虫洞并获得护甲1。
+后置，可选：将1个虫洞放置到你攻击距离内的一个未占据格。",句首替换易成「每当，只要」，须改写整句,7凯特琳,11
+1873,斗士卡表,"Hit, Optional: Withdraw a Wormhole adjacent to the Opponent for +1 Power and Push or Pull 2.",命中，可选：撤回与对手相邻的1个虫洞来+1威力，并击退或拉动2。,push,击退,推动,规则书,命中，可选：撤回与对手相邻的1个虫洞来+1威力，并推动或拉动2。,已改,7凯特琳,18
+1879,斗士卡表,"Hit: The Opponent gains Stun Immunity.
+Hit: Push or Pull 3. +2 Power if a Wormhole was withdrawn due to this movement.","命中：对手获得眩晕免疫。
+命中：击退或拉动3。若有虫洞因此次移动被撤回，+2威力。",push,击退,推动,规则书,"命中：对手获得眩晕免疫。
+命中：推动或拉动3。若有虫洞因此次移动被撤回，+2威力。",已改,7凯特琳,24
+1885,斗士卡表,"Whenever a Wormhole is withdrawn, Chip 5 and Armor 3.
+Hit: Push or Pull 1–2.","任何时候，只要1个虫洞被撤回，就削命5与护甲3。
+命中：击退或拉动1-2。",push,击退,推动,规则书,"任何时候，只要1个虫洞被撤回，就削命5与护甲3。
+命中：推动或拉动1-2。",已改,7凯特琳,30
+1885,斗士卡表,"Whenever a Wormhole is withdrawn, Chip 5 and Armor 3.
+Hit: Push or Pull 1–2.","任何时候，只要1个虫洞被撤回，就削命5与护甲3。
+命中：击退或拉动1-2。",whenever,任何时候,每当,规则书·并列,"每当，只要1个虫洞被撤回，就削命5与护甲3。
+命中：击退或拉动1-2。",句首替换易成「每当，只要」，须改写整句,7凯特琳,30
+1889,斗士卡表,"Hit, Optional: Withdraw a Wormhole
+adjacent to the Opponent for
++1 Power and Push or Pull 2.",命中，可选：撤回与对手相邻的1个虫洞来+1威力，并击退或拉动2。,push,击退,推动,规则书,命中，可选：撤回与对手相邻的1个虫洞来+1威力，并推动或拉动2。,已改,7凯特琳,34
+1895,斗士卡表,"Whenever a Wormhole is
+withdrawn, Chip 5 and Armor 3.
+Hit: Push or Pull 1–2.","任何时候，只要1个虫洞被撤回，就削命5与护甲3。
+命中：击退或拉动1-2。",push,击退,推动,规则书,"任何时候，只要1个虫洞被撤回，就削命5与护甲3。
+命中：推动或拉动1-2。",已改,7凯特琳,40
+1895,斗士卡表,"Whenever a Wormhole is
+withdrawn, Chip 5 and Armor 3.
+Hit: Push or Pull 1–2.","任何时候，只要1个虫洞被撤回，就削命5与护甲3。
+命中：击退或拉动1-2。",whenever,任何时候,每当,规则书·并列,"每当，只要1个虫洞被撤回，就削命5与护甲3。
+命中：击退或拉动1-2。",句首替换易成「每当，只要」，须改写整句,7凯特琳,40
+1896,斗士卡表,"Kaitlyn has 3 Wormhole Markers. These
+increase the distance between herself and her
+opponents, without impeding her own ranges.
+Wormholes provide -1 Range to both
+Kaitlyn and the Opponent. Kaitlyn can
+ignore this penalty whenever she wishes.
+When an Opponent moves over a Wormhole,
+withdraw it and Kaitlyn gains Armor 1.","凯特琳拥有3个虫洞标识物。它们会拉长她与对手之间的空间，但不会影响她自己的距离。
+虫洞会令凯特琳与对手都获得-1距离。任何时候凯特琳都可以无视此惩罚。
+当对手移动进入1个虫洞的所在格时，撤回它并且凯特琳获得护甲1。",marker,标识物,标记,项目术语表,"凯特琳拥有3个虫洞标记。它们会拉长她与对手之间的空间，但不会影响她自己的距离。
+虫洞会令凯特琳与对手都获得-1距离。任何时候凯特琳都可以无视此惩罚。
+当对手移动进入1个虫洞的所在格时，撤回它并且凯特琳获得护甲1。",已改,7凯特琳,41
+1896,斗士卡表,"Kaitlyn has 3 Wormhole Markers. These
+increase the distance between herself and her
+opponents, without impeding her own ranges.
+Wormholes provide -1 Range to both
+Kaitlyn and the Opponent. Kaitlyn can
+ignore this penalty whenever she wishes.
+When an Opponent moves over a Wormhole,
+withdraw it and Kaitlyn gains Armor 1.","凯特琳拥有3个虫洞标识物。它们会拉长她与对手之间的空间，但不会影响她自己的距离。
+虫洞会令凯特琳与对手都获得-1距离。任何时候凯特琳都可以无视此惩罚。
+当对手移动进入1个虫洞的所在格时，撤回它并且凯特琳获得护甲1。",whenever,任何时候,每当,规则书·并列,"凯特琳拥有3个虫洞标识物。它们会拉长她与对手之间的空间，但不会影响她自己的距离。
+虫洞会令凯特琳与对手都获得-1距离。每当凯特琳都可以无视此惩罚。
+当对手移动进入1个虫洞的所在格时，撤回它并且凯特琳获得护甲1。",句首替换易成「每当，只要」，须改写整句,7凯特琳,41
+1898,斗士卡表,"Hit: The Opponent gains Stun Immunity.
+Hit: Push or Pull 3. +2 Power if a Wormhole
+was withdrawn due to this movement.","命中：对手获得眩晕免疫。
+命中：击退或拉动3。若有虫洞因此次移动被撤回，+2威力。",push,击退,推动,规则书,"命中：对手获得眩晕免疫。
+命中：推动或拉动3。若有虫洞因此次移动被撤回，+2威力。",已改,7凯特琳,43
+1901,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,7凯特琳,46
+1919,斗士卡表,"Mikhail has 3 Seal Tokens, which are required to use the effects on his Styles. Regain Seals by taking damage.
+Setup: You have 3 Seals.
+Ante: Use a Seal Token.
+Reveal, no Seal anted: If you revealed a Style other than ‘Switch’, your Style is negated (stat modifiers are considered +0 and effects do not trigger).
+End, damage taken: Regain a Seal.","米哈伊尔拥有3个封印指示物，他需要使用封印来发动自己风格上的效果。承受伤害时会回收封印。
+开场：你拥有3封印。
+投注：使用1个封印指示物。
+展示，未投注封印：若你展示了一张“变招”之外的风格，你的风格会被取消（数值修正被视为+0，并且不触发效果）。
+结束，承受伤害：回收1封印。",setup,开场,初始设置,DEV,"米哈伊尔拥有3个封印指示物，他需要使用封印来发动自己风格上的效果。承受伤害时会回收封印。
+初始设置：你拥有3封印。
+投注：使用1个封印指示物。
+展示，未投注封印：若你展示了一张“变招”之外的风格，你的风格会被取消（数值修正被视为+0，并且不触发效果）。
+结束，承受伤害：回收1封印。",已改,8米哈伊尔,11
+1924,斗士卡表,"Start: Pull 1.
+Damage: Push 1 per damage dealt. Push as far as possible if you could not.","开始：拉动1。
+伤害：每造成1伤害就击退1。若你无法做到，则击退尽可能远。",push,击退,推动,规则书,"开始：拉动1。
+伤害：每造成1伤害就推动1。若你无法做到，则推动尽可能远。",已改,8米哈伊尔,16
+1941,斗士卡表,"Start: Pull 1.
+Damage: Push 1 per damage dealt.
+Push as far as possible if you could not.","开始：拉动1。
+伤害：每造成1伤害就击退1。若你无法做到，则击退尽可能远。",push,击退,推动,规则书,"开始：拉动1。
+伤害：每造成1伤害就推动1。若你无法做到，则推动尽可能远。",已改,8米哈伊尔,33
+1954,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,8米哈伊尔,46
+1958,斗士卡表,ACTIVATE STYLES,启动风格,activate,启动,激活,规则书·并列,激活风格,已改,8米哈伊尔,50
+1962,斗士卡表,Type: Brawler / Difficulty: Novice,类型：殴斗型 / 难易度：初级,brawler,殴斗型,格斗型,规则书,类型：格斗型 / 难易度：初级,已改,9奥塔维亚,6
+1968,斗士卡表,OTTAVIA SIX (BRAWLER / INTERMEDIATE),奥塔维亚·六（殴斗型 / 初级）,brawler,殴斗型,格斗型,规则书,奥塔维亚·六（格斗型 / 初级）,已改,9奥塔维亚,12
+1972,斗士卡表,"Hit: Armor 2.
+Damage, Optional: Push or Pull 1–2.","命中：护甲2。
+伤害，可选：击退或拉动1-2。",push,击退,推动,规则书,"命中：护甲2。
+伤害，可选：推动或拉动1-2。",已改,9奥塔维亚,16
+1986,斗士卡表,"Hit: Push as far as possible.
+After: For the rest of the duel, you may specify two consecutive numbers for your Target Lock.","命中：击退尽可能远。
+后置：在本次对决的剩余时间中，你可以一次性指定两个数字作为你的瞄准目标。",push,击退,推动,规则书,"命中：推动尽可能远。
+后置：在本次对决的剩余时间中，你可以一次性指定两个数字作为你的瞄准目标。",已改,9奥塔维亚,30
+1989,斗士卡表,"Hit: Armor 2.
+Damage, Optional: Push or Pull 1–2.","命中：护甲2。
+伤害，可选：击退或拉动1-2。",push,击退,推动,规则书,"命中：护甲2。
+伤害，可选：推动或拉动1-2。",已改,9奥塔维亚,33
+1996,斗士卡表,"Hit: Push as far as possible.
+After: For the rest of the duel,
+you may specify two consecutive
+numbers for your Target Lock.","命中：击退尽可能远。
+后置：在本次对决的剩余时间中，你可以一次性指定两个数字作为你的瞄准目标。",push,击退,推动,规则书,"命中：推动尽可能远。
+后置：在本次对决的剩余时间中，你可以一次性指定两个数字作为你的瞄准目标。",已改,9奥塔维亚,40
+2002,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,9奥塔维亚,46
+2015,斗士卡表,"Eligor has 5 Vengeance Tokens.
+He gains these tokens when taking damage, and uses them to increase his Guard.
+Retaliate effectively to recharge Vengeance while landing powerful attacks against the opponent.
+Setup: You have 2 Vengeance.
+Deplete all remaining Vengeance.
+Ante:Use a Vengeance for +2 Guard.
+If you have used 5 Vengeance this beat, Stun Immunity.
+Whenever you take damage, regain 1 Vengeance per damage taken.","埃力格拥有5个复仇指示物。
+他在受到伤害时会获得这些指示物，还能使用它们来提升韧性。
+在向对手展开强大攻势的同时，用扎实的反击来恢复复仇吧。
+开场：你拥有2复仇。消耗其余复仇。
+投注：使用1复仇来+2韧性。
+若你在本战节中已经使用了5复仇，眩晕免疫。
+任何时候，只要你受到伤害，每受到1伤害就回收1复仇。",setup,开场,初始设置,DEV,"埃力格拥有5个复仇指示物。
+他在受到伤害时会获得这些指示物，还能使用它们来提升韧性。
+在向对手展开强大攻势的同时，用扎实的反击来恢复复仇吧。
+初始设置：你拥有2复仇。消耗其余复仇。
+投注：使用1复仇来+2韧性。
+若你在本战节中已经使用了5复仇，眩晕免疫。
+任何时候，只要你受到伤害，每受到1伤害就回收1复仇。",已改,10埃力格,11
+2015,斗士卡表,"Eligor has 5 Vengeance Tokens.
+He gains these tokens when taking damage, and uses them to increase his Guard.
+Retaliate effectively to recharge Vengeance while landing powerful attacks against the opponent.
+Setup: You have 2 Vengeance.
+Deplete all remaining Vengeance.
+Ante:Use a Vengeance for +2 Guard.
+If you have used 5 Vengeance this beat, Stun Immunity.
+Whenever you take damage, regain 1 Vengeance per damage taken.","埃力格拥有5个复仇指示物。
+他在受到伤害时会获得这些指示物，还能使用它们来提升韧性。
+在向对手展开强大攻势的同时，用扎实的反击来恢复复仇吧。
+开场：你拥有2复仇。消耗其余复仇。
+投注：使用1复仇来+2韧性。
+若你在本战节中已经使用了5复仇，眩晕免疫。
+任何时候，只要你受到伤害，每受到1伤害就回收1复仇。",whenever,任何时候,每当,规则书·并列,"埃力格拥有5个复仇指示物。
+他在受到伤害时会获得这些指示物，还能使用它们来提升韧性。
+在向对手展开强大攻势的同时，用扎实的反击来恢复复仇吧。
+开场：你拥有2复仇。消耗其余复仇。
+投注：使用1复仇来+2韧性。
+若你在本战节中已经使用了5复仇，眩晕免疫。
+每当，只要你受到伤害，每受到1伤害就回收1复仇。",句首替换易成「每当，只要」，须改写整句,10埃力格,11
+2062,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,10埃力格,58
+2072,斗士卡表,Type: Disruptor / Difficulty: Intermediate,类型：干扰型 / 难易度：中级,disruptor,干扰型,扰乱型,规则书,类型：扰乱型 / 难易度：中级,已改,11克林海德,6
+2077,斗士卡表,"Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life.
+Setup: All Stims are inactive.
+Limited Ante: Activate a Stim. Perform the Rush trigger on that Stim.
+End: Perform the Sustain trigger on each active Stim.","克林海德拥有3张不同的刺激剂卡，它们能以生命作为代价来提供即时与持续性的强化。
+开场：所有刺激剂处于无效。
+限定投注：启动1刺激剂。执行此刺激剂上的急涌触发。
+结束：执行每个激活刺激剂上的维持触发。",inactive,无效,失效,规则书·并列,"克林海德拥有3张不同的刺激剂卡，它们能以生命作为代价来提供即时与持续性的强化。
+开场：所有刺激剂处于失效。
+限定投注：启动1刺激剂。执行此刺激剂上的急涌触发。
+结束：执行每个激活刺激剂上的维持触发。",已改,11克林海德,11
+2077,斗士卡表,"Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life.
+Setup: All Stims are inactive.
+Limited Ante: Activate a Stim. Perform the Rush trigger on that Stim.
+End: Perform the Sustain trigger on each active Stim.","克林海德拥有3张不同的刺激剂卡，它们能以生命作为代价来提供即时与持续性的强化。
+开场：所有刺激剂处于无效。
+限定投注：启动1刺激剂。执行此刺激剂上的急涌触发。
+结束：执行每个激活刺激剂上的维持触发。",setup,开场,初始设置,DEV,"克林海德拥有3张不同的刺激剂卡，它们能以生命作为代价来提供即时与持续性的强化。
+初始设置：所有刺激剂处于失效。
+限定投注：启动1刺激剂。执行此刺激剂上的急涌触发。
+结束：执行每个激活刺激剂上的维持触发。",已改,11克林海德,11
+2077,斗士卡表,"Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life.
+Setup: All Stims are inactive.
+Limited Ante: Activate a Stim. Perform the Rush trigger on that Stim.
+End: Perform the Sustain trigger on each active Stim.","克林海德拥有3张不同的刺激剂卡，它们能以生命作为代价来提供即时与持续性的强化。
+开场：所有刺激剂处于无效。
+限定投注：启动1刺激剂。执行此刺激剂上的急涌触发。
+结束：执行每个激活刺激剂上的维持触发。",active,激活,生效,规则书·并列,"克林海德拥有3张不同的刺激剂卡，它们能以生命作为代价来提供即时与持续性的强化。
+开场：所有刺激剂处于无效。
+限定投注：启动1刺激剂。执行此刺激剂上的急涌触发。
+结束：执行每个生效刺激剂上的维持触发。",另有「先手玩家」义，须看是否 Active Player,11克林海德,11
+2080,斗士卡表,"If you would Advance, instead
+you may Pull that amount.
+If you would Retreat, instead
+you may Push that amount.
+You cannot be Pushed or Pulled.
+Hit, Optional: Push or Pull 1–3.","若你将要前进，改为你可以拉动相同数量。
+若你将要后退，改为你可以击退相同数量。
+你不能被击退或拉动。
+命中，可选：击退或拉动1-3。",push,击退,推动,规则书,"若你将要前进，改为你可以拉动相同数量。
+若你将要后退，改为你可以推动相同数量。
+你不能被推动或拉动。
+命中，可选：推动或拉动1-3。",已改,11克林海德,14
+2084,斗士卡表,"Reveal: Double the stats on active
+Stims(not their Rush effects).
+Start, 2+ active Stims: Close 3.","展示：激活刺激剂上的数值变为双倍（并非它们的急涌效果）。
+开始，2+激活刺激剂：逼近3。",active,激活,生效,规则书·并列,"展示：生效刺激剂上的数值变为双倍（并非它们的急涌效果）。
+开始，2+生效刺激剂：逼近3。",另有「先手玩家」义，须看是否 Active Player,11克林海德,18
+2086,斗士卡表,"Hit: Push 1–2. Chip 2
+if the Opponent is on an
+edge of the arena.
+Damage: Deactivate a Stim.
+End: Close as far as possible.","命中：击退1-2。若对手位于战场的边缘格，削命2。
+伤害：停用1刺激剂。
+结束：逼近尽可能远。",push,击退,推动,规则书,"命中：推动1-2。若对手位于战场的边缘格，削命2。
+伤害：停用1刺激剂。
+结束：逼近尽可能远。",已改,11克林海德,20
+2090,斗士卡表,"Start: Advance 1.
+Before, 2+ active Stims: +2 Power.
+After: Deactivate any
+number of Stims.","开始：前进1。
+前置：2+激活刺激剂：+2威力。
+后置：停用任意数量的刺激剂。",active,激活,生效,规则书·并列,"开始：前进1。
+前置：2+生效刺激剂：+2威力。
+后置：停用任意数量的刺激剂。",另有「先手玩家」义，须看是否 Active Player,11克林海德,24
+2098,斗士卡表,"If you would Advance, instead you may Pull that amount.
+If you would Retreat, instead you may Push that amount.
+You cannot be Pushed or Pulled.
+Hit, Optional: Push or Pull 1–3.","若你将要前进，改为你可以拉动相同数量。
+若你将要后退，改为你可以击退相同数量。
+你不能被击退或拉动。
+命中，可选：击退或拉动1-3。",push,击退,推动,规则书,"若你将要前进，改为你可以拉动相同数量。
+若你将要后退，改为你可以推动相同数量。
+你不能被推动或拉动。
+命中，可选：推动或拉动1-3。",已改,11克林海德,32
+2100,斗士卡表,"Reveal: Double the stats
+on active Stims.
+Start, 2+ active Stims: Close 3.","展示：激活刺激剂上的数值变为双倍。
+开始，2+激活刺激剂：逼近3。",active,激活,生效,规则书·并列,"展示：生效刺激剂上的数值变为双倍。
+开始，2+生效刺激剂：逼近3。",另有「先手玩家」义，须看是否 Active Player,11克林海德,34
+2101,斗士卡表,"Hit: Push 1–2. Chip 2 if the opponent
+is on an edge of the arena.
+Damage: Deactivate a Stim.
+End: Close as far as possible.","命中：击退1-2。若对手位于战场的边缘格，削命2。
+伤害：停用1刺激剂。
+结束：逼近尽可能远。",push,击退,推动,规则书,"命中：推动1-2。若对手位于战场的边缘格，削命2。
+伤害：停用1刺激剂。
+结束：逼近尽可能远。",已改,11克林海德,35
+2109,斗士卡表,"Start: Advance 1.
+Before, 2+ active Stims: +2 Power.
+After: Deactivate any number of Stims.","开始：前进1。
+前置：2+激活刺激剂：+2威力。
+后置：停用任意数量的刺激剂。",active,激活,生效,规则书·并列,"开始：前进1。
+前置：2+生效刺激剂：+2威力。
+后置：停用任意数量的刺激剂。",另有「先手玩家」义，须看是否 Active Player,11克林海德,43
+2112,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,11克林海德,46
+2121,斗士卡表,"Rush: +1 Power(in addition to the
++1 this active card already provides).
+Sustain: You suffer Chip 1.","急涌：+1威力（增加到本激活卡已提供的+1上）。
+维持：受到削命1。",active,激活,生效,规则书·并列,"急涌：+1威力（增加到本生效卡已提供的+1上）。
+维持：受到削命1。",另有「先手玩家」义，须看是否 Active Player,11克林海德,55
+2125,斗士卡表,"Rush: +1 Priority (in addition to the
++1 this active card already provides).
+Sustain: You suffer Chip 1.","急涌：+1速度（增加到本激活卡已提供的+1上）。
+维持：受到削命1。",active,激活,生效,规则书·并列,"急涌：+1速度（增加到本生效卡已提供的+1上）。
+维持：受到削命1。",另有「先手玩家」义，须看是否 Active Player,11克林海德,59
+2129,斗士卡表,"Rush: Armor 2 (in addition
+to the +2 Guard this active
+card already provides).
+Sustain: You suffer Chip 1.","急涌：护甲2（增加到本激活卡已提供的+2韧性上）。
+维持：受到削命1。",active,激活,生效,规则书·并列,"急涌：护甲2（增加到本生效卡已提供的+2韧性上）。
+维持：受到削命1。",另有「先手玩家」义，须看是否 Active Player,11克林海德,63
+2139,斗士卡表,"Tanis has 3 distinct Puppet Markers. She possesses these puppets to fight, jumping between them each beat.
+Setup: Place a Puppet in each space adjacent to your standup. The third Puppet remains in your supply.
+Possessed: The Puppet in your supply is considered Possessed.
+Recycle: Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left.","塔妮丝拥有3个不同的木偶指示物。她会操纵三具木偶进行战斗，每个战节都会在它们之间跳跃。
+开场：在你立像的两个相邻格中各放置1木偶。剩余的第三个木偶放在你的供应区。
+操控：在你供应区中的木偶被视为操控。
+循环：撤回1个位于未占据格的木偶，将你供应区的1个木偶放置到你的所在格，然后瞬移至被撤回木偶离开的格子处。",setup,开场,初始设置,DEV,"塔妮丝拥有3个不同的木偶指示物。她会操纵三具木偶进行战斗，每个战节都会在它们之间跳跃。
+初始设置：在你立像的两个相邻格中各放置1木偶。剩余的第三个木偶放在你的供应区。
+操控：在你供应区中的木偶被视为操控。
+循环：撤回1个位于未占据格的木偶，将你供应区的1个木偶放置到你的所在格，然后瞬移至被撤回木偶离开的格子处。",已改,12塔妮丝,11
+2150,斗士卡表,"Start: Push or Pull 1–2 towards Eris. If the Opponent is on Eris, Push or Pull 1–2 instead.
+End, Optional: Shift a Puppet 1–6.","开始：向厄里斯击退或拉动1-2。若对手与厄里斯同处一格，则改为击退或拉动1-2。
+结束，可选：将1木偶转移1-6。",push,击退,推动,规则书,"开始：向厄里斯推动或拉动1-2。若对手与厄里斯同处一格，则改为推动或拉动1-2。
+结束，可选：将1木偶转移1-6。",已改,12塔妮丝,22
+2164,斗士卡表,"Start: Push or Pull 1–2 towards
+Eris. If the Opponent is on Eris,
+Push or Pull 1–2 instead.
+End, Optional: Shift a Puppet 1–6.","开始：向厄里斯击退或拉动1-2。若对手位于厄里斯所在格，则改为击退或拉动1-2。
+结束，可选：将1木偶转移1-6。",push,击退,推动,规则书,"开始：向厄里斯推动或拉动1-2。若对手位于厄里斯所在格，则改为推动或拉动1-2。
+结束，可选：将1木偶转移1-6。",已改,12塔妮丝,36
+2174,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,12塔妮丝,46
+2183,斗士卡表,Type: Brawler / Difficulty: Advanced,类型：殴斗型 / 难易度：高级,brawler,殴斗型,格斗型,规则书,类型：格斗型 / 难易度：高级,已改,13加斯帕,6
+2188,斗士卡表,"Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.
+Setup: Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar’s kit does not include a Dodge Base.)
+Ante: Activate Duplicated and place a Base from your hand on it face-up.
+Reveal, Clone in an unoccupied space, Duplicated: Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information.
+Recycle, Duplicated:Discard the Base on Duplicated and deactivate it.","加斯帕拥有1张复制卡和1个克隆标识物。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+开场：将克隆放置到战场的最远格。复制处于无效。（加斯帕战盒中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",inactive,无效,失效,规则书·并列,"加斯帕拥有1张复制卡和1个克隆标识物。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+开场：将克隆放置到战场的最远格。复制处于失效。（加斯帕战盒中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",已改,13加斯帕,11
+2188,斗士卡表,"Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.
+Setup: Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar’s kit does not include a Dodge Base.)
+Ante: Activate Duplicated and place a Base from your hand on it face-up.
+Reveal, Clone in an unoccupied space, Duplicated: Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information.
+Recycle, Duplicated:Discard the Base on Duplicated and deactivate it.","加斯帕拥有1张复制卡和1个克隆标识物。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+开场：将克隆放置到战场的最远格。复制处于无效。（加斯帕战盒中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",marker,标识物,标记,项目术语表,"加斯帕拥有1张复制卡和1个克隆标记。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+开场：将克隆放置到战场的最远格。复制处于失效。（加斯帕战盒中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",已改,13加斯帕,11
+2188,斗士卡表,"Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.
+Setup: Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar’s kit does not include a Dodge Base.)
+Ante: Activate Duplicated and place a Base from your hand on it face-up.
+Reveal, Clone in an unoccupied space, Duplicated: Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information.
+Recycle, Duplicated:Discard the Base on Duplicated and deactivate it.","加斯帕拥有1张复制卡和1个克隆标识物。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+开场：将克隆放置到战场的最远格。复制处于无效。（加斯帕战盒中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",setup,开场,初始设置,DEV,"加斯帕拥有1张复制卡和1个克隆标记。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+初始设置：将克隆放置到战场的最远格。复制处于失效。（加斯帕战盒中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",已改,13加斯帕,11
+2188,斗士卡表,"Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.
+Setup: Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar’s kit does not include a Dodge Base.)
+Ante: Activate Duplicated and place a Base from your hand on it face-up.
+Reveal, Clone in an unoccupied space, Duplicated: Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information.
+Recycle, Duplicated:Discard the Base on Duplicated and deactivate it.","加斯帕拥有1张复制卡和1个克隆标识物。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+开场：将克隆放置到战场的最远格。复制处于无效。（加斯帕战盒中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",kit,战盒,套件,规则书,"加斯帕拥有1张复制卡和1个克隆标记。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+初始设置：将克隆放置到战场的最远格。复制处于失效。（加斯帕套件中的闪避被替换为翘曲。）
+投注：启动复制，并从你手牌中将1张招式面朝上放置在复制卡上。
+展示，克隆处于未占据格，复制：克隆变为一个会结算你复制卡上的攻击组合的友方斗士。在克隆作为一个斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被击溃。更多信息请查看多人模式规则。
+循环，复制：弃置复制上的招式，并停用复制。",已改,13加斯帕,11
+2189,斗士卡表,GASPAR GEDDON (BRAWLER / ADVANCED),加斯帕·戈顿（殴斗型 / 高级）,brawler,殴斗型,格斗型,规则书,加斯帕·戈顿（格斗型 / 高级）,已改,13加斯帕,12
+2191,斗士卡表,"When Clone hits the Opponent, Push or Pull 1–2.
+Hit, Optional: Push or Pull 1.","当克隆命中对手时，击退或拉动1-2。
+命中，可选：击退或拉动1。",push,击退,推动,规则书,"当克隆命中对手时，推动或拉动1-2。
+命中，可选：推动或拉动1。",已改,13加斯帕,14
+2193,斗士卡表,"Before: Advance or Retreat 1.
+Hit, Duplicated active: Advance or Retreat Clone
+1. Clone has +2 Power.","前置：前进或后退1。
+命中，复制激活：克隆前进或后退1。克隆拥有+2威力。",active,激活,生效,规则书·并列,"前置：前进或后退1。
+命中，复制生效：克隆前进或后退1。克隆拥有+2威力。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,16
+2195,斗士卡表,"Reveal, Duplicated active:
+Clone has +2 Priority.
+After: Advance 1–2.","展示，复制激活：克隆拥有+2速度。
+后置：前进1-2。",active,激活,生效,规则书·并列,"展示，复制生效：克隆拥有+2速度。
+后置：前进1-2。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,18
+2197,斗士卡表,"After, Duplicated inactive, Clone’s space unoccupied: Activate Duplicated and move the Base from this attack to it. Clone becomes an allied fighter that performs the Duplicated Attack Pair after this Attack Step ends.",后置，复制无效，克隆所在格未被占据：启动复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,inactive,无效,失效,规则书·并列,后置，复制失效，克隆所在格未被占据：启动复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,已改,13加斯帕,20
+2197,斗士卡表,"After, Duplicated inactive, Clone’s space unoccupied: Activate Duplicated and move the Base from this attack to it. Clone becomes an allied fighter that performs the Duplicated Attack Pair after this Attack Step ends.",后置，复制无效，克隆所在格未被占据：启动复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,activate,启动,激活,规则书·并列,后置，复制失效，克隆所在格未被占据：激活复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,已改,13加斯帕,20
+2205,斗士卡表,"Start, Duplicated inactive: Teleport to Clone’s space. If you did, place Clone in the space you left. If you moved past the Opponent, avoid attacks.
+Before, Duplicated active:
+Advance or Retreat Gaspar 1–2.
+Advance or Retreat Clone 1–2.","开始，复制无效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制激活：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",inactive,无效,失效,规则书·并列,"开始，复制失效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制激活：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",已改,13加斯帕,28
+2205,斗士卡表,"Start, Duplicated inactive: Teleport to Clone’s space. If you did, place Clone in the space you left. If you moved past the Opponent, avoid attacks.
+Before, Duplicated active:
+Advance or Retreat Gaspar 1–2.
+Advance or Retreat Clone 1–2.","开始，复制无效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制激活：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",active,激活,生效,规则书·并列,"开始，复制无效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制生效：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,28
+2208,斗士卡表,"Reveal, Duplicated active: Clone copies this attack instead of performing its attack pair.
+Hit: Push or Pull 1–2.","展示，复制激活：克隆复制本攻击，而不是执行它的攻击组合。
+命中：击退或拉动1-2。",push,击退,推动,规则书,"展示，复制激活：克隆复制本攻击，而不是执行它的攻击组合。
+命中：推动或拉动1-2。",已改,13加斯帕,31
+2208,斗士卡表,"Reveal, Duplicated active: Clone copies this attack instead of performing its attack pair.
+Hit: Push or Pull 1–2.","展示，复制激活：克隆复制本攻击，而不是执行它的攻击组合。
+命中：击退或拉动1-2。",active,激活,生效,规则书·并列,"展示，复制生效：克隆复制本攻击，而不是执行它的攻击组合。
+命中：击退或拉动1-2。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,31
+2211,斗士卡表,"Ignore Guard
+Hit, Opponent stunned: Pick up 2 Bases from the Opponent’s Discard Piles. Pick up 2 Bases from your Discard Piles.","无视韧性
+命中，对手被眩晕：从对手的弃牌堆拿取2张招式。从你的弃牌堆拿取2张招式。",pick up,拿取,拿起,项目术语表,"无视韧性
+命中，对手被眩晕：从对手的弃牌堆拿起2张招式。从你的弃牌堆拿起2张招式。",已改,13加斯帕,34
+2213,斗士卡表,"When Clone hits the Opponent,
+Push or Pull 1–2.
+Hit, Optional: Push or Pull 1.","当克隆命中对手时，击退或拉动1-2。
+命中，可选：击退或拉动1。",push,击退,推动,规则书,"当克隆命中对手时，推动或拉动1-2。
+命中，可选：推动或拉动1。",已改,13加斯帕,36
+2214,斗士卡表,"Before: Advance or Retreat 1.
+Hit, Duplicated active: Advance or
+Retreat Clone 1. Clone has +2 Power.","前置：前进或后退1。
+命中，复制激活：克隆前进或后退1。克隆拥有+2威力。",active,激活,生效,规则书·并列,"前置：前进或后退1。
+命中，复制生效：克隆前进或后退1。克隆拥有+2威力。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,37
+2215,斗士卡表,"Reveal, Duplicated active:
+Clone has +2 Priority.
+After: Advance 1–2.","展示，复制激活：克隆拥有+2速度。
+后置：前进1-2。",active,激活,生效,规则书·并列,"展示，复制生效：克隆拥有+2速度。
+后置：前进1-2。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,38
+2216,斗士卡表,"After, Duplicated inactive, Clone’s space
+unoccupied: Activate Duplicated and move
+the Base from this attack to it. Clone becomes
+an allied fighter that performs the Duplicated
+Attack Pair after this Attack Step ends.",后置，复制无效，克隆所在格未被占据：启动复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,inactive,无效,失效,规则书·并列,后置，复制失效，克隆所在格未被占据：启动复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,已改,13加斯帕,39
+2216,斗士卡表,"After, Duplicated inactive, Clone’s space
+unoccupied: Activate Duplicated and move
+the Base from this attack to it. Clone becomes
+an allied fighter that performs the Duplicated
+Attack Pair after this Attack Step ends.",后置，复制无效，克隆所在格未被占据：启动复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,activate,启动,激活,规则书·并列,后置，复制失效，克隆所在格未被占据：激活复制，并将本攻击的招式移动到复制上面。克隆变为在本次攻击步骤结束后执行复制的攻击组合的友方斗士。,已改,13加斯帕,39
+2220,斗士卡表,"Reveal, Duplicated active:
+Clone copies this attack instead
+of performing its attack pair.
+Hit: Push or Pull 1–2.","展示，复制激活：克隆复制本攻击，而不是执行它的攻击组合。
+命中：击退或拉动1-2。",push,击退,推动,规则书,"展示，复制激活：克隆复制本攻击，而不是执行它的攻击组合。
+命中：推动或拉动1-2。",已改,13加斯帕,43
+2220,斗士卡表,"Reveal, Duplicated active:
+Clone copies this attack instead
+of performing its attack pair.
+Hit: Push or Pull 1–2.","展示，复制激活：克隆复制本攻击，而不是执行它的攻击组合。
+命中：击退或拉动1-2。",active,激活,生效,规则书·并列,"展示，复制生效：克隆复制本攻击，而不是执行它的攻击组合。
+命中：击退或拉动1-2。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,43
+2221,斗士卡表,"Ignore Guard
+Hit, Opponent stunned: Pick up 2
+Bases from the Opponent’s discard piles.
+Pick up 2 Bases from your discard piles.","无视韧性
+命中，对手被眩晕：从对手的弃牌堆拿取2张招式。从你的弃牌堆拿去2张招式。",pick up,拿取,拿起,项目术语表,"无视韧性
+命中，对手被眩晕：从对手的弃牌堆拿起2张招式。从你的弃牌堆拿去2张招式。",已改,13加斯帕,44
+2222,斗士卡表,"Gaspar has a Duplicated Card and Clone Marker.
+These together can perform additional attacks
+during the beat, if he uses Bases to activate them.
+The Clone is Vulnerable, has -1 Power
+and +1 Priority. If it is stunned, Gaspar
+suffers Chip 2. Stunning Gaspar prevents
+the Clone’s attack from hitting you.","加斯帕拥有1张复制卡和1个克隆标识物。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+克隆拥有脆弱、-1威力与破局。若它被眩晕，加斯帕受到削命2。眩晕加斯帕会防止克隆的攻击命中你。",marker,标识物,标记,项目术语表,"加斯帕拥有1张复制卡和1个克隆标记。如果他使用招式来激活它们，它们就能在战节中共同执行额外的攻击。
+克隆拥有脆弱、-1威力与破局。若它被眩晕，加斯帕受到削命2。眩晕加斯帕会防止克隆的攻击命中你。",已改,13加斯帕,45
+2225,斗士卡表,"Start, Duplicated inactive: Teleport to Clone’s
+space to place Clone in the space you left. If
+you moved past the Opponent, avoid attacks.
+Before, Duplicated active: Advance or Retreat
+Gaspar 1–2. Advance or Retreat Clone 1–2.","开始，复制无效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制激活：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",inactive,无效,失效,规则书·并列,"开始，复制失效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制激活：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",已改,13加斯帕,48
+2225,斗士卡表,"Start, Duplicated inactive: Teleport to Clone’s
+space to place Clone in the space you left. If
+you moved past the Opponent, avoid attacks.
+Before, Duplicated active: Advance or Retreat
+Gaspar 1–2. Advance or Retreat Clone 1–2.","开始，复制无效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制激活：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",active,激活,生效,规则书·并列,"开始，复制无效：瞬移至克隆所在格。若你如此做，将克隆放置到你离开前的所在格。若你移动穿过对手，回避攻击。
+前置，复制生效：加斯帕前进或后退1-2。
+克隆前进或后退1-2。",另有「先手玩家」义，须看是否 Active Player,13加斯帕,48
+2227,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,13加斯帕,50
+2234,斗士卡表,Type: Tinkerer / Difficulty: Advanced,类型：工匠型 / 难易度：高级,tinkerer,工匠型,巧匠型,规则书,类型：巧匠型 / 难易度：高级,已改,14茹妮卡,6
+2239,斗士卡表,"Runika has 5 distinct Artifact Cards. Active Artifacts provide bonuses. The Artifacts can be overcharged for additional power by her Styles, and they become damaged when she is hit, losing their powers unless repaired.
+Setup: All Artifacts are active.
+When you are hit, the Opponent chooses an Artifact. Deactivate that Artifact","茹妮卡拥有5张不同的神器卡。激活神器会提供强化。神器还能进行过载来为她的风格提供额外效果。当她被击中时，神器会受到损坏，除非进行修复，否则会失去它们的效果。
+开场：所有的神器处于激活。
+当你被命中时，对手选择1个神器。停用该神器。",setup,开场,初始设置,DEV,"茹妮卡拥有5张不同的神器卡。激活神器会提供强化。神器还能进行过载来为她的风格提供额外效果。当她被击中时，神器会受到损坏，除非进行修复，否则会失去它们的效果。
+初始设置：所有的神器处于激活。
+当你被命中时，对手选择1个神器。停用该神器。",已改,14茹妮卡,11
+2239,斗士卡表,"Runika has 5 distinct Artifact Cards. Active Artifacts provide bonuses. The Artifacts can be overcharged for additional power by her Styles, and they become damaged when she is hit, losing their powers unless repaired.
+Setup: All Artifacts are active.
+When you are hit, the Opponent chooses an Artifact. Deactivate that Artifact","茹妮卡拥有5张不同的神器卡。激活神器会提供强化。神器还能进行过载来为她的风格提供额外效果。当她被击中时，神器会受到损坏，除非进行修复，否则会失去它们的效果。
+开场：所有的神器处于激活。
+当你被命中时，对手选择1个神器。停用该神器。",active,激活,生效,规则书·并列,"茹妮卡拥有5张不同的神器卡。生效神器会提供强化。神器还能进行过载来为她的风格提供额外效果。当她被击中时，神器会受到损坏，除非进行修复，否则会失去它们的效果。
+开场：所有的神器处于生效。
+当你被命中时，对手选择1个神器。停用该神器。",另有「先手玩家」义，须看是否 Active Player,14茹妮卡,11
+2240,斗士卡表,RUNIKA ZENANEN (TINKERER / ADVANCED),茹妮卡·泽纳宁（工匠型 / 高级）,tinkerer,工匠型,巧匠型,规则书,茹妮卡·泽纳宁（巧匠型 / 高级）,已改,14茹妮卡,12
+2242,斗士卡表,"Start: Choose an active Artifact and perform its Overcharge trigger.
+End: Trash the Overcharged Artifact.","开始：选择一个激活神器并执行它的过载触发。
+结束：移除过载神器。",active,激活,生效,规则书·并列,"开始：选择一个生效神器并执行它的过载触发。
+结束：移除过载神器。",另有「先手玩家」义，须看是否 Active Player,14茹妮卡,14
+2242,斗士卡表,"Start: Choose an active Artifact and perform its Overcharge trigger.
+End: Trash the Overcharged Artifact.","开始：选择一个激活神器并执行它的过载触发。
+结束：移除过载神器。",trash,移除,弃置,项目术语表,"开始：选择一个激活神器并执行它的过载触发。
+结束：弃置过载神器。",牌=弃置／配件=移除，须看宾语,14茹妮卡,14
+2246,斗士卡表,"When you are hit, you choose which Artifact to deactivate instead of the Opponent.
+Start: Activate an Artifact.
+End: Deactivate an Artifact","当你被命中时，由你选择一个神器停用，而不是对手选择。
+开始：启动1个神器。
+结束：停用1个神器。",activate,启动,激活,规则书·并列,"当你被命中时，由你选择一个神器停用，而不是对手选择。
+开始：激活1个神器。
+结束：停用1个神器。",已改,14茹妮卡,18
+2248,斗士卡表,"Reveal, 2+ Artifacts inactive: Armor 3.
+After: Retreat 1–2.","展示，2+无效神器：护甲3。
+后置：后退1-2。",inactive,无效,失效,规则书·并列,"展示，2+失效神器：护甲3。
+后置：后退1-2。",已改,14茹妮卡,20
+2250,斗士卡表,"Before: Advance 1.
+Hit: Push 1–2.","前置：前进1。
+命中：击退1-2。",push,击退,推动,规则书,"前置：前进1。
+命中：推动1-2。",已改,14茹妮卡,22
+2252,斗士卡表,Before: Activate an Artifact. The Opponent cannot choose that Artifact to deactivate.,前置：启动1个神器。对手不能选择该神器停用。,activate,启动,激活,规则书·并列,前置：激活1个神器。对手不能选择该神器停用。,已改,14茹妮卡,24
+2258,斗士卡表,"Your Artifacts cannot be deactivated.
+Start: Activate 3 Artifacts. Perform the Overcharge trigger on one of these.","你的神器不能被停用。
+开始：启动3个神器。从中选择1个执行其超载效果。",activate,启动,激活,规则书·并列,"你的神器不能被停用。
+开始：激活3个神器。从中选择1个执行其超载效果。",已改,14茹妮卡,30
+2260,斗士卡表,"Start: Choose an active Artifact and perform its Overcharge trigger.
+End: Trash the Overcharged Artifact.","开始：选择1个激活神器并执行它的过载触发。
+结束：移除过载神器。",active,激活,生效,规则书·并列,"开始：选择1个生效神器并执行它的过载触发。
+结束：移除过载神器。",另有「先手玩家」义，须看是否 Active Player,14茹妮卡,32
+2260,斗士卡表,"Start: Choose an active Artifact and perform its Overcharge trigger.
+End: Trash the Overcharged Artifact.","开始：选择1个激活神器并执行它的过载触发。
+结束：移除过载神器。",trash,移除,弃置,项目术语表,"开始：选择1个激活神器并执行它的过载触发。
+结束：弃置过载神器。",牌=弃置／配件=移除，须看宾语,14茹妮卡,32
+2262,斗士卡表,"When you are hit, you choose which Artifact to deactivate instead of the Opponent.
+Start: Activate an Artifact.
+End: Deactivate an Artifact","当你被命中时，由你选择一个神器停用，而不是对手选择。
+开始：启动1个神器。
+结束：停用1个神器。",activate,启动,激活,规则书·并列,"当你被命中时，由你选择一个神器停用，而不是对手选择。
+开始：激活1个神器。
+结束：停用1个神器。",已改,14茹妮卡,34
+2263,斗士卡表,"Reveal, 2+ Artifacts inactive: Armor 3.
+After: Retreat 1–2.","展示，2+无效神器：护甲3。
+后置：后退1-2。",inactive,无效,失效,规则书·并列,"展示，2+失效神器：护甲3。
+后置：后退1-2。",已改,14茹妮卡,35
+2264,斗士卡表,"Before: Advance 1.
+Hit: Push 1–2.","前置：前进1。
+命中：击退1-2。",push,击退,推动,规则书,"前置：前进1。
+命中：推动1-2。",已改,14茹妮卡,36
+2268,斗士卡表,"Your Artifacts cannot be deactivated.
+Start: Activate 3 Artifacts. Perform the Overcharge trigger on one of these.","你的神器不能被停用。
+开始：启动3个神器。从中选择1个执行其超载效果。",activate,启动,激活,规则书·并列,"你的神器不能被停用。
+开始：激活3个神器。从中选择1个执行其超载效果。",已改,14茹妮卡,40
+2269,斗士卡表,"Runika has 5 distinct Artifact Cards. Active Artifacts provide bonuses. The Artifacts can be overcharged for additional power by her Styles, and they become damaged when she is hit, losing their powers unless repaired.",茹妮卡拥有5张不同的神器卡。激活神器会提供强化。神器还能进行过载来为她的风格提供额外效果。当她被击中时，神器会受到损坏，除非进行修复，否则会失去它们的效果。,active,激活,生效,规则书·并列,茹妮卡拥有5张不同的神器卡。生效神器会提供强化。神器还能进行过载来为她的风格提供额外效果。当她被击中时，神器会受到损坏，除非进行修复，否则会失去它们的效果。,另有「先手玩家」义，须看是否 Active Player,14茹妮卡,41
+2271,斗士卡表,Before: Activate an Artifact. The Opponent cannot choose that Artifact to deactivate.,前置：启动1个神器。对手不能选择停用该神器。,activate,启动,激活,规则书·并列,前置：激活1个神器。对手不能选择停用该神器。,已改,14茹妮卡,43
+2274,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,14茹妮卡,46
+2283,斗士卡表,"Overcharge: +2 Power(in addition to the +1 this active card already provides), Ignore Armor.",过载：+2威力（增加到本激活卡已提供的+1上），无视护甲。,active,激活,生效,规则书·并列,过载：+2威力（增加到本生效卡已提供的+1上），无视护甲。,另有「先手玩家」义，须看是否 Active Player,14茹妮卡,55
+2295,斗士卡表,"Overcharge: +0~2 Range(in addition to the +0~1 this active card already provides), Ignore Guard.",超载：+0～2距离（增加到本激活卡已提供的+0～1上），无视韧性。,active,激活,生效,规则书·并列,超载：+0～2距离（增加到本生效卡已提供的+0～1上），无视韧性。,另有「先手玩家」义，须看是否 Active Player,14茹妮卡,67
+2300,斗士卡表,Type: Brawler / Difficulty: Novice,类型：殴斗型 / 难易度：初级,brawler,殴斗型,格斗型,规则书,类型：格斗型 / 难易度：初级,已改,15伽儿,6
+2305,斗士卡表,"Gar has 7 Unique Bases, which she uses instead of the Standard Bases.
+Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.
+Whenever an opponent’s effect would check if your Base has the same name as theirs, compare color instead. This effect does not apply to your Path unique base.","伽儿拥有7张独有招式，用来替换标准招式。
+开场：将你的7张独有招式加入你的手牌。你没有标准招式。
+任何时候，只要一个对手的效果将要检查你的招式是否与其同名，就改为根据颜色进行判断。本效果不应用于你的道独有招式。",setup,开场,初始设置,DEV,"伽儿拥有7张独有招式，用来替换标准招式。
+初始设置：将你的7张独有招式加入你的手牌。你没有标准招式。
+任何时候，只要一个对手的效果将要检查你的招式是否与其同名，就改为根据颜色进行判断。本效果不应用于你的道独有招式。",已改,15伽儿,11
+2305,斗士卡表,"Gar has 7 Unique Bases, which she uses instead of the Standard Bases.
+Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.
+Whenever an opponent’s effect would check if your Base has the same name as theirs, compare color instead. This effect does not apply to your Path unique base.","伽儿拥有7张独有招式，用来替换标准招式。
+开场：将你的7张独有招式加入你的手牌。你没有标准招式。
+任何时候，只要一个对手的效果将要检查你的招式是否与其同名，就改为根据颜色进行判断。本效果不应用于你的道独有招式。",whenever,任何时候,每当,规则书·并列,"伽儿拥有7张独有招式，用来替换标准招式。
+开场：将你的7张独有招式加入你的手牌。你没有标准招式。
+每当，只要一个对手的效果将要检查你的招式是否与其同名，就改为根据颜色进行判断。本效果不应用于你的道独有招式。",句首替换易成「每当，只要」，须改写整句,15伽儿,11
+2306,斗士卡表,GAR (BRAWLER / NOVICE),伽儿（殴斗型 / 初级）,brawler,殴斗型,格斗型,规则书,伽儿（格斗型 / 初级）,已改,15伽儿,12
+2314,斗士卡表,"Hit: Push or Pull 1–2. If you Pulled
+the Opponent past you, Armor 3.",命中：击退或拉动1-2。若你拉动对手穿过你，护甲3。,push,击退,推动,规则书,命中：推动或拉动1-2。若你拉动对手穿过你，护甲3。,已改,15伽儿,20
+2318,斗士卡表,"Start: Advance or Retreat 1.
+Hit: Push or Pull 1–2.
+After: Advance or Retreat 1–2.","开始：前进或后退1。
+命中：击退或拉动1-2。
+后置：前进或后退1-2。",push,击退,推动,规则书,"开始：前进或后退1。
+命中：推动或拉动1-2。
+后置：前进或后退1-2。",已改,15伽儿,24
+2327,斗士卡表,"Start: Retreat 1–2.
+Hit: Push or Pull 1.","开始：后退1-2。
+命中：击退或拉动1。",push,击退,推动,规则书,"开始：后退1-2。
+命中：推动或拉动1。",已改,15伽儿,33
+2330,斗士卡表,"After: Retreat as far as possible.
+End: Pick up all cards in your Discard Piles.","后置：后退尽可能远。
+结束：拿取你弃牌堆中的所有卡牌。",pick up,拿取,拿起,项目术语表,"后置：后退尽可能远。
+结束：拿起你弃牌堆中的所有卡牌。",已改,15伽儿,36
+2335,斗士卡表,"Hit: Push or Pull 1–2. If you Pulled
+the Opponent past you, Armor 3.",命中：击退或拉动1-2。若你拉动对手穿过你，护甲3。,push,击退,推动,规则书,命中：推动或拉动1-2。若你拉动对手穿过你，护甲3。,已改,15伽儿,41
+2339,斗士卡表,"Start: Retreat 1–2.
+Hit: Push or Pull 1.
+5","开始：后退1-2。
+命中：击退或拉动1。",push,击退,推动,规则书,"开始：后退1-2。
+命中：推动或拉动1。",已改,15伽儿,45
+2340,斗士卡表,"After: Retreat as far as possible.
+End: Pick up all cards in
+your Discard Piles.","后置：后退尽可能远。
+结束：拿取你弃牌堆中的所有卡牌。",pick up,拿取,拿起,项目术语表,"后置：后退尽可能远。
+结束：拿起你弃牌堆中的所有卡牌。",已改,15伽儿,46
+2343,斗士卡表,"Start: Advance or Retreat 1.
+Hit: Push or Pull 1–2.
+After: Advance or Retreat 1–2.","开始：前进或后退1。
+命中：击退或拉动1-2。
+后置：前进或后退1-2。",push,击退,推动,规则书,"开始：前进或后退1。
+命中：推动或拉动1-2。
+后置：前进或后退1-2。",已改,15伽儿,49
+2353,斗士卡表,"César has 5 Threat Counters which build up over time
+and grant bonuses each beat. Gaining too much Threat causes him to break down and lose a beat. The first time each duel that César would be defeated, he survives.
+Setup: You have 1 Threat. Deplete all remaining Threat. You are Unkillable.
+Start: Perform an effect based on the amount of
+Threat you have.
+• 0 Threat: No benefits.
+• 1 Threat: +1 Power, +2 Guard
+• 2 Threat: +2 Power, +4 Guard. • 3 Threat: +3 Power, Stun Immunity. • 4+ Threat: You cannot avoid attacks. Become stunned.
+Recycle: Regain a Threat. If you have 5 or more
+Threat, regain 2 life and deplete 5 Threat.","塞萨尔拥有5威胁记数物，它们会随时间逐渐增加，并在每个战节中给予强化。威胁提升太多会导致他瘫痪，从而失去一个战节。但塞萨尔在每次对决中第一次被击败时都能活下来。
+开场：你拥有1威胁。消耗其余威胁。你处于不死。
+开始：执行一个对应你所拥有的威胁数量的效果。
+·0威胁：无强化。
+·1威胁：+1威力，+2韧性。
+·2威胁：+2威力，+4韧性。
+·3威胁：+3威力，眩晕免疫。
+·4+威胁：你不能回避攻击。变为眩晕。
+循环：回收1威胁。若你拥有5或更多威胁，回复2生命与消耗5威胁。",counter,记数物,计数物,项目术语表,"塞萨尔拥有5威胁计数物，它们会随时间逐渐增加，并在每个战节中给予强化。威胁提升太多会导致他瘫痪，从而失去一个战节。但塞萨尔在每次对决中第一次被击败时都能活下来。
+开场：你拥有1威胁。消耗其余威胁。你处于不死。
+开始：执行一个对应你所拥有的威胁数量的效果。
+·0威胁：无强化。
+·1威胁：+1威力，+2韧性。
+·2威胁：+2威力，+4韧性。
+·3威胁：+3威力，眩晕免疫。
+·4+威胁：你不能回避攻击。变为眩晕。
+循环：回收1威胁。若你拥有5或更多威胁，回复2生命与消耗5威胁。",已改,16塞萨尔,11
+2353,斗士卡表,"César has 5 Threat Counters which build up over time
+and grant bonuses each beat. Gaining too much Threat causes him to break down and lose a beat. The first time each duel that César would be defeated, he survives.
+Setup: You have 1 Threat. Deplete all remaining Threat. You are Unkillable.
+Start: Perform an effect based on the amount of
+Threat you have.
+• 0 Threat: No benefits.
+• 1 Threat: +1 Power, +2 Guard
+• 2 Threat: +2 Power, +4 Guard. • 3 Threat: +3 Power, Stun Immunity. • 4+ Threat: You cannot avoid attacks. Become stunned.
+Recycle: Regain a Threat. If you have 5 or more
+Threat, regain 2 life and deplete 5 Threat.","塞萨尔拥有5威胁记数物，它们会随时间逐渐增加，并在每个战节中给予强化。威胁提升太多会导致他瘫痪，从而失去一个战节。但塞萨尔在每次对决中第一次被击败时都能活下来。
+开场：你拥有1威胁。消耗其余威胁。你处于不死。
+开始：执行一个对应你所拥有的威胁数量的效果。
+·0威胁：无强化。
+·1威胁：+1威力，+2韧性。
+·2威胁：+2威力，+4韧性。
+·3威胁：+3威力，眩晕免疫。
+·4+威胁：你不能回避攻击。变为眩晕。
+循环：回收1威胁。若你拥有5或更多威胁，回复2生命与消耗5威胁。",setup,开场,初始设置,DEV,"塞萨尔拥有5威胁计数物，它们会随时间逐渐增加，并在每个战节中给予强化。威胁提升太多会导致他瘫痪，从而失去一个战节。但塞萨尔在每次对决中第一次被击败时都能活下来。
+初始设置：你拥有1威胁。消耗其余威胁。你处于不死。
+开始：执行一个对应你所拥有的威胁数量的效果。
+·0威胁：无强化。
+·1威胁：+1威力，+2韧性。
+·2威胁：+2威力，+4韧性。
+·3威胁：+3威力，眩晕免疫。
+·4+威胁：你不能回避攻击。变为眩晕。
+循环：回收1威胁。若你拥有5或更多威胁，回复2生命与消耗5威胁。",已改,16塞萨尔,11
+2356,斗士卡表,"You cannot be Pushed or Pulled.
+Start, Range 1~2: Push 1.
+After, Optional: Advance
+or Retreat 1–2.","你不能被击退或拉动。
+开始，距离1～2：击退1。
+后置，可选：前进或后退1-2。",push,击退,推动,规则书,"你不能被推动或拉动。
+开始，距离1～2：推动1。
+后置，可选：前进或后退1-2。",已改,16塞萨尔,14
+2374,斗士卡表,"You cannot be Pushed or Pulled.
+Start, Range 1~2: Push 1.
+After, Optional: Advance or Retreat 1–2.","你不能被击退或拉动。
+开始，距离1～2：击退1。
+后置，可选：前进或后退1-2。",push,击退,推动,规则书,"你不能被推动或拉动。
+开始，距离1～2：推动1。
+后置，可选：前进或后退1-2。",已改,16塞萨尔,32
+2383,斗士卡表,"César has Threat Counters which build up over time
+and grant bonuses each beat. Gaining too much Threat
+causes him to break down and lose a beat. The first time
+each duel that César would be defeated, he survives.
+1 Threat: +1 Power, +2 Guard
+2 Threat: +2 Power, +4 Guard.
+3 Threat: +3 Power, Stun Immunity.
+4+ Threat: Cannot avoid attacks. Become stunned.","塞萨尔拥有5威胁记数物，它们会随时间逐渐增加，并在每个战节中给予强化。威胁提升太多会导致他发生故障，从而失去一个战节。但塞萨尔在每次对决中第一次被击败时都能活下来。
+·1威胁：+1威力，+2韧性。
+·2威胁：+2威力，+4韧性。
+·3威胁：+3威力，眩晕免疫。
+·4+威胁：不能回避攻击。变为眩晕。",counter,记数物,计数物,项目术语表,"塞萨尔拥有5威胁计数物，它们会随时间逐渐增加，并在每个战节中给予强化。威胁提升太多会导致他发生故障，从而失去一个战节。但塞萨尔在每次对决中第一次被击败时都能活下来。
+·1威胁：+1威力，+2韧性。
+·2威胁：+2威力，+4韧性。
+·3威胁：+3威力，眩晕免疫。
+·4+威胁：不能回避攻击。变为眩晕。",已改,16塞萨尔,41
+2388,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,16塞萨尔,46
+2404,斗士卡表,Type: Brawler / Difficulty: Intermediate,类型：殴斗型 / 难易度：中级,brawler,殴斗型,格斗型,规则书,类型：格斗型 / 难易度：中级,已改,17灵牧,6
+2422,斗士卡表,"Before, Δ ≥ 2: Advance 1–2.
+Hit, Δ ≥ 4: +2 Power.
+Damage: Push or Pull 1–2.","前置，Δ ≥ 2：前进1-2。
+命中，Δ ≥ 4：+2威力。
+伤害：击退或拉动1-2。",push,击退,推动,规则书,"前置，Δ ≥ 2：前进1-2。
+命中，Δ ≥ 4：+2威力。
+伤害：推动或拉动1-2。",已改,17灵牧,24
+2441,斗士卡表,"Before, Δ ≥ 2: Advance 1–2.
+Hit, Δ ≥ 4: +2 Power.
+Damage: Push or Pull 1–2.","前置，Δ ≥ 2：前进1-2。
+命中，Δ ≥ 4：+2威力。
+伤害：击退或拉动1-2。",push,击退,推动,规则书,"前置，Δ ≥ 2：前进1-2。
+命中，Δ ≥ 4：+2威力。
+伤害：推动或拉动1-2。",已改,17灵牧,43
+2444,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,17灵牧,46
+2459,斗士卡表,"Lesandra has 5 Familiar Cards. By dealing and taking damage, she generates Blood, which is used to summon Familiars.
+Setup: Borneo is active. Other Familiars are inactive.
+Blood: Your Blood is equal to the damage you dealt during this beat (it resets to 0 after Recycle).
+End, Optional: Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood.","莱姗德拉拥有5张使魔卡。通过造成和承受伤害，她会生成鲜血，以此用来召唤使魔。
+开场：婆罗处于激活。其余使魔处于无效。
+鲜血：你的鲜血等于本战节中你实际造成的伤害（在循环后重置为0）。
+结束，可选：支付任意数量的生命来增加同等数量的鲜血。然后启动一只血价等于或低于你鲜血的使魔。",inactive,无效,失效,规则书·并列,"莱姗德拉拥有5张使魔卡。通过造成和承受伤害，她会生成鲜血，以此用来召唤使魔。
+开场：婆罗处于激活。其余使魔处于失效。
+鲜血：你的鲜血等于本战节中你实际造成的伤害（在循环后重置为0）。
+结束，可选：支付任意数量的生命来增加同等数量的鲜血。然后启动一只血价等于或低于你鲜血的使魔。",已改,18莱姗德拉,11
+2459,斗士卡表,"Lesandra has 5 Familiar Cards. By dealing and taking damage, she generates Blood, which is used to summon Familiars.
+Setup: Borneo is active. Other Familiars are inactive.
+Blood: Your Blood is equal to the damage you dealt during this beat (it resets to 0 after Recycle).
+End, Optional: Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood.","莱姗德拉拥有5张使魔卡。通过造成和承受伤害，她会生成鲜血，以此用来召唤使魔。
+开场：婆罗处于激活。其余使魔处于无效。
+鲜血：你的鲜血等于本战节中你实际造成的伤害（在循环后重置为0）。
+结束，可选：支付任意数量的生命来增加同等数量的鲜血。然后启动一只血价等于或低于你鲜血的使魔。",setup,开场,初始设置,DEV,"莱姗德拉拥有5张使魔卡。通过造成和承受伤害，她会生成鲜血，以此用来召唤使魔。
+初始设置：婆罗处于激活。其余使魔处于失效。
+鲜血：你的鲜血等于本战节中你实际造成的伤害（在循环后重置为0）。
+结束，可选：支付任意数量的生命来增加同等数量的鲜血。然后启动一只血价等于或低于你鲜血的使魔。",已改,18莱姗德拉,11
+2459,斗士卡表,"Lesandra has 5 Familiar Cards. By dealing and taking damage, she generates Blood, which is used to summon Familiars.
+Setup: Borneo is active. Other Familiars are inactive.
+Blood: Your Blood is equal to the damage you dealt during this beat (it resets to 0 after Recycle).
+End, Optional: Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood.","莱姗德拉拥有5张使魔卡。通过造成和承受伤害，她会生成鲜血，以此用来召唤使魔。
+开场：婆罗处于激活。其余使魔处于无效。
+鲜血：你的鲜血等于本战节中你实际造成的伤害（在循环后重置为0）。
+结束，可选：支付任意数量的生命来增加同等数量的鲜血。然后启动一只血价等于或低于你鲜血的使魔。",active,激活,生效,规则书·并列,"莱姗德拉拥有5张使魔卡。通过造成和承受伤害，她会生成鲜血，以此用来召唤使魔。
+开场：婆罗处于生效。其余使魔处于无效。
+鲜血：你的鲜血等于本战节中你实际造成的伤害（在循环后重置为0）。
+结束，可选：支付任意数量的生命来增加同等数量的鲜血。然后启动一只血价等于或低于你鲜血的使魔。",另有「先手玩家」义，须看是否 Active Player,18莱姗德拉,11
+2460,斗士卡表,LESANDRA MACHAN (TINKERER / ADVANCED),莱姗德拉·玛赞（工匠型 / 高级）,tinkerer,工匠型,巧匠型,规则书,莱姗德拉·玛赞（巧匠型 / 高级）,已改,18莱姗德拉,12
+2462,斗士卡表,"Reveal, 1+ active Familiars: +2 Guard.
+End: +2 Blood.","展示，1+激活使魔：+2韧性。
+结束：+2鲜血。",active,激活,生效,规则书·并列,"展示，1+生效使魔：+2韧性。
+结束：+2鲜血。",另有「先手玩家」义，须看是否 Active Player,18莱姗德拉,14
+2464,斗士卡表,"Reveal, 1+ active Familiars: +0~2 Range.
+Damage: Deactivate a Familiar to Push 1–2.","展示，1+激活使魔：+0～2距离。
+伤害：停用1使魔来击退1-2。",push,击退,推动,规则书,"展示，1+激活使魔：+0～2距离。
+伤害：停用1使魔来推动1-2。",已改,18莱姗德拉,16
+2464,斗士卡表,"Reveal, 1+ active Familiars: +0~2 Range.
+Damage: Deactivate a Familiar to Push 1–2.","展示，1+激活使魔：+0～2距离。
+伤害：停用1使魔来击退1-2。",active,激活,生效,规则书·并列,"展示，1+生效使魔：+0～2距离。
+伤害：停用1使魔来击退1-2。",另有「先手玩家」义，须看是否 Active Player,18莱姗德拉,16
+2472,斗士卡表,"After, Optional: Push or Pull 2",后置，可选：击退或拉动2。,push,击退,推动,规则书,后置，可选：推动或拉动2。,已改,18莱姗德拉,24
+2475,斗士卡表,"Start: Your life becomes 1. Trash all Familiars for Armor 1 each.
+End: At the end of the next beat, eliminate the Opponent.","开始：你的生命变为1。移除所有使魔，每移除1只使魔就获得护甲1。
+结束：在下个战节结束时，击溃对手。",trash,移除,弃置,项目术语表,"开始：你的生命变为1。弃置所有使魔，每弃置1只使魔就获得护甲1。
+结束：在下个战节结束时，击溃对手。",牌=弃置／配件=移除，须看宾语,18莱姗德拉,27
+2480,斗士卡表,"Reveal, 1+ active Familiars: +2 Guard.
+End: +2 Blood.","展示，1+激活使魔：+2韧性。
+结束：+2鲜血。",active,激活,生效,规则书·并列,"展示，1+生效使魔：+2韧性。
+结束：+2鲜血。",另有「先手玩家」义，须看是否 Active Player,18莱姗德拉,32
+2481,斗士卡表,"Reveal, 1+ active Familiars:
++0~2 Range.
+Damage: Deactivate a
+Familiar to Push 1–2.","展示，1+激活使魔：+0～2距离。
+伤害：停用1使魔来击退1-2。",push,击退,推动,规则书,"展示，1+激活使魔：+0～2距离。
+伤害：停用1使魔来推动1-2。",已改,18莱姗德拉,33
+2481,斗士卡表,"Reveal, 1+ active Familiars:
++0~2 Range.
+Damage: Deactivate a
+Familiar to Push 1–2.","展示，1+激活使魔：+0～2距离。
+伤害：停用1使魔来击退1-2。",active,激活,生效,规则书·并列,"展示，1+生效使魔：+0～2距离。
+伤害：停用1使魔来击退1-2。",另有「先手玩家」义，须看是否 Active Player,18莱姗德拉,33
+2487,斗士卡表,"Start: Your life becomes 1. Trash
+all Familiars for Armor 1 each.
+End: At the end of the next beat,
+eliminate the Opponent.","开始：你的生命变为1。移除所有使魔，每移除1只使魔就获得护甲1。
+结束：在下个战节结束时，击溃对手。",trash,移除,弃置,项目术语表,"开始：你的生命变为1。弃置所有使魔，每弃置1只使魔就获得护甲1。
+结束：在下个战节结束时，击溃对手。",牌=弃置／配件=移除，须看宾语,18莱姗德拉,39
+2491,斗士卡表,"After, Optional: Push or Pull 2.",后置，可选：击退或拉动2。,push,击退,推动,规则书,后置，可选：推动或拉动2。,已改,18莱姗德拉,43
+2494,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,18莱姗德拉,46
+2501,斗士卡表,Ante: Trash this for +2 Blood.,投注：移除本使魔来+2鲜血。,trash,移除,弃置,项目术语表,投注：弃置本使魔来+2鲜血。,牌=弃置／配件=移除，须看宾语,18莱姗德拉,53
+2506,斗士卡表,"Avoid attacks at Range 4.
+Ante: Trash this to Advance or Retreat 1–2.","回避距离在4的攻击。
+投注：移除本使魔来前进或后退1-2。",trash,移除,弃置,项目术语表,"回避距离在4的攻击。
+投注：弃置本使魔来前进或后退1-2。",牌=弃置／配件=移除，须看宾语,18莱姗德拉,58
+2511,斗士卡表,"When you are hit, gain 2 Blood.
+Ante: Trash this for Armor 2.","当你被命中时，获得2鲜血。
+投注：移除本使魔来获得护甲2。",trash,移除,弃置,项目术语表,"当你被命中时，获得2鲜血。
+投注：弃置本使魔来获得护甲2。",牌=弃置／配件=移除，须看宾语,18莱姗德拉,63
+2516,斗士卡表,Ante: Trash this for Ignore Guard and Ignore Armor.,投注：移除本使魔来无视韧性与无视护甲。,trash,移除,弃置,项目术语表,投注：弃置本使魔来无视韧性与无视护甲。,牌=弃置／配件=移除，须看宾语,18莱姗德拉,68
+2521,斗士卡表,"After, Range 1-2: Chip 1.
+Ante: Trash this for +4 Priority","后置，距离1-2：削命1。
+投注：移除本使魔来+4速度。",trash,移除,弃置,项目术语表,"后置，距离1-2：削命1。
+投注：弃置本使魔来+4速度。",牌=弃置／配件=移除，须看宾语,18莱姗德拉,73
+2527,斗士卡表,Type: Brawler / Difficulty: Intermediate,类型：殴斗型 / 难易度：中级,brawler,殴斗型,格斗型,规则书,类型：格斗型 / 难易度：中级,已改,19楷,6
+2532,斗士卡表,"Kei has 6 Gel Markers, which it uses to extend its Range. It picks up Gel by moving around the board and using its Styles.
+Setup: All Gel is in your supply.
+Gel: Unlike other Markers, multiple Gel may occupy the same space. Placed Gel must come from its supply.
+Limited Ante: Place 1–2 Gel into different spaces between you and the Opponent for +0~1 Range each.
+Whenever you enter a space with Gel, withdraw 1 Gel from that space.","楷拥有6个凝胶标识物，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+开场：所有凝胶在你的供应区。
+凝胶：不像其他标识物，多个凝胶可以同处一格。当放置凝胶时，必须从供应区拿取凝胶。
+限定投注：放置1-2个凝胶到你与对手之间的不同格中，每放置1个凝胶就+0～1距离。
+任何时候，只要你进入1个凝胶的所在格，就从本格撤回1个凝胶。",marker,标识物,标记,项目术语表,"楷拥有6个凝胶标记，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+开场：所有凝胶在你的供应区。
+凝胶：不像其他标记，多个凝胶可以同处一格。当放置凝胶时，必须从供应区拿取凝胶。
+限定投注：放置1-2个凝胶到你与对手之间的不同格中，每放置1个凝胶就+0～1距离。
+任何时候，只要你进入1个凝胶的所在格，就从本格撤回1个凝胶。",已改,19楷,11
+2532,斗士卡表,"Kei has 6 Gel Markers, which it uses to extend its Range. It picks up Gel by moving around the board and using its Styles.
+Setup: All Gel is in your supply.
+Gel: Unlike other Markers, multiple Gel may occupy the same space. Placed Gel must come from its supply.
+Limited Ante: Place 1–2 Gel into different spaces between you and the Opponent for +0~1 Range each.
+Whenever you enter a space with Gel, withdraw 1 Gel from that space.","楷拥有6个凝胶标识物，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+开场：所有凝胶在你的供应区。
+凝胶：不像其他标识物，多个凝胶可以同处一格。当放置凝胶时，必须从供应区拿取凝胶。
+限定投注：放置1-2个凝胶到你与对手之间的不同格中，每放置1个凝胶就+0～1距离。
+任何时候，只要你进入1个凝胶的所在格，就从本格撤回1个凝胶。",setup,开场,初始设置,DEV,"楷拥有6个凝胶标记，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+初始设置：所有凝胶在你的供应区。
+凝胶：不像其他标记，多个凝胶可以同处一格。当放置凝胶时，必须从供应区拿取凝胶。
+限定投注：放置1-2个凝胶到你与对手之间的不同格中，每放置1个凝胶就+0～1距离。
+任何时候，只要你进入1个凝胶的所在格，就从本格撤回1个凝胶。",已改,19楷,11
+2532,斗士卡表,"Kei has 6 Gel Markers, which it uses to extend its Range. It picks up Gel by moving around the board and using its Styles.
+Setup: All Gel is in your supply.
+Gel: Unlike other Markers, multiple Gel may occupy the same space. Placed Gel must come from its supply.
+Limited Ante: Place 1–2 Gel into different spaces between you and the Opponent for +0~1 Range each.
+Whenever you enter a space with Gel, withdraw 1 Gel from that space.","楷拥有6个凝胶标识物，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+开场：所有凝胶在你的供应区。
+凝胶：不像其他标识物，多个凝胶可以同处一格。当放置凝胶时，必须从供应区拿取凝胶。
+限定投注：放置1-2个凝胶到你与对手之间的不同格中，每放置1个凝胶就+0～1距离。
+任何时候，只要你进入1个凝胶的所在格，就从本格撤回1个凝胶。",whenever,任何时候,每当,规则书·并列,"楷拥有6个凝胶标识物，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+开场：所有凝胶在你的供应区。
+凝胶：不像其他标识物，多个凝胶可以同处一格。当放置凝胶时，必须从供应区拿取凝胶。
+限定投注：放置1-2个凝胶到你与对手之间的不同格中，每放置1个凝胶就+0～1距离。
+每当，只要你进入1个凝胶的所在格，就从本格撤回1个凝胶。",句首替换易成「每当，只要」，须改写整句,19楷,11
+2541,斗士卡表,Hit: Push 1–2. Withdraw all Gel in the Opponent’s space.,命中：击退1-2。撤回对手所在格的所有凝胶。,push,击退,推动,规则书,命中：推动1-2。撤回对手所在格的所有凝胶。,已改,19楷,20
+2556,斗士卡表,"Hit: Push 1–2. Withdraw all Gel
+in the Opponent’s space.",命中：击退1-2。撤回对手所在格的所有凝胶。,push,击退,推动,规则书,命中：推动1-2。撤回对手所在格的所有凝胶。,已改,19楷,35
+2562,斗士卡表,"Kei has 6 Gel Markers, which it uses to
+extend its Range. It picks up Gel by moving
+around the board and using its Styles.
+Kei can ante up to 2 Gel as an
+ante for +0~1 Range each.","楷拥有6个凝胶标识物，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+楷可以投注最多2个凝胶，每投注1凝胶就+0～1距离。",marker,标识物,标记,项目术语表,"楷拥有6个凝胶标记，它能用来扩大它的距离。当它使用风格或在战场上移动时，它就能够拿回凝胶。
+楷可以投注最多2个凝胶，每投注1凝胶就+0～1距离。",已改,19楷,41
+2567,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,19楷,46
+2574,斗士卡表,Type: Brawler / Difficulty: Intermediate,类型：殴斗型 / 难易度：中级,brawler,殴斗型,格斗型,规则书,类型：格斗型 / 难易度：中级,已改,20卡迦,6
+2579,斗士卡表,"Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discard piles and then return. Kajia’s attacks become stronger while Insects remain depleted.
+Setup: You have all Insects.
+Whenever the Opponent Advances or is Pulled past you, deplete an Insect.
+Recycle: Regain all Insects in Dicsard Pile 2. Chip 1 per Insect regained this way. Put all Insects in Discard Pile 1 into Discard Pile 2. Put all Insects depleted this beat into Discard Pile 1.","卡迦拥有7个飞虫记数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。
+开场：你拥有所有飞虫。
+任何时候，只要对手前进或被拉动穿过你，就消耗1飞虫。
+循环：回收弃牌堆2的所有飞虫。每以此法回收1飞虫，就削命1。将放置在弃牌堆1的所有飞虫移至弃牌堆2。将本战节中消耗的所有飞虫移至弃牌堆1。
+位于你弃牌堆中的飞虫视为位于你的消耗区。",counter,记数物,计数物,项目术语表,"卡迦拥有7个飞虫计数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。
+开场：你拥有所有飞虫。
+任何时候，只要对手前进或被拉动穿过你，就消耗1飞虫。
+循环：回收弃牌堆2的所有飞虫。每以此法回收1飞虫，就削命1。将放置在弃牌堆1的所有飞虫移至弃牌堆2。将本战节中消耗的所有飞虫移至弃牌堆1。
+位于你弃牌堆中的飞虫视为位于你的消耗区。",已改,20卡迦,11
+2579,斗士卡表,"Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discard piles and then return. Kajia’s attacks become stronger while Insects remain depleted.
+Setup: You have all Insects.
+Whenever the Opponent Advances or is Pulled past you, deplete an Insect.
+Recycle: Regain all Insects in Dicsard Pile 2. Chip 1 per Insect regained this way. Put all Insects in Discard Pile 1 into Discard Pile 2. Put all Insects depleted this beat into Discard Pile 1.","卡迦拥有7个飞虫记数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。
+开场：你拥有所有飞虫。
+任何时候，只要对手前进或被拉动穿过你，就消耗1飞虫。
+循环：回收弃牌堆2的所有飞虫。每以此法回收1飞虫，就削命1。将放置在弃牌堆1的所有飞虫移至弃牌堆2。将本战节中消耗的所有飞虫移至弃牌堆1。
+位于你弃牌堆中的飞虫视为位于你的消耗区。",setup,开场,初始设置,DEV,"卡迦拥有7个飞虫计数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。
+初始设置：你拥有所有飞虫。
+任何时候，只要对手前进或被拉动穿过你，就消耗1飞虫。
+循环：回收弃牌堆2的所有飞虫。每以此法回收1飞虫，就削命1。将放置在弃牌堆1的所有飞虫移至弃牌堆2。将本战节中消耗的所有飞虫移至弃牌堆1。
+位于你弃牌堆中的飞虫视为位于你的消耗区。",已改,20卡迦,11
+2579,斗士卡表,"Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discard piles and then return. Kajia’s attacks become stronger while Insects remain depleted.
+Setup: You have all Insects.
+Whenever the Opponent Advances or is Pulled past you, deplete an Insect.
+Recycle: Regain all Insects in Dicsard Pile 2. Chip 1 per Insect regained this way. Put all Insects in Discard Pile 1 into Discard Pile 2. Put all Insects depleted this beat into Discard Pile 1.","卡迦拥有7个飞虫记数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。
+开场：你拥有所有飞虫。
+任何时候，只要对手前进或被拉动穿过你，就消耗1飞虫。
+循环：回收弃牌堆2的所有飞虫。每以此法回收1飞虫，就削命1。将放置在弃牌堆1的所有飞虫移至弃牌堆2。将本战节中消耗的所有飞虫移至弃牌堆1。
+位于你弃牌堆中的飞虫视为位于你的消耗区。",whenever,任何时候,每当,规则书·并列,"卡迦拥有7个飞虫记数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。
+开场：你拥有所有飞虫。
+每当，只要对手前进或被拉动穿过你，就消耗1飞虫。
+循环：回收弃牌堆2的所有飞虫。每以此法回收1飞虫，就削命1。将放置在弃牌堆1的所有飞虫移至弃牌堆2。将本战节中消耗的所有飞虫移至弃牌堆1。
+位于你弃牌堆中的飞虫视为位于你的消耗区。",句首替换易成「每当，只要」，须改写整句,20卡迦,11
+2580,斗士卡表,KAJIA SEPTIE SALIX (BRAWLER / NOVICE),卡迦·塞蒂·柳（殴斗型 / 初级）,brawler,殴斗型,格斗型,规则书,卡迦·塞蒂·柳（格斗型 / 初级）,已改,20卡迦,12
+2609,斗士卡表,"Kajia has 7 Insect Counters which she
+depletes when moving Opponents past
+her. Insects cycle through her discards
+and then return. Kajia’s attacks become
+stronger while Insects remain depleted.",卡迦拥有7个飞虫记数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。,counter,记数物,计数物,项目术语表,卡迦拥有7个飞虫计数物，当移动对手穿过她时就会消耗飞虫。飞虫会在她的弃牌堆中循环，然后回归。当飞虫保持消耗时，卡迦的攻击会变得更强。,已改,20卡迦,41
+2614,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,20卡迦,46
+2626,斗士卡表,"Rexan has 3 Curse Tokens. He regains these as he is hit, and Opponents must ante them and suffer their ill effects, or risk empowering Rexan’s attacks.
+Setup: All Curses are depleted.
+[Opponent] Ante: Use a Curse (applied to the fighter anteing, not Rexan).
+When you are hit, if no Curses were anted, regain a Curse. If you could not (due to having all Curses already), Chip 2.
+Recycle, you were not hit and you did not hit any Opponent: Regain all anted Curses.","雷克森拥有3个诅咒指示物。当他被命中时可以回收它们。对手必须投注它们来削弱自己，否则就要承受雷克森攻击所带来的风险。
+开场：所有诅咒处于消耗。
+[对手]投注：使用1诅咒（负面效果应用于投注斗士身上，而非雷克森）。
+当你被命中时，若没有诅咒被投注，回收1诅咒。若你无法做到（发生于已经拥有所有诅咒时），削命2。
+循环，你没被命中且你没命中任意一个对手：回收所有被投注的诅咒。",setup,开场,初始设置,DEV,"雷克森拥有3个诅咒指示物。当他被命中时可以回收它们。对手必须投注它们来削弱自己，否则就要承受雷克森攻击所带来的风险。
+初始设置：所有诅咒处于消耗。
+[对手]投注：使用1诅咒（负面效果应用于投注斗士身上，而非雷克森）。
+当你被命中时，若没有诅咒被投注，回收1诅咒。若你无法做到（发生于已经拥有所有诅咒时），削命2。
+循环，你没被命中且你没命中任意一个对手：回收所有被投注的诅咒。",已改,21雷克森,11
+2639,斗士卡表,"Whenever you would take more than 3 damage, if you
+hit the Opponent this beat, take 3 damage instead.
+Hit: Regain a Curse.
+End: Pull 0–1 per held Curse.","任何时候，只要你将要受到超过3伤害，若你在本战节中命中过对手，就改为受到3伤害。
+命中：回收1诅咒。
+结束：每拥有1诅咒就拉动0-1。",whenever,任何时候,每当,规则书·并列,"每当，只要你将要受到超过3伤害，若你在本战节中命中过对手，就改为受到3伤害。
+命中：回收1诅咒。
+结束：每拥有1诅咒就拉动0-1。",句首替换易成「每当，只要」，须改写整句,21雷克森,24
+2658,斗士卡表,"Hit: Regain a Curse. For the rest of the
+beat, whenever you would take more
+than 3 damage, take 3 damage instead.
+End: Pull 0–1 per held Curse.","命中：回收1诅咒。任何时候，只要你将要受到超过3伤害，若你在本战节中命中过对手，就改为受到3伤害。
+结束：每拥有1诅咒就拉动0-1。",whenever,任何时候,每当,规则书·并列,"命中：回收1诅咒。每当，只要你将要受到超过3伤害，若你在本战节中命中过对手，就改为受到3伤害。
+结束：每拥有1诅咒就拉动0-1。",句首替换易成「每当，只要」，须改写整句,21雷克森,43
+2661,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,21雷克森,46
+2676,斗士卡表,"Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes.
+Setup: Activate a Plane. All other Planes are inactive. Deplete all Growth.
+Reveal: Regain 1 Growth and perform your Plane’s Rift trigger.
+When you take damage, regain 1 Growth and perform your active Plane’s Rift trigger.
+End: If all Planes are trashed, you are defeated.","埃拉克萨斯拥有5张不同的位面卡与开裂记数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+开场：启动一个位面。其余位面处于无效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",inactive,无效,失效,规则书·并列,"埃拉克萨斯拥有5张不同的位面卡与开裂记数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+开场：启动一个位面。其余位面处于失效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",已改,22埃拉克萨斯,11
+2676,斗士卡表,"Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes.
+Setup: Activate a Plane. All other Planes are inactive. Deplete all Growth.
+Reveal: Regain 1 Growth and perform your Plane’s Rift trigger.
+When you take damage, regain 1 Growth and perform your active Plane’s Rift trigger.
+End: If all Planes are trashed, you are defeated.","埃拉克萨斯拥有5张不同的位面卡与开裂记数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+开场：启动一个位面。其余位面处于无效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",activate,启动,激活,规则书·并列,"埃拉克萨斯拥有5张不同的位面卡与开裂记数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+开场：激活一个位面。其余位面处于失效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",已改,22埃拉克萨斯,11
+2676,斗士卡表,"Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes.
+Setup: Activate a Plane. All other Planes are inactive. Deplete all Growth.
+Reveal: Regain 1 Growth and perform your Plane’s Rift trigger.
+When you take damage, regain 1 Growth and perform your active Plane’s Rift trigger.
+End: If all Planes are trashed, you are defeated.","埃拉克萨斯拥有5张不同的位面卡与开裂记数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+开场：启动一个位面。其余位面处于无效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",counter,记数物,计数物,项目术语表,"埃拉克萨斯拥有5张不同的位面卡与开裂计数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+开场：激活一个位面。其余位面处于失效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",已改,22埃拉克萨斯,11
+2676,斗士卡表,"Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes.
+Setup: Activate a Plane. All other Planes are inactive. Deplete all Growth.
+Reveal: Regain 1 Growth and perform your Plane’s Rift trigger.
+When you take damage, regain 1 Growth and perform your active Plane’s Rift trigger.
+End: If all Planes are trashed, you are defeated.","埃拉克萨斯拥有5张不同的位面卡与开裂记数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+开场：启动一个位面。其余位面处于无效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",setup,开场,初始设置,DEV,"埃拉克萨斯拥有5张不同的位面卡与开裂计数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。
+初始设置：激活一个位面。其余位面处于失效。所有开裂处于消耗。
+展示：回收1开裂并执行你位面的裂痕触发。
+当你承受伤害时，回收1开裂并执行你位面的裂痕触发。
+结束：若所有位面被移除，你被击败。",已改,22埃拉克萨斯,11
+2679,斗士卡表,Hit: Push or Pull 1–2.,命中：击退或拉动1-2。,push,击退,推动,规则书,命中：推动或拉动1-2。,已改,22埃拉克萨斯,14
+2683,斗士卡表,"Hit, Choose One:
+• Range 1: Push 1–5.
+• Range 2+: Pull 1–2.",命中，可选：若对手位于距离1，击退1-5。否则，拉动1-2。,push,击退,推动,规则书,命中，可选：若对手位于距离1，推动1-5。否则，拉动1-2。,已改,22埃拉克萨斯,18
+2697,斗士卡表,Hit: Push or Pull 1–2.,命中：击退或拉动1-2。,push,击退,推动,规则书,命中：推动或拉动1-2。,已改,22埃拉克萨斯,32
+2699,斗士卡表,"Hit, Choose One:
+Range 1: Push 1–5.
+Range 2+: Pull 1–2.",命中，可选：若对手位于距离1，击退1-5。否则，拉动1-2。,push,击退,推动,规则书,命中，可选：若对手位于距离1，推动1-5。否则，拉动1-2。,已改,22埃拉克萨斯,34
+2706,斗士卡表,"Iaxus has 5 distinct Plane Cards and
+Growth Counters. As he takes damage
+and as time passes, these planes eventually
+collapse, making way for new Planes.",埃拉克萨斯拥有5张独特的位面卡与开裂记数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。,counter,记数物,计数物,项目术语表,埃拉克萨斯拥有5张独特的位面卡与开裂计数物。随着他承受伤害与时间流逝，这些位面最终会关闭，让位给新的位面。,已改,22埃拉克萨斯,41
+2711,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,22埃拉克萨斯,46
+2715,斗士卡表,"Rift, 1–4 Growth: +1 Power.
+The Opponent has +1 Power.
+Rift, 5+ Growth: +2 Power.
+Deplete all Growth. Trash this Plane. Activate a Plane.","裂痕，1-4开裂：+1威力。对手拥有+1威力。
+裂痕，5+开裂：+2威力。消耗所有开裂。移除本位面。启动一个位面。",activate,启动,激活,规则书·并列,"裂痕，1-4开裂：+1威力。对手拥有+1威力。
+裂痕，5+开裂：+2威力。消耗所有开裂。移除本位面。激活一个位面。",已改,22埃拉克萨斯,50
+2715,斗士卡表,"Rift, 1–4 Growth: +1 Power.
+The Opponent has +1 Power.
+Rift, 5+ Growth: +2 Power.
+Deplete all Growth. Trash this Plane. Activate a Plane.","裂痕，1-4开裂：+1威力。对手拥有+1威力。
+裂痕，5+开裂：+2威力。消耗所有开裂。移除本位面。启动一个位面。",trash,移除,弃置,项目术语表,"裂痕，1-4开裂：+1威力。对手拥有+1威力。
+裂痕，5+开裂：+2威力。消耗所有开裂。弃置本位面。启动一个位面。",牌=弃置／配件=移除，须看宾语,22埃拉克萨斯,50
+2718,斗士卡表,"Rift, 1–4 Growth: Pick up a Base
+from your Discard Piles.
+Rift, 5+ Growth: The Opponent
+discards a Base of your choice.
+Deplete all Growth. Trash this
+Plane. Activate a Plane.","裂痕，1-4开裂：从你的弃牌堆拿取1张招式。
+裂痕，5+开裂：对手弃置你选择的1张招式。消耗所有开裂。移除本位面。启动一个位面。",activate,启动,激活,规则书·并列,"裂痕，1-4开裂：从你的弃牌堆拿取1张招式。
+裂痕，5+开裂：对手弃置你选择的1张招式。消耗所有开裂。移除本位面。激活一个位面。",已改,22埃拉克萨斯,53
+2718,斗士卡表,"Rift, 1–4 Growth: Pick up a Base
+from your Discard Piles.
+Rift, 5+ Growth: The Opponent
+discards a Base of your choice.
+Deplete all Growth. Trash this
+Plane. Activate a Plane.","裂痕，1-4开裂：从你的弃牌堆拿取1张招式。
+裂痕，5+开裂：对手弃置你选择的1张招式。消耗所有开裂。移除本位面。启动一个位面。",pick up,拿取,拿起,项目术语表,"裂痕，1-4开裂：从你的弃牌堆拿起1张招式。
+裂痕，5+开裂：对手弃置你选择的1张招式。消耗所有开裂。移除本位面。激活一个位面。",已改,22埃拉克萨斯,53
+2721,斗士卡表,"Rift, 1–4 Growth:
+Chip 1. You suffer Chip 1.
+Rift, 5+ Growth: Armor 2. Deplete
+all Growth. Trash this Plane.
+Activate a Plane.","裂痕，1-4开裂：削命1。你受到削命1。
+裂痕，5+开裂：护甲2。消耗所有开裂。移除本位面。启动一个位面。",activate,启动,激活,规则书·并列,"裂痕，1-4开裂：削命1。你受到削命1。
+裂痕，5+开裂：护甲2。消耗所有开裂。移除本位面。激活一个位面。",已改,22埃拉克萨斯,56
+2721,斗士卡表,"Rift, 1–4 Growth:
+Chip 1. You suffer Chip 1.
+Rift, 5+ Growth: Armor 2. Deplete
+all Growth. Trash this Plane.
+Activate a Plane.","裂痕，1-4开裂：削命1。你受到削命1。
+裂痕，5+开裂：护甲2。消耗所有开裂。移除本位面。启动一个位面。",trash,移除,弃置,项目术语表,"裂痕，1-4开裂：削命1。你受到削命1。
+裂痕，5+开裂：护甲2。消耗所有开裂。弃置本位面。启动一个位面。",牌=弃置／配件=移除，须看宾语,22埃拉克萨斯,56
+2724,斗士卡表,"Rift, 1–4 Growth: +0~1 Range.
+Rift, 5+ Growth: Your Range
+becomes 1~6*. Deplete all Growth.
+Trash this Plane. Activate a Plane.","裂痕，1-4开裂：+0～1距离。
+裂痕，5+开裂：你的距离变为1～6*。消耗所有开裂。移除本位面。启动一个位面。",activate,启动,激活,规则书·并列,"裂痕，1-4开裂：+0～1距离。
+裂痕，5+开裂：你的距离变为1～6*。消耗所有开裂。移除本位面。激活一个位面。",已改,22埃拉克萨斯,59
+2724,斗士卡表,"Rift, 1–4 Growth: +0~1 Range.
+Rift, 5+ Growth: Your Range
+becomes 1~6*. Deplete all Growth.
+Trash this Plane. Activate a Plane.","裂痕，1-4开裂：+0～1距离。
+裂痕，5+开裂：你的距离变为1～6*。消耗所有开裂。移除本位面。启动一个位面。",trash,移除,弃置,项目术语表,"裂痕，1-4开裂：+0～1距离。
+裂痕，5+开裂：你的距离变为1～6*。消耗所有开裂。弃置本位面。启动一个位面。",牌=弃置／配件=移除，须看宾语,22埃拉克萨斯,59
+2727,斗士卡表,"Rift, 1–4 Growth: Push or Pull 1.
+Rift, 5+ Growth: Teleport to any
+space. Deplete all Growth. Trash
+this Plane. Activate a Plane.","裂痕，1-4开裂：击退或拉动1。
+裂痕，5+开裂：瞬移至任意一格。消耗所有开裂。移除本位面。启动一个位面。",activate,启动,激活,规则书·并列,"裂痕，1-4开裂：击退或拉动1。
+裂痕，5+开裂：瞬移至任意一格。消耗所有开裂。移除本位面。激活一个位面。",已改,22埃拉克萨斯,62
+2727,斗士卡表,"Rift, 1–4 Growth: Push or Pull 1.
+Rift, 5+ Growth: Teleport to any
+space. Deplete all Growth. Trash
+this Plane. Activate a Plane.","裂痕，1-4开裂：击退或拉动1。
+裂痕，5+开裂：瞬移至任意一格。消耗所有开裂。移除本位面。启动一个位面。",push,击退,推动,规则书,"裂痕，1-4开裂：推动或拉动1。
+裂痕，5+开裂：瞬移至任意一格。消耗所有开裂。移除本位面。激活一个位面。",已改,22埃拉克萨斯,62
+2727,斗士卡表,"Rift, 1–4 Growth: Push or Pull 1.
+Rift, 5+ Growth: Teleport to any
+space. Deplete all Growth. Trash
+this Plane. Activate a Plane.","裂痕，1-4开裂：击退或拉动1。
+裂痕，5+开裂：瞬移至任意一格。消耗所有开裂。移除本位面。启动一个位面。",trash,移除,弃置,项目术语表,"裂痕，1-4开裂：击退或拉动1。
+裂痕，5+开裂：瞬移至任意一格。消耗所有开裂。弃置本位面。启动一个位面。",牌=弃置／配件=移除，须看宾语,22埃拉克萨斯,62
+2738,斗士卡表,"Voco has 7 Zombie Markers. His attacks allow him to place Zombies onto the arena, where he uses them to give his attacks increased range and power.
+Setup: All Zombies are in your supply. You are Playing Solo. (Each space can contain only one Zombie.)","沃客拥有7个丧尸指示物。他的攻击会让他把丧尸放置在战场之上，然后他就能利用它们来强化自己攻击的距离和威力。
+开场：所有丧尸处于你的供应区。你处于独奏。（每个格子只能包含1个丧尸）",setup,开场,初始设置,DEV,"沃客拥有7个丧尸指示物。他的攻击会让他把丧尸放置在战场之上，然后他就能利用它们来强化自己攻击的距离和威力。
+初始设置：所有丧尸处于你的供应区。你处于独奏。（每个格子只能包含1个丧尸）",已改,23沃客,11
+2741,斗士卡表,"After: Place a Zombie in
+your space. Place a Zombie
+in any space behind you.
+End: Push 1.","后置：将1个丧尸放置到你所在格。将1个丧尸放置到你身后的任意一格。
+结束：击退1。",push,击退,推动,规则书,"后置：将1个丧尸放置到你所在格。将1个丧尸放置到你身后的任意一格。
+结束：推动1。",已改,23沃客,14
+2747,斗士卡表,"Whenever you leave a space
+that does not contain a Zombie,
+place a Zombie in that space.
+Before: Advance 2.","任何时候，只要你离开1个不包含丧尸的格子，就将1个丧尸放置到那一格。
+前置：前进2。",whenever,任何时候,每当,规则书·并列,"每当，只要你离开1个不包含丧尸的格子，就将1个丧尸放置到那一格。
+前置：前进2。",句首替换易成「每当，只要」，须改写整句,23沃客,20
+2749,斗士卡表,"Start: Place a Zombie in your
+space. Advance 2 if you did.
+Hit, Optional: Push 1–2.","开始：将1个丧尸放置到你所在格。若你如此做，前进2。
+命中，可选：击退1-2。",push,击退,推动,规则书,"开始：将1个丧尸放置到你所在格。若你如此做，前进2。
+命中，可选：推动1-2。",已改,23沃客,22
+2757,斗士卡表,"Hit: Push or Pull 1–4. +2 Power
+each time the Opponent leaves
+a space containing a Zombie.",命中：击退或拉动1-4。对手每离开1个包含丧尸的格子，你就+2威力。,push,击退,推动,规则书,命中：推动或拉动1-4。对手每离开1个包含丧尸的格子，你就+2威力。,已改,23沃客,30
+2759,斗士卡表,"After: Place a Zombie in your space.
+Place a Zombie in any space behind you.
+End: Push 1.","后置：将1个丧尸放置到你所在格。将1个丧尸放置到你身后的任意一格。
+结束：击退1。",push,击退,推动,规则书,"后置：将1个丧尸放置到你所在格。将1个丧尸放置到你身后的任意一格。
+结束：推动1。",已改,23沃客,32
+2762,斗士卡表,"Whenever you leave a space
+that does not contain a Zombie,
+place a Zombie in that space.
+Before: Advance 2.","任何时候，只要你离开1个不包含丧尸的格子，就将1个丧尸放置到那一格。
+前置：前进2。",whenever,任何时候,每当,规则书·并列,"每当，只要你离开1个不包含丧尸的格子，就将1个丧尸放置到那一格。
+前置：前进2。",句首替换易成「每当，只要」，须改写整句,23沃客,35
+2763,斗士卡表,"Start: Place a Zombie in your
+space. Advance 2 if you did.
+Hit, Optional: Push 1–2.","开始：将1个丧尸放置到你所在格。若你如此做，前进2。
+命中，可选：击退1-2。",push,击退,推动,规则书,"开始：将1个丧尸放置到你所在格。若你如此做，前进2。
+命中，可选：推动1-2。",已改,23沃客,36
+2767,斗士卡表,"Hit: Push or Pull 1–4. +2 Power
+each time the opponent leaves a
+space containing a Zombie.",命中：击退或拉动1-4。对手每离开1个包含丧尸的格子，你就+2威力。,push,击退,推动,规则书,命中：推动或拉动1-4。对手每离开1个包含丧尸的格子，你就+2威力。,已改,23沃客,40
+2773,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,23沃客,46
+2777,斗士卡表,"Before, Optional: Activate the Chorus.
+After: Place a Zombie in each space in your attack’s Range that doesn’t contain one. (Range is only counted towards the Opponent.)","前置，可选：启动合唱。
+后置：在你攻击距离中的每1个不包含丧尸的格子中放置1个丧尸。（只包括朝向对手的距离）",activate,启动,激活,规则书·并列,"前置，可选：激活合唱。
+后置：在你攻击距离中的每1个不包含丧尸的格子中放置1个丧尸。（只包括朝向对手的距离）",已改,23沃客,50
+2780,斗士卡表,"Before: Your Range becomes all spaces containing a Zombie.
+Hit: Withdraw all Zombies.
+End: Activate Playing Solo.","前置：你的距离变为所有包含丧尸的格子。
+命中：撤回所有丧尸。
+结束：启动独奏",activate,启动,激活,规则书·并列,"前置：你的距离变为所有包含丧尸的格子。
+命中：撤回所有丧尸。
+结束：激活独奏",已改,23沃客,53
+2786,斗士卡表,Type: Brawler / Difficulty: Intermediate,类型：殴斗型 / 难易度：中级,brawler,殴斗型,格斗型,规则书,类型：格斗型 / 难易度：中级,已改,24乔尔,6
+2791,斗士卡表,"Joal has 5 Unique Bases, and builds his hand of Bases before a duel begins. He can gain additional Bases from his Stockpile during a duel.
+Setup: You have all of your Unique Bases. Select 7 Bases to form your initial hand. The remaining Bases are put into your Stockpile.
+Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal’s hand nor Discard Piles.","乔尔拥有5张不同的招式，并会在对决开始时组建手牌中的招式。在对决中他可以从武器库里获得额外的招式。
+开场：你拥有你全部的独有招式。选择7张招式作为你的初始手牌。其余的招式放置在你的武器库上。
+武器库：这是一个包含了乔尔能在游戏中获得的招式的独立区域。任何玩家在任何时候都能检查武器库。武器库上的牌不在乔尔的手牌或弃牌堆中。",setup,开场,初始设置,DEV,"乔尔拥有5张不同的招式，并会在对决开始时组建手牌中的招式。在对决中他可以从武器库里获得额外的招式。
+初始设置：你拥有你全部的独有招式。选择7张招式作为你的初始手牌。其余的招式放置在你的武器库上。
+武器库：这是一个包含了乔尔能在游戏中获得的招式的独立区域。任何玩家在任何时候都能检查武器库。武器库上的牌不在乔尔的手牌或弃牌堆中。",已改,24乔尔,11
+2800,斗士卡表,"Hit: Pick up a Base from
+your Stockpile.",命中：从你的武器库中拿取1招式。,pick up,拿取,拿起,项目术语表,命中：从你的武器库中拿起1招式。,已改,24乔尔,20
+2808,斗士卡表,"Hit: Push 1–3, as far as
+possible. Next beat, you have
+“Before: Advance 1–2.”
+End, Range 4+: Advance 1–2.","命中：击退1-3，尽可能远。在下个战节中，你拥有“前置：前进1-2。”
+结束，距离4+：前进1-2。",push,击退,推动,规则书,"命中：推动1-3，尽可能远。在下个战节中，你拥有“前置：前进1-2。”
+结束，距离4+：前进1-2。",已改,24乔尔,28
+2823,斗士卡表,Hit: Pick up a Base from your Stockpile.,命中：从你的武器库中拿取1招式。,pick up,拿取,拿起,项目术语表,命中：从你的武器库中拿起1招式。,已改,24乔尔,43
+2833,斗士卡表,"Hit: Push 1–3, as far as possible.
+Next beat, you have “Before:
+Advance 1–2.” End, Range
+4+: Advance 1–2.","命中：击退1-3，尽可能远。在下个战节中，你拥有“前置：前进1-2。”
+结束，距离4+：前进1-2。",push,击退,推动,规则书,"命中：推动1-3，尽可能远。在下个战节中，你拥有“前置：前进1-2。”
+结束，距离4+：前进1-2。",已改,24乔尔,53
+2838,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,24乔尔,58
+2855,斗士卡表,"Pendros places environments which provide powerful effects to anyone–friend or foe, who stands on them. His kit contains a variety of powerful movement and repositioning effects to make sure that he can control his positioning and make the bestuse of these effects.
+Outfight and out-plan, using the constantly shifting terrain to your advantage to win!","潘卓罗斯会放置环境，为站在上面的任何人——无论朋友还是敌人——提供强大的效果。他的战盒充满了各种强大的移动和重新放置效果，帮助他控制自己的位置并充分运用环境效果。
+侵略与谋略，利用不断变化的地形所带来的优势取得胜利!",kit,战盒,套件,规则书,"潘卓罗斯会放置环境，为站在上面的任何人——无论朋友还是敌人——提供强大的效果。他的套件充满了各种强大的移动和重新放置效果，帮助他控制自己的位置并充分运用环境效果。
+侵略与谋略，利用不断变化的地形所带来的优势取得胜利!",已改,25潘卓罗斯,7
+2859,斗士卡表,"Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step.
+Setup: You have all Environment Markers.
+Reveal: Perform the effects of each faceup Environment on the fighter occupying that Environment’s space. Withdraw all face-up Environments. Flip all face-down Environments face-up.
+Before, Optional: Place an Environment facedown in a space without another Environment.Opponents cannot look at Environments in your supply or face-down Environments on the board.","潘卓罗斯拥有4个不同的环境标识物，他会面朝下进行放置。它们会在展示步骤中翻面为面朝上，然后在下个展示步骤中发动效果。
+开场：你拥有所有的环境指示物。
+展示：对与环境同处一格的斗士执行该格每个面朝上的环境效果。撤回所有面朝上的环境。将所有面朝下的环境翻面为面朝上。
+前置，可选：将1个环境面朝下放置在一个没有其他环境的格子上。对手不能查看在你供应区的环境或在战场上面朝下的环境。",marker,标识物,标记,项目术语表,"潘卓罗斯拥有4个不同的环境标记，他会面朝下进行放置。它们会在展示步骤中翻面为面朝上，然后在下个展示步骤中发动效果。
+开场：你拥有所有的环境指示物。
+展示：对与环境同处一格的斗士执行该格每个面朝上的环境效果。撤回所有面朝上的环境。将所有面朝下的环境翻面为面朝上。
+前置，可选：将1个环境面朝下放置在一个没有其他环境的格子上。对手不能查看在你供应区的环境或在战场上面朝下的环境。",已改,25潘卓罗斯,11
+2859,斗士卡表,"Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step.
+Setup: You have all Environment Markers.
+Reveal: Perform the effects of each faceup Environment on the fighter occupying that Environment’s space. Withdraw all face-up Environments. Flip all face-down Environments face-up.
+Before, Optional: Place an Environment facedown in a space without another Environment.Opponents cannot look at Environments in your supply or face-down Environments on the board.","潘卓罗斯拥有4个不同的环境标识物，他会面朝下进行放置。它们会在展示步骤中翻面为面朝上，然后在下个展示步骤中发动效果。
+开场：你拥有所有的环境指示物。
+展示：对与环境同处一格的斗士执行该格每个面朝上的环境效果。撤回所有面朝上的环境。将所有面朝下的环境翻面为面朝上。
+前置，可选：将1个环境面朝下放置在一个没有其他环境的格子上。对手不能查看在你供应区的环境或在战场上面朝下的环境。",setup,开场,初始设置,DEV,"潘卓罗斯拥有4个不同的环境标记，他会面朝下进行放置。它们会在展示步骤中翻面为面朝上，然后在下个展示步骤中发动效果。
+初始设置：你拥有所有的环境指示物。
+展示：对与环境同处一格的斗士执行该格每个面朝上的环境效果。撤回所有面朝上的环境。将所有面朝下的环境翻面为面朝上。
+前置，可选：将1个环境面朝下放置在一个没有其他环境的格子上。对手不能查看在你供应区的环境或在战场上面朝下的环境。",已改,25潘卓罗斯,11
+2864,斗士卡表,"Hit, Optional: Push 1–2.
+After, Optional: Advance 1–2.
+Regain 1 life if you entered an
+Environment’s space.","命中，可选：击退1-2。
+后置，可选：前进1-2。
+若你进入1个环境的所在格，回复1生命。",push,击退,推动,规则书,"命中，可选：推动1-2。
+后置，可选：前进1-2。
+若你进入1个环境的所在格，回复1生命。",已改,25潘卓罗斯,16
+2872,斗士卡表,"Before: Advance 1.
+Hit: Push or Pull 1.","前置：前进1。
+命中：击退或拉动1。",push,击退,推动,规则书,"前置：前进1。
+命中：推动或拉动1。",已改,25潘卓罗斯,24
+2875,斗士卡表,"Hit: Close 6. Push as
+far as possible.",命中：逼近6。击退尽可能远。,push,击退,推动,规则书,命中：逼近6。推动尽可能远。,已改,25潘卓罗斯,27
+2878,斗士卡表,"Avoid attacks at range 1.
+Hit, Optional: Push 1–6.","回避距离在1的攻击。
+命中，可选：击退1-6。",push,击退,推动,规则书,"回避距离在1的攻击。
+命中，可选：推动1-6。",已改,25潘卓罗斯,30
+2881,斗士卡表,"Hit, Optional: Push 1–2.
+After, Optional:
+Advance 1–2. Regain 1 life if you
+entered an Environment’s space.","命中，可选：击退1-2。
+后置，可选：前进1-2。
+若你进入1个环境的所在格，回复1生命。",push,击退,推动,规则书,"命中，可选：推动1-2。
+后置，可选：前进1-2。
+若你进入1个环境的所在格，回复1生命。",已改,25潘卓罗斯,33
+2887,斗士卡表,Hit: Close 6. Push as far as possible.,命中：逼近6。击退尽可能远。,push,击退,推动,规则书,命中：逼近6。推动尽可能远。,已改,25潘卓罗斯,39
+2888,斗士卡表,"Avoid attacks at range 1.
+Hit, Optional: Push 1–6.","回避距离在1的攻击。
+命中，可选：击退1-6。",push,击退,推动,规则书,"回避距离在1的攻击。
+命中，可选：推动1-6。",已改,25潘卓罗斯,40
+2891,斗士卡表,"Before: Advance 1.
+Hit: Push or Pull 1.","前置：前进1。
+命中：击退或拉动1。",push,击退,推动,规则书,"前置：前进1。
+命中：推动或拉动1。",已改,25潘卓罗斯,43
+2894,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,25潘卓罗斯,46
+2914,斗士卡表,"Malandrax has 4 distinct Trap Cards. These are set face-down, to punish specific actions by the opponent. When the condition on a Trap is fulfilled, Malandrax can spring the trap to utilize its effects.
+Setup: Your Traps are all in your hand.
+Limited Ante: Select and set a Trap face-down with your attack pair.
+If the opponent fulfills the Trigger condition on a set Trap Card, reveal it and perform its Spring effect, then pick it up. Opponents cannot look at set Traps or Traps in your hand.
+End: Pick up any Traps which are still set.","马兰德克斯拥有4张不同的陷阱卡。它们会被面朝下设置来惩罚对手的特定行动。当一个陷阱上的条件被满足，马兰德克斯可以弹出陷阱以利用它们的效果。
+开场：你的全部陷阱都位于你的手牌。
+限定投注：选择并面朝下设置一个陷阱在你的攻击组合上。
+当对手满足1张设置陷阱卡的触发条件时，你可以展示它。若你如此做，执行它的弹出效果，并将它拿回手牌。对手不能查看设置的陷阱或你手牌中的陷阱。
+结束：拿取所有依然处于设置中的陷阱。",pick up,拿取,拿起,项目术语表,"马兰德克斯拥有4张不同的陷阱卡。它们会被面朝下设置来惩罚对手的特定行动。当一个陷阱上的条件被满足，马兰德克斯可以弹出陷阱以利用它们的效果。
+开场：你的全部陷阱都位于你的手牌。
+限定投注：选择并面朝下设置一个陷阱在你的攻击组合上。
+当对手满足1张设置陷阱卡的触发条件时，你可以展示它。若你如此做，执行它的弹出效果，并将它拿回手牌。对手不能查看设置的陷阱或你手牌中的陷阱。
+结束：拿起所有依然处于设置中的陷阱。",已改,26马兰德克斯,11
+2914,斗士卡表,"Malandrax has 4 distinct Trap Cards. These are set face-down, to punish specific actions by the opponent. When the condition on a Trap is fulfilled, Malandrax can spring the trap to utilize its effects.
+Setup: Your Traps are all in your hand.
+Limited Ante: Select and set a Trap face-down with your attack pair.
+If the opponent fulfills the Trigger condition on a set Trap Card, reveal it and perform its Spring effect, then pick it up. Opponents cannot look at set Traps or Traps in your hand.
+End: Pick up any Traps which are still set.","马兰德克斯拥有4张不同的陷阱卡。它们会被面朝下设置来惩罚对手的特定行动。当一个陷阱上的条件被满足，马兰德克斯可以弹出陷阱以利用它们的效果。
+开场：你的全部陷阱都位于你的手牌。
+限定投注：选择并面朝下设置一个陷阱在你的攻击组合上。
+当对手满足1张设置陷阱卡的触发条件时，你可以展示它。若你如此做，执行它的弹出效果，并将它拿回手牌。对手不能查看设置的陷阱或你手牌中的陷阱。
+结束：拿取所有依然处于设置中的陷阱。",setup,开场,初始设置,DEV,"马兰德克斯拥有4张不同的陷阱卡。它们会被面朝下设置来惩罚对手的特定行动。当一个陷阱上的条件被满足，马兰德克斯可以弹出陷阱以利用它们的效果。
+初始设置：你的全部陷阱都位于你的手牌。
+限定投注：选择并面朝下设置一个陷阱在你的攻击组合上。
+当对手满足1张设置陷阱卡的触发条件时，你可以展示它。若你如此做，执行它的弹出效果，并将它拿回手牌。对手不能查看设置的陷阱或你手牌中的陷阱。
+结束：拿起所有依然处于设置中的陷阱。",已改,26马兰德克斯,11
+2915,斗士卡表,MALANDRAX MECCHI (DISRUPTOR / ADVANCED),马兰德克斯·梅奇（干扰型 / 高级）,disruptor,干扰型,扰乱型,规则书,马兰德克斯·梅奇（扰乱型 / 高级）,已改,26马兰德克斯,12
+2923,斗士卡表,"Whenever the Opponent Advances
+or Retreats, you may Push or Pull 1.
+The Opponent cannot Advance past you.
+After, Opponent stunned: Chip 2.","任何时候，只要对手前进或后退，你就可以击退或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",push,击退,推动,规则书,"任何时候，只要对手前进或后退，你就可以推动或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",已改,26马兰德克斯,20
+2923,斗士卡表,"Whenever the Opponent Advances
+or Retreats, you may Push or Pull 1.
+The Opponent cannot Advance past you.
+After, Opponent stunned: Chip 2.","任何时候，只要对手前进或后退，你就可以击退或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",whenever,任何时候,每当,规则书·并列,"每当，只要对手前进或后退，你就可以击退或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,20
+2925,斗士卡表,"Whenever you Spring a Trap,
++1 Power and Armor 2.
+Hit: Push or Pull 1.","任何时候，只要你弹出1陷阱，就+1威力与护甲2。
+命中：击退或拉动1。",push,击退,推动,规则书,"任何时候，只要你弹出1陷阱，就+1威力与护甲2。
+命中：推动或拉动1。",已改,26马兰德克斯,22
+2925,斗士卡表,"Whenever you Spring a Trap,
++1 Power and Armor 2.
+Hit: Push or Pull 1.","任何时候，只要你弹出1陷阱，就+1威力与护甲2。
+命中：击退或拉动1。",whenever,任何时候,每当,规则书·并列,"每当，只要你弹出1陷阱，就+1威力与护甲2。
+命中：击退或拉动1。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,22
+2930,斗士卡表,"Whenever you Spring a Trap,
+Chip 3 and avoid attacks.
+After: For the rest of the duel,
+when you set a Trap, you may
+set one additional Trap.","任何时候，只要你弹出1陷阱，就削命3并回避攻击。
+后置：在本次对决的剩余时间中，当你设置1个陷阱时，你可以设置1个额外的陷阱。",whenever,任何时候,每当,规则书·并列,"每当，只要你弹出1陷阱，就削命3并回避攻击。
+后置：在本次对决的剩余时间中，当你设置1个陷阱时，你可以设置1个额外的陷阱。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,27
+2933,斗士卡表,"Whenever you Spring a Trap,
+inflict 6 damage and avoid attacks.
+End: Teleport to any space.","任何时候，只要你弹出1陷阱，就造成6伤害并回避攻击。
+结束：瞬移至任意一格。",whenever,任何时候,每当,规则书·并列,"每当，只要你弹出1陷阱，就造成6伤害并回避攻击。
+结束：瞬移至任意一格。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,30
+2938,斗士卡表,"Whenever the Opponent Advances or
+Retreats, you may Push or Pull 1.
+The Opponent cannot Advance past you.
+After, Opponent stunned: Chip 2.","任何时候，只要对手前进或后退，你就可以击退或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",push,击退,推动,规则书,"任何时候，只要对手前进或后退，你就可以推动或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",已改,26马兰德克斯,35
+2938,斗士卡表,"Whenever the Opponent Advances or
+Retreats, you may Push or Pull 1.
+The Opponent cannot Advance past you.
+After, Opponent stunned: Chip 2.","任何时候，只要对手前进或后退，你就可以击退或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",whenever,任何时候,每当,规则书·并列,"每当，只要对手前进或后退，你就可以击退或拉动1。
+对手不能前进穿过你。
+后置，对手被眩晕：削命2。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,35
+2939,斗士卡表,"Whenever you Spring a Trap,
++1 Power and Armor 2.
+Hit: Push or Pull 1.","任何时候，只要你弹出1陷阱，就+1威力与护甲2。
+命中：击退或拉动1。",push,击退,推动,规则书,"任何时候，只要你弹出1陷阱，就+1威力与护甲2。
+命中：推动或拉动1。",已改,26马兰德克斯,36
+2939,斗士卡表,"Whenever you Spring a Trap,
++1 Power and Armor 2.
+Hit: Push or Pull 1.","任何时候，只要你弹出1陷阱，就+1威力与护甲2。
+命中：击退或拉动1。",whenever,任何时候,每当,规则书·并列,"每当，只要你弹出1陷阱，就+1威力与护甲2。
+命中：击退或拉动1。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,36
+2942,斗士卡表,"Whenever you Spring a Trap, Chip 3 and avoid attacks.
+After: For the rest of the duel, when you set a Trap, you may set one additional Trap.","任何时候，只要你弹出1陷阱，就削命3并回避攻击。
+后置：在本次对决的剩余时间中，当你设置1个陷阱时，你可以设置1个额外的陷阱。",whenever,任何时候,每当,规则书·并列,"每当，只要你弹出1陷阱，就削命3并回避攻击。
+后置：在本次对决的剩余时间中，当你设置1个陷阱时，你可以设置1个额外的陷阱。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,39
+2943,斗士卡表,"Whenever you Spring a Trap, inflict
+6 damage and avoid attacks.
+End: Teleport to any space.","任何时候，只要你弹出1陷阱，就造成6伤害并回避攻击。
+结束：瞬移至任意一格。",whenever,任何时候,每当,规则书·并列,"每当，只要你弹出1陷阱，就造成6伤害并回避攻击。
+结束：瞬移至任意一格。",句首替换易成「每当，只要」，须改写整句,26马兰德克斯,40
+2949,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,26马兰德克斯,46
+2975,斗士卡表,Type: Tinkerer / Difficulty: Intermediate,类型：工匠型 / 难易度：中级,tinkerer,工匠型,巧匠型,规则书,类型：巧匠型 / 难易度：中级,已改,27杰拉德,6
+2980,斗士卡表,"Gerard has 6 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel
+Setup: You have 3 Gold. Deplete all remaining Gold. All Mercenaries are inactive.
+Ante: Spend Gold equal to a Mercenary’s
+Gold Cost to activate it.
+End: Regain 1 Gold","杰拉德拥有6个金币记数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+开场：你拥有3金币。消耗其余金币。所有佣兵处于无效。
+投注：支付等于1名佣兵开价的金币来启动它。
+结束：回收1金币。",inactive,无效,失效,规则书·并列,"杰拉德拥有6个金币记数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+开场：你拥有3金币。消耗其余金币。所有佣兵处于失效。
+投注：支付等于1名佣兵开价的金币来启动它。
+结束：回收1金币。",已改,27杰拉德,11
+2980,斗士卡表,"Gerard has 6 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel
+Setup: You have 3 Gold. Deplete all remaining Gold. All Mercenaries are inactive.
+Ante: Spend Gold equal to a Mercenary’s
+Gold Cost to activate it.
+End: Regain 1 Gold","杰拉德拥有6个金币记数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+开场：你拥有3金币。消耗其余金币。所有佣兵处于无效。
+投注：支付等于1名佣兵开价的金币来启动它。
+结束：回收1金币。",activate,启动,激活,规则书·并列,"杰拉德拥有6个金币记数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+开场：你拥有3金币。消耗其余金币。所有佣兵处于失效。
+投注：支付等于1名佣兵开价的金币来激活它。
+结束：回收1金币。",已改,27杰拉德,11
+2980,斗士卡表,"Gerard has 6 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel
+Setup: You have 3 Gold. Deplete all remaining Gold. All Mercenaries are inactive.
+Ante: Spend Gold equal to a Mercenary’s
+Gold Cost to activate it.
+End: Regain 1 Gold","杰拉德拥有6个金币记数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+开场：你拥有3金币。消耗其余金币。所有佣兵处于无效。
+投注：支付等于1名佣兵开价的金币来启动它。
+结束：回收1金币。",counter,记数物,计数物,项目术语表,"杰拉德拥有6个金币计数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+开场：你拥有3金币。消耗其余金币。所有佣兵处于失效。
+投注：支付等于1名佣兵开价的金币来激活它。
+结束：回收1金币。",已改,27杰拉德,11
+2980,斗士卡表,"Gerard has 6 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel
+Setup: You have 3 Gold. Deplete all remaining Gold. All Mercenaries are inactive.
+Ante: Spend Gold equal to a Mercenary’s
+Gold Cost to activate it.
+End: Regain 1 Gold","杰拉德拥有6个金币记数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+开场：你拥有3金币。消耗其余金币。所有佣兵处于无效。
+投注：支付等于1名佣兵开价的金币来启动它。
+结束：回收1金币。",setup,开场,初始设置,DEV,"杰拉德拥有6个金币计数物（四个1金币与两个3金币）和8张不同的佣兵卡。他会在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。
+初始设置：你拥有3金币。消耗其余金币。所有佣兵处于失效。
+投注：支付等于1名佣兵开价的金币来激活它。
+结束：回收1金币。",已改,27杰拉德,11
+2981,斗士卡表,Gerard Matranga (TINKERER / Intermediate),杰拉德·马特兰加（工匠型 / 中级）,tinkerer,工匠型,巧匠型,规则书,杰拉德·马特兰加（巧匠型 / 中级）,已改,27杰拉德,12
+2987,斗士卡表,"Hit: Push 1–2.
+End: Advance 1–3. If the Opponent is adjacent to you and on an edge of the arena, regain 2 Gold","命中：击退1-2.
+结束：前进1-3。若对手与你相邻且处于战场的边缘格，回收2金币。",push,击退,推动,规则书,"命中：推动1-2.
+结束：前进1-3。若对手与你相邻且处于战场的边缘格，回收2金币。",已改,27杰拉德,18
+2989,斗士卡表,"Reveal: If you have more Gold than active Mercenaries, Armor 2. Otherwise, +4 Guard.
+Before, Optional: Pull 1.","展示：若你拥有比激活佣兵数量更多的金币，护甲2。否则，+4韧性。
+前置，可选：拉动1",active,激活,生效,规则书·并列,"展示：若你拥有比生效佣兵数量更多的金币，护甲2。否则，+4韧性。
+前置，可选：拉动1",另有「先手玩家」义，须看是否 Active Player,27杰拉德,20
+2991,斗士卡表,"Reveal: If you have more Gold than active Mercenaries, +1 Power. Otherwise, +1 Priority.
+Start: Advance 1.
+Hit: Regain 2 Gold.","展示：若你拥有比激活佣兵数量更多的金币，+1威力。否则，+1速度。
+开始：前进1。
+命中：回收2金币。",active,激活,生效,规则书·并列,"展示：若你拥有比生效佣兵数量更多的金币，+1威力。否则，+1速度。
+开始：前进1。
+命中：回收2金币。",另有「先手玩家」义，须看是否 Active Player,27杰拉德,22
+3003,斗士卡表,"Hit: Push 1–2.
+End: Advance 1–3. If the Opponent is adjacent to you and on an edge of the arena, regain 2 Gold","命中：击退1-2.
+结束：前进1-3。若对手与你相邻且处于战场的边缘格，回收2金币。",push,击退,推动,规则书,"命中：推动1-2.
+结束：前进1-3。若对手与你相邻且处于战场的边缘格，回收2金币。",已改,27杰拉德,34
+3004,斗士卡表,"Reveal: If you have more Gold than active Mercenaries, Armor 2. Otherwise, +4 Guard.
+Before, Optional: Pull 1.","展示：若你拥有比激活佣兵数量更多的金币，护甲2。否则，+4韧性。
+前置，可选：拉动1",active,激活,生效,规则书·并列,"展示：若你拥有比生效佣兵数量更多的金币，护甲2。否则，+4韧性。
+前置，可选：拉动1",另有「先手玩家」义，须看是否 Active Player,27杰拉德,35
+3005,斗士卡表,"Reveal: If you have more Gold than active Mercenaries, +1 Power. Otherwise, +1 Priority.
+Start: Advance 1.
+Hit: Regain 2 Gold.","展示：若你拥有比激活佣兵数量更多的金币，+1威力。否则，+1速度。
+开始：前进1。
+命中：回收2金币。",active,激活,生效,规则书·并列,"展示：若你拥有比生效佣兵数量更多的金币，+1威力。否则，+1速度。
+开始：前进1。
+命中：回收2金币。",另有「先手玩家」义，须看是否 Active Player,27杰拉德,36
+3010,斗士卡表,"Gerard has 6 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel",杰拉德拥有6个金币记数物和8张不同的佣兵卡。他可以在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。,counter,记数物,计数物,项目术语表,杰拉德拥有6个金币计数物和8张不同的佣兵卡。他可以在对决中获得金币，并用来雇佣这些佣兵。每一位佣兵都会在对决的剩余时间中提供额外的效果。,已改,27杰拉德,41
+3015,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,27杰拉德,46
+3024,斗士卡表,"Armor 5
+End: Trash this card.","护甲5
+结束：移除本卡。",trash,移除,弃置,项目术语表,"护甲5
+结束：弃置本卡。",牌=弃置／配件=移除，须看宾语,27杰拉德,55
+3040,斗士卡表,Ante: Spend 3 Gold to Push or Pull 1.,投注：支付3金币来击退或拉动1.,push,击退,推动,规则书,投注：支付3金币来推动或拉动1.,已改,27杰拉德,71
+3057,斗士卡表,"Byron has 5 Mask Counters, which alter
+his current life each beat. He loses one Mask
+each time he takes damage.
+Setup: You have a Mask for every 4 life you begin with (round down, use additional counters if necessary). Trash any excess Masks.
+When you take damage, deplete a Mask.
+Start: Your life becomes 3 times the number of Masks you hold, to a minimum of 1.","拜伦拥有5个假面记数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。
+开场：开始时你每有4生命就拥有1假面（向下取整，若有必要就使用额外的记数物）。移除任何多余的假面。
+当你受到伤害时，消耗1假面。
+开始：你的生命变为你所拥有的假面数量（最小为1）乘以3。",counter,记数物,计数物,项目术语表,"拜伦拥有5个假面计数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。
+开场：开始时你每有4生命就拥有1假面（向下取整，若有必要就使用额外的计数物）。移除任何多余的假面。
+当你受到伤害时，消耗1假面。
+开始：你的生命变为你所拥有的假面数量（最小为1）乘以3。",已改,28拜伦,11
+3057,斗士卡表,"Byron has 5 Mask Counters, which alter
+his current life each beat. He loses one Mask
+each time he takes damage.
+Setup: You have a Mask for every 4 life you begin with (round down, use additional counters if necessary). Trash any excess Masks.
+When you take damage, deplete a Mask.
+Start: Your life becomes 3 times the number of Masks you hold, to a minimum of 1.","拜伦拥有5个假面记数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。
+开场：开始时你每有4生命就拥有1假面（向下取整，若有必要就使用额外的记数物）。移除任何多余的假面。
+当你受到伤害时，消耗1假面。
+开始：你的生命变为你所拥有的假面数量（最小为1）乘以3。",setup,开场,初始设置,DEV,"拜伦拥有5个假面计数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。
+初始设置：开始时你每有4生命就拥有1假面（向下取整，若有必要就使用额外的计数物）。移除任何多余的假面。
+当你受到伤害时，消耗1假面。
+开始：你的生命变为你所拥有的假面数量（最小为1）乘以3。",已改,28拜伦,11
+3057,斗士卡表,"Byron has 5 Mask Counters, which alter
+his current life each beat. He loses one Mask
+each time he takes damage.
+Setup: You have a Mask for every 4 life you begin with (round down, use additional counters if necessary). Trash any excess Masks.
+When you take damage, deplete a Mask.
+Start: Your life becomes 3 times the number of Masks you hold, to a minimum of 1.","拜伦拥有5个假面记数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。
+开场：开始时你每有4生命就拥有1假面（向下取整，若有必要就使用额外的记数物）。移除任何多余的假面。
+当你受到伤害时，消耗1假面。
+开始：你的生命变为你所拥有的假面数量（最小为1）乘以3。",trash,移除,弃置,项目术语表,"拜伦拥有5个假面记数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。
+开场：开始时你每有4生命就拥有1假面（向下取整，若有必要就使用额外的记数物）。弃置任何多余的假面。
+当你受到伤害时，消耗1假面。
+开始：你的生命变为你所拥有的假面数量（最小为1）乘以3。",牌=弃置／配件=移除，须看宾语,28拜伦,11
+3066,斗士卡表,"Whenever you would take
+more than 1 damage, take
+1 damage instead.
+Hit, Optional, Range 4: Push
+or Pull the opponent 1–3.","任何时候，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：击退或拉动对手1-3。",push,击退,推动,规则书,"任何时候，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：推动或拉动对手1-3。",已改,28拜伦,20
+3066,斗士卡表,"Whenever you would take
+more than 1 damage, take
+1 damage instead.
+Hit, Optional, Range 4: Push
+or Pull the opponent 1–3.","任何时候，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：击退或拉动对手1-3。",whenever,任何时候,每当,规则书·并列,"每当，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：击退或拉动对手1-3。",句首替换易成「每当，只要」，须改写整句,28拜伦,20
+3070,斗士卡表,"(This attack’s Range is 1~5 and is not modified by any other effect or your Style.)
+Hit, Optional: Push or Pull 1.","（本攻击的距离为1～5，并且不受任何其他效果或你风格的修正。）
+命中，可选：击退或拉动1。",push,击退,推动,规则书,"（本攻击的距离为1～5，并且不受任何其他效果或你风格的修正。）
+命中，可选：推动或拉动1。",已改,28拜伦,24
+3081,斗士卡表,"Whenever you would take more
+than 1 damage, take 1 damage instead.
+Hit, Optional, Range 4: Push
+or Pull the opponent 1–3.","任何时候，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：击退或拉动对手1-3。",push,击退,推动,规则书,"任何时候，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：推动或拉动对手1-3。",已改,28拜伦,35
+3081,斗士卡表,"Whenever you would take more
+than 1 damage, take 1 damage instead.
+Hit, Optional, Range 4: Push
+or Pull the opponent 1–3.","任何时候，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：击退或拉动对手1-3。",whenever,任何时候,每当,规则书·并列,"每当，只要你将要受到超过1伤害，改为受到1伤害。
+命中，可选，距离4：击退或拉动对手1-3。",句首替换易成「每当，只要」，须改写整句,28拜伦,35
+3087,斗士卡表,"Byron has Mask Counters, which alter
+his current life each beat. He loses one
+Mask each time he takes damage.",拜伦拥有假面记数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。,counter,记数物,计数物,项目术语表,拜伦拥有假面计数物，会在每个战节中改变他的当前生命。当他受到伤害时就会失去1个假面。,已改,28拜伦,41
+3089,斗士卡表,"Hit, Optional: Push or Pull 1.",命中，可选：击退或拉动1。,push,击退,推动,规则书,命中，可选：推动或拉动1。,已改,28拜伦,43
+3092,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,28拜伦,46
+3101,斗士卡表,Type: Disruptor / Difficulty: Advanced,类型：干扰型 / 难易度：高级,disruptor,干扰型,扰乱型,规则书,类型：扰乱型 / 难易度：高级,已改,29艾瑞克,6
+3106,斗士卡表,"Arec has 4 distinct Influence Tokens. He uses these to negate triggers on both himself and the Opponent.
+Setup: You have all Influences.
+Limited Ante: Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat.
+• Fear: Prevent Start triggers.
+• Hesitation: Prevent Before and Aftertriggers.
+• Mercy: Prevent Hit and Damage triggers.
+• Determination: Stun Immunity","艾瑞克拥有4个不同的影响指示物。他会使用它们来取消自己与对手两方的触发效果。
+开场：你拥有所有的影响。
+限定投注：使用1个影响。它会影响你与对手两方的风格与招式。被使用的影响在本战节中不能被回收。
+·恐惧：防止开始触发。
+·犹豫：防止前置与后置触发。
+·留情：防止命中与伤害触发。
+·果决：眩晕免疫。",setup,开场,初始设置,DEV,"艾瑞克拥有4个不同的影响指示物。他会使用它们来取消自己与对手两方的触发效果。
+初始设置：你拥有所有的影响。
+限定投注：使用1个影响。它会影响你与对手两方的风格与招式。被使用的影响在本战节中不能被回收。
+·恐惧：防止开始触发。
+·犹豫：防止前置与后置触发。
+·留情：防止命中与伤害触发。
+·果决：眩晕免疫。",已改,29艾瑞克,11
+3107,斗士卡表,AREC ZANE (DISRUPTOR / ADVANCED),艾瑞克·赞恩（干扰型 / 中级）,disruptor,干扰型,扰乱型,规则书,艾瑞克·赞恩（扰乱型 / 中级）,已改,29艾瑞克,12
+3111,斗士卡表,"Start, the Opponent’s
+Base has the same name
+as yours: +0~5 Range.
+Recycle, Range not N/A: Pick up
+the Base paired with this attack.","开始，对手的招式与你同名：+0～5距离。
+循环，距离不为N/A：拿取本攻击所连接的招式。",pick up,拿取,拿起,项目术语表,"开始，对手的招式与你同名：+0～5距离。
+循环，距离不为N/A：拿起本攻击所连接的招式。",已改,29艾瑞克,16
+3119,斗士卡表,"(This attack’s Range is 1~6 and cannot be
+modified by any other effect or your Style.)
+Hit: The Opponent gains
+Stun Immunity.
+Hit: Push or Pull 1.
+Regain an Influence.","（本攻击的距离为1～6，并且不受任何其他效果或你风格的修正。）
+命中：对手获得眩晕免疫。
+命中，可选：击退或拉动1。回收1个影响。",push,击退,推动,规则书,"（本攻击的距离为1～6，并且不受任何其他效果或你风格的修正。）
+命中：对手获得眩晕免疫。
+命中，可选：推动或拉动1。回收1个影响。",已改,29艾瑞克,24
+3125,斗士卡表,"Ignore Guard. You and the Opponent
+ignore the effects of Influence.
+Recycle, hit the Opponent: Trash the
+Opponent’s attack pair. The Opponent
+skips cycling their Discard Piles.","无视韧性。你与对手无视影响的效果。
+循环，命中对手：移除对手的攻击组合。对手不循环他的弃牌堆。",trash,移除,弃置,项目术语表,"无视韧性。你与对手无视影响的效果。
+循环，命中对手：弃置对手的攻击组合。对手不循环他的弃牌堆。",牌=弃置／配件=移除，须看宾语,29艾瑞克,30
+3128,斗士卡表,"Start, the Opponent’s Base has the
+same name as yours: +0~5 Range.
+Recycle, Range not N/A: Pick up
+the Base paired with this attack.","开始，对手的招式与你同名：+0～5距离。
+循环，距离不为N/A：拿取本攻击所连接的招式。",pick up,拿取,拿起,项目术语表,"开始，对手的招式与你同名：+0～5距离。
+循环，距离不为N/A：拿起本攻击所连接的招式。",已改,29艾瑞克,33
+3135,斗士卡表,"Ignore Guard. You and the Opponent
+ignore the effects of Influence.
+Recycle, hit the Opponent: Trash the
+Opponent’s attack pair. The Opponent
+skips cycling their discards.","无视韧性。你与对手无视影响的效果。
+循环，命中对手：移除对手的攻击组合。对手不循环他的弃牌堆。",trash,移除,弃置,项目术语表,"无视韧性。你与对手无视影响的效果。
+循环，命中对手：弃置对手的攻击组合。对手不循环他的弃牌堆。",牌=弃置／配件=移除，须看宾语,29艾瑞克,40
+3138,斗士卡表,"Hit: The Opponent gains
+Stun Immunity.
+Hit: Push or Pull 1. Regain an Influence.","命中：对手获得眩晕免疫。
+命中，可选：击退或拉动1。回收1个影响。",push,击退,推动,规则书,"命中：对手获得眩晕免疫。
+命中，可选：推动或拉动1。回收1个影响。",已改,29艾瑞克,43
+3141,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,29艾瑞克,46
+3161,斗士卡表,Type: Tinkerer / Difficulty: Advanced,类型：工匠型 / 难易度：高级,tinkerer,工匠型,巧匠型,规则书,类型：巧匠型 / 难易度：高级,已改,30克莱夫,6
+3162,斗士卡表,"Clive possesses a wide variety of modules, each of which gives him unique advantages while it is active. When he is stunned, all of his active modules are lost. Take care to defend yourself while building up the ultimate custom robot, and adapt as needed to compensate for foes’ strengths.
+Arm yourself with the best tools and options, adapting to the situation to constantly surprise your rival!","克利夫拥有一套多样化的模块，每一个模块在激活时都会给他带来独特的优势。当他被眩晕时就会失去所有激活的模块，因此在打造终极定制机器人的同时还要注意保护自己，并按需进行调整，以此抵消敌人的强处。
+用最佳的工具和选项来武装自己，根据战况进行调整，不断地给对手带来惊喜！",active,激活,生效,规则书·并列,"克利夫拥有一套多样化的模块，每一个模块在生效时都会给他带来独特的优势。当他被眩晕时就会失去所有生效的模块，因此在打造终极定制机器人的同时还要注意保护自己，并按需进行调整，以此抵消敌人的强处。
+用最佳的工具和选项来武装自己，根据战况进行调整，不断地给对手带来惊喜！",另有「先手玩家」义，须看是否 Active Player,30克莱夫,7
+3166,斗士卡表,"Clive has 8 distinct Module Cards.
+These provide additional stats and triggers
+to his attacks while they are active. When
+he is stunned, he loses all active Modules
+permanently
+Setup: All Modules are inactive.
+Limited Ante: Activate a Module.
+When you are stunned, trash all active
+Modules.","克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。
+开场：所有模块处于无效。
+限定投注：启动1模块。当你被眩晕时，移除所有激活模块。",inactive,无效,失效,规则书·并列,"克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。
+开场：所有模块处于失效。
+限定投注：启动1模块。当你被眩晕时，移除所有激活模块。",已改,30克莱夫,11
+3166,斗士卡表,"Clive has 8 distinct Module Cards.
+These provide additional stats and triggers
+to his attacks while they are active. When
+he is stunned, he loses all active Modules
+permanently
+Setup: All Modules are inactive.
+Limited Ante: Activate a Module.
+When you are stunned, trash all active
+Modules.","克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。
+开场：所有模块处于无效。
+限定投注：启动1模块。当你被眩晕时，移除所有激活模块。",setup,开场,初始设置,DEV,"克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。
+初始设置：所有模块处于失效。
+限定投注：启动1模块。当你被眩晕时，移除所有激活模块。",已改,30克莱夫,11
+3166,斗士卡表,"Clive has 8 distinct Module Cards.
+These provide additional stats and triggers
+to his attacks while they are active. When
+he is stunned, he loses all active Modules
+permanently
+Setup: All Modules are inactive.
+Limited Ante: Activate a Module.
+When you are stunned, trash all active
+Modules.","克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。
+开场：所有模块处于无效。
+限定投注：启动1模块。当你被眩晕时，移除所有激活模块。",active,激活,生效,规则书·并列,"克莱夫拥有8张不同的模块卡。只要它们处于生效，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有生效模块。
+开场：所有模块处于无效。
+限定投注：启动1模块。当你被眩晕时，移除所有生效模块。",另有「先手玩家」义，须看是否 Active Player,30克莱夫,11
+3166,斗士卡表,"Clive has 8 distinct Module Cards.
+These provide additional stats and triggers
+to his attacks while they are active. When
+he is stunned, he loses all active Modules
+permanently
+Setup: All Modules are inactive.
+Limited Ante: Activate a Module.
+When you are stunned, trash all active
+Modules.","克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。
+开场：所有模块处于无效。
+限定投注：启动1模块。当你被眩晕时，移除所有激活模块。",trash,移除,弃置,项目术语表,"克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。
+开场：所有模块处于无效。
+限定投注：启动1模块。当你被眩晕时，弃置所有激活模块。",牌=弃置／配件=移除，须看宾语,30克莱夫,11
+3167,斗士卡表,CLIVE MELMONT (TINKERER / ADVANCED),克莱夫·梅尔蒙特（工匠型 / 高级）,tinkerer,工匠型,巧匠型,规则书,克莱夫·梅尔蒙特（巧匠型 / 高级）,已改,30克莱夫,12
+3173,斗士卡表,"Reveal, 3+ Modules active:
++4 Power and -4 Priority.
+Before: Advance or Retreat 1.","展示，3+激活模块：+4威力与-4速度。
+前置：前进或后退1。",active,激活,生效,规则书·并列,"展示，3+生效模块：+4威力与-4速度。
+前置：前进或后退1。",另有「先手玩家」义，须看是否 Active Player,30克莱夫,18
+3175,斗士卡表,"Start, Optional: Retreat 1.
+Hit: Push or Pull 1.","开始，可选：后退1。
+命中：击退或拉动1。",push,击退,推动,规则书,"开始，可选：后退1。
+命中：推动或拉动1。",已改,30克莱夫,20
+3177,斗士卡表,"When you are stunned,
+for each active Module you
+may spend 3 Force instead
+of trashing that Module.
+Hit, Optional: Trash an active
+Module for +2 Power.","当你被眩晕时，对于每个激活模块，你都可以支付3能量来取代移除该模块。
+命中，可选：移除1激活模块来+2威力。",active,激活,生效,规则书·并列,"当你被眩晕时，对于每个生效模块，你都可以支付3能量来取代移除该模块。
+命中，可选：移除1生效模块来+2威力。",另有「先手玩家」义，须看是否 Active Player,30克莱夫,22
+3177,斗士卡表,"When you are stunned,
+for each active Module you
+may spend 3 Force instead
+of trashing that Module.
+Hit, Optional: Trash an active
+Module for +2 Power.","当你被眩晕时，对于每个激活模块，你都可以支付3能量来取代移除该模块。
+命中，可选：移除1激活模块来+2威力。",trash,移除,弃置,项目术语表,"当你被眩晕时，对于每个激活模块，你都可以支付3能量来取代弃置该模块。
+命中，可选：弃置1激活模块来+2威力。",牌=弃置／配件=移除，须看宾语,30克莱夫,22
+3179,斗士卡表,"Before, 3+ active
+Modules: +2 Power.
+Before, 5+ active
+Modules: +2 Power.
+Hit: Deactivate up to 2 Modules.","前置，3+激活模块：+2威力。
+前置，5+激活模块：+2威力。
+命中：停用最多2模块。",active,激活,生效,规则书·并列,"前置，3+生效模块：+2威力。
+前置，5+生效模块：+2威力。
+命中：停用最多2模块。",另有「先手玩家」义，须看是否 Active Player,30克莱夫,24
+3182,斗士卡表,"Armor 2
+After: Return all trashed
+Modules to play. Deactivate all
+Modules. Activate 2 Modules.","护甲2
+后置：将所有被移除的模块返回到游戏中。停用所有模块。启动2模块。",activate,启动,激活,规则书·并列,"护甲2
+后置：将所有被移除的模块返回到游戏中。停用所有模块。激活2模块。",已改,30克莱夫,27
+3189,斗士卡表,"Reveal, 3+ Modules active:
++4 Power and -4 Priority.
+Before: Advance or Retreat 1.","展示，3+激活模块：+4威力与-4速度。
+前置：前进或后退1。",active,激活,生效,规则书·并列,"展示，3+生效模块：+4威力与-4速度。
+前置：前进或后退1。",另有「先手玩家」义，须看是否 Active Player,30克莱夫,34
+3190,斗士卡表,"Start, Optional: Retreat 1.
+Hit: Push or Pull 1.","开始，可选：后退1。
+命中：击退或拉动1。",push,击退,推动,规则书,"开始，可选：后退1。
+命中：推动或拉动1。",已改,30克莱夫,35
+3191,斗士卡表,"When you are stunned, you may spend
+3 Force instead of trashing Modules.
+Hit, Optional: Trash an active
+Module for +2 Power.","当你被眩晕时，对于每个激活模块，你都可以支付3能量来取代移除该模块。
+命中，可选：移除1激活模块来+2威力。",active,激活,生效,规则书·并列,"当你被眩晕时，对于每个生效模块，你都可以支付3能量来取代移除该模块。
+命中，可选：移除1生效模块来+2威力。",另有「先手玩家」义，须看是否 Active Player,30克莱夫,36
+3191,斗士卡表,"When you are stunned, you may spend
+3 Force instead of trashing Modules.
+Hit, Optional: Trash an active
+Module for +2 Power.","当你被眩晕时，对于每个激活模块，你都可以支付3能量来取代移除该模块。
+命中，可选：移除1激活模块来+2威力。",trash,移除,弃置,项目术语表,"当你被眩晕时，对于每个激活模块，你都可以支付3能量来取代弃置该模块。
+命中，可选：弃置1激活模块来+2威力。",牌=弃置／配件=移除，须看宾语,30克莱夫,36
+3194,斗士卡表,"Armor 2
+After: Return all trashed
+Modules to play. Deactivate all
+Modules. Activate 2 Modules.","护甲2
+后置：将所有被移除的模块返回到游戏中。停用所有模块。启动2模块。",activate,启动,激活,规则书·并列,"护甲2
+后置：将所有被移除的模块返回到游戏中。停用所有模块。激活2模块。",已改,30克莱夫,39
+3196,斗士卡表,"Clive has 8 distinct Module Cards. These provide
+additional stats and triggers to his attacks
+while they are active. When he is stunned,
+he loses all active Modules permanently",克莱夫拥有8张不同的模块卡。只要它们处于激活，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有激活模块。,active,激活,生效,规则书·并列,克莱夫拥有8张不同的模块卡。只要它们处于生效，就能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有生效模块。,另有「先手玩家」义，须看是否 Active Player,30克莱夫,41
+3198,斗士卡表,"Before, 3+ active Modules: +2 Power.
+Before, 5+ active Modules: +2 Power.
+Hit: Deactivate up to 2 Modules.","前置，3+激活模块：+2威力。
+前置，5+激活模块：+2威力。
+命中：停用最多2模块。",active,激活,生效,规则书·并列,"前置，3+生效模块：+2威力。
+前置，5+生效模块：+2威力。
+命中：停用最多2模块。",另有「先手玩家」义，须看是否 Active Player,30克莱夫,43
+3201,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,30克莱夫,46
+3223,斗士卡表,Hit: Push 1.,命中：击退1。,push,击退,推动,规则书,命中：推动1。,已改,30克莱夫,68
+3241,斗士卡表,"ARIA has 3 Droid Markers which assist her in
+combat in various ways. Multiple Droid Markers
+may occupy the same space, and their effects activate when the opponent is near them.
+Setup: Place a Droid Marker in your space.
+The remaining Droids are in your supply.
+When you are hit, if the Opponent is on or
+adjacent to the Dampener, Armor 1.
+Reveal, Opponent on or adjacent to
+Magnetron: +1 Priority.
+Hit, Opponent on or adjacent to Turret:
+Chip 1.","咏叹拥有3个无人机标识物，它们能以各种方式支援她作战。多个无人机标识物可以同处一格，而当对手接近时，它们就会激活效果。
+开场：将1个无人机标识物放置到你的所在格。其余无人机处于你的供应区。
+当你被命中时，若对手位于阻尼器的所在格或相邻格，护甲1。
+展示，对手位于磁控管的所在格或相邻格：+1速度。
+命中，对手位于防卫塔的所在格或相邻格：削命1。",marker,标识物,标记,项目术语表,"咏叹拥有3个无人机标记，它们能以各种方式支援她作战。多个无人机标记可以同处一格，而当对手接近时，它们就会激活效果。
+开场：将1个无人机标记放置到你的所在格。其余无人机处于你的供应区。
+当你被命中时，若对手位于阻尼器的所在格或相邻格，护甲1。
+展示，对手位于磁控管的所在格或相邻格：+1速度。
+命中，对手位于防卫塔的所在格或相邻格：削命1。",已改,31咏叹,11
+3241,斗士卡表,"ARIA has 3 Droid Markers which assist her in
+combat in various ways. Multiple Droid Markers
+may occupy the same space, and their effects activate when the opponent is near them.
+Setup: Place a Droid Marker in your space.
+The remaining Droids are in your supply.
+When you are hit, if the Opponent is on or
+adjacent to the Dampener, Armor 1.
+Reveal, Opponent on or adjacent to
+Magnetron: +1 Priority.
+Hit, Opponent on or adjacent to Turret:
+Chip 1.","咏叹拥有3个无人机标识物，它们能以各种方式支援她作战。多个无人机标识物可以同处一格，而当对手接近时，它们就会激活效果。
+开场：将1个无人机标识物放置到你的所在格。其余无人机处于你的供应区。
+当你被命中时，若对手位于阻尼器的所在格或相邻格，护甲1。
+展示，对手位于磁控管的所在格或相邻格：+1速度。
+命中，对手位于防卫塔的所在格或相邻格：削命1。",setup,开场,初始设置,DEV,"咏叹拥有3个无人机标记，它们能以各种方式支援她作战。多个无人机标记可以同处一格，而当对手接近时，它们就会激活效果。
+初始设置：将1个无人机标记放置到你的所在格。其余无人机处于你的供应区。
+当你被命中时，若对手位于阻尼器的所在格或相邻格，护甲1。
+展示，对手位于磁控管的所在格或相邻格：+1速度。
+命中，对手位于防卫塔的所在格或相邻格：削命1。",已改,31咏叹,11
+3246,斗士卡表,"Hit: The Opponent gains
+Stun Immunity.
+Hit, Range 3: +3 Power.
+Push or Pull 1.
+End: Teleport to any space.","命中：对手获得眩晕免疫。
+命中，距离3：+3威力。击退或拉动1。
+结束：瞬移至任意一格。",push,击退,推动,规则书,"命中：对手获得眩晕免疫。
+命中，距离3：+3威力。推动或拉动1。
+结束：瞬移至任意一格。",已改,31咏叹,16
+3252,斗士卡表,"Reveal, you are on Turret: +2 Power.
+Start: Push or Pull 1 towards
+Magnetron. Otherwise, Push
+or Pull 1–2 if the Opponent
+is on Magnetron.
+After, Optional: Shift a Droid 1.","展示，你位于防卫塔所在格：+2威力。
+开始：向磁控管击退或拉动1，若对手位于磁控管所在格，则改为击退或拉动1-2。
+后置，可选：将1个无人机转移1。",push,击退,推动,规则书,"展示，你位于防卫塔所在格：+2威力。
+开始：向磁控管推动或拉动1，若对手位于磁控管所在格，则改为推动或拉动1-2。
+后置，可选：将1个无人机转移1。",已改,31咏叹,22
+3257,斗士卡表,"Hit: Push or Pull 1–3.
++2 Power each time the opponent
+leaves a Droid’s space.",命中：击退或拉动1-3。对手每离开1个无人机的所在格，你就+2威力。,push,击退,推动,规则书,命中：推动或拉动1-3。对手每离开1个无人机的所在格，你就+2威力。,已改,31咏叹,27
+3260,斗士卡表,"Armor 3
+Start: Trash any number of Droids
+in the Arena or from your Supply
+for +1 Power and +1 Guard
+each for the rest of the duel.","护甲3
+开始：移除战场或你供应区中的任意数量的无人机，每移除1个无人机就在本次对决的剩余时间中+1威力与+1韧性。",trash,移除,弃置,项目术语表,"护甲3
+开始：弃置战场或你供应区中的任意数量的无人机，每弃置1个无人机就在本次对决的剩余时间中+1威力与+1韧性。",牌=弃置／配件=移除，须看宾语,31咏叹,30
+3263,斗士卡表,"Hit: The Opponent gains
+Stun Immunity.
+Hit, Range 3: +3 Power. Push or Pull 1.
+End: Teleport to any space.","命中：对手获得眩晕免疫。
+命中，距离3：+3威力。击退或拉动1。
+结束：瞬移至任意一格。",push,击退,推动,规则书,"命中：对手获得眩晕免疫。
+命中，距离3：+3威力。推动或拉动1。
+结束：瞬移至任意一格。",已改,31咏叹,33
+3266,斗士卡表,"Reveal, you are on Turret: +2 Power.
+Start: Push or Pull 1 towards Magnetron. Otherwise,
+Push or Pull 1–2 if the Opponent is on Magnetron.
+After, Optional: Shift a Droid 1.","展示，你位于防卫塔所在格：+2威力。
+开始：向磁控管击退或拉动1，若对手位于磁控管所在格，则改为击退或拉动1-2。
+后置，可选：将1个无人机转移1。",push,击退,推动,规则书,"展示，你位于防卫塔所在格：+2威力。
+开始：向磁控管推动或拉动1，若对手位于磁控管所在格，则改为推动或拉动1-2。
+后置，可选：将1个无人机转移1。",已改,31咏叹,36
+3269,斗士卡表,"Hit: Push or Pull 1–3. +2 Power
+each time the Opponent leaves
+a Droid’s space.",命中：击退或拉动1-3。对手每离开1个无人机的所在格，你就+2威力。,push,击退,推动,规则书,命中：推动或拉动1-3。对手每离开1个无人机的所在格，你就+2威力。,已改,31咏叹,39
+3270,斗士卡表,"Armor 3
+Start: Trash any number of Droids
+for +1 Power and +1 Guard
+each for the rest of the duel.","护甲3
+开始：移除战场或你供应区中的任意数量的无人机，每移除1个无人机就在本次对决的剩余时间中+1威力与+1韧性。",trash,移除,弃置,项目术语表,"护甲3
+开始：弃置战场或你供应区中的任意数量的无人机，每弃置1个无人机就在本次对决的剩余时间中+1威力与+1韧性。",牌=弃置／配件=移除，须看宾语,31咏叹,40
+3271,斗士卡表,"ARIA has 3 Droid Markers which assist her in
+combat in various ways. Multiple Droid Markers
+may occupy the same space, and their effects
+activate when the Opponent is near them.
+Turret Droid: Inflicts Chip 1.
+Magnetron Droid: Grants +1 Priority.
+Dampener Droid: Grants Armor 1.","咏叹拥有3个无人机标识物，它们能以各种方式支援她作战。多个无人机标识物可以同处一格，而当对手接近时，它们就会激活效果。
+磁控管：获得+1速度。
+防卫塔：造成削命1。
+阻尼器：获得护甲1。",marker,标识物,标记,项目术语表,"咏叹拥有3个无人机标记，它们能以各种方式支援她作战。多个无人机标记可以同处一格，而当对手接近时，它们就会激活效果。
+磁控管：获得+1速度。
+防卫塔：造成削命1。
+阻尼器：获得护甲1。",已改,31咏叹,41
+3276,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,31咏叹,46
+3295,斗士卡表,"Alexian has 3 Chivalry tokens. He
+accumulates these when he hits opponents,
+and the opponents can ante them to gain
+bonuses.
+Setup: You have 1 Chivalry. Deplete all
+remaining Chivalry.
+[Opponent] Ante: Spend one of
+Alexian’s Chivalry for +1 Power and
++1 Priority.
+Hit: Regain a Chivalry.","亚历克希安拥有3个骑士精神指示物。当他命中对手时，这些指示物就会增加，同时对手可以投注它们来获得强化。
+开场：你拥有1骑士精神。消耗其余骑士精神。
+[对手]投注：支付亚历克希安的1个骑士精神来+1威力与+1速度。
+命中：回收1个骑士精神。",setup,开场,初始设置,DEV,"亚历克希安拥有3个骑士精神指示物。当他命中对手时，这些指示物就会增加，同时对手可以投注它们来获得强化。
+初始设置：你拥有1骑士精神。消耗其余骑士精神。
+[对手]投注：支付亚历克希安的1个骑士精神来+1威力与+1速度。
+命中：回收1个骑士精神。",已改,32亚历克希安,11
+3308,斗士卡表,"Stun Immunity, Armor 2
+Hit, Optional: Push 1–3.
+End: Regain 1 Chivalry.","眩晕免疫，护甲2
+命中，可选：击退1-3。
+结束：回收1骑士精神。",push,击退,推动,规则书,"眩晕免疫，护甲2
+命中，可选：推动1-3。
+结束：回收1骑士精神。",已改,32亚历克希安,24
+3327,斗士卡表,"Stun Immunity, Armor 2
+Hit, Optional: Push 1–3.
+End: Regain 1 Chivalry.","眩晕免疫，护甲2
+命中，可选：击退1-3。
+结束：回收1骑士精神。",push,击退,推动,规则书,"眩晕免疫，护甲2
+命中，可选：推动1-3。
+结束：回收1骑士精神。",已改,32亚历克希安,43
+3330,斗士卡表,Hit: Push or Pull 1.,命中：击退或拉动1。,push,击退,推动,规则书,命中：推动或拉动1。,已改,32亚历克希安,46

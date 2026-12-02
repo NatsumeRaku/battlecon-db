@@ -1,0 +1,33 @@
+{
+ "id": "020507",
+ "name": "Heartless",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "+2 Power",
+   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb>, <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "Ignore Armor",
+   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb>, <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Armor 4",
+   "text": "<r-b>Damage:</r-b> <b>Armor 4</b>."
+  }
+ ],
+ "source": "Official Card"
+}

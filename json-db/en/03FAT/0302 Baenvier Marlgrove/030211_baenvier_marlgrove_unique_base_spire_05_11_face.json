@@ -1,0 +1,27 @@
+{
+ "id": "030211",
+ "name": "Spire",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "3~5*",
+  "power": 4,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 3~5 and cannot be modified by your Style or other effects.)",
+   "text": "(<i>This attack's Range is <i-sb>3~5</i-sb> and cannot be modified by your Style or other effects.</i>)"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to a space adjacent to the Opponent",
+   "text": "<r-b>Hit:</r-b> Teleport to a space adjacent to the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

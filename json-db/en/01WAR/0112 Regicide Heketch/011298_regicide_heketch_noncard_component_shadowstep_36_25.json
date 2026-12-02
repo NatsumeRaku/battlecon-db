@@ -1,0 +1,10 @@
+{
+ "id": "011298",
+ "name": "Shadowstep",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "Use Shadowstep (<i-sb>+3 Priority</i-sb>. Teleport to any space adjacent to the Opponent.)",
+ "source": "Official Card (TTS Mod)"
+}

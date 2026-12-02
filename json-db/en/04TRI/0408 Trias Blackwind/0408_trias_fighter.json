@@ -1,0 +1,27 @@
+{
+ "id": "0408",
+ "name": "Trias",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "EMBELLISH",
+ "full_name": "Trias Blackwind",
+ "title": "The One and Only",
+ "component_list": [
+  "040801b",
+  "040805",
+  "040805b",
+  "040806",
+  "040807",
+  "040808",
+  "040809",
+  "040810",
+  "040811",
+  "040812",
+  "040813",
+  "040814",
+  "040899"
+ ]
+}

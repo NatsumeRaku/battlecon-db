@@ -1,0 +1,25 @@
+{
+ "id": "0219",
+ "name": "Kaija",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Infestation",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "[blank]",
+ "full_name": "Kaija Septie Salix",
+ "title": "Forest Guardian",
+ "fighting_styles": "Brawler",
+ "level": "Intermediate",
+ "component_list": [
+  "021903b",
+  "021904",
+  "021905",
+  "021906",
+  "021907",
+  "021908",
+  "021909",
+  "021910",
+  "021998",
+  "021999"
+ ]
+}

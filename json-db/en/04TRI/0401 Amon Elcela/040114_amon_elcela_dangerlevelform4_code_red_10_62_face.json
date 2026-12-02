@@ -1,0 +1,26 @@
+{
+ "id": "040114",
+ "name": "Code Red",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+2",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "“Field breach! Initializing emergency response.”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot be Pushed or Pulled",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent has +3 Power",
+   "text": "<gy-b>Reveal:</gy-b> The Opponent has <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

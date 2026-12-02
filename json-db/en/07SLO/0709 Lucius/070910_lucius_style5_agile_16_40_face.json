@@ -1,0 +1,27 @@
+{
+ "id": "070910",
+ "name": "Agile",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 2~3",
+   "text": "Avoid attacks at Range 2~3."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

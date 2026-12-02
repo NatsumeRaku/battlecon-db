@@ -1,0 +1,27 @@
+{
+ "id": "022908",
+ "name": "Snapback",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "<i-sb>Locked On</i-sb>",
+   "effect": "The opponent cannot Advance or Retreat",
+   "text": "<g-b>Start, <i-sb>Locked On</i-sb>:</g-b> The opponent cannot Advance or Retreat."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1–2",
+   "text": "<bl-b>After:</bl-b> Retreat 1–2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

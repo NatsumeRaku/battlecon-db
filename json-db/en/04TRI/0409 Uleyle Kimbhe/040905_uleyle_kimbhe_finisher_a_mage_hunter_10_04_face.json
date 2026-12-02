@@ -1,0 +1,26 @@
+{
+ "id": "040905",
+ "name": "Mage Hunter",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "X",
+  "power": 9,
+  "speed": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "“There was only one end to this fight!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is on the Staff",
+   "text": "X is on the <i-sb>Staff</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040905b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

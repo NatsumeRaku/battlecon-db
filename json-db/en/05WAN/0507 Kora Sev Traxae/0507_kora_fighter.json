@@ -1,0 +1,20 @@
+{
+ "id": "0507",
+ "name": "Kora",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "DESERT'S EMBRACE",
+ "full_name": "Kora Sev Traxae",
+ "component_list": [
+  "050701b",
+  "050708",
+  "050708b",
+  "050709",
+  "050710",
+  "050711",
+  "050713",
+  "050714",
+  "050798",
+  "050799"
+ ]
+}

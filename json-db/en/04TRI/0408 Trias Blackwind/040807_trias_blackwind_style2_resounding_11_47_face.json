@@ -1,0 +1,27 @@
+{
+ "id": "040807",
+ "name": "Resounding",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>Ignore Armor</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "Range 1",
+   "effect": "Push 1-2",
+   "text": "<g-b>Start, Range 1:</g-b> Push 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

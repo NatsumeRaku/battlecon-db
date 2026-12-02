@@ -1,0 +1,27 @@
+{
+ "id": "010106",
+ "name": "Hydraulic",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  }
+ ],
+ "source": "TTS Official Mod"
+}

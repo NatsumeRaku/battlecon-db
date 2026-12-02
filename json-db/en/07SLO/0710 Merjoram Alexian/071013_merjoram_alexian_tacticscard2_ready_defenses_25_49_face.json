@@ -1,0 +1,17 @@
+{
+ "id": "071013",
+ "name": "Ready Defenses",
+ "category": "Tactics Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": "“It’s going to take more than that to stop me!”",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 2 if your printed Power is less than the Opponent",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>Armor 2</i-sb> if your printed Power is less than the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

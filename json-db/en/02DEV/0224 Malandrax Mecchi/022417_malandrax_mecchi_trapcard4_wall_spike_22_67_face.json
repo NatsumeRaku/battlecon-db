@@ -1,0 +1,22 @@
+{
+ "id": "022417",
+ "name": "Wall Spike Trap",
+ "category": "Trap Card",
+ "stats": {},
+ "flavor": "\"Perhaps now you see my point...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent enters a space at the edge of the arena",
+   "text": "<p-b>Trigger:</p-b> The Opponent enters a space at the edge of the arena."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Chip 2",
+   "text": "<b>Spring:</b> Chip 2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

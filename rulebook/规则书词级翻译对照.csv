@@ -1,0 +1,843 @@
+﻿id,分类,英文词/短语,中文译法,中文出处,英文出处,类型,直译参照,备注/依据,检索别名
+001,术语,single combat,一决胜负,A p3,3,意译改写,单人对决,概览句；非术语,对决
+002,术语,commit their resources,投入自己的资源,A p3,3,意译改写,投入资源,战斗流程描述,投入
+003,术语,play out,依次执行,A p3,3,意译改写,展开,攻击结算,执行
+004,术语,land (an attack),命中,A p3/p23,3/23,约定术语,着陆,攻击判定核心词；全文统一译「命中」,命中|land|hit
+005,术语,Knock out,击倒,A p3,3,意译改写,击晕,与「击败/消灭」区分,击倒|KO
+006,术语,Unique Ability (UA),特有技能（特技）,A p4/p10,4/10,约定术语,独特能力,简称「特技」；角色卡类与术语以此为准,UA|特技|特有技能牌
+007,句型,powers no other fighter has,与众不同,A p4,4,中文漏译/偏移,其他斗士不具备的力量,中文 A 册未译出该从句，仅保留「与众不同」,特有技能
+008,术语,special materials,特殊配件,A p4,4,意译改写,特殊材料,materials 在规则书中统一作「配件」,配件|materials
+009,术语,Styles,风格,A p4/p8,4/8,约定术语,式样,红色牌背；与招式配对,风格|Style
+010,术语,Bases,招式,A p4/p8,4/8,约定术语,基础牌,蓝色牌背；旧词「基础」全库禁用,招式|Base
+011,术语,Attack Pair,攻击组合,A p4,4,约定术语,攻击对,风格+招式,攻击组合|pair
+012,术语,beats (rounds),回合,A p4 起全篇,4 起全篇,约定术语,节拍/轮,beat 与 round 中文同译「回合」,回合|beat|round
+013,句型,Novice / Intermediate / Advanced,初级／中级／高级,A p4,4,约定术语,新手/进阶/高阶,UA 复杂度分级，非强度分级,初级|中级|高级|复杂度
+014,术语,class,类型,A p5,5,约定术语,职业,六类斗士类型的字段；与复杂度无关,类型|斗士类型|class
+015,术语,kit,套件,A p5/p8,5/8,意译改写,成套组件,专属于一名斗士的全部卡牌与配件,套件|角色套件
+016,术语,Slugger,强攻型,A p5,5,意译改写,重击手,原页图证：SLUGGER；非字面译,强攻型|Slugger
+017,术语,Tactician,战术型,A p5,5,意译改写,战术家,原页图证：TACTICIAN,战术型|Tactician
+018,术语,Mage,法师型,A p5,5,意译改写,法师,原页图证：MAGE；OCR 曾误读为 M age,法师型|Mage
+019,术语,Disruptor,扰乱型,A p5,5,意译改写,破坏者,原页图证：DISRUPTOR；OCR 曾误读 Dissrupttor,扰乱型|Disruptor
+020,术语,Brawler,格斗型,A p5,5,意译改写,斗殴者,原页图证：BRAWLER,格斗型|Brawler
+021,术语,Tinkerer,巧匠型,A p5,5,意译改写,修补匠,原页图证：TINKERER,巧匠型|Tinkerer
+022,术语,timing,时间点,A p6,6,约定术语,时机,时点封闭集的「时间点」字段,时间点|timing
+023,术语,Reveal,展示,A p6,6,约定术语,揭示,八时点之一，先于速度结算,展示|Reveal
+024,术语,Start,开始,A p6,6,约定术语,启动,八时点之一,开始|Start
+025,术语,Before,前置,A p6,6,约定术语,之前,八时点之一；非「前」,前置|Before
+026,术语,Hit,命中,A p6,6,约定术语,击中,八时点之一，伤害前,命中|Hit
+027,术语,Damage,伤害,A p6,6,约定术语,损害,八时点之一，造成伤害后,伤害|Damage
+028,术语,After,后置,A p6,6,约定术语,之后,八时点之一；非「后」,后置|After
+029,术语,End,结束,A p6,6,约定术语,终结,八时点之一,结束|End
+030,术语,Recycle,循环,A p6,6,约定术语,回收,八时点之一；亦为弃牌堆轮转机制,循环|Recycle
+031,术语,In-Time Triggers,即时触发,A p6,6,意译改写,即时性触发,紫色字体；含「当/每当」,即时触发|In-Time
+032,术语,Conditionals,条件,A p6,6,约定术语,条件句,挂灰底,条件|conditional
+033,句型,held Frost / Frost Counters,拥有冰霜／冰霜计数物,A p6,6,意译改写,持有冰霜,held→拥有,冰霜|held
+034,术语,Optional,可选,A p7,7,约定术语,任选,触发默认强制，标注 Optional 才可跳过,可选|Optional
+035,术语,Eliminate the Opponent,击败对手,A p7,7,一词多译,消灭对手,同词 p30 'Eliminate a Fighter' 译「消灭」,击败|消灭|eliminate
+036,术语,Unique Base,独有招式,A p8/p10,8/10,约定术语,独特基础牌,非「专属招式」通用写法见项目规范,独有招式|Unique Base|专属招式
+037,术语,Switch,变招,A p8/p12,8/12,约定术语,切换,所有斗士共用的风格,变招|Switch
+038,术语,speed (in prose),速度,A p9,8/9,多词一译,速度,正文 speed 与数值 Priority 同译「速度」；卡面 Priority 钦定「速度」，禁「先攻」,速度|Priority|speed
+039,术语,stats,数值,A p9,9,约定术语,统计数据,距离/威力/速度/韧性合计,数值|stats
+040,句型,Range / Power / Priority / Guard,距离／威力／速度／韧性,A p9,9,约定术语,射程/力量/优先/防御,四项数值钦定译名；Priority 禁「先攻」,距离|威力|速度|韧性|Range|Power|Priority|Guard
+041,术语,Name,名称,A p9,9,约定术语,名字,卡面八部位之一,名称|卡名
+042,术语,Nametag,名签,A p9,9,意译改写,姓名标签,卡面八部位之一，新词,名签|Nametag
+043,术语,Watermark,水印,A p9,9,约定术语,水印,中文版用「4」符号；英文版用「●+三字母」，属版式差异,水印|Watermark
+044,术语,typical game rules,默认游戏规则,A p10,10,意译改写,典型游戏规则,typical→默认,默认规则
+045,术语,applied during every beat,每个回合中都能使用,A p10,10,意译改写,每回合被应用,applied→使用,使用|applied
+046,术语,Finisher,终结技,A p11,11,约定术语,完结技,双面卡，取代整个攻击组合,终结技|Finisher
+047,术语,open-information game,信息公开的游戏,A p11,11,意译改写,开放信息游戏,固定表达,信息公开
+048,句型,primarily for the benefit of your opponent,以便你的对手速查之用,A p11,11,意译改写,主要为对手的利益,参考牌用途,参考牌
+049,术语,Switch Style,变招风格,A p12,12,约定术语,切换风格,发动终结技或生成能量,变招风格|Switch Style
+050,术语,generates extra Force,生成额外能量,A p12,12,意译改写,产生额外力,generates→生成,生成|generates
+051,术语,Overloads,超载,A p12/p17,12/17,约定术语,过载,三种板块；每回合每种一次,超载|Overload
+052,术语,Overload Tiles,超载板块,A p12/B p17,12/17,约定术语,超载板块,中文 p18 流程图另作「超载指示物」,超载板块|Overload Tiles
+053,术语,Overload Tokens,超载指示物,B p18,18,一词多译,超载代币,与 Overload Tiles 中文不同，依原文区分,超载指示物|Overload Tokens
+054,术语,trashing 2 Force,支付能量计数物／移除2能量,A p12/B p19,12/19,一词多译,销毁2力,正文作「支付」、卡图与投注段作「移除」,trash|支付|移除|能量
+055,句型,Force that you trash ... is never returned,（中文未译出「永不返回」）,A p12,12,中文漏译/偏移,被销毁的力移出游戏且永不返回,中文 p14 以「移除=放回游戏盒」定义为准；中文优先,永不返回|trash
+056,术语,Force Counters,能量计数物,A p12,12,约定术语,力量计数物,兼作对决计时器,能量|Force|计数物
+057,句型,form the clock for a duel,用作对决的计时器,A p12,12,意译改写,构成对决时钟,固定表达,计时器
+058,术语,Life Counters,生命计数物,A p12,12,约定术语,生命代币,初始通常 20,生命|Life
+059,术语,Active/Reactive Cards,先手／后手玩家牌,A p13,13,意译改写,主动/被动牌,Cards 具体化为「玩家牌」,先手玩家|后手玩家|Active|Reactive
+060,术语,Super/Ultra Reference,超级／终极参考牌,A p13,13,约定术语,超级/终极参考卡,多人模式劣势方使用,超级|终极|参考牌
+061,术语,Revenge Reference,复仇参考牌,A p13,13,约定术语,复仇参考卡,队友被击败后加入,复仇参考牌|Revenge
+062,术语,Standups,立像,A p13,13,意译改写,站立牌,斗士战场位置标记,立像|Standup
+063,句型,Supply Area / Depletion Area,供应区／消耗区,A p14,14,约定术语,补给区/耗尽区,指示物与计数物的两个区域,供应区|消耗区|Supply|Depletion
+064,术语,innate effects,固有效果,A p14,14,意译改写,内在效果,印刷在指示物上的效果,固有效果|innate
+065,术语,Regain,回收,A p14,14,约定术语,重获,消耗区→供应区；生命处另译「回复」,回收|Regain|回复
+066,术语,Spend,支付,A p14,14,约定术语,花费,供应区→消耗区,支付|Spend
+067,术语,Deplete,消耗,A p14,14,约定术语,耗尽,与 Spend 同去向但中文用词不同,消耗|Deplete
+068,术语,Use (a token),使用,A p14,14,约定术语,使用,获得固有效果后移入消耗区,使用|Use
+069,术语,Trash (token/counter),移除,A p14,14,约定术语,销毁,放回游戏盒；卡片/标记物同样译「移除」,移除|Trash
+070,术语,shared pool,公共堆,A p14,14,意译改写,共享池,获得能量时从此拿取,公共堆|shared pool
+071,术语,Markers,标记物,A p15,15,约定术语,标记,正方形；不阻碍移动,标记物|Marker
+072,句型,Place / Shift / Withdraw / Trash (marker),放置／转移／撤回／移除,A p15,15,约定术语,放置/移动/收回/销毁,标记物四操作钦定译名,放置|转移|撤回|移除|marker
+073,术语,active / inactive,生效／失效,A p15,15,约定术语,激活的/未激活的,特殊卡两种状态,生效|失效|active|inactive
+074,术语,Activate / Deactivate,激活／停用,A p15,15,约定术语,启动/关闭,与状态「生效/失效」区分,激活|停用|Activate|Deactivate
+075,术语,Forms,形态,A p15,15,约定术语,形式,排他性特殊卡,形态|Form
+076,术语,Become (a form),变为,A p15,15,约定术语,成为,形态专用动词,变为|Become
+077,术语,Fighter Setup,斗士初始设置,A p16,16,约定术语,斗士设置,秘密且同时进行,初始设置|Setup
+078,术语,Board,战场,A p16/B p17,16/17,约定术语,棋盘,多人版为 9 格,战场|Board|arena
+079,术语,Active Player Marker,先手玩家牌,B p17,17,意译改写,先手玩家指示物,Marker 此处译「牌」,先手玩家牌|Marker
+080,句型,Power Up! / Defense Up! / Speed Up!,威力强化！／韧性强化！／速度强化！,B p17,17,意译改写,防御强化！,Defense→韧性，非「防御强化」,威力强化|韧性强化|速度强化|Defense Up
+081,术语,retrieve,拿回,B p17,17,意译改写,取回,弃牌堆2最先被拿回,拿回|retrieve
+082,术语,Set,设置,B p18,18,约定术语,布置,回合第一阶段,设置|Set
+083,术语,Ante,投注,B p18/p19,18/19,约定术语,下注,始终可选，且不是触发,投注|Ante
+084,术语,pass,跳过,B p19,19,约定术语,过,连续两次跳过进入展示,跳过|pass
+085,术语,Limited Ante,限定投注,B p19,19,约定术语,限制性下注,每回合仅一次,限定投注|Limited Ante
+086,术语,[Opponent] antes,【对手】投注,B p19,19,约定术语,对手下注,仅对手可用,对手投注|Opponent
+087,术语,Clash,激斗,B p20,20,约定术语,冲突,旧译「冲突」已废弃；速度相同时触发,激斗|Clash|冲突
+088,术语,Reveal Step,展示阶段,B p20,20,约定术语,展示步骤,Step 在中文多译「阶段」,展示阶段|Reveal Step
+089,术语,passive special abilities,被动特殊能力,B p20,20,约定术语,被动特能,速度修正来源之一,被动特殊能力
+090,术语,tiebreaker,破局,B p21,21,约定术语,平局决胜,▲标记；非「决胜/先攻」,破局|tiebreaker|▲
+091,术语,wins the tie,赢得平手,B p21,21,意译改写,赢得平局,与「激斗」互斥,平手|tie
+092,术语,retains this status,保留先手玩家牌,B p21,21,意译改写,保留该状态,status 具体化为先手玩家牌,先手玩家牌|status
+093,术语,dodge incoming attacks,躲避对手的攻击,B p22,22,意译改写,闪避来袭攻击,教学文本,躲避
+094,术语,get your attacks through,让你的攻击得以执行,B p22,22,意译改写,使攻击通过,教学文本,攻击得以执行
+095,术语,Check Range,检查距离,B p23,23,约定术语,检查射程,攻击五步之一,检查距离|Check Range
+096,术语,space 0,第0格,B p23,23,约定术语,0号空间,玩家当前所在格,第0格|space
+097,术语,negate the hit,取消这次命中,B p23,23,意译改写,否定命中,伤害前的移动不取消命中,取消命中
+098,术语,Armor,护甲,B p23/p30,23/30,约定术语,盔甲,减伤后被消耗,护甲|Armor
+099,术语,lose that Armor,失去该护甲,B p23,23,直译但易混,失去那护甲,与配件的「消耗/移除」不同,失去护甲
+100,术语,the remaining player,存活玩家,B p23,23,意译改写,剩余的玩家,生命归零时立即结束,存活玩家
+101,术语,second (outermost) Discard Pile,弃牌堆2（最远的弃牌堆）,B p24,24,意译改写,第二个（最外层）弃牌堆,outermost→最远,弃牌堆2|outermost
+102,术语,trash any excess,移除超出的能量,B p24,24,意译改写,销毁多余部分,超过 10 能量时,移除|trash
+103,术语,Recycling Finishers,终结技的循环,B p24,24,约定术语,终结技回收,使用后跳弃牌堆循环,终结技循环
+104,术语,Time Over,超时,B p25,25,约定术语,时间到,能量堆空后的最终回合,超时|Time Over
+105,术语,entitled to,应得的数目,B p25,25,意译改写,有权获得的,超时补足能量,应得
+106,术语,Next Beat,下一个回合,B p25,25,约定术语,下一节拍,回到设置阶段,下一回合
+107,句型,past the edges of the arena,越过战场边缘,B p26,26,约定术语,越过竞技场边界,arena→战场,战场边缘|arena
+108,术语,hop over opponents,跳过对手的所在格,B p26,26,意译改写,跃过对手,不计入移动格数,跳过|hop over
+109,句型,moving under your own power,被你自己的能力移动,B p26,26,意译改写,靠自身力量移动,「移动过/不能移动」判定包含被移动,移动过
+110,术语,Advance,前进,B p27,27,约定术语,推进,可越过对手以拉开距离,前进|Advance
+111,术语,Retreat,后退,B p27,27,约定术语,撤退,远离对手,后退|Retreat
+112,术语,Pull,拉动,B p28,28,约定术语,拉,使对手接近，可越过你,拉动|Pull
+113,术语,Push,推动,B p28,28,约定术语,推,使对手远离,推动|Push
+114,术语,back wall,后面的战场边缘,B p28,28,意译改写,后墙,wall→战场边缘,战场边缘|wall
+115,术语,Close,逼近,B p29,29,约定术语,接近,尽可能前进但不越过对手,逼近|Close
+116,术语,Teleport,瞬移,B p29,29,约定术语,传送,不进入中间格,瞬移|Teleport
+117,术语,Wisps,魂奴,B p29,29,意译改写,鬼火,维基尔配件，音意兼顾,魂奴|Wisp
+118,术语,consumed (Armor),被消耗,B p30,30,一词多译,被用尽,同词 used up p31 也译「消耗」,消耗|consumed|used up
+119,术语,Avoid Attacks,回避攻击,B p30,30,约定术语,避免攻击,优先于条件与特殊命中,回避|Avoid
+120,术语,Become Active Player,成为先手玩家,B p30,30,约定术语,成为主动玩家,多人按速度排后手,成为先手玩家
+121,术语,status card,玩家牌,B p30,30,意译改写,状态牌,Active Player status card→先手玩家牌,玩家牌|status card
+122,术语,Conditional Triggers,条件触发,B p30,30,约定术语,附条件触发,条件不满足则跳过,条件触发
+123,术语,Chip X,削命X,B p30,30,约定术语,碎片伤害X,非伤害、不眩晕、不被护甲减；最低留1,削命|Chip
+124,术语,Discard Styles/Bases,弃置风格／招式,B p30,30,约定术语,丢弃风格/招式,discard→弃置；与「弃牌堆」区分,弃置|discard
+125,术语,Set Step,设置步骤,B p30,30,约定术语,布置步骤,无手牌时弃牌堆再循环,设置步骤
+126,术语,Eliminate a Fighter,消灭一名斗士,B p30,30,一词多译,消灭斗士,同词 p7 'Eliminate the Opponent' 译「击败」,消灭|击败|eliminate
+127,术语,Fixed Stat (*),固定数值（*）,B p30,30,约定术语,固定数据,无视所有修正，含另一半卡；英文索引误作 Fixed Range,固定数值|Fixed Stat|*
+128,术语,Ignore Armor,无视护甲,B p30,30,约定术语,忽略护甲,护甲视为0且不被用尽,无视护甲|Ignore Armor
+129,术语,used up,消耗,B p31,31,一词多译,用尽,英文 special 括注；中文沿用「消耗」,消耗|used up
+130,术语,Ignore Guard,无视韧性,B p31/C p31,31,约定术语,忽略防御,韧性视为0；中文索引页码误作4，英文索引误作38,无视韧性|Ignore Guard
+131,术语,N/A Range or Power,N/A距离或威力,B p31/C p31,31,约定术语,不适用,检查数值时按0；禁改写 N/A,N/A|距离|威力
+132,术语,overwriting,覆盖,B p31,31,意译改写,改写,特殊效果覆盖 N/A,覆盖
+133,术语,Pick Up Styles/Bases,拿起风格／招式,B p31/C p31,31,约定术语,拾取,pick up 另译「拿取/拿回」,拿起|Pick Up
+134,术语,Perform a Trigger,执行一个触发,B p31/C p31,31,约定术语,执行触发,perform→执行,执行|Perform
+135,术语,Regain Life,回复生命,B p31/C p31,31,一词多译,重获生命,Regain 在指示物处译「回收」,回复|回收|Regain
+136,术语,targeted fighters,触发这项效果的斗士,B p31/C p31,31,中文漏译/偏移,目标斗士,英文为 targeted fighters，中文收窄为触发者；裁定以中文为准,回复生命|targeted
+137,术语,Spend Life/Counters,支付生命／计数物,B p31/C p31,31,约定术语,花费生命,不能支付最后一点生命,支付|Spend
+138,术语,in your supply,在你供应堆中,B p31/C p31,31,多词一译,在你的供应区中,p14 作「供应区」，此处作「供应堆」；C 册已挂账对账,供应堆|供应区|supply
+139,术语,Stat becomes X,数值变为X,B p31/C p31,31,约定术语,数据变为X,无视印刷值与所有修正,数值变为X|Stat
+140,术语,Stun Immunity,眩晕免疫,B p31/C p31,31,约定术语,眩晕免疫,护盾图标替代韧性，按0计,眩晕免疫|Stun Immunity|🛡
+141,术语,Shield,护盾图标,B p31,31,意译改写,盾,替代韧性数值,护盾|Shield
+142,术语,Vulnerable,脆弱,B p31/C p31,31,约定术语,易受伤的,无视护甲与韧性；非「虚弱」,脆弱|Vulnerable
+143,术语,You/Opponent is Stunned,你／对手被眩晕,B p31/C p31,31,约定术语,被击晕,穿护甲韧性，不穿眩晕免疫,被眩晕|Stunned
+144,术语,unoccupied space,未占据格,B p31/C p31,31,中文增补,未被占据的空间,英文 v4.2 p31 与索引均无此条；中文版独有,未占据格|unoccupied
+145,术语,retrieve (removed component),取回,B p31/C p31,31,中文增补,取回,英文 p31 与索引均无此条；中文版独有,取回|retrieve
+146,术语,printed (value),印刷（数值）,B p31/C p31,31,中文增补,印刷值,中文版将英文 'printed values' 括注独立成词条,印刷|printed
+147,术语,Multiplayer Rules,多人模式的规则,B p32,32,约定术语,多人游戏规则,3~4 人,多人模式|multiplayer
+148,术语,Teams Share Force,团队共享能量,B p33,33,约定术语,队伍共享力,全员共享能量池,团队共享能量
+149,术语,Determining Priority,确定速度,B p33,33,约定术语,决定优先级,多人模式无激斗,确定速度|Priority
+150,术语,tiebreak,破局,B p33,33,一词多译,决胜,英文动词，中文作名词术语,破局|tiebreak
+151,术语,Targeting Attacks / Triggers,攻击的目标／触发的目标,B p33,33,约定术语,攻击/触发目标,「对手」在多人中按最近敌人判定,目标|targeting
+152,术语,balance the odds,平衡游戏,B p34,34,意译改写,平衡胜率,劣势方使用超级/终极斗士,平衡游戏
+153,术语,9-space board,9格战场版图,B p34,34,约定术语,9格棋盘,2人板背面,9格战场
+154,术语,Force Pool,能量计数物堆,B p34,34,意译改写,力池,Pool→计数物堆,能量池|Force Pool
+155,术语,Active Player Status,先手玩家牌,B p35,35,意译改写,先手玩家状态,Status→牌；同队平局自行决定,先手玩家牌|Status
+156,术语,Priority Order,速度顺序,B p35,35,约定术语,优先级顺序,按速度递减,速度顺序
+157,术语,penetrate defenses,击穿韧性,B p35,35,意译改写,穿透防御,defenses 具体化为韧性,击穿韧性
+158,句型,When ... / Whenever ...,当…时／每当,B p35,35,约定术语,当/无论何时,「当」一次、「每当」多次；英文索引仅列 When,当|每当|When|Whenever
+159,术语,generate 2 extra Force,额外生成2能量,B p37,37,意译改写,产生2额外力,被击败队友每回合生成,生成|generate
+160,句型,Super Fighters / Ultra Fighters,超级斗士／终极斗士,B p37,37,约定术语,超级/极限斗士,2v1 / 3v1 劣势方,超级斗士|终极斗士|Super|Ultra
+161,术语,extremely powerful,举世无双,B p37,37,意译改写,极其强大,终极斗士描述,举世无双
+162,术语,Beat Summary,游戏流程,B p38,38,意译改写,节拍摘要,中文索引用词,游戏流程|Beat Summary
+163,术语,Multiplayer Summary,多人模式的规则概述,B p38,38,意译改写,多人摘要,中文索引用词,多人模式概述
+164,术语,Triggered Effect,触发效果（触发）,B p38,38,约定术语,被触发的效果,中文索引简作「触发」,触发效果|触发
+165,术语,Status Effect,状态效果,B p38,38,约定术语,状态影响,与「状态牌」区分,状态效果
+166,术语,Board (index),战场,B p38,38,约定术语,棋盘,索引与正文一致,战场
+167,术语,X (Range),X（距离）,B p38,38,约定术语,X（射程）,距离栏特殊值,X|距离
+168,句型,Organized Play / Online Play,（中文版未载）,—,39,中文漏译/偏移,赛事/线上游戏,中文版 p39 为版权页，未译英文版推广页,赛事|线上
+169,术语,BattleCON,战链,A p3,3,约定术语,战斗链接,游戏名；官方中文定名「战链」,BattleCON|战链
+170,句型,take on the role of,扮演,A p3,3,意译改写,承担角色,游戏概览句,take on the role of|扮演
+171,术语,fighter,斗士,A p3 起全篇,3 起全篇,约定术语,战士/格斗家,全篇核心词,fighter|斗士
+172,术语,vast World of Indines,因甸斯世界,A p3,3,中文漏译/偏移,广阔的因甸斯世界,vast 未译出；专名沿用项目译名,vast World of Indines|因甸斯世界
+173,术语,unique abilities and tactics,特有技能和战术,A p3,3,意译改写,独特能力与策略,tactics→战术,unique abilities and tactics|特有技能和战术
+174,术语,rival,对手,A p3,3,意译改写,竞争者,single combat 语境,rival|对手
+175,术语,each turn,每个回合,A p3,3,直译一致,每一回合,教学句,each turn|每个回合
+176,术语,select an attack,选择一种攻击,A p3,3,直译一致,选择一个攻击,教学句,select an attack|选择一种攻击
+177,术语,reveal their actions together,同时展示他们选择的行动,A p3,3,意译改写,一起揭示他们的行动,补「选择的」作定语,reveal their actions together|同时展示他们选择的行动
+178,术语,interplay,相互影响,A p3,3,意译改写,相互作用,攻击间的互动,interplay|相互影响
+179,句型,whether ... will land,能否命中,A p3,3,约定术语,是否会着陆,land 统一译「命中」,whether ... will land|能否命中
+180,术语,results of the hits,命中结果如何,A p3,3,意译改写,命中的结果,教学句,results of the hits|命中结果如何
+181,句型,Knock out your opponent to win,击倒你的对手来赢取胜利,A p3,3,约定术语,打晕你的对手获胜,knock out 译「击倒」,Knock out your opponent to win|击倒你的对手来赢取胜利
+182,术语,complex,复杂,A p4,4,直译一致,复杂,UA 分级描述,complex|复杂
+183,术语,key to victory,获胜的关键,A p4,4,意译改写,胜利的关键,教学句,key to victory|获胜的关键
+184,句型,rated according to its complexity,根据复杂度进行分级,A p4,4,意译改写,依复杂度评级,UA 分级依据,rated according to its complexity|根据复杂度进行分级
+185,术语,simple abilities,技能简单易懂,A p4,4,意译改写,简单的能力,Novice 描述,simple abilities|技能简单易懂
+186,术语,recommended for,适合,A p4,4,意译改写,推荐用于,Novice/Advanced 描述,recommended for|适合
+187,句型,"quick, casual games",快速、休闲的游戏,A p4,4,直译一致,快速休闲游戏,Novice 适用场景,"quick, casual games|快速、休闲的游戏"
+188,术语,teaching others,进行教学,A p4,4,意译改写,教别人,Novice 适用场景,teaching others|进行教学
+189,术语,complex interactions,复杂的交互,A p4,4,直译一致,复杂互动,Intermediate 描述,complex interactions|复杂的交互
+190,术语,many moving parts,拥有多种能力与配件,A p4,4,意译改写,许多活动部件,Advanced 隐喻，中文具体化,many moving parts|拥有多种能力与配件
+191,句型,duels between two experienced players,富有经验的玩家之间的对决,A p4,4,意译改写,两名经验玩家的对决,Advanced 适用场景,duels between two experienced players|富有经验的玩家之间的对决
+192,术语,forms an attack pair,组合在一起，就会获得,A p4,4,意译改写,形成一个攻击组合,中文展开译,forms an attack pair|组合在一起，就会获得
+193,术语,printed on both cards,两张卡牌上印刷的,A p4,4,意译改写,印在两张牌上的,中文调整语序,printed on both cards|两张卡牌上印刷的
+194,术语,locking up both cards,锁定两个完整的回合,A p4,4,意译改写,锁住两张卡,两回合不可用,locking up both cards|锁定两个完整的回合
+195,术语,Be wary of,密切留意,A p4,4,意译改写,小心,教学句,Be wary of|密切留意
+196,句型,what cards you have access to,你能用到哪些卡牌,A p4,4,意译改写,你可使用哪些牌,教学句,what cards you have access to|你能用到哪些卡牌
+197,句型,what your opponent can and can't do,对手能做什么，不能做什么,A p4,4,直译一致,对手能与不能做的事,教学句,what your opponent can and can't do|对手能做什么，不能做什么
+198,句型,Use their limitations to your advantage,利用这些限制来让自己取得优势,A p4,4,意译改写,利用对手限制谋利,教学句,Use their limitations to your advantage|利用这些限制来让自己取得优势
+199,术语,support combat,运用…进行战斗,A p5,5,意译改写,支持战斗,class 用途,support combat|运用…进行战斗
+200,术语,great defense and offense,攻防能力优秀,A p5,5,意译改写,优秀的防御与进攻,Slugger 描述,great defense and offense|攻防能力优秀
+201,术语,out trade,抵抗干扰和持续倾泻伤害,A p5,5,意译改写,以交换攻击取胜,Slugger 描述，大幅意译,out trade|抵抗干扰和持续倾泻伤害
+202,术语,resisting disruption,抵抗干扰,A p5,5,意译改写,抵御打断,Slugger 描述,resisting disruption|抵抗干扰
+203,术语,pouring damage,倾泻伤害,A p5,5,意译改写,大量输出伤害,Slugger 描述,pouring damage|倾泻伤害
+204,术语,spacing and positional setups,距离和阵地设置,A p5,5,意译改写,间距与站位布置,Tactician 描述,spacing and positional setups|距离和阵地设置
+205,句型,put opponents at a disadvantage,致使对手处于不利局面,A p5,5,意译改写,使对手处于劣势,Tactician 描述,put opponents at a disadvantage|致使对手处于不利局面
+206,句型,Draw power from technical abilities,从技能中汲取力量,A p5,5,意译改写,从技巧能力中获取力量,Mage 描述,Draw power from technical abilities|从技能中汲取力量
+207,术语,rely heavily on,严重依赖,A p5,5,直译一致,严重依赖,Mage 描述,rely heavily on|严重依赖
+208,术语,maintain and press advantages,获得与维持战斗优势,A p5,5,意译改写,保持并扩大优势,Mage 描述,maintain and press advantages|获得与维持战斗优势
+209,术语,dodge retaliation,躲避反击,A p5,5,意译改写,闪避报复,Disruptor 描述,dodge retaliation|躲避反击
+210,术语,muddle enemy abilities,扰乱敌方的能力,A p5,5,意译改写,混淆敌人能力,Disruptor 描述,muddle enemy abilities|扰乱敌方的能力
+211,句型,Force the opponent to play around your answers,迫使对手的行动如你所愿,A p5,5,意译改写,迫使对手围绕你的应对行动,Disruptor 描述，大幅意译,Force the opponent to play around your answers|迫使对手的行动如你所愿
+212,术语,pace of combat,战斗节奏,A p5,5,意译改写,战斗步伐,Brawler 描述,pace of combat|战斗节奏
+213,句型,"consistent, well-rounded attacks",稳定而全面的攻击,A p5,5,意译改写,稳定全面的攻击,Brawler 描述,"consistent, well-rounded attacks|稳定而全面的攻击"
+214,句型,landing hits to inflict statuses,通过命中来施加负面状态,A p5,5,意译改写,命中以施加状态,Brawler 描述；中文补「负面」,landing hits to inflict statuses|通过命中来施加负面状态
+215,术语,flexible abilities,灵活的技能,A p5,5,意译改写,弹性能力,Tinkerer 描述,flexible abilities|灵活的技能
+216,术语,craft attacks,发起攻击,A p5,5,意译改写,构筑攻击,Tinkerer 描述,craft attacks|发起攻击
+217,句型,stacking multiple buffs or triggers,叠加多种增益或触发效果,A p5,5,意译改写,堆叠多个增益或触发,buffs→增益，项目术语,stacking multiple buffs or triggers|叠加多种增益或触发效果
+218,术语,adapt to the situation,适应局势,A p5,5,直译一致,适应情况,Tinkerer 描述,adapt to the situation|适应局势
+219,句型,no bearing on their strength,与其强度无关,A p5,5,意译改写,不影响其强度,类型/复杂度与强度无关,no bearing on their strength|与其强度无关
+220,术语,compete evenly,匹敌,A p5,5,意译改写,公平竞争,Novice 与 Advanced,compete evenly|匹敌
+221,句型,balanced to deal with others,不同类型斗士之间也是平衡的,A p5,5,意译改写,各类型间平衡,教学句,balanced to deal with others|不同类型斗士之间也是平衡的
+222,句型,resonates with your personal play style,与你的个人游戏风格产生共鸣,A p5,5,意译改写,契合你的个人风格,教学句,resonates with your personal play style|与你的个人游戏风格产生共鸣
+223,句型,bound to a specific fighter,与一名特定斗士绑定,A p5,5,意译改写,绑定到特定斗士,kit 说明,bound to a specific fighter|与一名特定斗士绑定
+224,句型,cannot be mixed and matched,不能与其他斗士混用,A p5,5,意译改写,不可混搭,kit 说明,cannot be mixed and matched|不能与其他斗士混用
+225,句型,carried out all at once,立即全部发动,A p6,6,意译改写,一次性全部执行,触发效果说明,carried out all at once|立即全部发动
+226,术语,certain moments,某些时间点,A p6,6,意译改写,特定时刻,timing 说明,certain moments|某些时间点
+227,术语,Then and only then,(仅)在那个时间点,A p6,6,意译改写,仅在那时,中文补「仅」,Then and only then|(仅)在那个时间点
+228,术语,the same timing,同一时间点,A p6,6,直译一致,同一时机,多触发结算顺序,the same timing|同一时间点
+229,句型,in the order they choose,按照该玩家所选的顺序,A p6,6,意译改写,按所选顺序,中文补「该玩家」,in the order they choose|按照该玩家所选的顺序
+230,句型,flip over their Attack Pairs,翻开他们的攻击组合,A p6,6,直译一致,翻面攻击组合,展示时点定义,flip over their Attack Pairs|翻开他们的攻击组合
+231,术语,priority is tallied,计算速度,A p6,6,意译改写,统计优先级,tally→计算,priority is tallied|计算速度
+232,句型,just before a fighter's own attack,就在一名斗士自己的攻击前,A p6,6,意译改写,在斗士自己攻击之前,前置时点,just before a fighter's own attack|就在一名斗士自己的攻击前
+233,句型,deals 1 or more damage,造成至少1点伤害,A p6,6,意译改写,造成1点或更多伤害,伤害时点触发条件,deals 1 or more damage|造成至少1点伤害
+234,术语,after damage is dealt,在造成伤害后,A p6,6,直译一致,伤害结算后,伤害时点,after damage is dealt|在造成伤害后
+235,句型,regardless of whether the attack hit or missed,无论这次攻击是否命中,A p6,6,意译改写,无论命中与否,后置时点；missed 并入「是否命中」,regardless of whether the attack hit or missed|无论这次攻击是否命中
+236,句型,after all attacks are finished resolving,在所有攻击结算完成后,A p6,6,意译改写,所有攻击结算完之后,结束时点,after all attacks are finished resolving|在所有攻击结算完成后
+237,句型,just before players pick up the cards,就在玩家们…拿取卡牌前,A p6,6,意译改写,在玩家拿牌之前,循环时点,just before players pick up the cards|就在玩家们…拿取卡牌前
+238,术语,discard their Attack Pairs,弃置他们本次的攻击组合,A p6,6,约定术语,丢弃攻击组合,discard→弃置,discard their Attack Pairs|弃置他们本次的攻击组合
+239,术语,outside the normal order,正常顺序以外,A p6,6,意译改写,常规次序之外,即时触发说明,outside the normal order|正常顺序以外
+240,术语,in response to,对…做出的响应,A p6,6,意译改写,回应,即时触发说明,in response to|对…做出的响应
+241,术语,colored purple,用紫色字体标识,A p6,6,意译改写,染成紫色,即时触发视觉标识,colored purple|用紫色字体标识
+242,术语,interrupt or modify,中断或修改,A p6,6,直译一致,打断或修正,即时触发行为,interrupt or modify|中断或修改
+243,术语,When the opponent moves,当对手移动时,A p6,6,约定术语,当对手移动时,「当」只触发一次,When the opponent moves|当对手移动时
+244,句型,Whenever the opponent would advance,每当对手将要前进,A p6,6,约定术语,无论何时对手将前进,「每当」可多次；would→将要,Whenever the opponent would advance|每当对手将要前进
+245,术语,occur immediately,立即执行,A p6,6,意译改写,立刻发生,即时触发,occur immediately|立即执行
+246,术语,one special case,一个特例,A p6,6,直译一致,一个特殊情况,被命中/受伤触发的延迟结算,one special case|一个特例
+247,术语,respectively,分别,A p6,6,直译一致,分别地,命中/伤害触发延迟说明,respectively|分别
+248,句型,at the exact same moment,在同一时间点,A p6,6,意译改写,在完全相同的时刻,同时触发结算顺序,at the exact same moment|在同一时间点
+249,术语,attacking player,攻击玩家,A p6,6,直译一致,进攻方玩家,先结算其触发,attacking player|攻击玩家
+250,术语,defending player,防御玩家,A p6,6,意译改写,防守方玩家,后结算其触发；与「后手玩家」区分,defending player|防御玩家
+251,句型,conditions attached after the timing,时间点后附加条件,A p6,6,意译改写,时点后附条件,条件句格式,conditions attached after the timing|时间点后附加条件
+252,术语,self explanatory,明白易懂,A p6,6,意译改写,不言自明,条件说明,self explanatory|明白易懂
+253,术语,held Frost,拥有冰霜,A p6,6,意译改写,持有冰霜,条件示例,held Frost|拥有冰霜
+254,术语,Frost Counters,冰霜计数物,A p6,6,约定术语,霜计数物,条件示例,Frost Counters|冰霜计数物
+255,句型,only consider events that happened during this beat,只考虑本回合中所发生的事件,A p7,7,意译改写,只考虑本回合内发生的事件,条件判定时点,only consider events that happened during this beat|只考虑本回合中所发生的事件
+256,术语,components currently held,当前所拥有的配件,A p7,7,意译改写,当前持有的组件,条件判定范围,components currently held|当前所拥有的配件
+257,术语,fulfill the conditions,满足条件,A p7,7,直译一致,满足条件,触发前提,fulfill the conditions|满足条件
+258,术语,skip the trigger entirely,必须完全跳过该触发,A p7,7,意译改写,完全跳过触发,条件不满足时,skip the trigger entirely|必须完全跳过该触发
+259,术语,By default,默认情况下,A p7,7,直译一致,默认,触发强制性,By default|默认情况下
+260,术语,mandatory,强制的,A p7,7,约定术语,强制性,与 Optional 相对,mandatory|强制的
+261,句型,may choose to perform them or not,可以选择是否执行,A p7,7,意译改写,可选择执行与否,可选触发,may choose to perform them or not|可以选择是否执行
+262,句型,move to the next timing,进入下一个时间点,A p7,7,直译一致,进入下一时机,触发流程,move to the next timing|进入下一个时间点
+263,术语,Discard Piles,弃牌堆,A p7/p24,7/24,约定术语,弃牌堆,卡牌循环区,Discard Piles|弃牌堆
+264,术语,oldest Discard Pile,最早的弃牌堆,A p7/p24,7/24,意译改写,最旧的弃牌堆,循环拿取顺序,oldest Discard Pile|最早的弃牌堆
+265,术语,manage your resources,谨慎管理你的资源,A p7,7,意译改写,管理你的资源,中文补「谨慎」,manage your resources|谨慎管理你的资源
+266,句型,at every moment throughout the duel,在整个对决过程中随时,A p7,7,意译改写,对决中每一刻,教学句,at every moment throughout the duel|在整个对决过程中随时
+267,术语,respond to your opponent,对你的对手做出反应,A p7,7,意译改写,回应对手,教学句,respond to your opponent|对你的对手做出反应
+268,句型,reduce the opponent's life to zero,将对手的生命减少到0,A p7,7,直译一致,把对手生命降到0,击败条件,reduce the opponent's life to zero|将对手的生命减少到0
+269,术语,eliminate them,击败他,A p7,7,一词多译,消灭他们,p7 作「击败」，p30 作「消灭」,eliminate them|击败他
+270,术语,standard duel,标准对决,A p7,7,约定术语,标准决斗,1v1,standard duel|标准对决
+271,句型,all members of a team win,玩家团队共同获胜,A p7,7,意译改写,全队获胜,多人胜利条件,all members of a team win|玩家团队共同获胜
+272,术语,Bases are fundamental tactics,招式代表基本技巧,A p8,8,意译改写,基础牌是基本战术,章句,Bases are fundamental tactics|招式代表基本技巧
+273,术语,throw a heavy punch,挥出一记重拳,A p8,8,意译改写,打出一记重拳,示例技巧,throw a heavy punch|挥出一记重拳
+274,术语,projectile,飞行道具,A p8,8,意译改写,投射物,示例技巧,projectile|飞行道具
+275,术语,quick backstep,快速后撤,A p8,8,意译改写,快速后退一步,示例技巧,quick backstep|快速后撤
+276,术语,lunge forward,向前猛冲,A p8,8,意译改写,向前突进,示例技巧,lunge forward|向前猛冲
+277,术语,six standard Bases,六个普通招式,A p8,8,意译改写,六种标准基础牌,standard→普通,six standard Bases|六个普通招式
+278,句型,Grasp / Drive / Strike / Shot / Burst / Dodge,抓投／猛冲／强袭／射击／轰击／闪避,A p8,8,约定术语,抓握/推进/打击/射击/爆发/闪避,六基础招式钦定译名,Grasp | Drive | Strike | Shot | Burst | Dodge|抓投／猛冲／强袭／射击／轰击／闪避
+279,句型,bring at least one Unique Base to their kit,还会有至少一个独有招式,A p8,8,意译改写,套件中至少带一个独有基础牌,kit→套件,bring at least one Unique Base to their kit|还会有至少一个独有招式
+280,句型,Styles encapsulate how a fighter attacks,风格概括了一名斗士的攻击方式,A p8,8,意译改写,风格概括斗士的攻击方式,章句,Styles encapsulate how a fighter attacks|风格概括了一名斗士的攻击方式
+281,句型,"personal Styles alter the power, speed, and range",威力、速度和距离也会由于个人风格而发生不同变化,A p8,8,意译改写,个人风格改变力量、速度与射程,speed 在正文译「速度」,"personal Styles alter the power, speed, and range|威力、速度和距离也会由于个人风格而发生不同变化"
+282,句型,unique to the fighter who owns them,大多数斗士的风格是独有的,A p8,8,意译改写,专属拥有者,中文补「大多数」,unique to the fighter who owns them|大多数斗士的风格是独有的
+283,句型,with the exception of Switch,但是所有斗士共有的变招例外,A p8,8,意译改写,除 Switch 外,中文补「所有斗士共有」,with the exception of Switch|但是所有斗士共有的变招例外
+284,术语,mirror one another,布局也是镜面对称的,A p9,9,意译改写,互为镜像,卡牌布局说明,mirror one another|布局也是镜面对称的
+285,术语,Line them up,把它们连接在一起,A p9,9,意译改写,把它们排成一行,攻击组合拼合,Line them up|把它们连接在一起
+286,句型,sum of both cards' matching stats,两张卡牌的对应数值之和,A p9,9,直译一致,两张牌匹配数值的总和,攻击数值计算,sum of both cards' matching stats|两张卡牌的对应数值之和
+287,句型,Add minimum and maximum Range separately,把最小距离和最大距离分别相加,A p9,9,直译一致,分别相加最小与最大射程,距离加法,Add minimum and maximum Range separately|把最小距离和最大距离分别相加
+288,句型,treat that single number as both a minimum and maximum,将这项数值同时视为最小距离和最大距离,A p9,9,直译一致,把单个数字当作最小和最大值,距离加法特例,treat that single number as both a minimum and maximum|将这项数值同时视为最小距离和最大距离
+289,术语,determines where it hits,决定了它命中的范围,A p9,9,意译改写,决定命中位置,距离说明,determines where it hits|决定了它命中的范围
+290,句型,how much damage will be dealt,将造成多少伤害,A p9,9,直译一致,将造成多少伤害,威力说明,how much damage will be dealt|将造成多少伤害
+291,句型,determines whose attack executes first,决定了在一个回合中先结算谁的攻击,A p9,9,意译改写,决定谁的攻击先执行,速度说明；execute→结算,determines whose attack executes first|决定了在一个回合中先结算谁的攻击
+292,术语,act quicker,更快地行动,A p9,9,直译一致,更快行动,速度说明,act quicker|更快地行动
+293,句型,potentially hitting and stunning the opponent,有机会在对手命中你之前先命中并眩晕他,A p9,9,意译改写,可能先命中并击晕对手,速度说明,potentially hitting and stunning the opponent|有机会在对手命中你之前先命中并眩晕他
+294,术语,resistance to stun,对眩晕的抗性,A p9,9,直译一致,眩晕抗性,韧性说明,resistance to stun|对眩晕的抗性
+295,术语,exceeds their Guard,超过了他的韧性值,A p9,9,意译改写,超过韧性,眩晕判定,exceeds their Guard|超过了他的韧性值
+296,术语,colored timings,由特定颜色表示,A p9,9,意译改写,彩色时点,效果说明,colored timings|由特定颜色表示
+297,术语,More on this later,这些效果会在后续规则中详细描述,A p9,9,意译改写,后续详述,效果说明,More on this later|这些效果会在后续规则中详细描述
+298,句型,exclusive to a particular fighter,只能被一名特定斗士使用,A p9,9,意译改写,专属于某斗士,名签说明,exclusive to a particular fighter|只能被一名特定斗士使用
+299,句型,otherwise the type of card will be detailed here,卡牌的类别也会在这里标出,A p9,9,意译改写,否则在此详列卡类,名签说明,otherwise the type of card will be detailed here|卡牌的类别也会在这里标出
+300,句型,which game and which edition,来自于哪款游戏的哪个版本,A p9,9,意译改写,来自哪个游戏与版本,水印说明,which game and which edition|来自于哪款游戏的哪个版本
+301,术语,3-letter indicator,三字母,A p9,9,直译一致,三字母标识,英文版水印；中文版用「4」,3-letter indicator|三字母
+302,句型,supersede any typical game rules,取代默认游戏规则,A p10,10,意译改写,取代典型游戏规则,typical→默认，项目术语,supersede any typical game rules|取代默认游戏规则
+303,句型,"new materials such as Tokens, Markers, or Counters",新配件（例如指示物、标记物或计数物）,A p10,10,意译改写,新材料如Token/Marker/Counter,materials→配件,"new materials such as Tokens, Markers, or Counters|新配件（例如指示物、标记物或计数物）"
+304,句型,keep track of their varied states,记录各种状态,A p10,10,意译改写,追踪它们的多种状态,配件用途,keep track of their varied states|记录各种状态
+305,术语,detail a fighter's UA,详细说明一名斗士的特技,A p10,10,直译一致,详述斗士的UA,UA 牌说明,detail a fighter's UA|详细说明一名斗士的特技
+306,术语,any extra materials provided,其提供的任何额外配件,A p10,10,意译改写,随附的额外材料,materials→配件,any extra materials provided|其提供的任何额外配件
+307,术语,detail setup steps,说明了…初始设置步骤,A p10,10,意译改写,详述设置步骤,UA 牌说明,detail setup steps|说明了…初始设置步骤
+308,句型,put these materials into play before a duel begins,在对决开始之前把这些配件加入游戏,A p10,10,意译改写,对决前将配件置入游戏,UA 设置,put these materials into play before a duel begins|在对决开始之前把这些配件加入游戏
+309,术语,applied during every beat,在游戏的每个回合中都能使用,A p10,10,意译改写,每回合被应用,UA 触发全局性,applied during every beat|在游戏的每个回合中都能使用
+310,术语,double-sided Finisher card,双面终结技牌,A p11,11,直译一致,双面完结技卡,终结技说明,double-sided Finisher card|双面终结技牌
+311,句型,complete border around the edge,卡牌上的边框是完整的,A p11,11,意译改写,边缘有完整边框,与风格区分,complete border around the edge|卡牌上的边框是完整的
+312,句型,not half of an Attack Pair,无法组成攻击组合,A p11,11,意译改写,不是攻击组合的一半,终结技说明,not half of an Attack Pair|无法组成攻击组合
+313,句型,replaces the entire Attack Pair,取代整个攻击组合,A p11,11,直译一致,替换整个攻击对,终结技说明,replaces the entire Attack Pair|取代整个攻击组合
+314,句型,not modified by a Style or Base,不会被风格或招式修正,A p11,11,直译一致,不被风格或基础牌修正,终结技说明,not modified by a Style or Base|不会被风格或招式修正
+315,句型,select which Finisher they wish to use,选择他们想要使用终结技的哪一面,A p11,11,意译改写,选择想用的终结技面,初始设置时选面,select which Finisher they wish to use|选择他们想要使用终结技的哪一面
+316,术语,reveals them simultaneously,然后同时展示出来,A p11,11,直译一致,同时揭示,初始设置时,reveals them simultaneously|然后同时展示出来
+317,句型,Reference cards detail your fighter's Styles and Bases,参考牌上详细列出了你的斗士的风格和招式,A p11,11,直译一致,参考卡详列风格与招式,参考牌说明,Reference cards detail your fighter's Styles and Bases|参考牌上详细列出了你的斗士的风格和招式
+318,术语,at all times,在任何时候,A p11,11,直译一致,始终,信息公开,at all times|在任何时候
+319,句型,track this by looking at the colors,通过查看…颜色来推算,A p11,11,意译改写,借颜色追踪,参考牌用途，已有条目另录,track this by looking at the colors|通过查看…颜色来推算
+320,术语,public information,公开信息,A p11,11,直译一致,公开信息,信息公开原则,public information|公开信息
+321,句型,viewed by any player at any time,任何玩家都可以在任何时候查看,A p11,11,直译一致,任何玩家随时可查看,信息公开原则,viewed by any player at any time|任何玩家都可以在任何时候查看
+322,句型,face-down during the Set Phase,在设置阶段面朝下放置攻击组合时,A p11,11,意译改写,设置阶段中面朝下的攻击组合,唯一例外,face-down during the Set Phase|在设置阶段面朝下放置攻击组合时
+323,句型,a resource used during ante,一种用于在投注阶段中强化你数值的资源,A p12,12,意译改写,在投注中改善数值的资源,Force 说明,a resource used during ante|一种用于在投注阶段中强化你数值的资源
+324,术语,cycles through your discard,在你的弃牌堆中…进行循环,A p12,12,意译改写,像其他风格一样循环,变招风格回收,cycles through your discard|在你的弃牌堆中…进行循环
+325,句型,All fighters are able to use the three Overloads,所有斗士都能使用三种超载,A p12,12,中文漏译/偏移,所有斗士可用三种超载,中文 p12 正文以「激活超载需要支付能量计数物」起首，省译本句,All fighters are able to use the three Overloads|所有斗士都能使用三种超载
+326,句型,each Overload can only be used once per beat,每个回合只能使用每个超载板块各一次,A p12,12,意译改写,每回合每种超载限一次,中文 p12 未译，p19 投注段补全,each Overload can only be used once per beat|每个回合只能使用每个超载板块各一次
+327,句型,Use the Overload Tiles to track,（中文未译出）,A p12,12,中文漏译/偏移,用超载板块记录,中文规则书 p12 省略；p18 流程图作「超载指示物」,Use the Overload Tiles to track|（中文未译出）
+328,句型,Once the pile is empty,当能量计数物堆为空时,A p12,12,直译一致,堆为空时,对决计时,Once the pile is empty|当能量计数物堆为空时
+329,句型,the game will end after the next beat,游戏会在下个回合结束后结束,A p12,12,直译一致,下回合后结束游戏,对决计时,the game will end after the next beat|游戏会在下个回合结束后结束
+330,句型,Whenever a fighter gains Force for any reason,每当一名斗士因任何原因而获得能量时,A p12,12,直译一致,斗士因任何原因获得力时,Force 获取,Whenever a fighter gains Force for any reason|每当一名斗士因任何原因而获得能量时
+331,句型,comes out of this shared pool,就从公共能量计数物堆中拿取,A p12,12,意译改写,从这个共享池中取出,shared pool 另译「公共堆」,comes out of this shared pool|就从公共能量计数物堆中拿取
+332,句型,Life Counters are useful for tracking your life,生命计数物用来记录你的生命,A p12,12,意译改写,生命计数物用于追踪生命,Life 说明,Life Counters are useful for tracking your life|生命计数物用来记录你的生命
+333,术语,starting life (typically 20),初始生命(一般为20),A p12,12,直译一致,起始生命(通常20),Life 说明,starting life (typically 20)|初始生命(一般为20)
+334,句型,Remove them from the game when you take damage,当你受到伤害时，就把它们移出游戏,A p12,12,直译一致,受伤时移出游戏,Life 说明,Remove them from the game when you take damage|当你受到伤害时，就把它们移出游戏
+335,句型,tracks their position on the board,用来记录他们在战场中位置的立像,A p13,13,意译改写,追踪其在战场上的位置,Standup 定义,tracks their position on the board|用来记录他们在战场中位置的立像
+336,句型,Two standups can never exist in the same space,两个立像永远不能在战场中同处一格,A p13,13,意译改写,两个立像不能同格,立像规则,Two standups can never exist in the same space|两个立像永远不能在战场中同处一格
+337,句型,These Status cards can be used to track,这些状态牌可以用来记录,A p13,13,意译改写,这些状态卡用于追踪,Active/Reactive 说明,These Status cards can be used to track|这些状态牌可以用来记录
+338,术语,Using them is optional,是否使用它们是可选的,A p13,13,意译改写,使用它们可选,多人仍推荐,Using them is optional|是否使用它们是可选的
+339,句型,especially handy in multiplayer games,在多人模式中使用它们会非常方便,A p13,13,意译改写,多人游戏中尤其方便,Active/Reactive 说明,especially handy in multiplayer games|在多人模式中使用它们会非常方便
+340,句型,give extra bonuses to the lone player,为单人玩家提供额外强化,A p13,13,意译改写,给孤身玩家额外奖励,bonuses→强化,give extra bonuses to the lone player|为单人玩家提供额外强化
+341,句型,surviving player gains when their teammate is defeated,队友被击败时幸存玩家获得的强化,A p13,13,意译改写,队友被击败后幸存者所得,Revenge 说明,surviving player gains when their teammate is defeated|队友被击败时幸存玩家获得的强化
+342,术语,specific to fighters,特定的斗士所使用,A p14,14,意译改写,斗士专属,章节导语,specific to fighters|特定的斗士所使用
+343,句型,come with them based on their Unique Abilities,根据他们的特技来配备,A p14,14,意译改写,依UA附带,章节导语,come with them based on their Unique Abilities|根据他们的特技来配备
+344,句型,Terms used to describe the movement of these pieces,用于描述这些配件移动的术语,A p14,14,直译一致,描述配件移动的术语,章节导语,Terms used to describe the movement of these pieces|用于描述这些配件移动的术语
+345,句型,Players have a Supply Area and a Depletion Area,玩家有一个供应区和一个消耗区,A p14,14,直译一致,玩家有供应区和消耗区,Token 说明,Players have a Supply Area and a Depletion Area|玩家有一个供应区和一个消耗区
+346,句型,When a Token is used or spent,当使用或支付一个指示物时,A p14,14,直译一致,指示物被使用或支付时,Token 说明,When a Token is used or spent|当使用或支付一个指示物时
+347,术语,Tokens are always circular,指示物都是圆形的,A p14,14,直译一致,指示物总是圆形,形状区分,Tokens are always circular|指示物都是圆形的
+348,句型,Counters have no innate effects,计数物本身没有效果,A p14,14,直译一致,计数物没有固有效果,Counter 说明,Counters have no innate effects|计数物本身没有效果
+349,句型,They exist only to keep track of resources,它们只用来记录资源,A p14,14,直译一致,它们仅用于记录资源,Counter 说明,They exist only to keep track of resources|它们只用来记录资源
+350,句型,gained and spent through other game effects,通过游戏中的其他效果来获得或支付,A p14,14,直译一致,由其他游戏效果获得与支付,Counter 说明,gained and spent through other game effects|通过游戏中的其他效果来获得或支付
+351,术语,Counters are pentagonal,计数物是五边形的,A p14,14,直译一致,计数物是五边形,形状区分,Counters are pentagonal|计数物是五边形的
+352,术语,If not otherwise stated,如果没有额外说明,A p14,14,意译改写,除非另有说明,配件初始位置,If not otherwise stated|如果没有额外说明
+353,句型,Move the specified Token/Counter from Depletion to your Supply,将指定的指示物/计数物从消耗区移动到你的供应区,A p14,14,直译一致,从消耗区移到供应区,Regain 定义,Move the specified Token|Counter from Depletion to your Supply|将指定的指示物/计数物从消耗区移动到你的供应区
+354,句型,"When Force is gained, it always comes from the shared pool",当获得能量时，总是从公共堆中拿取,A p14,14,意译改写,获得力时总从共享池取,Force 特例,"When Force is gained, it always comes from the shared pool|当获得能量时，总是从公共堆中拿取"
+355,句型,Usually spending happens in conjunction with some other effect on a card,支付通常是和卡牌上的一些其他效果一起发生的,A p14,14,意译改写,支付通常伴随卡上其他效果,Spend 说明,Usually spending happens in conjunction with some other effect on a card|支付通常是和卡牌上的一些其他效果一起发生的
+356,句型,Gain the innate effect printed on the Token,获得印刷在指示物上的固有效果,A p14,14,直译一致,获得指示物上印的固有效果,Use 定义,Gain the innate effect printed on the Token|获得印刷在指示物上的固有效果
+357,句型,Return the specified Token/Counter from wherever it is to the box,将指定的指示物/计数物(无论在哪)放回游戏盒,A p14,14,直译一致,从任意处放回游戏盒,Trash 定义,Return the specified Token|Counter from wherever it is to the box|将指定的指示物/计数物(无论在哪)放回游戏盒
+358,句型,removing it from the game,将其移出游戏,A p14,14,直译一致,从游戏中移除,Trash 定义,removing it from the game|将其移出游戏
+359,术语,When Trashing Force,当移除能量时,A p14,14,约定术语,销毁力时,Trash→移除,When Trashing Force|当移除能量时
+360,句型,always trash from your own Supply,总是移除己方供应区中的能量,A p14,14,意译改写,总是从己方供应区移除,Trash Force 特例,always trash from your own Supply|总是移除己方供应区中的能量
+361,句型,Markers will interfere with a fighter's movement,标记物会妨碍斗士的移动,A p14,14,直译一致,标记物干扰斗士移动,Marker 说明（中文 p14 段落与英文 p15 对应）,Markers will interfere with a fighter's movement|标记物会妨碍斗士的移动
+362,句型,Most bonuses to fighters last only for the current beat,大多数对斗士的强化都只会持续到当前回合结束为止,A p14,14,意译改写,多数强化只持续到本回合结束,Status Effect 说明,Most bonuses to fighters last only for the current beat|大多数对斗士的强化都只会持续到当前回合结束为止
+363,术语,persist to future beats,在未来的回合中还会继续存在,A p14,14,意译改写,持续到后续回合,Status Effect 说明,persist to future beats|在未来的回合中还会继续存在
+364,术语,represented by cards,用状态效果牌来表示,A p14,14,意译改写,用卡牌表示,Status Effect 说明,represented by cards|用状态效果牌来表示
+365,句型,can be put into play as a reminder,加入到游戏中以提示你拥有一个特定的状态,A p14,14,意译改写,置入游戏作为提醒,Status Effect 说明,can be put into play as a reminder|加入到游戏中以提示你拥有一个特定的状态
+366,句型,"to help you remember which Style, Base, or Finisher generated the effect",用来提示是哪张风格、招式或终结技牌产生了这个效果,A p14,14,意译改写,提示效果来源卡,Status Effect 说明,"to help you remember which Style, Base, or Finisher generated the effect|用来提示是哪张风格、招式或终结技牌产生了这个效果"
+367,术语,reminders only,这些卡牌仅用于提示,A p14,14,直译一致,仅为提示,Status Effect 说明,reminders only|这些卡牌仅用于提示
+368,句型,have no inherent effects beyond those printed on the cards that generated them,除了产生它们的卡牌上所印的效果以外，它们本身没有效果,A p14,14,意译改写,本身无效果,Status Effect 说明,have no inherent effects beyond those printed on the cards that generated them|除了产生它们的卡牌上所印的效果以外，它们本身没有效果
+369,句型,"Markers may be on the board, like standups",标记物可以像立像一样放置到战场上,A p15,15,意译改写,标记物可像立像置于战场,Marker 说明,"Markers may be on the board, like standups|标记物可以像立像一样放置到战场上"
+370,句型,do not usually interfere with a fighter's movement,但一般不会妨碍斗士的移动,A p15,15,直译一致,通常不干扰移动,Marker 说明,do not usually interfere with a fighter's movement|但一般不会妨碍斗士的移动
+371,句型,A fighter's UA will explain how to set up any Markers,斗士的特技会解释如何设置他拥有的任何标记物,A p15,15,意译改写,UA说明标记物设置,Marker 说明,A fighter's UA will explain how to set up any Markers|斗士的特技会解释如何设置他拥有的任何标记物
+372,句型,"Typically, multiple Markers with the same name cannot occupy the same space",通常，相同名称的多个标记物不能位于同一格,A p15,15,意译改写,同名标记物不能同格,Marker 说明,"Typically, multiple Markers with the same name cannot occupy the same space|通常，相同名称的多个标记物不能位于同一格"
+373,句型,Put the specified Marker from your supply or from the board (your choice),将指定的标记物从你的供应区或战场上(由你选择)放到指定格,A p15,15,直译一致,从供应区或战场放到指定格,Place 定义,Put the specified Marker from your supply or from the board (your choice)|将指定的标记物从你的供应区或战场上(由你选择)放到指定格
+374,句型,"If no restriction is specified, place anywhere",如果没有说明限制，那么放到哪一格都没问题,A p15,15,意译改写,无限制则任意放置,Place 定义,"If no restriction is specified, place anywhere|如果没有说明限制，那么放到哪一格都没问题"
+375,句型,Shift - Move the specified Marker a number of spaces indicated in either direction,转移 - 将指定的标记物向朝任一方向移动一定数量的格,A p15,15,意译改写,向任一方向移动指定格数,Shift 定义,Shift - Move the specified Marker a number of spaces indicated in either direction|转移 - 将指定的标记物向朝任一方向移动一定数量的格
+376,句型,Withdraw - Return the specified Marker from the board to your supply,撤回 - 将指定的标记物从战场上放回你的供应区,A p15,15,直译一致,从战场放回供应区,Withdraw 定义,Withdraw - Return the specified Marker from the board to your supply|撤回 - 将指定的标记物从战场上放回你的供应区
+377,句型,Some fighters possess special cards with 2 states,某些斗士拥有具备2种状态的特殊卡牌,A p15,15,直译一致,某些斗士有双状态特殊卡,Special Cards 说明,Some fighters possess special cards with 2 states|某些斗士拥有具备2种状态的特殊卡牌
+378,句型,"While active, they apply their effects to all of a fighter's attacks",在生效时，特殊卡牌的效果会作用于斗士的所有攻击,A p15,15,意译改写,生效时作用于所有攻击,Special Cards 说明,"While active, they apply their effects to all of a fighter's attacks|在生效时，特殊卡牌的效果会作用于斗士的所有攻击"
+379,句型,Any stats on these cards are also applied,特殊卡牌上的任何数值也会作用于斗士的攻击,A p15,15,意译改写,卡上数值也生效,Special Cards 说明,Any stats on these cards are also applied|特殊卡牌上的任何数值也会作用于斗士的攻击
+380,句型,"Activate - Turn a card face-up, making it active",激活 - 将一张卡牌翻到面朝上，使其生效,A p15,15,直译一致,翻至面朝上使其生效,Activate 定义,"Activate - Turn a card face-up, making it active|激活 - 将一张卡牌翻到面朝上，使其生效"
+381,句型,"Deactivate - Turn a card face-down, making it inactive",停用 - 将一张卡牌翻到面朝下，使其失效,A p15,15,直译一致,翻至面朝下使其失效,Deactivate 定义,"Deactivate - Turn a card face-down, making it inactive|停用 - 将一张卡牌翻到面朝下，使其失效"
+382,句型,Active - A face-up card is active,生效 - 面朝上的卡牌生效,A p15,15,直译一致,面朝上即生效,状态定义,Active - A face-up card is active|生效 - 面朝上的卡牌生效
+383,句型,Inactive - A face-down card is inactive,失效 - 面朝下的卡牌失效,A p15,15,直译一致,面朝下即失效,状态定义,Inactive - A face-down card is inactive|失效 - 面朝下的卡牌失效
+384,句型,"Forms are Special Cards that describe a persistent state, stance, or mode",形态是一种描述斗士的持续状态、姿态或模式的特殊卡牌,A p15,15,意译改写,描述持续状态/姿态/模式的特殊卡,Forms 定义,"Forms are Special Cards that describe a persistent state, stance, or mode|形态是一种描述斗士的持续状态、姿态或模式的特殊卡牌"
+385,术语,Forms are exclusive,形态是排他的,A p15,15,直译一致,形态互斥,Forms 说明,Forms are exclusive|形态是排他的
+386,句型,activating a Form causes any other Form to become deactivated,激活一种形态就会使任何其他形态失效,A p15,15,意译改写,激活一形态即使其他失效,Forms 说明,activating a Form causes any other Form to become deactivated|激活一种形态就会使任何其他形态失效
+387,术语,printed double-sided,双面印刷的,A p15,15,直译一致,双面印刷,Forms 说明,printed double-sided|双面印刷的
+388,句型,activating one side automatically deactivates the other,显示激活的一面就会自动停用另一面,A p15,15,意译改写,激活一面自动停用另一面,Forms 说明,activating one side automatically deactivates the other|显示激活的一面就会自动停用另一面
+389,句型,"Become - Turn the Form face-up, activating it",变为 - 将对应的形态翻到面朝上(激活),A p15,15,直译一致,翻至面朝上激活,Become 定义,"Become - Turn the Form face-up, activating it|变为 - 将对应的形态翻到面朝上(激活)"
+390,句型,Turn any other Forms on this fighter face-down,将这名斗士的任何其他形态翻到面朝下(停用),A p15,15,直译一致,其他形态翻面朝下停用,Become 定义,Turn any other Forms on this fighter face-down|将这名斗士的任何其他形态翻到面朝下(停用)
+391,句型,You cannot 'become' a form if you are already in that form,"如果你已经处于某个形态，就不能再""变为""这个形态",A p15,15,直译一致,已在该形态则不能再变为,Become 定义,"You cannot 'become' a form if you are already in that form|如果你已经处于某个形态，就不能再""变为""这个形态"
+392,句型,Each player chooses one fighter,每名玩家选择一名斗士,A p16,16,直译一致,每名玩家选一名斗士,斗士选择,Each player chooses one fighter|每名玩家选择一名斗士
+393,句型,"take all of that fighter's Styles, Unique Base, and a Switch Style card",拿取这名斗士的所有风格牌、招式牌、特有技能牌、变招风格牌,A p16,16,意译改写,取该斗士全部风格/独有招式/变招风格,中文补「特有技能牌」,"take all of that fighter's Styles, Unique Base, and a Switch Style card|拿取这名斗士的所有风格牌、招式牌、特有技能牌、变招风格牌"
+394,句型,to form a starting hand,作为起始手牌,A p16,16,意译改写,组成起始手牌,斗士选择,to form a starting hand|作为起始手牌
+395,句型,their fighter uses and place them into play as specified,按照斗士特技上的说明将它们加入游戏,A p16,16,意译改写,依UA说明将配件加入游戏,斗士选择,their fighter uses and place them into play as specified|按照斗士特技上的说明将它们加入游戏
+396,句型,Both players also take a complete set of Bases,双方玩家再分别拿取一整套招式,A p16,16,意译改写,双方各取一套基础牌,斗士选择,Both players also take a complete set of Bases|双方玩家再分别拿取一整套招式
+397,句型,Each fighter has a Reference Card that details their Styles and Bases,每名斗士都有一组参考牌，详细说明其风格和招式,A p16,16,意译改写,每斗士有参考卡详列风格与招式,斗士选择,Each fighter has a Reference Card that details their Styles and Bases|每名斗士都有一组参考牌，详细说明其风格和招式
+398,句型,Trade Reference Cards with your opponent,与对手交换参考牌,A p16,16,直译一致,与对手交换参考卡,斗士选择,Trade Reference Cards with your opponent|与对手交换参考牌
+399,句型,so you have an idea of what their capabilities are,这样你们就能知道彼此的能力了,A p16,16,意译改写,以了解彼此能力,斗士选择,so you have an idea of what their capabilities are|这样你们就能知道彼此的能力了
+400,句型,Fighters' complete kits are listed in the Character & Story Guide,"斗士的套件内容会列在""角色与故事指南""中",A p16,16,直译一致,完整套件列于角色与故事指南,kit 说明,"Fighters' complete kits are listed in the Character & Story Guide|斗士的套件内容会列在""角色与故事指南""中"
+401,句型,The name of the fighter a card belongs to is listed in the bottom left,每张卡牌所属的斗士名字列于卡牌的左下角,A p16,16,意译改写,卡左下角为所属斗士名,名签位置,The name of the fighter a card belongs to is listed in the bottom left|每张卡牌所属的斗士名字列于卡牌的左下角
+402,句型,either face-up (active) or face-down (inactive),面朝上(生效)或面朝下(失效)放置,A p16,16,直译一致,面朝上(生效)或面朝下(失效),特殊卡设置,either face-up (active) or face-down (inactive)|面朝上(生效)或面朝下(失效)放置
+403,句型,as indicated by the fighter's setup instructions,根据斗士的初始设置说明,A p16,16,直译一致,依斗士初始设置说明,特殊卡设置,as indicated by the fighter's setup instructions|根据斗士的初始设置说明
+404,句型,anything that doesn't start in your discard piles starts in your hand,所有在游戏开始时不在弃牌堆中的卡牌都在你的手中,A p16,16,意译改写,非弃牌堆起始卡均入手,起始手牌,anything that doesn't start in your discard piles starts in your hand|所有在游戏开始时不在弃牌堆中的卡牌都在你的手中
+405,句型,Keep your fighter's UA card handy,便于你随时参考自己的初始设置及特有技能,A p16,16,意译改写,把UA卡放在手边,初始设置,Keep your fighter's UA card handy|便于你随时参考自己的初始设置及特有技能
+406,句型,Status cards may come into play during the duel,状态牌可能会在对决过程中加入游戏,A p16,16,意译改写,状态卡可能在对决中加入,初始设置,Status cards may come into play during the duel|状态牌可能会在对决过程中加入游戏
+407,句型,Keep them with your reference cards until they're needed,将它们与你的参考牌放在一起，直到需要使用它们为止,A p16,16,意译改写,与参考牌同放至需要时,初始设置,Keep them with your reference cards until they're needed|将它们与你的参考牌放在一起，直到需要使用它们为止
+408,句型,Boards may look different from game to game,每款游戏的战场看起来可能会有些许不同,A p16,16,意译改写,不同游戏的战场外观有别,战场设置,Boards may look different from game to game|每款游戏的战场看起来可能会有些许不同
+409,句型,but their basic layout is the same,但基本布局是相同的,A p16,16,直译一致,但基本布局相同,战场设置,but their basic layout is the same|但基本布局是相同的
+410,句型,Perform any Setup steps listed on your UA card,同时秘密执行自己斗士的特技上所述的初始设置步骤,A p16,16,意译改写,执行UA所列初始设置,斗士初始设置,Perform any Setup steps listed on your UA card|同时秘密执行自己斗士的特技上所述的初始设置步骤
+411,术语,simultaneously and secretly,双方玩家同时秘密执行,A p16,16,直译一致,同时且秘密,斗士初始设置,simultaneously and secretly|双方玩家同时秘密执行
+412,句型,choose and reveal one side of your Finisher,选择终结技的一面，然后双方同时展示,A p16,16,意译改写,选一侧终结技并同时揭示,斗士初始设置,choose and reveal one side of your Finisher|选择终结技的一面，然后双方同时展示
+413,句型,Set it to the side of the board with the chosen side face up,将它以你所选择的那一面朝上，放到战场一侧,A p16,16,意译改写,以选定面朝上放在战场侧,斗士初始设置,Set it to the side of the board with the chosen side face up|将它以你所选择的那一面朝上，放到战场一侧
+414,句型,Place standups on the third and fifth spaces respectively,将立像分别放到第3格和第5格,A p17,17,直译一致,立像分置第3与第5格,战场初始设置,Place standups on the third and fifth spaces respectively|将立像分别放到第3格和第5格
+415,句型,so that each fighter is on its owner's left hand side of the board,让每名斗士位于其所有者的战场左手边的位置,A p17,17,意译改写,斗士位于其战场左手侧,战场初始设置,so that each fighter is on its owner's left hand side of the board|让每名斗士位于其所有者的战场左手边的位置
+416,句型,"Use the Life Counters to track life, starting with 20 life per fighter",使用生命计数物来记录生命，每名斗士的初始生命是20,A p17,17,意译改写,用生命计数物记录生命，初始20,战场初始设置,"Use the Life Counters to track life, starting with 20 life per fighter|使用生命计数物来记录生命，每名斗士的初始生命是20"
+417,句型,Give a random player the Active Player Marker,随机选择一名玩家，把先手玩家牌给他,A p17,17,意译改写,随机玩家获得先手玩家牌,战场初始设置,Give a random player the Active Player Marker|随机选择一名玩家，把先手玩家牌给他
+418,句型,Place the 45 Force Counters in a pile to the side,将45个能量计数物摆成一堆，放在一旁,A p17,17,直译一致,45个力计数物放成一堆,战场初始设置,Place the 45 Force Counters in a pile to the side|将45个能量计数物摆成一堆，放在一旁
+419,句型,each player takes two of these from that pile,然后每名玩家从中拿取2个能量计数物,A p17,17,意译改写,每玩家从堆中取2个,战场初始设置,each player takes two of these from that pile|然后每名玩家从中拿取2个能量计数物
+420,句型,Give each player 3 different Overload Tiles,每名玩家再拿取3个不同的超载板块,A p17,17,直译一致,每玩家得3个不同超载板块,战场初始设置,Give each player 3 different Overload Tiles|每名玩家再拿取3个不同的超载板块
+421,句型,45 Force Counters form a pool and serve as the game's timer,45个能量计数物形成能量计数物堆，同时也作为游戏的计时器,A p17,17,意译改写,45个力计数物成堆兼作计时器,战场初始设置,45 Force Counters form a pool and serve as the game's timer|45个能量计数物形成能量计数物堆，同时也作为游戏的计时器
+422,句型,Some Tokens and Counters begin in the supply,有些指示物和计数物在游戏开始时位于供应区中,A p17,17,意译改写,某些Token/Counter开局在供应区,战场初始设置,Some Tokens and Counters begin in the supply|有些指示物和计数物在游戏开始时位于供应区中
+423,句型,Others begin in depletion according to your fighter's setup instructions,有些则位于消耗区中。请遵循你的斗士的初始设置说明,A p17,17,意译改写,其余依UA说明在消耗区,战场初始设置,Others begin in depletion according to your fighter's setup instructions|有些则位于消耗区中。请遵循你的斗士的初始设置说明
+424,句型,Your finisher should remain in sight but out of the play area,你的终结技需要放在游戏区域外双方都能看到的地方,A p17,17,意译改写,终结技置于游戏区外可见处,战场初始设置,Your finisher should remain in sight but out of the play area|你的终结技需要放在游戏区域外双方都能看到的地方
+425,句型,Most fighters begin a duel with 20 life,大多数斗士在对决开始时拥有20生命,A p17,17,直译一致,多数斗士开局20生命,战场初始设置,Most fighters begin a duel with 20 life|大多数斗士在对决开始时拥有20生命
+426,句型,Keep your active statuses and forms together with your UA card,将你的生效的状态牌和形态牌放在你的特技牌旁,A p17,17,意译改写,生效状态与形态放UA牌旁,战场初始设置,Keep your active statuses and forms together with your UA card|将你的生效的状态牌和形态牌放在你的特技牌旁
+427,句型,Players will choose one Style and one Base to set face-down,玩家们各自选择一张风格和一张招式，面朝下设置,A p18,18,意译改写,玩家各选一风格一招式面朝下设置,设置阶段,Players will choose one Style and one Base to set face-down|玩家们各自选择一张风格和一张招式，面朝下设置
+428,术语,forming an Attack Pair,形成一个攻击组合,A p18,18,直译一致,形成攻击对,设置阶段,forming an Attack Pair|形成一个攻击组合
+429,句型,"Players will take turns using any antes provided by their UAs, Overload Tokens, or their opponent",玩家们将会轮流使用他们的特有技能、超载指示物或对手所提供的投注,A p18,18,意译改写,玩家轮流使用UA/超载/对手提供的投注,投注阶段,"Players will take turns using any antes provided by their UAs, Overload Tokens, or their opponent|玩家们将会轮流使用他们的特有技能、超载指示物或对手所提供的投注"
+430,句型,This continues until both players pass in succession,持续到双方玩家连续选择跳过为止,A p18,18,意译改写,直到双方连续跳过,投注阶段,This continues until both players pass in succession|持续到双方玩家连续选择跳过为止
+431,句型,"Compare Priorities, and determine who is the Active Player",比较双方的速度，确定谁是先手玩家,A p18,18,意译改写,比较速度并确定先手玩家,展示阶段,"Compare Priorities, and determine who is the Active Player|比较双方的速度，确定谁是先手玩家"
+432,句型,"If there's a tie for Priority, a Clash occurs",如果速度相同，就会发生激斗,A p18,18,意译改写,速度相同则激斗,展示阶段,"If there's a tie for Priority, a Clash occurs|如果速度相同，就会发生激斗"
+433,句型,The Active Player activates all Start of Beat triggered effects they possess,先手玩家激活他拥有的在回合开始时触发的所有效果,A p18,18,意译改写,先手玩家激活所有开始触发,回合开始,The Active Player activates all Start of Beat triggered effects they possess|先手玩家激活他拥有的在回合开始时触发的所有效果
+434,句型,then the Reactive Player does the same,然后后手玩家重复此过程,A p18,18,直译一致,后手玩家同样执行,回合开始,then the Reactive Player does the same|然后后手玩家重复此过程
+435,句型,The Active Player performs their attack,先手玩家执行他的攻击,A p18,18,直译一致,先手玩家执行攻击,先手攻击,The Active Player performs their attack|先手玩家执行他的攻击
+436,句型,"The Reactive Player takes their turn, if they are not stunned",如果后手玩家没有被眩晕，那么执行他的攻击,A p18,18,意译改写,后手未被眩晕则执行攻击,后手攻击,"The Reactive Player takes their turn, if they are not stunned|如果后手玩家没有被眩晕，那么执行他的攻击"
+437,句型,The Active Player activates all End of Beat triggered effects,先手玩家激活他拥有的在回合结束时触发的所有效果,A p18,18,意译改写,先手激活所有结束触发,回合结束,The Active Player activates all End of Beat triggered effects|先手玩家激活他拥有的在回合结束时触发的所有效果
+438,句型,Players return older attacks to their hands,玩家们把之前的攻击组合返回到手中,A p18,18,意译改写,玩家把旧攻击组合拿回手牌,循环阶段,Players return older attacks to their hands|玩家们把之前的攻击组合返回到手中
+439,句型,place the Attack Pairs played this Beat into their Discards,然后把本回合打出的攻击组合放到弃牌堆中,A p18,18,意译改写,本回合攻击组合放入弃牌堆,循环阶段,place the Attack Pairs played this Beat into their Discards|然后把本回合打出的攻击组合放到弃牌堆中
+440,术语,Take Force,最后拿取能量,A p18,18,意译改写,最后取能量,循环阶段,Take Force|最后拿取能量
+441,句型,Each player chooses one Style and one Base from their hand,每名玩家从手牌中选择1张风格和1张招式,A p19,19,直译一致,每玩家从手牌选一风格一招式,设置阶段,Each player chooses one Style and one Base from their hand|每名玩家从手牌中选择1张风格和1张招式
+442,术语,faces down,面朝下放置,A p19,19,直译一致,面朝下,设置阶段,faces down|面朝下放置
+443,句型,A legal Attack Pair always has one red-backed and one blue-backed card,符合规则的攻击组合总是由一张红色牌背的卡牌和一张蓝色牌背的卡牌组成,A p19,19,意译改写,合法攻击组合由一红背一蓝背牌构成,设置阶段,A legal Attack Pair always has one red-backed and one blue-backed card|符合规则的攻击组合总是由一张红色牌背的卡牌和一张蓝色牌背的卡牌组成
+444,句型,"Any Style can pair with any Base, regardless of colors or symbols",任何风格可以和任何招式形成组合，无论颜色或符号如何,A p19,19,直译一致,任何风格与招式皆可配对,设置阶段,"Any Style can pair with any Base, regardless of colors or symbols|任何风格可以和任何招式形成组合，无论颜色或符号如何"
+445,句型,Once both players have Attack Pairs placed down,当双方玩家都把攻击组合放在面前之后,A p19,19,意译改写,双方都放下攻击组合后,设置阶段,Once both players have Attack Pairs placed down|当双方玩家都把攻击组合放在面前之后
+446,句型,move on to the Ante Phase,进入投注阶段,A p19,19,直译一致,进入投注阶段,流程,move on to the Ante Phase|进入投注阶段
+447,句型,A fighter's UA will often provide them with additional Ante Actions,斗士的特技通常会为他们提供额外的投注行动,A p19,19,意译改写,UA常提供额外投注行动,投注阶段,A fighter's UA will often provide them with additional Ante Actions|斗士的特技通常会为他们提供额外的投注行动
+448,句型,additional Tokens or other effects,指示物或其他可以在投注阶段中使用的效果,A p19,19,意译改写,额外指示物或投注期效果,投注阶段,additional Tokens or other effects|指示物或其他可以在投注阶段中使用的效果
+449,句型,Every fighter also has access to the three Overload Tiles,每名斗士还可以使用三种超载板块,A p19,19,意译改写,每斗士可用三种超载板块,投注阶段,Every fighter also has access to the three Overload Tiles|每名斗士还可以使用三种超载板块
+450,句型,which can be used by trashing 2 Force each,但每使用一个需要移除2能量,A p19,19,意译改写,每次使用需移除2能量,投注阶段,which can be used by trashing 2 Force each|但每使用一个需要移除2能量
+451,句型,Each fighter may only use each Overload Tile once per Beat,每名斗士在每个回合只能使用每个超载板块各一次,A p19,19,直译一致,每斗士每回合每种超载限一次,投注阶段,Each fighter may only use each Overload Tile once per Beat|每名斗士在每个回合只能使用每个超载板块各一次
+452,术语,Antes are always optional,投注始终是可选的,A p19,19,直译一致,投注始终可选,投注阶段,Antes are always optional|投注始终是可选的
+453,术语,Antes are not triggers,投注不是触发,A p19,19,直译一致,投注非触发,投注阶段,Antes are not triggers|投注不是触发
+454,句型,Starting with the Active Player,从先手玩家开始,A p19,19,直译一致,从先手玩家开始,投注顺序,Starting with the Active Player|从先手玩家开始
+455,句型,players take turns anteing or passing,玩家们轮流投注或选择跳过,A p19,19,直译一致,玩家轮流投注或跳过,投注顺序,players take turns anteing or passing|玩家们轮流投注或选择跳过
+456,句型,Even after a player passes,即使一名玩家选择了跳过,A p19,19,意译改写,即便玩家已跳过,投注阶段,Even after a player passes|即使一名玩家选择了跳过
+457,句型,they may still ante later on in the turn,他依然可以在再次轮到自己时进行投注,A p19,19,意译改写,之后轮到自己时仍可投注,投注阶段,they may still ante later on in the turn|他依然可以在再次轮到自己时进行投注
+458,句型,as long as the Ante Phase has not ended yet,只要投注阶段尚未结束,A p19,19,直译一致,只要投注阶段未结束,投注阶段,as long as the Ante Phase has not ended yet|只要投注阶段尚未结束
+459,术语,consecutively passed on anteing,连续跳过投注(意思就是两次跳过连在一起),A p19,19,意译改写,连续两次跳过投注,投注阶段,consecutively passed on anteing|连续跳过投注(意思就是两次跳过连在一起)
+460,句型,move on to the Reveal Phase,就进入展示阶段,A p19,19,直译一致,进入展示阶段,流程,move on to the Reveal Phase|就进入展示阶段
+461,句型,Other kinds of antes can be used as many times as the owner wants,其他类型的投注则可以使用任意多次,A p19,19,意译改写,其他投注可任意次使用,限定投注对比,Other kinds of antes can be used as many times as the owner wants|其他类型的投注则可以使用任意多次
+462,句型,Some fighters provide their opponents with ante options,一些斗士会为对手提供投注选项,A p19,19,直译一致,某些斗士给对手投注选项,【对手】投注,Some fighters provide their opponents with ante options|一些斗士会为对手提供投注选项
+463,句型,These [Opponent] antes can never be used by the fighter themselves,斗士自身无法使用这些【对手】投注,A p19,19,意译改写,斗士自己不能使用【对手】投注,【对手】投注,These [Opponent] antes can never be used by the fighter themselves|斗士自身无法使用这些【对手】投注
+464,句型,"Instead, the opponent may use them during the ante step",相反，对手可以在他的投注步骤中使用,A p19,19,意译改写,对手可在其投注步骤使用,【对手】投注,"Instead, the opponent may use them during the ante step|相反，对手可以在他的投注步骤中使用"
+465,句型,Both players simultaneously flip their face-down Attack Pairs,双方玩家同时翻开面朝下的攻击组合,A p20,20,直译一致,双方同时翻开面朝下攻击组合,展示阶段,Both players simultaneously flip their face-down Attack Pairs|双方玩家同时翻开面朝下的攻击组合
+466,句型,Any Reveal triggers are performed at this time,任何展示触发会在这个时间点执行,A p20,20,直译一致,展示触发此时执行,展示阶段,Any Reveal triggers are performed at this time|任何展示触发会在这个时间点执行
+467,句型,"with the Active Player resolving all effects, then the Reactive Player doing the same",先手玩家先结算所有效果，然后轮到后手玩家结算,A p20,20,意译改写,先手先结算，后手随后,展示阶段,"with the Active Player resolving all effects, then the Reactive Player doing the same|先手玩家先结算所有效果，然后轮到后手玩家结算"
+468,句型,After performing all Reveal triggers,在执行完所有展示触发后,A p20,20,直译一致,执行完所有展示触发后,展示阶段,After performing all Reveal triggers|在执行完所有展示触发后
+469,句型,check the Priorities of both attacks,检查双方攻击的速度,A p20,20,直译一致,检查双方攻击速度,展示阶段,check the Priorities of both attacks|检查双方攻击的速度
+470,句型,"considering any modifications from tokens, Styles, and passive special abilities",包括指示物、风格和被动特殊能力所提供的任何修正,A p20,20,意译改写,含指示物/风格/被动特殊能力修正,展示阶段,"considering any modifications from tokens, Styles, and passive special abilities|包括指示物、风格和被动特殊能力所提供的任何修正"
+471,句型,The player with the higher Priority becomes the Active Player,速度数值更高的玩家成为先手玩家,A p20,20,意译改写,速度更高者成为先手,展示阶段,The player with the higher Priority becomes the Active Player|速度数值更高的玩家成为先手玩家
+472,术语,Priority Tie? - Clash!,速度相同？——激斗！,A p20,20,意译改写,速度平手？——激斗！,激斗标题,Priority Tie? - Clash!|速度相同？——激斗！
+473,句型,A Clash occurs if both players have the same Priority,如果双方玩家的速度相同，就会发生激斗,A p20,20,意译改写,速度相同则激斗,激斗条件,A Clash occurs if both players have the same Priority|如果双方玩家的速度相同，就会发生激斗
+474,句型,both players play a new Base face-down from their hands,双方玩家分别从手中面朝下打出一张新的招式,A p20,20,意译改写,双方各从手牌面朝下打新招式,激斗流程,both players play a new Base face-down from their hands|双方玩家分别从手中面朝下打出一张新的招式
+475,句型,without picking-up previously revealed Bases,但不拿起先前展示的招式,A p20,20,意译改写,不拿起已展示的招式,激斗流程,without picking-up previously revealed Bases|但不拿起先前展示的招式
+476,句型,They simultaneously show the new Base and put it on top of the old one,双方同时展示新的招式，将其放在之前的招式上面,A p20,20,意译改写,同时展示新招式叠在旧招式上,激斗流程,They simultaneously show the new Base and put it on top of the old one|双方同时展示新的招式，将其放在之前的招式上面
+477,句型,hiding the original Base and forming a new attack,盖住之前的招式并形成新的攻击组合,A p20,20,意译改写,盖住旧招式形成新攻击,激斗流程,hiding the original Base and forming a new attack|盖住之前的招式并形成新的攻击组合
+478,句型,In the rare case that there are Reveal triggers that were not executed previously,"在少数情况下，会有先前尚未结算的""展示""触发",A p20,20,意译改写,少数情况下存在未结算的展示触发,激斗流程,"In the rare case that there are Reveal triggers that were not executed previously|在少数情况下，会有先前尚未结算的""展示""触发"
+479,句型,"which are on the new Base, perform those now","而新的招式上也可能有""展示""触发，现在立即执行它们",A p20,20,意译改写,新招式的展示触发也立即执行,激斗流程,"which are on the new Base, perform those now|而新的招式上也可能有""展示""触发，现在立即执行它们"
+480,句型,Check to see if another Clash has occurred,检查是否发生另一次激斗,A p20,20,直译一致,检查是否再次激斗,激斗流程,Check to see if another Clash has occurred|检查是否发生另一次激斗
+481,句型,"If it has, clash again",如果是，则再次进行激斗,A p20,20,直译一致,若是则再次激斗,激斗流程,"If it has, clash again|如果是，则再次进行激斗"
+482,句型,"Otherwise, pick up all the other revealed Bases",否则，拿起所有其他已展示的招式,A p20,20,意译改写,否则拿起其余已展示招式,激斗流程,"Otherwise, pick up all the other revealed Bases|否则，拿起所有其他已展示的招式"
+483,术语,then continue as normal,然后照常继续进行,A p20,20,直译一致,然后照常继续,激斗流程,then continue as normal|然后照常继续进行
+484,句型,Only the Base that was actually executed during this beat will cycle into your Discard Pile,只有在本回合中实际结算的招式才会循环进入你的弃牌堆,A p20,20,意译改写,仅本回合实际结算的招式进入弃牌堆,激斗流程,Only the Base that was actually executed during this beat will cycle into your Discard Pile|只有在本回合中实际结算的招式才会循环进入你的弃牌堆
+485,句型,If either player runs out of Bases,如果任何一位玩家用完了招式,A p20,20,意译改写,若任一玩家招式用尽,激斗流程,If either player runs out of Bases|如果任何一位玩家用完了招式
+486,句型,skip directly to the Recycle Phase,就直接跳到循环阶段(拿回所有打出的卡牌),A p20,20,意译改写,直接跳到循环阶段,激斗流程,skip directly to the Recycle Phase|就直接跳到循环阶段(拿回所有打出的卡牌)
+487,句型,Some attacks have a triangle (▲) after their Priority Stat,一些攻击在其速度数值后带有一个三角形(▲)标识,A p21,21,意译改写,速度后带▲标识,破局定义,Some attacks have a triangle (▲) after their Priority Stat|一些攻击在其速度数值后带有一个三角形(▲)标识
+488,句型,This is called a tiebreaker,称为破局,A p21,21,约定术语,这叫决胜,tiebreaker→破局,This is called a tiebreaker|称为破局
+489,句型,When such an attack is tied in Priority with another attack,当这样一次攻击的速度与其他攻击相等时,A p21,21,直译一致,速度相等时,破局触发,When such an attack is tied in Priority with another attack|当这样一次攻击的速度与其他攻击相等时
+490,句型,it wins the tie instead of causing a Clash,带有破局标识的攻击将赢得平手，而不会导致激斗,A p21,21,意译改写,赢得平手而非激斗,破局效果,it wins the tie instead of causing a Clash|带有破局标识的攻击将赢得平手，而不会导致激斗
+491,句型,If both attacks have tiebreakers,如果双方的攻击都带有破局标识,A p21,21,直译一致,双方都有破局,破局效果,If both attacks have tiebreakers|如果双方的攻击都带有破局标识
+492,句型,the current Active Player wins the tie and retains this status,当前的先手玩家赢得平手，并保留先手玩家牌,A p21,21,意译改写,先手玩家赢得平手并保留先手玩家牌,status 具体化为先手玩家牌,the current Active Player wins the tie and retains this status|当前的先手玩家赢得平手，并保留先手玩家牌
+493,句型,If either Attack Pair has a tiebreaker (▲),如果任何一个攻击组合带有破局标识(▲),A p21,21,直译一致,任一攻击组合有破局,破局效果,If either Attack Pair has a tiebreaker (▲)|如果任何一个攻击组合带有破局标识(▲)
+494,句型,a clash cannot occur during this beat,本回合中都不会发生激斗,A p21,21,意译改写,本回合不发生激斗,破局效果,a clash cannot occur during this beat|本回合中都不会发生激斗
+495,句型,regardless of any other game effect,无论其他游戏效果如何,A p21,21,意译改写,无视其他效果,破局效果,regardless of any other game effect|无论其他游戏效果如何
+496,句型,The Switch Style can cause your Finisher to replace your attack pair during Reveal,变招风格能让你在展示自己的攻击组合时，将攻击组合替换为终结技,A p21,21,意译改写,变招风格可在展示时替换为终结技,终结技发动,The Switch Style can cause your Finisher to replace your attack pair during Reveal|变招风格能让你在展示自己的攻击组合时，将攻击组合替换为终结技
+497,句型,Just follow the steps on the Switch Style,按照变招风格上所述的步骤执行即可,A p21,21,意译改写,依变招风格步骤执行,终结技发动,Just follow the steps on the Switch Style|按照变招风格上所述的步骤执行即可
+498,句型,This will cause the Switch Style to be removed from the game,这会导致变招风格被移出游戏,A p21,21,直译一致,变招风格移出游戏,终结技发动,This will cause the Switch Style to be removed from the game|这会导致变招风格被移出游戏
+499,句型,so only one Finisher can be used per fighter per duel,所以每名斗士在每次对决中只能使用一次终结技,A p21,21,意译改写,每斗士每对决限用一次终结技,终结技发动,so only one Finisher can be used per fighter per duel|所以每名斗士在每次对决中只能使用一次终结技
+500,术语,Be wary of,请谨慎出招,A p21,21,意译改写,小心,教学提示,Be wary of|请谨慎出招
+501,句型,"In this phase, the Active Player performs all of their Start triggered effects",在本阶段，先手玩家执行他的所有开始触发效果,A p21,21,意译改写,本阶段先手执行所有开始触发,回合开始,"In this phase, the Active Player performs all of their Start triggered effects|在本阶段，先手玩家执行他的所有开始触发效果"
+502,句型,Even Stunned fighters must perform their Start triggers,即使是被眩晕的斗士，也必须执行他的开始触发,A p21,21,意译改写,眩晕斗士也必须执行开始触发,回合开始,Even Stunned fighters must perform their Start triggers|即使是被眩晕的斗士，也必须执行他的开始触发
+503,句型,2 or more triggers with the same timing,在同一时间点拥有2项或更多触发,A p21,21,意译改写,同一时机有2个以上触发,多触发结算,2 or more triggers with the same timing|在同一时间点拥有2项或更多触发
+504,句型,in any order they choose,按照自己选择的任意顺序,A p21,21,意译改写,按自选任意顺序,多触发结算,in any order they choose|按照自己选择的任意顺序
+505,句型,This is true for all timings and all triggers,这适用于所有时间点及所有触发,A p21,21,意译改写,适用于所有时机与触发,多触发结算,This is true for all timings and all triggers|这适用于所有时间点及所有触发
+506,句型,If the Active Player is not stunned,如果先手玩家没被眩晕,A p22,22,直译一致,若先手玩家未被眩晕,先手攻击,If the Active Player is not stunned|如果先手玩家没被眩晕
+507,句型,that fighter performs their attack now,现在他的斗士会执行攻击,A p22,22,意译改写,该斗士现在执行攻击,先手攻击,that fighter performs their attack now|现在他的斗士会执行攻击
+508,句型,"Once an attack starts, it must be carried out completely",一旦一次攻击开始执行，就必须完全执行它的所有效果,A p22,22,意译改写,攻击一旦开始必须完全执行,攻击执行,"Once an attack starts, it must be carried out completely|一旦一次攻击开始执行，就必须完全执行它的所有效果"
+509,句型,Any effect which causes damage to the attacker or stuns them,任何对攻击方造成伤害或使攻击方眩晕的效果,A p22,22,意译改写,伤害或眩晕攻击方的效果,攻击执行,Any effect which causes damage to the attacker or stuns them|任何对攻击方造成伤害或使攻击方眩晕的效果
+510,句型,does not stop the attack mid-way through,都不会让这次攻击中途停止执行,A p22,22,意译改写,不会中途停止攻击,攻击执行,does not stop the attack mid-way through|都不会让这次攻击中途停止执行
+511,句型,If the Reactive Player is not stunned,如果后手玩家没被眩晕,A p22,22,直译一致,若后手玩家未被眩晕,后手攻击,If the Reactive Player is not stunned|如果后手玩家没被眩晕
+512,句型,just like the Active Player,就可以像先手玩家一样执行攻击,A p22,22,意译改写,如先手玩家一般执行,后手攻击,just like the Active Player|就可以像先手玩家一样执行攻击
+513,句型,The Active Player can still be stunned,先手玩家也可以被眩晕,A p22,22,直译一致,先手玩家仍可被眩晕,后手攻击,The Active Player can still be stunned|先手玩家也可以被眩晕
+514,句型,A player carries out their Attack by performing these steps,一名玩家会按照这些步骤来执行自己的攻击,A p23,23,意译改写,玩家按步骤执行攻击,攻击步骤,A player carries out their Attack by performing these steps|一名玩家会按照这些步骤来执行自己的攻击
+515,句型,Perform all Before triggered effects,执行所有前置触发效果,A p23,23,直译一致,执行所有前置触发,攻击步骤,Perform all Before triggered effects|执行所有前置触发效果
+516,句型,Check if the opponent is within Range,检查对手是否在攻击距离内,A p23,23,意译改写,检查对手是否在距离内,攻击步骤,Check if the opponent is within Range|检查对手是否在攻击距离内
+517,句型,Range is counted in spaces,距离按照格数计算,A p23,23,直译一致,距离以格数计算,攻击步骤,Range is counted in spaces|距离按照格数计算
+518,句型,with the space occupied by the player being space 0,玩家目前的所在格视为第0格,A p23,23,意译改写,玩家所在格为第0格,攻击步骤,with the space occupied by the player being space 0|玩家目前的所在格视为第0格
+519,句型,Once you hit a fighter,一旦你命中一名斗士,A p23,23,约定术语,命中斗士后,攻击步骤,Once you hit a fighter|一旦你命中一名斗士
+520,句型,any movement inflicted before dealing damage does not negate the hit,在造成伤害前遭到的任何移动效果都不会取消这次命中,A p23,23,意译改写,伤害前移动不取消命中,攻击步骤,any movement inflicted before dealing damage does not negate the hit|在造成伤害前遭到的任何移动效果都不会取消这次命中
+521,句型,"If your attack hit, perform any and all Hit triggered effects",如果你的攻击命中了，执行所有命中触发效果,A p23,23,意译改写,命中则执行所有命中触发,攻击步骤,"If your attack hit, perform any and all Hit triggered effects|如果你的攻击命中了，执行所有命中触发效果"
+522,句型,they take damage equal to the Power of the attack,他会受到等于这次攻击威力数值的伤害,A p23,23,意译改写,受到等于攻击威力的伤害,攻击步骤,they take damage equal to the Power of the attack|他会受到等于这次攻击威力数值的伤害
+523,句型,This damage is reduced by any Armor the opponent possesses,伤害会减少等于对手护甲的数值,A p23,23,意译改写,伤害按对手护甲减少,攻击步骤,This damage is reduced by any Armor the opponent possesses|伤害会减少等于对手护甲的数值
+524,句型,then they lose that Armor,然后对手失去该护甲,A p23,23,直译一致,随后失去该护甲,攻击步骤,then they lose that Armor|然后对手失去该护甲
+525,句型,If 1 or more damage was dealt,如果造成了1点或更多的伤害,A p23,23,意译改写,造成1点以上伤害,攻击步骤,If 1 or more damage was dealt|如果造成了1点或更多的伤害
+526,句型,Damage triggered effects are performed,伤害触发效果就会被执行,A p23,23,直译一致,执行伤害触发,攻击步骤,Damage triggered effects are performed|伤害触发效果就会被执行
+527,句型,"If any damage was done, the opponent may become stunned",如果造成了伤害，对手就可能会被眩晕,A p23,23,意译改写,造成伤害则对手可能被眩晕,攻击步骤,"If any damage was done, the opponent may become stunned|如果造成了伤害，对手就可能会被眩晕"
+528,句型,Perform all After triggered effects,执行所有后置触发效果,A p23,23,直译一致,执行所有后置触发,攻击步骤,Perform all After triggered effects|执行所有后置触发效果
+529,句型,regardless of whether or not the attack hit or did damage,无论这次攻击是否命中或造成伤害,A p23,23,意译改写,无论命中或造成伤害与否,攻击步骤,regardless of whether or not the attack hit or did damage|无论这次攻击是否命中或造成伤害
+530,句型,If a player's life is reduced to zero or fewer points at any time,如果在任意时刻一名玩家的生命减少到0或更低,A p23,23,意译改写,生命降至0或更低时,击败判定,If a player's life is reduced to zero or fewer points at any time|如果在任意时刻一名玩家的生命减少到0或更低
+531,术语,the duel immediately ends,对决会立即结束,A p23,23,直译一致,对决立即结束,击败判定,the duel immediately ends|对决会立即结束
+532,句型,with the remaining player declared the winner,存活玩家即是胜利者,A p23,23,意译改写,存活玩家为胜利者,击败判定,with the remaining player declared the winner|存活玩家即是胜利者
+533,术语,enough to hit,足够命中,A p23,23,意译改写,足以命中,教学句,enough to hit|足够命中
+534,句型,She cannot choose not to hit him,安雅不能选择她的这次攻击不命中维基尔,A p23,23,意译改写,不能选择不命中,教学句,She cannot choose not to hit him|安雅不能选择她的这次攻击不命中维基尔
+535,句型,"In this phase, the Active Player performs all of their End triggers",在本阶段中，先手玩家先执行他的所有结束触发,A p24,24,意译改写,本阶段先手先执行所有结束触发,回合结束,"In this phase, the Active Player performs all of their End triggers|在本阶段中，先手玩家先执行他的所有结束触发"
+536,句型,Even Stunned fighters must perform their End triggers,即使是被眩晕的斗士，也必须执行他的结束触发,A p24,24,意译改写,眩晕斗士也必须执行结束触发,回合结束,Even Stunned fighters must perform their End triggers|即使是被眩晕的斗士，也必须执行他的结束触发
+537,句型,The Active Player performs all of their Recycle triggers,先手玩家先执行他的所有循环触发,A p24,24,直译一致,先手先执行所有循环触发,循环阶段,The Active Player performs all of their Recycle triggers|先手玩家先执行他的所有循环触发
+538,句型,The Reactive Player then performs all of their Recycle triggers,然后，后手玩家执行他的所有循环触发,A p24,24,直译一致,后手随后执行所有循环触发,循环阶段,The Reactive Player then performs all of their Recycle triggers|然后，后手玩家执行他的所有循环触发
+539,句型,Even stunned fighters must perform their Recycle triggers,即使是被眩晕的斗士也必须执行他的循环触发,A p24,24,意译改写,眩晕斗士也必须执行循环触发,循环阶段,Even stunned fighters must perform their Recycle triggers|即使是被眩晕的斗士也必须执行他的循环触发
+540,句型,"Then, both players perform these steps simultaneously",接着，双方玩家同时执行以下步骤,A p24,24,直译一致,双方同时执行以下步骤,循环阶段,"Then, both players perform these steps simultaneously|接着，双方玩家同时执行以下步骤"
+541,句型,Pick up their second (outermost) Discard Pile,拿起各自的弃牌堆2(最远的弃牌堆),A p24,24,意译改写,拿起弃牌堆2(最远弃牌堆),循环步骤1,Pick up their second (outermost) Discard Pile|拿起各自的弃牌堆2(最远的弃牌堆)
+542,句型,and add it to their hand,并将其加入手牌中,A p24,24,直译一致,加入手牌,循环步骤1,and add it to their hand|并将其加入手牌中
+543,句型,Move their first (innermost) Discard Pile into their second Discard Pile,将各自的弃牌堆1(最近的弃牌堆)移到弃牌堆2,A p24,24,意译改写,弃牌堆1(最近)移到弃牌堆2,循环步骤2,Move their first (innermost) Discard Pile into their second Discard Pile|将各自的弃牌堆1(最近的弃牌堆)移到弃牌堆2
+544,句型,Move the Attack Pair they just played face-up into their first Discard Pile,将各自刚才打出的攻击组合面朝上移到弃牌堆1,A p24,24,意译改写,刚打出的攻击组合面朝上置入弃牌堆1,循环步骤3,Move the Attack Pair they just played face-up into their first Discard Pile|将各自刚才打出的攻击组合面朝上移到弃牌堆1
+545,句型,Each player takes 1 Force Counter from the Force Counter Pile,每名玩家从能量计数物堆中拿取1个能量计数物,A p24,24,意译改写,每玩家从力堆取1个力计数物,循环步骤4,Each player takes 1 Force Counter from the Force Counter Pile|每名玩家从能量计数物堆中拿取1个能量计数物
+546,句型,A player with 7 or fewer life takes an additional Force Counter,生命等于或少于7的玩家额外拿取1个能量计数物,A p24,24,意译改写,生命≤7者额外取1个力计数物,循环步骤4；C册定案非冲突,A player with 7 or fewer life takes an additional Force Counter|生命等于或少于7的玩家额外拿取1个能量计数物
+547,句型,If you have more than 10 Force after this,在此步骤之后，如果你有多于10能量,A p24,24,意译改写,此后若能量超过10,循环步骤4,If you have more than 10 Force after this|在此步骤之后，如果你有多于10能量
+548,术语,trash any excess,则移除超出的能量,A p24,24,意译改写,移除多余部分,循环步骤4,trash any excess|则移除超出的能量
+549,句型,On the Beat when a player uses a Finisher,如果玩家在回合中使用了终结技,A p24,24,意译改写,回合中使用终结技时,终结技循环,On the Beat when a player uses a Finisher|如果玩家在回合中使用了终结技
+550,句型,they remove the Finisher from the game,他会将这张终结技移出游戏,A p24,24,直译一致,终结技移出游戏,终结技循环,they remove the Finisher from the game|他会将这张终结技移出游戏
+551,句型,and do not recycle their Discard Piles as normal,而不会照常循环他的弃牌堆,A p24,24,意译改写,不照常循环弃牌堆,终结技循环,and do not recycle their Discard Piles as normal|而不会照常循环他的弃牌堆
+552,术语,skipping steps 1-3 above,跳过上述步骤1-3,A p24,24,直译一致,跳过步骤1-3,终结技循环,skipping steps 1-3 above|跳过上述步骤1-3
+553,句型,Some components enter a player's discard,有些角色的配件会进入弃牌堆中,A p24,24,意译改写,某些配件进入弃牌堆,其余配件循环,Some components enter a player's discard|有些角色的配件会进入弃牌堆中
+554,句型,these components are moved according to the character's effect,此时这些配件会根据角色的效果进行移动,A p24,24,意译改写,依角色效果移动配件,其余配件循环,these components are moved according to the character's effect|此时这些配件会根据角色的效果进行移动
+555,句型,At the end of the Recycle Phase,在循环阶段结束时,A p25,25,直译一致,循环阶段结束时,超时,At the end of the Recycle Phase|在循环阶段结束时
+556,句型,if the Force Counter Pile is empty,如果能量计数物堆空了,A p25,25,直译一致,力计数物堆为空,超时,if the Force Counter Pile is empty|如果能量计数物堆空了
+557,句型,then the duel has timed out,那么本次对决已经超时,A p25,25,直译一致,对决超时,超时,then the duel has timed out|那么本次对决已经超时
+558,句型,Use Counters from the box to give each fighter the full amount of Force they are entitled to,每名玩家从游戏盒中拿取计数物来补足应得的数目,A p25,25,意译改写,从盒中取计数物补足应得力,超时,Use Counters from the box to give each fighter the full amount of Force they are entitled to|每名玩家从游戏盒中拿取计数物来补足应得的数目
+559,句型,if there is not enough left in the pool,如果能量计数物堆中没有足够多的剩余能量计数物,A p25,25,意译改写,堆中剩余不足时,超时,if there is not enough left in the pool|如果能量计数物堆中没有足够多的剩余能量计数物
+560,句型,One final beat is played,游戏会进行一个最终回合,A p25,25,意译改写,进行一个最终回合,超时,One final beat is played|游戏会进行一个最终回合
+561,句型,if there is no winner after this final Beat,如果在最终回合之后依然没有胜者,A p25,25,意译改写,最终回合后仍无胜者,超时,if there is no winner after this final Beat|如果在最终回合之后依然没有胜者
+562,句型,the player with the highest remaining Life total wins,剩余总生命最多的玩家获胜,A p25,25,直译一致,剩余生命最多者获胜,超时,the player with the highest remaining Life total wins|剩余总生命最多的玩家获胜
+563,句型,If both players have the same Life total at the end of the final Beat,如果双方玩家在最终回合之后拥有相同的总生命,A p25,25,意译改写,最终回合后生命相同,超时,If both players have the same Life total at the end of the final Beat|如果双方玩家在最终回合之后拥有相同的总生命
+564,句型,the Reactive Player is declared the winner,则后手玩家获胜,A p25,25,直译一致,后手玩家为胜者,超时,the Reactive Player is declared the winner|则后手玩家获胜
+565,句型,When a fighter's life is reduced to 0,当一名斗士的生命减少至0时,A p25,25,直译一致,生命降至0时,击败,When a fighter's life is reduced to 0|当一名斗士的生命减少至0时
+566,句型,that fighter is immediately defeated,这名斗士立即被击败,A p25,25,直译一致,斗士立即被击败,击败,that fighter is immediately defeated|这名斗士立即被击败
+567,句型,Defeated fighters are removed entirely from the game,被击败的斗士会被彻底移出游戏,A p25,25,意译改写,被击败斗士彻底移出游戏,击败,Defeated fighters are removed entirely from the game|被击败的斗士会被彻底移出游戏
+568,句型,and all of their effects stop working immediately,并且他的所有效果会立即停止生效,A p25,25,意译改写,所有效果立即停止,击败,and all of their effects stop working immediately|并且他的所有效果会立即停止生效
+569,句型,"If all of your opponents are defeated, you win",如果你的所有对手都被击败，你就获胜了,A p25,25,意译改写,所有对手被击败则获胜,击败,"If all of your opponents are defeated, you win|如果你的所有对手都被击败，你就获胜了"
+570,句型,If no player has won the game by defeating all opponents,如果没有玩家通过击败所有对手来赢得游戏,A p25,25,意译改写,无人全灭对手获胜时,下一回合,If no player has won the game by defeating all opponents|如果没有玩家通过击败所有对手来赢得游戏
+571,句型,continue on to the next Beat by returning to the Set Phase,那么回到设置阶段，继续进行下一个回合,A p25,25,意译改写,回到设置阶段进入下一回合,下一回合,continue on to the next Beat by returning to the Set Phase|那么回到设置阶段，继续进行下一个回合
+572,术语,Usually it doesn't matter,一般而言这无关紧要,A p22,22,直译一致,通常无关紧要,后手攻击,Usually it doesn't matter|一般而言这无关紧要
+573,句型,it can be important for some effects,但这对于一些效果来说可能会很重要,A p22,22,直译一致,但某些效果下很重要,后手攻击,it can be important for some effects|但这对于一些效果来说可能会很重要
+574,句型,When a Player takes damage exceeding their Guard,当一名玩家受到超出他韧性的伤害时,A p22,22,意译改写,玩家受伤超过韧性时,眩晕判定,When a Player takes damage exceeding their Guard|当一名玩家受到超出他韧性的伤害时
+575,术语,they become stunned,就会被眩晕,A p22,22,直译一致,变为眩晕,眩晕判定,they become stunned|就会被眩晕
+576,句型,"When a player is stunned, they do not attack",被眩晕的玩家无法在先手或后手攻击步骤中执行攻击,A p22,22,意译改写,眩晕玩家不能在攻击步骤攻击,眩晕判定,"When a player is stunned, they do not attack|被眩晕的玩家无法在先手或后手攻击步骤中执行攻击"
+577,句型,It's important to dodge incoming attacks,躲避对手的攻击…就十分重要,A p22,22,意译改写,躲避来袭攻击很重要,教学句,It's important to dodge incoming attacks|躲避对手的攻击…就十分重要
+578,术语,have a high Guard,拥有高韧性,A p22,22,意译改写,高韧性,教学句,have a high Guard|拥有高韧性
+579,术语,have a high Priority,拥有高速度,A p22,22,意译改写,高速度,教学句,have a high Priority|拥有高速度
+580,句型,in order to get your attacks through,为了让你的攻击得以执行,A p22,22,意译改写,使攻击得以执行,教学句,in order to get your attacks through|为了让你的攻击得以执行
+581,句型,Guard prevents you from becoming stunned,韧性能够防止你因受到伤害而被眩晕,A p22,22,意译改写,韧性防止受伤导致的眩晕,韧性说明,Guard prevents you from becoming stunned|韧性能够防止你因受到伤害而被眩晕
+582,句型,If the total damage you have taken is less than or equal to your Guard,如果你受到的总伤害小于或等于你的韧性,A p22,22,直译一致,总伤害不超过韧性,韧性说明,If the total damage you have taken is less than or equal to your Guard|如果你受到的总伤害小于或等于你的韧性
+583,术语,you resist the Stun,你就能抵抗眩晕,A p22,22,直译一致,抵抗眩晕,韧性说明,you resist the Stun|你就能抵抗眩晕
+584,句型,and can still carry out your attack,并且能照常执行你的攻击,A p22,22,意译改写,仍可照常攻击,韧性说明,and can still carry out your attack|并且能照常执行你的攻击
+585,句型,Many effects cause fighters' standups to move,许多效果会让斗士的立像进行移动,A p26,26,直译一致,许多效果使斗士立像移动,移动总则,Many effects cause fighters' standups to move|许多效果会让斗士的立像进行移动
+586,句型,The only way to move is by these effects,斗士也只能通过这些效果来进行移动,A p26,26,意译改写,只能通过效果移动,移动总则,The only way to move is by these effects|斗士也只能通过这些效果来进行移动
+587,句型,Players cannot move past the edges of the arena,玩家不能移动越过战场边缘,A p26,26,意译改写,不可越过战场边缘,移动规则,Players cannot move past the edges of the arena|玩家不能移动越过战场边缘
+588,术语,Movement effects are mandatory,移动效果是强制的,A p26,26,直译一致,移动效果强制,移动规则,Movement effects are mandatory|移动效果是强制的
+589,句型,advance 1 or 2 spaces,前进1或2格,A p26,26,直译一致,前进1或2格,移动规则,advance 1 or 2 spaces|前进1或2格
+590,句型,You cannot choose to remain where you are,你不能选择停留在原地,A p26,26,意译改写,不可选择留在原地,移动规则,You cannot choose to remain where you are|你不能选择停留在原地
+591,句型,"If an effect says 'Move 3 spaces', you must move exactly 3 spaces","如果一个效果说""移动3格""，你就必须移动正好3格",A p26,26,意译改写,移动3格必须正好3格,移动规则,"If an effect says 'Move 3 spaces', you must move exactly 3 spaces|如果一个效果说""移动3格""，你就必须移动正好3格"
+592,句型,"if you cannot, then you don't move",如果你不能做到，那么你就不移动,A p26,26,直译一致,不能则不动,移动规则,"if you cannot, then you don't move|如果你不能做到，那么你就不移动"
+593,句型,move into and out of each space on the way to your destination,你要依次进入和离开前往目的地途中的每格,A p26,26,意译改写,逐格进入并离开,移动规则,move into and out of each space on the way to your destination|你要依次进入和离开前往目的地途中的每格
+594,术语,one at a time,依次,A p26,26,意译改写,一次一格,移动规则,one at a time|依次
+595,句型,"This is true of all types of movement, except Teleport",这适用于除了瞬移以外的所有类型的移动,A p26,26,意译改写,除瞬移外所有移动皆然,移动规则,"This is true of all types of movement, except Teleport|这适用于除了瞬移以外的所有类型的移动"
+596,句型,hop over opponents and do not count the spaces they occupy,在移动时跳过对手的所在格，在计算移动格数时也不计入对手的所在格,A p26,26,意译改写,跳过对手所在格且不计格数,移动规则,hop over opponents and do not count the spaces they occupy|在移动时跳过对手的所在格，在计算移动格数时也不计入对手的所在格
+597,句型,You can never move into the same space as an opponent's standup,你永远不能移动到对手的立像所在格,A p26,26,意译改写,不可进入对手立像所在格,移动规则,You can never move into the same space as an opponent's standup|你永远不能移动到对手的立像所在格
+598,句型,If a legal movement is possible then it must be taken,如果可以进行符合规则的移动，就必须移动,A p26,26,意译改写,有合法移动则必须移动,移动规则,If a legal movement is possible then it must be taken|如果可以进行符合规则的移动，就必须移动
+599,句型,"If no possible legal movement can be made, then the movement is ignored entirely",如果不能进行符合规则的移动，则完全无视这次移动,A p26,26,意译改写,无合法移动则完全无视,移动规则,"If no possible legal movement can be made, then the movement is ignored entirely|如果不能进行符合规则的移动，则完全无视这次移动"
+600,术语,against a wall,对手在战场边缘,A p26,26,意译改写,对手靠墙,示例；wall→战场边缘,against a wall|对手在战场边缘
+601,句型,you would be forced to choose the Pull 1 effect,"你只能选择""拉动1""效果",A p26,26,意译改写,强制选择拉动1,示例,"you would be forced to choose the Pull 1 effect|你只能选择""拉动1""效果"
+602,句型,effects that move in steps,逐步移动的效果,A p26,26,意译改写,分步移动效果,移动规则,effects that move in steps|逐步移动的效果
+603,句型,"add all these movements together, then apply one singular movement",会将这些移动加在一起，然后执行一个单次移动,A p26,26,意译改写,合并后执行一次移动,移动规则,"add all these movements together, then apply one singular movement|会将这些移动加在一起，然后执行一个单次移动"
+604,句型,spending 3 Counters would create a 'Pull 3' effect,"支付3个计数物将会产生一次""拉动3""效果",A p26,26,意译改写,支付3计数物产生拉动3,示例,"spending 3 Counters would create a 'Pull 3' effect|支付3个计数物将会产生一次""拉动3""效果"
+605,句型,not three separate 'Pull 1' effects,"而不是三次独立的""拉动1""效果",A p26,26,直译一致,非三次独立拉动1,示例,"not three separate 'Pull 1' effects|而不是三次独立的""拉动1""效果"
+606,句型,Any effect which checks to see if a player 'has moved' or 'cannot move',"当任何效果需要检查一名玩家是否""移动过""或""不能移动""时",A p26,26,意译改写,检查是否移动过/不能移动时,移动判定,"Any effect which checks to see if a player 'has moved' or 'cannot move'|当任何效果需要检查一名玩家是否""移动过""或""不能移动""时"
+607,术语,considers all movement effects,要考虑所有移动效果,A p26,26,直译一致,考虑所有移动效果,移动判定,considers all movement effects|要考虑所有移动效果
+608,句型,both moving under your own power and being moved by opponents,既包括被你自己的能力移动的效果，也包括被对手移动的效果,A p26,26,意译改写,含自身能力与对手造成的移动,移动判定,both moving under your own power and being moved by opponents|既包括被你自己的能力移动的效果，也包括被对手移动的效果
+609,句型,Cannot vs. Do,不能（金色侧栏）,A p26,26,中文漏译/偏移,「不能」与「做」,中文仅译「不能」，未译 vs. Do,Cannot vs. Do|不能（金色侧栏）
+610,句型,Any effect that says 'cannot' takes precedence over other effects,"任何描述中带有""不能""的效果优先于其他效果",A p26,26,意译改写,含「不能」的效果优先,不能规则,"Any effect that says 'cannot' takes precedence over other effects|任何描述中带有""不能""的效果优先于其他效果"
+611,句型,will prevent any effect that instructs you to advance or retreat,将会防止所有导致你前进或后退的效果,A p26,26,意译改写,阻止所有前进/后退效果,不能规则,will prevent any effect that instructs you to advance or retreat|将会防止所有导致你前进或后退的效果
+612,句型,Advancing brings you closer to the opponent,前进会让你朝接近对手的方向移动,A p27,27,意译改写,前进使你接近对手,前进定义,Advancing brings you closer to the opponent|前进会让你朝接近对手的方向移动
+613,句型,If you would advance further than the distance between you and the opponent,如果你需要前进的格数超过你与对手的距离,A p27,27,意译改写,前进格数超过与对手距离时,前进定义,If you would advance further than the distance between you and the opponent|如果你需要前进的格数超过你与对手的距离
+614,句型,you keep moving in the same direction,你就会朝着同一方向继续移动,A p27,27,直译一致,继续向同方向移动,前进定义,you keep moving in the same direction|你就会朝着同一方向继续移动
+615,句型,longer advances can be used to create distance,一些长距离的前进也可以用来拉开距离,A p27,27,意译改写,远距离前进可拉开距离,前进定义,longer advances can be used to create distance|一些长距离的前进也可以用来拉开距离
+616,句型,Retreating moves you away from the opponent,后退会让你朝远离对手的方向移动,A p27,27,意译改写,后退使你远离对手,后退定义,Retreating moves you away from the opponent|后退会让你朝远离对手的方向移动
+617,句型,but she only has 1 space open to Retreat,但是她只有1格可退,A p27,27,意译改写,仅有1格可退,示例,but she only has 1 space open to Retreat|但是她只有1格可退
+618,句型,Thus she has to take the option to Retreat 1,因此她只能选择后退1,A p27,27,意译改写,只能选择后退1,示例,Thus she has to take the option to Retreat 1|因此她只能选择后退1
+619,句型,Pulling brings the Opponent closer to you,拉动会让对手朝接近你的方向移动,A p28,28,意译改写,拉动使对手接近你,拉动定义,Pulling brings the Opponent closer to you|拉动会让对手朝接近你的方向移动
+620,句型,"Like Advance, this movement may carry the Opponent past you",和前进一样，这种移动可能会让对手越过你,A p28,28,意译改写,同前进，可使对手越过你,拉动定义,"Like Advance, this movement may carry the Opponent past you|和前进一样，这种移动可能会让对手越过你"
+621,句型,and can be used to create distance,所以也能用于拉开距离,A p28,28,意译改写,也可用于拉开距离,拉动定义,and can be used to create distance|所以也能用于拉开距离
+622,句型,Pushing moves the Opponent away from you,推动会让对手朝远离你的方向移动,A p28,28,意译改写,推动使对手远离你,推动定义,Pushing moves the Opponent away from you|推动会让对手朝远离你的方向移动
+623,句型,Anya has the option to Push or Pull with her Grasp,安雅的抓投可以让她选择推动或拉动,A p28,28,意译改写,抓投可选择推动或拉动,示例,Anya has the option to Push or Pull with her Grasp|安雅的抓投可以让她选择推动或拉动
+624,句型,Since there is no available space to Pull,因为没有格子可供拉动,A p28,28,意译改写,无可拉动空间,示例,Since there is no available space to Pull|因为没有格子可供拉动
+625,句型,she is forced to choose the Push instead,所以她只能选择推动,A p28,28,意译改写,只能选择推动,示例,she is forced to choose the Push instead|所以她只能选择推动
+626,句型,"pushes 0-3, as far as possible","执行""尽可能推动0-3""的效果",A p28,28,意译改写,尽可能推动0-3,示例,"pushes 0-3, as far as possible|执行""尽可能推动0-3""的效果"
+627,句型,he has to push Vekyl to the back wall,他只能把维基尔推动到后面的战场边缘,A p28,28,意译改写,只能推到后方战场边缘,示例；wall→战场边缘,he has to push Vekyl to the back wall|他只能把维基尔推动到后面的战场边缘
+628,句型,He isn't allowed to push less,他不能选择推动更少的格数,A p28,28,意译改写,不可少推,示例,He isn't allowed to push less|他不能选择推动更少的格数
+629,术语,Close is shorthand for,逼近是…的简称,A p29,29,意译改写,逼近是…的缩写,逼近定义,Close is shorthand for|逼近是…的简称
+630,句型,"Advance as far as possible, up to the amount specified, but not past the Opponent",尽可能前进，直到走完指定的格数，但不能越过对手,A p29,29,意译改写,尽可能前进至指定格数但不越过对手,逼近定义,"Advance as far as possible, up to the amount specified, but not past the Opponent|尽可能前进，直到走完指定的格数，但不能越过对手"
+631,句型,Any effect that interacts with Advance interacts similarly with Close,任何影响前进的效果，都会同样影响逼近,A p29,29,意译改写,影响前进的效果同样影响逼近,逼近定义,Any effect that interacts with Advance interacts similarly with Close|任何影响前进的效果，都会同样影响逼近
+632,术语,Teleport is shorthand for,瞬移是…的简称,A p29,29,意译改写,瞬移是…的缩写,瞬移定义,Teleport is shorthand for|瞬移是…的简称
+633,句型,Advance or Retreat directly to the space specified,直接前进或后退到指定的格,A p29,29,直译一致,直接前进/后退到指定格,瞬移定义,Advance or Retreat directly to the space specified|直接前进或后退到指定的格
+634,句型,without entering or leaving any of the spaces in between,而不会进入或离开中间的任何格,A p29,29,意译改写,不进入或离开中间格,瞬移定义,without entering or leaving any of the spaces in between|而不会进入或离开中间的任何格
+635,句型,Any effect that interacts with Advance or Retreat interacts with Teleporting in that direction,任何影响前进或后退的效果，都同样会影响朝那个方向的瞬移,A p29,29,意译改写,影响前进/后退的效果同样影响该方向瞬移,瞬移定义,Any effect that interacts with Advance or Retreat interacts with Teleporting in that direction|任何影响前进或后退的效果，都同样会影响朝那个方向的瞬移
+636,句型,You can never teleport into a space occupied by another fighter,你不能瞬移到另一名斗士所在格,A p29,29,意译改写,不可瞬移至斗士所在格,瞬移定义,You can never teleport into a space occupied by another fighter|你不能瞬移到另一名斗士所在格
+637,句型,lets him move straight to any one of his Wisps,让他直接移动到他的任意一个魂奴所在格,A p29,29,意译改写,直接移动到任一魂奴所在格,瞬移示例；Wisp→魂奴,lets him move straight to any one of his Wisps|让他直接移动到他的任意一个魂奴所在格
+638,句型,will advance her up to 2 spaces,将会让她前进最多2格,A p29,29,意译改写,最多前进2格,逼近示例,will advance her up to 2 spaces|将会让她前进最多2格
+639,句型,She must take the longest possible movement,她必须尽可能多地进行移动,A p29,29,意译改写,必须尽可能多地移动,逼近示例,She must take the longest possible movement|她必须尽可能多地进行移动
+640,句型,These pages detail how to perform most other triggers,这一页会详细说明如何执行《战链》中的大部分其他效果,A p30,30,意译改写,本页详述大多数其他触发的执行,其他效果导语,These pages detail how to perform most other triggers|这一页会详细说明如何执行《战链》中的大部分其他效果
+641,句型,You don't need to read all of these to get started,你不必先阅读本部分就可以开始游戏,A p30,30,意译改写,无需先读即可开始游戏,其他效果导语,You don't need to read all of these to get started|你不必先阅读本部分就可以开始游戏
+642,句型,Just reference them as they come up in your games,只需要在游戏中遇到这些效果时参考,A p30,30,意译改写,遇到时参考即可,其他效果导语,Just reference them as they come up in your games|只需要在游戏中遇到这些效果时参考
+643,句型,Terms that describe the movements of components,关于配件的移动规则,A p30,30,意译改写,配件移动术语,交叉引用,Terms that describe the movements of components|关于配件的移动规则
+644,句型,Armor decreases the damage taken from attacks,护甲会减少受到的攻击伤害,A p30,30,直译一致,护甲减少所受攻击伤害,Armor 定义,Armor decreases the damage taken from attacks|护甲会减少受到的攻击伤害
+645,句型,Armor gained from different effects adds together,从不同效果获得的护甲会叠加在一起,A p30,30,意译改写,不同来源护甲叠加,Armor 定义,Armor gained from different effects adds together|从不同效果获得的护甲会叠加在一起
+646,句型,"Once Armor reduces damage, it is consumed",当护甲减少了伤害之后，就会被消耗掉,A p30,30,意译改写,减伤后护甲被消耗,Armor 定义,"Once Armor reduces damage, it is consumed|当护甲减少了伤害之后，就会被消耗掉"
+647,句型,If you are hit multiple times,如果你被命中多次,A p30,30,意译改写,多次被命中时,Armor 定义,If you are hit multiple times|如果你被命中多次
+648,句型,Armor will only prevent the first X damage dealt to you,护甲只会防止对你造成的最初X点伤害,A p30,30,意译改写,仅防止最初X点伤害,Armor 定义,Armor will only prevent the first X damage dealt to you|护甲只会防止对你造成的最初X点伤害
+649,句型,Prevent all hits (or certain kinds of hits) from being landed on you,防止将对你造成的所有命中（或特定类型的命中）,A p30,30,意译改写,防止所有/特定类型命中落在你身上,Avoid 定义,Prevent all hits (or certain kinds of hits) from being landed on you|防止将对你造成的所有命中（或特定类型的命中）
+650,句型,When the opponent checks their range during the 'check range' step,"当对手在攻击的""检查距离""步骤中检查他的距离时",A p30,30,意译改写,对手检查距离步骤中,Avoid 定义,"When the opponent checks their range during the 'check range' step|当对手在攻击的""检查距离""步骤中检查他的距离时"
+651,句型,the attack does not hit regardless of your actual position,无论你在战场上的实际位置如何，这次攻击都无法命中,A p30,30,意译改写,无论实际位置如何都无法命中,Avoid 定义,the attack does not hit regardless of your actual position|无论你在战场上的实际位置如何，这次攻击都无法命中
+652,句型,Avoid takes precedence over conditional and special hit effects as well,回避攻击也优先于条件和特殊命中效果,A p30,30,意译改写,回避优先于条件与特殊命中,Avoid 定义,Avoid takes precedence over conditional and special hit effects as well|回避攻击也优先于条件和特殊命中效果
+653,句型,"You become the Active Player, and take the Active Player status card",你成为先手玩家，并拿取先手玩家牌,A p30,30,意译改写,成为先手玩家并取先手玩家牌,Become Active Player 定义,"You become the Active Player, and take the Active Player status card|你成为先手玩家，并拿取先手玩家牌"
+654,句型,The opponent becomes the Reactive Player,对手成为后手玩家,A p30,30,直译一致,对手成为后手玩家,Become Active Player 定义,The opponent becomes the Reactive Player|对手成为后手玩家
+655,句型,other players then become Reactive Players in order of their Priority,其他玩家会根据各自的速度变为对应顺序的后手玩家,A p30,30,意译改写,其他玩家按速度成为后手,多人模式,other players then become Reactive Players in order of their Priority|其他玩家会根据各自的速度变为对应顺序的后手玩家
+656,句型,You can only choose to perform triggers with conditions that you fulfill,你只有在满足条件时才能选择执行这些带有条件的触发,A p30,30,意译改写,仅能选择执行满足条件的触发,条件触发定义,You can only choose to perform triggers with conditions that you fulfill|你只有在满足条件时才能选择执行这些带有条件的触发
+657,句型,If you can no longer choose to perform triggers,如果你因剩下的所有触发都不满足条件而无法选择执行这些触发,A p30,30,意译改写,所有剩余触发条件不满足时,条件触发定义,If you can no longer choose to perform triggers|如果你因剩下的所有触发都不满足条件而无法选择执行这些触发
+658,句型,move to the next timing,则进入下一个时间点,A p30,30,直译一致,进入下一时点,条件触发定义,move to the next timing|则进入下一个时间点
+659,句型,if a previously unfulfilled condition becomes fulfilled,如果一个先前不满足条件的触发在当前时间点满足条件了,A p30,30,意译改写,先前不满足的条件现满足时,条件触发定义,if a previously unfulfilled condition becomes fulfilled|如果一个先前不满足条件的触发在当前时间点满足条件了
+660,句型,you must carry out that trigger before moving on,你必须在进入下一个时间点之前执行这个触发,A p30,30,意译改写,进入下一时点前必须执行,条件触发定义,you must carry out that trigger before moving on|你必须在进入下一个时间点之前执行这个触发
+661,句型,"The target player (the Opponent by default, if no target is specified)",目标玩家（如果没有指定目标的话，默认目标为对手）,A p30,30,意译改写,未指定目标时默认为对手,Chip 定义,"The target player (the Opponent by default, if no target is specified)|目标玩家（如果没有指定目标的话，默认目标为对手）"
+662,句型,loses the amount of life specified,失去指定数值的生命,A p30,30,直译一致,失去指定数值的生命,Chip 定义,loses the amount of life specified|失去指定数值的生命
+663,句型,This cannot reduce a player's life to zero,这个效果不能把一名玩家的生命减少到0,A p30,30,意译改写,不能把生命降至0,Chip 定义,This cannot reduce a player's life to zero|这个效果不能把一名玩家的生命减少到0
+664,句型,"If it would, they will remain at 1 life instead",如果将要减少到0，则改为保留1生命,A p30,30,意译改写,将降至0则保留1生命,Chip 定义,"If it would, they will remain at 1 life instead|如果将要减少到0，则改为保留1生命"
+665,句型,Chip does not count as 'Damage',"削命不视为""伤害""",A p30,30,意译改写,削命不算伤害,Chip 定义,"Chip does not count as 'Damage'|削命不视为""伤害"""
+666,术语,never stuns fighters,不会使斗士眩晕,A p30,30,直译一致,不会使斗士眩晕,Chip 定义,never stuns fighters|不会使斗士眩晕
+667,句型,is not reduced by Armor,也不会被护甲所减少,A p30,30,意译改写,不被护甲减少,Chip 定义,is not reduced by Armor|也不会被护甲所减少
+668,句型,Some effects make you discard more Styles and Bases from your hand,一些效果会让你从手中弃置风格和招式,A p30,30,意译改写,从手牌弃置风格/招式,Discard 定义,Some effects make you discard more Styles and Bases from your hand|一些效果会让你从手中弃置风格和招式
+669,句型,These go to the Discard Pile specified and cycle normally,这些卡牌会进入指定的弃牌堆，并正常进行循环,A p30,30,意译改写,进入指定弃牌堆并正常循环,Discard 定义,These go to the Discard Pile specified and cycle normally|这些卡牌会进入指定的弃牌堆，并正常进行循环
+670,句型,If no Discard Pile is specified,如果没有指定弃牌堆,A p30,30,直译一致,未指定弃牌堆时,Discard 定义,If no Discard Pile is specified|如果没有指定弃牌堆
+671,句型,they are discarded with your current Attack Pair,它们会和你当前的攻击组合一起弃置,A p30,30,意译改写,与当前攻击组合一起弃置,Discard 定义,they are discarded with your current Attack Pair|它们会和你当前的攻击组合一起弃置
+672,句型,if a player somehow has no Styles or no Bases in their hand,如果一名玩家手中没有风格或招式,A p30,30,意译改写,手中无风格或招式时,Discard 定义,if a player somehow has no Styles or no Bases in their hand|如果一名玩家手中没有风格或招式
+673,术语,Discard Piles recycle again,弃牌堆会再进行一次循环,A p30,30,直译一致,弃牌堆再次循环,Discard 定义,Discard Piles recycle again|弃牌堆会再进行一次循环
+674,术语,without performing 'Recycle' triggers,"(但不会执行""循环""触发)",A p30,30,意译改写,不执行循环触发,Discard 定义,"without performing 'Recycle' triggers|(但不会执行""循环""触发)"
+675,句型,leaving one pile temporarily empty,这会导致一个弃牌堆暂时为空,A p30,30,意译改写,一弃牌堆暂时为空,Discard 定义,leaving one pile temporarily empty|这会导致一个弃牌堆暂时为空
+676,句型,The fighter is defeated and removed from the game,这名斗士被击败并移出游戏,A p30,30,直译一致,斗士被击败并移出游戏,Eliminate 定义,The fighter is defeated and removed from the game|这名斗士被击败并移出游戏
+677,句型,Some cards have an asterisk after one or more of their stat values,一些卡牌会在它们的一项或多项数值后面标有星号,A p30,30,意译改写,数值后标星号,Fixed Stat 定义,Some cards have an asterisk after one or more of their stat values|一些卡牌会在它们的一项或多项数值后面标有星号
+678,句型,that stat is defined entirely by that side of the Attack Pair,本次攻击组合的这项数值完全由标有星号的数值决定,A p30,30,意译改写,该数值完全由星号侧决定,Fixed Stat 定义,that stat is defined entirely by that side of the Attack Pair|本次攻击组合的这项数值完全由标有星号的数值决定
+679,句型,Ignore any modifiers to the stat,无视对这项数值的任何修正,A p30,30,直译一致,无视该数值的任何修正,Fixed Stat 定义,Ignore any modifiers to the stat|无视对这项数值的任何修正
+680,句型,even those on the other side of the Attack Pair,包括攻击组合中另一张卡牌的数值,A p30,30,意译改写,含另一张牌的数值,Fixed Stat 定义,even those on the other side of the Attack Pair|包括攻击组合中另一张卡牌的数值
+681,句型,"their Armor is considered '0', regardless of its actual value","无论他的实际护甲数值是多少，都直接视为""0""",A p30,30,意译改写,无论实际数值多少均视为0,Ignore Armor 定义,"their Armor is considered '0', regardless of its actual value|无论他的实际护甲数值是多少，都直接视为""0"""
+682,句型,The Armor is not 'used up' when hit by such an attack,"当被这种攻击命中时，护甲不会被""消耗""",A p30,30,意译改写,护甲不会被消耗,Ignore Armor 定义,"The Armor is not 'used up' when hit by such an attack|当被这种攻击命中时，护甲不会被""消耗"""
+683,句型,this is relevant in multiplayer,这在多人模式中很重要,A p30,30,意译改写,多人模式中相关,Ignore Armor 定义,this is relevant in multiplayer|这在多人模式中很重要
+684,句型,"their Guard is considered '0', regardless of its actual value","无论他的实际韧性数值是多少，都直接视为""0""",B p31/C p31,31,意译改写,无论实际数值多少均视为0,Ignore Guard 定义,"their Guard is considered '0', regardless of its actual value|无论他的实际韧性数值是多少，都直接视为""0"""
+685,句型,Attacks with a Range of N/A do not hit the opponent,距离为N/A的攻击不会命中对手,B p31/C p31,31,直译一致,距离N/A的攻击不命中,N/A 定义,Attacks with a Range of N|A do not hit the opponent|距离为N/A的攻击不会命中对手
+686,句型,Attacks with a Power of N/A do not deal damage when they hit,威力为N/A的攻击在命中时不会造成伤害,B p31/C p31,31,意译改写,威力N/A命中时不造成伤害,N/A 定义,Attacks with a Power of N|A do not deal damage when they hit|威力为N/A的攻击在命中时不会造成伤害
+687,句型,regardless of any other bonuses to power that may be present,无论其他效果给威力提供了怎样的强化,B p31/C p31,31,意译改写,无视其他威力强化,N/A 定义,regardless of any other bonuses to power that may be present|无论其他效果给威力提供了怎样的强化
+688,句型,Special effects on these cards can often change your range,这些卡牌上的特殊效果通常会改变你的距离,B p31/C p31,31,直译一致,特殊效果通常改变距离,N/A 定义,Special effects on these cards can often change your range|这些卡牌上的特殊效果通常会改变你的距离
+689,句型,overwriting the N/A with a different value,用另一项数值覆盖N/A,B p31/C p31,31,意译改写,以其他数值覆盖N/A,N/A 定义,overwriting the N|A with a different value|用另一项数值覆盖N/A
+690,句型,If a game effect needs to check the numeric value of your Range or Power,如果一个游戏效果需要检查你的距离或威力的数值,B p31/C p31,31,意译改写,需检查距离或威力数值时,N/A 定义,If a game effect needs to check the numeric value of your Range or Power|如果一个游戏效果需要检查你的距离或威力的数值
+691,句型,the 'N/A' can be read as '0',"""N/A""被视为""0""",B p31/C p31,31,意译改写,N/A按0计,N/A 定义,"the 'N|A' can be read as '0'|""N/A""被视为""0"""
+692,句型,The total Range or Power also becomes '0',"总距离或总威力也变为""0""",B p31/C p31,31,直译一致,总距离/威力也变0,N/A 定义,"The total Range or Power also becomes '0'|总距离或总威力也变为""0"""
+693,句型,Picked up Styles and Bases move from wherever they are into your hand,拿起风格和招式（无论它们在哪里）到你的手中,B p31/C p31,31,意译改写,从任意处拿起风格/招式入手,Pick Up 定义,Picked up Styles and Bases move from wherever they are into your hand|拿起风格和招式（无论它们在哪里）到你的手中
+694,句型,"Do all the steps on the trigger, just as if it had been activated normally",如同被正常激活一样，执行这个触发的所有步骤,B p31/C p31,31,意译改写,按正常激活执行触发所有步骤,Perform Trigger 定义,"Do all the steps on the trigger, just as if it had been activated normally|如同被正常激活一样，执行这个触发的所有步骤"
+695,句型,cause the targeted fighters to regain life,让触发这项效果的斗士回复指定数值的生命,B p31/C p31,31,中文漏译/偏移,使目标斗士回复生命,英文 targeted fighters，中文收窄为触发者；裁定以中文为准,cause the targeted fighters to regain life|让触发这项效果的斗士回复指定数值的生命
+696,句型,Your total life can never exceed your starting life,你的总生命不能超过你的起始生命,B p31/C p31,31,直译一致,总生命不超过起始生命,Regain Life 定义,Your total life can never exceed your starting life|你的总生命不能超过你的起始生命
+697,句型,You may spend the specified resource for the given effect,你可以支付指定的资源来获得特定的效果,B p31/C p31,31,意译改写,支付指定资源获得特定效果,Spend 定义,You may spend the specified resource for the given effect|你可以支付指定的资源来获得特定的效果
+698,句型,You cannot spend your last point of life,你不能支付最后一点生命,B p31/C p31,31,直译一致,不能支付最后一点生命,Spend 定义,You cannot spend your last point of life|你不能支付最后一点生命
+699,句型,you cannot spend life or counters that you do not possess in your supply,也不能支付不在你供应堆中的生命或计数物,B p31/C p31,31,意译改写,不能支付不在供应堆中的资源,Spend 定义；「供应堆」对账项,you cannot spend life or counters that you do not possess in your supply|也不能支付不在你供应堆中的生命或计数物
+700,句型,This alters your entire stat to the specified value,将你的数值改变为指定数值,B p31/C p31,31,直译一致,将数值改为指定值,Stat becomes X 定义,This alters your entire stat to the specified value|将你的数值改变为指定数值
+701,句型,"ignoring all active bonuses, penalties, and printed values",无视距离、威力、速度或韧性的印刷数值和所有生效的强化、惩罚,B p31/C p31,31,意译改写,无视印刷值和所有生效强化/惩罚,Stat becomes X 定义,"ignoring all active bonuses, penalties, and printed values|无视距离、威力、速度或韧性的印刷数值和所有生效的强化、惩罚"
+702,句型,You cannot be stunned by any effect or damage,你不能被任何效果或伤害眩晕,B p31/C p31,31,直译一致,不能被任何效果或伤害眩晕,Stun Immunity 定义,You cannot be stunned by any effect or damage|你不能被任何效果或伤害眩晕
+703,句型,a Shield replaces that card's Guard rating,一个护盾图标会取代这张卡牌的韧性数值,B p31/C p31,31,意译改写,护盾图标替代韧性数值,Stun Immunity 定义,a Shield replaces that card's Guard rating|一个护盾图标会取代这张卡牌的韧性数值
+704,句型,as a reminder of this effect,以作为这种效果的提示,B p31/C p31,31,意译改写,作为效果提示,Stun Immunity 定义,as a reminder of this effect|以作为这种效果的提示
+705,句型,This shield icon can be read as '0',"这个护盾图标被视为""0""",B p31/C p31,31,意译改写,护盾图标按0计,Stun Immunity 定义,"This shield icon can be read as '0'|这个护盾图标被视为""0"""
+706,句型,If any fighter has a tiebreaker modifying their Priority,如果任意斗士拥有破局来修正他的速度,B p31/C p31,31,意译改写,有斗士以破局修正速度时,破局（关键词）,If any fighter has a tiebreaker modifying their Priority|如果任意斗士拥有破局来修正他的速度
+707,句型,then a clash will not occur,就不会发生激斗,B p31/C p31,31,直译一致,不发生激斗,破局（关键词）,then a clash will not occur|就不会发生激斗
+708,句型,the fighter or team with the tiebreaker will win Priority,拥有破局的斗士或团队会赢得平手,B p31/C p31,31,意译改写,有破局者赢得平手,破局（关键词）,the fighter or team with the tiebreaker will win Priority|拥有破局的斗士或团队会赢得平手
+709,句型,If both teams/fighters have a tiebreaker,如果双方（斗士/团队）都拥有破局,B p31/C p31,31,意译改写,双方都有破局时,破局（关键词）,If both teams|fighters have a tiebreaker|如果双方（斗士/团队）都拥有破局
+710,句型,Active Player remains with whoever held it during the previous beat,那么上个回合中的先手玩家仍作为先手玩家,B p31/C p31,31,意译改写,上回合先手玩家仍为先手,破局（关键词）,Active Player remains with whoever held it during the previous beat|那么上个回合中的先手玩家仍作为先手玩家
+711,句型,Opponents ignore your Armor and Guard,对手无视你的护甲和韧性,B p31/C p31,31,直译一致,对手无视护甲与韧性,Vulnerable 定义,Opponents ignore your Armor and Guard|对手无视你的护甲和韧性
+712,句型,meaning that damage cannot be reduced,这意味着伤害不能被减少,B p31/C p31,31,直译一致,伤害不可减少,Vulnerable 定义,meaning that damage cannot be reduced|这意味着伤害不能被减少
+713,句型,any damage will stun you,并且任何伤害都会导致你眩晕,B p31/C p31,31,意译改写,任何伤害都使你眩晕,Vulnerable 定义,any damage will stun you|并且任何伤害都会导致你眩晕
+714,句型,unless you are Stun Immune,除非你拥有眩晕免疫,B p31/C p31,31,直译一致,除非有眩晕免疫,Vulnerable 定义,unless you are Stun Immune|除非你拥有眩晕免疫
+715,句型,The specified fighter becomes stunned,指定的斗士变为眩晕,B p31/C p31,31,直译一致,指定斗士变为眩晕,Stunned 定义,The specified fighter becomes stunned|指定的斗士变为眩晕
+716,句型,This ignores any Armor and Guard,无视这名斗士拥有的护甲和韧性,B p31/C p31,31,意译改写,无视护甲与韧性,Stunned 定义,This ignores any Armor and Guard|无视这名斗士拥有的护甲和韧性
+717,句型,but will not bypass Stun Immunity,但不能绕过眩晕免疫,B p31/C p31,31,意译改写,不绕过眩晕免疫,Stunned 定义,but will not bypass Stun Immunity|但不能绕过眩晕免疫
+718,句型,A fighter can only be stunned once,一名斗士只能被眩晕一次,B p31/C p31,31,直译一致,斗士只能被眩晕一次,Stunned 定义,A fighter can only be stunned once|一名斗士只能被眩晕一次
+719,句型,so this has no further effect on a stunned foe,所以对已经被眩晕的斗士不会有进一步的效果,B p31/C p31,31,意译改写,对已眩晕斗士无进一步效果,Stunned 定义,so this has no further effect on a stunned foe|所以对已经被眩晕的斗士不会有进一步的效果
+720,句型,You cannot take more than X damage at a time,你每次最多受到X伤害,B p31/C p31,31,意译改写,单次受伤不超过X,伤害上限定义,You cannot take more than X damage at a time|你每次最多受到X伤害
+721,句型,"This is applied when a fighter is taking damage, after Armor has already reduced the incoming damage",这个效果会在斗士受到伤害，并用护甲减少伤害之后生效,B p31/C p31,31,意译改写,护甲减伤后生效,伤害上限定义,"This is applied when a fighter is taking damage, after Armor has already reduced the incoming damage|这个效果会在斗士受到伤害，并用护甲减少伤害之后生效"
+722,句型,Any incoming damage in excess of X is prevented,防止伤害中超过X的部分,B p31/C p31,31,意译改写,防止超过X的部分,伤害上限定义,Any incoming damage in excess of X is prevented|防止伤害中超过X的部分
+723,句型,Damage that is prevented does not count towards stunning,被防止的伤害部分不会计入使斗士眩晕的伤害,B p31/C p31,31,意译改写,被防止部分不计入眩晕判定,伤害上限定义,Damage that is prevented does not count towards stunning|被防止的伤害部分不会计入使斗士眩晕的伤害
+724,句型,Your life cannot drop below 1,你的生命不会减少到1以下,B p31/C p31,31,直译一致,生命不低于1,保底生命定义,Your life cannot drop below 1|你的生命不会减少到1以下
+725,句型,any damage that would reduce life below 1 is prevented,任何会将他的生命降到1以下的伤害部分将会被防止,B p31/C p31,31,意译改写,降至1以下的伤害部分被防止,保底生命定义,any damage that would reduce life below 1 is prevented|任何会将他的生命降到1以下的伤害部分将会被防止
+726,句型,The multiplayer rules are recommended for advanced players,多人模式推荐给已经熟悉游戏的进阶玩家,B p32/C p32,32,意译改写,推荐给熟悉游戏的进阶玩家,多人模式导语,The multiplayer rules are recommended for advanced players|多人模式推荐给已经熟悉游戏的进阶玩家
+727,句型,who are already familiar with BattleCON,已经熟悉游戏的,B p32/C p32,32,意译改写,熟悉《战链》的,多人模式导语,who are already familiar with BattleCON|已经熟悉游戏的
+728,句型,3 or 4 players can play BattleCON together all at once,多人模式可以让3或4名玩家一同进行游戏,B p32/C p32,32,意译改写,3或4名玩家可同时进行,多人模式导语,3 or 4 players can play BattleCON together all at once|多人模式可以让3或4名玩家一同进行游戏
+729,术语,operate both fighters,控制两名斗士,B p32/C p32,32,意译改写,操控两名斗士,单人玩家对决,operate both fighters|控制两名斗士
+730,术语,highly tactical single-player battles,更具策略性的单人玩家对决,B p32/C p32,32,意译改写,高策略性单人战斗,单人玩家对决,highly tactical single-player battles|更具策略性的单人玩家对决
+731,句型,You may need to combine multiple BattleCON games,你可能需要多套《战链》游戏,B p32/C p32,32,意译改写,可能需要合并多套游戏,多人模式导语,You may need to combine multiple BattleCON games|你可能需要多套《战链》游戏
+732,术语,generic tokens,通用指示物,B p32/C p32,32,意译改写,通用代币,补充额外能量/生命,generic tokens|通用指示物
+733,句型,to have enough Force and Life tokens to support additional players,来表示额外玩家的能量与生命,B p32/C p32,32,意译改写,以支持额外玩家的力与生命,多人模式导语,to have enough Force and Life tokens to support additional players|来表示额外玩家的能量与生命
+734,句型,Here's a quick summary of all the team rules,以下是对所有团队规则的简要说明,B p33/C p33,33,意译改写,团队规则简要概述,多人规则概述导语,Here's a quick summary of all the team rules|以下是对所有团队规则的简要说明
+735,句型,These are explained fully in the following pages,这些内容在接下来的几页会有详细说明,B p33/C p33,33,意译改写,后续页详述,多人规则概述导语,These are explained fully in the following pages|这些内容在接下来的几页会有详细说明
+736,句型,this reference can be useful when playing the game,这个概述方便玩家在游戏过程中进行参考,B p33/C p33,33,意译改写,游戏中可参考此概述,多人规则概述导语,this reference can be useful when playing the game|这个概述方便玩家在游戏过程中进行参考
+737,句型,Jump over both allies and enemies when moving,在移动时跳过友方和敌方,B p33/C p33,33,直译一致,移动时跳过友军与敌军,团队移动,Jump over both allies and enemies when moving|在移动时跳过友方和敌方
+738,句型,No two standups can ever occupy the same space,两个立像不能位于同一格,B p33/C p33,33,意译改写,两个立像不可同格,团队移动,No two standups can ever occupy the same space|两个立像不能位于同一格
+739,句型,Advance can be either direction as long as you are moving towards an opponent,前进可以朝着任一方向（只要你是朝着一名对手移动）,B p33/C p33,33,意译改写,前进可朝任一方向，只要接近对手,团队移动,Advance can be either direction as long as you are moving towards an opponent|前进可以朝着任一方向（只要你是朝着一名对手移动）
+740,句型,"Retreat can be either direction, as long as you are moving further from an opponent",后退可以朝着任一方向（只要你是移动远离一名对手）,B p33/C p33,33,意译改写,后退可朝任一方向，只要远离对手,团队移动,"Retreat can be either direction, as long as you are moving further from an opponent|后退可以朝着任一方向（只要你是移动远离一名对手）"
+741,句型,Each team member takes Force individually during Recycle,每名团队成员在循环阶段中单独拿取能量,B p33/C p33,33,意译改写,成员在循环中单独取力,团队共享能量,Each team member takes Force individually during Recycle|每名团队成员在循环阶段中单独拿取能量
+742,句型,but the pool of Force is shared among the entire team,但整个团队共享一个能量池,B p33/C p33,33,意译改写,全队共享一个力池,团队共享能量,but the pool of Force is shared among the entire team|但整个团队共享一个能量池
+743,句型,Each fighter can use each Overload Tile separately,每名斗士可以单独使用每种超载板块,B p33/C p33,33,意译改写,每斗士可单独使用每种超载板块,团队共享能量,Each fighter can use each Overload Tile separately|每名斗士可以单独使用每种超载板块
+744,句型,Team members decide among themselves their action order when tied,当速度相等的情况出现在团队成员之间时，他们自行决定顺序,B p33/C p33,33,意译改写,队友速度相等时自行决定顺序,确定速度,Team members decide among themselves their action order when tied|当速度相等的情况出现在团队成员之间时，他们自行决定顺序
+745,句型,There are never Clashes in multiplayer,在多人模式中不会发生激斗,B p33/C p33,33,意译改写,多人模式无激斗,确定速度,There are never Clashes in multiplayer|在多人模式中不会发生激斗
+746,句型,If a clash would occur and no player has a tiebreak,如果原本会发生激斗，且没有玩家拥有破局,B p33/C p33,33,意译改写,原会激斗且无人有破局时,确定速度,If a clash would occur and no player has a tiebreak|如果原本会发生激斗，且没有玩家拥有破局
+747,句型,the team with the Active Player Status gains a tiebreak,拥有先手玩家牌的团队获得破局,B p33/C p33,33,意译改写,持先手玩家牌的团队获得破局,确定速度,the team with the Active Player Status gains a tiebreak|拥有先手玩家牌的团队获得破局
+748,句型,You hit the nearest opponent within Range on either side,你会命中在你的攻击距离内任一方向最近的对手,B p33/C p33,33,意译改写,命中距离内任一方向最近的对手,攻击的目标,You hit the nearest opponent within Range on either side|你会命中在你的攻击距离内任一方向最近的对手
+749,句型,'The Opponent' is the nearest opponent,"""对手""是指离你最近的那一名对手",B p33/C p33,33,意译改写,「对手」指最近的对手,触发的目标,"'The Opponent' is the nearest opponent|""对手""是指离你最近的那一名对手"
+750,句型,OR the one you just Hit when performing Hit and Damage Triggers,"当你执行命中和伤害触发时，""对手""是指你刚刚命中的那一名对手",B p33/C p33,33,意译改写,命中/伤害触发时指刚命中的对手,触发的目标,"OR the one you just Hit when performing Hit and Damage Triggers|当你执行命中和伤害触发时，""对手""是指你刚刚命中的那一名对手"
+751,句型,antes can be used by any fighter who sees you as 'the Opponent',"当任一斗士可以将你视为""对手""时，这名斗士可以使用你的【对手】投注效果",B p33/C p33,33,意译改写,视你为对手的斗士可用【对手】投注,触发的目标,"antes can be used by any fighter who sees you as 'the Opponent'|当任一斗士可以将你视为""对手""时，这名斗士可以使用你的【对手】投注效果"
+752,句型,Your remaining teammates share a copy of the Revenge Reference Card,你的幸存队友共享一张复仇参考牌,B p33/C p33,33,直译一致,幸存队友共享一张复仇参考牌,多人击败,Your remaining teammates share a copy of the Revenge Reference Card|你的幸存队友共享一张复仇参考牌
+753,句型,It is possible to have multiple copies of these effects in play,在游戏中可能会因此获得多张复仇参考牌,B p33/C p33,33,意译改写,可能获得多张复仇参考牌,多人击败,It is possible to have multiple copies of these effects in play|在游戏中可能会因此获得多张复仇参考牌
+754,句型,All of the fighter's components are removed from play immediately,被击败的斗士的所有配件立即移出游戏,B p33/C p33,33,直译一致,斗士所有配件立即移出游戏,多人击败,All of the fighter's components are removed from play immediately|被击败的斗士的所有配件立即移出游戏
+755,句型,Players select their fighters as usual in a team game,在团队游戏中，玩家们照常选择他们的斗士,B p34/C p34,34,意译改写,团队游戏中照常选斗士,团队初始设置,Players select their fighters as usual in a team game|在团队游戏中，玩家们照常选择他们的斗士
+756,句型,If one team is disadvantaged,如果有一个团队处于劣势,B p34/C p34,34,意译改写,劣势团队,团队初始设置,If one team is disadvantaged|如果有一个团队处于劣势
+757,句型,as in a 2v1 or 3v1 battle,像是在2对1或3对1游戏中,B p34/C p34,34,直译一致,如2对1或3对1,团队初始设置,as in a 2v1 or 3v1 battle|像是在2对1或3对1游戏中
+758,句型,they can use a Super or Ultra fighter,他们可以使用一名超级或终极斗士,B p34/C p34,34,直译一致,可用超级或终极斗士,团队初始设置,they can use a Super or Ultra fighter|他们可以使用一名超级或终极斗士
+759,术语,to balance the odds,来平衡游戏,B p34/C p34,34,意译改写,平衡胜率,团队初始设置,to balance the odds|来平衡游戏
+760,句型,Team play uses a 9-space board,团队游戏使用一张9格战场版图,B p34/C p34,34,意译改写,团队游戏用9格战场版图,团队初始设置,Team play uses a 9-space board|团队游戏使用一张9格战场版图
+761,句型,found on the reverse of the 2-player game board,在2人战场版图的背面,B p34/C p34,34,直译一致,位于2人战场背面,团队初始设置,found on the reverse of the 2-player game board|在2人战场版图的背面
+762,句型,One fighter must begin the game on the team's starting space,团队中的一名斗士必须在团队起始格开始游戏,B p34/C p34,34,意译改写,一名斗士从团队起始格开始,团队初始设置,One fighter must begin the game on the team's starting space|团队中的一名斗士必须在团队起始格开始游戏
+763,句型,other team members start in the spaces behind this fighter,其他团队成员位于这名斗士身后的任意格中,B p34/C p34,34,意译改写,其他成员在其身后任意格,团队初始设置,other team members start in the spaces behind this fighter|其他团队成员位于这名斗士身后的任意格中
+764,术语,arranged as they wish,玩家们可以自由决定他们斗士的前后位置,B p34/C p34,34,意译改写,自由决定前后位置,团队初始设置,arranged as they wish|玩家们可以自由决定他们斗士的前后位置
+765,句型,The team that randomly begins with the Active Player status should place first,随机决定哪个团队获得先手玩家牌，他们要先放置自己的斗士,B p34/C p34,34,意译改写,随机获得先手玩家牌的团队先放斗士,团队初始设置,The team that randomly begins with the Active Player status should place first|随机决定哪个团队获得先手玩家牌，他们要先放置自己的斗士
+766,句型,The Force Pool starts with 20 additional Force for each character in the game,在游戏开始时，每多一名角色，就往能量计数物堆中额外增加20能量,B p34/C p34,34,意译改写,每多一角色额外增加20能量,团队初始设置,The Force Pool starts with 20 additional Force for each character in the game|在游戏开始时，每多一名角色，就往能量计数物堆中额外增加20能量
+767,句型,65 in a 2v1 game,在2对1游戏中有65能量,B p34/C p34,34,直译一致,2对1为65能量,团队初始设置,65 in a 2v1 game|在2对1游戏中有65能量
+768,句型,85 in a 2v2 or 3v1 game,在2对2或3对1游戏中有85能量,B p34/C p34,34,直译一致,2对2或3对1为85能量,团队初始设置,85 in a 2v2 or 3v1 game|在2对2或3对1游戏中有85能量
+769,句型,Fighters skip over both allies and enemies when moving,斗士们在移动时会跳过所有的友方斗士和敌方斗士,B p34/C p34,34,意译改写,移动时跳过所有友方与敌方,团队移动,Fighters skip over both allies and enemies when moving|斗士们在移动时会跳过所有的友方斗士和敌方斗士
+770,句型,a single movement effect can skip multiple spaces,一次移动效果可能会跳过多个格,B p34/C p34,34,直译一致,单次移动可跳过多格,团队移动,a single movement effect can skip multiple spaces|一次移动效果可能会跳过多个格
+771,术语,Ante passes between teams,投注以团队形式交替进行,B p34/C p34,34,意译改写,投注在团队间交替,团队投注,Ante passes between teams|投注以团队形式交替进行
+772,句型,"On your team's Ante, any one character may Ante",在你的团队投注时，可以选择任意一名斗士进行投注,B p34/C p34,34,意译改写,团队投注时任选一名斗士投注,团队投注,"On your team's Ante, any one character may Ante|在你的团队投注时，可以选择任意一名斗士进行投注"
+773,句型,"Afterward, Ante passes to the other team",之后，另一个团队进行投注,B p34/C p34,34,意译改写,随后另一团队投注,团队投注,"Afterward, Ante passes to the other team|之后，另一个团队进行投注"
+774,句型,The Ante phase ends when each team passes in succession,当双方团队连续选择跳过时，投注阶段结束,B p34/C p34,34,意译改写,双方团队连续跳过则投注结束,团队投注,The Ante phase ends when each team passes in succession|当双方团队连续选择跳过时，投注阶段结束
+775,句型,Teammates share a single Force pool,队友共用一个能量池,B p34/C p34,34,意译改写,队友共享一个能量池,团队投注,Teammates share a single Force pool|队友共用一个能量池
+776,句型,Each member of the team may use each Overload Tile separately,团队中的每名成员可以单独使用每种超载板块,B p34/C p34,34,意译改写,每名成员可单独使用每种超载板块,团队投注,Each member of the team may use each Overload Tile separately|团队中的每名成员可以单独使用每种超载板块
+777,句型,Clashes cannot occur in multiplayer games,在多人模式的游戏中不会发生激斗,B p35/C p35,35,意译改写,多人模式不会发生激斗,团队展示+速度,Clashes cannot occur in multiplayer games|在多人模式的游戏中不会发生激斗
+778,术语,During the Reveal Step,在展示步骤中,B p35/C p35,35,直译一致,在展示步骤中,团队展示+速度,During the Reveal Step|在展示步骤中
+779,句型,the Active Player Status goes to the team with the single highest-priority fighter during reveal,展示的单个最高速度的斗士所属的团队获得先手玩家牌,B p35/C p35,35,意译改写,最高速度斗士所属团队获得先手玩家牌,团队展示+速度,the Active Player Status goes to the team with the single highest-priority fighter during reveal|展示的单个最高速度的斗士所属的团队获得先手玩家牌
+780,句型,the remaining player order is assigned by descending priority,其余玩家的顺序按照速度递减进行排列,B p35/C p35,35,意译改写,其余玩家按速度递减排序,团队展示+速度,the remaining player order is assigned by descending priority|其余玩家的顺序按照速度递减进行排列
+781,句型,"In the case of any ties in priority, where neither side has a tiebreaker",当出现速度相等的情况，且双方都没有破局时,B p35/C p35,35,意译改写,速度相等且双方无破局时,团队展示+速度,"In the case of any ties in priority, where neither side has a tiebreaker|当出现速度相等的情况，且双方都没有破局时"
+782,句型,the team with the Active Player Status breaks that tie in their favor,拥有先手玩家牌的团队赢得平手,B p35/C p35,35,意译改写,持先手玩家牌的团队赢得平手,团队展示+速度,the team with the Active Player Status breaks that tie in their favor|拥有先手玩家牌的团队赢得平手
+783,句型,If members of the same team are tied for priority,如果同一团队的斗士出现速度相等的情况,B p35/C p35,35,意译改写,同队斗士速度相等时,团队展示+速度,If members of the same team are tied for priority|如果同一团队的斗士出现速度相等的情况
+784,句型,they may decide among themselves which order to act,他们可以自行决定顺序,B p35/C p35,35,直译一致,可自行决定行动顺序,团队展示+速度,they may decide among themselves which order to act|他们可以自行决定顺序
+785,句型,"Starting with the Active Player, and continuing in Priority Order",从先手玩家开始，按照速度顺序,B p35/C p35,35,意译改写,从先手玩家开始按速度顺序,团队展示+速度,"Starting with the Active Player, and continuing in Priority Order|从先手玩家开始，按照速度顺序"
+786,句型,each player carries out their attacks individually,每名玩家依次像标准游戏中一样单独执行他们的攻击,B p35/C p35,35,意译改写,每名玩家单独执行攻击,团队展示+速度,each player carries out their attacks individually|每名玩家依次像标准游戏中一样单独执行他们的攻击
+787,句型,just like in a standard game of BattleCON,像标准游戏中一样,B p35/C p35,35,意译改写,如同标准游戏,团队展示+速度,just like in a standard game of BattleCON|像标准游戏中一样
+788,句型,Attacks can hit the nearest opponent within the attack's range in either direction,攻击会命中攻击距离内任一方向最近的那一名对手,B p35/C p35,35,意译改写,命中距离内任一方向最近的对手,攻击的目标,Attacks can hit the nearest opponent within the attack's range in either direction|攻击会命中攻击距离内任一方向最近的那一名对手
+789,句型,"After this, they deal damage and activate their effects as normal",之后，它会照常造成伤害并激活其效果,B p35/C p35,35,意译改写,之后照常造成伤害并激活效果,攻击的目标,"After this, they deal damage and activate their effects as normal|之后，它会照常造成伤害并激活其效果"
+790,句型,You must choose and hit an opponent in range if possible,只要有可能，你就必须选择并命中攻击距离内的一名对手,B p35/C p35,35,意译改写,有可能就必须选择并命中距离内对手,攻击的目标,You must choose and hit an opponent in range if possible|只要有可能，你就必须选择并命中攻击距离内的一名对手
+791,句型,it is possible for players to be hit multiple times,一名玩家可能会被命中多次,B p35/C p35,35,意译改写,玩家可能被多次命中,攻击的目标,it is possible for players to be hit multiple times|一名玩家可能会被命中多次
+792,句型,Guard is applied against the total damage taken during a beat,韧性作用于一个回合中受到的总伤害,B p35/C p35,35,意译改写,韧性按一回合总伤害计算,攻击的目标,Guard is applied against the total damage taken during a beat|韧性作用于一个回合中受到的总伤害
+793,句型,even if the first hit doesn't stun the opponent,即使第一次命中没有眩晕对手,B p35/C p35,35,意译改写,首次命中未眩晕时,攻击的目标,even if the first hit doesn't stun the opponent|即使第一次命中没有眩晕对手
+794,句型,successive attacks can more easily inflict stun,接下来的攻击也能够更容易地…造成眩晕,B p35/C p35,35,意译改写,后续攻击更易造成眩晕,攻击的目标,successive attacks can more easily inflict stun|接下来的攻击也能够更容易地…造成眩晕
+795,术语,and penetrate defenses,并击穿韧性,B p35/C p35,35,意译改写,穿透防御→击穿韧性,攻击的目标,and penetrate defenses|并击穿韧性
+796,句型,When triggers are only performed once,"""当…时""触发只会执行一次",B p35/C p35,35,约定术语,当触发仅执行一次,规则书重申；项目铁律一致,"When triggers are only performed once|""当…时""触发只会执行一次"
+797,句型,Whenever triggers can be performed multiple times,"""每当""触发可以执行多次",B p35/C p35,35,约定术语,每当触发可执行多次,规则书重申；项目铁律一致,"Whenever triggers can be performed multiple times|""每当""触发可以执行多次"
+798,句型,Cards in BattleCON use 'the Opponent' to refer to the player who can be targeted by their effects,"游戏中的卡牌使用""对手""来指代能够作为其效果的目标的玩家",B p36/C p36,36,意译改写,卡牌用「对手」指效果目标的玩家,「对手」是谁,"Cards in BattleCON use 'the Opponent' to refer to the player who can be targeted by their effects|游戏中的卡牌使用""对手""来指代能够作为其效果的目标的玩家"
+799,句型,since there are multiple opponents,由于存在多名对手,B p36/C p36,36,直译一致,因为有多名对手,「对手」是谁,since there are multiple opponents|由于存在多名对手
+800,句型,'the Opponent' refers to the enemy fighter that fulfills specific conditions,"""对手""指的是满足特定条件的敌方斗士",B p36/C p36,36,意译改写,「对手」指满足特定条件的敌方斗士,「对手」是谁,"'the Opponent' refers to the enemy fighter that fulfills specific conditions|""对手""指的是满足特定条件的敌方斗士"
+801,句型,The Opponent is the nearest enemy fighter on either side of your standup,"""对手""是你的立像两侧距离你最近的敌方斗士",B p36/C p36,36,意译改写,立像两侧最近的敌方斗士,「对手」是谁,"The Opponent is the nearest enemy fighter on either side of your standup|""对手""是你的立像两侧距离你最近的敌方斗士"
+802,句型,"If all enemies are on the same side, this is fairly simple",如果所有敌方斗士都位于你的同一侧，那么答案就很简单,B p36/C p36,36,意译改写,敌人同侧时答案简单,「对手」是谁,"If all enemies are on the same side, this is fairly simple|如果所有敌方斗士都位于你的同一侧，那么答案就很简单"
+803,句型,If you have enemies on both sides,如果你的两侧都存在敌方斗士,B p36/C p36,36,直译一致,两侧都有敌人时,「对手」是谁,If you have enemies on both sides|如果你的两侧都存在敌方斗士
+804,句型,you get to choose between the closest one on each side,你可以在两侧距离最近的敌方斗士中选择一个作为对手,B p36/C p36,36,意译改写,可在两侧最近者中选一个,「对手」是谁,you get to choose between the closest one on each side|你可以在两侧距离最近的敌方斗士中选择一个作为对手
+805,句型,you must always choose a legal target for the effect if one exists,一般来说，如果存在符合规则的目标，你就必须为效果选择一个符合规则的目标,B p36/C p36,36,意译改写,有合法目标则必须选择,「对手」是谁,you must always choose a legal target for the effect if one exists|一般来说，如果存在符合规则的目标，你就必须为效果选择一个符合规则的目标
+806,句型,Hit and Damage triggered effects work differently,"""命中""和""伤害""触发效果确定""对手""的方式有所不同",B p36/C p36,36,意译改写,命中/伤害触发确定对手方式不同,「对手」是谁,"Hit and Damage triggered effects work differently|""命中""和""伤害""触发效果确定""对手""的方式有所不同"
+807,句型,the Opponent is always the fighter you just hit,"""对手""总是你刚刚命中的那名斗士",B p36/C p36,36,意译改写,「对手」总是刚命中的斗士,「对手」是谁,"the Opponent is always the fighter you just hit|""对手""总是你刚刚命中的那名斗士"
+808,术语,regardless of their range,无论他与你的距离如何,B p36/C p36,36,意译改写,无论距离,「对手」是谁,regardless of their range|无论他与你的距离如何
+809,句型,For effects triggered by being hit or avoiding certain hits,"对于由""被命中""或""回避特定命中""触发的效果",B p36/C p36,36,意译改写,被命中/回避特定命中的触发,「对手」是谁,"For effects triggered by being hit or avoiding certain hits|对于由""被命中""或""回避特定命中""触发的效果"
+810,句型,the Opponent is the player attempting to hit you,"""对手""指的是正在尝试命中你的玩家",B p36/C p36,36,直译一致,「对手」为尝试命中你的玩家,「对手」是谁,"the Opponent is the player attempting to hit you|""对手""指的是正在尝试命中你的玩家"
+811,句型,For fighters who provide ante actions to the Opponent,对于会为对手提供投注行动的斗士,B p36/C p36,36,意译改写,给对手提供投注行动的斗士,【对手】投注,For fighters who provide ante actions to the Opponent|对于会为对手提供投注行动的斗士
+812,句型,these antes are available to any fighter who sees you as 'the Opponent',"这些投注对任何将你视为""对手""的斗士都是可用的",B p36/C p36,36,意译改写,对视你为对手的斗士可用,【对手】投注,"these antes are available to any fighter who sees you as 'the Opponent'|这些投注对任何将你视为""对手""的斗士都是可用的"
+813,句型,"that is, any enemy fighter to whom you are the closest enemy fighter in one direction",也就是说，在一个方向上距离你最近的任意敌方斗士,B p36/C p36,36,意译改写,即某方向上你为最近敌人的敌方斗士,【对手】投注,"that is, any enemy fighter to whom you are the closest enemy fighter in one direction|也就是说，在一个方向上距离你最近的任意敌方斗士"
+814,句型,The enemy team may only use such an Ante once per beat,敌方团队在每个回合只能使用一次这种投注,B p36/C p36,36,意译改写,敌方团队每回合限用一次,【对手】投注,The enemy team may only use such an Ante once per beat|敌方团队在每个回合只能使用一次这种投注
+815,句型,no matter which enemy fighter used it,无论是哪个敌方斗士使用,B p36/C p36,36,直译一致,无论哪个敌方斗士使用,【对手】投注,no matter which enemy fighter used it|无论是哪个敌方斗士使用
+816,句型,Each member of the team takes Force separately,团队中的每名成员单独拿取能量,B p37/C p37,37,意译改写,每名成员单独取力,团队的能量,Each member of the team takes Force separately|团队中的每名成员单独拿取能量
+817,句型,"1 normally, 2 if at 7 life or below",通常拿取1能量，如果生命小于或等于7则拿取2,B p37/C p37,37,意译改写,通常1，生命≤7则2,团队的能量；C册定案,"1 normally, 2 if at 7 life or below|通常拿取1能量，如果生命小于或等于7则拿取2"
+818,句型,and adds it to the team's total,然后加入到团队的总能量中,B p37/C p37,37,意译改写,加入团队总能量,团队的能量,and adds it to the team's total|然后加入到团队的总能量中
+819,句型,Defeated team members generate 2 extra Force each turn,被击败的团队成员在每个回合中会额外生成2能量,B p37/C p37,37,意译改写,被击败成员每回合额外生成2能量,团队的能量,Defeated team members generate 2 extra Force each turn|被击败的团队成员在每个回合中会额外生成2能量
+820,句型,as detailed on the Revenge Reference card,详见复仇参考牌,B p37/C p37,37,直译一致,详见复仇参考牌,团队的能量,as detailed on the Revenge Reference card|详见复仇参考牌
+821,句型,A team's total Force cannot exceed 20,一个团队的总能量不能超过20,B p37/C p37,37,直译一致,团队总能量不超过20,团队的能量,A team's total Force cannot exceed 20|一个团队的总能量不能超过20
+822,句型,When a fighter is eliminated,当一名斗士被消灭时,B p37/C p37,37,意译改写,斗士被消灭时,多人击败,When a fighter is eliminated|当一名斗士被消灭时
+823,句型,all of their game components,他的所有配件（立像、标记物、状态效果、指示物等）,B p37/C p37,37,意译改写,所有游戏配件,多人击败,all of their game components|他的所有配件（立像、标记物、状态效果、指示物等）
+824,句型,along with all of their cards,和他的所有卡牌,B p37/C p37,37,直译一致,及其所有卡牌,多人击败,along with all of their cards|和他的所有卡牌
+825,术语,are removed from play,都会移出游戏,B p37/C p37,37,直译一致,移出游戏,多人击败,are removed from play|都会移出游戏
+826,句型,Put the Revenge Reference Card into play,将复仇参考牌加入游戏,B p37/C p37,37,直译一致,将复仇参考牌加入游戏,多人击败,Put the Revenge Reference Card into play|将复仇参考牌加入游戏
+827,句型,to remind your surviving team members of the bonuses they get,以提示你的幸存队友能够获得哪些强化,B p37/C p37,37,意译改写,提示幸存队友可获得的强化,多人击败,to remind your surviving team members of the bonuses they get|以提示你的幸存队友能够获得哪些强化
+828,句型,"In a 3v1 game, it is possible to have 2 copies of the Revenge Reference Card",在3对1游戏中，幸存队友可能会获得2张复仇参考牌,B p37/C p37,37,意译改写,3对1中可能获得2张复仇参考牌,多人击败,"In a 3v1 game, it is possible to have 2 copies of the Revenge Reference Card|在3对1游戏中，幸存队友可能会获得2张复仇参考牌"
+829,句型,along with all their cumulative bonuses,叠加它们的所有强化,B p37/C p37,37,意译改写,叠加所有强化,多人击败,along with all their cumulative bonuses|叠加它们的所有强化
+830,句型,Super fighters are more powerful fighters,超级斗士是更为强大的斗士,B p37/C p37,37,直译一致,超级斗士更强大,2对1超级斗士,Super fighters are more powerful fighters|超级斗士是更为强大的斗士
+831,句型,capable of taking on two opponents at once,足以同时对抗两名对手,B p37/C p37,37,意译改写,能同时对抗两名对手,2对1超级斗士,capable of taking on two opponents at once|足以同时对抗两名对手
+832,句型,The Super Fighter Reference card will explain,超级斗士参考牌将会介绍,B p37/C p37,37,直译一致,超级斗士参考牌会介绍,2对1超级斗士,The Super Fighter Reference card will explain|超级斗士参考牌将会介绍
+833,句型,how to set up your fighter on one side,如何设置你的斗士,B p37/C p37,37,意译改写,如何在一侧设置斗士,2对1超级斗士,how to set up your fighter on one side|如何设置你的斗士
+834,句型,what bonuses they receive during the battle,你在战斗中能够获得哪些强化,B p37/C p37,37,意译改写,战斗中获得的强化,2对1超级斗士,what bonuses they receive during the battle|你在战斗中能够获得哪些强化
+835,句型,Ultra fighters are extremely powerful fighters,终极斗士是举世无双的斗士,B p37/C p37,37,意译改写,极其强大的斗士,3对1终极斗士,Ultra fighters are extremely powerful fighters|终极斗士是举世无双的斗士
+836,句型,capable of taking on three opponents at once,足以同时对抗三名对手,B p37/C p37,37,意译改写,能同时对抗三名对手,3对1终极斗士,capable of taking on three opponents at once|足以同时对抗三名对手
+837,句型,The Ultra Fighter Reference card,终极斗士参考牌,B p37/C p37,37,直译一致,终极斗士参考牌,3对1终极斗士,The Ultra Fighter Reference card|终极斗士参考牌
+838,句型,An unoccupied space is a space that does not contain a standup,未占据格是指不包含立像的格,B p31/C p31,31,中文增补,未被占据的空间,英文 v4.2 p31 与索引均无此条；中文版独有；别名 未占据格,An unoccupied space is a space that does not contain a standup|未占据格是指不包含立像的格
+839,句型,Markers do not occupy a space,标记物不会占据一格,B p31/C p31,31,中文增补,标记物不占空间,英文 v4.2 p31 无此条；中文版独有；别名 标记物,Markers do not occupy a space|标记物不会占据一格
+840,句型,Take the specified removed component and add it to a player's supply,拿取指定的被移除的配件，并将其加入到玩家的供应区中,B p31/C p31,31,中文增补,取回被移除的配件到供应区,英文 v4.2 p31 与索引均无此条；中文版独有；别名 取回,Take the specified removed component and add it to a player's supply|拿取指定的被移除的配件，并将其加入到玩家的供应区中
+841,术语,'Printed' values,"""印刷""数值",B p31/C p31,31,中文增补,印刷值,中文版将英文 printed values 括注独立成词条；别名 印刷,"'Printed' values|""印刷""数值"
+842,句型,ignoring all modifiers (but including modifiers printed in a Style's stat box),在无视所有修正（但包括印刷在风格数值框中的修正数值）的情况下,B p31/C p31,31,中文增补,无视所有修正但含风格数值框内修正,官方印刷定义，与库内一致且更精确；别名 印刷,ignoring all modifiers (but including modifiers printed in a Style's stat box)|在无视所有修正（但包括印刷在风格数值框中的修正数值）的情况下

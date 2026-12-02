@@ -1,0 +1,25 @@
+{
+ "id": "0307",
+ "name": "Sarafina",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Holoprojection",
+ "full_name": "Sarafina Vanedran",
+ "title": "Magister",
+ "component_list": [
+  "030701b",
+  "030705",
+  "030705b",
+  "030706",
+  "030707",
+  "030708",
+  "030709",
+  "030710",
+  "030711",
+  "030798",
+  "030799"
+ ]
+}

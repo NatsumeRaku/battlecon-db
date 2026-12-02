@@ -1,0 +1,24 @@
+{
+ "id": "070515",
+ "name": "The Wonder",
+ "category": "Genre Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power next beat. Deactivate this Genre",
+   "text": "<r-b>Hit, Optional:</r-b> +2 <i-sb>Power</i-sb> next beat. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Priority next beat. Deactivate this Genre",
+   "text": "<r-b>Hit, Optional:</r-b> +2 <i-sb>Priority</i-sb> next beat. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

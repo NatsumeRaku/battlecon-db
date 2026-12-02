@@ -1,0 +1,666 @@
+﻿id,分类,类别,子类,英文,中文,角色,出处,校验,备注
+0001,故事背景,人名,斗士名,Adjenna Callista,阿德婕娜·卡莉丝塔,0201 Adjenna Callista,character.json,一致,en name_zh=阿德婕娜·卡莉丝塔
+0002,故事背景,人名,全名,Adjenna Callista,阿德婕娜·卡莉丝塔,0201 Adjenna Callista,character.json,参照,en 侧 name_zh 字段
+0003,故事背景,称号,角色称号,Queen of the Dragons,龙族女王,0201 Adjenna Callista,character.json / 角色盒,一致,
+0004,斗士卡表,机制名,特技名,,晶化凝视,0201 Adjenna Callista,character.json,仅 zh,zh 原文带样式标签
+0005,斗士卡表,卡名,Unique Ability,Crystal Gaze,晶化凝视,0201 Adjenna Callista,unique_ability.json / 特技(UA)_晶化凝视.json,一致,
+0006,斗士卡表,卡名,Unique Base,Gaze,凝视,0201 Adjenna Callista,unique_base_gaze.json / 独有招式_凝视.json,一致,
+0007,斗士卡表,卡名,Finisher,Gaze of the Basilisk,蛇怪凝视,0201 Adjenna Callista,finisher_b_gaze_basilisk_back.json / finisher_b_蛇怪凝视_back.json,一致,
+0008,斗士卡表,卡名,Style,Beckoning,挑逗,0201 Adjenna Callista,style1_beckoning.json / 风格_挑逗.json,一致,
+0009,斗士卡表,卡名,Style,Irresistible,迷魂,0201 Adjenna Callista,style2_irresistible.json / 风格_迷魂.json,一致,
+0010,斗士卡表,卡名,Style,Arresting,夺目,0201 Adjenna Callista,style4_arresting.json / 风格_夺目.json,一致,
+0011,斗士卡表,卡名,Finisher,Fossilize,冻晶,0201 Adjenna Callista,finisher_a_fossilize.json / finisher_a_冻晶.json,一致,
+0012,斗士卡表,卡名,Style,Alluring,诱惑,0201 Adjenna Callista,style3_alluring.json / 风格_诱惑.json,一致,
+0013,斗士卡表,卡名,Style,Pacifying,抚慰,0201 Adjenna Callista,style5_pacifying.json / 风格_抚慰.json,一致,
+0014,故事背景,人名,斗士名,Alexian XXXVII,亚历克希安三十七世,0202 Alexian XXXVII,character.json,一致,en name_zh=亚历克希安三十七世
+0015,故事背景,人名,全名,Alexian XXXVII,亚历克希安三十七世,0202 Alexian XXXVII,character.json,参照,en 侧 name_zh 字段
+0016,故事背景,称号,角色称号,Dynastic King of Jeffreys,杰弗里斯王朝之君,0202 Alexian XXXVII,character.json / 角色盒,一致,
+0017,斗士卡表,机制名,特技名,,骑士精神,0202 Alexian XXXVII,character.json,仅 zh,zh 原文带样式标签
+0018,斗士卡表,卡名,Unique Ability,Chivalry,骑士精神,0202 Alexian XXXVII,unique_ability.json / 特技(UA)_骑士精神.json,一致,
+0019,斗士卡表,卡名,Unique Base,Divider,重斩,0202 Alexian XXXVII,unique_base_divider.json / 独有招式_重斩.json,一致,
+0020,斗士卡表,卡名,Style,Mighty,威猛,0202 Alexian XXXVII,style1_mighty.json / 风格_威猛.json,一致,
+0021,斗士卡表,卡名,Style,Stalwart,坚定,0202 Alexian XXXVII,style2_stalwart.json / 风格_坚定.json,一致,
+0022,斗士卡表,卡名,Style,Gestalt,全力,0202 Alexian XXXVII,style3_gestalt.json / 风格_全力.json,一致,
+0023,斗士卡表,卡名,Style,Steeled,钢铁,0202 Alexian XXXVII,style5_steeled.json / 风格_钢铁.json,一致,
+0024,斗士卡表,卡名,Style,Regal,王者,0202 Alexian XXXVII,style4_regal.json / 风格_王者.json,一致,
+0025,斗士卡表,卡名,Finisher,Hail the King,王者之势,0202 Alexian XXXVII,finisher_a_hail_king.json / finisher_a_王者之势.json,一致,
+0026,斗士卡表,卡名,Finisher,Empire Divider,帝国斩击,0202 Alexian XXXVII,finisher_b_empire_divider_back.json / finisher_b_帝国斩击_back.json,一致,
+0027,故事背景,人名,斗士名,Arec Russel Zane,Arec Zane,0203 Arec Russel Zane,character.json,未译,en name_zh=艾瑞克
+0028,故事背景,人名,全名,Arec Zane,艾瑞克,0203 Arec Russel Zane,character.json,参照,en 侧 name_zh 字段
+0029,故事背景,称号,角色称号,Prodigal Sorcerer,Prodigal Sorcerer,0203 Arec Russel Zane,character.json / 角色盒,未译,
+0030,斗士卡表,机制名,特技名,Influence,,0203 Arec Russel Zane,character.json,仅 en,
+0031,斗士卡表,卡名,Unique Base,Hex,Hex,0203 Arec Russel Zane,unique_base_hex.json / 独有招式_Hex.json,未译,
+0032,斗士卡表,卡名,Style,Manipulative,Manipulate,0203 Arec Russel Zane,style1_manipulative.json / 风格_Manipulate.json,未译,
+0033,斗士卡表,卡名,Style,Returning,Returning,0203 Arec Russel Zane,style2_returning.json / 风格_Returning.json,未译,
+0034,斗士卡表,卡名,Style,Perceptional,Perceptional,0203 Arec Russel Zane,style4_perceptional.json / 风格_Perceptional.json,未译,
+0035,斗士卡表,卡名,Finisher,Dominate Person,支配人类,0203 Arec Russel Zane,finisher_a_dominate_person.json / finisher_a_支配人类.json,一致,
+0036,斗士卡表,卡名,Finisher,Uncanny Oblivion,诡奇湮灭,0203 Arec Russel Zane,finisher_b_uncanny_oblivion_back.json / finisher_b_诡奇湮灭_back.json,一致,
+0037,斗士卡表,卡名,Style,Phantom,Phantom,0203 Arec Russel Zane,style3_phantom.json / 风格_Phantom.json,未译,
+0038,斗士卡表,卡名,Style,Mirrored,Mirrored,0203 Arec Russel Zane,style5_mirrored.json / 风格_Mirrored.json,未译,
+0039,斗士卡表,卡名,Unique Ability,Subtle Influence,,0203 Arec Russel Zane,unique_ability.json,缺中文,
+0040,故事背景,人名,斗士名,Aria,咏叹,0204 Aria,character.json,一致,en name_zh=咏叹
+0041,故事背景,人名,全名,Aria,咏叹,0204 Aria,character.json,参照,en 侧 name_zh 字段
+0042,故事背景,称号,角色称号,Prototype Planestalker,机械位面行者原型,0204 Aria,character.json / 角色盒,一致,
+0043,斗士卡表,机制名,特技名,,支援无人机,0204 Aria,character.json,仅 zh,
+0044,斗士卡表,卡名,Status Effect,Synchro Power,能量同步,0204 Aria,_状态效果牌_Synchro Power.json / 状态效果牌_能量同步.json,一致,
+0045,斗士卡表,卡名,Unique Ability,Support Droids,支援无人机,0204 Aria,unique_ability.json / 特技(UA)_支援无人机.json,一致,
+0046,斗士卡表,卡名,Finisher,Synchro Merge,同步融合,0204 Aria,finisher_b_synchro_merge_back.json / finisher_b_同步融合_back.json,一致,
+0047,斗士卡表,卡名,Style,Photovoltaic,光电,0204 Aria,style3_photovoltaic.json / 风格_光电.json,一致,
+0048,斗士卡表,卡名,Style,Laser,镭射,0204 Aria,style4_laser.json / 风格_镭射.json,一致,
+0049,斗士卡表,卡名,Style,Ionic,离子,0204 Aria,style5_ionic.json / 风格_离子.json,一致,
+0050,斗士卡表,卡名,Finisher,Laser Lattice,镭射网阵,0204 Aria,finisher_a_laser_lattice.json / finisher_a_镭射网阵.json,一致,
+0051,斗士卡表,卡名,Style,Catalyst,催化,0204 Aria,style1_catalyst.json / 风格_催化.json,一致,
+0052,斗士卡表,卡名,Style,Dimensional,维度,0204 Aria,style2_dimensional.json / 风格_维度.json,一致,
+0053,斗士卡表,卡名,Unique Base,Reconfiguration,重组,0204 Aria,unique_base_reconfiguration.json / 独有招式_重组.json,一致,
+0054,斗士卡表,卡名,Unique Base,,[待补],0204 Aria,独有招式_[待补].json,缺英文,
+0055,故事背景,人名,斗士名,Byron Krane,拜伦·克兰,0205 Byron Krane,character.json,一致,en name_zh=拜伦·克兰
+0056,故事背景,人名,全名,Byron Krane,拜伦·克兰,0205 Byron Krane,character.json,参照,en 侧 name_zh 字段
+0057,故事背景,称号,角色称号,The Immortal Bound,不朽束缚,0205 Byron Krane,character.json / 角色盒,一致,
+0058,斗士卡表,机制名,特技名,,缚魂假面,0205 Byron Krane,character.json,仅 zh,zh 原文带样式标签
+0059,斗士卡表,卡名,Status Effect,Faceless Shadow,无面之影,0205 Byron Krane,_状态效果牌_Faceless Shadow.json / 状态效果牌_无面之影.json,一致,
+0060,斗士卡表,卡名,Unique Ability,Soulbound Mask,缚魂假面,0205 Byron Krane,unique_ability.json / 特技(UA)_缚魂假面.json,一致,
+0061,斗士卡表,卡名,Unique Base,Smoke,烟幕,0205 Byron Krane,unique_base_smoke.json / 独有招式_烟幕.json,一致,
+0062,斗士卡表,卡名,Finisher,Soul Trap,灵魂陷阱,0205 Byron Krane,finisher_a_soul_trap.json / finisher_a_灵魂陷阱.json,一致,
+0063,斗士卡表,卡名,Finisher,Soul Gate,灵魂之门,0205 Byron Krane,finisher_b_soul_gate_back.json / finisher_b_灵魂之门_back.json,一致,
+0064,斗士卡表,卡名,Style,Faceless,无面,0205 Byron Krane,style1_faceless.json / 风格_无面.json,一致,
+0065,斗士卡表,卡名,Style,Heartless,无心,0205 Byron Krane,style2_heartless.json / 风格_无心.json,一致,
+0066,斗士卡表,卡名,Style,Deathless,无死,0205 Byron Krane,style4_deathless.json / 风格_无死.json,一致,
+0067,斗士卡表,卡名,Style,Breathless,无息,0205 Byron Krane,style5_breathless.json / 风格_无息.json,一致,
+0068,斗士卡表,卡名,Style,Soulless,无魂,0205 Byron Krane,style3_soulless.json / 风格_无魂.json,一致,
+0069,故事背景,人名,斗士名,Cairngort Rexan,凯恩戈特·雷克森,0206 Cairngort Rexan,character.json,一致,en name_zh=凯恩戈特·雷克森
+0070,故事背景,人名,全名,Cairngort Rexan,凯恩戈特·雷克森,0206 Cairngort Rexan,character.json,参照,en 侧 name_zh 字段
+0071,故事背景,称号,角色称号,Overlord of Gesselheim,盖瑟海姆帝王,0206 Cairngort Rexan,character.json / 角色盒,一致,
+0072,斗士卡表,机制名,特技名,,凯恩戈特的诅咒,0206 Cairngort Rexan,character.json,仅 zh,zh 原文带样式标签
+0073,斗士卡表,卡名,Status Effect,Eclipsed,晦蚀,0206 Cairngort Rexan,_状态效果牌_Eclipsed.json / 状态效果牌_晦蚀.json,一致,
+0074,斗士卡表,卡名,Unique Ability,Cairngort's Curse,凯恩戈特的诅咒,0206 Cairngort Rexan,unique_ability.json / 特技(UA)_凯恩戈特的诅咒.json,一致,
+0075,斗士卡表,卡名,Unique Base,Malediction,咒言,0206 Cairngort Rexan,unique_base_malediction.json / 独有招式_咒言.json,一致,
+0076,斗士卡表,卡名,Finisher,Zero Hour,发动时刻,0206 Cairngort Rexan,finisher_a_zero_hour.json / finisher_a_发动时刻.json,一致,
+0077,斗士卡表,卡名,Finisher,Black Eclipse,漆黑星蚀,0206 Cairngort Rexan,finisher_b_black_eclipse_back.json / finisher_b_漆黑星蚀_back.json,一致,
+0078,斗士卡表,卡名,Style,Vanglorious,自负,0206 Cairngort Rexan,style2_vanglorious.json / 风格_自负.json,一致,
+0079,斗士卡表,卡名,Style,Unyielding,不屈,0206 Cairngort Rexan,style3_unyielding.json / 风格_不屈.json,一致,
+0080,斗士卡表,卡名,Style,Devastating,肃清,0206 Cairngort Rexan,style4_devastating.json / 风格_肃清.json,一致,
+0081,斗士卡表,卡名,Style,Enervating,削弱,0206 Cairngort Rexan,style5_enervating.json / 风格_削弱.json,一致,
+0082,斗士卡表,卡名,Style,,帝王的,0206 Cairngort Rexan,风格_帝王的.json,缺英文,
+0083,故事背景,人名,斗士名,Cesar Grist,塞萨尔·格里斯特,0207 Cesar Grist,character.json,一致,en name_zh=塞萨尔·格里斯特
+0084,故事背景,人名,全名,Cesar Grist,塞萨尔·格里斯特,0207 Cesar Grist,character.json,参照,en 侧 name_zh 字段
+0085,故事背景,称号,角色称号,Reliquary Hunter,圣柜猎人,0207 Cesar Grist,character.json / 角色盒,一致,
+0086,斗士卡表,机制名,特技名,威胁等级,威胁等级,0207 Cesar Grist,character.json,一致,
+0087,斗士卡表,卡名,Unique Base,Suppression,压制,0207 Cesar Grist,unique_base_suppression.json / 独有招式_压制.json,一致,
+0088,斗士卡表,卡名,Style,Fueled,推进,0207 Cesar Grist,style2_fueled.json / 风格_推进.json,一致,
+0089,斗士卡表,卡名,Style,Phalanx,方阵,0207 Cesar Grist,style3_phalanx.json / 风格_方阵.json,一致,
+0090,斗士卡表,卡名,Finisher,Endless Vigil,无尽守夜,0207 Cesar Grist,finisher_a_endless_vigil.json / finisher_a_无尽守夜.json,一致,
+0091,斗士卡表,卡名,Finisher,Level 4 Protocol,等级4协议,0207 Cesar Grist,finisher_b_level_4_back.json / finisher_b_等级4协议_back.json,一致,
+0092,斗士卡表,卡名,Style,Bulwark,堡垒,0207 Cesar Grist,style1_bulwark.json / 风格_堡垒.json,一致,
+0093,斗士卡表,卡名,Style,Unstoppable,无阻,0207 Cesar Grist,style4_unstoppable.json / 风格_无阻.json,一致,
+0094,斗士卡表,卡名,Style,Inevitable,必然,0207 Cesar Grist,style5_inevitable.json / 风格_必然.json,一致,
+0095,斗士卡表,卡名,Form,In Danger,垂危,0207 Cesar Grist,formcard_b_in_danger.json / 形态牌_垂危.json,一致,
+0096,斗士卡表,卡名,Form,Unkillable,不死,0207 Cesar Grist,同类多张，无法按角标/数值自动配对,待人工配对,en 1 张 / zh 1 张，顺序不对应
+0097,斗士卡表,卡名,Unique Ability,Threat Level,不休守夜,0207 Cesar Grist,同类多张，无法按角标/数值自动配对,待人工配对,en 1 张 / zh 1 张，顺序不对应
+0098,斗士卡表,卡名,Status Effect,Inevitability,,0207 Cesar Grist,_状态效果牌_Inevitability.json,缺中文,
+0099,斗士卡表,卡名,Unique Ability,,威胁等级,0207 Cesar Grist,特技(UA)_威胁等级.json,缺英文,
+0100,故事背景,人名,斗士名,Clinhyde Eight,克林海德·八,0208 Clinhyde Eight,character.json,一致,en name_zh=克林海德·八
+0101,故事背景,人名,全名,Clinhyde Eight,克林海德·八,0208 Clinhyde Eight,character.json,参照,en 侧 name_zh 字段
+0102,故事背景,称号,角色称号,Special Operative,特工,0208 Clinhyde Eight,character.json / 角色盒,一致,
+0103,斗士卡表,机制名,特技名,刺激剂,刺激剂,0208 Clinhyde Eight,character.json,一致,
+0104,斗士卡表,卡名,Unique Ability,Powersuit,强化服,0208 Clinhyde Eight,unique_ability.json / 特技(UA)_强化服.json,一致,
+0105,斗士卡表,卡名,Unique Base,Frenzy,狂暴,0208 Clinhyde Eight,unique_base_frenzy.json / 独有招式_狂暴.json,一致,
+0106,斗士卡表,卡名,Finisher,Vital Silver Infusion,活化银注射,0208 Clinhyde Eight,finisher_a_vital_silver.json / finisher_a_活化银注射.json,一致,
+0107,斗士卡表,卡名,Finisher,Ritherwhyte Infusion,瑞泽怀特注射,0208 Clinhyde Eight,finisher_b_ritherwhyte_back.json / finisher_b_瑞泽怀特注射_back.json,一致,
+0108,斗士卡表,卡名,Style,Shock,震撼,0208 Clinhyde Eight,style2_shock.json / 风格_震撼.json,一致,
+0109,斗士卡表,卡名,Style,Toxic,激毒,0208 Clinhyde Eight,style3_toxic.json / 风格_激毒.json,一致,
+0110,斗士卡表,卡名,Style,Diffusion,弥散,0208 Clinhyde Eight,style4_diffusion.json / 风格_弥散.json,一致,
+0111,斗士卡表,卡名,Style,Gravity,引力,0208 Clinhyde Eight,style1_gravity.json / 风格_引力.json,一致,
+0112,斗士卡表,卡名,Style,Phase,相位,0208 Clinhyde Eight,style5_phase.json / 风格_相位.json,一致,
+0113,斗士卡表,卡名,Stim Card,Crizma Infusion,克里斯玛注射,0208 Clinhyde Eight,_刺激剂牌_Crizma Infusion.json / 刺激剂牌_克里斯玛注射.json,一致,
+0114,斗士卡表,卡名,Stim Card,Ehrlite Infusion,欧莱特注射,0208 Clinhyde Eight,_刺激剂牌_Ehrlite Infusion.json / 刺激剂牌_欧莱特注射.json,一致,
+0115,斗士卡表,卡名,Stim Card,Hyaline Infusion,海拉汀注射,0208 Clinhyde Eight,_刺激剂牌_Hyaline Infusion.json / 刺激剂牌_海拉汀注射.json,一致,
+0116,斗士卡表,卡名,Status Effect,Vital Silver Rush,活化银急涌,0208 Clinhyde Eight,同类多张，无法按角标/数值自动配对,待人工配对,en 1 张 / zh 1 张，顺序不对应
+0117,斗士卡表,卡名,Status Effect,,瑞泽怀特急涌,0208 Clinhyde Eight,状态效果牌_瑞泽怀特急涌.json,缺英文,
+0118,故事背景,人名,斗士名,Clive Melmont,克莱夫·梅尔蒙特,0209 Clive Melmont,character.json,一致,en name_zh=克莱夫·梅尔蒙特
+0119,故事背景,人名,全名,Clive Melmont,克莱夫·梅尔蒙特,0209 Clive Melmont,character.json,参照,en 侧 name_zh 字段
+0120,故事背景,称号,角色称号,The Hero's Apprentice,英雄的学徒,0209 Clive Melmont,character.json / 角色盒,一致,
+0121,斗士卡表,机制名,特技名,模块化系统,模块化系统,0209 Clive Melmont,character.json,一致,
+0122,斗士卡表,卡名,Status Effect,Dispelling Error,驱散失误,0209 Clive Melmont,_状态效果牌_Dispelling Error.json / 状态效果牌_驱散失误.json,一致,
+0123,斗士卡表,卡名,Unique Ability,Modular Systems,模块化系统,0209 Clive Melmont,unique_ability.json / 特技(UA)_模块化系统.json,一致,
+0124,斗士卡表,卡名,Finisher,System Shock,系统震荡,0209 Clive Melmont,finisher_b_system_shock_back.json / finisher_b_系统震荡_back.json,一致,
+0125,斗士卡表,卡名,Style,Megaton,兆吨,0209 Clive Melmont,style1_megaton.json / 风格_兆吨.json,一致,
+0126,斗士卡表,卡名,Finisher,System Reset,系统复位,0209 Clive Melmont,finisher_a_system_reset.json / finisher_a_系统复位.json,一致,
+0127,斗士卡表,卡名,Style,Leaping,跳跃,0209 Clive Melmont,style2_leaping.json / 风格_跳跃.json,一致,
+0128,斗士卡表,卡名,Style,Upgradeable,升级,0209 Clive Melmont,style3_upgradeable.json / 风格_升级.json,一致,
+0129,斗士卡表,卡名,Style,Burnout,耗竭,0209 Clive Melmont,style5_burnout.json / 风格_耗竭.json,一致,
+0130,斗士卡表,卡名,Unique Base,Wrench,撤销,0209 Clive Melmont,unique_base_wrench.json / 独有招式_撤销.json,一致,
+0131,斗士卡表,卡名,Module Card,Atomic Reactor,原子反应炉,0209 Clive Melmont,_模块牌_Atomic Reactor.json / 模块牌_原子反应炉.json,一致,
+0132,斗士卡表,卡名,Module Card,Auto-Repair,自动修复,0209 Clive Melmont,_模块牌_Auto-Repair.json / 模块牌_自动修复.json,一致,
+0133,斗士卡表,卡名,Module Card,Synapse Boost,屏障芯片,0209 Clive Melmont,modulecard1_synapse_boost.json / 模块牌_屏障芯片.json,一致,
+0134,斗士卡表,卡名,Module Card,Barrier Chip,突触强化,0209 Clive Melmont,modulecard3_barrier_chip.json / 模块牌_突触强化.json,一致,
+0135,斗士卡表,卡名,Module Card,Force Gloves,加量拳击,0209 Clive Melmont,modulecard5_force_gloves.json / 模块牌_加量拳击.json,一致,
+0136,斗士卡表,卡名,Module Card,Afterburner,加力燃烧室,0209 Clive Melmont,modulecard6_afterburner.json / 模块牌_加力燃烧室.json,一致,
+0137,斗士卡表,卡名,Module Card,Extending Arms,延展手臂,0209 Clive Melmont,modulecard_extending_arms.json / 模块牌_延展手臂.json,一致,
+0138,斗士卡表,卡名,Module Card,Rocket,火箭推进器,0209 Clive Melmont,同类多张，无法按角标/数值自动配对,待人工配对,en 1 张 / zh 1 张，顺序不对应
+0139,斗士卡表,卡名,Style,Rocket Boots,火箭,0209 Clive Melmont,同类多张，无法按角标/数值自动配对,待人工配对,en 1 张 / zh 1 张，顺序不对应
+0140,斗士卡表,卡名,Unique Base,System Reboot,,0209 Clive Melmont,_独有招式_System Reboot.json,缺中文,
+0141,故事背景,人名,斗士名,Dragon Burman,巨龙伯尔曼,0210 Dragon Burman,character.json,待核,en name_zh=伯尔曼
+0142,故事背景,人名,全名,Dragon Burman,伯尔曼,0210 Dragon Burman,character.json,参照,en 侧 name_zh 字段
+0143,故事背景,称号,角色称号,He Who Tests Heroes,英雄们的考验者,0210 Dragon Burman,character.json / 角色盒,一致,
+0144,斗士卡表,机制名,特技名,不可阻挡之力,立像与架势切换,0210 Dragon Burman,character.json,一致,zh 原文带样式标签
+0145,斗士卡表,卡名,Unique Ability,Unstoppable Force,势不可挡之力,0210 Dragon Burman,unique_ability_unstoppable_force.json / 特技(UA)_势不可挡之力.json,一致,
+0146,首领卡表,卡名,Foundation Card,Dragon Slayer,暴君之怒,0210 Dragon Burman,foundation_card_dragon_slayer.json / 套路_暴君之怒.json,一致,
+0147,首领卡表,卡名,Foundation Card,Earthshaker,撼地,0210 Dragon Burman,foundation_card_earthshaker.json / 套路_撼地.json,一致,
+0148,首领卡表,卡名,Foundation Card,Forbidding Word,禁词,0210 Dragon Burman,foundation_card_forbidding_word.json / 套路_禁词.json,一致,
+0149,首领卡表,卡名,Foundation Card,Kinetic Pulse,动能脉冲,0210 Dragon Burman,foundation_card_kinetic_pulse.json / 套路_动能脉冲.json,一致,
+0150,首领卡表,卡名,Foundation Card,Pressure,威压,0210 Dragon Burman,foundation_card_pressure.json / 套路_威压.json,一致,
+0151,首领卡表,卡名,Foundation Card,Tyrant Fury,龙屠,0210 Dragon Burman,foundation_card_tyrant_fury.json / 套路_龙屠.json,一致,
+0152,首领卡表,卡名,Platform Card,Empowered,汲能,0210 Dragon Burman,platform_card_empowered.json / 架势_汲能.json,一致,
+0153,首领卡表,卡名,Platform Card,Guarded,谨慎,0210 Dragon Burman,platform_card_guarded.json / 架势_谨慎.json,一致,
+0154,首领卡表,卡名,Foundation Card,Claw Snap,火山吐息,0210 Dragon Burman,foundation_card_claw_snap.json / 套路_火山吐息.json,一致,
+0155,首领卡表,卡名,Foundation Card,Dragonflare Bite,龙焰咬,0210 Dragon Burman,foundation_card_dragonflare_bite.json / 套路_龙焰咬.json,一致,
+0156,首领卡表,卡名,Foundation Card,Mystic Missile,秘术飞弹,0210 Dragon Burman,foundation_card_mystic_missile.json / 套路_秘术飞弹.json,一致,
+0157,首领卡表,卡名,Foundation Card,Red Crest,红冠,0210 Dragon Burman,foundation_card_red_crest.json / 套路_红冠.json,一致,
+0158,首领卡表,卡名,Foundation Card,Tail Whip,鞭尾,0210 Dragon Burman,foundation_card_tail_whip.json / 套路_鞭尾.json,一致,
+0159,首领卡表,卡名,Platform Card,Balanced,均衡,0210 Dragon Burman,platform_card_balanced.json / 架势_均衡.json,一致,
+0160,首领卡表,卡名,Platform Card,Dire,暴虐,0210 Dragon Burman,platform_card_dire.json / 架势_暴虐.json,一致,
+0161,首领卡表,卡名,Platform Card,Heavy,重型,0210 Dragon Burman,platform_card_heavy.json / 架势_重型.json,一致,
+0162,首领卡表,卡名,Platform Card,Prepared,就绪,0210 Dragon Burman,platform_card_prepared.json / 架势_就绪.json,一致,
+0163,首领卡表,卡名,Platform Card,Quick,迅捷,0210 Dragon Burman,platform_card_quick.json / 架势_迅捷.json,一致,
+0164,首领卡表,卡名,Platform Card,Wide,广域,0210 Dragon Burman,platform_card_wide.json / 架势_广域.json,一致,
+0165,首领卡表,卡名,Platform Card,Backlash,,0210 Dragon Burman,platform_card_backlash.json,缺中文,
+0166,首领卡表,卡名,Platform Card,Volcanic Breath,,0210 Dragon Burman,platform_card_volcanic_breath.json,缺中文,
+0167,首领卡表,卡名,Boss,,巨龙伯尔曼,0210 Dragon Burman,character.json,缺英文,
+0168,首领卡表,卡名,Foundation Card,,反冲,0210 Dragon Burman,套路_反冲.json,缺英文,
+0169,首领卡表,卡名,Foundation Card,,烈爪,0210 Dragon Burman,套路_烈爪.json,缺英文,
+0170,故事背景,人名,斗士名,Eligor Larington,埃力格·拉灵顿,0211 Eligor Larington,character.json,一致,en name_zh=埃力格·拉灵顿
+0171,故事背景,人名,全名,Eligor Larington,埃力格·拉灵顿,0211 Eligor Larington,character.json,参照,en 侧 name_zh 字段
+0172,故事背景,称号,角色称号,Successor to Saint Kelbran,圣凯尔布兰的继任者,0211 Eligor Larington,character.json / 角色盒,一致,
+0173,斗士卡表,机制名,特技名,,报仇之刃,0211 Eligor Larington,character.json,仅 zh,zh 原文带样式标签
+0174,斗士卡表,卡名,Status Effect,Lightning Struck,雷霆一击,0211 Eligor Larington,_状态效果牌_Lightning Struck.json / 状态效果牌_雷霆一击.json,一致,
+0175,斗士卡表,卡名,Unique Ability,,报仇之刃,0211 Eligor Larington,unique_ability.json / 特技(UA)_报仇之刃.json,缺英文名,
+0176,斗士卡表,卡名,Unique Base,Aegis,庇护,0211 Eligor Larington,unique_base_aegis.json / 独有招式_庇护.json,一致,
+0177,斗士卡表,卡名,Finisher,Sweet Revenge,甜蜜的复仇,0211 Eligor Larington,finisher_a_sweet_revenge.json / finisher_a_甜蜜的复仇.json,一致,
+0178,斗士卡表,卡名,Style,Chained,链缠,0211 Eligor Larington,style2_chained.json / 风格_链缠.json,一致,
+0179,斗士卡表,卡名,Style,Counter,反攻,0211 Eligor Larington,style4_counter.json / 风格_反攻.json,一致,
+0180,斗士卡表,卡名,Style,Martial,武技,0211 Eligor Larington,style5_martial.json / 风格_武技.json,一致,
+0181,斗士卡表,卡名,Style,Retribution,报复,0211 Eligor Larington,style1_retribution.json / 风格_报复.json,一致,
+0182,斗士卡表,卡名,Style,Vengeful,雪恨,0211 Eligor Larington,style3_vengeful.json / 风格_雪恨.json,一致,
+0183,斗士卡表,卡名,Finisher,,斩雷,0211 Eligor Larington,finisher_b_斩雷_back.json,缺英文,
+0184,故事背景,人名,斗士名,Endrbyt,Endrbyt,0212 Endrbyt,character.json,未译,en name_zh=安德伯特
+0185,故事背景,人名,全名,Endrbyt,安德伯特,0212 Endrbyt,character.json,参照,en 侧 name_zh 字段
+0186,故事背景,称号,角色称号,The Collector,The Collector,0212 Endrbyt,character.json / 角色盒,未译,
+0187,斗士卡表,机制名,特技名,,,0212 Endrbyt,character.json,,
+0188,斗士卡表,卡名,Unique Ability,,,0212 Endrbyt,unique_ability1.json / 特技(UA)_循环.json,缺英文名,
+0189,斗士卡表,卡名,Unique Base,Rafter,Rafter,0212 Endrbyt,_独有招式_Rafter.json / 独有招式_Rafter.json,未译,
+0190,斗士卡表,卡名,Unique Base,Slope,Slope,0212 Endrbyt,_独有招式_Slope.json / 独有招式_Slope.json,未译,
+0191,斗士卡表,卡名,Style,Displacement,Displacement,0212 Endrbyt,style1_displacement.json / 风格_Displacement.json,未译,
+0192,斗士卡表,卡名,Style,Capturing,Capturing,0212 Endrbyt,style2_capturing.json / 风格_Capturing.json,未译,
+0193,斗士卡表,卡名,Style,Collection,Collection,0212 Endrbyt,style3_collection.json / 风格_Collection.json,未译,
+0194,斗士卡表,卡名,Style,Dispersal,Dispersal,0212 Endrbyt,style4_dispersal.json / 风格_Dispersal.json,未译,
+0195,斗士卡表,卡名,Style,Sonic,Sonic,0212 Endrbyt,style5_sonic.json / 风格_Sonic.json,未译,
+0196,斗士卡表,卡名,Style,Levitation,Levitation,0212 Endrbyt,style6_levitation.json / 风格_Levitation.json,未译,
+0197,斗士卡表,卡名,Style,Seizing,Seizing,0212 Endrbyt,style7_seizing.json / 风格_Seizing.json,未译,
+0198,斗士卡表,卡名,Style,Forceful,Forceful,0212 Endrbyt,style9_forceful.json / 风格_Forceful.json,未译,
+0199,斗士卡表,卡名,Unique Base,Vent,Vent,0212 Endrbyt,unique_base1_vent.json / 独有招式_Vent.json,未译,
+0200,斗士卡表,卡名,Style,Fortified,Fortified,0212 Endrbyt,style8_fortified.json / 风格_Fortified.json,未译,
+0201,斗士卡表,卡名,Unique Base,Leap,Leap,0212 Endrbyt,unique_base3_leap.json / 独有招式_Leap.json,未译,
+0202,斗士卡表,卡名,Form,Acquisition Mode,Acquisition Mode,0212 Endrbyt,modefinishercard1_acquisition_mode.json / 形态牌_Acquisition Mode.json,未译,
+0203,斗士卡表,卡名,Form,Analysis Mode,Analysis Mode,0212 Endrbyt,modefinishercard2_analysis_mode.json / 形态牌_Analysis Mode.json,未译,
+0204,斗士卡表,卡名,Form,Balance Mode,Balance Mode,0212 Endrbyt,modefinishercard3_balance_mode.json / 形态牌_Balance Mode.json,未译,
+0205,斗士卡表,卡名,Form,Reactor Mode,Lockdown Mode,0212 Endrbyt,modefinishercard4_reactor_mode.json / 形态牌_Lockdown Mode.json,未译,
+0206,斗士卡表,卡名,Form,Lockdown Mode,Reactor Mode,0212 Endrbyt,modefinishercard5_lockdown_mode.json / 形态牌_Reactor Mode.json,未译,
+0207,斗士卡表,卡名,Finisher,_终结技_重置_虚无.json,终结技_重置_虚无.json,0212 Endrbyt,同类多张，无法按角标/数值自动配对,待人工配对,en 1 张 / zh 1 张，顺序不对应
+0208,斗士卡表,卡名,Finisher,,,0212 Endrbyt,_终结技_重置_虚无_back.json,缺中文,
+0209,斗士卡表,卡名,Style,Terrifying,,0212 Endrbyt,style10_terrifying.json,缺中文,
+0210,斗士卡表,卡名,Style,Endrbyt's Switch,,0212 Endrbyt,style_switch_endrbyts.json,缺中文,
+0211,斗士卡表,卡名,Switch Card,,安德伯特的变招,0212 Endrbyt,变招牌_安德伯特的变招.json,缺英文,
+0212,故事背景,人名,斗士名,Gar,伽尔,0213 Gar,character.json,一致,en name_zh=伽尔
+0213,故事背景,人名,全名,Gar,伽尔,0213 Gar,character.json,参照,en 侧 name_zh 字段
+0214,故事背景,称号,角色称号,六道引路人,六道引路人,0213 Gar,character.json / 角色盒,一致,
+0215,斗士卡表,机制名,特技名,六道,六道,0213 Gar,character.json,一致,
+0216,斗士卡表,卡名,Unique Ability,The Six Paths,六道,0213 Gar,unique_ability.json / 特技(UA)_六道.json,一致,
+0217,斗士卡表,卡名,Finisher,Trailblazer,开道,0213 Gar,finisher_a_trailblazer.json / finisher_a_开道.json,一致,
+0218,斗士卡表,卡名,Finisher,Six Paths' Backstep,六道·返身,0213 Gar,finisher_b_six_paths_back.json / finisher_b_六道_返身_back.json,一致,
+0219,斗士卡表,卡名,Style,Grasping Darkness,驭暗,0213 Gar,style1_grasping_darkness.json / 风格_驭暗.json,一致,
+0220,斗士卡表,卡名,Style,Driving Rain,驾雨,0213 Gar,style2_driving_rain.json / 风格_驾雨.json,一致,
+0221,斗士卡表,卡名,Style,Blazing Sun,燃阳,0213 Gar,style3_blazing_sun.json / 风格_燃阳.json,一致,
+0222,斗士卡表,卡名,Style,Clear Sky,净空,0213 Gar,style4_clear_sky.json / 风格_净空.json,一致,
+0223,斗士卡表,卡名,Style,Freezing Blizzard,冻雪,0213 Gar,style5_freezing_blizzard.json / 风格_冻雪.json,一致,
+0224,斗士卡表,卡名,Unique Base,Path,道,0213 Gar,unique_base1_path.json / 独有招式_道.json,一致,
+0225,斗士卡表,卡名,Unique Base,Smash,击,0213 Gar,unique_base2_smash.json / 独有招式_击.json,一致,
+0226,斗士卡表,卡名,Unique Base,Lunge,袭,0213 Gar,unique_base3_lunge.json / 独有招式_袭.json,一致,
+0227,斗士卡表,卡名,Unique Base,Step,步,0213 Gar,unique_base4_step.json / 独有招式_步.json,一致,
+0228,斗士卡表,卡名,Unique Base,Hurl,擒,0213 Gar,unique_base5_hurl.json / 独有招式_擒.json,一致,
+0229,斗士卡表,卡名,Unique Base,Eruption,破,0213 Gar,unique_base6_eruption.json / 独有招式_破.json,一致,
+0230,斗士卡表,卡名,Unique Base,Fire,射,0213 Gar,unique_base7_fire.json / 独有招式_射.json,一致,
+0231,故事背景,人名,斗士名,Gaspar Geddon,加斯帕·戈顿,0214 Gaspar Geddon,character.json,一致,en name_zh=加斯帕·戈顿
+0232,故事背景,人名,全名,Gaspar Geddon,加斯帕·戈顿,0214 Gaspar Geddon,character.json,参照,en 侧 name_zh 字段
+0233,故事背景,称号,角色称号,,终零之信徒,0214 Gaspar Geddon,character.json / 角色盒,缺译,en title 空
+0234,斗士卡表,机制名,特技名,,,0214 Gaspar Geddon,character.json,,
+0235,斗士卡表,卡名,Clone Card,Duplicated,二重,0214 Gaspar Geddon,clonecard1_duplicated.json / 克隆牌_二重.json,一致,
+0236,斗士卡表,卡名,Unique Ability,Realities Lost,现实迷失,0214 Gaspar Geddon,unique_ability.json / 特技(UA)_现实迷失.json,一致,
+0237,斗士卡表,卡名,Style,Recursive,递归,0214 Gaspar Geddon,style1_recursive.json / 风格_递归.json,一致,
+0238,斗士卡表,卡名,Style,Gordian,斩棘,0214 Gaspar Geddon,style2_gordian.json / 风格_斩棘.json,一致,
+0239,斗士卡表,卡名,Style,Instanced,引证,0214 Gaspar Geddon,style3_instanced.json / 风格_引证.json,一致,
+0240,斗士卡表,卡名,Style,Replicated,重复,0214 Gaspar Geddon,style4_replicated.json / 风格_重复.json,一致,
+0241,斗士卡表,卡名,Style,Cascading,串联,0214 Gaspar Geddon,style5_cascading.json / 风格_串联.json,一致,
+0242,斗士卡表,卡名,Unique Base,Warp,翘曲,0214 Gaspar Geddon,unique_base2_warp.json / 独有招式_翘曲.json,一致,
+0243,斗士卡表,卡名,Unique Base,Bladestorm,剑旋,0214 Gaspar Geddon,unique_base1_bladestorm.json / 独有招式_剑旋.json,一致,
+0244,斗士卡表,卡名,Finisher,,,0214 Gaspar Geddon,终结技_源始归一_空白无限.json,缺英文,
+0245,故事背景,人名,斗士名,Gerard Mantraga,杰拉德·马特兰加,0215 Gerard Mantraga,character.json,一致,en name_zh=杰拉德·马特兰加
+0246,故事背景,人名,全名,Gerard Matranga,杰拉德·马特兰加,0215 Gerard Mantraga,character.json,参照,en 侧 name_zh 字段
+0247,故事背景,称号,角色称号,The Mercenary King,佣兵之王,0215 Gerard Mantraga,character.json / 角色盒,一致,
+0248,斗士卡表,机制名,特技名,佣兵,佣兵,0215 Gerard Mantraga,character.json,一致,
+0249,斗士卡表,卡名,Unique Ability,Band of Brigands,拉帮结派,0215 Gerard Mantraga,unique_ability.json / 特技(UA)_拉帮结派.json,一致,
+0250,斗士卡表,卡名,Unique Base,Larceny,盗窃,0215 Gerard Mantraga,unique_base_larceny.json / 独有招式_盗窃.json,一致,
+0251,斗士卡表,卡名,Style,Avaricious,贪婪,0215 Gerard Mantraga,_风格_Avaricious.json / 风格_贪婪.json,一致,
+0252,斗士卡表,卡名,Finisher,Winfall,天降横财,0215 Gerard Mantraga,finisher_a_winfall.json / finisher_a_天降横财.json,一致,
+0253,斗士卡表,卡名,Finisher,Ultra Beatdown,杀一儆百,0215 Gerard Mantraga,finisher_b_ultra_beatdown_back.json / finisher_b_杀一儆百_back.json,一致,
+0254,斗士卡表,卡名,Style,Initiation,启动,0215 Gerard Mantraga,style1_initiation.json / 风格_启动.json,一致,
+0255,斗士卡表,卡名,Style,Hooked,勒索,0215 Gerard Mantraga,style2_hooked.json / 风格_勒索.json,一致,
+0256,斗士卡表,卡名,Style,Villainous,恶棍,0215 Gerard Mantraga,style3_villainous.json / 风格_恶棍.json,一致,
+0257,斗士卡表,卡名,Style,Gilded,镀金,0215 Gerard Mantraga,style4_gilded.json / 风格_镀金.json,一致,
+0258,斗士卡表,卡名,Mercenary Card,Archer,弓箭手,0215 Gerard Mantraga,_佣兵牌_Archer.json / 佣兵牌_弓箭手.json,一致,
+0259,斗士卡表,卡名,Mercenary Card,Gunslinger,法师,0215 Gerard Mantraga,_佣兵牌_Gunslinger.json / 佣兵牌_法师.json,一致,
+0260,斗士卡表,卡名,Mercenary Card,Heavy Knight,炫技者,0215 Gerard Mantraga,_佣兵牌_Heavy Knight.json / 佣兵牌_炫技者.json,一致,
+0261,斗士卡表,卡名,Mercenary Card,Bookie,拉兹,0215 Gerard Mantraga,mercenarycard1_bookie.json / 佣兵牌_拉兹.json,一致,
+0262,斗士卡表,卡名,Mercenary Card,Lackey,侍从,0215 Gerard Mantraga,mercenarycard2_lackey.json / 佣兵牌_侍从.json,一致,
+0263,斗士卡表,卡名,Mercenary Card,Brawler,打手,0215 Gerard Mantraga,mercenarycard3_brawler.json / 佣兵牌_打手.json,一致,
+0264,斗士卡表,卡名,Mercenary Card,Bombardier,投弹手,0215 Gerard Mantraga,mercenarycard5_bombardier.json / 佣兵牌_投弹手.json,一致,
+0265,斗士卡表,卡名,Mercenary Card,Mage,重骑士,0215 Gerard Mantraga,mercenarycard7_mage.json / 佣兵牌_重骑士.json,一致,
+0266,故事背景,人名,斗士名,Havoc,（无 zh 目录）,0216 Havoc,character.json,缺整树,en name_zh=浩劫
+0267,故事背景,人名,全名,Havoc,浩劫,0216 Havoc,character.json,参照,en 侧 name_zh 字段
+0268,故事背景,称号,角色称号,The Primordial Elemental,,0216 Havoc,character.json / 角色盒,缺整树,
+0269,斗士卡表,机制名,特技名,元素之怒,,0216 Havoc,character.json,仅 en,
+0270,故事背景,人名,斗士名,Iaxus the Shattered,Iaxus the Shattered,0217 Iaxus the Shattered,character.json,未译,en name_zh=亚克萨斯
+0271,故事背景,人名,全名,Iaxus the Shattered,亚克萨斯,0217 Iaxus the Shattered,character.json,参照,en 侧 name_zh 字段
+0272,故事背景,称号,角色称号,The Ancient of the Gate,The Ancient of the Gate,0217 Iaxus the Shattered,character.json / 角色盒,未译,
+0273,斗士卡表,机制名,特技名,,,0217 Iaxus the Shattered,character.json,,
+0274,斗士卡表,卡名,Finisher,Seize Control,夺控,0217 Iaxus the Shattered,finisher_a_seize_control.json / finisher_a_夺控.json,一致,
+0275,斗士卡表,卡名,Finisher,Zone Eater,噬域,0217 Iaxus the Shattered,finisher_b_zone_eater_back.json / finisher_b_噬域_back.json,一致,
+0276,斗士卡表,卡名,Style,Diffuse,漫散,0217 Iaxus the Shattered,style1_diffuse.json / 风格_漫散.json,一致,
+0277,斗士卡表,卡名,Style,Minimized,极微,0217 Iaxus the Shattered,style2_minimized.json / 风格_极微.json,一致,
+0278,斗士卡表,卡名,Style,Folding,折叠,0217 Iaxus the Shattered,style3_folding.json / 风格_折叠.json,一致,
+0279,斗士卡表,卡名,Style,Seismic,地鸣,0217 Iaxus the Shattered,style4_seismic.json / 风格_地鸣.json,一致,
+0280,斗士卡表,卡名,Style,Exemplary,典范,0217 Iaxus the Shattered,style5_exemplary.json / 风格_典范.json,一致,
+0281,斗士卡表,卡名,Unique Base,Plane Step,位面步,0217 Iaxus the Shattered,unique_base_plane_step.json / 独有招式_位面步.json,一致,
+0282,斗士卡表,卡名,Plane Card,Solar Field,奇点场,0217 Iaxus the Shattered,planecard1_solar_field.json / 位面牌_奇点场.json,一致,
+0283,斗士卡表,卡名,Plane Card,Temporal Field,引力场,0217 Iaxus the Shattered,planecard2_temporal_field.json / 位面牌_引力场.json,一致,
+0284,斗士卡表,卡名,Plane Card,Entropy Field,日轮场,0217 Iaxus the Shattered,planecard3_entropy_field.json / 位面牌_日轮场.json,一致,
+0285,斗士卡表,卡名,Plane Card,Singularity Field,时序场,0217 Iaxus the Shattered,planecard4_singularity_field.json / 位面牌_时序场.json,一致,
+0286,斗士卡表,卡名,Plane Card,Gravity Field,熵力场,0217 Iaxus the Shattered,planecard5_gravity_field.json / 位面牌_熵力场.json,一致,
+0287,斗士卡表,卡名,Unique Ability,Planar Overlay,,0217 Iaxus the Shattered,unique_ability.json,缺中文,
+0288,斗士卡表,卡名,Unique Base,,[待补],0217 Iaxus the Shattered,独有招式_[待补].json,缺英文,
+0289,故事背景,人名,斗士名,Joal Kalmor,乔尔·卡尔莫,0218 Joal Kalmor,character.json,一致,en name_zh=乔尔·卡尔莫
+0290,故事背景,人名,全名,Joal Kalmor,乔尔·卡尔莫,0218 Joal Kalmor,character.json,参照,en 侧 name_zh 字段
+0291,故事背景,称号,角色称号,传奇猎手,传奇猎手,0218 Joal Kalmor,character.json / 角色盒,一致,
+0292,斗士卡表,机制名,特技名,,,0218 Joal Kalmor,character.json,,
+0293,斗士卡表,卡名,Unique Ability,Weapon Master,武器大师,0218 Joal Kalmor,unique_ability.json / 特技(UA)_武器大师.json,一致,
+0294,斗士卡表,卡名,Finisher,Annihilator,歼灭者,0218 Joal Kalmor,finisher_a_annihilator.json / finisher_a_歼灭者.json,一致,
+0295,斗士卡表,卡名,Finisher,Neutralizer,中和剂,0218 Joal Kalmor,finisher_b_neutralizer_back.json / finisher_b_中和剂_back.json,一致,
+0296,斗士卡表,卡名,Style,Dual Wield,双持,0218 Joal Kalmor,style1_dual_wield.json / 风格_双持.json,一致,
+0297,斗士卡表,卡名,Style,Cutthroat,割喉,0218 Joal Kalmor,style2_cutthroat.json / 风格_割喉.json,一致,
+0298,斗士卡表,卡名,Style,Warded,招架,0218 Joal Kalmor,style3_warded.json / 风格_招架.json,一致,
+0299,斗士卡表,卡名,Style,Slayer's,杀手的,0218 Joal Kalmor,style4_slayers.json / 风格_杀手的.json,一致,
+0300,斗士卡表,卡名,Unique Base,Hand Canon,手炮,0218 Joal Kalmor,unique_base1_hand_canon.json / 独有招式_手炮.json,一致,
+0301,斗士卡表,卡名,Unique Base,Rifleblade,符文刃,0218 Joal Kalmor,unique_base2_rifleblade.json / 独有招式_符文刃.json,一致,
+0302,斗士卡表,卡名,Unique Base,Ironstar,钢星,0218 Joal Kalmor,unique_base3_ironstar.json / 独有招式_钢星.json,一致,
+0303,斗士卡表,卡名,Unique Base,Knuckle,指虎,0218 Joal Kalmor,unique_base4_knuckle.json / 独有招式_指虎.json,一致,
+0304,斗士卡表,卡名,Unique Base,Binding Knife,魔缚匕,0218 Joal Kalmor,unique_base5_binding_knife.json / 独有招式_魔缚匕.json,一致,
+0305,斗士卡表,卡名,Style,Relentless,无情,0218 Joal Kalmor,style5_relentless.json / 风格_无情.json,一致,
+0306,斗士卡表,卡名,Status Effect,Arcane Binding ｜ Cannon Follow-Up ｜ Innervating Runes ｜ Ironstar Bulwark ｜ Knuckle Cross,交叉指虎 ｜ 兴奋符文 ｜ 奥术魔缚 ｜ 手炮跟进 ｜ 钢星守卫,0218 Joal Kalmor,同类多张，无法按角标/数值自动配对,待人工配对,en 5 张 / zh 5 张，顺序不对应
+0307,斗士卡表,卡名,Unique Base,Marbles,,0218 Joal Kalmor,_独有招式_Marbles.json,缺中文,
+0308,斗士卡表,卡名,Unique Base,Transposition,,0218 Joal Kalmor,_独有招式_Transposition.json,缺中文,
+0309,故事背景,人名,斗士名,Kaija Septie Salix,卡迦·塞蒂·柳,0219 Kaija Septie Salix,character.json,一致,en name_zh=卡迦·塞蒂·柳
+0310,故事背景,人名,全名,Kaija Septie Salix,卡迦·塞蒂·柳,0219 Kaija Septie Salix,character.json,参照,en 侧 name_zh 字段
+0311,故事背景,称号,角色称号,Forest Guardian,森之卫士,0219 Kaija Septie Salix,character.json / 角色盒,一致,
+0312,斗士卡表,机制名,特技名,飞虫,飞虫,0219 Kaija Septie Salix,character.json,一致,
+0313,斗士卡表,卡名,Unique Ability,Infestation,飞虫横行,0219 Kaija Septie Salix,unique_ability.json / 特技(UA)_飞虫横行.json,一致,
+0314,斗士卡表,卡名,Unique Base,Mandibles,大颚,0219 Kaija Septie Salix,unique_base_mandibles.json / 独有招式_大颚.json,一致,
+0315,斗士卡表,卡名,Finisher,Wormwood,操虫秘草,0219 Kaija Septie Salix,finisher_a_wormwood.json / finisher_a_操虫秘草.json,一致,
+0316,斗士卡表,卡名,Finisher,Imago Emergence,成虫羽化,0219 Kaija Septie Salix,finisher_b_imago_emergence_back.json / finisher_b_成虫羽化_back.json,一致,
+0317,斗士卡表,卡名,Style,Burrowing,钻挖,0219 Kaija Septie Salix,style1_burrowing.json / 风格_钻挖.json,一致,
+0318,斗士卡表,卡名,Style,Biting,撕咬,0219 Kaija Septie Salix,style2_biting.json / 风格_撕咬.json,一致,
+0319,斗士卡表,卡名,Style,Stinging,叮刺,0219 Kaija Septie Salix,style3_stinging.json / 风格_叮刺.json,一致,
+0320,斗士卡表,卡名,Style,Swarming,虫群,0219 Kaija Septie Salix,style4_swarming.json / 风格_虫群.json,一致,
+0321,斗士卡表,卡名,Style,Parasitic,寄生,0219 Kaija Septie Salix,style5_parasitic.json / 风格_寄生.json,一致,
+0322,故事背景,人名,斗士名,Kaitlyn van Sorrel,Kaitlyn van Sorrel,0220 Kaitlyn van Sorrel,character.json,未译,en name_zh=凯特琳·韦佛
+0323,故事背景,人名,全名,Kaitlyn van Sorrel,凯特琳·韦佛,0220 Kaitlyn van Sorrel,character.json,参照,en 侧 name_zh 字段
+0324,故事背景,称号,角色称号,Grand Marshal of the Planestalkers,Grand Marshal of the Planestalkers,0220 Kaitlyn van Sorrel,character.json / 角色盒,未译,
+0325,斗士卡表,机制名,特技名,,,0220 Kaitlyn van Sorrel,character.json,,
+0326,斗士卡表,卡名,Status Effect,Illimitable Power,无尽威力,0220 Kaitlyn van Sorrel,_状态效果牌_Illimitable Power.json / 状态效果牌_无尽威力.json,一致,
+0327,斗士卡表,卡名,Status Effect,Illimitable Speed,无尽速度,0220 Kaitlyn van Sorrel,_状态效果牌_Illimitable Speed.json / 状态效果牌_无尽速度.json,一致,
+0328,斗士卡表,卡名,Status Effect,Undefined,未定式,0220 Kaitlyn van Sorrel,_状态效果牌_Undefined.json / 状态效果牌_未定式.json,一致,
+0329,斗士卡表,卡名,Finisher,Divide by Zero,,0220 Kaitlyn van Sorrel,finisher_a_divide_by.json,缺中文,
+0330,斗士卡表,卡名,Finisher,Planar Disjunction,,0220 Kaitlyn van Sorrel,finisher_b_planar_disjunction_back.json,缺中文,
+0331,斗士卡表,卡名,Style,Telepresent,,0220 Kaitlyn van Sorrel,style1_telepresent.json,缺中文,
+0332,斗士卡表,卡名,Style,Paradox,,0220 Kaitlyn van Sorrel,style2_paradox.json,缺中文,
+0333,斗士卡表,卡名,Style,Mobius,,0220 Kaitlyn van Sorrel,style3_mobius.json,缺中文,
+0334,斗士卡表,卡名,Style,Illimitable,,0220 Kaitlyn van Sorrel,style4_illimitable.json,缺中文,
+0335,斗士卡表,卡名,Style,Axiomatic,,0220 Kaitlyn van Sorrel,style5_axiomatic.json,缺中文,
+0336,斗士卡表,卡名,Unique Ability,Spatial Manipulation,,0220 Kaitlyn van Sorrel,unique_ability.json,缺中文,
+0337,斗士卡表,卡名,Unique Base,Transposition,,0220 Kaitlyn van Sorrel,unique_base_transposition.json,缺中文,
+0338,故事背景,人名,斗士名,Karin Brandtford,卡琳·布兰德福德,0221 Karin Brandtford,character.json,一致,en name_zh=卡琳·布兰德福德
+0339,故事背景,人名,全名,Karin Brandtford,卡琳·布兰德福德,0221 Karin Brandtford,character.json,参照,en 侧 name_zh 字段
+0340,故事背景,称号,角色称号,Werewolf & Twin,狼人双子,0221 Karin Brandtford,character.json / 角色盒,一致,
+0341,斗士卡表,机制名,特技名,,行猎双牙,0221 Karin Brandtford,character.json,仅 zh,
+0342,斗士卡表,卡名,Unique Ability,Hunting Pack,行猎双牙,0221 Karin Brandtford,unique_ability_hunting_pack.json / 特技(UA)_行猎双牙.json,一致,
+0343,斗士卡表,卡名,Unique Base,Claw,爪击,0221 Karin Brandtford,unique_base_claw.json / 独有招式_爪击.json,一致,
+0344,斗士卡表,卡名,Finisher,Lunar Cross,圆月十字,0221 Karin Brandtford,finisher_a_lunar_cross.json / finisher_a_圆月十字.json,一致,
+0345,斗士卡表,卡名,Finisher,Red Moon Rage,血月狂怒,0221 Karin Brandtford,finisher_b_red_moon_back.json / finisher_b_血月狂怒_back.json,一致,
+0346,斗士卡表,卡名,Style,Full Moon,满月,0221 Karin Brandtford,style1_full_moon.json / 风格_满月.json,一致,
+0347,斗士卡表,卡名,Style,Feral,野性,0221 Karin Brandtford,style2_feral.json / 风格_野性.json,一致,
+0348,斗士卡表,卡名,Style,Howling,嗥啸,0221 Karin Brandtford,style3_howling.json / 风格_嗥啸.json,一致,
+0349,斗士卡表,卡名,Style,Dual,双子,0221 Karin Brandtford,style5_dual.json / 风格_双子.json,一致,
+0350,斗士卡表,卡名,Style,Coordinated,连携,0221 Karin Brandtford,style4_coordinated.json / 风格_连携.json,一致,
+0351,故事背景,人名,斗士名,Lesandra Machan,莱姗德拉·玛楚,0222 Lesandra Machan,character.json,一致,en name_zh=莱姗德拉·玛楚
+0352,故事背景,人名,全名,Lesandra Machan,莱姗德拉·玛楚,0222 Lesandra Machan,character.json,参照,en 侧 name_zh 字段
+0353,故事背景,称号,角色称号,Apprentice Summoner,学徒召唤师,0222 Lesandra Machan,character.json / 角色盒,一致,
+0354,斗士卡表,机制名,特技名,,鲜血,0222 Lesandra Machan,character.json,仅 zh,
+0355,斗士卡表,卡名,Unique Ability,Blood Pact,血之契约,0222 Lesandra Machan,unique_ability.json / 特技(UA)_血之契约.json,一致,
+0356,斗士卡表,卡名,Unique Base,Summons,召唤,0222 Lesandra Machan,unique_base_summons.json / 独有招式_召唤.json,一致,
+0357,斗士卡表,卡名,Style,Guardian,守卫,0222 Lesandra Machan,style1_guardian.json / 风格_守卫.json,一致,
+0358,斗士卡表,卡名,Style,Window,门户,0222 Lesandra Machan,style2_window.json / 风格_门户.json,一致,
+0359,斗士卡表,卡名,Style,Invocation,乞灵,0222 Lesandra Machan,style3_invocation.json / 风格_乞灵.json,一致,
+0360,斗士卡表,卡名,Style,Pactbreaker,毁契,0222 Lesandra Machan,style4_pactbreaker.json / 风格_毁契.json,一致,
+0361,斗士卡表,卡名,Style,Binding,魔缚,0222 Lesandra Machan,style5_binding.json / 风格_魔缚.json,一致,
+0362,斗士卡表,卡名,Finisher,Mazzaroth,恭请薄暮巡者,0222 Lesandra Machan,finisher_a_mazzaroth.json / finisher_a_恭请薄暮巡者.json,一致,
+0363,斗士卡表,卡名,Finisher,Invoke Duskstalker,玛扎洛斯将至,0222 Lesandra Machan,finisher_b_invoke_dustalker_back.json / finisher_b_玛扎洛斯将至_back.json,一致,
+0364,斗士卡表,卡名,Familiar Card,Boreo,婆罗,0222 Lesandra Machan,_使魔牌_Boreo.json / 使魔牌_婆罗.json,一致,
+0365,斗士卡表,卡名,Familiar Card,Rune Knight,符文骑士,0222 Lesandra Machan,familiarcard3_rune_knight.json / 使魔牌_符文骑士.json,一致,
+0366,斗士卡表,卡名,Familiar Card,Raven Guide,暗鸦导师,0222 Lesandra Machan,familiarcard5_raven_guide.json / 使魔牌_暗鸦导师.json,一致,
+0367,斗士卡表,卡名,Familiar Card,Wyvern ｜ Salamander,双足飞龙 ｜ 火蜥蜴,0222 Lesandra Machan,同类多张，无法按角标/数值自动配对,待人工配对,en 2 张 / zh 2 张，顺序不对应
+0368,故事背景,人名,斗士名,Lymn,灵牧,0223 Lymn,character.json,一致,en name_zh=灵牧
+0369,故事背景,人名,全名,Lymn,灵牧,0223 Lymn,character.json,参照,en 侧 name_zh 字段
+0370,故事背景,称号,角色称号,Dream Within a Dream,梦中之梦,0223 Lymn,character.json / 角色盒,一致,
+0371,斗士卡表,机制名,特技名,,差异,0223 Lymn,character.json,仅 zh,
+0372,斗士卡表,卡名,Unique Base,Vigor,活力,0223 Lymn,_独有招式_Vigor.json / 独有招式_活力.json,一致,
+0373,斗士卡表,卡名,Finisher,Conceit,狂妄,0223 Lymn,finisher_a_conceit.json / finisher_a_狂妄.json,一致,
+0374,斗士卡表,卡名,Finisher,Megrim,沮丧,0223 Lymn,finisher_b_megrim_back.json / finisher_b_沮丧_back.json,一致,
+0375,斗士卡表,卡名,Style,Surreal,离奇,0223 Lymn,style1_surreal.json / 风格_离奇.json,一致,
+0376,斗士卡表,卡名,Style,Fathomless,莫测,0223 Lymn,style2_fathomless.json / 风格_莫测.json,一致,
+0377,斗士卡表,卡名,Style,Maddening,发狂,0223 Lymn,style3_maddening.json / 风格_发狂.json,一致,
+0378,斗士卡表,卡名,Style,Chimeric,荒诞,0223 Lymn,style4_chimeric.json / 风格_荒诞.json,一致,
+0379,斗士卡表,卡名,Style,Reverie,空想,0223 Lymn,style5_reverie.json / 风格_空想.json,一致,
+0380,斗士卡表,卡名,Unique Base,Visions,景象,0223 Lymn,unique_base_visions.json / 独有招式_景象.json,一致,
+0381,斗士卡表,卡名,Unique Ability,Dreamscape Madness,希望,0223 Lymn,同类多张，无法按角标/数值自动配对,待人工配对,en 1 张 / zh 1 张，顺序不对应
+0382,斗士卡表,卡名,Status Effect,Hope,,0223 Lymn,_状态效果牌_Hope.json,缺中文,
+0383,斗士卡表,卡名,Unique Ability,,绝望,0223 Lymn,reference_b_绝望_back.json,缺英文,
+0384,斗士卡表,卡名,Unique Ability,,梦域疯狂,0223 Lymn,特技(UA)_梦域疯狂.json,缺英文,
+0385,故事背景,人名,斗士名,Malandrax Mecchi,Malandrax,0224 Malandrax Mecchi,character.json,未译,en name_zh=马兰德拉克斯
+0386,故事背景,人名,全名,Malandrax Mecchi,马兰德拉克斯,0224 Malandrax Mecchi,character.json,参照,en 侧 name_zh 字段
+0387,故事背景,称号,角色称号,,,0224 Malandrax Mecchi,character.json / 角色盒,缺译,en title 空
+0388,斗士卡表,机制名,特技名,,,0224 Malandrax Mecchi,character.json,,
+0389,斗士卡表,卡名,Status Effect,Mastermind Plot,,0224 Malandrax Mecchi,_状态效果牌_Mastermind Plot.json,缺中文,
+0390,斗士卡表,卡名,Status Effect,Plots in Motion,,0224 Malandrax Mecchi,_状态效果牌_Plots in Motion.json,缺中文,
+0391,斗士卡表,卡名,Finisher,Plots Within Plots,,0224 Malandrax Mecchi,finisher_a_plots_within.json,缺中文,
+0392,斗士卡表,卡名,Finisher,Deathtrap,,0224 Malandrax Mecchi,finisher_b_deathtrap_back.json,缺中文,
+0393,斗士卡表,卡名,Style,Calculated,,0224 Malandrax Mecchi,style1_calculated.json,缺中文,
+0394,斗士卡表,卡名,Style,Leading,,0224 Malandrax Mecchi,style2_leading.json,缺中文,
+0395,斗士卡表,卡名,Style,Plotting,,0224 Malandrax Mecchi,style3_plotting.json,缺中文,
+0396,斗士卡表,卡名,Style,Precision,,0224 Malandrax Mecchi,style4_precision.json,缺中文,
+0397,斗士卡表,卡名,Style,Ingenious,,0224 Malandrax Mecchi,style5_ingenious.json,缺中文,
+0398,斗士卡表,卡名,Trap Card,Alarm Trap,,0224 Malandrax Mecchi,trapcard1_alarm_trap.json,缺中文,
+0399,斗士卡表,卡名,Trap Card,Electroshock Trap,,0224 Malandrax Mecchi,trapcard2_electroshock_trap.json,缺中文,
+0400,斗士卡表,卡名,Trap Card,Smasher Trap,,0224 Malandrax Mecchi,trapcard3_smasher_trap.json,缺中文,
+0401,斗士卡表,卡名,Trap Card,Wall Spike Trap,,0224 Malandrax Mecchi,trapcard4_wall_spike.json,缺中文,
+0402,斗士卡表,卡名,Unique Ability,Perfect Planning,,0224 Malandrax Mecchi,unique_ability.json,缺中文,
+0403,斗士卡表,卡名,Unique Base,Master Plan,,0224 Malandrax Mecchi,unique_base_master_plan.json,缺中文,
+0404,故事背景,人名,斗士名,Marmelee Greyheart,玛玫莉·朽心,0225 Marmelee Greyheart,character.json,一致,en name_zh=玛玫莉·朽心
+0405,故事背景,人名,全名,Marmelee Greyheart,玛玫莉·朽心,0225 Marmelee Greyheart,character.json,参照,en 侧 name_zh 字段
+0406,故事背景,称号,角色称号,Princess of the Dragons,龙族公主,0225 Marmelee Greyheart,character.json / 角色盒,一致,
+0407,斗士卡表,机制名,特技名,,专注,0225 Marmelee Greyheart,character.json,仅 zh,zh 原文带样式标签
+0408,斗士卡表,卡名,Unique Ability,,专注,0225 Marmelee Greyheart,unique_ability.json / 特技(UA)_专注.json,缺英文名,
+0409,斗士卡表,卡名,Unique Base,Meditation,冥想,0225 Marmelee Greyheart,unique_base_meditation.json / 独有招式_冥想.json,一致,
+0410,斗士卡表,卡名,Finisher,Astral Barrier,星界障壁,0225 Marmelee Greyheart,finisher_a_astral_barrier.json / finisher_a_星界障壁.json,一致,
+0411,斗士卡表,卡名,Finisher,Astral Cannon,星界爆轰,0225 Marmelee Greyheart,finisher_b_astral_cannon_back.json / finisher_b_星界爆轰_back.json,一致,
+0412,斗士卡表,卡名,Style,Nullifying,抵消,0225 Marmelee Greyheart,style1_nullifying.json / 风格_抵消.json,一致,
+0413,斗士卡表,卡名,Style,Sorceress,巫术,0225 Marmelee Greyheart,style2_sorceress.json / 风格_巫术.json,一致,
+0414,斗士卡表,卡名,Style,Petrifying,石化,0225 Marmelee Greyheart,style3_petrifying.json / 风格_石化.json,一致,
+0415,斗士卡表,卡名,Style,Magnificent,宏伟,0225 Marmelee Greyheart,style4_magnificent.json / 风格_宏伟.json,一致,
+0416,斗士卡表,卡名,Style,Barrier,障壁,0225 Marmelee Greyheart,style5_barrier.json / 风格_障壁.json,一致,
+0417,故事背景,人名,斗士名,Mikhail Isen,米哈伊尔·艾森,0226 Mikhail Isen,character.json,一致,en name_zh=米哈伊尔·艾森
+0418,故事背景,人名,全名,Mikhail Isen,米哈伊尔·艾森,0226 Mikhail Isen,character.json,参照,en 侧 name_zh 字段
+0419,故事背景,称号,角色称号,Hand of Divinity,天神之手,0226 Mikhail Isen,character.json / 角色盒,一致,
+0420,斗士卡表,机制名,特技名,,被封印的力量,0226 Mikhail Isen,character.json,仅 zh,zh 原文带样式标签
+0421,斗士卡表,卡名,Unique Ability,Sealed Power,被封印的力量,0226 Mikhail Isen,unique_ability.json / 特技(UA)_被封印的力量.json,一致,
+0422,斗士卡表,卡名,Unique Base,Scroll,卷轴,0226 Mikhail Isen,unique_base_scroll.json / 独有招式_卷轴.json,一致,
+0423,斗士卡表,卡名,Finisher,Magnus Malleus,神力之锤,0226 Mikhail Isen,finisher_a_magnus_malleus.json / finisher_a_神力之锤.json,一致,
+0424,斗士卡表,卡名,Finisher,The Fourth Seal,第四封印,0226 Mikhail Isen,finisher_b_fourth_seal_back.json / finisher_b_第四_i_sb_封印_i_sb_back.json,一致,
+0425,斗士卡表,卡名,Style,Sacred,圣洁,0226 Mikhail Isen,style1_sacred.json / 风格_圣洁.json,一致,
+0426,斗士卡表,卡名,Style,Hallowed,受颂,0226 Mikhail Isen,style2_hallowed.json / 风格_受颂.json,一致,
+0427,斗士卡表,卡名,Style,Immutable,永恒,0226 Mikhail Isen,style3_immutable.json / 风格_永恒.json,一致,
+0428,斗士卡表,卡名,Style,Transcendent,超然,0226 Mikhail Isen,style4_transcendent.json / 风格_超然.json,一致,
+0429,斗士卡表,卡名,Style,,大盾,0226 Mikhail Isen,风格_大盾.json,缺英文,
+0430,故事背景,人名,斗士名,Neuromille Kei,楷,0227 Neuromille Kei,character.json,待核,en name_zh=神经算脑·楷
+0431,故事背景,人名,全名,Neuromille Kei,神经算脑·楷,0227 Neuromille Kei,character.json,参照,en 侧 name_zh 字段
+0432,故事背景,称号,角色称号,不定形的策划者,不定形的策划者,0227 Neuromille Kei,character.json / 角色盒,一致,
+0433,斗士卡表,机制名,特技名,,,0227 Neuromille Kei,character.json,,
+0434,斗士卡表,卡名,Unique Ability,Gelatinous Form,凝胶形态,0227 Neuromille Kei,unique_ability.json / 特技(UA)_凝胶形态.json,一致,
+0435,斗士卡表,卡名,Unique Base,Reconstitution,重构,0227 Neuromille Kei,unique_base_reconstitution.json / 独有招式_重构.json,一致,
+0436,斗士卡表,卡名,Finisher,Dehydrate,脱水,0227 Neuromille Kei,finisher_a_dehydrate.json / finisher_a_脱水.json,一致,
+0437,斗士卡表,卡名,Finisher,Restoring Control,恢复控制,0227 Neuromille Kei,finisher_b_restoring_control_back.json / finisher_b_恢复控制_back.json,一致,
+0438,斗士卡表,卡名,Style,Divergent,分散,0227 Neuromille Kei,style1_divergent.json / 风格_分散.json,一致,
+0439,斗士卡表,卡名,Style,Spiking,射钉,0227 Neuromille Kei,style3_spiking.json / 风格_射钉.json,一致,
+0440,斗士卡表,卡名,Style,Tentacular,触须,0227 Neuromille Kei,style4_tentacular.json / 风格_触须.json,一致,
+0441,斗士卡表,卡名,Style,Splattering,溅落,0227 Neuromille Kei,style2_splattering.json / 风格_溅落.json,一致,
+0442,斗士卡表,卡名,Style,Crystal,结晶,0227 Neuromille Kei,style5_crystal.json / 风格_结晶.json,一致,
+0443,故事背景,人名,斗士名,Oriana Vellopholetta,奥莉安娜=瓦伦法拉妲,0228 Oriana Vellopholetta,character.json,一致,en name_zh=奥莉安娜=瓦伦法拉妲
+0444,故事背景,人名,全名,Oriana Vellopholettta,奥莉安娜=瓦伦法拉妲,0228 Oriana Vellopholetta,character.json,参照,en 侧 name_zh 字段
+0445,故事背景,称号,角色称号,Astral Conqueror,群星征服者,0228 Oriana Vellopholetta,character.json / 角色盒,一致,
+0446,斗士卡表,机制名,特技名,混沌魔法,混沌魔法,0228 Oriana Vellopholetta,character.json,一致,zh 原文带样式标签
+0447,斗士卡表,卡名,Unique Ability,Chaos Magic,混沌魔法,0228 Oriana Vellopholetta,unique_ability.json / 特技(UA)_混沌魔法.json,一致,
+0448,斗士卡表,卡名,Unique Base,Meteor,星陨,0228 Oriana Vellopholetta,unique_base_meteor.json / 独有招式_星陨.json,一致,
+0449,斗士卡表,卡名,Style,Calamity,灾祸,0228 Oriana Vellopholetta,_风格_Calamity.json / 风格_灾祸.json,一致,
+0450,斗士卡表,卡名,Finisher,Galaxy Conduit,银河通道,0228 Oriana Vellopholetta,finisher_a_galaxy_conduit.json / finisher_a_银河通道.json,一致,
+0451,斗士卡表,卡名,Finisher,Null Eraser,虚无抹消,0228 Oriana Vellopholetta,finisher_b_null_eraser_back.json / finisher_b_虚无抹消_back.json,一致,
+0452,斗士卡表,卡名,Style,Unstable,易变,0228 Oriana Vellopholetta,style2_unstable.json / 风格_易变.json,一致,
+0453,斗士卡表,卡名,Style,Celestial,天体,0228 Oriana Vellopholetta,style3_celestial.json / 风格_天体.json,一致,
+0454,斗士卡表,卡名,Style,Stellar,恒星,0228 Oriana Vellopholetta,style4_stellar.json / 风格_恒星.json,一致,
+0455,斗士卡表,卡名,Style,Metamagical,超魔,0228 Oriana Vellopholetta,style5_metamagical.json / 风格_超魔.json,一致,
+0456,故事背景,人名,斗士名,Ottavia Six,奥塔维亚·六,0229 Ottavia Six,character.json,一致,en name_zh=奥塔维亚·六
+0457,故事背景,人名,全名,Ottavia Six,奥塔维亚·六,0229 Ottavia Six,character.json,参照,en 侧 name_zh 字段
+0458,故事背景,称号,角色称号,Cybernetic Sniper,赛博狙击手,0229 Ottavia Six,character.json / 角色盒,一致,
+0459,斗士卡表,机制名,特技名,瞄准目标,瞄准目标,0229 Ottavia Six,character.json,一致,zh 原文带样式标签
+0460,斗士卡表,卡名,Status Effect,Double Tap,双发快射,0229 Ottavia Six,_状态效果牌_Double Tap.json / 状态效果牌_双发快射.json,一致,
+0461,斗士卡表,卡名,Unique Ability,Target Lock,瞄准目标,0229 Ottavia Six,unique_ability.json / 特技(UA)_瞄准目标.json,一致,
+0462,斗士卡表,卡名,Unique Base,Shooter,开枪,0229 Ottavia Six,unique_base_shooter.json / 独有招式_开枪.json,一致,
+0463,斗士卡表,卡名,Finisher,Extreme Prejudice,即刻处决,0229 Ottavia Six,finisher_a_extreme_prejudice.json / finisher_a_即刻处决.json,一致,
+0464,斗士卡表,卡名,Finisher,Double Barrel,双重霰射,0229 Ottavia Six,finisher_b_double_barrel_back.json / finisher_b_双重霰射_back.json,一致,
+0465,斗士卡表,卡名,Style,Anti-Personnel,对人,0229 Ottavia Six,style1_anti_personnel.json / 风格_对人.json,一致,
+0466,斗士卡表,卡名,Style,Cybernetic,赛博,0229 Ottavia Six,style2_cybernetic.json / 风格_赛博.json,一致,
+0467,斗士卡表,卡名,Style,Snapback,回跃,0229 Ottavia Six,style3_snapback.json / 风格_回跃.json,一致,
+0468,斗士卡表,卡名,Style,Demolition,爆破,0229 Ottavia Six,style4_demolition.json / 风格_爆破.json,一致,
+0469,斗士卡表,卡名,Style,Cover,掩蔽,0229 Ottavia Six,style5_cover.json / 风格_掩蔽.json,一致,
+0470,故事背景,人名,斗士名,Pendros Schalla,潘德洛斯·斯卡拉,0230 Pendros Schalla,character.json,待核,en name_zh=潘卓罗斯·斯卡拉
+0471,故事背景,人名,全名,Pendros Schalla,潘卓罗斯·斯卡拉,0230 Pendros Schalla,character.json,参照,en 侧 name_zh 字段
+0472,故事背景,称号,角色称号,Wandering Druid,,0230 Pendros Schalla,character.json / 角色盒,待核,
+0473,斗士卡表,机制名,特技名,,,0230 Pendros Schalla,character.json,,
+0474,斗士卡表,卡名,Style,Tectonic,,0230 Pendros Schalla,style1_tectonic.json / 风格_筑石.json,一致,
+0475,斗士卡表,卡名,Style,Arboreal,,0230 Pendros Schalla,style4_arboreal.json / 风格_树木.json,一致,
+0476,斗士卡表,卡名,Finisher,Landslide Punch,,0230 Pendros Schalla,finisher_a_landslide_punch.json,缺中文,
+0477,斗士卡表,卡名,Finisher,Continental Divide,,0230 Pendros Schalla,finisher_b_continental_divide_back.json,缺中文,
+0478,斗士卡表,卡名,Style,Eco,,0230 Pendros Schalla,style2_eco.json,缺中文,
+0479,斗士卡表,卡名,Style,Wandering,,0230 Pendros Schalla,style3_wandering.json,缺中文,
+0480,斗士卡表,卡名,Style,Polymorphed,,0230 Pendros Schalla,style5_polymorphed.json,缺中文,
+0481,斗士卡表,卡名,Unique Ability,[待补],,0230 Pendros Schalla,unique_ability.json,缺中文,
+0482,斗士卡表,卡名,Unique Base,Haymaker,,0230 Pendros Schalla,unique_base_haymaker.json,缺中文,
+0483,故事背景,人名,斗士名,Rin,凛,0231 Rin,character.json,一致,en name_zh=凛
+0484,故事背景,人名,全名,Rin,凛,0231 Rin,character.json,参照,en 侧 name_zh 字段
+0485,故事背景,称号,角色称号,,,0231 Rin,character.json / 角色盒,缺译,en title 空
+0486,斗士卡表,机制名,特技名,,,0231 Rin,character.json,,
+0487,斗士卡表,卡名,Style,Freezing,冰结,0231 Rin,style4_freezing.json / 风格_冰结.json,一致,
+0488,斗士卡表,卡名,Finisher,Deep Freeze,,0231 Rin,finisher_a_deep_freeze.json,缺中文,
+0489,斗士卡表,卡名,Finisher,BLUE DRAGON'S FROZEN CLAW,,0231 Rin,finisher_b_blue_dragons_back.json,缺中文,
+0490,斗士卡表,卡名,Style,Stealthiest,,0231 Rin,style1_stealthiest.json,缺中文,
+0491,斗士卡表,卡名,Style,Nimblest,,0231 Rin,style2_nimblest.json,缺中文,
+0492,斗士卡表,卡名,Style,Frost Art,,0231 Rin,style3_frost_art.json,缺中文,
+0493,斗士卡表,卡名,Style,Ninja Mist,,0231 Rin,style5_ninja_mist.json,缺中文,
+0494,斗士卡表,卡名,Unique Ability,FROSTBITE,,0231 Rin,unique_ability2.json,缺中文,
+0495,斗士卡表,卡名,Unique Base,SHARD,,0231 Rin,unique_base_shard.json,缺中文,
+0496,故事背景,人名,斗士名,Runika Zenanen,茹妮卡·泽纳宁,0232 Runika Zenanen,character.json,一致,en name_zh=茹妮卡·泽纳宁
+0497,故事背景,人名,全名,Runika Zenanen,茹妮卡·泽纳宁,0232 Runika Zenanen,character.json,参照,en 侧 name_zh 字段
+0498,故事背景,称号,角色称号,Artificer Extraordinaire,非凡神匠,0232 Runika Zenanen,character.json / 角色盒,一致,
+0499,斗士卡表,机制名,特技名,,高超炼器,0232 Runika Zenanen,character.json,仅 zh,
+0500,斗士卡表,卡名,Unique Ability,Artifice,高超炼器,0232 Runika Zenanen,unique_ability.json / 特技(UA)_高超炼器.json,一致,
+0501,斗士卡表,卡名,Unique Base,Tinker,修复,0232 Runika Zenanen,unique_base_tinker.json / 独有招式_修复.json,一致,
+0502,斗士卡表,卡名,Finisher,Upstad Beam,犹斯塔光束,0232 Runika Zenanen,finisher_a_upstad_beam.json / finisher_a_犹斯塔光束.json,一致,
+0503,斗士卡表,卡名,Finisher,Artifice Avarice,炼器之强欲,0232 Runika Zenanen,finisher_b_artifice_avarice_back.json / finisher_b_炼器之强欲_back.json,一致,
+0504,斗士卡表,卡名,Style,Overcharged,过载,0232 Runika Zenanen,style1_overcharged.json / 风格_过载.json,一致,
+0505,斗士卡表,卡名,Style,Explosive,引爆,0232 Runika Zenanen,style2_explosive.json / 风格_引爆.json,一致,
+0506,斗士卡表,卡名,Style,Maintenance,维护,0232 Runika Zenanen,style4_maintenance.json / 风格_维护.json,一致,
+0507,斗士卡表,卡名,Style,Impact,冲撞,0232 Runika Zenanen,style5_impact.json / 风格_冲撞.json,一致,
+0508,斗士卡表,卡名,Style,Channeled,调试,0232 Runika Zenanen,style3_channeled.json / 风格_调试.json,一致,
+0509,斗士卡表,卡名,Artifact Card,Autodeflector,,0232 Runika Zenanen,artifactcard1_autodeflector.json,缺中文,
+0510,斗士卡表,卡名,Artifact Card,Battlefist,,0232 Runika Zenanen,artifactcard2_battlefist.json,缺中文,
+0511,斗士卡表,卡名,Artifact Card,Hover Boots,,0232 Runika Zenanen,artifactcard3_hover_boots.json,缺中文,
+0512,斗士卡表,卡名,Artifact Card,Shield Prism,,0232 Runika Zenanen,artifactcard4_shield_prism.json,缺中文,
+0513,斗士卡表,卡名,Artifact Card,Phase Amulet,,0232 Runika Zenanen,artifactcard5_phase_amulet.json,缺中文,
+0514,故事背景,人名,斗士名,Shekhtur Lenmorre,谢珂图尔·伦莫雷,0233 Shekhtur Lenmorre,character.json,一致,en name_zh=谢珂图尔·伦莫雷
+0515,故事背景,人名,全名,Shekhtur Lenmorre,谢珂图尔·伦莫雷,0233 Shekhtur Lenmorre,character.json,参照,en 侧 name_zh 字段
+0516,故事背景,称号,角色称号,Cursed Heroine,咒缚女杰,0233 Shekhtur Lenmorre,character.json / 角色盒,一致,
+0517,斗士卡表,机制名,特技名,,地狱之爪,0233 Shekhtur Lenmorre,character.json,仅 zh,
+0518,斗士卡表,卡名,Unique Ability,,地狱之爪,0233 Shekhtur Lenmorre,unique_ability.json / 特技(UA)_地狱之爪.json,缺英文名,
+0519,斗士卡表,卡名,Unique Base,Brand,烙印,0233 Shekhtur Lenmorre,unique_base_brand.json / 独有招式_烙印.json,一致,
+0520,斗士卡表,卡名,Finisher,Coffin Nails,收殓千钉(卡名中置信),0233 Shekhtur Lenmorre,finisher_a_coffin_nails.json / finisher_a_收殓千钉_卡名中置信.json,一致,
+0521,斗士卡表,卡名,Finisher,Soul Breaker,灵魂撕裂,0233 Shekhtur Lenmorre,finisher_b_soul_breaker_back.json / finisher_b_灵魂撕裂_back.json,一致,
+0522,斗士卡表,卡名,Style,Reaver,掠袭,0233 Shekhtur Lenmorre,style1_reaver.json / 风格_掠袭.json,一致,
+0523,斗士卡表,卡名,Style,Spiral,突旋,0233 Shekhtur Lenmorre,style2_spiral.json / 风格_突旋.json,一致,
+0524,斗士卡表,卡名,Style,Unleashed,释放,0233 Shekhtur Lenmorre,style3_unleashed.json / 风格_释放.json,一致,
+0525,斗士卡表,卡名,Style,Combination,组合,0233 Shekhtur Lenmorre,style4_combination.json / 风格_组合.json,一致,
+0526,斗士卡表,卡名,Style,Jugular,刺喉,0233 Shekhtur Lenmorre,style5_jugular.json / 风格_刺喉.json,一致,
+0527,斗士卡表,卡名,Status Effect,Nail in the Coffin,盖棺之钉,0233 Shekhtur Lenmorre,_状态效果牌_Nail in the Coffin.json / 状态效果牌_盖棺之钉.json,一致,
+0528,斗士卡表,卡名,Status Effect,Power Unleashed,力量释放,0233 Shekhtur Lenmorre,_状态效果牌_Power Unleashed.json / 状态效果牌_力量释放.json,一致,
+0529,故事背景,人名,斗士名,Tanis Trilives,塔妮丝·崔弗斯,0234 Tanis Trilives,character.json,一致,en name_zh=塔妮丝·崔弗斯
+0530,故事背景,人名,全名,Tanis Trilives,塔妮丝·崔弗斯,0234 Tanis Trilives,character.json,参照,en 侧 name_zh 字段
+0531,故事背景,称号,角色称号,Ghostly Puppeteer,幽魂操偶师,0234 Tanis Trilives,character.json / 角色盒,一致,
+0532,斗士卡表,机制名,特技名,木偶,木偶,0234 Tanis Trilives,character.json,一致,
+0533,斗士卡表,卡名,Unique Ability,Grand Play,华丽演出,0234 Tanis Trilives,unique_ability.json / 特技(UA)_华丽演出.json,一致,
+0534,斗士卡表,卡名,Unique Base,Scene Shift,转场,0234 Tanis Trilives,unique_base_scene_shift.json / 独有招式_转场.json,一致,
+0535,斗士卡表,卡名,Finisher,Curtain Call,谢幕,0234 Tanis Trilives,finisher_a_curtain_call.json / finisher_a_谢幕.json,一致,
+0536,斗士卡表,卡名,Style,Playful,嬉戏,0234 Tanis Trilives,style1_playful.json / 风格_嬉戏.json,一致,
+0537,斗士卡表,卡名,Style,Storyteller,叙事,0234 Tanis Trilives,style2_storyteller.json / 风格_叙事.json,一致,
+0538,斗士卡表,卡名,Style,Climactic,高潮,0234 Tanis Trilives,style4_climactic.json / 风格_高潮.json,一致,
+0539,斗士卡表,卡名,Style,Distressed,烦扰,0234 Tanis Trilives,style5_distressed.json / 风格_烦扰.json,一致,
+0540,斗士卡表,卡名,Finisher,Empathy Strings,共情心弦,0234 Tanis Trilives,finisher_b_empathy_strings_back.json / finisher_b_共情心弦_back.json,一致,
+0541,斗士卡表,卡名,Style,Valiant,勇敢,0234 Tanis Trilives,style3_valiant.json / 风格_勇敢.json,一致,
+0542,故事背景,人名,斗士名,Twilight Magdelina,暮色之玛格莉娜,0235 Twilight Magdelina,character.json,一致,en name_zh=暮色之玛格莉娜
+0543,故事背景,人名,全名,Twilight Magdelina,暮色之玛格莉娜,0235 Twilight Magdelina,character.json,参照,en 侧 name_zh 字段
+0544,故事背景,称号,角色称号,Harbinger,预告者,0235 Twilight Magdelina,character.json / 角色盒,一致,
+0545,斗士卡表,机制名,特技名,束缚圣卫,束缚圣卫,0235 Twilight Magdelina,character.json,一致,
+0546,首领卡表,卡名,Platform Card,Magdelina's,玛格莉娜的,0235 Twilight Magdelina,架势_玛格莉娜的.json / 架势_玛格莉娜的.json,一致,
+0547,斗士卡表,卡名,Unique Ability,Bound Guardians,束缚圣卫,0235 Twilight Magdelina,特技(UA)_束缚圣卫.json / 特技(UA)_束缚圣卫.json,一致,
+0548,首领卡表,卡名,Spirit Platform Card,Saint Avenlia's,圣阿汶莉雅的,0235 Twilight Magdelina,spirit_platform_saint_avenlia.json / spirit_platform_saint_avenlia.json,一致,
+0549,首领卡表,卡名,Spirit Platform Card,Saint Delgado's,圣德尔迦多的,0235 Twilight Magdelina,spirit_platform_saint_delgado.json / spirit_platform_saint_delgado.json,一致,
+0550,首领卡表,卡名,Spirit Platform Card,Saint Kelbran's,圣凯尔布兰的,0235 Twilight Magdelina,spirit_platform_saint_kelbran.json / spirit_platform_saint_kelbran.json,一致,
+0551,首领卡表,卡名,Spirit Platform Card,Saint Velori's,圣沃洛里的,0235 Twilight Magdelina,spirit_platform_saint_velori.json / spirit_platform_saint_velori.json,一致,
+0552,首领卡表,卡名,Unbound Platform Card,Blessed Bullet,祝圣子弹,0235 Twilight Magdelina,unbound_platform_blessed_bullet_back.json / unbound_platform_blessed_bullet_back.json,一致,
+0553,首领卡表,卡名,Unbound Platform Card,Burning Wrath,金刚怒目,0235 Twilight Magdelina,unbound_platform_burning_wrath_back.json / unbound_platform_burning_wrath_back.json,一致,
+0554,首领卡表,卡名,Unbound Platform Card,Sacred Chalice,圣洁之杯,0235 Twilight Magdelina,unbound_platform_sacred_chalice_back.json / unbound_platform_sacred_chalice_back.json,一致,
+0555,首领卡表,卡名,Unbound Platform Card,Solar Blade,阳光之刃,0235 Twilight Magdelina,unbound_platform_solar_blade_back.json / unbound_platform_solar_blade_back.json,一致,
+0556,首领卡表,卡名,Foundation Card,Invoke,呼唤,0235 Twilight Magdelina,套路_呼唤.json / 套路_呼唤.json,一致,
+0557,首领卡表,卡名,Foundation Card,Karmic Chains,宿业之链,0235 Twilight Magdelina,套路_宿业之链.json / 套路_宿业之链.json,一致,
+0558,首领卡表,卡名,Foundation Card,Open the Well,开启魂井,0235 Twilight Magdelina,套路_开启魂井.json / 套路_开启魂井.json,一致,
+0559,首领卡表,卡名,Foundation Card,Twilight Blessing,暮色赐福,0235 Twilight Magdelina,套路_暮色赐福.json / 套路_暮色赐福.json,一致,
+0560,首领卡表,卡名,Foundation Card,Chainbreaker,束缚破碎,0235 Twilight Magdelina,套路_束缚破碎.json / 套路_束缚破碎.json,一致,
+0561,首领卡表,卡名,Foundation Card,Soul Excision,灵魂割裂,0235 Twilight Magdelina,套路_灵魂割裂.json / 套路_灵魂割裂.json,一致,
+0562,首领卡表,卡名,Foundation Card,Soulbinding,灵魂相系,0235 Twilight Magdelina,套路_灵魂相系.json / 套路_灵魂相系.json,一致,
+0563,首领卡表,卡名,Foundation Card,Calamity,灾祸,0235 Twilight Magdelina,套路_灾祸.json / 套路_灾祸.json,一致,
+0564,首领卡表,卡名,Foundation Card,Lunar Rite,秘月仪式,0235 Twilight Magdelina,套路_秘月仪式.json / 套路_秘月仪式.json,一致,
+0565,首领卡表,卡名,Foundation Card,Safety,自护,0235 Twilight Magdelina,套路_自护.json / 套路_自护.json,一致,
+0566,首领卡表,卡名,Foundation Card,Fetch,追遣,0235 Twilight Magdelina,套路_追遣.json / 套路_追遣.json,一致,
+0567,首领卡表,卡名,Foundation Card,Solar Crusade,阳光圣战,0235 Twilight Magdelina,套路_阳光圣战.json / 套路_阳光圣战.json,一致,
+0568,首领卡表,卡名,Foundation Card,Visage,面容,0235 Twilight Magdelina,套路_面容.json / 套路_面容.json,一致,
+0569,首领卡表,卡名,Foundation Card,Prophecy,预言,0235 Twilight Magdelina,套路_预言.json / 套路_预言.json,一致,
+0570,故事背景,人名,斗士名,Udstad,（无 zh 目录）,0236 Udstad,character.json,缺整树,en name_zh=犹斯塔
+0571,故事背景,人名,全名,Udstad,犹斯塔,0236 Udstad,character.json,参照,en 侧 name_zh 字段
+0572,故事背景,称号,角色称号,Dragonslayer,,0236 Udstad,character.json / 角色盒,缺整树,
+0573,斗士卡表,机制名,特技名,重校准,,0236 Udstad,character.json,仅 en,
+0574,故事背景,人名,斗士名,Voco Astrum,沃客·巨星,0237 Voco Astrum,character.json,一致,en name_zh=沃客·巨星
+0575,故事背景,人名,全名,Voco Astrum,沃客·巨星,0237 Voco Astrum,character.json,参照,en 侧 name_zh 字段
+0576,故事背景,称号,角色称号,Evil Overlord?,邪恶帝王？,0237 Voco Astrum,character.json / 角色盒,一致,
+0577,斗士卡表,机制名,特技名,丧尸,丧尸,0237 Voco Astrum,character.json,一致,
+0578,斗士卡表,卡名,Unique Ability,Everyone Together Now!,大家现在一起来！,0237 Voco Astrum,unique_ability.json / 特技(UA)_大家现在一起来！.json,一致,
+0579,斗士卡表,卡名,Unique Base,Shred,速弹,0237 Voco Astrum,unique_base_shred.json / 独有招式_速弹.json,一致,
+0580,斗士卡表,卡名,Finisher,Z-Mosh,群尸狂舞,0237 Voco Astrum,finisher_a_z_mosh.json / finisher_a_群尸狂舞.json,一致,
+0581,斗士卡表,卡名,Finisher,The Wave,尸浪,0237 Voco Astrum,finisher_b_wave_back.json / finisher_b_尸浪_back.json,一致,
+0582,斗士卡表,卡名,Style,Abyssal,深渊,0237 Voco Astrum,style1_abyssal.json / 风格_深渊.json,一致,
+0583,斗士卡表,卡名,Style,Hellraising,喧哗,0237 Voco Astrum,style2_hellraising.json / 风格_喧哗.json,一致,
+0584,斗士卡表,卡名,Style,Monster,怪物,0237 Voco Astrum,style3_monster.json / 风格_怪物.json,一致,
+0585,斗士卡表,卡名,Style,Metal,金属,0237 Voco Astrum,style4_metal.json / 风格_金属.json,一致,
+0586,斗士卡表,卡名,Style,Thunderous,雷鸣,0237 Voco Astrum,style5_thunderous.json / 风格_雷鸣.json,一致,
+0587,斗士卡表,卡名,Form,The Chorus,合唱,0237 Voco Astrum,_形态牌_The Chorus.json / 形态牌_合唱.json,一致,
+0588,斗士卡表,卡名,Form,Playing Solo,独奏,0237 Voco Astrum,formcard_a_playing_solo.json / 形态牌_独奏.json,一致,
+0589,斗士卡表,非卡配件,Counter,Petrify,晶化,0201 Adjenna Callista,_noncard_component_Petrify.json / 非卡配件_晶化.json,一致,
+0590,斗士卡表,非卡配件,Token,Chivalry,,0202 Alexian XXXVII,_noncard_component_Chivalry.json,缺中文,count=3
+0591,斗士卡表,非卡配件,Token,Determination,,0203 Arec Russel Zane,_noncard_component_Determination.json,缺中文,count=1
+0592,斗士卡表,非卡配件,Token,Fear,,0203 Arec Russel Zane,_noncard_component_Fear.json,缺中文,count=1
+0593,斗士卡表,非卡配件,Token,Hesitation,,0203 Arec Russel Zane,_noncard_component_Hesitation.json,缺中文,count=1
+0594,斗士卡表,非卡配件,Token,Mercy,,0203 Arec Russel Zane,_noncard_component_Mercy.json,缺中文,count=1
+0595,斗士卡表,非卡配件,Marker,Dampener,无人机,0204 Aria,_noncard_component_Dampener.json / 非卡配件_无人机.json,不一致,枚数 en=1 zh=3；zh 疑将多件合并为一条
+0596,斗士卡表,非卡配件,Marker,Magnetron,,0204 Aria,_noncard_component_Magnetron.json,缺中文,count=1
+0597,斗士卡表,非卡配件,Marker,Turret,,0204 Aria,_noncard_component_Turret.json,缺中文,count=1
+0598,斗士卡表,非卡配件,Counter,Mask,假面,0205 Byron Krane,_noncard_component_Mask.json / 非卡配件_假面.json,一致,
+0599,斗士卡表,非卡配件,Token,Curse,,0206 Cairngort Rexan,_noncard_component_Curse.json,缺中文,count=3
+0600,斗士卡表,非卡配件,Counter,Threat,威胁,0207 Cesar Grist,_noncard_component_Threat.json / 非卡配件_威胁.json,不一致,枚数 en=1 zh=5
+0601,斗士卡表,非卡配件,Token,Vengeance,,0211 Eligor Larington,_noncard_component_Vengeance.json,缺中文,count=5
+0602,斗士卡表,非卡配件,Counter,Energy,,0212 Endrbyt,_noncard_component_Energy.json,缺中文,count=5
+0603,斗士卡表,非卡配件,Marker,Clone,克隆,0214 Gaspar Geddon,_noncard_component_Clone.json / 非卡配件_克隆.json,一致,
+0604,斗士卡表,非卡配件,Counter,3 Gold,,0215 Gerard Mantraga,_noncard_component_3 Gold.json,缺中文,count=2
+0605,斗士卡表,非卡配件,Counter,Gold,,0215 Gerard Mantraga,_noncard_component_Gold.json,缺中文,count=4
+0606,斗士卡表,非卡配件,Counter,Growth,,0217 Iaxus the Shattered,_noncard_component_Growth.json,缺中文,count=5
+0607,斗士卡表,非卡配件,Counter,Insect,飞虫,0219 Kaija Septie Salix,_noncard_component_Insect.json / 非卡配件_飞虫.json,一致,
+0608,斗士卡表,非卡配件,Marker,Wormhole,,0220 Kaitlyn van Sorrel,_noncard_component_Wormhole.json,缺中文,count=3
+0609,斗士卡表,非卡配件,Marker,Jager,雅格,0221 Karin Brandtford,_noncard_component_Jager.json / 非卡配件_雅格.json,一致,
+0610,斗士卡表,非卡配件,Counter,Concentration,专注,0225 Marmelee Greyheart,_noncard_component_Concentration.json / 非卡配件_专注.json,一致,
+0611,斗士卡表,非卡配件,Token,Seal,,0226 Mikhail Isen,_noncard_component_Seal.json,缺中文,count=3
+0612,斗士卡表,非卡配件,Marker,Gel,凝胶,0227 Neuromille Kei,_noncard_component_Gel.json / 非卡配件_凝胶.json,一致,
+0613,斗士卡表,非卡配件,Counter,3 Magic,魔力,0228 Oriana Vellopholetta,_noncard_component_3 Magic.json / 非卡配件_魔力.json,不一致,枚数 en=2 zh=6；zh 疑将多件合并为一条
+0614,斗士卡表,非卡配件,Counter,Magic,,0228 Oriana Vellopholetta,_noncard_component_Magic.json,缺中文,count=4
+0615,斗士卡表,非卡配件,Counter,Frost,冻霜,0231 Rin,_noncard_component_Frost.json / 非卡配件_冻霜.json,一致,
+0616,斗士卡表,非卡配件,Token,Malice,,0233 Shekhtur Lenmorre,_noncard_component_Malice.json,缺中文,count=3
+0617,斗士卡表,非卡配件,Marker,Eris,木偶,0234 Tanis Trilives,_noncard_component_Eris.json / 非卡配件_木偶.json,不一致,枚数 en=1 zh=3；zh 疑将多件合并为一条
+0618,斗士卡表,非卡配件,Marker,Loki,,0234 Tanis Trilives,_noncard_component_Loki.json,缺中文,count=1
+0619,斗士卡表,非卡配件,Marker,Mephisto,,0234 Tanis Trilives,_noncard_component_Mephisto.json,缺中文,count=1
+0620,斗士卡表,非卡配件,Marker,英灵标记物,英灵标记物,0235 Twilight Magdelina,_noncard_component_英灵标记物.json / 非卡配件_英灵标记物.json,命名异常,en 树 name 为中文
+0621,斗士卡表,非卡配件,Marker,Zombie,丧尸,0237 Voco Astrum,_noncard_component_Zombie.json / 非卡配件_丧尸.json,不一致,枚数 en=6 zh=7
+0622,术语,时点,空时点（常驻无时点）,,,全局,en 178 / zh 123,参照,空串=无时点条目
+0623,术语,时点,时点值,After,后置,全局,,合规,en 62 处 / zh 48 处
+0624,术语,时点,时点值,Ante,投注,全局,,合规,en 24 处 / zh 33 处
+0625,术语,时点,时点值,Ante (Limited),限定投注,全局,,值名待统一,en 6 处 / zh 3 处；《时点词表》英文列作 Limited Ante
+0626,术语,时点,时点值,Before,前置,全局,,合规,en 102 处 / zh 90 处
+0627,术语,时点,时点值,Break,击破,全局,,合规,en 3 处 / zh 11 处
+0628,术语,时点,时点值,Damage,伤害,全局,,合规,en 21 处 / zh 17 处
+0629,术语,时点,时点值,End,结束,全局,,合规,en 63 处 / zh 54 处
+0630,术语,时点,时点值,"End, Optional",,全局,,词表外,词表未登记；样例：en/0236 Udstad/unique_ability_recalibration.json
+0631,术语,时点,时点值,Hit,命中,全局,,合规,en 142 处 / zh 116 处
+0632,术语,时点,时点值,Ongoing,持续,全局,,合规,en 19 处 / zh 21 处
+0633,术语,时点,时点值,Recycle,循环,全局,,合规,en 12 处 / zh 11 处
+0634,术语,时点,时点值,Reveal,展示,全局,,合规,en 47 处 / zh 42 处
+0635,术语,时点,时点值,Set,,全局,,词表外,词表未登记；样例：en/0216 Havoc/unique_ability_wrath_of_the_elements.json
+0636,术语,时点,时点值,Setup,初始设置,全局,,合规,en 35 处 / zh 27 处
+0637,术语,时点,时点值,Start,开始,全局,,合规,en 83 处 / zh 83 处
+0638,术语,时点,时点值,Sustain,维持（克林海德专属）,全局,,合规,en 3 处 / zh 3 处
+0639,术语,时点,时点值,When,当,全局,,合规,en 34 处 / zh 15 处
+0640,术语,时点,时点值,Whenever,每当,全局,,合规,en 22 处 / zh 25 处
+0641,术语,卡类,卡类值,Artifact Card,Artifact Card,全局,en 5 / zh 0,仅 en,zh 树无此值
+0642,术语,卡类,卡类值,Boss,Boss,全局,en 0 / zh 1,仅 zh,en 树无此值
+0643,术语,卡类,卡类值,Clone Card,Clone Card,全局,en 1 / zh 1,一致,
+0644,术语,卡类,卡类值,Familiar Card,Familiar Card,全局,en 5 / zh 5,一致,
+0645,术语,卡类,卡类值,Fighter,Fighter,全局,en 37 / zh 34,一致,
+0646,术语,卡类,卡类值,Finisher,Finisher,全局,en 63 / zh 54,一致,zh 另有 2 张记作 Finisher (Double-sided)
+0647,术语,卡类,卡类值,Finisher (Double-sided),Finisher (Double-sided),全局,en 0 / zh 2,仅 zh,en 树无此值
+0648,术语,卡类,卡类值,Form,Form,全局,en 9 / zh 9,一致,
+0649,术语,卡类,卡类值,Foundation Card,Foundation Card,全局,en 49 / zh 27,一致,
+0650,术语,卡类,卡类值,Mercenary Card,Mercenary Card,全局,en 8 / zh 8,一致,
+0651,术语,卡类,卡类值,Module Card,Module Card,全局,en 8 / zh 8,一致,
+0652,术语,卡类,卡类值,Noncard Component,Noncard Component,全局,en 33 / zh 14,一致,
+0653,术语,卡类,卡类值,Plane Card,Plane Card,全局,en 5 / zh 5,一致,
+0654,术语,卡类,卡类值,Platform Card,Platform Card,全局,en 29 / zh 9,一致,
+0655,术语,卡类,卡类值,Reference Card,Reference Card,全局,en 0 / zh 3,仅 zh,en 树无此值
+0656,术语,卡类,卡类值,Spirit Platform Card,Spirit Platform Card,全局,en 4 / zh 4,一致,
+0657,术语,卡类,卡类值,Status Effect,Status Effect,全局,en 21 / zh 18,一致,
+0658,术语,卡类,卡类值,Stim Card,Stim Card,全局,en 3 / zh 3,一致,
+0659,术语,卡类,卡类值,Style,Style,全局,en 169 / zh 152,一致,
+0660,术语,卡类,卡类值,Switch Card,Switch Card,全局,en 0 / zh 1,仅 zh,en 树无此值
+0661,术语,卡类,卡类值,Trap Card,Trap Card,全局,en 4 / zh 0,仅 en,zh 树无此值
+0662,术语,卡类,卡类值,Tuckbox,Tuckbox,全局,en 0 / zh 10,仅 zh,en 树无此值
+0663,术语,卡类,卡类值,Unbound Platform Card,Unbound Platform Card,全局,en 4 / zh 4,一致,
+0664,术语,卡类,卡类值,Unique Ability,Unique Ability,全局,en 37 / zh 29,一致,
+0665,术语,卡类,卡类值,Unique Base,Unique Base,全局,en 51 / zh 46,一致,

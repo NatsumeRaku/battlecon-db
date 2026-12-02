@@ -1,0 +1,28 @@
+{
+ "id": "040211",
+ "name": "Slaughter",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to a Paint's space, then withdraw that Paint",
+   "text": "<bl-b>Before, Optional:</bl-b> Teleport to a <i-sb>Paint</i-sb>'s space, then withdraw that <i-sb>Paint</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Paint in any space",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Paint</i-sb> in any space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

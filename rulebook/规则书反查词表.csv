@@ -1,0 +1,160 @@
+﻿英文词,反查中文,赤鸮原译,规则书证据,差异备注,句对数
+opponent,对手,对手,[Opponent] antes ｜ 【对手】投注,,46
+opponents,对手,,hop over opponents ｜ 跳过对手的所在格,,11
+hit,命中,命中,Hit ｜ 命中,,25
+hits,命中,,results of the hits ｜ 命中结果如何,,5
+power,威力,威力,N/A Range or Power ｜ N/A距离或威力,,12
+advance,前进,前进,Advance ｜ 前进,,12
+advanced,高级,高级,Novice / Intermediate / Advanced ｜ 初级／中级／高级,,2
+start,开始,开始,Start ｜ 开始,,6
+retreat,后退,后退,Retreat ｜ 后退,,7
+optional,可选,,Optional ｜ 可选,,3
+range,距离,距离,X (Range) ｜ X（距离）,,17
+force,能量,能量,Force Pool ｜ 能量计数物堆,,28
+armor,护甲,护甲,Armor ｜ 护甲,,16
+space,格,,space 0 ｜ 第0格,,17
+spaces,格,,advance 1 or 2 spaces ｜ 前进1或2格,,10
+pull,拉动,拉动,Pull ｜ 拉动,,6
+push,推动,击退,Push ｜ 推动,赤鸮原译「击退」,5
+end,结束,结束,End ｜ 结束,,7
+regain,回收,回收,Regain ｜ 回收,,3
+damage,伤害,伤害,Damage ｜ 伤害,,33
+attack,攻击,,Attack Pair ｜ 攻击组合,,37
+attacks,攻击,,Avoid Attacks ｜ 回避攻击,,21
+reveal,展示,展示,Reveal ｜ 展示,,11
+spend,支付,,Spend ｜ 支付,,5
+guard,韧性,韧性,Ignore Guard ｜ 无视韧性,,12
+base,招式,,Unique Base ｜ 独有招式,,13
+bases,招式,招式,Bases ｜ 招式,,14
+life,生命,生命,Regain Life ｜ 回复生命,,24
+ignore,无视,,Ignore Armor ｜ 无视护甲,,4
+beat,回合,,Next Beat ｜ 下一个回合,,22
+priority,速度,速度,Priority Order ｜ 速度顺序,,19
+finisher,终结技,终结技,Finisher ｜ 终结技,,10
+finishers,终结技,,Recycling Finishers ｜ 终结技的循环,,1
+avoid,回避,回避,Avoid Attacks ｜ 回避攻击,,2
+ante,投注,投注,Ante ｜ 投注,,15
+place,放置,放置,Place / Shift / Withdraw / Trash (marker) ｜ 放置／转移／撤回／移除,,7
+past,越过,穿过,past the edges of the arena ｜ 越过战场边缘,赤鸮原译「穿过」,4
+chip,削命,削命,Chip X ｜ 削命X,,2
+stun,眩晕,眩晕,Stun Immunity ｜ 眩晕免疫,,8
+stunned,眩晕,,they become stunned ｜ 就会被眩晕,,16
+active,生效,激活,active / inactive ｜ 生效／失效,赤鸮原译「激活」,33
+inactive,失效,无效,active / inactive ｜ 生效／失效,赤鸮原译「无效」,4
+next,下一个,,Next Beat ｜ 下一个回合,,5
+immunity,免疫,,Stun Immunity ｜ 眩晕免疫,,2
+style,风格,,Switch Style ｜ 变招风格,,12
+styles,风格,风格,Styles ｜ 风格,,12
+trash,移除,移除,trash any excess ｜ 移除超出的能量,,6
+equal,等于,,they take damage equal to the Power of the attack ｜ 他会受到等于这次攻击威力数值的伤害,,2
+become,变为,,Become (a form) ｜ 变为,,9
+becomes,变为,,Stat becomes X ｜ 数值变为X,,6
+setup,初始设置,开场,Fighter Setup ｜ 斗士初始设置,赤鸮原译「开场」,5
+discard,弃置,弃置,Discard Piles ｜ 弃牌堆,,17
+instead,改为,则改为,she is forced to choose the Push instead ｜ 所以她只能选择推动,赤鸮原译「则改为」,4
+activate,激活,启动,Activate / Deactivate ｜ 激活／停用,赤鸮原译「启动」,3
+deactivate,停用,停用,Activate / Deactivate ｜ 激活／停用,,2
+teleport,瞬移,瞬移,Teleport ｜ 瞬移,,4
+gain,获得,,Gain the innate effect printed on the Token ｜ 获得印刷在指示物上的固有效果,,1
+gains,获得,获得,Whenever a fighter gains Force for any reason ｜ 每当一名斗士因任何原因而获得能量时,,3
+switch,变招,变招,Switch ｜ 变招,,7
+duel,对决,对决,standard duel ｜ 标准对决,,9
+set,设置,,Set ｜ 设置,,9
+replace,替换,,The Switch Style can cause your Finisher to replace your att ｜ 变招风格能让你在展示自己的攻击组合时，将攻击组合替换为终结技,,1
+hand,手牌,手牌,to form a starting hand ｜ 作为起始手牌,,8
+take,拿取,,Take Force ｜ 最后拿取能量,,13
+choose,选择,,in the order they choose ｜ 按照该玩家所选的顺序,,14
+effect,效果,,Status Effect ｜ 状态效果,,23
+effects,效果,,innate effects ｜ 固有效果,,32
+move,移动,,move to the next timing ｜ 进入下一个时间点,,19
+arena,战场,战场,past the edges of the arena ｜ 越过战场边缘,,2
+deplete,消耗,消耗,Deplete ｜ 消耗,,1
+held,拥有,,held Frost ｜ 拥有冰霜,,4
+bonuses,强化,强化,give extra bonuses to the lone player ｜ 为单人玩家提供额外强化,,7
+card,卡牌,卡牌/卡,status card ｜ 玩家牌,赤鸮原译「卡牌/卡」,23
+cards,卡牌,,represented by cards ｜ 用状态效果牌来表示,,20
+counter,计数物,记数物,Trash (token/counter) ｜ 移除,赤鸮原译「记数物」,6
+counters,计数物,,Life Counters ｜ 生命计数物,,16
+behind,身后,,other team members start in the spaces behind this fighter ｜ 其他团队成员位于这名斗士身后的任意格中,,1
+additional,额外,,additional Tokens or other effects ｜ 指示物或其他可以在投注阶段中使用的效果,,5
+fighter,斗士,斗士,fighter ｜ 斗士,,61
+fighters,斗士,,targeted fighters ｜ 触发这项效果的斗士,,23
+whenever,每当,任何时候,When ... / Whenever ... ｜ 当…时／每当,赤鸮原译「任何时候」,4
+close,逼近,逼近,Close ｜ 逼近,,3
+perform,执行,,Perform a Trigger ｜ 执行一个触发,,14
+trigger,触发,触发,Perform a Trigger ｜ 执行一个触发,,4
+triggers,触发,,In-Time Triggers ｜ 即时触发,,23
+limited,限定,,Limited Ante ｜ 限定投注,,1
+number,数值,,treat that single number as both a minimum and maximum ｜ 将这项数值同时视为最小距离和最大距离,,2
+amount,数值,,loses the amount of life specified ｜ 失去指定数值的生命,,3
+mode,形态,模式,"Forms are Special Cards that describe a persistent state, st ｜ 形态是一种描述斗士的持续状态、姿态或模式的特殊卡牌",赤鸮原译「模式」,1
+unoccupied,未占据,,unoccupied space ｜ 未占据格,,2
+withdraw,撤回,撤回,Place / Shift / Withdraw / Trash (marker) ｜ 放置／转移／撤回／移除,,2
+recycle,循环,循环,Recycle ｜ 循环,,10
+player,玩家,,attacking player ｜ 攻击玩家,,67
+players,玩家,,duels between two experienced players ｜ 富有经验的玩家之间的对决,,22
+unique,独有,,Unique Base ｜ 独有招式,,7
+token,指示物,指示物,Use (a token) ｜ 使用,,6
+tokens,指示物,,generic tokens ｜ 通用指示物,,9
+pile,堆,堆,oldest Discard Pile ｜ 最早的弃牌堆,,14
+powerful,强大,,extremely powerful ｜ 举世无双,,3
+pick,拿起,,Pick Up Styles/Bases ｜ 拿起风格／招式,,4
+novice,初级,初级,Novice / Intermediate / Advanced ｜ 初级／中级／高级,,1
+intermediate,中级,中级,Novice / Intermediate / Advanced ｜ 初级／中级／高级,,1
+prevent,防止,防止,Armor will only prevent the first X damage dealt to you ｜ 护甲只会防止对你造成的最初X点伤害,,3
+marker,标记,标识物,Active Player Marker ｜ 先手玩家牌,赤鸮原译「标识物」,6
+markers,标记物,,Markers ｜ 标记物,,7
+supply,供应堆,,in your supply ｜ 在你供应堆中,,10
+shift,转移,转移,Place / Shift / Withdraw / Trash (marker) ｜ 放置／转移／撤回／移除,,2
+face-down,面朝下,面朝下,face-down during the Set Phase ｜ 在设置阶段面朝下放置攻击组合时,,8
+face-up,面朝上,面朝上,Active - A face-up card is active ｜ 生效 - 面朝上的卡牌生效,,5
+familiar,熟悉,,who are already familiar with BattleCON ｜ 已经熟悉游戏的,,1
+flip,翻开,翻面,flip over their Attack Pairs ｜ 翻开他们的攻击组合,赤鸮原译「翻面」,2
+return,返回,返回,Players return older attacks to their hands ｜ 玩家们把之前的攻击组合返回到手中,,3
+overload,超载,,Overload Tiles ｜ 超载板块,,10
+tactician,战术型,战术型,Tactician ｜ 战术型,,1
+step,步骤,,Set Step ｜ 设置步骤,,5
+printed,印刷,印刷,printed (value) ｜ 印刷（数值）,,8
+mage,法师型,法师型,Mage ｜ 法师型,,1
+slugger,强攻型,强攻型,Slugger ｜ 强攻型,,1
+brawler,格斗型,殴斗型,Brawler ｜ 格斗型,赤鸮原译「殴斗型」,1
+disruptor,扰乱型,干扰型,Disruptor ｜ 扰乱型,赤鸮原译「干扰型」,1
+tinkerer,巧匠型,工匠型,Tinkerer ｜ 巧匠型,赤鸮原译「工匠型」,1
+movement,移动,移动,Movement effects are mandatory ｜ 移动效果是强制的,,13
+remaining,存活,,the remaining player ｜ 存活玩家,,5
+inflict,施加,造成,landing hits to inflict statuses ｜ 通过命中来施加负面状态,赤鸮原译「造成」,2
+game,游戏,,65 in a 2v1 game ｜ 在2对1游戏中有65能量,,27
+edge,边缘,,complete border around the edge ｜ 卡牌上的边框是完整的,,1
+phase,阶段,阶段,move on to the Ante Phase ｜ 进入投注阶段,,10
+maximum,最大,,Add minimum and maximum Range separately ｜ 把最小距离和最大距离分别相加,,2
+target,目标,,you must always choose a legal target for the effect if one  ｜ 一般来说，如果存在符合规则的目标，你就必须为效果选择一个符合规则,,2
+nearest,最近,最近,"'The Opponent' is the nearest opponent ｜ ""对手""是指离你最近的那一名对手",,4
+board,战场,场地,Board ｜ 战场,赤鸮原译「场地」,11
+stat,数值,,Fixed Stat (*) ｜ 固定数值（*）,,8
+stats,数值,数值,stats ｜ 数值,,3
+form,形态,,Become (a form) ｜ 变为,,7
+eliminate,击败,击溃,eliminate them ｜ 击败他,赤鸮原译「击溃」,3
+eliminated,被消灭,,When a fighter is eliminated ｜ 当一名斗士被消灭时,,1
+reactive,后手,后手,Active/Reactive Cards ｜ 先手／后手玩家牌,,9
+speed,速度,,speed (in prose) ｜ 速度,,3
+turn,回合,回合,each turn ｜ 每个回合,,8
+loses,失去,,loses the amount of life specified ｜ 失去指定数值的生命,,1
+enemies,敌方,敌方,If you have enemies on both sides ｜ 如果你的两侧都存在敌方斗士,,4
+enter,进入,,Some components enter a player's discard ｜ 有些角色的配件会进入弃牌堆中,,1
+contain,包含,,An unoccupied space is a space that does not contain a stand ｜ 未占据格是指不包含立像的格,,1
+double,双面,,printed double-sided ｜ 双面印刷的,,2
+possesses,拥有,,This damage is reduced by any Armor the opponent possesses ｜ 伤害会减少等于对手护甲的数值,,1
+combat,战斗,战斗,single combat ｜ 一决胜负,,3
+remove,移除,移出,they remove the Finisher from the game ｜ 他会将这张终结技移出游戏,赤鸮原译「移出」,2
+team,团队,团队,all members of a team win ｜ 玩家团队共同获胜,,26
+extra,额外,,generates extra Force ｜ 生成额外能量,,5
+below,以下,,Your life cannot drop below 1 ｜ 你的生命不会减少到1以下,,3
+clash,激斗,激斗,Clash ｜ 激斗,,10
+pool,能量计数物堆,,Force Pool ｜ 能量计数物堆,,9
+immediately,立即,,occur immediately ｜ 立即执行,,5
+multiple,多次,,If you are hit multiple times ｜ 如果你被命中多次,,9
+kit,套件,战盒,kit ｜ 套件,赤鸮原译「战盒」,2
+check,检查,,Check Range ｜ 检查距离,,6
+standup,立像,立像,An unoccupied space is a space that does not contain a stand ｜ 未占据格是指不包含立像的格,,3
+vulnerable,脆弱,脆弱,Vulnerable ｜ 脆弱,,1
+discard pile,弃牌堆,,oldest Discard Pile ｜ 最早的弃牌堆,,8

@@ -1,0 +1,27 @@
+{
+ "id": "021410",
+ "name": "Instanced",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Duplicated active",
+   "effect": "Clone has +2 Priority",
+   "text": "<g-b>Reveal, <i-sb>Duplicated</i-sb> active:</g-b> <i-sb>Clone</i-sb> has <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1–2",
+   "text": "<bl-b>After:</bl-b> Advance 1–2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

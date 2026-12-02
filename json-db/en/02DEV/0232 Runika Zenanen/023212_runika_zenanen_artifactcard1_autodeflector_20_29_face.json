@@ -1,0 +1,17 @@
+{
+ "id": "023212",
+ "name": "Autodeflector",
+ "category": "Artifact Card",
+ "crest": "<red-diamond>",
+ "stats": {},
+ "flavor": "“Get through this!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Regain 2 life.\n◆Overcharge: Armor 4, and prevent incoming Chip",
+   "text": "<g-b>End, 2+ damage taken:</g-b> Regain 2 life.\n<i-sb>◆Overcharge:</i-sb> <i-sb>Armor 4</i-sb>, and prevent incoming <i-sb>Chip</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

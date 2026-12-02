@@ -1,0 +1,34 @@
+{
+ "id": "020201b",
+ "name": "Chivalry",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "1 Chivalry. Deplete all remaining Chivalry",
+   "text": "<b>Setup:</b> You have 1 Chivalry. Deplete all remaining Chivalry."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "[Opponent] Ante: Spend one of Alexian's Chivalry for +1 Power and +1 Priority",
+   "text": "[Opponent] Ante: Spend one of Alexian's Chivalry for <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Chivalry",
+   "text": "<r-b>Hit:</r-b> Regain a Chivalry."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Alexian has 3 Chivalry tokens. He accumulates these when he hits opponents, and the opponents can ante them to gain bonuses."
+}

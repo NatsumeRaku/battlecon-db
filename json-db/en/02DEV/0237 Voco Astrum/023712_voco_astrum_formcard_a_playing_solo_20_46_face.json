@@ -1,0 +1,27 @@
+{
+ "id": "023712",
+ "name": "Playing Solo",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Activate the Chorus",
+   "text": "<bl-b>Before, Optional:</bl-b> Activate the <i-sb>Chorus</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Place a Zombie in each space in your attack’s Range that doesn’t contain one. (Range is only counted towards the Opponent)",
+   "text": "<bl-b>After:</bl-b> Place a <i-sb>Zombie</i-sb> in each space in your attack’s Range that doesn’t contain one. (Range is only counted towards the Opponent)"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "023713"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "0211",
+ "name": "Eligor",
+ "name_zh": "埃力格",
+ "category": "Fighter",
+ "flavor": "\"我将报仇……\"",
+ "source": "Official Card",
+ "unique_ability": "[blank]",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Eligor Larington",
+ "title": "圣凯尔布兰的继任者",
+ "fighting_styles": "强攻型",
+ "level": "初级",
+ "component_list": [
+  "021101b",
+  "021105",
+  "021105b",
+  "021106",
+  "021107",
+  "021108",
+  "021109",
+  "021110",
+  "021111",
+  "021198",
+  "021199"
+ ]
+}

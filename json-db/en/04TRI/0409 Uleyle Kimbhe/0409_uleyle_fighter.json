@@ -1,0 +1,25 @@
+{
+ "id": "0409",
+ "name": "Uleyle",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "ARCHMAGE’S STAFF",
+ "full_name": "Uleyle Kimbhe",
+ "title": "",
+ "component_list": [
+  "040901b",
+  "040905",
+  "040905b",
+  "040906",
+  "040907",
+  "040908",
+  "040909",
+  "040910",
+  "040911",
+  "040998",
+  "040999"
+ ]
+}

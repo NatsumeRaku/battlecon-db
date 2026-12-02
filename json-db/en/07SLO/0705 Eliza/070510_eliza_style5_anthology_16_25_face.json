@@ -1,0 +1,27 @@
+{
+ "id": "070510",
+ "name": "Anthology",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "speed": "-3",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "The Opponent chooses and deactivates a Genre",
+   "text": "<p-b>When</p-b> you are hit, the Opponent chooses and deactivates a <i-sb>Genre</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<i-sb>Stun Immunity</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

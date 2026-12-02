@@ -1,0 +1,26 @@
+{
+ "id": "070505b",
+ "name": "Genre Cross",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 2,
+  "power": 0,
+  "speed": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "Adventure exists only in the space between triumph and defeat.",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Deactivate all your Genres for +3 Power per Genre deactivated this way",
+   "text": "<r-b>Hit:</r-b> Deactivate all your <i-sb>Genres</i-sb> for <i-sb>+3 Power</i-sb> per <i-sb>Genre</i-sb> deactivated this way."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070505"
+ },
+ "source": "Official Card (TTS Mod)"
+}

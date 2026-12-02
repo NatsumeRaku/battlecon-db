@@ -1,0 +1,33 @@
+{
+ "id": "022407",
+ "name": "Plots Within Plots",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"You're just playing into my hands!\"",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you Spring a Trap",
+   "effect": "Chip 3 and avoid attacks",
+   "text": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, Chip 3 and avoid attacks.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "You may set one additional Trap",
+   "text": "<bl-b>After:</bl-b> For the rest of the duel, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "022406b"
+ },
+ "source": "Official Card"
+}

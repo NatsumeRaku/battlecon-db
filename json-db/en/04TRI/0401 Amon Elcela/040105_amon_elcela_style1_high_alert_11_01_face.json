@@ -1,0 +1,28 @@
+{
+ "id": "040105",
+ "name": "High Alert",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~3",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Raise your Danger Level",
+   "text": "<g-b>Start, Optional:</g-b> Raise your <i-sb>Danger Level</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+X Power, where X is your Danger Level value (0, 1, 2, or 3)",
+   "text": "<r-b>Hit:</r-b> <i-sb>+X Power</i-sb>, where X is your <i-sb>Danger Level</i-sb> value <i>(0, 1, 2, or 3)</i>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "011501b",
+ "name": "Beyond Eyes",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Name a Base",
+   "text": "<o-b>Limited Ante:</o-b> Name a Base.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight",
+   "text": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Foresight",
+   "effect": "+2 Power and +2 Priority. Lose these bonuses if the Opponent's attack is replaced with a Finisher",
+   "text": "<gy-b>Reveal, Foresight:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>. Lose these bonuses if the Opponent's attack is replaced with a Finisher."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly."
+}

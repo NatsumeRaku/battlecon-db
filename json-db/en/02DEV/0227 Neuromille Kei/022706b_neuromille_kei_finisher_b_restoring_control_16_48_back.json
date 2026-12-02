@@ -1,0 +1,38 @@
+{
+ "id": "022706b",
+ "name": "Restoring Control",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "X",
+  "power": 1,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"I must confess to feeling a tad parched, dear fellow...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is a space containing Gel",
+   "text": "X is a space containing <i-sb>Gel</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+3 Power per Gel in the Opponent's space",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+3 Power</i-sb> per <i-sb>Gel</i-sb> in the Opponent's space."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Withdraw all Gel",
+   "text": "<g-b>End:</g-b> Withdraw all <i-sb>Gel</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022707"
+ },
+ "source": "Official Card"
+}

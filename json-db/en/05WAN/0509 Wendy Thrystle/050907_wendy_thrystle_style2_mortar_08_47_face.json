@@ -1,0 +1,27 @@
+{
+ "id": "050907",
+ "name": "Mortar",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-2",
+  "speed": "-2",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+3 Power if the opponent is on a Target. +2 Power if the opponent is adjacent to a Target",
+   "text": "<r-b>Hit:</r-b> <i-sb>+3 Power</i-sb> if the opponent is on a <i-sb>Target</i-sb>. <i-sb>+2 Power</i-sb> if the opponent is adjacent to a <i-sb>Target</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Shift a Target 1-2",
+   "text": "<r-b>Damage:</r-b> Shift a <i-sb>Target</i-sb> 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

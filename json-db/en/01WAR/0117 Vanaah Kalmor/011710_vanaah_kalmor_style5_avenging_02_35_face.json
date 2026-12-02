@@ -1,0 +1,21 @@
+{
+ "id": "011710",
+ "name": "Avenging",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Reactive Player",
+   "effect": "+3 Power",
+   "text": "<r-b>Hit, Reactive Player:</r-b> <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

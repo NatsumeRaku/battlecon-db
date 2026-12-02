@@ -1,0 +1,24 @@
+{
+ "id": "071403b",
+ "name": "ARMED TO THE TEETH",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Select one Weapon and activate it. The rest are inactive",
+   "text": "<b>Setup:</b> Select one Weapon and activate it. The rest are inactive."
+  },
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "effect": "Trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat)",
+   "text": "<p-b>When you are stunned,</p-b> trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat).",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top ofhis Styles and Bases."
+}

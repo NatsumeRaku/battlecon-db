@@ -1,0 +1,32 @@
+{
+ "id": "020305",
+ "name": "Dominate Person",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "flavor": "\"You're about to be out-sourced!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard. You and the Opponent ignore the effects of Influence",
+   "text": "<b>Ignore Guard</b>. You and the Opponent ignore the effects of <i-sb>Influence</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Next beat, you choose the Opponent's attack pair and control all decisions for them",
+   "text": "<r-b>Hit:</r-b> Next beat, you choose the Opponent's attack pair and control all decisions for them."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "020305b"
+ },
+ "source": "Official Card"
+}

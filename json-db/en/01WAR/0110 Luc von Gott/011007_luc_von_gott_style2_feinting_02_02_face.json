@@ -1,0 +1,27 @@
+{
+ "id": "011007",
+ "name": "Feinting",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<g-b>End:</g-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

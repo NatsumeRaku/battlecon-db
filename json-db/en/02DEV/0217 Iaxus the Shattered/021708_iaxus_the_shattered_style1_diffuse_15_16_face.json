@@ -1,0 +1,21 @@
+{
+ "id": "021708",
+ "name": "Diffuse",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

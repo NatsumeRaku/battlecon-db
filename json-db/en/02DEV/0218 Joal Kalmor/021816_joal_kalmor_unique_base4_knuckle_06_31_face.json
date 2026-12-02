@@ -1,0 +1,21 @@
+{
+ "id": "021816",
+ "name": "Knuckle",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1. The Opponent is Vulnerable next beat",
+   "text": "<r-b>Hit:</r-b> Advance or Retreat 1. The Opponent is Vulnerable next beat."
+  }
+ ],
+ "source": "Official Card"
+}

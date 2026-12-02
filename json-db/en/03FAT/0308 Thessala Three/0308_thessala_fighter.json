@@ -1,0 +1,28 @@
+{
+ "id": "0308",
+ "name": "Thessala Three",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Continuous Evolution",
+ "title": "Special Operative",
+ "component_list": [
+  "030801b",
+  "030805",
+  "030805b",
+  "030806",
+  "030807",
+  "030808",
+  "030809",
+  "030810",
+  "030811",
+  "030812",
+  "030813",
+  "030814",
+  "030815",
+  "030898",
+  "030899"
+ ]
+}

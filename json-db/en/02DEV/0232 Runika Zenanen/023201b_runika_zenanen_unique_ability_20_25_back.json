@@ -1,0 +1,29 @@
+{
+ "id": "023201b",
+ "name": "Artifice",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Artifacts are active",
+   "text": "<b>Setup:</b> All Artifacts are active."
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "The opponent chooses an Artifact. Deactivate that Artifact",
+   "text": "<p-b>When you are hit,</p-b> the opponent chooses an Artifact. Deactivate that Artifact.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Runika has 5 distinct Artifact Cards. Active Artifacts provide bonuses. The Artifacts can be overcharged for additional power by her styles, and they become damaged when she is hit, losing their powers unless repaired."
+}

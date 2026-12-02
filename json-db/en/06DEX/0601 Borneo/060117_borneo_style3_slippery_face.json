@@ -1,0 +1,21 @@
+{
+ "id": "060117",
+ "name": "Slippery",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "Before: Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

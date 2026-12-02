@@ -1,0 +1,27 @@
+{
+ "id": "050307",
+ "name": "Overpowering",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+2",
+  "speed": "-3",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1. You cannot be Pushed or Pulled",
+   "text": "<b>Armor 1</b>. You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Wish anted",
+   "effect": "The opponent cannot Advance or Retreat",
+   "text": "<gy-b>Reveal, <i-sb>Wish anted</i-sb>:</gy-b> The opponent cannot Advance or Retreat."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

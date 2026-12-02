@@ -1,0 +1,21 @@
+{
+ "id": "010810",
+ "name": "Lure",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~5",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1-6, without pulling the Opponent past you. This movement is not stopped by the Gate",
+   "text": "<r-b>Hit:</r-b> Pull 1-6, without pulling the Opponent past you. This movement is not stopped by the <i-sb>Gate</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

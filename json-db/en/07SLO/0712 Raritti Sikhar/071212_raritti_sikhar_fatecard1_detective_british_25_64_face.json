@@ -1,0 +1,17 @@
+{
+ "id": "071212",
+ "name": "Detective British",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "“Cheerio, old boy!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Look at the face side of two inactive Fates in your Spread",
+   "text": "Flip: Look at the face side of two inactive <i-sb>Fates</i-sb> in your Spread."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "030111",
+ "name": "Dread",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is all spaces between you and the Shadow (but not the Shadow's space)",
+   "text": "X is all spaces between you and the <i-sb>Shadow</i-sb> (but not the <i-sb>Shadow</i-sb>'s space)."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

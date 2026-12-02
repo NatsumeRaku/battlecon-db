@@ -1,0 +1,10 @@
+{
+ "id": "020397",
+ "name": "Hesitation",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "Prevent Before and After.",
+ "source": "Official Card (TTS Mod)"
+}

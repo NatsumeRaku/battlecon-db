@@ -1,0 +1,21 @@
+{
+ "id": "020506",
+ "name": "Faceless",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Armor 4. +4 Priority next beat",
+   "text": "<r-b>Hit:</r-b> <b>Armor 4</b>. <i-sb>+4 Priority</i-sb> next beat."
+  }
+ ],
+ "source": "Official Card"
+}

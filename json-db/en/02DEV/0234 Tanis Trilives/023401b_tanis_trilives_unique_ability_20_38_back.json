@@ -1,0 +1,35 @@
+{
+ "id": "023401b",
+ "name": "Grand Play",
+ "category": "Unique Ability",
+ "crest": "",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place a Puppet in each space adjacent to your Standup. The third Puppet remains in your supply",
+   "text": "<b>Setup:</b> Place a Puppet in each space adjacent to your Standup. The third Puppet remains in your supply."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Possessed: The Puppet in your supply is considered Possessed",
+   "text": "Possessed: The Puppet in your supply is considered Possessed."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left",
+   "text": "<gy-b>Recycle:</gy-b> Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "E",
+   "text": "E"
+  }
+ ],
+ "source": "Official Card",
+ "mechanic_summary": "Tanis has 3 distinct Puppet Markers. She possesses these puppets to fight, jumping between them each beat."
+}

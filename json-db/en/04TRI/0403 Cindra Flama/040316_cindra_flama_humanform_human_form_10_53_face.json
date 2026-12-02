@@ -1,0 +1,22 @@
+{
+ "id": "040316",
+ "name": "Human Form",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“My conviction will not waver.”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Set your life to 10. Replace your Styles them with the matching-colored Phoenix Styles, wherever they are (your original Styles are trashed). Become Phoenix",
+   "text": "Recycle, 10 or less life: Set your life to 10. Replace your Styles them with the matching-colored Phoenix Styles, wherever they are (your original Styles are trashed). Become <i-sb>Phoenix</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

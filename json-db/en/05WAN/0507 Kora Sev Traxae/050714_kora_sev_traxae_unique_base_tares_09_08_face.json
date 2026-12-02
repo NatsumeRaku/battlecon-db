@@ -1,0 +1,33 @@
+{
+ "id": "050714",
+ "name": "Tares",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 4,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1, Ignore Armor</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>Armor 1, Ignore Armor</b>"
+  },
+  {
+   "timing": "End",
+   "condition": "Range 1~2",
+   "effect": "Regain a Thorn",
+   "text": "<g-b>End, Range 1~2:</g-b> Regain a <i-sb>Thorn</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

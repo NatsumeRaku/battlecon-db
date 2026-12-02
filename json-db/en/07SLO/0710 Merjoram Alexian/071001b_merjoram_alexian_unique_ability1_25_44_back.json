@@ -1,0 +1,41 @@
+{
+ "id": "071001b",
+ "name": "Battlefield Tactics",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Tactics in your hand",
+   "text": "<b>Setup:</b> You have all Tactics in your hand."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Set one of your Tactics face-down with your attack pair. When revealing your attack, reveal your Tactics and perform its effects",
+   "text": "<o-b>Limited Ante:</o-b> Set one of your Tactics face-down with your attack pair. When revealing your attack, reveal your Tactics and perform its effects.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Return any anted Tactics to your hand",
+   "text": "<g-b>End:</g-b> Return any anted Tactics to your hand."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Opponents cannot look at Tactics in your hand or face-down Tactics",
+   "text": "Opponents cannot look at Tactics in your hand or face-down Tactics."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Merjoram has 2 distinct Tactics Cards, and she may use one secretly each beat. These cards provide her with benefits if she can predict the opponent's Power."
+}

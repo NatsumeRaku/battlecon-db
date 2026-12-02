@@ -1,0 +1,21 @@
+{
+ "id": "030507",
+ "name": "Fanged",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2. +1 Power if you Advanced past the Opponent",
+   "text": "<bl-b>Before:</bl-b> Advance <i-sb>1-2</i-sb>. <i-sb>+1 Power</i-sb> if you Advanced past the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

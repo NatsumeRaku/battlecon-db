@@ -1,0 +1,38 @@
+{
+ "id": "030205b",
+ "name": "Felfire",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "speed": 2,
+  "guard": 0
+ },
+ "flavor": "Face me with your own strength!",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent discards their set Style. (Its stats and text no longer apply. Status effects still apply.)",
+   "text": "<p-b>Reveal:</p-b> The Opponent discards their set Style. (<i>Its stats and text no longer apply. Status effects still apply.</i>)"
+  },
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance 1-3",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance <i-sb>1-3</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<bl-b>After:</bl-b> Push or Pull <i-sb>1</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030205"
+ },
+ "source": "Official Card (TTS Mod)"
+}

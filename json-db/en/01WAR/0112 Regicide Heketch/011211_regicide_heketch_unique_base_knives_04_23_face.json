@@ -1,0 +1,21 @@
+{
+ "id": "011211",
+ "name": "Knives",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>Hit, Range 1:</r-b> The Opponent gains Stun Immunity."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

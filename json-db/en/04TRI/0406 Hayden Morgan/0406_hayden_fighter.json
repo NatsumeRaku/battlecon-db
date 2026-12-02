@@ -1,0 +1,25 @@
+{
+ "id": "0406",
+ "name": "Hayden",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "BREAKING POINT",
+ "full_name": "Hayden Morgan",
+ "title": "Latent Psionic",
+ "component_list": [
+  "040601b",
+  "040605",
+  "040605b",
+  "040606",
+  "040607",
+  "040608",
+  "040609",
+  "040610",
+  "040611",
+  "040698",
+  "040699"
+ ]
+}

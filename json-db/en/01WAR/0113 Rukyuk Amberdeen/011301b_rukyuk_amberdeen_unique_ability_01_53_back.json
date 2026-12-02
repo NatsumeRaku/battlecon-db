@@ -1,0 +1,36 @@
+{
+ "id": "011301b",
+ "name": "Custom Ammunition",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "6Ammo",
+   "text": "<b>Setup:</b> You have 6Ammo."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use an Ammo. · Explosive: +2 Power · Longshot: -1~ +1 Range · AP: Ignore Armor· Swift: +2 Priority · Flash: Ignore Guard· Impact: Hit: Push 2",
+   "text": "<o-b>Limited Ante:</o-b> Use an Ammo. · Explosive: <i-sb>+2 Power</i-sb> · Longshot: -1~ <i-sb>+1 Range</i-sb> · AP: <b>Ignore Armor</b>· Swift: <i-sb>+2 Priority</i-sb> · Flash: <b>Ignore Guard</b>· Impact: Hit: Push 2.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Before",
+   "condition": "Ammo not anted",
+   "effect": "This attack does not hit",
+   "text": "<bl-b>Before, Ammo not anted:</bl-b> This attack does not hit."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Rukyuk has 6Ammo Tokens that give him different benefits on his attacks. He must use Ammo to hit with his attacks, sO he must be careful when he uses which Ammo."
+}

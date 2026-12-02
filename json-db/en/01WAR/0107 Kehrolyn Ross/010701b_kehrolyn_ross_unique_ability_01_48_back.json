@@ -1,0 +1,28 @@
+{
+ "id": "010701b",
+ "name": "Shapeshifting",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "After initial Discards are revealed, become the Morph listed on the Style in your Discard Pile 1 if it has a Morph. Otherwise, become Stable (in both cases, other Morphs remain inactive)",
+   "text": "<b>Setup:</b> After initial Discards are revealed, become the Morph listed on the Style in your Discard Pile 1 if it has a Morph. Otherwise, become Stable (in both cases, other Morphs remain inactive)."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable",
+   "text": "<gy-b>Recycle:</gy-b> Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kehrolyn's Styles have Morph triggers which apply to her next attack, making her attacks much more powerful than other fighters."
+}

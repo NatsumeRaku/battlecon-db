@@ -1,0 +1,39 @@
+{
+ "id": "030707",
+ "name": "Hollow",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "+2 Power",
+   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb> and <i-sb>Ignore Armor</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "Ignore Armor",
+   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb> and <i-sb>Ignore Armor</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain a Force",
+   "text": "<r-b>Damage:</r-b> Regain a <i-sb>Force</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<g-b>End:</g-b> <b>Projection 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "030705b",
+ "name": "Fulminating Vortex",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 3,
+  "power": 7,
+  "speed": 8,
+  "guard": 0
+ },
+ "flavor": "This will be over in a flash.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(No effects)",
+   "text": "(No effects)"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030705"
+ },
+ "source": "Official Card (TTS Mod)"
+}

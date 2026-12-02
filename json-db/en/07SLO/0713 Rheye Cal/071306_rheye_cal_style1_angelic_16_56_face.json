@@ -1,0 +1,27 @@
+{
+ "id": "071306",
+ "name": "Angelic",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat as far as possible",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat as far as possible."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

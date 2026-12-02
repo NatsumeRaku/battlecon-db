@@ -1,0 +1,23 @@
+{
+ "id": "0310",
+ "name": "Xenitia",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Life Tap",
+ "full_name": "Xenitia Zook",
+ "title": "Blood Mage",
+ "component_list": [
+  "031005",
+  "031005b",
+  "031006",
+  "031007",
+  "031008",
+  "031009",
+  "031010",
+  "031011",
+  "031099"
+ ]
+}

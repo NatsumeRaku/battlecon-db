@@ -1,0 +1,21 @@
+{
+ "id": "011708",
+ "name": "Reaping",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Chip 2. Perform the Recycle trigger on your Unique Ability",
+   "text": "<r-b>Hit:</r-b> <b>Chip 2</b>. Perform the Recycle trigger on your Unique Ability."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

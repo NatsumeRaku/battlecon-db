@@ -1,0 +1,27 @@
+{
+ "id": "021408",
+ "name": "Recursive",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "Clone hits the Opponent",
+   "effect": "Push or Pull 1–2",
+   "text": "<p-b>When</p-b> <i-sb>Clone</i-sb> hits the Opponent, Push or Pull 1–2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit, Optional:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

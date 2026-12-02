@@ -1,0 +1,21 @@
+{
+ "id": "071310",
+ "name": "Faithful",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "a Talisman is trashed",
+   "effect": "Armor 1. You cannot Advance or Retreat. You cannot be Pushed or Pulled",
+   "text": "<p-b>Whenever</p-b> a <i-sb>Talisman</i-sb> is trashed, <i-sb>Armor 1</i-sb>. You cannot Advance or Retreat. You cannot be Pushed or Pulled."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

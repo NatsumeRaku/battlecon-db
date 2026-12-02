@@ -1,0 +1,27 @@
+{
+ "id": "020607",
+ "name": "Vanglorious",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "When you are hit by the Opponent at Range 1:",
+   "effect": "Armor 2",
+   "text": "<p-b>When you are hit by the Opponent at Range 1:</p-b> Armor 2."
+  },
+  {
+   "timing": "Before",
+   "condition": "Optional:",
+   "effect": "Pull 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card"
+}

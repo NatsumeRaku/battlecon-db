@@ -1,0 +1,10 @@
+{
+ "id": "040797",
+ "name": "Consume Courage",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<b>Armor 2</b>.",
+ "source": "Official Card (TTS Mod)"
+}

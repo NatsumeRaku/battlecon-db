@@ -1,0 +1,26 @@
+{
+ "id": "050708b",
+ "name": "QUEEN OF PAIN",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "If you struggle, it will only work faster...",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Inflict 2 damage per Thorn depleted this beat",
+   "text": "<bl-b>After:</bl-b> Inflict <i-sb>2</i-sb> damage per <i-sb>Thorn</i-sb> depleted this beat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050708"
+ },
+ "source": "Official Card (TTS Mod)"
+}

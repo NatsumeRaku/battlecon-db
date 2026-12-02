@@ -1,0 +1,22 @@
+{
+ "id": "0703",
+ "name": "Claus",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Gale Force",
+ "full_name": "Claus & Wyndhal",
+ "title": "Guardians of Autumn",
+ "component_list": [
+  "070301b",
+  "070305",
+  "070305b",
+  "070306",
+  "070307",
+  "070308",
+  "070309",
+  "070310",
+  "070311",
+  "070399"
+ ]
+}

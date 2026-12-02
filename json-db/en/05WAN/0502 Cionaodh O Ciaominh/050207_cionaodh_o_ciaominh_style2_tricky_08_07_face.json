@@ -1,0 +1,21 @@
+{
+ "id": "050207",
+ "name": "Tricky",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent discards a Base to Discard Pile 1. The opponent loses Guard, Armor, and Stun Immunity. The opponent gains any of those effects on the discarded Base",
+   "text": "<r-b>Hit:</r-b> The opponent discards a Base to Discard Pile 1. The opponent loses <b>Guard, Armor,</b> and <b>Stun Immunity</b>. The opponent gains any of those effects on the discarded Base."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

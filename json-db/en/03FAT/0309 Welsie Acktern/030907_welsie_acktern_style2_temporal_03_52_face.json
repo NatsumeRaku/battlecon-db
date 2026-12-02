@@ -1,0 +1,33 @@
+{
+ "id": "030907",
+ "name": "Temporal",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, Recursion cannot be placed on this attack. This effect still works while it is in your Discard Piles",
+   "text": "<i-sb>Stun Immunity</i-sb>, <i-sb>Recursion</i-sb> cannot be placed on this attack. This effect still works while it is in your Discard Piles."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 1 Recursion, placing it on Discard Pile 1",
+   "text": "<r-b>Hit:</r-b> Regain <i-sb>1 Recursion</i-sb>, placing it on <i-sb>Discard Pile 1</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Move a Recursion from Discard Pile 2 into Discard Pile 1",
+   "text": "<g-b>End:</g-b> Move a <i-sb>Recursion</i-sb> from <i-sb>Discard Pile 2</i-sb> into <i-sb>Discard Pile 1</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

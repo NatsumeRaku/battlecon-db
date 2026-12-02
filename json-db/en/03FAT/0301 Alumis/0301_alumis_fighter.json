@@ -1,0 +1,23 @@
+{
+ "id": "0301",
+ "name": "Alumis",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Shadow Manipulation",
+ "title": "Shadow Puppeteer",
+ "component_list": [
+  "030105",
+  "030105b",
+  "030106",
+  "030107",
+  "030108",
+  "030109",
+  "030110",
+  "030111",
+  "030198",
+  "030199"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "0116",
+ "name": "Tatsumi",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Tidal Bond",
+ "mechanic_summary": "",
+ "special_mechanic": "Juto",
+ "full_name": "Tatsumi Nuoc & Juto",
+ "title": "Water Mystic & Familiar",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011601b",
+  "011605",
+  "011605b",
+  "011606",
+  "011607",
+  "011608",
+  "011609",
+  "011610",
+  "011698",
+  "011699"
+ ]
+}

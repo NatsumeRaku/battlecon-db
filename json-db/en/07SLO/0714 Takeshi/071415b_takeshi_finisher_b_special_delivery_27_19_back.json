@@ -1,0 +1,26 @@
+{
+ "id": "071415b",
+ "name": "Special Delivery",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": "4<initiative>",
+  "guard": 5
+ },
+ "flavor": "“I’ve been saving this one for a special occasion!”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Teleport to any space. Recover a trashed Weapon, then activate it",
+   "text": "<bl-b>After:</bl-b> Teleport to any space. Recover a trashed <i-sb>Weapon</i-sb>, then activate it."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071415"
+ },
+ "source": "Official Card (TTS Mod)"
+}

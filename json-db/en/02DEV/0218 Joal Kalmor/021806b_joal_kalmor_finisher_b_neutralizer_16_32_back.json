@@ -1,0 +1,26 @@
+{
+ "id": "021806b",
+ "name": "Neutralizer",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 12,
+  "speed": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"I just need an opening.\"",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Range 1",
+   "effect": "The Opponent cannot Advance or Retreat",
+   "text": "<gy-b>Reveal, Range 1:</gy-b> The Opponent cannot Advance or Retreat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021807"
+ },
+ "source": "Official Card"
+}

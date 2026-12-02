@@ -1,0 +1,16 @@
+{
+ "id": "071513",
+ "name": "There's No Escape...",
+ "category": "Suggestion Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Trash this Suggestion",
+   "text": "<p-b>When</p-b> the Opponent Advances past you, trash this <i-sb>Suggestion</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "070507",
+ "name": "Exhaustive",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Deactivate 2 Genres to gain +2 Power and Pull 2",
+   "text": "<bl-b>Before, Optional:</bl-b> Deactivate 2 <i-sb>Genres</i-sb> to gain <i-sb>+2 Power</i-sb> and Pull 2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

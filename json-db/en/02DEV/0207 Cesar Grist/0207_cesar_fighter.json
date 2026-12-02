@@ -1,0 +1,28 @@
+{
+ "id": "0207",
+ "name": "Cesar",
+ "category": "Fighter",
+ "flavor": "\"I will not waver.\"",
+ "source": "Official Card",
+ "unique_ability": "Threat Level",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "[blank]",
+ "full_name": "Cesar Grist",
+ "title": "Reliquary Hunter",
+ "fighting_styles": "Slugger",
+ "level": "Intermediate",
+ "component_list": [
+  "020705",
+  "020705b",
+  "020706",
+  "020707",
+  "020708",
+  "020709",
+  "020710",
+  "020711",
+  "020712",
+  "020712b",
+  "020798",
+  "020799"
+ ]
+}

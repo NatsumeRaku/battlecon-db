@@ -1,0 +1,22 @@
+{
+ "id": "071116",
+ "name": "Gan'tzurn",
+ "category": "Deity Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent cannot Retreat",
+   "text": "<gy-b>Reveal:</gy-b> The Opponent cannot Retreat."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Desperation",
+   "effect": "The Opponent cannot Advance",
+   "text": "<gy-b>Reveal, <i-sb>Desperation</i-sb>:</gy-b> The Opponent cannot Advance."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

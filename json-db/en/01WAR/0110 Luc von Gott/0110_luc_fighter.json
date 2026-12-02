@@ -1,0 +1,26 @@
+{
+ "id": "0110",
+ "name": "Luc",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Temporal Battery",
+ "mechanic_summary": "",
+ "special_mechanic": "Time",
+ "full_name": "Luc Von Gott",
+ "title": "Royal Historian",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011001b",
+  "011005",
+  "011005b",
+  "011006",
+  "011007",
+  "011008",
+  "011009",
+  "011010",
+  "011011",
+  "011098",
+  "011099"
+ ]
+}

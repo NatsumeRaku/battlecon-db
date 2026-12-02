@@ -1,0 +1,26 @@
+{
+ "id": "0103",
+ "name": "Demitras",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Crescendo",
+ "mechanic_summary": "",
+ "special_mechanic": "Crescendo",
+ "full_name": "Demitras Denigrande",
+ "title": "Vault Knight",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010301b",
+  "010305",
+  "010305b",
+  "010306",
+  "010307",
+  "010308",
+  "010309",
+  "010310",
+  "010311",
+  "010398",
+  "010399"
+ ]
+}

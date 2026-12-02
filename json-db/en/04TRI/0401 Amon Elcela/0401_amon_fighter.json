@@ -1,0 +1,28 @@
+{
+ "id": "0401",
+ "name": "Amon",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "DAMAGE CONTROL",
+ "full_name": "Amon Elcela",
+ "title": "Containment Specialist",
+ "component_list": [
+  "040101b",
+  "040104",
+  "040104b",
+  "040105",
+  "040106",
+  "040107",
+  "040108",
+  "040109",
+  "040110",
+  "040111",
+  "040112",
+  "040113",
+  "040114",
+  "040199"
+ ]
+}

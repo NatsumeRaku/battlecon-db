@@ -1,0 +1,21 @@
+{
+ "id": "050411",
+ "name": "Objection",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": 1,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Conviction:",
+   "effect": "Become Active Player",
+   "text": "<g-b>Start:</g-b> Become Active Player."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

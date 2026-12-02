@@ -1,0 +1,20 @@
+{
+ "id": "0504",
+ "name": "Feylana",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "REGULATION LIMITER",
+ "special_mechanic": "Geas/Conviction",
+ "full_name": "Feylana Chorgitz",
+ "title": "Regulamancer",
+ "component_list": [
+  "050401b",
+  "050405",
+  "050405b",
+  "050409",
+  "050411",
+  "050412",
+  "050498",
+  "050499"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "020411",
+ "name": "Reconfiguration",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is all spaces containing a Droid",
+   "text": "X is all spaces containing a Droid."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1-3. Place a Droid in any unoccupied space",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1-3. Place a Droid in any unoccupied space."
+  }
+ ],
+ "source": "Official Card"
+}

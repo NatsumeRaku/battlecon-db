@@ -1,0 +1,18 @@
+{
+ "id": "0508",
+ "name": "Ser Vekyl Vordos",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "ETERNAL SERVITUDE",
+ "component_list": [
+  "050801b",
+  "050805",
+  "050805b",
+  "050807",
+  "050808",
+  "050809",
+  "050811",
+  "050898",
+  "050899"
+ ]
+}

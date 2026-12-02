@@ -1,0 +1,28 @@
+{
+ "id": "022712",
+ "name": "Crystal",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~3",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Place a Gel in your space and Retreat 1-2. If you did, +2 Power",
+   "text": "<p-b>When</p-b> you are hit, place a <i-sb>Gel</i-sb> in your space and Retreat 1-2. If you did, <i-sb>+2 Power</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power if there is Gel on or adjacent to the Opponent",
+   "text": "<r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> if there is <i-sb>Gel</i-sb> on or adjacent to the Opponent."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "060210",
+ "name": "Staff",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 4,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1",
+   "text": "<r-b>Hit:</r-b> Push 1."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

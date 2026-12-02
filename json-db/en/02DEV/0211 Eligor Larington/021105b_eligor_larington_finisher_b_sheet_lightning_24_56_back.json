@@ -1,0 +1,26 @@
+{
+ "id": "021105b",
+ "name": "Sheet Lightning",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~6",
+  "power": 5,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"You're unworthy to be a part of my legend.\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Close 6. The Opponent cannot move next beat",
+   "text": "<r-b>Hit:</r-b> Close 6. The Opponent cannot move next beat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021105"
+ },
+ "source": "Official Card (TTS Mod)"
+}

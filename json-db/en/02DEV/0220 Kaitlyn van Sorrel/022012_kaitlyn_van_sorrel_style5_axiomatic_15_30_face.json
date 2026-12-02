@@ -1,0 +1,21 @@
+{
+ "id": "022012",
+ "name": "Axiomatic",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1. If you Advanced, place a Wormhole in an unoccupied space",
+   "text": "<r-b>Hit:</r-b> Advance or Retreat 1. If you Advanced, place a <i-sb>Wormhole</i-sb> in an unoccupied space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "020907",
+ "name": "Leaping",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Close 3. If you moved 3 spaces with this effect, +2 Power",
+   "text": "<bl-b>Before:</bl-b> Close 3. If you moved 3 spaces with this effect, <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

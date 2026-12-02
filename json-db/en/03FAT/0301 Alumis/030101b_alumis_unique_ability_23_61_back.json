@@ -1,0 +1,29 @@
+{
+ "id": "030101b",
+ "name": "Shadow Manipulation",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place the Shadow in the center of the arena",
+   "text": "<b>Setup:</b> Place the Shadow in the center of the arena."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent leaves a space",
+   "effect": "If they are not on or adjacent to the Shadow, shift the Shadow towards the Opponent until it is adjacent to them",
+   "text": "<p-b>Whenever the Opponent leaves a space,</p-b> if they are not on or adjacent to the Shadow, shift the Shadow towards the Opponent until it is adjacent to them.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Alumis has a Shadow Marker. This marker tracks her opponent's movements, always one step behind them. Alumis can play off of its position to manipulate foes and increase her own power."
+}

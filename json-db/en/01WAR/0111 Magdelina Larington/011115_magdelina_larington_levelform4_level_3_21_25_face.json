@@ -1,0 +1,21 @@
+{
+ "id": "011115",
+ "name": "Level 3",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+3",
+  "speed": "+3",
+  "guard": "+3"
+ },
+ "flavor": "“Take possession of your humble servant...”",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 4 Trance to Level Up",
+   "text": "Recycle: Spend 4 <i-sb>Trance</i-sb> to <i-sb>Level Up</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

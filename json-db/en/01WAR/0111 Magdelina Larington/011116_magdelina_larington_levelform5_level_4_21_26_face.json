@@ -1,0 +1,21 @@
+{
+ "id": "011116",
+ "name": "Level 4",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+4",
+  "speed": "+4",
+  "guard": "+4"
+ },
+ "flavor": "“...and let the will of Ka-Shin shine through you through me.”",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 5 Trance to Level Up",
+   "text": "Recycle: Spend 5 <i-sb>Trance</i-sb> to <i-sb>Level Up</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

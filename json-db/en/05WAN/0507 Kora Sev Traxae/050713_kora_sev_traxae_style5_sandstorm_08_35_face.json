@@ -1,0 +1,27 @@
+{
+ "id": "050713",
+ "name": "Sandstorm",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 1 per Thorn depleted this beat",
+   "text": "<gy-b>Reveal:</gy-b> <b>Armor 1</b> per <i-sb>Thorn</i-sb> depleted this beat."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<bl-b>After:</bl-b> Teleport to any space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

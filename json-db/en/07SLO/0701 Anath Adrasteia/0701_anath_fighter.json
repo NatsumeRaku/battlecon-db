@@ -1,0 +1,25 @@
+{
+ "id": "0701",
+ "name": "Anath",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Aspect of Devastation",
+ "full_name": "Anath Adraste",
+ "title": "Avatar of Havoc",
+ "component_list": [
+  "070101b",
+  "070105",
+  "070105b",
+  "070106",
+  "070107",
+  "070108",
+  "070109",
+  "070111",
+  "070112",
+  "070113",
+  "070114",
+  "070115",
+  "070199"
+ ]
+}

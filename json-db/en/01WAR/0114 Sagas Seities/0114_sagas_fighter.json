@@ -1,0 +1,25 @@
+{
+ "id": "0114",
+ "name": "Sagas",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Shadow Mirror",
+ "mechanic_summary": "",
+ "special_mechanic": "Mirror",
+ "full_name": "Sagas Seities",
+ "title": "Doppelganger",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011401b",
+  "011405",
+  "011405b",
+  "011406",
+  "011407",
+  "011408",
+  "011410",
+  "011411",
+  "011498",
+  "011499"
+ ]
+}

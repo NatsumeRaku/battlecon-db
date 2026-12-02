@@ -1,0 +1,21 @@
+{
+ "id": "030206",
+ "name": "Curse",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "The Opponent has +4 Power",
+   "text": "<bl-b>After:</bl-b> The Opponent has <i-sb>+4 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

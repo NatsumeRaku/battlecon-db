@@ -1,0 +1,27 @@
+{
+ "id": "022511",
+ "name": "Meditation",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 3,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional:",
+   "effect": "Spend 1-5 Concentration for Armor 1 each",
+   "text": "<g-b>Start, Optional:</g-b> Spend 1-5 <i-sb>Concentration</i-sb> for Armor 1 each."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain a Concentration",
+   "text": "<o-b>End:</o-b> Regain a <i-sb>Concentration</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

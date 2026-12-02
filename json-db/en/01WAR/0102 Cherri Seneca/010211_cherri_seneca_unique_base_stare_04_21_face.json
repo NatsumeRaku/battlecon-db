@@ -1,0 +1,27 @@
+{
+ "id": "010211",
+ "name": "Stare",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~3",
+  "power": 2,
+  "speed": "X",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "X is the Opponent's Base's printed Priority",
+   "text": "X is the Opponent's Base's printed Priority."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain Insight",
+   "text": "<r-b>Hit:</r-b> Regain <i-sb>Insight</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

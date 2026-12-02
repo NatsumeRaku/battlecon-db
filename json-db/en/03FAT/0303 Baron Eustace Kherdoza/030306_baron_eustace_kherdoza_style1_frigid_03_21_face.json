@@ -1,0 +1,27 @@
+{
+ "id": "030306",
+ "name": "Frigid",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Frostflow not anted",
+   "effect": "+1 Power per depleted Frostflow",
+   "text": "<gy-b>Reveal,</gy-b> <i-sb>Frostflow</i-sb> not anted: <i-sb>+1 Power</i-sb> per depleted <i-sb>Frostflow</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Close 6",
+   "text": "<g-b>End:</g-b> Close <i-sb>6</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

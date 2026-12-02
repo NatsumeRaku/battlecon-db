@@ -1,0 +1,32 @@
+{
+ "id": "011605",
+ "name": "Tsunamis Collide",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "This attack does not hit Opponents Adjacent to Juto",
+   "text": "This attack does not hit Opponents Adjacent to <i-sb>Juto</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "the Opponent between Tatsumi and Juto",
+   "effect": "+3 Power and +2 Priority per space between you and Juto",
+   "text": "<gy-b>Reveal, the Opponent between Tatsumi and Juto:</gy-b> <i-sb>+3 Power</i-sb> and <i-sb>+2 Priority</i-sb> per space between you and Juto."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011605b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

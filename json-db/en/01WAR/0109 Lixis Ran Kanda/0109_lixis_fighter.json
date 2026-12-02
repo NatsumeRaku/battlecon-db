@@ -1,0 +1,26 @@
+{
+ "id": "0109",
+ "name": "Lixis",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Withering Touch",
+ "mechanic_summary": "",
+ "special_mechanic": "Virus",
+ "full_name": "Lixis Ran Kanda",
+ "title": "Biomancer",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010901b",
+  "010905",
+  "010905b",
+  "010906",
+  "010907",
+  "010908",
+  "010909",
+  "010910",
+  "010911",
+  "010912",
+  "010999"
+ ]
+}

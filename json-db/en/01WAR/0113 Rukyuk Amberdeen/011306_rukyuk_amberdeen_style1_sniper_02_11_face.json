@@ -1,0 +1,21 @@
+{
+ "id": "011306",
+ "name": "Sniper",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+3~5",
+  "power": "+1",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-3",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-3."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "010509",
+ "name": "Focused",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain an Element",
+   "text": "<r-b>Hit:</r-b> Regain an <i-sb>Element</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

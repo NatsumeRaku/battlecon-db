@@ -1,0 +1,33 @@
+{
+ "id": "031006",
+ "name": "Guilty",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "You are hit, if the Opponent's Power is ⚙ or less",
+   "effect": "Are stunned",
+   "text": "<p-b>When you are hit,</p-b> if the Opponent's Power is ⚙ or less, you are stunned."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor ⚙",
+   "text": "<b>Armor ⚙</b>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat <i-sb>1</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

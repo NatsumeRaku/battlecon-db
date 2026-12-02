@@ -1,0 +1,21 @@
+{
+ "id": "071507",
+ "name": "Spooked",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "You are hit",
+   "effect": "Armor 1 for each space behind the Opponent",
+   "text": "<p-b>When you are hit,</p-b> <b>Armor 1</b> for each space behind the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

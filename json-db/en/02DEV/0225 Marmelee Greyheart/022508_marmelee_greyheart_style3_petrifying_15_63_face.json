@@ -1,0 +1,27 @@
+{
+ "id": "022508",
+ "name": "Petrifying",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional:",
+   "effect": "Spend 3 Concentration to become Active Player",
+   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> to become Active Player."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "effect": "Spend 2 Concentration for Ignore Guard",
+   "text": "<r-b>Hit, Optional:</r-b> Spend 2 <i-sb>Concentration</i-sb> for Ignore Guard."
+  }
+ ],
+ "source": "Official Card"
+}

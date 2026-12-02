@@ -1,0 +1,11 @@
+{
+ "id": "010198",
+ "name": "Shield",
+ "name_zh": "护盾",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 3,
+ "effects": "Use a Shield (to gain Stun Immunity). Whenever you are hit, you may spend a Shield for +99 Guard.",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "021315",
+ "name": "Lunge",
+ "category": "Unique Base",
+ "crest": "",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card"
+}

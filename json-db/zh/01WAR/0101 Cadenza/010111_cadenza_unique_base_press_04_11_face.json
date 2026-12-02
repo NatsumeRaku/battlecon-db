@@ -1,0 +1,22 @@
+{
+ "id": "010111",
+ "name": "Press",
+ "name_zh": "冲压",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "speed": 0,
+  "guard": 6
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you take damage",
+   "effect": "+1 Power per damage taken",
+   "text": "每当你受到伤害时，每受到伤害 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "TTS Official Mod"
+}

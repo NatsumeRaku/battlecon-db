@@ -1,0 +1,10 @@
+{
+ "id": "070498",
+ "name": "Wings",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "Close or Retreat 1. <i-sb>+1 Priority</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

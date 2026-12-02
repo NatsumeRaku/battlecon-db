@@ -1,0 +1,17 @@
+{
+ "id": "011814",
+ "name": "Punishing",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "“Share in my pain!”",
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Chip 2",
+   "text": "<r-b>Damage:</r-b> <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

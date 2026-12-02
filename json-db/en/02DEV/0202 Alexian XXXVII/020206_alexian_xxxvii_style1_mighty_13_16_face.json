@@ -1,0 +1,27 @@
+{
+ "id": "020206",
+ "name": "Mighty",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card"
+}

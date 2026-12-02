@@ -1,0 +1,27 @@
+{
+ "id": "031008",
+ "name": "Draining",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "Range ⚙",
+   "effect": "Regain 2 life",
+   "text": "<r-b>Damage, Range ⚙:</r-b> Regain <i-sb>2 life</i-sb> and <b>Chip 2</b>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "Range ⚙",
+   "effect": "Chip 2",
+   "text": "<r-b>Damage, Range ⚙:</r-b> Regain <i-sb>2 life</i-sb> and <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

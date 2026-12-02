@@ -1,0 +1,26 @@
+{
+ "id": "0225",
+ "name": "Marmelee",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "[blank]",
+ "mechanic_summary": "",
+ "special_mechanic": "",
+ "full_name": "Marmelee Greyheart",
+ "title": "Princess of the Dragons",
+ "fighting_styles": "Mage",
+ "level": "Novice",
+ "component_list": [
+  "022501b",
+  "022505",
+  "022505b",
+  "022506",
+  "022507",
+  "022508",
+  "022509",
+  "022510",
+  "022511",
+  "022598",
+  "022599"
+ ]
+}

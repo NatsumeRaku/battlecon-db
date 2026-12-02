@@ -1,0 +1,24 @@
+{
+ "id": "010612",
+ "name": "Elemental",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+2",
+  "speed": "+2"
+ },
+ "flavor": "“So, you want to play with fire, hm?”",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Suffer Chip 1",
+   "text": "<g-b>Start:</g-b> Suffer <b>Chip 1</b>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010613"
+ },
+ "source": "Official Card (TTS Mod)"
+}

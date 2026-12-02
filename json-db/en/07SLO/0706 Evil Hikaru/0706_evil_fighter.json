@@ -1,0 +1,26 @@
+{
+ "id": "0706",
+ "name": "Evil Hikaru",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Vile Rage of the Ultimate Darkness",
+ "full_name": "Evil Hikaru",
+ "title": "Bizarre Reflection",
+ "component_list": [
+  "070601b",
+  "070605",
+  "070605b",
+  "070606",
+  "070607",
+  "070608",
+  "070609",
+  "070610",
+  "070611",
+  "070695",
+  "070696",
+  "070697",
+  "070698",
+  "070699"
+ ]
+}

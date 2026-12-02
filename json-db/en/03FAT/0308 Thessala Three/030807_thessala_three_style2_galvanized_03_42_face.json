@@ -1,0 +1,33 @@
+{
+ "id": "030807",
+ "name": "Galvanized",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Tracker, placing it on any Trait",
+   "text": "<r-b>Hit:</r-b> Regain a <b>Tracker</b>, placing it on any <b>Trait</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat <i-sb>1</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

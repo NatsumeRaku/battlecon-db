@@ -1,0 +1,27 @@
+{
+ "id": "021509",
+ "name": "Hooked",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat as far as possible",
+   "text": "<g-b>Start:</g-b> Retreat as far as possible."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Pull 1 per damage dealt, as far as possible",
+   "text": "<r-b>Damage:</r-b> Pull 1 per damage dealt, as far as possible."
+  }
+ ],
+ "source": "Official Card"
+}

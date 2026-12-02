@@ -1,0 +1,29 @@
+{
+ "id": "040901b",
+ "name": "ARCHMAGE’S STAFF",
+ "category": "Unique Ability",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place the Staff in the center of the board",
+   "text": "<b>Setup:</b> Place the Staff in the center of the board."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "any fighter hits (after other Hit triggers)",
+   "effect": "If that fighter is on the Staff they gain +2 Power",
+   "text": "<p-b>Whenever any fighter hits (after other Hit triggers),</p-b> if that fighter is on the Staff they gain <i-sb>+2 Power</i-sb>.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kimbhe has a Staff Marker that gives Power to whoever stands on it. Her Styles and Unique Base let her control the Marker, leveraging it to enhance her attacks."
+}

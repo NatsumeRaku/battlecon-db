@@ -1,0 +1,21 @@
+{
+ "id": "030912",
+ "name": "Future",
+ "category": "Decision Card",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(Use this card as a bluff. It has no effects.)",
+   "text": "(<i>Use this card as a bluff. It has no effects.</i>)"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

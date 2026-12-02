@@ -1,0 +1,24 @@
+{
+ "id": "022216",
+ "name": "Rune Knight",
+ "category": "Familiar Card",
+ "crest": "",
+ "stats": {},
+ "blood_cost": 5,
+ "flavor": "By the blood of the dead god do I bind thee!",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "[blank]",
+   "effect": "Gain 2 Blood",
+   "text": "When you are hit, gain 2 Blood."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Trash this for Armor 2",
+   "text": "<o-b>Ante:</o-b> Trash this for <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card"
+}

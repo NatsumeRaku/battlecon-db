@@ -1,0 +1,27 @@
+{
+ "id": "060206",
+ "name": "Flash",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "Ignore Guard."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<g-b>Start:</g-b> Advance 1."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

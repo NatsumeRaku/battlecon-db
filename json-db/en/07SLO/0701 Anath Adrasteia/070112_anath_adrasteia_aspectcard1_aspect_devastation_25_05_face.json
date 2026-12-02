@@ -1,0 +1,15 @@
+{
+ "id": "070112",
+ "name": "Aspect of Devastation",
+ "category": "Aspect Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+3",
+  "guard": "+0"
+ },
+ "flavor": "“Let devastation come and sunder all the pitiful works of men.”",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

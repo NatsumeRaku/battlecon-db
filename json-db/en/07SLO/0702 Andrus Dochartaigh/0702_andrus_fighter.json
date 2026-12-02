@@ -1,0 +1,28 @@
+{
+ "id": "0702",
+ "name": "Andrus",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Twin Blades",
+ "full_name": "Andrus Dochartaigh",
+ "title": "Royal Bodyguard",
+ "fighting_styles": "Brawler",
+ "level": "Novice",
+ "component_list": [
+  "070201b",
+  "070205",
+  "070205b",
+  "070206",
+  "070207",
+  "070208",
+  "070209",
+  "070210",
+  "070211",
+  "070297",
+  "070298",
+  "070299"
+ ]
+}

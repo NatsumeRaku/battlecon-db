@@ -1,0 +1,27 @@
+{
+ "id": "030106",
+ "name": "Arcane",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>Start:</g-b> Advance or Retreat <i-sb>1</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "You are on the Shadow",
+   "effect": "Armor 2",
+   "text": "<g-b>Start, you are on the Shadow:</g-b> <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
