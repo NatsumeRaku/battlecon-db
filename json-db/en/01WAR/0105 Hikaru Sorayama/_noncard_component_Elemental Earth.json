@@ -1,0 +1,12 @@
+{
+ "fighter": "Hikaru",
+ "name": "Elemental Earth",
+ "category": "Noncard Component",
+ "series": "WAR",
+ "kind": "Token",
+ "effects": "<b>Armor 3</b>.",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "010597"
+}

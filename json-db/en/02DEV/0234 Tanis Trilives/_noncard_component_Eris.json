@@ -1,12 +1,12 @@
 {
  "fighter": "Tanis Trilives",
- "name": "Puppets",
+ "name": "Eris",
  "category": "Noncard Component",
  "series": "DEV",
  "kind": "Marker",
  "effects": "",
- "count": 3,
+ "count": 1,
  "shape": "Square",
- "source": "Official Card",
+ "source": "Official Card (TTS Mod)",
  "id": "023498"
 }

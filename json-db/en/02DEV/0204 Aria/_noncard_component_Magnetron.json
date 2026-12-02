@@ -1,12 +1,12 @@
 {
  "fighter": "Aria",
- "name": "Droid",
+ "name": "Magnetron",
  "category": "Noncard Component",
  "series": "DEV",
- "kind": "Token",
+ "kind": "Marker",
  "effects": "",
- "count": 3,
- "shape": "Round",
+ "count": 1,
+ "shape": "Square",
  "source": "Official Card (TTS Mod)",
- "id": "020498"
+ "id": "020497"
 }

@@ -1,0 +1,12 @@
+{
+ "fighter": "Rukyuk",
+ "name": "Impact Ammo",
+ "category": "Noncard Component",
+ "series": "WAR",
+ "kind": "Token",
+ "effects": "Hit: Push 2.",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "011393"
+}
