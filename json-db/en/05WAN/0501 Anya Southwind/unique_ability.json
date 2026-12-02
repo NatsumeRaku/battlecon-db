@@ -11,16 +11,10 @@
    "text": "<b>Setup:</b> You are Grounded."
   },
   {
-   "timing": "Ante (Limited)",
-   "condition": "",
+   "timing": "Ante",
+   "condition": "Limited Ante",
    "text": "<o-b>Limited Ante:</o-b> Become Flying or Grounded. After changing to Grounded, you have <i-sb>-1 Power</i-sb> during this beat.",
    "background": "Orange Bar"
-  },
-  {
-   "timing": "When",
-   "condition": "",
-   "text": "<p-b>When you ar becomeGr hcop below min Valnerable(co erer The sky's the linit</p-b>",
-   "background": "Gray Bar"
   }
  ],
  "stats": {

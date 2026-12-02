@@ -13,5 +13,10 @@
   }
  ],
  "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "formcard_b_in_danger.json",
+  "name": "In Danger"
+ },
  "id": "020712"
 }

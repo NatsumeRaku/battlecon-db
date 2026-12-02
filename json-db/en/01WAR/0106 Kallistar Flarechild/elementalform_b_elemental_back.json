@@ -17,5 +17,10 @@
  ],
  "flavor": "“So, you want to play with fire, hm?”",
  "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "humanform_a_human.json",
+  "name": "Human"
+ },
  "id": "010612"
 }

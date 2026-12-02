@@ -19,5 +19,10 @@
   }
  ],
  "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "_形态牌_The Chorus.json",
+  "name": "The Chorus"
+ },
  "id": "023712"
 }

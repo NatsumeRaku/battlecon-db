@@ -28,5 +28,10 @@
   }
  ],
  "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "formcard_a_playing_solo.json",
+  "name": "Playing Solo"
+ },
  "id": "023713"
 }

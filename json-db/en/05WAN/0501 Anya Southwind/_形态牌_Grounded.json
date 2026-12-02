@@ -8,5 +8,10 @@
  "effects": [],
  "stats": {},
  "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "_形态牌_Flying.json",
+  "name": "Flying"
+ },
  "id": "050112"
 }

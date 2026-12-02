@@ -18,5 +18,10 @@
   }
  ],
  "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "formcard_empowered.json",
+  "name": "Empowered"
+ },
  "id": "050315"
 }

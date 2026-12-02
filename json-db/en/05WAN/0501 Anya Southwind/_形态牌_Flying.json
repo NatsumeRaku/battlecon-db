@@ -1,0 +1,34 @@
+{
+ "fighter": "Anya",
+ "crest": "",
+ "name": "Flying",
+ "category": "Form",
+ "series": "WAN",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "text": "<p-b>When you are stunned,</p-b> become <i-sb>Grounded</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "The opponent has <b>-1 Maximum Range</b> (maximum range cannot be reduced below minimum range)."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Vulnerable</b> (opponents ignore your Guard and Armor)."
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "_形态牌_Grounded.json",
+  "name": "Grounded"
+ },
+ "id": "050113"
+}

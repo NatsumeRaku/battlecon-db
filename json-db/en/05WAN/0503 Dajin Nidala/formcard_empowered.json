@@ -21,5 +21,10 @@
   }
  ],
  "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "formcard_b_powerless_back.json",
+  "name": "Powerless"
+ },
  "id": "050312"
 }

@@ -1,0 +1,17 @@
+{
+ "fighter": "Cesar Grist",
+ "crest": "",
+ "name": "In Danger",
+ "category": "Form",
+ "series": "DEV",
+ "stats": {},
+ "flavor": "“So you're more than just talk, eh?”",
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "formcard_a_unkillable.json",
+  "name": "Unkillable"
+ },
+ "id": "020713"
+}

@@ -14,5 +14,10 @@
  ],
  "source": "Official Card (TTS Mod)",
  "flavor": "“You don't want to see me lose my cool!”",
+ "linked": {
+  "side": "front",
+  "file": "elementalform_b_elemental_back.json",
+  "name": "Elemental"
+ },
  "id": "010613"
 }
