@@ -1,0 +1,12 @@
+{
+ "fighter": "Lucida Malephaise",
+ "name": "Rend",
+ "category": "Noncard Component",
+ "series": "TRI",
+ "kind": "Token",
+ "effects": "Four double-sided tokens (Rend front / Consume back), each individually named.<br>• REND PAIN — AFTER: SUFFER CHIP 1. / CONSUME PAIN — AFTER: REGAIN 2 LIFE.<br>• REND COURAGE — VULNERABLE (IGNORE ARMOR & GUARD) / CONSUME COURAGE — ARMOR 2.<br>• REND SPIRIT — -1 PRIORITY / CONSUME SPIRIT — +2 PRIORITY.<br>• REND VALOR — -1 POWER / CONSUME VALOR — +2 POWER.",
+ "count": 4,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "040798"
+}

@@ -1,0 +1,12 @@
+{
+ "fighter": "Endrbyt",
+ "name": "Energy",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "kind": "Counter",
+ "effects": "",
+ "count": 5,
+ "shape": "Pentagon",
+ "source": "Official Card (TTS Mod)",
+ "id": "021298"
+}

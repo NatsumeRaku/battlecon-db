@@ -1,0 +1,12 @@
+{
+ "fighter": "Sagas Seities",
+ "name": "Mirror",
+ "category": "Noncard Component",
+ "series": "WAR",
+ "kind": "Token",
+ "effects": "Use Mirror (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing Mirror).",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "011498"
+}

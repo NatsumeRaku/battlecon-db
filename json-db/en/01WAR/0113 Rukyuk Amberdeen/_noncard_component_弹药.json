@@ -1,0 +1,12 @@
+{
+ "fighter": "Rukyuk Amberdeen",
+ "name": "Ammo",
+ "category": "Noncard Component",
+ "series": "WAR",
+ "kind": "Token",
+ "effects": "Use an Ammo. Explosive: +2 Power. Longshot: -1~+1 Range. AP: Ignore Armor. Swift: +2 Priority. Flash: Ignore Guard. Impact: Push 2.",
+ "count": 6,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "011398"
+}

@@ -26,7 +26,7 @@ agent_created: true
 
 | 级 | 看什么 | 得出什么 |
 |---|---|---|
-| ① | 牌框 / 卡名条 / 页脚「××× CARD」 | 牌 vs 配件（配件转《配件条目规范》） |
+| ① | 牌框 / 卡名条 / 页脚「××× CARD」 | 牌 vs 非卡配件（转《非卡配件条目规范》；官方 component 为超集） |
 | ② | 页脚 `角色名 •系列` | 归属角色 + 入哪个系列目录（**不是卡类**） |
 | ③ | 角标 | 红菱/橙五边/黄六边/绿倒三角/蓝圆→风格；灰月→独有招式；八角星→终结技(双面) |
 | ④ | 效果首词 | Start/Before/Hit/Damage/After/End/When(ever)→状态效果牌；Setup/Reveal/Recycle→形态牌/UA；纯陈述无时点→参考牌 |
@@ -99,7 +99,7 @@ agent_created: true
 ## 参考
 
 - `convention/卡类归位判定.md` —— 本 skill 的规范源，冲突以此为准。
-- `convention/配件条目规范.md` §零 —— 牌 vs 配件的一刀切界定。
+- `convention/非卡配件条目规范.md` §〇（component 分层）/ §零 —— 牌 vs 非卡配件的一刀切界定。
 - `convention/载体卡类对照表.md` —— 规则书「套件内容」载体名 ↔ 库内卡类。
 - `convention/中英译名对照表.md` §二 —— 卡类封闭值域。
 - `.workbuddy/skills/battlecon-db-review/SKILL.md` —— 补录/核对/翻译的姊妹流程。
