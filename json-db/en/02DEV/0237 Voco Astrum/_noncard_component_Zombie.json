@@ -1,0 +1,12 @@
+{
+ "fighter": "Voco Astrum",
+ "name": "Zombie",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "kind": "Marker",
+ "effects": "",
+ "count": 6,
+ "shape": "Square",
+ "source": "Official Card (TTS Mod)",
+ "id": "023798"
+}

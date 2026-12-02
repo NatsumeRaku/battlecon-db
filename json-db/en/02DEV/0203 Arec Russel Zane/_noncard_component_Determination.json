@@ -1,0 +1,12 @@
+{
+ "fighter": "Arec Russel Zane",
+ "name": "Determination",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "kind": "Token",
+ "effects": "Stun Immunity.",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "020395"
+}

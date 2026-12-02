@@ -1,0 +1,12 @@
+{
+ "fighter": "Arec Russel Zane",
+ "name": "Hesitation",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "kind": "Token",
+ "effects": "Prevent Before and After.",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "020397"
+}

@@ -1,0 +1,12 @@
+{
+ "fighter": "Evil Hikaru",
+ "name": "Evil Wind",
+ "category": "Noncard Component",
+ "series": "SLO",
+ "kind": "Token",
+ "effects": "<i-sb>-1 Priority</i-sb>.",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "070696"
+}

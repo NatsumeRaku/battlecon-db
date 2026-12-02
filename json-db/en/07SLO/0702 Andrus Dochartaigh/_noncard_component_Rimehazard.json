@@ -1,0 +1,12 @@
+{
+ "fighter": "Andrus Dochartaigh",
+ "name": "Rimehazard",
+ "category": "Noncard Component",
+ "series": "SLO",
+ "kind": "Token",
+ "effects": "<i-sb>+0~1 Range</i-sb>, \"Hit: <b>Armor 2</b>.\"",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "070298"
+}

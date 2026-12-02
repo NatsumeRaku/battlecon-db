@@ -1,0 +1,12 @@
+{
+ "fighter": "Gaspar Geddon",
+ "name": "Clone",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "kind": "Marker",
+ "effects": "",
+ "count": 1,
+ "shape": "Square",
+ "source": "Official Card (TTS Mod)",
+ "id": "021498"
+}

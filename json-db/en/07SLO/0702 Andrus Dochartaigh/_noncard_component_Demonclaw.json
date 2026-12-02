@@ -1,0 +1,12 @@
+{
+ "fighter": "Andrus Dochartaigh",
+ "name": "Demonclaw",
+ "category": "Noncard Component",
+ "series": "SLO",
+ "kind": "Token",
+ "effects": "<i-sb>+2 Power</i-sb>, \"Hit: <i-sb>+1 Priority</i-sb> next beat.\"",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "070297"
+}

@@ -1,0 +1,12 @@
+{
+ "fighter": "Arec Russel Zane",
+ "name": "Mercy",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "kind": "Token",
+ "effects": "Prevent Hit and Damage.",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "020396"
+}
