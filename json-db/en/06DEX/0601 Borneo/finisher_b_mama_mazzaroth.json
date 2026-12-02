@@ -28,7 +28,8 @@
  "crest": "<star8-beta>",
  "linked": {
   "side": "back",
-  "file": "终结技_And_the_Kitchen_Sink_Mama_Mazzaroth.json",
+  "file": "finisher_a_and_the_kitchen_sink.json",
   "name": "And the Kitchen Sink"
- }
+ },
+ "id": "060113"
 }

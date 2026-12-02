@@ -28,7 +28,8 @@
  "crest": "<star8-alpha>",
  "linked": {
   "side": "front",
-  "file": "终结技_And_the_Kitchen_Sink_Mama_Mazzaroth_back.json",
+  "file": "finisher_b_mama_mazzaroth.json",
   "name": "Mama Mazzaroth"
- }
+ },
+ "id": "060114"
 }

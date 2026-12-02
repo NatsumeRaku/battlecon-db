@@ -14,9 +14,10 @@
  ],
  "stats": {
   "range": "+0",
-  "power": "+1",
-  "speed": "-1",
+  "power": "-1",
+  "speed": "+1",
   "guard": "+0"
  },
- "source": "Official Card (TTS Mod)"
+ "source": "Official Card (TTS Mod)",
+ "id": "060217"
 }
