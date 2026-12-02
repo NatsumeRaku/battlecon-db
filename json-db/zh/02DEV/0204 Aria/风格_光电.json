@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "光电",
+ "fighter": "咏叹",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "可选",
+   "text": "撤回任意数量的无人机,每撤回 1 个无人机就 <i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "可选",
+   "text": "将 1 个无人机放置到你的所在格。"
+  }
+ ],
+ "source": "Pending Verification"
+}

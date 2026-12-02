@@ -1,0 +1,26 @@
+{
+ "fighter": "克林海德·八",
+ "crest": "<yellow-hexagon>",
+ "name": "激毒",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "生效刺激剂上的数值（并非它们的急涌效果）加倍。"
+  },
+  {
+   "timing": "Start",
+   "condition": "2+ 生效刺激剂",
+   "text": "逼近 3。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

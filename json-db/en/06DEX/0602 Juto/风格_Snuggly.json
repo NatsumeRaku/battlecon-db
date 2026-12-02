@@ -1,0 +1,21 @@
+{
+ "fighter": "Juto",
+ "crest": "<green-tri-down>",
+ "name": "Snuggly",
+ "category": "Style",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "Hit: Regain 2 life."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

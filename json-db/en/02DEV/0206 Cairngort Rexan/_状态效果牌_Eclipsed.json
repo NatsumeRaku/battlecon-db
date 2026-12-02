@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Eclipsed",
+ "fighter": "Cairngort Rexan",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(For the rest of the duel, the Opponent's Styles have <i-sb>+0 Range</i-sb>, <i-sb>+0 Power</i-sb>, <i-sb>+0 Priority</i-sb>, and <i-sb>+0 Guard</i-sb> instead of their printed values.)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

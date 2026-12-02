@@ -1,0 +1,32 @@
+{
+ "category": "Style",
+ "name": "Diffusion",
+ "fighter": "Clinhyde Eight",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push 1-2. <b>Chip 2</b> if the Opponent is on an edge of the arena."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Deactivate a <i-sb>Stim</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Close as far as possible."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020809"
+}

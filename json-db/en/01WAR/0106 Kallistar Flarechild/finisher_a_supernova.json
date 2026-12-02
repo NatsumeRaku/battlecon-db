@@ -1,0 +1,28 @@
+{
+ "fighter": "Kallistar Flarechild",
+ "category": "Finisher",
+ "name": "Supernova",
+ "series": "WAR",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 10,
+  "speed": "9<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> You are eliminated."
+  }
+ ],
+ "flavor": "\"Fire within, consume my heart!\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_chain_destruction_back.json",
+  "name": "Chain of Destruction"
+ },
+ "id": "010605"
+}

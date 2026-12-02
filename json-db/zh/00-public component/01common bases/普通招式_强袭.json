@@ -1,0 +1,17 @@
+{
+ "category": "Standard Base",
+ "kit_name": "基础",
+ "name": "强袭",
+ "name_en": "Strike",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 3,
+  "guard": 5
+ },
+ "effects": [],
+ "source": "Official Rulebook",
+ "crest": "",
+ "fighter": "通用",
+ "series": "通用招式"
+}

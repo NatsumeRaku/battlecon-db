@@ -1,0 +1,34 @@
+{
+ "fighter": "Juto",
+ "category": "Finisher",
+ "series": "DEX",
+ "name": "And a Bag of Chips",
+ "flavor": "\"Gruuu!\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "Hit: Trash a Base from your hand face-down. The Opponent must guess that Base's name. Afterwards, reveal it. +4 Power if they guessed wrong."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "After: Recover all trashed Bases."
+  }
+ ],
+ "stats": {
+  "range": "1~4",
+  "power": 2,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "终结技_And_a_Bag_of_Chips_Ban_Hammer_back.json",
+  "name": "Ban Hammer"
+ }
+}

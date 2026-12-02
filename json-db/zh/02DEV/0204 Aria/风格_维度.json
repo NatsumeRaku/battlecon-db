@@ -1,0 +1,36 @@
+{
+ "category": "Style",
+ "name": "维度",
+ "fighter": "咏叹",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+2~4",
+  "power": "-1",
+  "speed": "+4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "对手获得眩晕免疫。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "距离 3",
+   "text": "<i-sb>+3 威力</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "推动或拉动 1。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "瞬移至任意格。"
+  }
+ ],
+ "source": "Pending Verification"
+}

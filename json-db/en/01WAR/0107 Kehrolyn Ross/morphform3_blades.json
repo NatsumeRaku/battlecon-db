@@ -1,0 +1,21 @@
+{
+ "category": "Form",
+ "name": "Blades",
+ "fighter": "Kehrolyn Ross",
+ "series": "WAR",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Range 1:</r-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“So then, it is to be war between us?”",
+ "id": "010714"
+}

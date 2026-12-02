@@ -1,0 +1,18 @@
+{
+ "category": "Fate Card",
+ "name": "Exaltus the Untenable",
+ "fighter": "Raritti",
+ "series": "SLO",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "flavor": "“Prepare yourself for obliteration, mortal!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Flip:</b> <i-sb>+5 Power</i-sb> next beat if you have 6 active <i-sb>Fates</i-sb>. Otherwise, <i-sb>+2 Power</i-sb> next beat."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071220"
+}

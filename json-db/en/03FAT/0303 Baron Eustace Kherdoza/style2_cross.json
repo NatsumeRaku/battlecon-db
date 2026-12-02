@@ -1,0 +1,27 @@
+{
+ "fighter": "Eustace",
+ "crest": "<gray-moon>",
+ "name": "Cross",
+ "category": "Unique Base",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance <i-sb>1-2</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat <i-sb>1</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030307"
+}

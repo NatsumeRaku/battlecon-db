@@ -1,0 +1,22 @@
+{
+ "fighter": "Andrus",
+ "crest": "<green-tri-down>",
+ "name": "Falling",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 3. <i-sb>Armor 3</i-sb> if you Advanced past the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070209"
+}

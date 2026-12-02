@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Hooked",
+ "fighter": "Gerard Mantraga",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat as far as possible."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Pull 1 per damage dealt, as far as possible."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021509"
+}

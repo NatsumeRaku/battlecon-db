@@ -1,0 +1,21 @@
+{
+ "fighter": "Borneo",
+ "crest": "<orange-pentagon>",
+ "name": "Petulant",
+ "category": "Style",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "You cannot be Pushed or Pulled."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Vital Silver Infusion",
+ "fighter": "Clinhyde Eight",
+ "series": "DEV",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity, Ignore Guard"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have Armor 3."
+  }
+ ],
+ "flavor": "\"It's only a half-life, but I'll take what I can get!\"",
+ "source": "Official Card",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_ritherwhyte_back.json",
+  "name": "Ritherwhyte Infusion"
+ },
+ "id": "020805"
+}

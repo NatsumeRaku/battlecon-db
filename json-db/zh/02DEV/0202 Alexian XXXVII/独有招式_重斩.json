@@ -1,0 +1,32 @@
+{
+ "fighter": "亚历克希安三十七世",
+ "crest": "<gray-moon>",
+ "name": "重斩",
+ "category": "Unique Base",
+ "series": "DEV",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "眩晕免疫,<b>护甲 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "可选：",
+   "text": "<r-b>命中：</r-b>推动 1-3。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>回收 <i-sb>1 骑士精神</i-sb>。"
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 2,
+  "guard": "<stun-shield>"
+ },
+ "source": "Pending Verification"
+}

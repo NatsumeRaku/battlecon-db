@@ -1,0 +1,28 @@
+{
+ "fighter": "Alumis",
+ "crest": "<orange-pentagon>",
+ "name": "Sinister",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat <i-sb>1~2</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Teleport to the Shadow's space.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030107"
+}

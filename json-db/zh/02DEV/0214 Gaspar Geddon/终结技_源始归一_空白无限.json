@@ -1,0 +1,55 @@
+{
+ "category": "Finisher (Double-sided)",
+ "name": "",
+ "name_zh": {
+  "alpha": "源始归一",
+  "beta": "空白无限"
+ },
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "crest": {
+  "alpha": "<star8-alpha>",
+  "beta": "<star8-beta>"
+ },
+ "stats": {
+  "alpha": {
+   "range": 1,
+   "power": 5,
+   "speed": "8<initiative>",
+   "guard": 0
+  },
+  "beta": {
+   "range": "1~6",
+   "power": 1,
+   "speed": "3<initiative>",
+   "guard": 0
+  }
+ },
+ "effects": {
+  "alpha": [
+   {
+    "timing": "Reveal",
+    "condition": "二重生效",
+    "text": "克隆复制本攻击，而不是执行它的攻击组合。"
+   },
+   {
+    "timing": "Hit",
+    "condition": "",
+    "text": "推动或拉动 1-2。"
+   }
+  ],
+  "beta": [
+   {
+    "timing": "Ongoing",
+    "condition": "",
+    "text": "无视韧性。"
+   },
+   {
+    "timing": "Hit",
+    "condition": "对手被眩晕",
+    "text": "从对手的弃牌堆拿起 2 张招式。从你的弃牌堆拿起 2 张招式。"
+   }
+  ]
+ },
+ "source": "Official Card"
+}

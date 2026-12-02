@@ -1,0 +1,27 @@
+{
+ "category": "Unique Base",
+ "name": "Aegis",
+ "fighter": "Eligor Larington",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> +X Power. X is the printed Power of the Opponent's Style and Base. (It does not copy a Finisher's Power.)"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Armor 1 per Vengeance anted."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021111"
+}

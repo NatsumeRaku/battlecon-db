@@ -1,0 +1,18 @@
+{
+ "fighter": "Raritti",
+ "crest": "",
+ "name": "Archmage Adept Elco",
+ "category": "Fate Card",
+ "series": "SLO",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Flip: <i-sb>+2 Priority</i-sb> next beat per adjacent active <i-sb>Fate</i-sb>."
+  }
+ ],
+ "stats": {},
+ "flavor": "“Behold! A power even more mysterious!”",
+ "source": "Official Card (TTS Mod)",
+ "id": "071216"
+}

@@ -1,0 +1,38 @@
+{
+ "fighter": "Kai",
+ "crest": "<star8-beta>",
+ "name": "FINAL SACRIFICE",
+ "category": "Finisher",
+ "series": "WAN",
+ "flavor": "Be sealed forever more!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "5 Functions Active",
+   "text": "<gy-b>Reveal, 5 <i-sb>Functions</i-sb> Active:</gy-b> <i-sb>+15 Power</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "Perplexed",
+   "text": "<bl-b>Before, <i-sb>Perplexed</i-sb>:</bl-b> <i-sb>+3 Power</i-sb> per <i-sb>Function</i-sb> deactivated during ante."
+  }
+ ],
+ "stats": {
+  "range": "1~3",
+  "power": 0,
+  "speed": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_collapsible_box.json",
+  "name": "Collapsible Box"
+ },
+ "id": "050605b"
+}

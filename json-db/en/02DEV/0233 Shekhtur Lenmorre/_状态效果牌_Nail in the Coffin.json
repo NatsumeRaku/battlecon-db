@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Nail in the Coffin",
+ "fighter": "Shekhtur Lenmorre",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(<b>Ignore Guard</b>, <b>Ignore Armor</b>)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

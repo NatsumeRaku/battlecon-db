@@ -1,0 +1,18 @@
+{
+ "fighter": "Raritti",
+ "crest": "",
+ "name": "Detective British",
+ "category": "Fate Card",
+ "series": "SLO",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Flip: Look at the face side of two inactive <i-sb>Fates</i-sb> in your Spread."
+  }
+ ],
+ "stats": {},
+ "flavor": "“Cheerio, old boy!”",
+ "source": "Official Card (TTS Mod)",
+ "id": "071212"
+}

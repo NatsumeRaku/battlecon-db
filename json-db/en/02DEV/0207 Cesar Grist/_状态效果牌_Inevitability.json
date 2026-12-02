@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Inevitability",
+ "fighter": "Cesar Grist",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "shield"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(<b>Armor 2</b>)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,33 @@
+{
+ "fighter": "Amon",
+ "crest": "",
+ "name": "DAMAGE CONTROL",
+ "category": "Unique Ability",
+ "series": "TRI",
+ "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits.",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Activate Code White (Lvl 0). Your other Danger Levels are inactive."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Raise your Danger Level by activating the next one in this sequence (White → Green > Yellow > Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow > Green > White)."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040101b"
+}

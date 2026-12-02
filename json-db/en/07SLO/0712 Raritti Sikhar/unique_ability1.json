@@ -1,0 +1,33 @@
+{
+ "fighter": "Raritti",
+ "crest": "",
+ "name": "Heart of the Cards",
+ "category": "Unique Ability",
+ "series": "SLO",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Shuffle your Fate Deck and deal 6 of these cards in a line inactive.Those cards are your Spread. The rest remain inactive in your Fate Deck. Activate one of the Fates in your Spread (but do not perform its Flip Trigger)."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Activate a Fate in your Spread. If you do, perform its Flip Trigger. After this, if 6 Fates are active, shufle all Fates from your Spread, except the one you just activated, into your Fate Deck. Then, deal 5 new cards in a line into your Spread, in whichever positions you choose. They are inactive."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Raritti and Opponents cannot look at the face sides of her inactive Fates or the cards remaining in her Fate Deck unless told to do so. Raritti cannot rearrange her Fates unless told to do so."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "071201b",
+ "mechanic_summary": "Raritti's Fate Cards introduce a random element to gameplay. Use her styles to mitigate the unpredictable nature of the random Fate Deck!"
+}

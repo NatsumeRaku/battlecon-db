@@ -1,0 +1,27 @@
+{
+ "fighter": "亚历克希安三十七世",
+ "crest": "<yellow-hexagon>",
+ "name": "全力",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "<b>无视护甲</b>;不能被推动或拉动。",
+   "condition": ""
+  },
+  {
+   "timing": "Start",
+   "text": "前进 1。",
+   "optional": true,
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+3"
+ },
+ "source": "Pending Verification"
+}

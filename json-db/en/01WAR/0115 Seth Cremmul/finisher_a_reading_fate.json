@@ -1,0 +1,33 @@
+{
+ "fighter": "Seth Grewmul",
+ "category": "Finisher",
+ "name": "Reading Fate",
+ "series": "WAR",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Ignore Guard</b>, <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat."
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_fortune_buster_back.json",
+  "name": "Fortune Buster"
+ },
+ "id": "011505"
+}

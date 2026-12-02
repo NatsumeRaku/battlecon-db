@@ -1,0 +1,33 @@
+{
+ "fighter": "Kora",
+ "crest": "<star8-alpha>",
+ "name": "Desert Rose",
+ "category": "Finisher",
+ "series": "WAN",
+ "flavor": "Feel the desert's embrace...",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Avoid attacks with <i-sb>Priority 5+</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Regain all <i-sb>Thorns</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_queen_pain_back.json",
+  "name": "QUEEN OF PAIN"
+ },
+ "id": "050708"
+}

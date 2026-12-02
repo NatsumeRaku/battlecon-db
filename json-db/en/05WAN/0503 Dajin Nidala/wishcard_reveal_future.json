@@ -1,0 +1,18 @@
+{
+ "category": "Wish Card",
+ "name": "Reveal My Future!",
+ "fighter": "Dajin",
+ "series": "WAN",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Behold, the future is revealed!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Granted:</b> Look at Dajiin's attack pair (<i>do not perform Reveal triggers yet</i>). You may put it into his Discard Pile 1. If you did, Dajiin sets a new attack pair."
+  }
+ ],
+ "source": "Official Card",
+ "id": "050314"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "Jager",
+ "crest": "<red-diamond>",
+ "name": "Menacing",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Stun Immunity</i-sb>, <b>Ignore Guard</b>, <b>Ignore Armor</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base's name matches a Base name in your Discard Piles",
+   "text": "<g-b>Start, the Opponent's Base's name matches a Base name in your Discard Piles:</g-b> Become <b>Active Player</b>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030506"
+}

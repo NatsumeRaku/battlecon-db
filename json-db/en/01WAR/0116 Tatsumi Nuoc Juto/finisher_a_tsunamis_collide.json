@@ -1,0 +1,33 @@
+{
+ "fighter": "Tatsumi Nuoc & Juto",
+ "category": "Finisher",
+ "name": "Tsunamis Collide",
+ "series": "WAR",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "This attack does not hit Opponents Adjacent to <i-sb>Juto</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "the Opponent between Tatsumi and Juto",
+   "text": "<gy-b>Reveal, the Opponent between Tatsumi and Juto:</gy-b> <i-sb>+3 Power</i-sb> and <i-sb>+2 Priority</i-sb> per space between you and Juto."
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_guardian_xandjinn_back.json",
+  "name": "Guardian Xandjinn"
+ },
+ "id": "011605"
+}

@@ -1,0 +1,18 @@
+{
+ "category": "Form",
+ "name": "Immortality",
+ "fighter": "Hepzibah Culotre",
+ "series": "WAR",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 2</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“Life and death are mere forces—tools to be bent to our will.”",
+ "id": "010413"
+}

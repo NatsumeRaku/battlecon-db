@@ -1,0 +1,22 @@
+{
+ "fighter": "Baenvier",
+ "crest": "<red-diamond>",
+ "name": "Curse",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> The Opponent has <i-sb>+4 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030206"
+}

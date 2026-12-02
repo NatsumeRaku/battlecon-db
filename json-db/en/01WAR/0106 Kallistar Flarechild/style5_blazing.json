@@ -1,0 +1,27 @@
+{
+ "fighter": "Kallistar Flarechild",
+ "crest": "<blue-circle>",
+ "name": "Blazing",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Elemental",
+   "text": "<gy-b>Reveal, Elemental:</gy-b> <i-sb>+0~1 Range</i-sb> and <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "Human",
+   "text": "<bl-b>After, Human:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010610"
+}

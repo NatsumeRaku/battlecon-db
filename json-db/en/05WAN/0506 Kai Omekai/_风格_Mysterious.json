@@ -1,0 +1,26 @@
+{
+ "fighter": "Kai",
+ "crest": "<green-tri-down>",
+ "name": "Mysterious",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Ignore Guard, Ignore Armor</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Perplexed",
+   "text": "<gy-b>Reveal, <i-sb>Perplexed</i-sb>:</gy-b> <i-sb>+3 Guard</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

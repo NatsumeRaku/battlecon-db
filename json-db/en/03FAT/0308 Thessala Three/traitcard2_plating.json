@@ -1,0 +1,33 @@
+{
+ "fighter": "Thessala",
+ "crest": "<gray-moon>",
+ "name": "Plating",
+ "category": "Trait Card",
+ "series": "FAT",
+ "flavor": "“Nothing can stop me now!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "text": "<i-sb>+2 Guard</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "text": "<i-sb>+2 Guard</i-sb>, <b>Armor 1</b>"
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "text": "<i-sb>+2 Guard</i-sb>, <b>Armor 2</b>, you cannot be Pushed or Pulled."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030813"
+}

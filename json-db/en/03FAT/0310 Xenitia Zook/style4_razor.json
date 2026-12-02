@@ -1,0 +1,27 @@
+{
+ "fighter": "Xenitia",
+ "crest": "<green-tri-down>",
+ "name": "Razor",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Vulnerable</i-sb> (The Opponent ignores your Guard and Armor)."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> <b>Chip ⚙</b>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "031009"
+}

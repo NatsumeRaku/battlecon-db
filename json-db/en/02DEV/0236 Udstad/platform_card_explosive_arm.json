@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Explosive Arm",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "2<initiative>",
+  "guard": 5
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Break:</i-sb> Inflict 2 Damage to each Opponent."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

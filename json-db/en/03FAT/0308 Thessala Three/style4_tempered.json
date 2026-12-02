@@ -1,0 +1,22 @@
+{
+ "fighter": "Thessala",
+ "crest": "<green-tri-down>",
+ "name": "Tempered",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per <b>Trait</b> with <i-sb>3+ Trackers</i-sb> on it."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030809"
+}

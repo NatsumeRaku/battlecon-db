@@ -1,0 +1,38 @@
+{
+ "category": "Finisher",
+ "name": "Restoring Control",
+ "fighter": "Neuromille Kei",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "X",
+  "power": 1,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"I must confess to feeling a tad parched, dear fellow...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "X is a space containing <i-sb>Gel</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+3 Power</i-sb> per <i-sb>Gel</i-sb> in the Opponent's space."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Withdraw all <i-sb>Gel</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_dehydrate.json",
+  "name": "Dehydrate"
+ },
+ "id": "022706b"
+}

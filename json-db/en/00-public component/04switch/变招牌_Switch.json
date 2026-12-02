@@ -1,0 +1,25 @@
+{
+ "fighter": "通用",
+ "crest": "<purple-star>",
+ "name": "Switch",
+ "category": "Switch Card",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Spend Force equal to your life to replace your attack with your Finisher, trash this card, and pick up your Base."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Regain a Force. You may switch your Finisher."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

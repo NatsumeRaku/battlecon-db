@@ -1,0 +1,20 @@
+{
+ "fighter": "Havoc",
+ "name": "Unyielding Stone",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": "0<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Havoc cannot be Pushed or Pulled if this Platform is unbroken."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

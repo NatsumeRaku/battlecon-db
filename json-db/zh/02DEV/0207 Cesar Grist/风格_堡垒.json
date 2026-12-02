@@ -1,0 +1,32 @@
+{
+ "fighter": "塞萨尔·格里斯特",
+ "crest": "<red-diamond>",
+ "name": "堡垒",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "你不能被推动或拉动。"
+  },
+  {
+   "timing": "Start",
+   "condition": "距离 1~2",
+   "text": "推动 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "前进或后退 1-2。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+2"
+ },
+ "source": "Official Card"
+}

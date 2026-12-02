@@ -1,0 +1,28 @@
+{
+ "name": "Magdelina's",
+ "name_zh": "玛格莉娜的",
+ "fighter": "Twilight Magdelina",
+ "category": "Platform Card",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "3<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>展示：</gy-b>每有一个解放<i-sb>英灵</i-sb>，本攻击就 <i-sb>+1 韧性</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1-2。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

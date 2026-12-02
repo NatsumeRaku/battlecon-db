@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Dispelling Error",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(Next beat, prevent all of the Opponent's <g-b>Start</g-b>, <bl-b>Before</bl-b>, <r-b>Hit</r-b>, <r-b>Damage</r-b>, and <bl-b>After</bl-b> triggers.)</i>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

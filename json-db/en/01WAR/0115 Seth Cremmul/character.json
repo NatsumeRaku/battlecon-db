@@ -1,0 +1,29 @@
+{
+ "name": "Seth Cremmul",
+ "name_zh": "塞斯·克雷穆尔",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Oracle",
+ "archetype": "",
+ "level": "",
+ "mechanic_summary": "",
+ "mechanic_name": "Foresight",
+ "card_list": [
+  "unique_base_omen|011511.json",
+  "unique_ability|011501b.json",
+  "_状态效果牌_Clarity.json",
+  "finisher_a_reading_fate|011505.json",
+  "style3_compelling|011508.json",
+  "style1_fools|011506.json",
+  "style4_mimics|011509.json",
+  "style2_vanishing|011507.json",
+  "style5_wyrding|011510.json",
+  "finisher_b_fortune_buster_back|011505b.json"
+ ],
+ "id": "0115",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Seth",
+ "full_name_en": "Seth Cremmul",
+ "title_en": "Oracle"
+}

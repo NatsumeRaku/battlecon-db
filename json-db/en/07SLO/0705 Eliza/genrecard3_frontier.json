@@ -1,0 +1,24 @@
+{
+ "fighter": "Eliza",
+ "crest": "<gray-moon>",
+ "name": "The Frontier",
+ "category": "Genre Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Pull 0-3, as far as possible. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "you are not stunned",
+   "text": "<g-b>End, Optional, you are not stunned:</g-b> Advance or Retreat 1-2. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070514"
+}

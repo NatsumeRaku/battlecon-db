@@ -1,0 +1,21 @@
+{
+ "category": "Style",
+ "name": "重复",
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "二重失效，克隆所在格未被占据",
+   "text": "激活二重，并将本攻击的招式移动到二重上。克隆变为在本攻击步骤结束后执行二重的攻击组合的一名友方斗士。"
+  }
+ ],
+ "source": "Official Card"
+}

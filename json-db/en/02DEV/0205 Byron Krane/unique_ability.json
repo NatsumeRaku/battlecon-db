@@ -1,0 +1,34 @@
+{
+ "fighter": "Byron Krane",
+ "category": "Unique Ability",
+ "name": "Soulbound Mask",
+ "series": "DEV",
+ "source": "Official Card (TTS Mod)",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have a Mask for every 4 life you begin with (round down, use additional counters if necessary). Trash any excess Masks."
+  },
+  {
+   "timing": "When",
+   "condition": "you take damage",
+   "text": "<p-b>When you take damage,</p-b> deplete a Mask.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Your life becomes 3 times the number of Masks you hold, to a minimum of 1."
+  }
+ ],
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "020501b",
+ "mechanic_summary": "Byron has 5 Mask Counters, which alter his current life each beat. He loses one Mask each time he takes damage."
+}

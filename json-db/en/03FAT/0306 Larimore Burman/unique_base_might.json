@@ -1,0 +1,27 @@
+{
+ "fighter": "Larimore",
+ "crest": "<gray-moon>",
+ "name": "Might",
+ "category": "Unique Base",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Firepower</i-sb> for <i-sb>+1 Power</i-sb> each."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible."
+  }
+ ],
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "speed": 3,
+  "guard": 3
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030611"
+}

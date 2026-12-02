@@ -1,0 +1,32 @@
+{
+ "fighter": "Rin",
+ "crest": "<orange-pentagon>",
+ "name": "Nimblest",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Close 2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Spend <i-sb>0-2</i-sb> <i-sb>Frost</i-sb> for <i-sb>+1 Power</i-sb> each."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "023107"
+}

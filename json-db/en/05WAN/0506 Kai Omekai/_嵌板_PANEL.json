@@ -1,0 +1,13 @@
+{
+ "fighter": "Kai",
+ "crest": "",
+ "name": "PANEL",
+ "category": "Function Card",
+ "series": "WAN",
+ "flavor": "“A simple shift, but unveiling such possibilities.”",
+ "effects": [],
+ "stats": {
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "破剑者",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 5,
+  "guard": 0
+ },
+ "flavor": "That's so busted",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "对手 <i-sb>-2 威力</i-sb>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "移动 1"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

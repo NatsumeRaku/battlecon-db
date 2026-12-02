@@ -1,0 +1,26 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "杀一儆百",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 2,
+  "speed": "4<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>停用最多 4 名佣兵，每停用 1 名就 +2 威力。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_天降横财.json",
+  "name": "天降横财"
+ }
+}

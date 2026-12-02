@@ -1,0 +1,31 @@
+{
+ "fighter": "Trias",
+ "crest": "",
+ "name": "Trias Blackwind",
+ "category": "Fighter",
+ "series": "TRI",
+ "effects": [],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "card_list": [
+  "unique_base_ballad|040811.json",
+  "unique_ability|040801b.json",
+  "finisher_a_jetstream|040805.json",
+  "style1_awesome|040806.json",
+  "style4_epic|040809.json",
+  "style3_outrageous|040808.json",
+  "style2_resounding|040807.json",
+  "style5_spoony|040810.json",
+  "_饰品牌_+FromtheHeavens.json",
+  "_饰品牌_+WithStyle.json",
+  "_饰品牌_+oftheAges.json",
+  "beginningembellishmentcard3_perfectly|040814.json",
+  "beginningembellishmentcard1_super|040812.json",
+  "beginningembellishmentcard2_truly|040813.json",
+  "finisher_b_black_wind_back|040805b.json"
+ ],
+ "name_en": "Trias Blackwind",
+ "title": "The One and Only",
+ "name_zh": "特里亚斯·黑风",
+ "id": "0408"
+}

@@ -1,0 +1,25 @@
+{
+ "fighter": "Merjoram Alexian",
+ "crest": "",
+ "name": "Merjoram Alexian",
+ "category": "Fighter",
+ "series": "SLO",
+ "effects": [],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "card_list": [
+  "unique_base_warhammer|071011.json",
+  "unique_ability1|071001b.json",
+  "tacticscard1_press_attack|071012.json",
+  "tacticscard2_ready_defenses|071013.json",
+  "finisher_a_foehammer|071005.json",
+  "style5_crown|071010.json",
+  "style1_golden|071006.json",
+  "style3_questing|071008.json",
+  "style2_royal|071007.json",
+  "style4_warrior|071009.json",
+  "finisher_b_blitzhammer_back|071005b.json"
+ ],
+ "name_zh": "梅乔拉姆·亚历克希安",
+ "id": "0710"
+}

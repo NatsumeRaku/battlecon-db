@@ -1,0 +1,29 @@
+{
+ "fighter": "Tatsumi Nuoc & Juto",
+ "crest": "<blue-circle>",
+ "name": "Wave",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After, Optional:</bl-b> Shift <i-sb>Juto</i-sb> 1-6 towards the edge of the arena behind the Opponent.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+2~4",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011610"
+}

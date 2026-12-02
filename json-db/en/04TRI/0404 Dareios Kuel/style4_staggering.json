@@ -1,0 +1,22 @@
+{
+ "fighter": "Dareios",
+ "crest": "<green-tri-down>",
+ "name": "Staggering",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1. Perform this effect an additional time per damage taken."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040409"
+}

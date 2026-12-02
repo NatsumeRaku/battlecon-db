@@ -1,0 +1,33 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "摔麦",
+ "stats": {
+  "range": "2~6",
+  "power": 0,
+  "speed": 5,
+  "guard": 0
+ },
+ "flavor": "Oooooh Snap!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>无视韧性</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "嘲讽对手角色",
+   "text": "<i-sb>+1 威力</i-sb>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "移动 1"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

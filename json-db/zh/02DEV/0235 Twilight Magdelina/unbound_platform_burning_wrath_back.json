@@ -1,0 +1,36 @@
+{
+ "fighter": "暮色之玛格莉娜",
+ "name": "金刚怒目",
+ "category": "Unbound Platform Card",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "0~1",
+  "power": 1,
+  "speed": "3<initiative>",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "不可击破"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "本攻击从<i-sb>圣凯尔布兰</i-sb>的标记物处结算距离。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>玛格莉娜获得<b><b>护甲 3</b></b>。"
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "spirit_platform_saint_kelbran.json",
+  "name": "圣凯尔布兰的"
+ }
+}

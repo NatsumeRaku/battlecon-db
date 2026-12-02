@@ -1,0 +1,28 @@
+{
+ "fighter": "Zaamassal Kett",
+ "series": "WAR",
+ "source": "Official Card (TTS Mod)",
+ "crest": "<blue-circle>",
+ "name": "Warped",
+ "category": "Style",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After, Optional:</bl-b> Become <i-sb>Distorted</i-sb>.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "id": "011810"
+}

@@ -1,0 +1,23 @@
+{
+ "category": "Almighty Base",
+ "kit_name": "无限",
+ "name": "奔袭",
+ "name_en": "Rush",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 5,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "前进 1-4。"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<orange-pentagon>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

@@ -1,0 +1,28 @@
+{
+ "fighter": "Kimbhe",
+ "crest": "<gray-moon>",
+ "name": "Caster",
+ "category": "Unique Base",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Stun Immunity</i-sb>, X is on the <i-sb>Staff</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, Optional:</g-b> Place the <i-sb>Staff</i-sb> in any space.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "X",
+  "power": 5,
+  "speed": 1,
+  "guard": "St."
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040911"
+}

@@ -1,0 +1,10 @@
+{
+ "fighter": "Juto",
+ "name": "Bases",
+ "category": "Reference Card",
+ "series": "DEX",
+ "effects": "Ignore Guard / Start: Advance 1. (1/1/6/0); The Opponent cannot enter spaces adjacent to you. (2/3/5/0); Whenever you take damage, +1 Power per damage taken. (1~2/1/0/6); Before: Advance 1. Hit, Optional: Pull 1. (1~2/3/5/3); Hit, Choose One: Pull 1-2. / Armor 2. (2~6/3/3/5); Hit: Push 1. (1~2/3/4/3). 7th (Whirlpool: Start: Pull 1. After, Optional: Advance or Retreat 1-4. 1~2/3/3/0) printed on map side.",
+ "source": "Official Card (TTS Mod)",
+ "crest": "",
+ "stats": {}
+}

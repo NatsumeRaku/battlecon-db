@@ -1,0 +1,24 @@
+{
+ "fighter": "Eliza",
+ "crest": "<gray-moon>",
+ "name": "The Wonder",
+ "category": "Genre Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> +2 <i-sb>Power</i-sb> next beat. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> +2 <i-sb>Priority</i-sb> next beat. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070515"
+}

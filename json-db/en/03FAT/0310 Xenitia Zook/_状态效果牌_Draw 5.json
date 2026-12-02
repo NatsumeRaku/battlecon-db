@@ -1,0 +1,22 @@
+{
+ "fighter": "Xenitia",
+ "crest": "",
+ "name": "Draw 5",
+ "category": "Status Effect",
+ "series": "FAT",
+ "flavor": "Do I dare it? Has my life become merely a weapon?",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>⚙</i-sb> = <i-sb>5</i-sb>"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)"
+}

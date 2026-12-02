@@ -1,0 +1,34 @@
+{
+ "category": "Finisher",
+ "name": "Deathtrap",
+ "fighter": "Malandrax Mecchi",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Let's see what's behind door number 2...\"",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you Spring a Trap",
+   "background": "Gray Bar",
+   "text": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, inflict 6 damage and avoid attacks."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Teleport to any space."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_plots_within.json",
+  "name": "Plots Within Plots"
+ },
+ "id": "022406b"
+}

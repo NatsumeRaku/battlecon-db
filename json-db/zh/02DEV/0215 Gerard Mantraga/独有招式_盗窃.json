@@ -1,0 +1,26 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "盗窃",
+ "category": "Unique Base",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>拉动 1。前进 1。若你前进越过对手，+3 威力。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>伤害：</r-b>回收 2 金币。"
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": 3,
+  "guard": 3
+ },
+ "crest": "<gray-moon>"
+}

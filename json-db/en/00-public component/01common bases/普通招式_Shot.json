@@ -1,0 +1,15 @@
+{
+ "fighter": "通用",
+ "crest": "",
+ "name": "Shot",
+ "category": "Standard Base",
+ "series": "通用招式",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "speed": "2<initiative>",
+  "guard": 2
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

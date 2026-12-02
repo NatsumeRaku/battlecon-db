@@ -1,0 +1,22 @@
+{
+ "fighter": "Vanaah Kalmor",
+ "series": "WAR",
+ "source": "Official Card (TTS Mod)",
+ "crest": "<yellow-hexagon>",
+ "name": "Reaping",
+ "category": "Style",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <b>Chip 2</b>. Perform the Recycle trigger on your Unique Ability."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "id": "011708"
+}

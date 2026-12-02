@@ -1,0 +1,22 @@
+{
+ "fighter": "Kehrolyn Ross",
+ "crest": "<blue-circle>",
+ "name": "Exoskeletal",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<i-sb>Morph</i-sb>: <i-sb>Exoskeleton</i-sb>. <b>Armor 2</b>. You cannot be Pushed or Pulled."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010710"
+}

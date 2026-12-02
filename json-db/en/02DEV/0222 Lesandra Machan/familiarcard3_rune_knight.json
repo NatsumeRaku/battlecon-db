@@ -1,0 +1,24 @@
+{
+ "category": "Familiar Card",
+ "name": "Rune Knight",
+ "fighter": "Lesandra Machan",
+ "series": "DEV",
+ "crest": "",
+ "stats": {},
+ "blood_cost": 5,
+ "flavor": "By the blood of the dead god do I bind thee!",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "你被命中时",
+   "text": "When you are hit, gain 2 Blood."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>Ante:</o-b> Trash this for <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022216"
+}

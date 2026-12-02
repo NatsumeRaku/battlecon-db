@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Synchro Merge",
+ "fighter": "Aria",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "speed": 6,
+  "guard": 0
+ },
+ "flavor": "\"Upgrade complete!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 3</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Trash any number of <i-sb>Droids</i-sb> in the Arena or from your Supply for <i-sb>+1 Power</i-sb> and <i-sb>+1 Guard</i-sb> each for the rest of the duel."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_laser_lattice.json",
+  "name": "Laser Lattice"
+ },
+ "id": "020405b"
+}

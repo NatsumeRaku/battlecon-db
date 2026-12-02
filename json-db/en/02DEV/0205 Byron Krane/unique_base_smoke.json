@@ -1,0 +1,27 @@
+{
+ "category": "Unique Base",
+ "name": "Smoke",
+ "fighter": "Byron Krane",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~5",
+  "power": 2,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "This attack's Range is 1~5 and is not modified by any other effect or your Style."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020511"
+}

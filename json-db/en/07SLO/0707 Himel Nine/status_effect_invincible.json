@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Invincible",
+ "fighter": "Himel Nine",
+ "series": "SLO",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot be dealt damage or affected by attacks. <b-b>Ante:</b> Spend 1 Life to become <i-sb>Invincible</i-sb>."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

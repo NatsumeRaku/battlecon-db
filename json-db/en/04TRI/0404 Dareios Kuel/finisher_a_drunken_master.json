@@ -1,0 +1,33 @@
+{
+ "fighter": "Dareios",
+ "crest": "<star8-alpha>",
+ "name": "Drunken Master",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "And for one moment, everything seems to align so completely.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Triggers on your active <i-sb>Drinks</i-sb> are <i-sb>Optional</i-sb> this beat."
+  },
+  {
+   "timing": "Before",
+   "condition": "1+ active <i-sb>Drinks</i-sb>",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1. Perform this effect an additional time for each active <i-sb>Drink</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "speed": "4<initiative>",
+  "guard": 4
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_extraordinaire_back.json",
+  "name": "Extraordinaire Ether"
+ },
+ "id": "040405"
+}

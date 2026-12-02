@@ -1,0 +1,21 @@
+{
+ "fighter": "Borneo",
+ "crest": "<green-tri-down>",
+ "name": "Clumsy",
+ "category": "Style",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "Hit: The Opponent gains Stun Immunity."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

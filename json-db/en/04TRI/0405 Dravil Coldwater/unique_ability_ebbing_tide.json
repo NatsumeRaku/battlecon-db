@@ -1,0 +1,28 @@
+{
+ "fighter": "Dravil",
+ "crest": "",
+ "name": "EBBING TIDE",
+ "category": "Unique Ability",
+ "series": "TRI",
+ "mechanic_summary": "Dravil has an Ice and a Steam Form, determined by which side of the arena he is on. His attacks change depending on which Form he is in, SO use his mobility to set up the perfect attack!",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Place the Ice Marker on the edge of the arena behind Dravil, and the Steam Marker on the edge of the arena in front of him."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Dravil's Ice trigeers activate ifhe is closer to the Ice Marker than the Opponent. Dravil's Steam triggers activate ifhe is closer to the Steam Marker than the Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040501b"
+}

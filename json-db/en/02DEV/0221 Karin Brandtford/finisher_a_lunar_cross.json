@@ -1,0 +1,28 @@
+{
+ "category": "Finisher",
+ "name": "Lunar Cross",
+ "fighter": "Karin Brandtford",
+ "series": "DEV",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 6,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"There's no escape now…\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_red_moon_back.json",
+  "name": "Red Moon Rage"
+ },
+ "id": "022107"
+}

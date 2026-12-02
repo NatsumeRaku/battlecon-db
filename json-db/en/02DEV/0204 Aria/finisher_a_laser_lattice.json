@@ -1,0 +1,28 @@
+{
+ "category": "Finisher",
+ "name": "Laser Lattice",
+ "fighter": "Aria",
+ "series": "DEV",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"As it turns out, they all have lasers too!\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-3. +2 Power each time the opponent leaves a Droid's space."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_synchro_merge_back.json",
+  "name": "Synchro Merge"
+ },
+ "id": "020405"
+}

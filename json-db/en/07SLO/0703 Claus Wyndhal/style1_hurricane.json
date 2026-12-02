@@ -1,0 +1,28 @@
+{
+ "fighter": "Claus & Wyndhal",
+ "crest": "<red-diamond>",
+ "name": "Hurricane",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Advance 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070306"
+}

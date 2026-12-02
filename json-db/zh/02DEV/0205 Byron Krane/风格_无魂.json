@@ -1,0 +1,31 @@
+{
+ "fighter": "拜伦·克兰",
+ "crest": "<yellow-hexagon>",
+ "name": "无魂",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "眩晕免疫。防止所有将要受到的伤害。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "距离 1",
+   "text": "<i-sb>+2 威力</i-sb>,<b>削命 2</b>。"
+  },
+  {
+   "timing": "End",
+   "text": "消耗 <i-sb>1 假面</i-sb>。若你无法做到,你被消灭。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-4",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card"
+}

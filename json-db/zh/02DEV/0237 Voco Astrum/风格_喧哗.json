@@ -1,0 +1,26 @@
+{
+ "fighter": "沃客·巨星",
+ "crest": "<orange-pentagon>",
+ "name": "喧哗",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>开始：</g-b>后退 1-2。若你在本次移动后位于包含<i-sb>丧尸</i-sb>的格，获得<b><b>护甲 2</b></b>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>将 <i-sb>1 丧尸</i-sb>放置到任意格。"
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

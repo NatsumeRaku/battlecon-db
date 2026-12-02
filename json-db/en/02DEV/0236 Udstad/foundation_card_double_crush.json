@@ -1,0 +1,25 @@
+{
+ "fighter": "Udstad",
+ "name": "Double Crush",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "1~3",
+  "power": 5,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Unbreakable</i-sb> (this attack is no longer stunned and cannot be stunned. Do not perform <i-sb>Break</i-sb> Triggers)."
+  },
+  {
+   "timing": "Before",
+   "condition": "Choose One",
+   "text": "<bl-b>Before, Choose One:</bl-b> Return another unrevealed Foundation to your hand. / Return this to your hand."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

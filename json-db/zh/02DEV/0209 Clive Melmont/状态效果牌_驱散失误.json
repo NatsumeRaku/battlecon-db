@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "驱散失误",
+ "fighter": "克莱夫·梅尔蒙特",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>（下回合，防止对手的所有开始、前置、命中、伤害与后置触发。）</i>"
+  }
+ ],
+ "source": "Official Card"
+}

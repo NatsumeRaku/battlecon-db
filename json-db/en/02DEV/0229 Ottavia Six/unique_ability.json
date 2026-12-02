@@ -1,0 +1,39 @@
+{
+ "fighter": "Ottavia Six",
+ "category": "Unique Ability",
+ "name": "Target Lock",
+ "series": "DEV",
+ "source": "Official Card (TTS Mod)",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>Ante:</o-b> Choose a number as your TargetLck(relacinganypreviousselection). Then you pass (if the Opponent passes, this ends the ante).",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Locked On: While the Opponent's printed Priority matches your Target Lock, you are Locked On."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Locked On",
+   "text": "<gy-b>Reveal, Locked On:</gy-b> +10- Priority. The opponent cannot avoid attacks."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)."
+  }
+ ],
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "022901b",
+ "mechanic_summary": "Ottavia can guessthe opponent's Priorityf correct, she gains a huge boost to speed."
+}

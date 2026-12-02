@@ -1,0 +1,20 @@
+{
+ "category": "Form",
+ "name": "Quickness",
+ "fighter": "Kehrolyn Ross",
+ "series": "WAR",
+ "crest": "",
+ "stats": {
+  "speed": "+2"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“Let us dance, then.”",
+ "id": "010712"
+}

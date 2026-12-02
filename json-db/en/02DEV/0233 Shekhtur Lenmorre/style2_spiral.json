@@ -1,0 +1,23 @@
+{
+ "category": "Style",
+ "name": "Spiral",
+ "name_zh": "突旋",
+ "fighter": "Shekhtur Lenmorre",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional:",
+   "text": "<bl-b>Before, Optional:</bl-b> Close 3. -2 <i-sb>Power</i-sb> if you moved 2 or more spaces this way."
+  }
+ ],
+ "source": "Official Card",
+ "id": "023307"
+}

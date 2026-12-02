@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Coffin Nails",
+ "name_zh": "收殓千钉",
+ "fighter": "Shekhtur Lenmorre",
+ "series": "DEV",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": "3<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Ignore Guard."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> For the rest of the duel, Ignore Guard and Ignore Armor."
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_soul_breaker_back.json",
+  "name": "Soul Breaker"
+ },
+ "id": "023305"
+}

@@ -1,0 +1,21 @@
+{
+ "fighter": "茹妮卡·泽纳宁",
+ "crest": "<gray-moon>",
+ "name": "修复",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "text": "激活 <i-sb>1 神器</i-sb>;对手不能选择停用该<i-sb>神器</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 3,
+  "guard": 3
+ },
+ "source": "Pending Verification"
+}

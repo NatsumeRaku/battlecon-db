@@ -1,0 +1,31 @@
+{
+ "category": "Style",
+ "name": "天体",
+ "fighter": "奥莉安娜=瓦伦法拉妲",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-4",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "text": "眩晕免疫",
+   "condition": ""
+  },
+  {
+   "timing": "Start",
+   "condition": "3+<i-sb>混沌</i-sb>",
+   "text": "<b>护甲 1</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "7+<i-sb>混沌</i-sb>",
+   "text": "<b>护甲 2</b>"
+  }
+ ],
+ "source": "Official Card"
+}

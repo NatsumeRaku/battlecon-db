@@ -1,0 +1,26 @@
+{
+ "fighter": "Himel Nine",
+ "name": "Danger",
+ "category": "Style",
+ "series": "SLO",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Gain Armor 3."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

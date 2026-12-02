@@ -1,0 +1,18 @@
+{
+ "fighter": "Raritti",
+ "crest": "",
+ "name": "Lotto the Famous Genie",
+ "category": "Fate Card",
+ "series": "SLO",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Flip: Activate a <i-sb>Fate</i-sb> in your Spread. If you do, perform its Flip Trigger."
+  }
+ ],
+ "stats": {},
+ "flavor": "“Wishes? Yeah, I’ll think about it...”",
+ "source": "Official Card (TTS Mod)",
+ "id": "071215"
+}

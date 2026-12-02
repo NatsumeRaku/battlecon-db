@@ -1,0 +1,27 @@
+{
+ "fighter": "Jin",
+ "crest": "<green-tri-down>",
+ "name": "Ambitious",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Guard</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Shift a <i-sb>Scouter</i-sb> 1~2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070809"
+}

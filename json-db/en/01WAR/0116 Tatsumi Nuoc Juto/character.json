@@ -1,0 +1,28 @@
+{
+ "name": "Tatsumi Nuoc Juto",
+ "name_zh": "塔丝蜜·诺克与朱托",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Water Mystic & Familiar",
+ "archetype": "",
+ "level": "",
+ "mechanic_summary": "",
+ "mechanic_name": "Juto",
+ "card_list": [
+  "unique_ability|011601b.json",
+  "finisher_a_tsunamis_collide|011605.json",
+  "_配件_朱托.json",
+  "style3_empathic|011608.json",
+  "style4_fearless|011609.json",
+  "style2_riptide|011607.json",
+  "style1_siren|011606.json",
+  "style5_wave|011610.json",
+  "finisher_b_guardian_xandjinn_back|011605b.json"
+ ],
+ "id": "0116",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Tatsumi & Juto",
+ "full_name_en": "Tatsumi Nuoc & Juto",
+ "title_en": "Water Mystic & Familiar"
+}

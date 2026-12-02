@@ -1,0 +1,33 @@
+{
+ "fighter": "Alexian XXXVII",
+ "name": "Hail the King",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "\"There will be no retreat! Now die with honor!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Armor 6"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1-5. +1 Power per space moved. +1 Power per damage prevented by your Armor."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_empire_divider_back.json",
+  "name": "Empire Divider"
+ },
+ "id": "020205"
+}

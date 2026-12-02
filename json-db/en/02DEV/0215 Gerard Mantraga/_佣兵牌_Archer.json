@@ -1,0 +1,19 @@
+{
+ "category": "Mercenary Card",
+ "name": "Archer",
+ "fighter": "Gerard Mantraga",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "gold_cost": 3
+ },
+ "flavor": "\"You almost make this too easy.\"",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "距离 3~4",
+   "text": "<bl-b>After, Range 3~4:</bl-b> <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card"
+}

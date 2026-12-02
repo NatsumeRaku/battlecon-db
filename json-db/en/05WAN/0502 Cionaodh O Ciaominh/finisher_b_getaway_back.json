@@ -1,0 +1,38 @@
+{
+ "fighter": "Cionaodh",
+ "crest": "<star8-beta>",
+ "name": "THE GETAWAY",
+ "category": "Finisher",
+ "series": "WAN",
+ "flavor": "It's nothing personal, just another job.",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Avoid the opponent's attack."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Teleport on or adjacent to the <i-sb>Motorcycle</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> <i-sb>+3 Power</i-sb> next beat."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_stealth_takedown.json",
+  "name": "Stealth Takedown"
+ },
+ "id": "050205b"
+}

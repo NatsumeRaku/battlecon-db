@@ -1,0 +1,24 @@
+{
+ "fighter": "Eliza",
+ "crest": "<gray-moon>",
+ "name": "The Grim",
+ "category": "Genre Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Teleport to a space adjacent to the Opponent. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage, Optional:</r-b> <i-sb>Armor 2</i-sb>. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070513"
+}

@@ -1,0 +1,28 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "圣水",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "flavor": "You don't belong in this world!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>无视护甲</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "后退 1-2"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

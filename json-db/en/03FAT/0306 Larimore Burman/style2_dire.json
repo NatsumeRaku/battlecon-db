@@ -1,0 +1,22 @@
+{
+ "fighter": "Larimore",
+ "crest": "<orange-pentagon>",
+ "name": "Dire",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Priority 0 or less",
+   "text": "<g-b>Start, Priority <i-sb>0</i-sb> or less:</g-b> <i-sb>Stun Immunity</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030607"
+}

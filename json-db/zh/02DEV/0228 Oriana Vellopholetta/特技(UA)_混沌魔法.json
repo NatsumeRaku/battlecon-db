@@ -1,0 +1,31 @@
+{
+ "category": "Unique Ability",
+ "name": "<i-sb>混沌</i-sb>魔法",
+ "fighter": "奥莉安娜=瓦伦法拉妲",
+ "series": "DEV",
+ "crest": "",
+ "effects": [
+  {
+   "timing": "",
+   "text": "奥莉安娜拥有6个魔力计数物(四个1魔力与两个3魔力)。它们没有固有效果,但她的卡牌上有许多触发需要用到它们。",
+   "condition": ""
+  },
+  {
+   "timing": "Setup",
+   "text": "将 <i-sb>6 魔力</i-sb>放置到你的供应区,将其余 <i-sb>4 魔力</i-sb>放置到你的消耗区。",
+   "condition": ""
+  },
+  {
+   "timing": "Ante",
+   "text": "限定投注:支付任意数量的<i-sb>魔力</i-sb>和/或能量。你的<i-sb>混沌</i-sb>等于支付的数量。",
+   "condition": "",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Hit",
+   "text": "回收 <i-sb>2 魔力</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "source": "Official Card"
+}

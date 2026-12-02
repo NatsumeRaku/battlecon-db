@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Alluring",
+ "fighter": "Adjenna Callista",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "3+ Petrify held",
+   "text": "<r-b>Hit, 3+ <i-sb>Petrify</i-sb> held:</r-b> <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020108"
+}

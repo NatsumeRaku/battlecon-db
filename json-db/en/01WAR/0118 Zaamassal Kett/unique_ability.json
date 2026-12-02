@@ -1,0 +1,30 @@
+{
+ "fighter": "Zaamassal Kett",
+ "category": "Unique Ability",
+ "name": "Subjective Reality",
+ "series": "WAR",
+ "mechanic_summary": "Zaamassal has 5 Paradigm Cards. His active Paradigm gives him bonuses, but he loses it if he is stunned.",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You are Tranquil (other Paradigms remain inactive). Gate Opened is inactive."
+  },
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "text": "<p-b>When you are stunned,</p-b> become Tranquil.",
+   "background": "Gray Bar"
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "011801b"
+}

@@ -1,0 +1,18 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "拉兹",
+ "category": "Mercenary Card",
+ "flavor": "“还有谁想赚大钱？！快把你的赌注压在佣兵王的对家身上吧！”",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "命中对手",
+   "text": "<g-b>结束，命中对手：</g-b>回收 1 金币。"
+  }
+ ],
+ "stats": {
+  "gold_cost": 2
+ }
+}

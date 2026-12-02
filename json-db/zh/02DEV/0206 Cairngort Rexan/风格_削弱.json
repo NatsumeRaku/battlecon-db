@@ -1,0 +1,31 @@
+{
+ "fighter": "凯恩戈特·雷克森",
+ "crest": "<blue-circle>",
+ "name": "削弱",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "<b>护甲 1</b>",
+   "condition": ""
+  },
+  {
+   "timing": "Reveal",
+   "text": "每拥有 <i-sb>1 诅咒</i-sb>,对手就 <i-sb>-1 威力</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "Hit",
+   "text": "每拥有 <i-sb>1 诅咒</i-sb>就 <i-sb>+1 威力</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "source": "Official Card"
+}

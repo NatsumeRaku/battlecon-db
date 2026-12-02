@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "雷霆一击",
+ "fighter": "埃力格·拉灵顿",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "target": "Opponent",
+ "visibility": "Public",
+ "granted_by": "埃力格·拉灵顿·斩雷β面",
+ "removal": "对手的下个回合结束",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(对手在下个回合中无法移动。)</i>"
+  }
+ ],
+ "source": "Official Card",
+ "name_en": "Lightning Struck"
+}

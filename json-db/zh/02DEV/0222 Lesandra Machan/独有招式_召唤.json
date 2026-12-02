@@ -1,0 +1,21 @@
+{
+ "name": "召唤",
+ "category": "Unique Base",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "optional": true,
+   "text": "推动或拉动 2。"
+  }
+ ],
+ "fighter": "莱姗德拉·玛楚",
+ "series": "DEV",
+ "source": "Official Card",
+ "crest": "<gray-moon>"
+}

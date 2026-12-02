@@ -1,0 +1,21 @@
+{
+ "fighter": "Himel Nine",
+ "name": "Cannonade",
+ "category": "Unique Base",
+ "series": "SLO",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "4~6",
+  "power": 4,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

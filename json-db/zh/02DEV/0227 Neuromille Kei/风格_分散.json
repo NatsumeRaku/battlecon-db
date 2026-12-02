@@ -1,0 +1,32 @@
+{
+ "fighter": "神经算脑·楷",
+ "crest": "<red-diamond>",
+ "name": "分散",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b><b>护甲 1</b></b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>将所有位于对手所在格的<i-sb>凝胶</i-sb>转移 1。若有任何<i-sb>凝胶</i-sb>被移动，<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>后置：</bl-b>放置 <i-sb>1 凝胶</i-sb>到你的所在格来后退 1。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "source": "Official Card"
+}

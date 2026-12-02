@@ -1,0 +1,38 @@
+{
+ "fighter": "Amon",
+ "crest": "<star8-alpha>",
+ "name": "Code Black",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "I'm moving to Code Black.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 4</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Regain 1 Life per point of damage prevented by your Armor."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Activate <i-sb>Code Yellow</i-sb> (Lvl 2)."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "speed": "1<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_lockdown_back.json",
+  "name": "LOCKDOWN"
+ },
+ "id": "040104"
+}

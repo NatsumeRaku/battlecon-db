@@ -1,0 +1,23 @@
+{
+ "fighter": "Voco Astrum",
+ "crest": "",
+ "name": "Playing Solo",
+ "category": "Form",
+ "series": "DEV",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before, Optional:</bl-b> Activate the <i-sb>Chorus</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Place a <i-sb>Zombie</i-sb> in each space in your attack’s Range that doesn’t contain one. (Range is only counted towards the Opponent)"
+  }
+ ],
+ "source": "Official Card",
+ "id": "023712"
+}

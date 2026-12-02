@@ -1,0 +1,21 @@
+{
+ "name": "毁契",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "未投注使魔",
+   "text": "支付3生命来+3鲜血。"
+  }
+ ],
+ "fighter": "莱姗德拉·玛楚",
+ "series": "DEV",
+ "source": "Official Card"
+}

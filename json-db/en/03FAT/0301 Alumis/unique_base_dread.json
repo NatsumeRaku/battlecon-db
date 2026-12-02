@@ -1,0 +1,27 @@
+{
+ "fighter": "Alumis",
+ "crest": "<gray-moon>",
+ "name": "Dread",
+ "category": "Unique Base",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "X is all spaces between you and the <i-sb>Shadow</i-sb> (but not the <i-sb>Shadow</i-sb>'s space)."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030111"
+}

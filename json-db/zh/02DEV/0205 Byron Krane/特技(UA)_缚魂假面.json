@@ -1,0 +1,30 @@
+{
+ "fighter": "拜伦·克兰",
+ "name": "缚魂<i-sb>假面</i-sb>",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "拜伦拥有 <i-sb>5 个假面</i-sb> 计数物，会在每个回合中改变他的当前生命。每当他受到伤害时就会失去 <i-sb>1 个假面</i-sb>。"
+  },
+  {
+   "timing": "Setup",
+   "text": "开始时你每有 4 生命就拥有 <i-sb>1 假面</i-sb><i>(向下取整，若有必要就使用额外的计数物)。</i>移除任何多余的<i-sb>假面</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "Whenever",
+   "condition": "你受到伤害时",
+   "text": "当你受到伤害时,消耗 <i-sb>1 假面</i-sb>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Start",
+   "text": "你的生命变为你所拥有的<i-sb>假面</i-sb>数量<i>(最小为 1)</i>的 3 倍。",
+   "condition": ""
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,32 @@
+{
+ "fighter": "Sarafina",
+ "crest": "<green-tri-down>",
+ "name": "Locus",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "you Advanced past the Opponent",
+   "text": "<p-b>Reveal, you Advanced past the Opponent:</p-b> <i-sb>+4 Priority</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent on the Projection",
+   "text": "<g-b>Start, the Opponent on the Projection:</g-b> Regain <i-sb>2 Force</i-sb> and Pull <i-sb>1</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> <b>Projection 3</b>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030709"
+}

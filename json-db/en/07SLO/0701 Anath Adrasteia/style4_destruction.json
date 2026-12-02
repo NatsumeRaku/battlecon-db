@@ -1,0 +1,27 @@
+{
+ "fighter": "Anath Adraste",
+ "crest": "<green-tri-down>",
+ "name": "Destruction",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent enters a space adjacent to you",
+   "text": "<p-b>Whenever</p-b> the Opponent enters a space adjacent to you, <i-sb>Chip 1</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070109"
+}

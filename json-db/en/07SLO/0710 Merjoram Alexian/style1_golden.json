@@ -1,0 +1,32 @@
+{
+ "fighter": "Merjoram Alexian",
+ "crest": "<red-diamond>",
+ "name": "Golden",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Armor 2</i-sb>"
+  },
+  {
+   "timing": "After",
+   "condition": "this attack hit or you were hit",
+   "text": "<bl-b>After, this attack hit or you were hit:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> The Opponent has <i-sb>+2 Power</i-sb> next beat."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071006"
+}

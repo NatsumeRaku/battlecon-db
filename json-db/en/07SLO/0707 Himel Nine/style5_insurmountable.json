@@ -1,0 +1,21 @@
+{
+ "fighter": "Himel Nine",
+ "name": "Insurmountable",
+ "category": "Style",
+ "series": "SLO",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

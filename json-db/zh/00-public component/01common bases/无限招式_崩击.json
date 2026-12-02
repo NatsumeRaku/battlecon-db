@@ -1,0 +1,28 @@
+{
+ "category": "Almighty Base",
+ "kit_name": "无限",
+ "name": "崩击",
+ "name_en": "Breaker",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "speed": 3,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "眩晕免疫"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "移动 1-2。"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<red-diamond>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

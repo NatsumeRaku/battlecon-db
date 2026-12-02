@@ -1,0 +1,32 @@
+{
+ "fighter": "Cindra",
+ "crest": "<red-diamond>",
+ "name": "Cinder",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat 2."
+  },
+  {
+   "timing": "End",
+   "condition": "Range 1",
+   "text": "<g-b>End, Range 1:</g-b> <b>Chip 1</b>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040308"
+}

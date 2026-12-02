@@ -1,0 +1,22 @@
+{
+ "fighter": "阿德婕娜·卡莉丝塔",
+ "crest": "<orange-pentagon>",
+ "name": "迷魂",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "text": "拉动 1-3。",
+   "condition": "你被命中",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+3"
+ },
+ "source": "Official Card"
+}

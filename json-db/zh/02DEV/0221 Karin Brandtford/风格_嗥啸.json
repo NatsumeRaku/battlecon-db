@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "嗥啸",
+ "fighter": "卡琳·布兰德福德",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "-1~0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "眩晕免疫。从雅格处检查距离。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "对手位于雅格所在格",
+   "text": "<i-sb>+2 威力</i-sb>"
+  }
+ ],
+ "source": "Pending Verification"
+}

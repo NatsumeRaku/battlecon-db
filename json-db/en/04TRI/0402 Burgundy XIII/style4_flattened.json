@@ -1,0 +1,27 @@
+{
+ "fighter": "Burgundy",
+ "crest": "<green-tri-down>",
+ "name": "Flattened",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Avoid attacks at Range 3+."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1."
+  }
+ ],
+ "stats": {
+  "range": "-1",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040209"
+}

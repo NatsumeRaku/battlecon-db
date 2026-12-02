@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Udstad Beam",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "5~8",
+  "power": 7,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Break:</i-sb> This attack's Range becomes 3*. Then, perform this attack immediately."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

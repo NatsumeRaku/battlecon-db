@@ -1,0 +1,27 @@
+{
+ "fighter": "Jager",
+ "crest": "<blue-circle>",
+ "name": "Blood Moon",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent Advances past you",
+   "text": "<p-b>When the Opponent Advances past you,</p-b> your Range becomes <i-sb>N/A</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 2</b>, Avoid attacks at Range <i-sb>4+</i-sb>"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030510"
+}

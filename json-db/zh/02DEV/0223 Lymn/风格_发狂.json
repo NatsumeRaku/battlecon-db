@@ -1,0 +1,31 @@
+{
+ "fighter": "灵牧",
+ "crest": "<yellow-hexagon>",
+ "name": "发狂",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "你的威力变为<i-sb>Δ</i-sb>。对手的威力变为<i-sb>Δ</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ≥3",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ≥5",
+   "text": "<b>护甲 3</b>。"
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

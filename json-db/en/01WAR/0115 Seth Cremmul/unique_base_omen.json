@@ -1,0 +1,22 @@
+{
+ "fighter": "Seth Grewmul",
+ "crest": "<gray-moon>",
+ "name": "Omen",
+ "category": "Unique Base",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Foresight",
+   "text": "<g-b>Start, Foresight:</g-b> The Opponent is stunned."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 1,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011511"
+}

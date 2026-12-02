@@ -1,0 +1,20 @@
+{
+ "fighter": "暮色之玛格莉娜",
+ "name": "秘月仪式",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>后置：</bl-b>若<i-sb>沃洛里</i-sb>与你同处一格，令另一张架势获得 <i-sb>+5 威力</i-sb>。否则，令另一张架势获得 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card"
+}

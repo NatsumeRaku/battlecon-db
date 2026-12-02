@@ -1,0 +1,53 @@
+{
+ "name": "Tanis Trilives",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "幽魂操偶师",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "flavor": "“你会成为今晚舞台上的明星，抑或只是另一个临时演员？”",
+ "mechanic_summary": "木偶标记物×3(厄里斯/洛基/梅菲斯特);初始设置:立像两相邻格各放1木偶,第3个在供应区;供应区木偶视为被操控;循环:撤回未占据格木偶→供应区木偶放到所在格→瞬移至撤回格;被操控木偶赋予风格不同效果",
+ "id": "0234",
+ "card_list": [
+  "_配件_木偶.json",
+  "style1_playful|023406.json",
+  "style2_storyteller|023407.json",
+  "style3_valiant|023408.json",
+  "style4_climactic|023409.json",
+  "style5_distressed|023410.json",
+  "unique_ability|023401b.json",
+  "unique_base_scene_shift|023411.json",
+  "finisher_a_curtain_call|023405.json",
+  "finisher_b_empathy_strings_back|023405b.json"
+ ],
+ "mechanic_name": "木偶",
+ "name_en": "Tanis Trilives",
+ "crest_map": [
+  {
+   "style": "嬉戏",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "叙事",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "勇敢",
+   "crest": "<orange-pentagon>②"
+  },
+  {
+   "style": "高潮",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "烦扰",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "source": "Official Card",
+ "fighter": "Tanis Trilives",
+ "full_name_en": "Tanis Trilives",
+ "title_en": "Ghostly Puppeteer",
+ "name_zh": "塔妮丝·崔弗斯"
+}

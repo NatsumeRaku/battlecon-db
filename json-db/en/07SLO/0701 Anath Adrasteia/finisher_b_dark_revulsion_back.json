@@ -1,0 +1,33 @@
+{
+ "fighter": "Anath Adraste",
+ "crest": "<star8-beta>",
+ "name": "Dark Revulsion",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“You will be wiped away by the wrath of the true god.”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "(This attack’s Range is 1 and is not modified by any other effect, your Style or your Aspect.)"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent’s Life cannot fall below 1 this beat. Push as far as possible (they still take full damage)."
+  }
+ ],
+ "stats": {
+  "range": "1*",
+  "power": 13,
+  "speed": "13<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_devastation_now.json",
+  "name": "Devastation Now"
+ },
+ "id": "070105b"
+}

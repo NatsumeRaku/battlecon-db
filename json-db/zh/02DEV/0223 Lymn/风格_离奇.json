@@ -1,0 +1,22 @@
+{
+ "fighter": "灵牧",
+ "crest": "<red-diamond>",
+ "name": "离奇",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "After",
+   "text": "前进或后退 0-Δ。",
+   "optional": true,
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0~Δ",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

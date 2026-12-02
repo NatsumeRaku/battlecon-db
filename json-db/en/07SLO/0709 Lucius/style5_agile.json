@@ -1,0 +1,27 @@
+{
+ "fighter": "Lucius",
+ "crest": "<blue-circle>",
+ "name": "Agile",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Avoid attacks at Range 2~3."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070910"
+}

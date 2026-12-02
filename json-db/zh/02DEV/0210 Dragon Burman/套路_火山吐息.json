@@ -1,0 +1,19 @@
+{
+ "fighter": "巨龙伯尔曼",
+ "name": "火山吐息",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Break",
+   "text": "尽可能推动 0-7。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "2~5",
+  "power": 3
+ },
+ "source": "Pending Verification",
+ "multi_attack": true
+}

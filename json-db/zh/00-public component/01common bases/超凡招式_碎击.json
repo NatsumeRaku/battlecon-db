@@ -1,0 +1,23 @@
+{
+ "category": "EX Base",
+ "kit_name": "超凡",
+ "name": "碎击",
+ "name_en": "Crush",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>护甲 2</b>"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<red-diamond>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

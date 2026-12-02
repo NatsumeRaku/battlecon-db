@@ -1,0 +1,40 @@
+{
+ "fighter": "Lucius",
+ "category": "Unique Ability",
+ "name": "Chained Strength",
+ "series": "SLO",
+ "mechanic_summary": "inactive. When he hits an opponent, he can activate these shackles to gain increased power.",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> All Shackles are inactive."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Deactivate an active Shackle to gain its Bind effect.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Gain the bonuses on any active Shackles."
+  },
+  {
+   "timing": "End",
+   "condition": "your attack hit",
+   "text": "<g-b>End, your attack hit:</g-b> Activate a Shackle that was not anted this beat."
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "070901b"
+}

@@ -1,0 +1,50 @@
+{
+ "name": "拜伦·克兰",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "不朽束缚",
+ "archetype": "Mage",
+ "mechanic_summary": "<i-sb>5 假面</i-sb>计数物;初始设置:每有 4 生命(向下取整)拥有 1 假面,移除多余;【每当】受到伤害时消耗 1 假面;【开始】生命变为假面数量(最小为 1)的 3 倍",
+ "id": "0205",
+ "level": "Intermediate",
+ "card_list": [
+  "特技(UA)_缚魂假面.json",
+  "独有招式_烟幕.json",
+  "风格_无心.json",
+  "风格_无息.json",
+  "风格_无死.json",
+  "风格_无面.json",
+  "风格_无魂.json",
+  "状态效果牌_无面之影.json",
+  "配件_假面.json",
+  "finisher_a_灵魂陷阱.json",
+  "finisher_b_灵魂之门_back.json"
+ ],
+ "mechanic_name": "缚魂<i-sb>假面</i-sb>",
+ "name_en": "Byron Krane",
+ "crest_map": [
+  {
+   "style": "无面",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "无心",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "无死",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "无魂",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "无息",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "source": "Official Card",
+ "fighter": "拜伦·克兰"
+}

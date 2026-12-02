@@ -1,0 +1,12 @@
+{
+ "fighter": "拜伦·克兰",
+ "name": "假面",
+ "category": "Component",
+ "series": "DEV",
+ "kind": "Counter",
+ "effects": "",
+ "count": 5,
+ "shape": "Pentagon",
+ "source": "Official Card",
+ "id": "020598"
+}

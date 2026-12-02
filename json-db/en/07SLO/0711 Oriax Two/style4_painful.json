@@ -1,0 +1,27 @@
+{
+ "fighter": "Oriax",
+ "crest": "<green-tri-down>",
+ "name": "Painful",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Desperation",
+   "text": "<r-b>Hit, <i-sb>Desperation</i-sb>:</r-b> <i-sb>Armor 2</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071109"
+}

@@ -1,0 +1,16 @@
+{
+ "fighter": "克莱夫·梅尔蒙特",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "加力燃烧室",
+ "category": "Module Card",
+ "flavor": "“这似乎是个好主意！”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>后置：</bl-b>后退 1。"
+  }
+ ],
+ "stats": {}
+}

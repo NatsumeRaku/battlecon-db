@@ -1,0 +1,22 @@
+{
+ "fighter": "亚历克希安三十七世",
+ "crest": "<orange-pentagon>",
+ "name": "坚定",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "text": "前进 1-3;若移动 2+格且未越过对手,<i-sb>+2 威力</i-sb>。",
+   "optional": true,
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-3",
+  "guard": "+5"
+ },
+ "source": "Pending Verification"
+}

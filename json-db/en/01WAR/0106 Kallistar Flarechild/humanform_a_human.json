@@ -1,0 +1,18 @@
+{
+ "category": "Form",
+ "name": "Human",
+ "fighter": "Kallistar Flarechild",
+ "series": "WAR",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 1</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“You don't want to see me lose my cool!”",
+ "id": "010613"
+}

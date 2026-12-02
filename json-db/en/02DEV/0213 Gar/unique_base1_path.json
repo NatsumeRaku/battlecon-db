@@ -1,0 +1,32 @@
+{
+ "category": "Unique Base",
+ "name": "Path",
+ "fighter": "Gar",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-2."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021313"
+}

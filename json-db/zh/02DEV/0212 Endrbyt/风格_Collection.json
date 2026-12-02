@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "Collection",
+ "fighter": "安德伯特",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "you were hit:",
+   "text": "<bl-b>Before:</bl-b> +2 Power."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional:",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Pending Verification"
+}

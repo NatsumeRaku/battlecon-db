@@ -1,0 +1,27 @@
+{
+ "fighter": "Andrus",
+ "crest": "<yellow-hexagon>",
+ "name": "Hacking",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> <i-sb>+2 Guard</i-sb> per <i-sb>Blade</i-sb> anted."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070208"
+}

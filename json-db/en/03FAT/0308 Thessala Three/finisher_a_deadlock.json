@@ -1,0 +1,28 @@
+{
+ "fighter": "Thessala",
+ "crest": "<star8-alpha>",
+ "name": "Deadlock",
+ "category": "Finisher",
+ "series": "FAT",
+ "flavor": "I'll show you why I'm the ultimate being!",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Deplete all <b>Trackers</b>. Regain <i-sb>8 Trackers</i-sb>, divided among <b>Traits</b> however you choose."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 6,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_slaughterhouse_back.json",
+  "name": "Slaughterhouse"
+ },
+ "id": "030805"
+}

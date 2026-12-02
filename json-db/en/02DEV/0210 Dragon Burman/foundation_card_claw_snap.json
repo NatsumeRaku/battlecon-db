@@ -1,0 +1,12 @@
+{
+ "fighter": "Dragon Burman",
+ "name": "Claw Snap",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "2~4",
+  "power": 3
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

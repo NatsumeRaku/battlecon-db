@@ -1,0 +1,21 @@
+{
+ "fighter": "巨龙伯尔曼",
+ "crest": "<blue-circle>",
+ "name": "迅捷",
+ "category": "Platform Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Break",
+   "text": "获得 1 能量。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+6<initiative>",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

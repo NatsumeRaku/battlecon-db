@@ -1,0 +1,22 @@
+{
+ "fighter": "Magdelina Larington",
+ "crest": "<gray-moon>",
+ "name": "Blessing",
+ "category": "Unique Base",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> You and the Opponent regain 3 life. Regain a <i-sb>Trance</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": "N/A",
+  "speed": 3,
+  "guard": 3
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011111"
+}

@@ -1,0 +1,30 @@
+{
+ "category": "Special Base",
+ "kit_name": "特殊",
+ "name": "升踢",
+ "name_en": "Rising Kick",
+ "stats": {
+  "range": "X",
+  "power": 4,
+  "speed": 2,
+  "guard": 0
+ },
+ "flavor": "'Murica!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "不能移动越过你的对手无法命中你，你可以命中你越过的对手。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "拉动最近对手 1"
+  }
+ ],
+ "meme": "特瑞升龙",
+ "source": "Pending Verification",
+ "crest": "<blue-circle>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

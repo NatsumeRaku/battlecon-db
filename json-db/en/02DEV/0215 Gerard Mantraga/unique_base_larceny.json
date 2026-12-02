@@ -1,0 +1,27 @@
+{
+ "category": "Unique Base",
+ "name": "Larceny",
+ "fighter": "Gerard Mantraga",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Pull 1. Advance 1. <i-sb>+3 Power</i-sb> if you advanced past the Opponent."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Regain 2 <i>Gold</i>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021513"
+}

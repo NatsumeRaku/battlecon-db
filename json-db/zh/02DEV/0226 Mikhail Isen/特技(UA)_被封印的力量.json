@@ -1,0 +1,30 @@
+{
+ "fighter": "米哈伊尔·艾森",
+ "name": "被<i-sb>封印</i-sb>的力量",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Setup",
+   "text": "你拥有 <i-sb>3 封印</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "Ante",
+   "text": "使用 <i-sb>1 封印</i-sb>。",
+   "condition": "限定",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "text": "若你展示变招之外的风格,你的风格会被取消<i>(数值修正 +0,效果不触发)</i>",
+   "condition": "未投注<i-sb>封印</i-sb>"
+  },
+  {
+   "timing": "End",
+   "text": "回收 <i-sb>1 封印</i-sb>。",
+   "condition": "受到伤害"
+  }
+ ],
+ "source": "Official Card"
+}

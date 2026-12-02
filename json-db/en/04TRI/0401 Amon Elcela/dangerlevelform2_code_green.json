@@ -1,0 +1,14 @@
+{
+ "fighter": "Amon",
+ "crest": "",
+ "name": "Code Green",
+ "category": "Form",
+ "series": "TRI",
+ "flavor": "“Reassessing threat classification. I'm shifting to Code Green.”",
+ "effects": [],
+ "stats": {
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040112"
+}

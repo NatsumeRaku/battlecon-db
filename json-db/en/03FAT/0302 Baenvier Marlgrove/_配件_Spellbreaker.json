@@ -1,0 +1,12 @@
+{
+ "fighter": "Baenvier",
+ "name": "Spellbreaker",
+ "category": "Component",
+ "series": "FAT",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 3,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "030298"
+}

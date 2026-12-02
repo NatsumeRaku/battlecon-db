@@ -1,0 +1,27 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "crest": "<green-tri-down>",
+ "name": "镀金",
+ "category": "Style",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>展示：</gy-b>若你拥有比生效佣兵数量更多的金币，护甲 2。否则，+4 韧性。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置，可选：</bl-b>拉动 1。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ }
+}

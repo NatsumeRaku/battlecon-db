@@ -1,0 +1,23 @@
+{
+ "category": "Module Card",
+ "name": "Afterburner",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card",
+ "flavor": "\"This seems like a great idea!\"",
+ "id": "020918"
+}

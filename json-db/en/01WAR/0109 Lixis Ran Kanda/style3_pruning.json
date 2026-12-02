@@ -1,0 +1,27 @@
+{
+ "fighter": "Lixis Ran Kanda",
+ "crest": "<yellow-hexagon>",
+ "name": "Pruning",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb> per Base in the Opponent's Discard Piles."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent discards a Base."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010908"
+}

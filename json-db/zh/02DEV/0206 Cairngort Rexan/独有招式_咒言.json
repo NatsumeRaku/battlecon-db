@@ -1,0 +1,32 @@
+{
+ "fighter": "凯恩戈特·雷克森",
+ "crest": "<gray-moon>",
+ "name": "咒言",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "你将要受到多于 <i-sb>3 伤害</i-sb>且本回合中命中过对手",
+   "text": "当你将要受到多于 <i-sb>3 伤害</i-sb>且本回合中命中过对手时:改为受到 <i-sb>3 伤害</i-sb>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Hit",
+   "text": "回收 <i-sb>1 诅咒</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "End",
+   "text": "每拥有 <i-sb>1 诅咒</i-sb>就拉动 0-1。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "1~6",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

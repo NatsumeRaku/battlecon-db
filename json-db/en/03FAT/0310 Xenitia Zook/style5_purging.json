@@ -1,0 +1,27 @@
+{
+ "fighter": "Xenitia",
+ "crest": "<blue-circle>",
+ "name": "Purging",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat ⚙."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat ⚙."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "031010"
+}

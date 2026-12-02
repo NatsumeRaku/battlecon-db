@@ -1,0 +1,27 @@
+{
+ "fighter": "Vekyl",
+ "crest": "<gray-moon>",
+ "name": "Doom Blade",
+ "category": "Unique Base",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Place a <i-sb>Wisp</i-sb> in the nearest space behind the opponent. If the opponent is on an edge of the arena, <b>Chip 2</b>."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 4
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050811"
+}

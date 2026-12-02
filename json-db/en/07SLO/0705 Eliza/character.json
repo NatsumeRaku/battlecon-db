@@ -1,0 +1,29 @@
+{
+ "fighter": "Eliza",
+ "full_name_en": "Eliza",
+ "title": "Storyteller",
+ "series": "SLO",
+ "category": "Fighter",
+ "crest": "N/A",
+ "card_list": [
+  "unique_base_worldbook|070511.json",
+  "genrecard1_beyond|070512.json",
+  "genrecard3_frontier|070514.json",
+  "genrecard2_grim|070513.json",
+  "genrecard4_wonder|070515.json",
+  "finisher_a_between_lines|070505.json",
+  "style5_anthology|070510.json",
+  "style2_exhaustive|070507.json",
+  "style3_indexing|070508.json",
+  "style1_literary|070506.json",
+  "style4_serial|070509.json",
+  "reference_bases_back|070504b.json",
+  "reference_finishers_back|070503b.json",
+  "unique_ability1|070501b.json",
+  "finisher_b_genre_cross_back|070505b.json"
+ ],
+ "source": "Official Card (TTS Mod)",
+ "name_zh": "伊丽莎",
+ "name": "Eliza",
+ "id": "0705"
+}

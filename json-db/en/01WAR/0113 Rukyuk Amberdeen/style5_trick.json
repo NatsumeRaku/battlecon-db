@@ -1,0 +1,28 @@
+{
+ "fighter": "Rukyuk Amberdeen",
+ "crest": "<blue-circle>",
+ "name": "Trick",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "Stun Immunity."
+  },
+  {
+   "timing": "End",
+   "condition": "Range 1",
+   "text": "<g-b>End, Range 1, Optional:</g-b> Retreat 1.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "-3",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011310"
+}

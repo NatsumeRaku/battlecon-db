@@ -1,0 +1,31 @@
+{
+ "fighter": "Himel Nine",
+ "name": "Decompression",
+ "category": "Style",
+ "series": "SLO",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-3",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot avoid attacks."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Regain 1 life and become <i-sb>Invincible</i-sb>."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Open the Well",
+ "name_zh": "开启魂井",
+ "fighter": "Twilight Magdelina",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-8。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

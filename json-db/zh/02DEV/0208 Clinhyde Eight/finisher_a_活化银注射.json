@@ -1,0 +1,31 @@
+{
+ "fighter": "克林海德·八",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "活化银注射",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>眩晕免疫，无视韧性</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "你的生命变为 1。停用所有刺激剂。在本次对决的剩余时间内，你拥有护甲 3。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_瑞泽怀特注射_back.json",
+  "name": "瑞泽怀特注射"
+ }
+}

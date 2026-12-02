@@ -1,0 +1,28 @@
+{
+ "category": "Form",
+ "name": "Lockdown Mode",
+ "fighter": "Endrbyt",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>Ante:</o-b> Spend 5 Energy for +2 Power and Stun Immunity."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Regain 1 Energy per damage dealt."
+  }
+ ],
+ "source": "Official Card",
+ "flavor": "\"Consistency is my middle name!\"",
+ "id": "021231"
+}

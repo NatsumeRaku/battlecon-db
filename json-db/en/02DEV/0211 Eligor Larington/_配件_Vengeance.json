@@ -1,0 +1,12 @@
+{
+ "fighter": "Eligor Larington",
+ "name": "Vengeance",
+ "category": "Component",
+ "series": "DEV",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 5,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "021198"
+}

@@ -1,0 +1,15 @@
+{
+ "fighter": "伽尔",
+ "name": "袭",
+ "category": "Unique Base",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card"
+}

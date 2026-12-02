@@ -1,0 +1,27 @@
+{
+ "fighter": "Cindra",
+ "crest": "<gray-moon>",
+ "name": "Wings",
+ "category": "Unique Base",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Regain 2 Life."
+  }
+ ],
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "speed": 3,
+  "guard": 2
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040313"
+}

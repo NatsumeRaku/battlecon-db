@@ -1,0 +1,22 @@
+{
+ "fighter": "Jager",
+ "crest": "<star8-alpha>",
+ "name": "Wolf's Fang Fugue",
+ "category": "Signature Move Card",
+ "series": "FAT",
+ "flavor": "“One good cut deserves another.”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Advance or Retreat <i-sb>1-2</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 5,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)"
+}

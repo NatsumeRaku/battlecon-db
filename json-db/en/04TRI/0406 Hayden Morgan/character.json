@@ -1,0 +1,26 @@
+{
+ "fighter": "Hayden",
+ "crest": "",
+ "name": "Hayden Morgan",
+ "category": "Fighter",
+ "series": "TRI",
+ "effects": [],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "card_list": [
+  "unique_base_potential|040611.json",
+  "unique_ability|040601b.json",
+  "finisher_a_hemorrhage|040605.json",
+  "_配件_狂怒·控制计数物.json",
+  "style2_latent|040607.json",
+  "style3_reckless|040608.json",
+  "style5_telekinetic|040610.json",
+  "style1_telestatic|040606.json",
+  "style4_versatile|040609.json",
+  "finisher_b_total_control_back|040605b.json"
+ ],
+ "name_en": "Hayden Morgan",
+ "title": "Latent Psionic",
+ "name_zh": "海登·摩根",
+ "id": "0406"
+}

@@ -1,0 +1,33 @@
+{
+ "fighter": "Claus & Wyndhal",
+ "crest": "<star8-alpha>",
+ "name": "Autumn's Advance",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“Wait! Wyndhal! I’m not so sure about—”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Close 3. <i-sb>+2 Power</i-sb> per space moved."
+  },
+  {
+   "timing": "Hit",
+   "condition": "the Opponent is on an edge of the arena",
+   "text": "<r-b>Hit, the Opponent is on an edge of the arena:</r-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_wind_crash_back.json",
+  "name": "Wind Crash"
+ },
+ "id": "070305"
+}

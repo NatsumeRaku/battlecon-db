@@ -1,0 +1,18 @@
+{
+ "fighter": "Raritti",
+ "crest": "",
+ "name": "Florian, Keeper of the Grove",
+ "category": "Fate Card",
+ "series": "SLO",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Flip: <b>Armor 1</b> next beat per adjacent active <i-sb>Fate</i-sb>."
+  }
+ ],
+ "stats": {},
+ "flavor": "“Nature cannot be stopped!”",
+ "source": "Official Card (TTS Mod)",
+ "id": "071217"
+}

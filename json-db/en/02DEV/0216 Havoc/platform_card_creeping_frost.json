@@ -1,0 +1,20 @@
+{
+ "fighter": "Havoc",
+ "name": "Creeping Frost",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "2~4",
+  "power": 1,
+  "speed": "2<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Guard</i-sb>"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

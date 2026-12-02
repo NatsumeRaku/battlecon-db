@@ -1,0 +1,23 @@
+{
+ "category": "Almighty Base",
+ "kit_name": "无限",
+ "name": "暴击",
+ "name_en": "Blaster",
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "speed": 2,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "后退 1-2。"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<blue-circle>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

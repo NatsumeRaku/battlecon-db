@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Empathy Strings",
+ "fighter": "Tanis Trilives",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Things are looking grim for our heroes! Whatever shall they do!?\"",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "text": "<p-b>When you are hit,</p-b> the attack's damage is inflicted on both you and the Opponent (instead of just you)."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Your life cannot fall below 1.</b> (You still take all damage dealt.)"
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_curtain_call.json",
+  "name": "Curtain Call"
+ },
+ "id": "023405b"
+}

@@ -1,0 +1,28 @@
+{
+ "fighter": "Burgundy",
+ "crest": "<gray-moon>",
+ "name": "Slaughter",
+ "category": "Unique Base",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before, Optional:</bl-b> Teleport to a <i-sb>Paint</i-sb>'s space, then withdraw that <i-sb>Paint</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Paint</i-sb> in any space."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040211"
+}

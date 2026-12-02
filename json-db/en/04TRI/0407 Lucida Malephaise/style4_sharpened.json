@@ -1,0 +1,28 @@
+{
+ "fighter": "Lucida Malephaise",
+ "crest": "<green-tri-down>",
+ "name": "Sharpened",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend a <i-sb>Consume</i-sb> to Pull 1 (flip it to its <i-sb>Rend</i-sb> side as you deplete it).",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "you did not hit",
+   "text": "<bl-b>After, you did not hit:</bl-b> Regain a <i-sb>Rend</i-sb>, then flip it to its <i-sb>Consume</i-sb> side."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040709"
+}

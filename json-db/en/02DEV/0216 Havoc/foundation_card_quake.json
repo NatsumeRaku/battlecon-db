@@ -1,0 +1,12 @@
+{
+ "fighter": "Havoc",
+ "name": "Quake",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+3"
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

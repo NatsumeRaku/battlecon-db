@@ -1,0 +1,27 @@
+{
+ "fighter": "克莱夫·梅尔蒙特",
+ "crest": "<orange-pentagon>",
+ "name": "耗竭",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "你被眩晕时",
+   "text": "<p-b>当你被眩晕时：</p-b>对于每个生效模块，你都可以移除 3 能量来替代移除这个模块。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>移除 1 个生效模块，+2 威力。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

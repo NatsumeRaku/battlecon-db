@@ -1,0 +1,22 @@
+{
+ "fighter": "Rukyuk Amberdeen",
+ "crest": "<red-diamond>",
+ "name": "Sniper",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-3."
+  }
+ ],
+ "stats": {
+  "range": "+3~5",
+  "power": "+1",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011306"
+}

@@ -1,0 +1,16 @@
+{
+ "category": "Module Card",
+ "name": "Atomic Reactor",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "+1",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [],
+ "source": "Official Card",
+ "flavor": "\"It takes heart, and a little bit of luck to come out ahead. The atomic reactor is a big help too!\""
+}

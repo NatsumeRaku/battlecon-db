@@ -1,0 +1,30 @@
+{
+ "category": "Special Base",
+ "kit_name": "特殊",
+ "name": "伪装",
+ "name_en": "Disguise",
+ "stats": {
+  "range": "N",
+  "power": "A",
+  "speed": "N",
+  "guard": "A"
+ },
+ "flavor": "!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "距离 3+攻击无法命中你。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "移动 1-3"
+  }
+ ],
+ "meme": "斯内克纸箱",
+ "source": "Pending Verification",
+ "crest": "<blue-circle>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

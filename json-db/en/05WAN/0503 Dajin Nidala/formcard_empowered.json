@@ -1,0 +1,25 @@
+{
+ "category": "Form",
+ "name": "Empowered",
+ "fighter": "Dajin",
+ "series": "WAN",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "speed": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "对手",
+   "text": "<p-b>[Opponent] Limited Ante:</p-b> Deactivate a <i-sb>Wish</i-sb> (<i>flip it face-down</i>) to perform its <i-sb>Granted</i-sb> effect."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> If you have 3 or fewer active <i-sb>Wishes</i-sb>, become <i-sb>Powerless</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "050312"
+}

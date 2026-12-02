@@ -1,0 +1,31 @@
+{
+ "fighter": "卡迦·塞蒂·柳",
+ "crest": "<green-tri-down>",
+ "name": "虫群",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "弃牌堆 1 中有 1+ 飞虫",
+   "text": "<gy-b>展示，弃牌堆 1 中有 1+ 飞虫：</gy-b>回避在距离 1 的攻击。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "弃牌堆 2 中有 1+ 飞虫",
+   "text": "<gy-b>展示，弃牌堆 2 中有 1+ 飞虫：</gy-b>回避在距离 2 的攻击。"
+  },
+  {
+   "timing": "End",
+   "condition": "距离 1",
+   "text": "<g-b>结束，距离 1：</g-b>消耗 <i-sb>1 飞虫</i-sb>。"
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+2"
+ },
+ "source": "Official Card"
+}

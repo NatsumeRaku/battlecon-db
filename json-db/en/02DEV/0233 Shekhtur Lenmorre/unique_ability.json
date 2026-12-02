@@ -1,0 +1,28 @@
+{
+ "name": "",
+ "name_zh": "地狱之爪",
+ "fighter": "Shekhtur Lenmorre",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have 3 Malice. Deplete all remaining Malice."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>Ante:</o-b> Use a Malice for <i-sb>+1 Priority</i-sb>.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Regain one Malice per damage dealt."
+  }
+ ],
+ "source": "Pending Verification",
+ "id": "023301b",
+ "mechanic_summary": "Shekhtur has S Malice Tokens, which provide her with increased Priority on attacks when anted. Shekhtur regains these Tokens by dealing damage to opponents."
+}

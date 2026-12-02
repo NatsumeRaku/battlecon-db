@@ -1,0 +1,33 @@
+{
+ "fighter": "Dareios",
+ "crest": "<star8-beta>",
+ "name": "Extraordinaire Ether",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "Who's ready for another round?!",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Put any number of <i-sb>Drinks</i-sb> from your Discard Piles into your Supply."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End, Optional:</g-b> Recover 1-2 <i-sb>Drinks</i-sb> (return them from out of play)."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_drunken_master.json",
+  "name": "Drunken Master"
+ },
+ "id": "040405b"
+}

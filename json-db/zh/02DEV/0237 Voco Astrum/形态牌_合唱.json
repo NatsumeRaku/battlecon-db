@@ -1,0 +1,29 @@
+{
+ "fighter": "沃客·巨星",
+ "name": "合唱",
+ "category": "Form",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>你的距离变为所有包含<i-sb>丧尸</i-sb>的格。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>撤回所有<i-sb>丧尸</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>激活<i-sb>独奏</i-sb>。"
+  }
+ ],
+ "stats": {
+  "range": "（印丧尸标记图形，无数值）",
+  "power": "+1"
+ },
+ "source": "Official Card",
+ "id": "023712b"
+}

@@ -1,0 +1,20 @@
+{
+ "category": "Status Effect",
+ "name": "Sandstone Skin",
+ "fighter": "John",
+ "series": "WAN",
+ "crest": "<star8-alpha>",
+ "stats": {},
+ "target": "Opponent",
+ "visibility": "Public",
+ "granted_by": "John·Flesh to Stone",
+ "removal": "Rest of the duel",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(Stoneskin provides the opponent with no Armor, instead of the usual 2).</i>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

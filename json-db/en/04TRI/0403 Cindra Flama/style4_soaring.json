@@ -1,0 +1,22 @@
+{
+ "fighter": "Cindra",
+ "crest": "<green-tri-down>",
+ "name": "Soaring",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance 4. Your Range becomes 1~6* if you Advanced past the Opponent and your Power is not N/A."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040311"
+}

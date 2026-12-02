@@ -1,0 +1,27 @@
+{
+ "fighter": "Amon",
+ "crest": "<yellow-hexagon>",
+ "name": "Deflection",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "text": "<bl-b>Before, you were hit:</bl-b> This attack's Range becomes 1~6*."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+1"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040107"
+}

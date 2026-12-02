@@ -1,0 +1,27 @@
+{
+ "fighter": "Luc von Gott",
+ "crest": "<gray-moon>",
+ "name": "Flash",
+ "category": "Unique Base",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Ignore Guard."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance 1."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": 6,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011011"
+}

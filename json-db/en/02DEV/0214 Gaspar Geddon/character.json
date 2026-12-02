@@ -1,0 +1,25 @@
+{
+ "name": "Gaspar Geddon",
+ "name_zh": "加斯帕·戈顿",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "",
+ "archetype": "Disruptor",
+ "level": "Advanced",
+ "mechanic_summary": "",
+ "mechanic_name": "",
+ "card_list": [
+  "clonecard1_duplicated|021415.json",
+  "unique_base1_bladestorm|021413.json",
+  "unique_base2_warp|021414.json",
+  "style5_cascading|021412.json",
+  "style2_gordian|021409.json",
+  "style3_instanced|021410.json",
+  "style1_recursive|021408.json",
+  "style4_replicated|021411.json"
+ ],
+ "id": "0214",
+ "source": "Official Card",
+ "fighter": "Gaspar Geddon"
+}

@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Minimized",
+ "fighter": "Iaxus the Shattered",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "你被命中时,若对手位于你的距离内",
+   "text": "<i-sb>Stun Immunity</i-sb> and <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021709"
+}

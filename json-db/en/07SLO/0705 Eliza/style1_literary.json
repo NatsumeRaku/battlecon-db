@@ -1,0 +1,27 @@
+{
+ "fighter": "Eliza",
+ "crest": "<red-diamond>",
+ "name": "Literary",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat 2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070506"
+}

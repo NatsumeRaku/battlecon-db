@@ -1,0 +1,22 @@
+{
+ "fighter": "Dolores Malephaise",
+ "name": "Vice",
+ "category": "Style",
+ "series": "SLO",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Pull 1-3. <i-sb>+2 Power</i-sb> if you pulled the Opponent past you."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070410"
+}

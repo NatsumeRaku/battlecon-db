@@ -1,0 +1,30 @@
+{
+ "fighter": "克莱夫·梅尔蒙特",
+ "name": "模块化系统",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "克莱夫拥有 8 张不同的模块牌。模块生效时能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有生效模块。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "所有模块处于失效状态。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>限定投注：</o-b>激活 1 模块。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "你被眩晕时",
+   "text": "<p-b>当你被眩晕时：</p-b>移除所有生效模块。",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card"
+}

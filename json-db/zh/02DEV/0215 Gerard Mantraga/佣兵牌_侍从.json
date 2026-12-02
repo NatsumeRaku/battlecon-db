@@ -1,0 +1,23 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "侍从",
+ "category": "Mercenary Card",
+ "flavor": "“唔……杰拉德先生……你真的确定这是一个好主意噫噫——",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "护甲 5。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>移除本牌。"
+  }
+ ],
+ "stats": {
+  "gold_cost": 7
+ }
+}

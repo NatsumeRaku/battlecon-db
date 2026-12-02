@@ -1,0 +1,22 @@
+{
+ "fighter": "Eliza",
+ "crest": "<green-tri-down>",
+ "name": "Serial",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~1 Range</i-sb> per inactive <i-sb>Genre</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070509"
+}

@@ -1,0 +1,17 @@
+{
+ "category": "Fighter",
+ "name": "Kaitlyn van Sorrel",
+ "fighter": "凯特琳·韦佛",
+ "full_name_en": "Kaitlyn van Sorrel",
+ "series": "DEV",
+ "source": "Pending Verification",
+ "card_list": [
+  "状态效果牌_无尽威力.json",
+  "状态效果牌_无尽速度.json",
+  "状态效果牌_未定式.json"
+ ],
+ "name_en": "",
+ "title": "Grand Marshal of the Planestalkers",
+ "name_zh": "凯特琳·韦佛",
+ "id": "0220"
+}

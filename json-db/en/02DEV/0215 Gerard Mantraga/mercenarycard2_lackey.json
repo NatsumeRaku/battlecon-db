@@ -1,0 +1,25 @@
+{
+ "category": "Mercenary Card",
+ "name": "Lackey",
+ "fighter": "Gerard Mantraga",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "gold_cost": 7
+ },
+ "flavor": "\"Um... Mr. Gerard... are you sure that's a good ideaaaaa—\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 5</b>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Trash this card."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021515"
+}

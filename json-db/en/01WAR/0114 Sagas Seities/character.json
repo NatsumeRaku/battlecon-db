@@ -1,0 +1,30 @@
+{
+ "name": "Sagas Seities",
+ "name_zh": "萨加斯·塞提斯",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Doppelganger",
+ "archetype": "",
+ "level": "",
+ "mechanic_summary": "",
+ "mechanic_name": "Mirror",
+ "card_list": [
+  "unique_base_staff|011411.json",
+  "unique_ability|011401b.json",
+  "_状态效果牌_Shattered.json",
+  "finisher_a_soul_mirror|011405.json",
+  "_配件_镜.json",
+  "style1_echo|011406.json",
+  "style3_negation|011408.json",
+  "_风格_Repelling.json",
+  "style2_shattering|011407.json",
+  "style5_shadow|011410.json",
+  "finisher_b_erasure_back|011405b.json"
+ ],
+ "id": "0114",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Sagas",
+ "full_name_en": "Sagas Seities",
+ "title_en": "Doppelganger"
+}

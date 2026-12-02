@@ -1,0 +1,20 @@
+{
+ "fighter": "Runika Zenanen",
+ "crest": "<red-diamond>",
+ "name": "Battlefist",
+ "category": "Artifact Card",
+ "series": "DEV",
+ "stats": {
+  "power": "+1"
+ },
+ "flavor": "“It packs a lot of punch!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>POWER +1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "023213"
+}

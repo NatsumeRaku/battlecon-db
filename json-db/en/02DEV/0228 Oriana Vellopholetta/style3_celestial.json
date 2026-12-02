@@ -1,0 +1,32 @@
+{
+ "category": "Style",
+ "name": "Celestial",
+ "fighter": "Oriana Vellopholetta",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-4",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity"
+  },
+  {
+   "timing": "Start",
+   "condition": "3+ <i-sb>Chaos</i-sb>",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "7+ <i-sb>Chaos</i-sb>",
+   "text": "<b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "022809"
+}

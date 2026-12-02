@@ -1,0 +1,38 @@
+{
+ "fighter": "巨龙伯尔曼",
+ "name": "<i-sb>威压</i-sb>",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "<b>每个回合你都必须设置这个</b><i-sb>套路</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "Break",
+   "text": "后退 1,你的攻击不会命中击破本攻击的对手。",
+   "condition": ""
+  },
+  {
+   "timing": "Hit",
+   "text": "推动 1。",
+   "condition": ""
+  },
+  {
+   "timing": "After",
+   "text": "逼近 1;若你无法移动,则对距离为 1 的对手造成 5 伤害。",
+   "condition": ""
+  },
+  {
+   "timing": "Recycle",
+   "text": "将本牌返回你的手中。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 4
+ },
+ "source": "Pending Verification"
+}

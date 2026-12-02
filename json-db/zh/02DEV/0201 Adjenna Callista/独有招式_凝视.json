@@ -1,0 +1,26 @@
+{
+ "fighter": "阿德婕娜·卡莉丝塔",
+ "crest": "<gray-moon>",
+ "name": "凝视",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "<b>无视韧性</b>",
+   "condition": ""
+  },
+  {
+   "timing": "Hit",
+   "text": "回收 <i-sb>1 晶化</i-sb>;你无法在本回合回收额外的<i-sb>晶化</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "2~4",
+  "power": 1,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

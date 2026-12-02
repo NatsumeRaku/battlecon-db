@@ -1,0 +1,20 @@
+{
+ "fighter": "Dragon Burman",
+ "name": "Dire",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "speed": "1<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Limited Ante:</i-sb> Trash 1 Force to give this Platform +3 Guard."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

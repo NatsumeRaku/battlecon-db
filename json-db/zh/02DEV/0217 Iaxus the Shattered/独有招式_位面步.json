@@ -1,0 +1,21 @@
+{
+ "category": "Unique Base",
+ "name": "位面步",
+ "fighter": "亚克萨斯",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "可选",
+   "text": "<bl-b>后置，可选：</bl-b>瞬移至距离内的任意格。"
+  }
+ ],
+ "source": "Reconstructed Translation"
+}

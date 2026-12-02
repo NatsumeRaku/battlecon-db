@@ -1,0 +1,18 @@
+{
+ "fighter": "Victor",
+ "crest": "<gray-moon>",
+ "name": "Transgression",
+ "category": "Transgression Card",
+ "series": "SLO",
+ "stats": {},
+ "flavor": "“I wish you hadn’t done that...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Gain cumulative bonuses based on number of trashed <i-sb>Suggestions</i-sb>.\n1. <g-b>End:</g-b> Advance or Retreat 1.\n2. <gy-b>Reveal:</gy-b> <i-sb>+0* Priority</i-sb>.\n3. <gy-b>Reveal:</gy-b> <i-sb>Armor 1</i-sb>.\n4. <gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>.\n5. <gy-b>Reveal:</gy-b> Your Range becomes 1~6*."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071517b"
+}

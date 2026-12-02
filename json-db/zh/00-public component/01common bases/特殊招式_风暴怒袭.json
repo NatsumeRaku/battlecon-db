@@ -1,0 +1,25 @@
+{
+ "category": "Special Base",
+ "kit_name": "特殊",
+ "name": "风暴怒袭",
+ "name_en": "Storm Rage",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 3,
+  "guard": 2
+ },
+ "flavor": "Weather this!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "对手不能移动越过你，你不能移动越过对手。"
+  }
+ ],
+ "meme": "吉斯",
+ "source": "Pending Verification",
+ "crest": "<blue-circle>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

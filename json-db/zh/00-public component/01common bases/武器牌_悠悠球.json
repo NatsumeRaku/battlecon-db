@@ -1,0 +1,23 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "悠悠球",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "flavor": "Mad Skillz bro!",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "推动或拉动对手 1"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

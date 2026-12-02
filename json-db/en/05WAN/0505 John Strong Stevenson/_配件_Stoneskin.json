@@ -1,0 +1,12 @@
+{
+ "fighter": "John",
+ "name": "Stoneskin",
+ "category": "Component",
+ "series": "WAN",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 2,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "050598"
+}

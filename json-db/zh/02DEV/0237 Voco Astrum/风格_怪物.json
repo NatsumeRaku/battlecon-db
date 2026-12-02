@@ -1,0 +1,26 @@
+{
+ "fighter": "沃客·巨星",
+ "crest": "<yellow-hexagon>",
+ "name": "怪物",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "当你被命中时",
+   "text": "<p-b>每当，你被命中时：</p-b>撤回所有位于对手相邻格的<i-sb>丧尸</i-sb>，每撤回 <i-sb>1 丧尸</i-sb>就获得<b><b>护甲 1</b></b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>前进 1。若你进入 1 个包含<i-sb>丧尸</i-sb>的格，你可以再前进 2。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+1"
+ },
+ "source": "Official Card"
+}

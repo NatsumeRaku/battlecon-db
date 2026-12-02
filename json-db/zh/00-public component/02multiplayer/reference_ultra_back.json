@@ -1,0 +1,40 @@
+{
+ "fighter": "多人模式",
+ "category": "Reference Card",
+ "series": "多人模式",
+ "source": "Official Card",
+ "name": "终极",
+ "crest": "<star8-beta>",
+ "stats": {
+  "power": "+3",
+  "speed": "+2<initiative>",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>护甲 2</b>,你可以在每个回合中投注每种<i-sb>超载 </i-sb>3 次。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "21+生命",
+   "text": "获得 4 能量。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "11-20 生命",
+   "text": "获得 5 能量。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "10 或更低生命",
+   "text": "获得 6 能量。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "reference_ultra.json",
+  "name": "终极"
+ }
+}

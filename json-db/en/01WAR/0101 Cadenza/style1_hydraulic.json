@@ -1,0 +1,27 @@
+{
+ "fighter": "Cadenza",
+ "crest": "<red-diamond>",
+ "name": "Hydraulic",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "TTS Official Mod",
+ "id": "010106"
+}

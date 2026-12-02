@@ -1,0 +1,29 @@
+{
+ "fighter": "Victor",
+ "crest": "",
+ "name": "Victor",
+ "category": "Fighter",
+ "series": "SLO",
+ "effects": [],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "card_list": [
+  "suggestioncard1_leaving_so|071512.json",
+  "suggestioncard3_mind_your|071514.json",
+  "suggestioncard2_theres_no|071513.json",
+  "suggestioncard4_tread_carefully|071515.json",
+  "suggestioncard5_were_not|071516.json",
+  "unique_ability|071501b.json",
+  "finisher_b_thrill_lifetime_back|071505b.json",
+  "transgressioncard_b_transgression_back|071517b.json",
+  "style4_confident|071509.json",
+  "style5_lost|071510.json",
+  "style3_ready|071508.json",
+  "style1_safe|071506.json",
+  "style2_spooked|071507.json",
+  "finisher_a_stroke_midnight|071505.json"
+ ],
+ "title": "Master of Terror",
+ "name_zh": "维克托",
+ "id": "0715"
+}

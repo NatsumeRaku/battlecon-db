@@ -1,0 +1,33 @@
+{
+ "fighter": "Amon",
+ "crest": "<star8-beta>",
+ "name": "LOCKDOWN",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "Sorry, but that's going in the locker.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Ignore Guard</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Choose and trash a Style or Base in the Opponent's hand or Discard Pile."
+  }
+ ],
+ "stats": {
+  "range": "2~5",
+  "power": 3,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_code_black.json",
+  "name": "Code Black"
+ },
+ "id": "040104b"
+}

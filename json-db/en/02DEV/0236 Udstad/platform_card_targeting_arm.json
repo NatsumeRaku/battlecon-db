@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Targeting Arm",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "This attack can target and hit any Opponent in its Range (not just the closest one)."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

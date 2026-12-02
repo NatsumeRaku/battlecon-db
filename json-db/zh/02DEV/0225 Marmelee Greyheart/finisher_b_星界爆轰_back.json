@@ -1,0 +1,32 @@
+{
+ "fighter": "玛玫莉·朽心",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "星界爆轰",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 2,
+  "speed": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "Start",
+   "optional": true,
+   "condition": "",
+   "text": "支付所有<i-sb>专注</i-sb>，每支付 <i-sb>1 专注</i-sb><i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_星界障壁.json",
+  "name": "星界障壁"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "fighter": "Raritti",
+ "name": "Thousand Misfortunes",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“In your future, the shadow of defeat looms...”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Name a card. Then, activate a <i-sb>Fate</i-sb> in your Spread (do not perform its Flip Trigger). If the named card was activated, <i-sb>+3 Power</i-sb>. If you have 4 or less active <i-sb>Fates</i-sb>, repeat this triggered effect."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_xiii_death.json",
+  "name": "XIII: Death"
+ },
+ "id": "071205b"
+}

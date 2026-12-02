@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Ritherwhyte Infusion",
+ "fighter": "Clinhyde Eight",
+ "series": "DEV",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity, Ignore Guard"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Your life becomes 1. Deactivate all <i-sb>Stims</i-sb>. For the rest of the duel, you have <i-sb>+0~2 Range</i-sb>."
+  }
+ ],
+ "flavor": "\"Psionics boost... this one's my last resort.\"",
+ "source": "Official Card",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_vital_silver.json",
+  "name": "Vital Silver Infusion"
+ },
+ "id": "020805b"
+}

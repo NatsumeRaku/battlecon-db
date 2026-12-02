@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Levitation",
+ "fighter": "Endrbyt",
+ "series": "DEV",
+ "crest": "<black-spade>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> to Close 2."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Retreat 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021217"
+}

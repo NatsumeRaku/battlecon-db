@@ -1,0 +1,27 @@
+{
+ "fighter": "Kallistar Flarechild",
+ "crest": "<red-diamond>",
+ "name": "Ignition",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Elemental",
+   "text": "<g-b>Start, Elemental:</g-b> <i-sb>+3 Power</i-sb> and suffer <b>Chip 2</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "Human",
+   "text": "<g-b>End, Human:</g-b> Become <i-sb>Elemental</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010606"
+}

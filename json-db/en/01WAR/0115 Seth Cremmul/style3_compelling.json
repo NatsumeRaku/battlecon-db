@@ -1,0 +1,27 @@
+{
+ "fighter": "Seth Grewmul",
+ "crest": "<yellow-hexagon>",
+ "name": "Compelling",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Push or Pull 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Push or Pull 1."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011508"
+}

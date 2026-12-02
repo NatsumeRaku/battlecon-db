@@ -1,0 +1,28 @@
+{
+ "fighter": "Kimbhe",
+ "crest": "<star8-alpha>",
+ "name": "Mage Hunter",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "“There was only one end to this fight!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "X is on the <i-sb>Staff</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "X",
+  "power": 9,
+  "speed": "9<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_archmages_ambition_back.json",
+  "name": "ARCHMAGE'S AMBITION"
+ },
+ "id": "040905"
+}

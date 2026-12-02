@@ -1,0 +1,27 @@
+{
+ "fighter": "Dravil",
+ "crest": "<yellow-hexagon>",
+ "name": "Lunar",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you Advance past the Opponent",
+   "text": "<p-b>Whenever</p-b> you Advance past the Opponent <i-sb>+1 Power</i-sb> and <b>Armor 1</b>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040508"
+}

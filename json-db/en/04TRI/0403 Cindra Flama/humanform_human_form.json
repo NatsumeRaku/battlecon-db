@@ -1,0 +1,23 @@
+{
+ "fighter": "Cindra",
+ "crest": "",
+ "name": "Human Form",
+ "category": "Form",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Recycle, 10 or less life: Set your life to 10. Replace your Styles them with the matching-colored Phoenix Styles, wherever they are (your original Styles are trashed). Become <i-sb>Phoenix</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“My conviction will not waver.”",
+ "source": "Official Card (TTS Mod)",
+ "id": "040316"
+}

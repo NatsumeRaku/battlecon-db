@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Howling",
+ "fighter": "Karin Brandtford",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "-1~0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity. Check range from Jager."
+  },
+  {
+   "timing": "Hit",
+   "condition": "对手位于雅格所在格",
+   "text": "<r-b>Hit, Opponent on Jager:</r-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022110"
+}

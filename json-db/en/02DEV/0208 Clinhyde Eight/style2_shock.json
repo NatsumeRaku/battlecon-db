@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Shock",
+ "fighter": "Clinhyde Eight",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 3+. <i>(If you cannot move at least 3 spaces, don't move at all.)</i>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "text": "<r-b>Hit, Range 1:</r-b> <b>Ignore Guard</b>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020807"
+}

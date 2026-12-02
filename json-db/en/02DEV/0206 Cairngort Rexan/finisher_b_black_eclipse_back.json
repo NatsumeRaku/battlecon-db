@@ -1,0 +1,28 @@
+{
+ "fighter": "Cairngort Rexan",
+ "name": "Black Eclipse",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "“In darkness, all are made equal.”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> For the rest of the duel, the Opponent's Styles have <i-sb>+0 Range</i-sb>, <i-sb>+0 Power</i-sb>, <i-sb>+0 Priority</i-sb>, and <i-sb>+0 Guard</i-sb> instead of their printed values."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_zero_hour.json",
+  "name": "Zero Hour"
+ },
+ "id": "020605b"
+}

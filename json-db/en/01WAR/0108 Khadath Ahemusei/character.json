@@ -1,0 +1,29 @@
+{
+ "name": "Khadath Ahemusei",
+ "name_zh": "科达斯·阿赫缪赛",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Dimensional Ranger",
+ "archetype": "",
+ "level": "",
+ "mechanic_summary": "",
+ "mechanic_name": "Gate",
+ "card_list": [
+  "unique_base_snare|010811.json",
+  "unique_ability_gate_trap|010801b.json",
+  "finisher_a_dimensional_exile|010805.json",
+  "_配件_门径.json",
+  "style3_evacuation|010808.json",
+  "style2_blight|010807.json",
+  "style1_hunters|010806.json",
+  "style5_lure|010810.json",
+  "style4_portal|010809.json",
+  "finisher_b_planar_crossing_back|010805b.json"
+ ],
+ "id": "0108",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Khadath",
+ "full_name_en": "Khadath Ahemusei",
+ "title_en": "Dimensional Ranger"
+}

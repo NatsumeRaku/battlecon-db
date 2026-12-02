@@ -1,0 +1,26 @@
+{
+ "fighter": "沃客·巨星",
+ "crest": "<green-tri-down>",
+ "name": "金属",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "当你离开 1 个不包含丧尸的格时",
+   "text": "<p-b>每当，你离开 1 个不包含<i-sb>丧尸</i-sb>的格时：</p-b>将 <i-sb>1 丧尸</i-sb>放置到该格。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>前进 2。"
+  }
+ ],
+ "stats": {
+  "range": "+1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

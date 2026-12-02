@@ -1,0 +1,31 @@
+{
+ "fighter": "奥莉安娜=瓦伦法拉妲",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "银河通道",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>无视韧性</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "回收所有<i-sb>魔力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_虚无抹消_back.json",
+  "name": "虚无抹消"
+ }
+}

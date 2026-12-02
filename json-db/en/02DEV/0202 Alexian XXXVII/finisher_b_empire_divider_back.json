@@ -1,0 +1,38 @@
+{
+ "fighter": "Alexian XXXVII",
+ "name": "Empire Divider",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "\"A worthy challenge, but a fool none the less!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Armor 4</i-sb>, <i-sb>Stun Immunity</i-sb>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Regain all <i-sb>Chivalry</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 7,
+  "speed": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_hail_king.json",
+  "name": "Hail the King"
+ },
+ "id": "020205b"
+}

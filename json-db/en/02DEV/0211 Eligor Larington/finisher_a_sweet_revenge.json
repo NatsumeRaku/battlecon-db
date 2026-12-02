@@ -1,0 +1,33 @@
+{
+ "fighter": "Eligor Larington",
+ "name": "Sweet Revenge",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "\"I will have my revenge...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Your life cannot fall below 1. (You still take all damage dealt.)"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> +X Power. X is 3 times the printed Power of the Opponent's Style and Base."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 0,
+  "speed": "0<initiative>",
+  "guard": 3
+ },
+ "source": "Official Card",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "_终结技_闪电加护_甜美的复仇_back.json",
+  "name": "Lightning Struck"
+ },
+ "id": "021105"
+}

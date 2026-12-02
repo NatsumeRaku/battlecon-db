@@ -1,0 +1,23 @@
+{
+ "fighter": "Lixis Ran Kanda",
+ "crest": "<orange-pentagon>",
+ "name": "Vine",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Pull 1-2.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010907"
+}

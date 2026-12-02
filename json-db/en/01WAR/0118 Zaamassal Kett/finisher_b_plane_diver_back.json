@@ -1,0 +1,38 @@
+{
+ "fighter": "Zaamassal Kett",
+ "category": "Finisher",
+ "name": "Plane Diver",
+ "series": "WAR",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "Teleport to any space."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "Teleport to any space. +1 Power per space between you and the Opponent."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "Become a Paradigm of your choice."
+  }
+ ],
+ "flavor": "\"My power is worlds beyond yours.\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_open_gate.json",
+  "name": "Open the Gate"
+ },
+ "id": "011805b"
+}

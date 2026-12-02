@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "超魔",
+ "fighter": "奥莉安娜=瓦伦法拉妲",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~X",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "text": "X 是你的<i-sb>混沌</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "After",
+   "text": "回收 <i-sb>2 魔力</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "source": "Official Card"
+}

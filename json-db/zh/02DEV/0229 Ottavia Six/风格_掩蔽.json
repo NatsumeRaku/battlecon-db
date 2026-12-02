@@ -1,0 +1,21 @@
+{
+ "category": "Style",
+ "name": "掩蔽",
+ "fighter": "奥塔维亚·六",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+1",
+  "speed": "-3",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "text": "<b>护甲 2</b>",
+   "condition": ""
+  }
+ ],
+ "source": "Official Card"
+}

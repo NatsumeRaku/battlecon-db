@@ -1,0 +1,28 @@
+{
+ "fighter": "Kora",
+ "crest": "<star8-beta>",
+ "name": "QUEEN OF PAIN",
+ "category": "Finisher",
+ "series": "WAN",
+ "flavor": "If you struggle, it will only work faster...",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Inflict <i-sb>2</i-sb> damage per <i-sb>Thorn</i-sb> depleted this beat."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "9<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_desert_rose.json",
+  "name": "Desert Rose"
+ },
+ "id": "050708b"
+}

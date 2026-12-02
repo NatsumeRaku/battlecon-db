@@ -1,0 +1,28 @@
+{
+ "category": "Delta Base",
+ "kit_name": "肆型",
+ "name": "截击",
+ "name_en": "Catch",
+ "stats": {
+  "range": 1,
+  "power": "X",
+  "speed": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "X=最近对手展示招式的印刷威力。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "推动 1"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

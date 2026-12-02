@@ -1,0 +1,33 @@
+{
+ "category": "Style",
+ "name": "Retribution",
+ "fighter": "Eligor Larington",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "text": "<p-b>When you are hit,</p-b> regain <i-sb>2 Vengeance</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "text": "<bl-b>Before, you were hit:</bl-b> Close 6."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021106"
+}

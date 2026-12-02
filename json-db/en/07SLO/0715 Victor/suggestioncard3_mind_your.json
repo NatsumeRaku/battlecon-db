@@ -1,0 +1,17 @@
+{
+ "fighter": "Victor",
+ "crest": "<gray-moon>",
+ "name": "Mind Your Manners!",
+ "category": "Suggestion Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<g-b>Start, the Opponent’s attack has <i-sb>Power 5+</i-sb>:</g-b> Trash this <i-sb>Suggestion</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071514"
+}

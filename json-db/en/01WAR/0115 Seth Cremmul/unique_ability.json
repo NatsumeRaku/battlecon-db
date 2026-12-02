@@ -1,0 +1,35 @@
+{
+ "fighter": "Seth Grewmul",
+ "category": "Unique Ability",
+ "name": "Beyond Eyes",
+ "series": "WAR",
+ "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly.",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Name a Base.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Foresight",
+   "text": "<gy-b>Reveal, Foresight:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>. Lose these bonuses if the Opponent's attack is replaced with a Finisher."
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "011501b"
+}

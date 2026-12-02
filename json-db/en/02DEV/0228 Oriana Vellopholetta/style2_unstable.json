@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Unstable",
+ "fighter": "Oriana Vellopholetta",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> For every 2 <i-sb>Chaos</i-sb> <i>(round down)</i>, the opponent must choose a different effect for you to perform from this list: Regain 4 <i-sb>Magic</i-sb>. Push or Pull 0–6. <i-sb>+2 Power</i-sb> and <b>Ignore Armor</b>. <b>Chip 3</b>. <b>Ignore Guard</b>. The Opponent must discard two Bases of your choice."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "022808"
+}

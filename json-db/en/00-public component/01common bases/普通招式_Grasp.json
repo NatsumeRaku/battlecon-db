@@ -1,0 +1,21 @@
+{
+ "fighter": "通用",
+ "crest": "",
+ "name": "Grasp",
+ "category": "Standard Base",
+ "series": "通用招式",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

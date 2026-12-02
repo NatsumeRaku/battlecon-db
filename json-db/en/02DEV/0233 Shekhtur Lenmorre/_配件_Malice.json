@@ -1,0 +1,12 @@
+{
+ "fighter": "Shekhtur Lenmorre",
+ "name": "Malice",
+ "category": "Component",
+ "series": "DEV",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 3,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "023398"
+}

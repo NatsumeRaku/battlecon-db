@@ -1,0 +1,28 @@
+{
+ "category": "Almighty Base",
+ "kit_name": "无限",
+ "name": "炮轰",
+ "name_en": "Cannon",
+ "stats": {
+  "range": "2~6",
+  "power": 3,
+  "speed": 4,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "群体攻击:分别命中在距离内的每名斗士。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "移动 1。"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<purple-square>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

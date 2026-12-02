@@ -1,0 +1,12 @@
+{
+ "fighter": "Gerard Mantraga",
+ "name": "Gold",
+ "category": "Component",
+ "series": "DEV",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 10,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "021598"
+}

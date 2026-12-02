@@ -1,0 +1,22 @@
+{
+ "fighter": "Baenvier",
+ "crest": "<blue-circle>",
+ "name": "Crescent",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull <i-sb>1-2</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030210"
+}

@@ -1,0 +1,28 @@
+{
+ "category": "Unique Ability",
+ "name": "Vile Rage of the Ultimate Darkness",
+ "fighter": "Evil Hikaru",
+ "series": "SLO",
+ "crest": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have all Evil Elements."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Spend an Evil Element to apply its effects to the Opponent. You cannot regain that Evil Element this beat.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: <i-sb>-2 Guard</i-sb> (treat negative Guard as 0). Evil Wind: 1 Priority. Evil Fire: 1 Power."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070601b",
+ "mechanic_summary": "Evil Hikaru's Evil Elements provide penalty effects to the Opponent when anted. He gets stronger without these tokens, SO he should balance using them and regaining them."
+}

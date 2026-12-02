@@ -1,0 +1,27 @@
+{
+ "fighter": "Kimbhe",
+ "crest": "<green-tri-down>",
+ "name": "Quickening",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "you are on the Staff",
+   "text": "<gy-b>Reveal, you are on the <i-sb>Staff</i-sb>:</gy-b> <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040909"
+}

@@ -1,0 +1,31 @@
+{
+ "fighter": "伽尔",
+ "name": "道",
+ "category": "Unique Base",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "前进或后退 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "推动或拉动 1-2。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card"
+}

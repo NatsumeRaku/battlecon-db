@@ -1,0 +1,35 @@
+{
+ "fighter": "Cionaodh",
+ "crest": "",
+ "name": "RIDE OF A LIFETIME",
+ "category": "Unique Ability",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Place the Motorcycle in your space. Choose an initial Motorcycle direction, either Advance or Retreat."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Motorcycle leaves your space",
+   "text": "<p-b>Whenever the Motorcycle leaves your space,</p-b> Advance or Retreat 0-1 in the same direction it moved.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> S Shift the Motorcycle 1-3 in the direction it faces. If it reaches an edge of the arena, it reverses its direction and continues any remaining CER movement in the opposite direction.",
+   "background": "Orange Bar"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050201b",
+ "mechanic_summary": "Cionaodh has a Motorcycle eMarker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility."
+}

@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "赛博",
+ "fighter": "奥塔维亚·六",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "text": "<b>护甲 2</b>",
+   "condition": ""
+  },
+  {
+   "timing": "Damage",
+   "condition": "可选",
+   "text": "推动或拉动 1-2。"
+  }
+ ],
+ "source": "Official Card"
+}

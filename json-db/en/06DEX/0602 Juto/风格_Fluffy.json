@@ -1,0 +1,22 @@
+{
+ "fighter": "Juto",
+ "crest": "<yellow-hexagon>",
+ "name": "Fluffy",
+ "category": "Style",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "After, Optional: Advance or Retreat 1-3.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

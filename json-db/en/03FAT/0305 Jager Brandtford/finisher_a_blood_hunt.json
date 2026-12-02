@@ -1,0 +1,28 @@
+{
+ "fighter": "Jager",
+ "crest": "<star8-alpha>",
+ "name": "Blood Hunt",
+ "category": "Finisher",
+ "series": "FAT",
+ "flavor": "I've got your scent...",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance <i-sb>1-4</i-sb>. If you Advanced past the Opponent, your Range becomes <i-sb>1~6*</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": 7,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_sign_wolf_back.json",
+  "name": "Sign of the Wolf"
+ },
+ "id": "030505"
+}

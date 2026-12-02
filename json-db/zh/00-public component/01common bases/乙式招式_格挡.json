@@ -1,0 +1,33 @@
+{
+ "category": "Beta Base",
+ "kit_name": "乙型",
+ "name": "格挡",
+ "name_en": "Parry",
+ "stats": {
+  "range": "N/A",
+  "power": 3,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "若你与对手拥有相同的印刷威力",
+   "text": "本攻击的距离变为 1~6*。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "移动 1-3。"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<yellow-hexagon>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

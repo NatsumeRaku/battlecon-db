@@ -1,0 +1,27 @@
+{
+ "fighter": "Hikaru Soryama",
+ "crest": "<yellow-hexagon>",
+ "name": "Trance",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Negate bonuses from <i-sb>Elements</i-sb> and return the anted <i-sb>Elements</i-sb> to your supply."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Regain an <i-sb>Element</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010508"
+}

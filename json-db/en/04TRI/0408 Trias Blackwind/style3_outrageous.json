@@ -1,0 +1,27 @@
+{
+ "fighter": "Trias",
+ "crest": "<yellow-hexagon>",
+ "name": "Outrageous",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> <b>Armor 1</b> per active <i-sb>Embellishment</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040808"
+}

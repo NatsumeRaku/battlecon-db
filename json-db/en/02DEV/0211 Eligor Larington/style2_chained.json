@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Chained",
+ "fighter": "Eligor Larington",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Vengeance</i-sb> for Pull 1 each."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021107"
+}

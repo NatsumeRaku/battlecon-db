@@ -1,0 +1,38 @@
+{
+ "fighter": "Wardlaw",
+ "name": "Beatdown",
+ "category": "Unique Ability",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Laugh raucously and insult the Opponent."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, <b>Chip 2</b>."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead <b>Chip 2</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "you are on n an e edge of the arena",
+   "text": "<gy-b>Reveal, you are on n an e edge of the arena:</gy-b> <i-sb>+2 Priority</i-sb> and \"Before: Advance 1\"."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "041001b",
+ "mechanic_summary": "Wardlaw gains various bonuses from the edge of the Arena, flinging opponents around and using the wall to enhance his Priority."
+}

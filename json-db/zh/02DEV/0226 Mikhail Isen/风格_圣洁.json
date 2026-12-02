@@ -1,0 +1,21 @@
+{
+ "fighter": "米哈伊尔·艾森",
+ "crest": "<red-diamond>",
+ "name": "圣洁",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "回避距离 3+的攻击。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

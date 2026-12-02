@@ -1,0 +1,34 @@
+{
+ "fighter": "Vanaah Kalmor",
+ "category": "Finisher",
+ "name": "Hand of Divinity",
+ "series": "WAR",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "4~5",
+  "power": 7,
+  "speed": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 3</b>, Stun Immunity."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After, Optional:</bl-b> Advance 1-6.",
+   "optional": true
+  }
+ ],
+ "flavor": "\"The divine twilight calls for your soul!\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_death_walks_back.json",
+  "name": "Death Walks"
+ },
+ "id": "011705"
+}

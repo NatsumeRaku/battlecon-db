@@ -1,0 +1,18 @@
+{
+ "category": "Familiar Card",
+ "name": "Boreo",
+ "fighter": "Lesandra Machan",
+ "series": "DEV",
+ "crest": "",
+ "stats": {},
+ "blood_cost": 2,
+ "flavor": "I can think of one thing you'll be useful for…",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>Ante:</o-b> Trash this for <i-sb>+2 Blood</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

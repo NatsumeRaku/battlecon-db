@@ -1,0 +1,17 @@
+{
+ "category": "Module Card",
+ "name": "Barrier Chip",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "+1"
+ },
+ "effects": [],
+ "source": "Official Card",
+ "flavor": "\"I won't let anything get to me!\"",
+ "id": "020915"
+}

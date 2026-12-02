@@ -1,0 +1,26 @@
+{
+ "fighter": "Amon",
+ "crest": "",
+ "name": "Code Red",
+ "category": "Form",
+ "series": "TRI",
+ "flavor": "“Field breach! Initializing emergency response.”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> The Opponent has <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "power": "+2",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040114"
+}

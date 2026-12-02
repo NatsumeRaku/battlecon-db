@@ -1,0 +1,26 @@
+{
+ "fighter": "茹妮卡·泽纳宁",
+ "crest": "<red-diamond>",
+ "name": "过载",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "text": "选择 1 生效<i-sb>神器</i-sb>执行它的过载触发。",
+   "condition": ""
+  },
+  {
+   "timing": "End",
+   "text": "移除过载<i-sb>神器</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

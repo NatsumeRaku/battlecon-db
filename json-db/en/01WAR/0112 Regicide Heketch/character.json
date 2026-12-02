@@ -1,0 +1,31 @@
+{
+ "name": "Regicide Heketch",
+ "name_zh": "赫凯奇",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Imperial Assassin",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "mechanic_summary": "Heketch has a Shadowstep Token. He can ante it for +3 Priority and a teleport adjacent to the Opponent; he regains it at End while at Range 3+.",
+ "mechanic_name": "Shadowstep",
+ "card_list": [
+  "unique_base_knives|011211.json",
+  "unique_ability|011201b.json",
+  "_状态效果牌_Hamstrung.json",
+  "_状态效果牌_Nightmarsh.json",
+  "finisher_a_million_knives|011205.json",
+  "_配件_影步.json",
+  "_风格_Ambush.json",
+  "style1_critical|011206.json",
+  "style3_merciless|011208.json",
+  "style2_psycho|011207.json",
+  "style4_rasping|011209.json",
+  "finisher_b_living_nightmare_back|011205b.json"
+ ],
+ "id": "0112",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Heketch",
+ "full_name_en": "Regicide Heketch",
+ "title_en": "Imperial Assassin"
+}

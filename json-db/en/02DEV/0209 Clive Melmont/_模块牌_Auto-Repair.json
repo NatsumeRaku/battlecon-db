@@ -1,0 +1,22 @@
+{
+ "category": "Module Card",
+ "name": "Auto-Repair",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Regain 1 life. Deactivate this."
+  }
+ ],
+ "source": "Official Card",
+ "flavor": "\"I'll be right as rain in no time at all!\""
+}

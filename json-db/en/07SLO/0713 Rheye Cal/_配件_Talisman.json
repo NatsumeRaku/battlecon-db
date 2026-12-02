@@ -1,0 +1,12 @@
+{
+ "fighter": "Rheye",
+ "name": "Talisman",
+ "category": "Component",
+ "series": "SLO",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 8,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "071398"
+}

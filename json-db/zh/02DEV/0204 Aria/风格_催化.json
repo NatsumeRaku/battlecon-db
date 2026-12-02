@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "催化",
+ "fighter": "咏叹",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "你被命中时,若阻尼器位于你与对手之间",
+   "text": "当你被命中时,若阻尼器位于你与对手之间,<b>护甲 3</b>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "你位于磁控管所在格",
+   "text": "<i-sb>+4 速度</i-sb>"
+  }
+ ],
+ "source": "Pending Verification"
+}

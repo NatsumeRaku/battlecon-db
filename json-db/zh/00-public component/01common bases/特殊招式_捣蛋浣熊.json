@@ -1,0 +1,30 @@
+{
+ "category": "Special Base",
+ "kit_name": "特殊",
+ "name": "捣蛋浣熊",
+ "name_en": "Buster Racoon",
+ "stats": {
+  "range": "X",
+  "power": 4,
+  "speed": 2,
+  "guard": 4
+ },
+ "flavor": "Are you okay?",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "X 是你越过的对手所在格。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "前进 4"
+  }
+ ],
+ "meme": "特瑞·博加德",
+ "source": "Pending Verification",
+ "crest": "<blue-circle>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

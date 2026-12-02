@@ -1,0 +1,26 @@
+{
+ "fighter": "暮色之玛格莉娜",
+ "name": "追遣",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>将任意一名对手推动或拉动 1-4。"
+  },
+  {
+   "timing": "Before",
+   "condition": "本套路附属在一张英灵架势上",
+   "text": "<bl-b>前置，本套路附属在一张<i-sb>英灵</i-sb>架势上：</bl-b>将本攻击的架势翻至解放面。将对应<i-sb>英灵</i-sb>的标记物放置到任意一名对手的所在格，并获得 1 能量（按照正常的速度顺序执行它的攻击，除非该时间点已过）。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card"
+}

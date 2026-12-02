@@ -1,0 +1,28 @@
+{
+ "fighter": "Vekyl",
+ "crest": "<star8-beta>",
+ "name": "TRANSFIX",
+ "category": "Finisher",
+ "series": "WAN",
+ "flavor": "Kneel before the master's voice!",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~2 Range</i-sb> and <i-sb>+3 Power</i-sb> per <i-sb>Wisp</i-sb> between you and the opponent."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "speed": 5,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_spectral_assault.json",
+  "name": "Spectral Assault"
+ },
+ "id": "050805b"
+}

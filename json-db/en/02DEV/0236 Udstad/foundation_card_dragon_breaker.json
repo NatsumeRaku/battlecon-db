@@ -1,0 +1,25 @@
+{
+ "fighter": "Udstad",
+ "name": "Dragon Breaker",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "3~5",
+  "power": 8,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Unbreakable</i-sb> (this attack is no longer stunned and cannot be stunned. Do not perform <i-sb>Break</i-sb> Triggers)."
+  },
+  {
+   "timing": "Before",
+   "condition": "this attack did not take damage",
+   "text": "<bl-b>Before, this attack did not take damage:</bl-b> This attack's Range becomes N/A."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

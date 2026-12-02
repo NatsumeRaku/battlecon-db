@@ -1,0 +1,44 @@
+{
+ "fighter": "Dolores Malephaise",
+ "crest": "",
+ "name": "Unfurl the Wings",
+ "category": "Unique Ability",
+ "series": "SLO",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have Wings."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Use Wings (Close or Retreat 1 immediately. <i-sb>+1 Priority</i-sb> during the beat).",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "Wings Depleted, Choose One",
+   "text": "<g-b>End, Wings Depleted, Choose One:</g-b>"
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "· Regain 1 Force."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Spend 3 Force to regain your Wings."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "070401b",
+ "mechanic_summary": "Dolores uses her Wings of Malephaise to manipulate priority and positioning. Disrupt your foes' plans and appear where they least expect it!"
+}

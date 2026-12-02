@@ -1,0 +1,27 @@
+{
+ "name": "",
+ "name_zh": "筑石",
+ "fighter": "潘卓罗斯·斯卡拉",
+ "category": "Style",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "若正面朝上环境标记位于你和对手之间",
+   "text": "每当若正面朝上环境标记位于你和对手之间时:。"
+  },
+  {
+   "timing": "Before",
+   "text": "",
+   "condition": ""
+  }
+ ],
+ "source": "Pending Verification"
+}

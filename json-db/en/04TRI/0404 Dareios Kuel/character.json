@@ -1,0 +1,27 @@
+{
+ "fighter": "Dareios",
+ "category": "Fighter",
+ "series": "TRI",
+ "card_list": [
+  "unique_base_keg|040411.json",
+  "unique_ability|040401b.json",
+  "finisher_a_drunken_master|040405.json",
+  "style1_shuffling|040406.json",
+  "style3_slandering|040408.json",
+  "style2_slurred|040407.json",
+  "style4_staggering|040409.json",
+  "style5_stumbling|040410.json",
+  "drinkcard5_aqueous_arbor|040416.json",
+  "drinkcard4_emeraldaber|040415.json",
+  "drinkcard1_tea_transcendent|040412.json",
+  "drinkcard2_vastas_vapor|040413.json",
+  "drinkcard3_zocean_zudd|040414.json",
+  "finisher_b_extraordinaire_back|040405b.json"
+ ],
+ "source": "Official Card (TTS Mod)",
+ "name_en": "Dareios Kuel",
+ "title": "Wandering Brewmaster",
+ "name_zh": "达雷俄斯·库尔",
+ "name": "Dareios Kuel",
+ "id": "0404"
+}

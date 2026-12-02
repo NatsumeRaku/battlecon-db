@@ -1,0 +1,18 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "打手",
+ "category": "Mercenary Card",
+ "flavor": "“你滚开，我是下一个！让我干掉他们！我已经等好久了！”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "距离 1-2",
+   "text": "<bl-b>后置，距离 1-2：</bl-b>削命 1。"
+  }
+ ],
+ "stats": {
+  "gold_cost": 3
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "婆罗",
+ "category": "Familiar Card",
+ "blood_cost": 2,
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "弃置此牌,<i-sb>+2 鲜血</i-sb>。"
+  }
+ ],
+ "ante": "投注：移除本使魔来+2鲜血。",
+ "fighter": "莱姗德拉·玛楚",
+ "series": "DEV",
+ "source": "Official Card"
+}

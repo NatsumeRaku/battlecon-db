@@ -1,0 +1,22 @@
+{
+ "fighter": "Malandrax Mecchi",
+ "name": "Smasher Trap",
+ "category": "Trap Card",
+ "series": "DEV",
+ "stats": {},
+ "flavor": "\"I promise you this one's a real hit!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<p-b>Trigger:</p-b> The Opponent concludes their attack, having not moved this beat."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Spring:</b> Inflict 2 damage."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "022416"
+}

@@ -1,0 +1,21 @@
+{
+ "fighter": "多人模式",
+ "category": "Reference Card",
+ "series": "多人模式",
+ "source": "Official Card",
+ "name": "超级",
+ "crest": "<star8-alpha>",
+ "stats": "N/A",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "你拥有 30 生命以及 5 能量。你的能量上限为 20。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "reference_super_back.json",
+  "name": "超级"
+ }
+}

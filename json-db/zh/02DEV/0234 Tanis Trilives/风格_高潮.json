@@ -1,0 +1,26 @@
+{
+ "fighter": "塔妮丝·崔弗斯",
+ "crest": "<green-tri-down>",
+ "name": "高潮",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "梅菲斯特所在格未被占据",
+   "text": "<bl-b>前置，<i-sb>梅菲斯特</i-sb>所在格未被占据：</bl-b>瞬移至<i-sb>梅菲斯特</i-sb>所在格，然后将<i-sb>梅菲斯特</i-sb>转移至你离开的格。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "对手位于 1 个木偶所在格",
+   "text": "<r-b>命中，对手位于 1 个木偶所在格：</r-b><b>无视护甲</b>。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

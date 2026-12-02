@@ -1,0 +1,32 @@
+{
+ "category": "Style",
+ "name": "Stinging",
+ "fighter": "Kajia Septie Salix",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "1+ Insects in Discard Pile 1",
+   "text": "<gy-b>Reveal, 1+ <i-sb>Insects</i-sb> in Discard Pile 1:</gy-b> Ignore Armor."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "1+ Insects in Discard Pile 2",
+   "text": "<gy-b>Reveal, 1+ <i-sb>Insects</i-sb> in Discard Pile 2:</gy-b> Ignore Guard."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Deplete an <i-sb>Insect</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021907"
+}

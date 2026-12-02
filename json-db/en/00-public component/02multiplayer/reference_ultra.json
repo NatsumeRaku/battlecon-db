@@ -1,0 +1,15 @@
+{
+ "fighter": "多人模式",
+ "category": "Reference Card",
+ "series": "多人模式",
+ "source": "Official Card (TTS Mod)",
+ "name": "Ultra",
+ "crest": "<star8-alpha>",
+ "stats": "N/A",
+ "effects": [],
+ "linked": {
+  "side": "front",
+  "file": "reference_ultra_back.json",
+  "name": "Ultra"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "fighter": "茹妮卡·泽纳宁",
+ "series": "DEV",
+ "source": "Pending Verification",
+ "category": "Finisher",
+ "name": "炼器之强欲",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": "3<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>神器</i-sb>不能被停用。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "激活 <i-sb>3 神器</i-sb>,执行其中 1 个的过载触发。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_犹斯塔光束.json",
+  "name": "犹斯塔光束"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "name": "灵牧",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "梦中之梦",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "flavor": "我将带你领略真理之景。",
+ "mechanic_summary": "<i-sb>差异</i-sb>数值<i-sb>Δ</i-sb>,攻击性能随其变化;初始设置:<i-sb>Δ</i-sb>变为你与对手的速度差(只会是零或正数);投注:限定,选择一项,<i-sb>+1 速度</i-sb>或<i-sb>-1 速度</i-sb>。",
+ "id": "0223",
+ "card_list": [
+  "特技(UA)_梦域疯狂.json",
+  "独有招式_景象.json",
+  "风格_发狂.json",
+  "风格_离奇.json",
+  "风格_空想.json",
+  "风格_荒诞.json",
+  "风格_莫测.json",
+  "独有招式_活力.json",
+  "finisher_a_狂妄.json",
+  "finisher_b_沮丧_back.json",
+  "reference_a_希望.json",
+  "reference_b_绝望_back.json"
+ ],
+ "mechanic_name": "差异",
+ "name_en": "Lymn",
+ "crest_map": [
+  {
+   "style": "空想",
+   "crest": "<blue-circle>"
+  },
+  {
+   "style": "荒诞",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "离奇",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "莫测",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "发狂",
+   "crest": "<yellow-hexagon>"
+  }
+ ],
+ "source": "Pending Verification",
+ "fighter": "灵牧"
+}

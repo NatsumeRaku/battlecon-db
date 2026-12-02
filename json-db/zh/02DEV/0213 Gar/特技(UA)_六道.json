@@ -1,0 +1,25 @@
+{
+ "fighter": "伽尔",
+ "name": "六道",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "伽尔拥有 7 张独有招式,用来替换标准招式。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "将你的 7 张独有招式加入你的手中。你没有标准招式。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "对手的效果将检查你的招式是否与其招式同名",
+   "text": "当一名对手的效果将要检查你的招式是否与他的招式同名时,改为对比颜色。此效果不会应用于你的独有招式“道”。",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card"
+}

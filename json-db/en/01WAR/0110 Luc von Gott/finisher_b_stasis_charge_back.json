@@ -1,0 +1,28 @@
+{
+ "fighter": "Luc von Gott",
+ "category": "Finisher",
+ "name": "Stasis Charge",
+ "series": "WAR",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": "3<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent would perform a trigger",
+   "text": "Each time the Opponent would perform a trigger, prevent that trigger and regain a Time."
+  }
+ ],
+ "flavor": "\"Stasis Field, activate!\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_temporal_recursion.json",
+  "name": "Temporal Recursion"
+ },
+ "id": "011005b"
+}

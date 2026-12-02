@@ -1,0 +1,26 @@
+{
+ "fighter": "塔妮丝·崔弗斯",
+ "crest": "<gray-moon>",
+ "name": "转场",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>前进 1-4。若你前进越过对手，你的距离变为 1~6*。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>将每个木偶转移 1~3 格。每有 1 木偶因此离开对手所在格，就 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

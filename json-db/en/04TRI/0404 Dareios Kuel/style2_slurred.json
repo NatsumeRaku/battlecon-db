@@ -1,0 +1,27 @@
+{
+ "fighter": "Dareios",
+ "crest": "<orange-pentagon>",
+ "name": "Slurred",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "1+ active Drinks",
+   "text": "<r-b>Hit, 1+ active <i-sb>Drinks</i-sb>:</r-b> Push or Pull 1. Perform this effect an additional time per active <i-sb>Drink</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040407"
+}

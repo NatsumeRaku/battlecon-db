@@ -1,0 +1,26 @@
+{
+ "fighter": "John",
+ "crest": "<orange-pentagon>",
+ "name": "Granite",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "text": "<p-b>When you are hit,</p-b> <b>Stun Immunity</b> if you have not moved this beat."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance 1."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

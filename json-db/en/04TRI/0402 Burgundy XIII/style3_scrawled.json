@@ -1,0 +1,23 @@
+{
+ "fighter": "Burgundy",
+ "crest": "<yellow-hexagon>",
+ "name": "Scrawled",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, Optional:</g-b> Push or Pull 1 toward a <i-sb>Paint</i-sb> the Opponent is not on. Withdraw that <i-sb>Paint</i-sb>.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "-1",
+  "power": "+2",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040208"
+}

@@ -1,0 +1,28 @@
+{
+ "fighter": "Rukyuk Amberdeen",
+ "crest": "<yellow-hexagon>",
+ "name": "Gunner",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend 1 <i-sb>Ammo</i-sb> for <i-sb>-1~+1 Range</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "stats": {
+  "range": "+2~4",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011308"
+}

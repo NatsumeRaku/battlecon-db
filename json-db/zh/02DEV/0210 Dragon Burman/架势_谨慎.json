@@ -1,0 +1,21 @@
+{
+ "fighter": "巨龙伯尔曼",
+ "crest": "<yellow-hexagon>",
+ "name": "谨慎",
+ "category": "Platform Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "若其他架势均未被击破,则本架势回避所有攻击。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0<initiative>",
+  "guard": "+4"
+ },
+ "source": "Pending Verification"
+}

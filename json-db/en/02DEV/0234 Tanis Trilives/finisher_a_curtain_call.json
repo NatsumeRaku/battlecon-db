@@ -1,0 +1,28 @@
+{
+ "category": "Finisher",
+ "name": "Curtain Call",
+ "fighter": "Tanis Trilives",
+ "series": "DEV",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Thank you, ladies and gentlemen, on behalf of our whole crew—and most especially our esteemed actors!\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+4 Power</i-sb> per adjacent <i-sb>Puppet</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_empathy_strings_back.json",
+  "name": "Empathy Strings"
+ },
+ "id": "023405"
+}

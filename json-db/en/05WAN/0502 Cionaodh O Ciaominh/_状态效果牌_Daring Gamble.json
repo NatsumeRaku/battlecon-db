@@ -1,0 +1,20 @@
+{
+ "category": "Status Effect",
+ "name": "Daring Gamble",
+ "fighter": "Cionaodh",
+ "series": "WAN",
+ "crest": "<green-tri-down>",
+ "stats": {},
+ "target": "Self",
+ "visibility": "Public",
+ "granted_by": "Cionaodh·Daring",
+ "removal": "Next beat",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(If you reveal the named Style next beat, you have +2 Power and +1 Priority)</i>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

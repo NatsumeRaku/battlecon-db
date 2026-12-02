@@ -1,0 +1,22 @@
+{
+ "fighter": "Dareios",
+ "crest": "<blue-circle>",
+ "name": "Stumbling",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "1+ active Drinks",
+   "text": "<bl-b>Before, 1+ active <i-sb>Drinks</i-sb>:</bl-b> Advance or Retreat X, where X is the number of active <i-sb>Drinks</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040410"
+}

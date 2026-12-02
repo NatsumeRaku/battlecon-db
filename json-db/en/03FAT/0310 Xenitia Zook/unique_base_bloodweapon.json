@@ -1,0 +1,22 @@
+{
+ "fighter": "Xenitia",
+ "crest": "<gray-moon>",
+ "name": "Bloodweapon",
+ "category": "Unique Base",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Trash <i-sb>⚙</i-sb> Force to regain <i-sb>⚙</i-sb> life."
+  }
+ ],
+ "stats": {
+  "range": "0~⚙",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "031011"
+}

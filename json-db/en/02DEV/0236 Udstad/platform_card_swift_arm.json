@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Swift Arm",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Limited Ante:</i-sb> Trash 1 Force to give a Platform +2 Priority."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

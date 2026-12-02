@@ -1,0 +1,20 @@
+{
+ "category": "Form",
+ "name": "Hasty",
+ "fighter": "Zaamassal Kett",
+ "series": "WAR",
+ "crest": "",
+ "stats": {
+  "speed": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "(You have a tiebreaker.)"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“You find yourself outmatched, but there's no retreating now!”",
+ "id": "011813"
+}

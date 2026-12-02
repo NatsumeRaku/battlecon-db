@@ -1,0 +1,32 @@
+{
+ "fighter": "Dravil",
+ "crest": "<star8-alpha>",
+ "name": "BLUE DRAGON'S SCALDING BREATH",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "“Let me tell you a story in the old tongue...”",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Ice",
+   "text": "<gy-b>Reveal, <i-sb>Ice</i-sb>:</gy-b> You are stunned."
+  },
+  {
+   "timing": "Before",
+   "condition": "可选",
+   "text": "<bl-b>Before, Optional:</bl-b> Retreat 1."
+  }
+ ],
+ "stats": {
+  "range": "3~6",
+  "power": 5,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_slicing_teeth_back.json",
+  "name": "Blue Dragon's Slicing Teeth"
+ }
+}

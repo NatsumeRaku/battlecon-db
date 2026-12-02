@@ -1,0 +1,35 @@
+{
+ "fighter": "Dajin",
+ "crest": "<star8-beta>",
+ "name": "PRICE OF POWER",
+ "category": "Finisher",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> <b>Chip 2</b> per inactive <i-sb>Wish</i-sb>. Activate all <i-sb>Wishes</i-sb> (flip them to the active side, they are not <i-sb>Granted</i-sb>)."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "4<initiative>",
+  "guard": 2
+ },
+ "source": "Official Card (TTS Mod)",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "flavor": "Your ambition is too weak to wield such power!",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_wish_granted.json",
+  "name": "Wish Granted"
+ },
+ "id": "050305b"
+}

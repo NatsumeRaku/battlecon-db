@@ -1,0 +1,27 @@
+{
+ "fighter": "Luc von Gott",
+ "crest": "<orange-pentagon>",
+ "name": "Feinting",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Advance 1-2."
+  }
+ ],
+ "stats": {
+  "range": "+1",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011007"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "Burgundy",
+ "crest": "<orange-pentagon>",
+ "name": "Stained",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent enters a Paint's space",
+   "text": "<p-b>Whenever</p-b> the Opponent enters a <i-sb>Paint</i-sb>'s space, <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Place a <i-sb>Paint</i-sb> in the Opponent's space."
+  }
+ ],
+ "stats": {
+  "range": "-1~0",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040207"
+}

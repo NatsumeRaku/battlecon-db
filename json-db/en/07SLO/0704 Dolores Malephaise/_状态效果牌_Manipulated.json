@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Manipulated",
+ "fighter": "Dolores Malephaise",
+ "series": "SLO",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(Next beat, you have \"<gy-b>Reveal:</gy-b> If the named Base is not part of the Opponent's attack, <b>Chip 2</b>.\")</i>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

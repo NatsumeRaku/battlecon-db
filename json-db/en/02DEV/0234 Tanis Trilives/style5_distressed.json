@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Distressed",
+ "fighter": "Tanis Trilives",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Push or Pull 1-2 towards <i-sb>Eris</i-sb>. If the Opponent is on <i-sb>Eris</i-sb>, Push or Pull 1-2 instead."
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "text": "<g-b>End, Optional:</g-b> Shift a <i-sb>Puppet</i-sb> 1-6."
+  }
+ ],
+ "source": "Official Card",
+ "id": "023410"
+}

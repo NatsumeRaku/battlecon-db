@@ -1,0 +1,27 @@
+{
+ "fighter": "Seth Grewmul",
+ "crest": "<green-tri-down>",
+ "name": "Mimic's",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent would Advance",
+   "text": "Whenever the Opponent would Advance, Retreat the same distance first, as far as possible."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Retreats",
+   "text": "Whenever the Opponent Retreats, Advance the same distance."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011509"
+}

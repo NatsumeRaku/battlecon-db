@@ -1,0 +1,33 @@
+{
+ "fighter": "Lucida Malephaise",
+ "crest": "<star8-beta>",
+ "name": "Embalming Extraction",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "Let's lighten your load...",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you were not hit",
+   "text": "<bl-b>Before, you were not hit:</bl-b> Advance 1-2."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 13,
+  "speed": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_whet_jaws.json",
+  "name": "Whet the Jaws"
+ },
+ "id": "040705b"
+}

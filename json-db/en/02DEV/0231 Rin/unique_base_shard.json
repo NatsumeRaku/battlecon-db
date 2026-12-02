@@ -1,0 +1,22 @@
+{
+ "fighter": "Rin",
+ "crest": "<gray-moon>",
+ "name": "SHARD",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Choose One",
+   "text": "<r-b>Hit, Choose One:</r-b> <b>Chip 2</b> if you have 2+ <i-sb>Frost</i-sb>. Regain a <i-sb>Frost</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": 5,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "023111"
+}

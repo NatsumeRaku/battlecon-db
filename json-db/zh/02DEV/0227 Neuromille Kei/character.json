@@ -1,0 +1,49 @@
+{
+ "name": "楷",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "不定形的策划者",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "flavor": "“很高兴见到你！把它放那儿就好，老兄！”",
+ "mechanic_summary": "楷可以支付凝胶来扩展它的距离，这种资源供应有限，但能令它的攻击威胁距离扩大到非常规的程度。楷需要在战场中移动来回收失去的凝胶，以恢复它的全部能力。使用你那超越常规的距离和巧妙的诡计来使敌人大脑空白并宕机吧！",
+ "name_en": "",
+ "crest_map": [
+  {
+   "style": "分散",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "溅落",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "射钉",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "触须",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "结晶",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "特技(UA)_凝胶形态.json",
+  "独有招式_重构.json",
+  "风格_分散.json",
+  "风格_射钉.json",
+  "风格_溅落.json",
+  "风格_结晶.json",
+  "风格_触须.json",
+  "配件_凝胶.json",
+  "finisher_a_脱水.json",
+  "finisher_b_恢复控制_back.json"
+ ],
+ "id": "0227",
+ "source": "Official Card",
+ "fighter": "神经算脑·楷"
+}

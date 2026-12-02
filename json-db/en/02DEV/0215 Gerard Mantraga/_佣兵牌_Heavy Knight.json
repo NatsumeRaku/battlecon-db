@@ -1,0 +1,19 @@
+{
+ "category": "Mercenary Card",
+ "name": "Heavy Knight",
+ "fighter": "Gerard Mantraga",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "gold_cost": 2
+ },
+ "flavor": "\"Fight's not over. No running away, scrub.\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>Ante:</o-b> Spend 3 <i>Gold</i> to prevent the Opponent from Advancing past you."
+  }
+ ],
+ "source": "Official Card"
+}

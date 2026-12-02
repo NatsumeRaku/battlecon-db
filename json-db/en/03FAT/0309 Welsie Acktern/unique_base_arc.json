@@ -1,0 +1,33 @@
+{
+ "fighter": "Welsie",
+ "crest": "<gray-moon>",
+ "name": "Arc",
+ "category": "Unique Base",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Armor</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "this attack was swapped in from your Discard Piles",
+   "text": "<g-b>Start, this attack was swapped in from your Discard Piles:</g-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030911"
+}

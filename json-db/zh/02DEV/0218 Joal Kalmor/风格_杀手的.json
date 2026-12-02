@@ -1,0 +1,21 @@
+{
+ "fighter": "乔尔·卡尔莫",
+ "crest": "<green-tri-down>",
+ "name": "杀手的",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>从你的武器库中拿起 1 张招式。"
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

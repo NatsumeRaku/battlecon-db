@@ -1,0 +1,28 @@
+{
+ "fighter": "Burgundy",
+ "crest": "<star8-beta>",
+ "name": "THE FLYING CIRCUS",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "Welcome to the main event!",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-4. <i-sb>+3 Power</i-sb> each time the Opponent leaves a space containing a <i-sb>Paint</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "0~1",
+  "power": 3,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_emperors_new.json",
+  "name": "EMPEROR'S NEW CLOTHES"
+ },
+ "id": "040205b"
+}

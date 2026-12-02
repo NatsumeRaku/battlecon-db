@@ -1,0 +1,32 @@
+{
+ "name": "Runika Zenanen",
+ "name_zh": "茹妮卡·泽纳宁",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "mechanic_summary": "",
+ "mechanic_name": "",
+ "card_list": [
+  "unique_base_tinker|023211.json",
+  "style5_impact|023210.json",
+  "style2_explosive|023207.json",
+  "style4_maintenance|023209.json",
+  "style3_channeled|023208.json",
+  "style1_overcharged|023206.json",
+  "finisher_a_upstad_beam|023205.json",
+  "artifactcard1_autodeflector|023212.json",
+  "artifactcard2_battlefist|023213.json",
+  "artifactcard3_hover_boots|023214.json",
+  "artifactcard5_phase_amulet|023216.json",
+  "artifactcard4_shield_prism|023215.json",
+  "finisher_b_artifice_avarice_back|023205b.json"
+ ],
+ "id": "0232",
+ "source": "Official Card",
+ "fighter": "Runika Zenanen",
+ "full_name_en": "Runika Zenanen",
+ "title_en": "Artificer Extraordinaire"
+}

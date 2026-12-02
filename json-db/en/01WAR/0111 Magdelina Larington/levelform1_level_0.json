@@ -1,0 +1,22 @@
+{
+ "category": "Form",
+ "name": "Level 0",
+ "fighter": "Magdelina Larington",
+ "series": "WAR",
+ "crest": "",
+ "stats": {
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "text": "Recycle: Spend 2 <i-sb>Trance</i-sb> to <i-sb>Level Up</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“Avenlia, hear my prayer.”",
+ "id": "011112"
+}

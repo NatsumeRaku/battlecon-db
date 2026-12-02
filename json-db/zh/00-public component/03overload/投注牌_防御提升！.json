@@ -1,0 +1,16 @@
+{
+ "fighter": "通用",
+ "crest": "<green-tri-down>",
+ "name": "防御提升！",
+ "category": "Betting Card",
+ "series": "Overload",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "限定投注",
+   "text": "<o-b>限定投注：</o-b>弃置 2 点<i-sb>能量</i-sb>，获得<i-sb>+2 韧性</i-sb>。"
+  }
+ ],
+ "stats": {},
+ "source": "Reconstructed Translation"
+}

@@ -1,0 +1,31 @@
+{
+ "fighter": "Borneo",
+ "crest": "<gray-moon>",
+ "name": "Hex",
+ "category": "Unique Base",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "(<i>This attack's Range is <i-sb>1~6</i-sb> and cannot be modified by any other effect or your Style.</i>)"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <i-sb>Stun Immunity</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull <i-sb>1</i-sb>. The Opponent cannot Advance or Retreat."
+  }
+ ],
+ "stats": {
+  "range": "1~6*",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "source": "Official Card (Scan)"
+}

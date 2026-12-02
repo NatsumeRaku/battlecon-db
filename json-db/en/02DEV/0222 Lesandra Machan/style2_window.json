@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Window",
+ "fighter": "Lesandra Machan",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "1+ 生效使魔",
+   "text": "<gy-b>Reveal, 1+ active Familiars:</gy-b> <i-sb>+0~2 Range</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Deactivate a <i>Familiar</i> to Push 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022209"
+}

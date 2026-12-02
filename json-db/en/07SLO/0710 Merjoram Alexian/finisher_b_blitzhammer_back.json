@@ -1,0 +1,33 @@
+{
+ "fighter": "Merjoram Alexian",
+ "name": "Blitzhammer",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“You call this a challenge?”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Guard</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <i-sb>+4 Priority</i-sb> next beat."
+  }
+ ],
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "speed": "9<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_foehammer.json",
+  "name": "Foehammer"
+ },
+ "id": "071005b"
+}

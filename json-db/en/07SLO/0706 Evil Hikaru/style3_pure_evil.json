@@ -1,0 +1,27 @@
+{
+ "fighter": "Evil Hikaru",
+ "crest": "<yellow-hexagon>",
+ "name": "Pure Evil",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per depleted <i-sb>Evil Element</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "Maximum Range greater than the Opponent",
+   "text": "<g-b>End, Maximum Range greater than the Opponent:</g-b> Regain an <i-sb>Evil Element</i-sb> (ignore if their Range is X)."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070608"
+}

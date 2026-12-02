@@ -1,0 +1,28 @@
+{
+ "fighter": "Welsie",
+ "crest": "<green-tri-down>",
+ "name": "Quandary",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Deplete any <i-sb>1~4 Recursion</i-sb> (from this attack or your Discard Piles) for <i-sb>+1 Power</i-sb> each.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Regain <i-sb>1 Recursion</i-sb>, placing it on <i-sb>Discard Pile 1</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+3",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030909"
+}

@@ -1,0 +1,26 @@
+{
+ "fighter": "米哈伊尔·艾森",
+ "crest": "<gray-moon>",
+ "name": "卷轴",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "<b>护甲 1</b>",
+   "condition": ""
+  },
+  {
+   "timing": "End",
+   "text": "回收 <i-sb>1 封印</i-sb>。",
+   "condition": "未受到伤害"
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": 2,
+  "guard": 3
+ },
+ "source": "Official Card"
+}

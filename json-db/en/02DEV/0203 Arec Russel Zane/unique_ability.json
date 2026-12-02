@@ -1,0 +1,29 @@
+{
+ "fighter": "Arec Russel Zane",
+ "category": "Unique Ability",
+ "name": "Subtle Influence",
+ "series": "DEV",
+ "source": "Official Card (TTS Mod)",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have all Influences."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · Fear: Prevent Start triggers. Hesitation: Prevent Before and After triggers. Mercy: Prevent Hit and Damage triggers. · Determination: Stun Immunity",
+   "background": "Orange Bar"
+  }
+ ],
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "020301b",
+ "mechanic_summary": "Arec has 4 distinct Influence Tokens. He uses these to negate triggers on both himself and the Opponent."
+}

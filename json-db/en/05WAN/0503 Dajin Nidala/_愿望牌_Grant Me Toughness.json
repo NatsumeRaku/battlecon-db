@@ -1,0 +1,17 @@
+{
+ "category": "Wish Card",
+ "name": "Grant Me Toughness!",
+ "fighter": "Dajin",
+ "series": "WAN",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"With this power, none can stop you!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Granted:</b> <b>Stun Immunity</b>, <b>Armor 3</b>"
+  }
+ ],
+ "source": "Official Card"
+}

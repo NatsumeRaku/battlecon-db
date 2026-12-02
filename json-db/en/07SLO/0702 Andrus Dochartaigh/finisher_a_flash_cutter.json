@@ -1,0 +1,33 @@
+{
+ "fighter": "Andrus",
+ "name": "Flash Cutter",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“One blink, and you’re dead.”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Regain all <i-sb>Blades</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1-2."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 5,
+  "speed": "4<initiative>",
+  "guard": 4
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_dancing_blade_back.json",
+  "name": "Dancing Blade"
+ },
+ "id": "070205"
+}

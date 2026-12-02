@@ -1,0 +1,26 @@
+{
+ "fighter": "阿德婕娜·卡莉丝塔",
+ "crest": "<blue-circle>",
+ "name": "抚慰",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "对手移动时,每 <i-sb>1 晶化</i-sb>削命 1。",
+   "condition": ""
+  },
+  {
+   "timing": "After",
+   "text": "移动 1-2。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

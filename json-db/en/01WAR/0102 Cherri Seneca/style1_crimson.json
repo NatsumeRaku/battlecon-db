@@ -1,0 +1,22 @@
+{
+ "fighter": "Cherri Seneca",
+ "crest": "<red-diamond>",
+ "name": "Crimson",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Cause a Clash if the Opponent's printed Priority is less than yours. <i-sb>+2 Power</i-sb> if you could not."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010206"
+}

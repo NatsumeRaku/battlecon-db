@@ -1,0 +1,27 @@
+{
+ "fighter": "Victor",
+ "crest": "<blue-circle>",
+ "name": "Lost",
+ "category": "Style",
+ "series": "SLO",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull <i-sb>1~6</i-sb>. The Opponent's Range becomes <i-sb>1~6*</i-sb> if their attack does not have Range <i-sb>N/A</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <i-sb>Stun Immunity</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~6",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "071510"
+}

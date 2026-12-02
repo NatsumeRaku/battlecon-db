@@ -1,0 +1,26 @@
+{
+ "fighter": "卡迦·塞蒂·柳",
+ "crest": "<orange-pentagon>",
+ "name": "撕咬",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>展示：</gy-b>每有一个弃牌堆包含被消耗的<i-sb>飞虫</i-sb>，就获得<b>护甲 1</b>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>伤害：</r-b>拉动 1-2。"
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+3"
+ },
+ "source": "Official Card"
+}

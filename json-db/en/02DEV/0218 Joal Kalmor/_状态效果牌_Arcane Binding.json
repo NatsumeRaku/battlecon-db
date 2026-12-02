@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Arcane Binding",
+ "fighter": "Joal Kalmor",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(Next beat, the Opponent cannot Advance.)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

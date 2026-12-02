@@ -1,0 +1,25 @@
+{
+ "category": "Fighter",
+ "name": "Feylana Chorgitz",
+ "fighter": "Feylana",
+ "series": "WAN",
+ "source": "Official Card (TTS Mod)",
+ "card_list": [
+  "unique_base_objection|050411.json",
+  "unique_base_verdict|050412.json",
+  "unique_ability|050401b.json",
+  "finisher_a_appeal|050405.json",
+  "_配件_信念.json",
+  "_风格_ATHLETIC.json",
+  "_风格_LAWFUL.json",
+  "_风格_METICULOUS.json",
+  "_风格_PROFESSIONAL.json",
+  "style4_serious|050409.json",
+  "finisher_b_case_closed_back|050405b.json"
+ ],
+ "name_zh": "菲拉娜·乔吉茨",
+ "full_name_en": "Feylana Chorgitz",
+ "title": "Regulamancer",
+ "mechanic_name": "Geas/Conviction",
+ "id": "0504"
+}

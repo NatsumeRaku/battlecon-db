@@ -1,0 +1,28 @@
+{
+ "fighter": "Eliza",
+ "name": "Between the Lines",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“Step into a legend of your own making.”",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you deactivate a Genre",
+   "text": "<p-b>Whenever</p-b> you deactivate a <i-sb>Genre</i-sb>, <i-sb>+1 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_genre_cross_back.json",
+  "name": "Genre Cross"
+ },
+ "id": "070505"
+}

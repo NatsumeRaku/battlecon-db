@@ -1,0 +1,27 @@
+{
+ "fighter": "Gaspar Geddon",
+ "crest": "<yellow-hexagon>",
+ "name": "Instanced",
+ "category": "Style",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Duplicated active",
+   "text": "<g-b>Reveal, <i-sb>Duplicated</i-sb> active:</g-b> <i-sb>Clone</i-sb> has <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance 1–2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "021410"
+}

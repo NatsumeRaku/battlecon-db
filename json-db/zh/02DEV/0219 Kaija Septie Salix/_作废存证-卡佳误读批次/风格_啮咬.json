@@ -1,0 +1,27 @@
+{
+ "name": "",
+ "name_zh": "啮咬",
+ "fighter": "卡佳·赛蒂·萨利克斯",
+ "category": "Style",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "text": "",
+   "condition": "每组毒虫"
+  },
+  {
+   "timing": "Damage",
+   "text": "",
+   "condition": ""
+  }
+ ],
+ "source": "Pending Verification"
+}

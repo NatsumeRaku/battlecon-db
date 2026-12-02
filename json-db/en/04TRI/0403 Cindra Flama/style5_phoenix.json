@@ -1,0 +1,22 @@
+{
+ "fighter": "Cindra",
+ "crest": "<blue-circle>",
+ "name": "Phoenix",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <b>Chip 1</b> per space the Opponent has moved."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040312"
+}

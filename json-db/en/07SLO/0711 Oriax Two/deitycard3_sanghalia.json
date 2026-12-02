@@ -1,0 +1,22 @@
+{
+ "fighter": "Oriax",
+ "crest": "<gray-moon>",
+ "name": "Sanghalia",
+ "category": "Deity Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>Armor 2</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Desperation",
+   "text": "<r-b>Hit, <i-sb>Desperation</i-sb>:</r-b> Regain 2 Life."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071114"
+}

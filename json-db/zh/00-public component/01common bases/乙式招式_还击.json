@@ -1,0 +1,28 @@
+{
+ "category": "Beta Base",
+ "kit_name": "乙型",
+ "name": "还击",
+ "name_en": "Counter",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 1,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>护甲 1</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "前进 1-2。"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<red-diamond>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

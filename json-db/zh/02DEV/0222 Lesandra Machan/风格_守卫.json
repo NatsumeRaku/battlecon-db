@@ -1,0 +1,25 @@
+{
+ "name": "守卫",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "1+生效使魔",
+   "text": "+2韧性。"
+  },
+  {
+   "timing": "End",
+   "text": "+2鲜血。"
+  }
+ ],
+ "fighter": "莱姗德拉·玛楚",
+ "series": "DEV",
+ "source": "Official Card"
+}

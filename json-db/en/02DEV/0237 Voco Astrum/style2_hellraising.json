@@ -1,0 +1,27 @@
+{
+ "fighter": "Voco Astrum",
+ "crest": "<orange-pentagon>",
+ "name": "Hellraising",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1-2. <i-sb>Armor 2</i-sb> if you are on a <i-sb>Zombie</i-sb> after this movement."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Zombie</i-sb> in any space."
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "source": "Official Card",
+ "id": "023707"
+}

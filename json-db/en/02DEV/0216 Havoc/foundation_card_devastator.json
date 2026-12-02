@@ -1,0 +1,18 @@
+{
+ "fighter": "Havoc",
+ "name": "Devastator",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+5"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push as far as possible."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "Kallistar Flarechild",
+ "crest": "<yellow-hexagon>",
+ "name": "Flare",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Human",
+   "text": "<gy-b>Reveal, Human:</gy-b> <i-sb>+3 Priority</i-sb> and suffer <b>Chip 3</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "Elemental",
+   "text": "<g-b>End, Elemental:</g-b> Become <i-sb>Human</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010608"
+}

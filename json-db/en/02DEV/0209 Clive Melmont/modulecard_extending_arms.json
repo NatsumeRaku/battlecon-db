@@ -1,0 +1,23 @@
+{
+ "category": "Module Card",
+ "name": "Extending Arms",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card",
+ "flavor": "\"If you can imagine it, you can reach it!\"",
+ "id": "020912"
+}

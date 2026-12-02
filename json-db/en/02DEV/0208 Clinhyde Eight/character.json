@@ -1,0 +1,55 @@
+{
+ "name": "Clinhyde Eight",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "特工",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "flavor": "\"I can't stop here.\"",
+ "mechanic_summary": "克林海德的刺激剂组合包可以瞬间赋予他强大的数值，而后还能持续提供强化，但代价是他的生命。谨慎选择刺激剂来增强你的攻击和抵御敌人的攻势，否则它对你的伤害将会与对敌人的伤害一样大。以压倒性之力无畏地冲入战斗之中，迅速处决敌人吧！",
+ "name_en": "",
+ "mechanic_name": "刺激剂",
+ "crest_map": [
+  {
+   "style": "引力",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "震撼",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "激毒",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "弥散",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "相位",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "unique_base_frenzy|020811.json",
+  "style4_diffusion|020809.json",
+  "style1_gravity|020806.json",
+  "style5_phase|020810.json",
+  "style2_shock|020807.json",
+  "style3_toxic|020808.json",
+  "finisher_a_vital_silver|020805.json",
+  "_状态效果牌_Vital Silver Rush.json",
+  "_刺激剂牌_Crizma Infusion.json",
+  "_刺激剂牌_Ehrlite Infusion.json",
+  "_刺激剂牌_Hyaline Infusion.json",
+  "finisher_b_ritherwhyte_back|020805b.json"
+ ],
+ "id": "0208",
+ "source": "Official Card",
+ "fighter": "Clinhyde Eight",
+ "name_zh": "克林海德·八",
+ "full_name_en": "Clinhyde Eight",
+ "title_en": "Special Operative"
+}

@@ -1,0 +1,31 @@
+{
+ "fighter": "灵牧",
+ "series": "DEV",
+ "source": "Pending Verification",
+ "category": "Finisher",
+ "name": "沮丧",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "1<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Δ≥3",
+   "text": "回避攻击。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<b>削命 <i-sb>Δ</i-sb></b>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_狂妄.json",
+  "name": "狂妄"
+ }
+}

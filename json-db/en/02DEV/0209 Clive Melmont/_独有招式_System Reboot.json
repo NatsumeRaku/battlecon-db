@@ -1,0 +1,15 @@
+{
+ "category": "Unique Base",
+ "name": "System Reboot",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card"
+}

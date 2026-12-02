@@ -1,0 +1,28 @@
+{
+ "fighter": "Alumis",
+ "crest": "<star8-beta>",
+ "name": "Umbral Vice",
+ "category": "Finisher",
+ "series": "FAT",
+ "flavor": "You'll become my new puppet!",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<p-b>Reveal:</p-b> The Opponent may not leave spaces adjacent to the <i-sb>Shadow</i-sb>, except to enter the <i-sb>Shadow</i-sb>'s space."
+  }
+ ],
+ "stats": {
+  "range": "1~5",
+  "power": 7,
+  "speed": 1,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_aphotic_terror.json",
+  "name": "Aphotic Terror"
+ },
+ "id": "030105b"
+}

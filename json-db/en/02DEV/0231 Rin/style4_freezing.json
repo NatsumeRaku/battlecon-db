@@ -1,0 +1,27 @@
+{
+ "fighter": "Rin",
+ "crest": "<green-tri-down>",
+ "name": "Freezing",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "3+ Frost held",
+   "text": "<gy-b>Reveal, 3+ <i-sb>Frost</i-sb> held:</gy-b> The opponent cannot Advance or Retreat."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  }
+ ],
+ "stats": {
+  "range": "+1~3",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "023109"
+}

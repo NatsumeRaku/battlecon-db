@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Illimitable Power",
+ "fighter": "Kaitlyn van Sorrel",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "+2",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(Next beat, <i-sb>+2 Power</i-sb>.)</i>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

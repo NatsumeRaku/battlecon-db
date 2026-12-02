@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Flamejet",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "1",
+  "power": 4,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> +0~1 Range per Force in your supply."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

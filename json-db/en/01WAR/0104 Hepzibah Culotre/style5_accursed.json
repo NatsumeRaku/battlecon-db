@@ -1,0 +1,27 @@
+{
+ "fighter": "Hepzibah Culotre",
+ "crest": "<blue-circle>",
+ "name": "Accursed",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "Stun Immunity, <b>Armor 2</b>."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "text": "When you are hit, trash a Pact (active or inactive)."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010410"
+}

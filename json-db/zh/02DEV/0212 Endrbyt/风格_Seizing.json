@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "Seizing",
+ "fighter": "安德伯特",
+ "series": "DEV",
+ "crest": "<purple-heart>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "text": "<r-b>Hit:</r-b> Spend 5 Energy. If you did, the Opponent cannot Advance or Retreat next beat."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional:",
+   "text": "<bl-b>After:</bl-b> Spend 1 Energy to Advance or Retreat 1."
+  }
+ ],
+ "source": "Pending Verification"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "Juto",
+ "crest": "<gray-moon>",
+ "name": "Scythe",
+ "category": "Unique Base",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Pull 1.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 3
+ },
+ "source": "Official Card (Scan)"
+}

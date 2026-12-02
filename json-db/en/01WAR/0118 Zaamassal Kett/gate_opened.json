@@ -1,0 +1,23 @@
+{
+ "category": "Form",
+ "name": "Gate Opened",
+ "fighter": "Zaamassal Kett",
+ "series": "WAR",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are stunned or become a Paradigm",
+   "text": "When you are stunned or become a <i-sb>Paradigm</i-sb>, recover all trashed <i-sb>Paradigms</i-sb> and deactivate this card."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Apply the stats and effects of all trashed <i-sb>Paradigms</i-sb> to your attack."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“Lend me your power, origin of all!”",
+ "id": "011812"
+}

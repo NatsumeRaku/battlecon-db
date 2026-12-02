@@ -1,0 +1,22 @@
+{
+ "fighter": "Kai",
+ "crest": "<yellow-hexagon>",
+ "name": "Hidden",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat <i-sb>0-X</i-sb>. X is the number of active <i-sb>Functions</i-sb>, up to <i-sb>3</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050608"
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Burrowing",
+ "fighter": "Kajia Septie Salix",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb> per discard pile containing depleted <i-sb>Insects</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021905"
+}

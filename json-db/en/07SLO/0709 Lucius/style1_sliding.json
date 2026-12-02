@@ -1,0 +1,22 @@
+{
+ "fighter": "Lucius",
+ "crest": "<red-diamond>",
+ "name": "Sliding",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 3. <i-sb>+1 Power</i-sb> if you did not move past the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070906"
+}

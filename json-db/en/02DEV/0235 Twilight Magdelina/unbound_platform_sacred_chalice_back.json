@@ -1,0 +1,37 @@
+{
+ "fighter": "Twilight Magdelina",
+ "name": "Sacred Chalice",
+ "name_zh": "圣洁之杯",
+ "category": "Unbound Platform Card",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "0~1",
+  "power": 2,
+  "speed": "3<initiative>",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Unbreakable"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "This attack calculates Range from St. Velori's Marker."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "Hit: The Opponent trashes 1 Force. Magdelina gains 1 Force."
+  }
+ ],
+ "source": "Official Card (Scan)",
+ "linked": {
+  "side": "back",
+  "file": "spirit_platform_saint_velori.json",
+  "name": "Saint Velori's"
+ }
+}

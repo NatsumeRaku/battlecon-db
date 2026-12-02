@@ -1,0 +1,22 @@
+{
+ "fighter": "谢珂图尔·伦莫雷",
+ "crest": "<orange-pentagon>",
+ "name": "突旋",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "text": "逼近 3;若因此移动 2+格,<i-sb>-2 威力</i-sb>。",
+   "optional": true,
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

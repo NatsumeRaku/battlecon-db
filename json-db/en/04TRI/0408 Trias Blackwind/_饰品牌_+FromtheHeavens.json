@@ -1,0 +1,17 @@
+{
+ "fighter": "Trias",
+ "crest": "",
+ "name": "+FromtheHeavens",
+ "category": "Embellishment Card",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "damage taken",
+   "text": "<g-b>End, damage taken:</g-b> Advance or Retreat 0-1 per damage taken this beat."
+  }
+ ],
+ "stats": {},
+ "flavor": "“Just as I planned it!”",
+ "source": "Official Card (TTS Mod)"
+}

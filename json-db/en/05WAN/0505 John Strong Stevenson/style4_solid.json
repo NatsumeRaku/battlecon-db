@@ -1,0 +1,27 @@
+{
+ "fighter": "John",
+ "crest": "<green-tri-down>",
+ "name": "Solid",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Active Player",
+   "text": "<gy-b>Reveal, Active Player:</gy-b> <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Reactive Player",
+   "text": "<gy-b>Reveal, Reactive Player:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050509"
+}

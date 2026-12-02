@@ -1,0 +1,27 @@
+{
+ "fighter": "Wardlaw",
+ "crest": "<green-tri-down>",
+ "name": "Massive",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 2",
+   "text": "<r-b>Hit, Range 2:</r-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "041009"
+}

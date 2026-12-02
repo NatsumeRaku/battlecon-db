@@ -1,0 +1,26 @@
+{
+ "name": "Chainbreaker",
+ "name_zh": "束缚破碎",
+ "fighter": "Twilight Magdelina",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "本套路附属在一张英灵架势上",
+   "text": "将本攻击的架势翻至解放面。将对应<i-sb>英灵</i-sb>的标记物放置到玛格莉娜的距离 0~1 处。然后，立即执行它的攻击。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>后置：</bl-b>获得 2 能量。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,33 @@
+{
+ "fighter": "Feylana",
+ "crest": "<star8-alpha>",
+ "name": "Appeal",
+ "category": "Finisher",
+ "series": "WAN",
+ "flavor": "My conviction won't waiver!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "Conviction",
+   "text": "<g-b>Start, Conviction:</g-b> <i-sb>+5 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": "1<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_case_closed_back.json",
+  "name": "CASE CLOSED"
+ },
+ "id": "050405"
+}

@@ -1,0 +1,21 @@
+{
+ "category": "Style",
+ "name": "地鸣",
+ "fighter": "亚克萨斯",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "对手无法前进。"
+  }
+ ],
+ "source": "Reconstructed Translation"
+}

@@ -1,0 +1,22 @@
+{
+ "fighter": "Jin",
+ "crest": "<orange-pentagon>",
+ "name": "Shocking",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb> for each <i-sb>Scouter</i-sb> on or adjacent to the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070807"
+}

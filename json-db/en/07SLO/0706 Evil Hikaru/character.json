@@ -1,0 +1,23 @@
+{
+ "fighter": "Evil Hikaru",
+ "full_name_en": "Evil Hikaru",
+ "title": "Bizarre Reflection",
+ "series": "SLO",
+ "category": "Fighter",
+ "crest": "N/A",
+ "card_list": [
+  "unique_base_devastator|070611.json",
+  "finisher_a_rage_lands|070605.json",
+  "unique_ability6|070601b.json",
+  "style1_blood_red|070606.json",
+  "style4_dark_raging|070609.json",
+  "style5_primordial|070610.json",
+  "style3_pure_evil|070608.json",
+  "style2_ultimate_chaos|070607.json",
+  "finisher_b_four_disasters_back|070605b.json"
+ ],
+ "source": "Official Card (TTS Mod)",
+ "name_zh": "邪恶的光",
+ "name": "Evil Hikaru",
+ "id": "0706"
+}

@@ -1,0 +1,29 @@
+{
+ "fighter": "暮色之玛格莉娜",
+ "name": "束缚圣卫",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>初始设置：</b>激活等于敌方斗士数量的<i-sb>英灵</i-sb>架势。玛格莉娜自己的架势始终生效并且在游戏中。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>投注：</o-b>移除 2 能量来将一名<i-sb>英灵</i-sb>移出战场并激活它的<i-sb>英灵</i-sb>架势。你可以立即将一张套路设置到这个<i-sb>英灵</i-sb>架势上。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>每有一个<i-sb>英灵</i-sb>架势攻击被击破，就将对应<i-sb>英灵</i-sb>的标记物放置到玛格莉娜的距离 0~1 处。将其翻至解放架势面。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "玛格莉娜不能将套路设置到她的解放架势上。即使没有设置套路，解放架势也能执行其攻击。"
+  }
+ ],
+ "source": "Official Card"
+}

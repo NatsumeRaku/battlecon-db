@@ -1,0 +1,25 @@
+{
+ "name": "",
+ "name_zh": "循环",
+ "fighter": "安德伯特",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "text": "",
+   "condition": ""
+  },
+  {
+   "timing": "Start",
+   "text": "",
+   "condition": ""
+  },
+  {
+   "timing": "",
+   "text": "",
+   "condition": ""
+  }
+ ],
+ "source": "Pending Verification"
+}

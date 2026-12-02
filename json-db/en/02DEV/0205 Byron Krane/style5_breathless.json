@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Breathless",
+ "fighter": "Byron Krane",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+3~4",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "text": "<g-b>Start, Optional:</g-b> Teleport to any space behind the Opponent."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 5",
+   "text": "<r-b>Hit, Range 5:</r-b> <b>Armor 3</b>, <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020510"
+}

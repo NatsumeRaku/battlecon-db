@@ -1,0 +1,25 @@
+{
+ "fighter": "Udstad",
+ "name": "Lunge",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Each:</r-b> Push 2."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance 1."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

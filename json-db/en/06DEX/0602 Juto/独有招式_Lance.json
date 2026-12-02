@@ -1,0 +1,21 @@
+{
+ "fighter": "Juto",
+ "crest": "<gray-moon>",
+ "name": "Lance",
+ "category": "Unique Base",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "The Opponent cannot enter spaces adjacent to you."
+  }
+ ],
+ "stats": {
+  "range": 2,
+  "power": 3,
+  "speed": 5,
+  "guard": 0
+ },
+ "source": "Official Card (Scan)"
+}

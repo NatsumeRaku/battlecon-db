@@ -1,0 +1,28 @@
+{
+ "fighter": "Twilight Magdelina",
+ "name": "Saint Delgado's",
+ "name_zh": "圣德尔迦多的",
+ "category": "Spirit Platform Card",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "speed": "2<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "optional": true,
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
+  }
+ ],
+ "source": "Official Card (Scan)",
+ "linked": {
+  "side": "front",
+  "file": "unbound_platform_blessed_bullet_back.json",
+  "name": "Blessed Bullet"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "fighter": "Baenvier",
+ "crest": "<orange-pentagon>",
+ "name": "Spellforge",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent returns their Style to their hand (<i>Its stats and text no longer apply. Any bonuses and penalties gained prior to this still apply</i>)."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030207"
+}

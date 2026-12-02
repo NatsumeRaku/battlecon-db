@@ -1,0 +1,28 @@
+{
+ "name": "Alexian XXXVII",
+ "name_zh": "亚历克希安三十七世",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "",
+ "archetype": "Slugger",
+ "level": "Novice",
+ "mechanic_summary": "",
+ "mechanic_name": "",
+ "card_list": [
+  "unique_base_divider|020211.json",
+  "style3_gestalt|020208.json",
+  "style1_mighty|020206.json",
+  "style4_regal|020209.json",
+  "style2_stalwart|020207.json",
+  "style5_steeled|020210.json",
+  "finisher_a_hail_king|020205.json",
+  "finisher_b_empire_divider_back|020205b.json"
+ ],
+ "id": "0202",
+ "source": "Official Card",
+ "fighter": "Alexian XXXVII",
+ "full_name_en": "Alexian XXXVII",
+ "title_en": "Dynastic King of Jeffreys",
+ "flavor": "\"There will be no retreat! Now is our time!\""
+}

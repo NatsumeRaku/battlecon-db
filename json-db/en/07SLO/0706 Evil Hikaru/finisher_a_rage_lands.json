@@ -1,0 +1,28 @@
+{
+ "fighter": "Evil Hikaru",
+ "name": "Rage of the Lands",
+ "category": "Finisher",
+ "series": "SLO",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "“All I need is one evil punch!”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Spend all <i-sb>Evil Elements</i-sb> to regain 2 Life for each."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_four_disasters_back.json",
+  "name": "Four Disasters"
+ },
+ "id": "070605"
+}

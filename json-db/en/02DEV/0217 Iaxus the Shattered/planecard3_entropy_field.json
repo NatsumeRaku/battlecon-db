@@ -1,0 +1,22 @@
+{
+ "category": "Plane Card",
+ "name": "Entropy Field",
+ "fighter": "Iaxus the Shattered",
+ "series": "DEV",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "Rift, 1~4 Growth",
+   "text": "<b>Chip 1</b>. You suffer <b>Chip 1</b>."
+  },
+  {
+   "timing": "When",
+   "condition": "Rift, 5+ Growth",
+   "text": "<b>Armor 2</b>. Deplete all <i>Growth</i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021716"
+}

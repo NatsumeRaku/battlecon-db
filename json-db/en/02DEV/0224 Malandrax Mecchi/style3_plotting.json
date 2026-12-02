@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Plotting",
+ "fighter": "Malandrax Mecchi",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Next beat, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022410"
+}

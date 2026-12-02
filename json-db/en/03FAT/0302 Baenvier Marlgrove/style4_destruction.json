@@ -1,0 +1,22 @@
+{
+ "fighter": "Baenvier",
+ "crest": "<green-tri-down>",
+ "name": "Destruction",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Ignore Guard</b>, <b>Ignore Armor</b>"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030209"
+}

@@ -1,0 +1,28 @@
+{
+ "category": "Style",
+ "name": "Petrifying",
+ "name_zh": "石化",
+ "fighter": "Marmelee Greyheart",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional:",
+   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> to become Active Player."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "text": "<r-b>Hit, Optional:</r-b> Spend 2 <i-sb>Concentration</i-sb> for Ignore Guard."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022508"
+}

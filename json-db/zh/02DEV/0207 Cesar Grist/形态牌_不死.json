@@ -1,0 +1,17 @@
+{
+ "fighter": "塞萨尔·格里斯特",
+ "name": "不死",
+ "category": "Form",
+ "series": "DEV",
+ "stats": {},
+ "flavor": "“我绝不动摇。”",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "你将要被消灭时",
+   "text": "改为你被眩晕并且你的生命变为 1。变为垂危。"
+  }
+ ],
+ "source": "Official Card",
+ "id": "020712"
+}

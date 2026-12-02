@@ -1,0 +1,32 @@
+{
+ "fighter": "Dolores Malephaise",
+ "name": "Painful",
+ "category": "Style",
+ "series": "SLO",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+2",
+  "power": "+0",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070406"
+}

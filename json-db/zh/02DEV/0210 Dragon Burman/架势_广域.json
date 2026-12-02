@@ -1,0 +1,22 @@
+{
+ "fighter": "巨龙伯尔曼",
+ "crest": "<orange-pentagon>",
+ "name": "广域",
+ "category": "Platform Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Ante",
+   "text": "移除 1 能量来为本架势 <i-sb>+1~2 距离</i-sb>。",
+   "condition": "",
+   "background": "Orange Bar"
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+2<initiative>",
+  "guard": "+4"
+ },
+ "source": "Pending Verification"
+}

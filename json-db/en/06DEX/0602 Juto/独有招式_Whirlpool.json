@@ -1,0 +1,27 @@
+{
+ "fighter": "Juto",
+ "crest": "<gray-moon>",
+ "name": "Whirlpool",
+ "category": "Unique Base",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Pull 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat <i-sb>1-4</i-sb>.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "source": "Official Card (Scan)"
+}

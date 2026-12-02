@@ -1,0 +1,32 @@
+{
+ "fighter": "Oriax",
+ "crest": "<blue-circle>",
+ "name": "Absolute",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Armor 2</i-sb>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Lose all <i-sb>Armor</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071110"
+}

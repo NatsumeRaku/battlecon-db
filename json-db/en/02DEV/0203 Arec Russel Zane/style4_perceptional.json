@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Perceptional",
+ "fighter": "Arec Russel Zane",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Influence</i-sb> <i>(even if you anted another <i-sb>Influence</i-sb> this beat)</i>. The used <i-sb>Influence</i-sb> cannot be regained this beat."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "text": "<r-b>Hit, Optional:</r-b> Pull 1."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020309"
+}

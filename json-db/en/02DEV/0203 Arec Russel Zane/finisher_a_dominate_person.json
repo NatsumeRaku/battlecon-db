@@ -1,0 +1,33 @@
+{
+ "fighter": "Arec Russel Zane",
+ "name": "Dominate Person",
+ "category": "Finisher",
+ "series": "DEV",
+ "stats": {
+  "range": "1~3",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "flavor": "\"You're about to be out-sourced!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Ignore Guard</b>. You and the Opponent ignore the effects of <i-sb>Influence</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Next beat, you choose the Opponent's attack pair and control all decisions for them."
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_uncanny_oblivion_back.json",
+  "name": "Uncanny Oblivion"
+ },
+ "id": "020305"
+}

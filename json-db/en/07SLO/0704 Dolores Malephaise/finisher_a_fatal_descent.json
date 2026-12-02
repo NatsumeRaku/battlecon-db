@@ -1,0 +1,30 @@
+{
+ "fighter": "Dolores Malephaise",
+ "name": "Fatal Descent",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "The Well of Souls beckons for you!",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Range 5",
+   "text": "The Opponent cannot Advance or Retreat."
+  }
+ ],
+ "stats": {
+  "range": 5,
+  "power": 8,
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_funerary_rites_back.json",
+  "name": "Funeral Rites"
+ },
+ "id": "070405"
+}

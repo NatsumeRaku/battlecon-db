@@ -1,0 +1,28 @@
+{
+ "fighter": "Rheye",
+ "name": "Rain of Swords",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“No escape for the wicked...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>X</i-sb> is all spaces adjacent to two <i-sb>Talismans</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "X",
+  "power": 7,
+  "speed": "8<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_celestial_nova.json",
+  "name": "Celestial Nova"
+ },
+ "id": "071305b"
+}

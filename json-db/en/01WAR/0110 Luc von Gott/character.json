@@ -1,0 +1,29 @@
+{
+ "name": "Luc von Gott",
+ "name_zh": "吕克·冯·戈特",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Royal Historian",
+ "archetype": "",
+ "level": "",
+ "mechanic_summary": "",
+ "mechanic_name": "Time",
+ "card_list": [
+  "unique_ability|011001b.json",
+  "finisher_a_temporal_recursion|011005.json",
+  "_配件_时间.json",
+  "style3_chrono|011008.json",
+  "style1_eternal|011006.json",
+  "style2_feinting|011007.json",
+  "style5_fusion|011010.json",
+  "style4_memento|011009.json",
+  "unique_base_flash|011011.json",
+  "finisher_b_stasis_charge_back|011005b.json"
+ ],
+ "id": "0110",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Luc",
+ "full_name_en": "Luc Von Gott",
+ "title_en": "Royal Historian"
+}

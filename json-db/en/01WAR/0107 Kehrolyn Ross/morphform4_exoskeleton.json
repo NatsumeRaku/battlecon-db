@@ -1,0 +1,20 @@
+{
+ "category": "Form",
+ "name": "Exoskeleton",
+ "fighter": "Kehrolyn Ross",
+ "series": "WAR",
+ "crest": "",
+ "stats": {
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 2</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“A statue, unbreakable and strong.”",
+ "id": "010715"
+}

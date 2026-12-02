@@ -1,0 +1,21 @@
+{
+ "fighter": "Borneo",
+ "crest": "<blue-circle>",
+ "name": "Pathetic",
+ "category": "Style",
+ "series": "DEX",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Ignore Guard."
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

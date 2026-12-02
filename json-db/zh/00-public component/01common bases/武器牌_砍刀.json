@@ -1,0 +1,23 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "砍刀",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 5,
+  "guard": 0
+ },
+ "flavor": "Machete don't fail!",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "此牌回手不进循环"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

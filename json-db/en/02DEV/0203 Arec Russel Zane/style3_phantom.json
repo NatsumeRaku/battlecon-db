@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Phantom",
+ "fighter": "Arec Russel Zane",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Ignore Armor</b>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Regain an <i-sb>Influence</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020308"
+}

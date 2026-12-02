@@ -1,0 +1,26 @@
+{
+ "fighter": "暮色之玛格莉娜",
+ "name": "灾祸",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "text": "立即执行本攻击。"
+  },
+  {
+   "timing": "Before",
+   "condition": "未被击破",
+   "text": "<bl-b>前置，未被击破：</bl-b>后退 1。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": 4,
+  "power": 5,
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card"
+}

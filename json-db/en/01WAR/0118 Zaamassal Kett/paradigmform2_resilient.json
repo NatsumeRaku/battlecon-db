@@ -1,0 +1,23 @@
+{
+ "category": "Form",
+ "name": "Resilient",
+ "fighter": "Zaamassal Kett",
+ "series": "WAR",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 2</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Lose all Armor."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“You cannot break me!”",
+ "id": "011815"
+}

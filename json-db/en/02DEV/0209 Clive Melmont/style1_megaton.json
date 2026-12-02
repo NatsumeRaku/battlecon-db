@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Megaton",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Retreat as far as possible."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "020906"
+}

@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Trailblazer",
+ "fighter": "Gar",
+ "series": "DEV",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~4",
+  "power": 5,
+  "speed": "4<initiative>",
+  "guard": 5
+ },
+ "flavor": "\"Time to step it up!\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_six_paths_back.json",
+  "name": "Six Paths' Backstep"
+ },
+ "id": "021307"
+}

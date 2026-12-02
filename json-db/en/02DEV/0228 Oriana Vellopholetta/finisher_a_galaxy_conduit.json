@@ -1,0 +1,33 @@
+{
+ "fighter": "Oriana Vellopholetta",
+ "name": "Galaxy Conduit",
+ "category": "Finisher",
+ "series": "DEV",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Behold, my true form!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Guard</i-sb>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Regain all <i-sb>Magic</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_null_eraser_back.json",
+  "name": "Null Eraser"
+ },
+ "id": "022806"
+}

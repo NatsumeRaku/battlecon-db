@@ -1,0 +1,22 @@
+{
+ "fighter": "Xenitia",
+ "crest": "",
+ "name": "Draw 1",
+ "category": "Status Effect",
+ "series": "FAT",
+ "flavor": "Life and power, intertwined.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>⚙</i-sb> = <i-sb>1</i-sb>"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)"
+}

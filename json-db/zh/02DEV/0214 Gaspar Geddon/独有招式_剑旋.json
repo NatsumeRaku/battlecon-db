@@ -1,0 +1,26 @@
+{
+ "category": "Unique Base",
+ "name": "剑旋",
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 3,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "眩晕免疫。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "加斯帕拥有 +2 威力。克隆拥有 +2 威力。"
+  }
+ ],
+ "source": "Official Card"
+}

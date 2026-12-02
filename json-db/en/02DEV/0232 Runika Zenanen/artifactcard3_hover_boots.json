@@ -1,0 +1,20 @@
+{
+ "fighter": "Runika Zenanen",
+ "crest": "<red-diamond>",
+ "name": "Hover Boots",
+ "category": "Artifact Card",
+ "series": "DEV",
+ "stats": {
+  "speed": "+2"
+ },
+ "flavor": "“Too fast for you?”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>PRIORITY +2</i-sb>\n<i-sb>◆Overcharge:</i-sb> Become <i-sb>Active Player</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "023214"
+}

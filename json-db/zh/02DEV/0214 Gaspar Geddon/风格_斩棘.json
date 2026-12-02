@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "斩棘",
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "前进或后退 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "二重生效",
+   "text": "克隆前进或后退 1。克隆拥有 +2 威力。"
+  }
+ ],
+ "source": "Official Card"
+}

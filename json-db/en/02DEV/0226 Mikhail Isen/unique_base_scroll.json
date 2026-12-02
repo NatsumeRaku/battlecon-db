@@ -1,0 +1,27 @@
+{
+ "category": "Unique Base",
+ "name": "Scroll",
+ "fighter": "Mikhail Isen",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Armor 1."
+  },
+  {
+   "timing": "End",
+   "condition": "no damage taken:",
+   "text": "<g-b>End, no damage taken:</g-b> Regain a <i-sb>Seal</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022611"
+}

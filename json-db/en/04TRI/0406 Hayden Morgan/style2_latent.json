@@ -1,0 +1,28 @@
+{
+ "fighter": "Hayden",
+ "crest": "<orange-pentagon>",
+ "name": "Latent",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "text": "<bl-b>Before, Optional, you were hit:</bl-b> Spend all <i-sb>Fury</i-sb> and <i-sb>Control</i-sb> for <i-sb>+1 Power</i-sb> per <i-sb>Fury</i-sb> spent and Close 1 per <i-sb>Control</i-sb> spent.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040607"
+}

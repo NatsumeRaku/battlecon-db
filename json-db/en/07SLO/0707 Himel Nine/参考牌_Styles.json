@@ -1,0 +1,40 @@
+{
+ "fighter": "Himel Nine",
+ "name": "Styles",
+ "category": "Reference Card",
+ "series": "SLO",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Start: Advance or Retreat 1. After: Gain Armor 3."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Before: Advance 1. The Opponent cannot Advance past you. After: Advance 1."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Start, Invincible, Optional: +2 Power and become Exposed."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "Hit: Push 3. After: Suffer damage equal to your Power if you were hit. Otherwise, suffer Chip 2."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot be Pushed or Pulled. You cannot avoid attacks. After: Regain 1 life and become Invincible."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

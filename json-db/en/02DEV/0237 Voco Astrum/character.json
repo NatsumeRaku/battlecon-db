@@ -1,0 +1,53 @@
+{
+ "name": "Voco Astrum",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "邪恶帝王？",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "flavor": "“抱歉，但我从不做请求。尤其对不是我粉丝的人。”",
+ "mechanic_summary": "沃客的大范围音浪攻击会让他在战斗时往场上放置成群的丧尸。他可以聚集尸群对抗敌人，利用它们从各个角度施加攻击威胁。用雷鸣般的重金属乐曲复活死者，然后把你的对手彻底埋在丧尸大军之下吧！",
+ "name_en": "",
+ "mechanic_name": "丧尸",
+ "crest_map": [
+  {
+   "style": "深渊",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "喧哗",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "怪物",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "金属",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "雷鸣",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "unique_base_shred|023711.json",
+  "style1_abyssal|023706.json",
+  "style2_hellraising|023707.json",
+  "style4_metal|023709.json",
+  "style3_monster|023708.json",
+  "style5_thunderous|023710.json",
+  "finisher_a_z_mosh|023705.json",
+  "formcard_a_playing_solo|023712.json",
+  "_形态牌_The Chorus.json",
+  "finisher_b_wave_back|023705b.json"
+ ],
+ "id": "0237",
+ "source": "Official Card",
+ "fighter": "Voco Astrum",
+ "full_name_en": "Voco Astrum",
+ "title_en": "Evil Overlord?",
+ "name_zh": "沃客·巨星"
+}

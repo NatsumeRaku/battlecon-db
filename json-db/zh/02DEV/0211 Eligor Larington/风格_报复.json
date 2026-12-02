@@ -1,0 +1,26 @@
+{
+ "fighter": "埃力格·拉灵顿",
+ "crest": "<red-diamond>",
+ "name": "报复",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "你被命中时",
+   "text": "回收 <i-sb>2 报仇</i-sb>。<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "你被命中",
+   "text": "逼近 6。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

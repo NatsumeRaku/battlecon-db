@@ -1,0 +1,29 @@
+{
+ "fighter": "塔妮丝·崔弗斯",
+ "name": "华丽演出",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "塔妮丝拥有 3 个不同的木偶标记物。她操控这些木偶进行战斗，每个回合在它们之间跳跃。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>初始设置：</b>在你的立像的两个相邻格中各放置 1 木偶。第三个木偶放在你的供应区中。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>被操控：</b>你的供应区中的木偶视为被操控。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "text": "<b>循环：</b>撤回 1 个在未占据格中的木偶，来将你的供应区中的 1 木偶放置到你的所在格，然后瞬移至被撤回木偶离开的格。"
+  }
+ ],
+ "source": "Official Card"
+}

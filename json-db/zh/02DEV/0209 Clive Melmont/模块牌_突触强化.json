@@ -1,0 +1,12 @@
+{
+ "fighter": "克莱夫·梅尔蒙特",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "突触强化",
+ "category": "Module Card",
+ "flavor": "“我感觉自己更加灵敏了！”",
+ "effects": [],
+ "stats": {
+  "speed": "+1"
+ }
+}

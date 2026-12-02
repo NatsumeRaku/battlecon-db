@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "无尽威力",
+ "fighter": "凯特琳·韦佛",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "+2",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>（下回合，<i-sb>+2 威力</i-sb>。）</i>"
+  }
+ ],
+ "source": "Pending Verification"
+}

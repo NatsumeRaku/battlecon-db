@@ -1,0 +1,27 @@
+{
+ "fighter": "谢珂图尔·伦莫雷",
+ "crest": "<gray-moon>",
+ "name": "烙印",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "text": "<b>无视韧性</b>",
+   "condition": "速度 6+"
+  },
+  {
+   "timing": "After",
+   "text": "支付 2 或 <i-sb>4 恶意</i-sb>;每支付 <i-sb>2 恶意</i-sb>,回复 1 生命与<b>削命 1</b>。",
+   "condition": "命中对手",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 2,
+  "guard": 0
+ },
+ "source": "Pending Verification"
+}

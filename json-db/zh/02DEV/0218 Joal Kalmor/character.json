@@ -1,0 +1,57 @@
+{
+ "name": "乔尔·卡尔莫",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "传奇猎手",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "flavor": "“一个真正的猎人既尊重他的武器也尊重他的猎物。”",
+ "mechanic_summary": "乔尔拥有一组额外的招式，他可以将这些招式混搭来创造一套定制套件。这些特殊的猎人工具在每次命中敌人时都会有残留效果。利用它们的独特性能来应对对手的强处和弱点。选择恰当的武器去打破对手的策略，然后猎杀他们吧！",
+ "name_en": "",
+ "crest_map": [
+  {
+   "style": "双持",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "割喉",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "招架",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "杀手的",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "无情",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "特技(UA)_武器大师.json",
+  "独有招式_手炮.json",
+  "独有招式_指虎.json",
+  "独有招式_符文刃.json",
+  "独有招式_钢星.json",
+  "独有招式_魔缚匕.json",
+  "风格_割喉.json",
+  "风格_双持.json",
+  "风格_招架.json",
+  "风格_无情.json",
+  "风格_杀手的.json",
+  "状态效果牌_交叉指虎.json",
+  "状态效果牌_兴奋符文.json",
+  "状态效果牌_奥术魔缚.json",
+  "状态效果牌_手炮跟进.json",
+  "状态效果牌_钢星守卫.json",
+  "finisher_a_歼灭者.json",
+  "finisher_b_中和剂_back.json"
+ ],
+ "id": "0218",
+ "source": "Official Card",
+ "fighter": "乔尔·卡尔莫"
+}

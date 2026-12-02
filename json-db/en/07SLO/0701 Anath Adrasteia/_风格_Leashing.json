@@ -1,0 +1,21 @@
+{
+ "fighter": "Anath Adraste",
+ "crest": "<blue-circle>",
+ "name": "Leashing",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Pull 2. <i-sb>+1 Power</i-sb> if you pulled the Opponent past you."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "乔尔·卡尔莫",
+ "crest": "<gray-moon>",
+ "name": "魔缚匕",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>前进 1。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b><b><b>护甲 2</b></b>。在下个回合中，对手不能前进。"
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

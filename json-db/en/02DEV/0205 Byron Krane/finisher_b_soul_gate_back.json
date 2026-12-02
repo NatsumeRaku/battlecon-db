@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Soul Gate",
+ "fighter": "Byron Krane",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~4",
+  "power": 8,
+  "speed": "3<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "4+ Masks depleted",
+   "text": "<gy-b>Reveal, 4+ Masks depleted:</gy-b> <i-sb>+3 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "all Masks depleted",
+   "text": "<gy-b>Reveal, all Masks depleted:</gy-b> The Opponent cannot Retreat."
+  }
+ ],
+ "flavor": "The Well of Souls calls for you!",
+ "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_soul_trap.json",
+  "name": "Soul Trap"
+ },
+ "id": "020505b"
+}

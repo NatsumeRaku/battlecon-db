@@ -1,0 +1,31 @@
+{
+ "category": "Style",
+ "name": "Avaricious",
+ "fighter": "Gerard Mantraga",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Gold 多于生效佣兵",
+   "text": "<gy-b>Reveal:</gy-b> If you have more <i>Gold</i> than active <i>Mercenaries</i>, <i-sb>+1 Power</i-sb>. Otherwise, <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Regain 2 <i>Gold</i>."
+  }
+ ],
+ "source": "Official Card"
+}

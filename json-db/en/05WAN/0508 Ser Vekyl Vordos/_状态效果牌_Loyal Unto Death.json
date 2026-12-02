@@ -1,0 +1,20 @@
+{
+ "category": "Status Effect",
+ "name": "Loyal Unto Death",
+ "fighter": "Vekyl",
+ "series": "WAN",
+ "crest": "<green-tri-down>",
+ "stats": {},
+ "target": "Self",
+ "visibility": "Public",
+ "granted_by": "Vekyl·Loyal",
+ "removal": "Next beat",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(+1 Power next beat)</i>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

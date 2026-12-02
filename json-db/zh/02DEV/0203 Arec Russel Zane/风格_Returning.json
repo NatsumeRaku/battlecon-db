@@ -1,0 +1,26 @@
+{
+ "fighter": "艾瑞克",
+ "crest": "<orange-pentagon>",
+ "name": "Returning",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <i-sb>+0~5 Range</i-sb>."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "text": "Recycle, Range not N/A: Pick up the Base paired with this attack."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

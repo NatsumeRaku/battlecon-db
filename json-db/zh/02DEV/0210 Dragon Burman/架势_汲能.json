@@ -1,0 +1,21 @@
+{
+ "fighter": "巨龙伯尔曼",
+ "crest": "<green-club>",
+ "name": "汲能",
+ "category": "Platform Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Hit",
+   "text": "每名:获得 1 能量。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+1~3",
+  "power": "+2",
+  "speed": "+6<initiative>",
+  "guard": "+3"
+ },
+ "source": "Pending Verification"
+}

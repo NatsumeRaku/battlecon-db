@@ -1,0 +1,31 @@
+{
+ "fighter": "阿德婕娜·卡莉丝塔",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "蛇怪凝视",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "speed": "6<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "眩晕免疫,<b>护甲 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "回收 <i-sb>1 晶化</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_冻晶.json",
+  "name": "冻晶"
+ }
+}

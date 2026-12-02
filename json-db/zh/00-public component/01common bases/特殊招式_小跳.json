@@ -1,0 +1,35 @@
+{
+ "category": "Special Base",
+ "kit_name": "特殊",
+ "name": "小跳",
+ "name_en": "Hop",
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "flavor": "1-UP!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "X 是你越过的对手所在格。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "前进 2"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "后退 2"
+  }
+ ],
+ "meme": "马里奥踩头",
+ "source": "Pending Verification",
+ "crest": "<blue-circle>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "凯恩戈特·雷克森",
+ "crest": "<red-diamond>",
+ "name": "帝王的",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "text": "每拥有 <i-sb>1 诅咒</i-sb>就 <i-sb>+1 速度</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "Before",
+   "optional": true,
+   "text": "拉动 1-3;每拉动 1 格就 <i-sb>-1 威力</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

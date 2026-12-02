@@ -1,0 +1,12 @@
+{
+ "fighter": "Cesar Grist",
+ "name": "Threat",
+ "category": "Component",
+ "series": "DEV",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "020798"
+}

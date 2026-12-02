@@ -1,0 +1,28 @@
+{
+ "fighter": "Vanaah Kalmor",
+ "series": "WAR",
+ "source": "Official Card (TTS Mod)",
+ "crest": "<gray-moon>",
+ "name": "Scythe",
+ "category": "Unique Base",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Pull 1.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 3
+ },
+ "id": "011711"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "Dravil",
+ "crest": "<orange-pentagon>",
+ "name": "Frozen",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Guard</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Ice",
+   "text": "<gy-b>Reveal, <i-sb>Ice</i-sb>:</gy-b> <b>Armor 2</b>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040507"
+}

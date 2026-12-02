@@ -1,0 +1,23 @@
+{
+ "fighter": "克林海德·八",
+ "name": "海拉汀注射",
+ "category": "Stim Card",
+ "series": "DEV",
+ "flavor": "“我还不能在这里倒下。”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "急涌：<b>护甲 2</b>（在这张生效卡牌已提供的 <i-sb>+2 韧性</i-sb> 基础上）。"
+  },
+  {
+   "timing": "Sustain",
+   "condition": "",
+   "text": "受到削命 1。"
+  }
+ ],
+ "stats": {
+  "guard": "+2"
+ },
+ "source": "Official Card"
+}

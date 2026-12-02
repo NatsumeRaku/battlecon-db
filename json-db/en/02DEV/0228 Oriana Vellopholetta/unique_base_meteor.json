@@ -1,0 +1,32 @@
+{
+ "category": "Unique Base",
+ "name": "Meteor",
+ "fighter": "Oriana Vellopholetta",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 0,
+  "power": 4,
+  "speed": 1,
+  "guard": 5
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> +X Range, X is your Chaos. (This increases both your maximum and minimum range.)"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "Regain 2 Magic."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022812"
+}

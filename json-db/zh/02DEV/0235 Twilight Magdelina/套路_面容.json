@@ -1,0 +1,21 @@
+{
+ "fighter": "暮色之玛格莉娜",
+ "name": "面容",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>前进或后退 1-2。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card"
+}

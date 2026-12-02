@@ -1,0 +1,22 @@
+{
+ "fighter": "Thessala",
+ "crest": "<red-diamond>",
+ "name": "Slicing",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent Retreats",
+   "text": "<p-b>When the Opponent Retreats,</p-b> <i-sb>+0~2 Range</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030806"
+}

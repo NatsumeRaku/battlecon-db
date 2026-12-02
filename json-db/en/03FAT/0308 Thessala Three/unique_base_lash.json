@@ -1,0 +1,22 @@
+{
+ "fighter": "Thessala",
+ "crest": "<gray-moon>",
+ "name": "Lash",
+ "category": "Unique Base",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Pull <i-sb>1-2</i-sb>. <b>Armor 2</b> if you Pulled the Opponent past you."
+  }
+ ],
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030811"
+}

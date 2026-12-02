@@ -1,0 +1,38 @@
+{
+ "fighter": "Merjoram Alexian",
+ "name": "Foehammer",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“My quest is not yet over...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Armor 3</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push as far as possible."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Close as far as possible."
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 6,
+  "speed": "3<initiative>",
+  "guard": 2
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_blitzhammer_back.json",
+  "name": "Blitzhammer"
+ },
+ "id": "071005"
+}

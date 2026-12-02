@@ -1,0 +1,17 @@
+{
+ "fighter": "Trias",
+ "crest": "",
+ "name": "+oftheAges",
+ "category": "Embellishment Card",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push 1. The Opponent discards a Base."
+  }
+ ],
+ "stats": {},
+ "flavor": "“There's only room for one star in Indines!”",
+ "source": "Official Card (TTS Mod)"
+}

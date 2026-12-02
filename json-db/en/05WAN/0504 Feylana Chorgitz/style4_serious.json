@@ -1,0 +1,22 @@
+{
+ "fighter": "Feylana",
+ "crest": "<green-tri-down>",
+ "name": "Serious",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> The opponent chooses a Base from your hand. Put that Base into the <i-sb>Geas Pile</i-sb>. You cannot pick up Bases from the <i-sb>Geas Pile</i-sb> this beat."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050409"
+}

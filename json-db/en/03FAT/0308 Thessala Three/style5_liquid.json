@@ -1,0 +1,22 @@
+{
+ "fighter": "Thessala",
+ "crest": "<blue-circle>",
+ "name": "Liquid",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Close <i-sb>6</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030810"
+}

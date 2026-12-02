@@ -1,0 +1,27 @@
+{
+ "category": "Module Card",
+ "name": "Rocket",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "可选",
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "020916"
+}

@@ -1,0 +1,25 @@
+{
+ "fighter": "Udstad",
+ "name": "Unstoppable Arm",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "2<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Unbreakable</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "this attack hit",
+   "text": "<i-sb>Recycle</i-sb>, this attack hit: Activate an inactive Platform, then attach this card's Foundation to it. Discard this Platform (it cycles normally). This Platform cannot be activated until it returns to your hand."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

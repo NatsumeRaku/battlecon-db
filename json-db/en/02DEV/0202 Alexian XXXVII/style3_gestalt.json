@@ -1,0 +1,32 @@
+{
+ "category": "Style",
+ "name": "Gestalt",
+ "fighter": "Alexian XXXVII",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Ignore Armor</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "text": "<g-b>Start, Optional:</g-b> Advance 1."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020208"
+}

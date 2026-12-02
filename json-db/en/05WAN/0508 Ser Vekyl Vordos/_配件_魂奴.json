@@ -1,0 +1,12 @@
+{
+ "fighter": "Vekyl",
+ "name": "Wisp",
+ "category": "Component",
+ "series": "WAN",
+ "kind": "Marker",
+ "effects": "",
+ "count": 3,
+ "shape": "Square",
+ "source": "Official Card (TTS Mod)",
+ "id": "050898"
+}

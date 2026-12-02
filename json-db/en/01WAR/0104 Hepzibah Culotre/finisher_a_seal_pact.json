@@ -1,0 +1,33 @@
+{
+ "fighter": "Hepzibah Culotre",
+ "category": "Finisher",
+ "name": "Seal the Pact",
+ "series": "WAR",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "0<initiative>",
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 2</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> For the rest of the duel, gain “<o-b>Ante:</o-b> Trash 2 Force to activate a Pact.”"
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_altazzar_back.json",
+  "name": "Altazzar"
+ },
+ "id": "010405"
+}

@@ -1,0 +1,32 @@
+{
+ "fighter": "Claus & Wyndhal",
+ "crest": "<blue-circle>",
+ "name": "Cyclone",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "The Opponent cannot Advance past you."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Pull 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070310"
+}

@@ -1,0 +1,33 @@
+{
+ "fighter": "Lesandra Machan",
+ "category": "Unique Ability",
+ "name": "Blood Pact",
+ "series": "DEV",
+ "source": "Official Card (TTS Mod)",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Borneo is active. Other Familiars are inactive."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Blood: Your Blood is equal to the damage you dealt during this beat (it re sets to 0 after Recycle)."
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "text": "<g-b>End, Optional:</g-b> Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood."
+  }
+ ],
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "022201b",
+ "mechanic_summary": "and taking damage, she generates Blood, which is used to summon Familiars."
+}

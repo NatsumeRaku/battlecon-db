@@ -1,0 +1,57 @@
+{
+ "name": "克莱夫·梅尔蒙特",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "英雄的学徒",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "mechanic_summary": "“我还有很多东西要学，但我只会越来越强！”克莱夫拥有8张不同的模块牌。模块生效时能为他的攻击提供额外的数值和触发效果。当他被眩晕时，他就会永久失去所有生效模块。被移除(失效)的模块可由终结技“系统复位”返回游戏。",
+ "id": "0209",
+ "name_en": "Clive",
+ "mechanic_name": "模块化系统",
+ "card_list": [
+  "特技(UA)_模块化系统.json",
+  "独有招式_撤销.json",
+  "风格_兆吨.json",
+  "风格_升级.json",
+  "风格_火箭.json",
+  "风格_耗竭.json",
+  "风格_跳跃.json",
+  "状态效果牌_驱散失误.json",
+  "模块牌_加力燃烧室.json",
+  "模块牌_加量拳击.json",
+  "模块牌_原子反应炉.json",
+  "模块牌_屏障芯片.json",
+  "模块牌_延展手臂.json",
+  "模块牌_火箭推进器.json",
+  "模块牌_突触强化.json",
+  "模块牌_自动修复.json",
+  "finisher_a_系统复位.json",
+  "finisher_b_系统震荡_back.json"
+ ],
+ "crest_map": [
+  {
+   "style": "兆吨",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "跳跃",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "升级",
+   "crest": "<blue-circle>"
+  },
+  {
+   "style": "火箭",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "耗竭",
+   "crest": "<orange-pentagon>"
+  }
+ ],
+ "source": "Official Card",
+ "fighter": "克莱夫·梅尔蒙特"
+}

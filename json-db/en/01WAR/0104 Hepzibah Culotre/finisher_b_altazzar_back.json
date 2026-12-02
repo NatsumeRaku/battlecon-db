@@ -1,0 +1,33 @@
+{
+ "fighter": "Hepzibah Culotre",
+ "category": "Finisher",
+ "name": "Altazzar",
+ "series": "WAR",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "speed": "2<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "Apply the effects of all active Pacts again."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "Your life becomes 1."
+  }
+ ],
+ "flavor": "\"Ancient of shadows, heed my sacrifice and reveal to this world once more your limitless power!\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_seal_pact.json",
+  "name": "Seal the Pact"
+ },
+ "id": "010405b"
+}

@@ -1,0 +1,27 @@
+{
+ "fighter": "Demitras Denigrande",
+ "crest": "<orange-pentagon>",
+ "name": "Vapid",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "the Opponent is not stunned",
+   "text": "<r-b>Damage, the Opponent is not stunned:</r-b> <b>Chip 2</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-2",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010307"
+}

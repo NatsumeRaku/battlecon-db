@@ -1,0 +1,22 @@
+{
+ "fighter": "Cindra",
+ "crest": "<star8-beta>",
+ "name": "BLAZING PYRE",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "“All heroes fall, but I rise again!”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Regain 4 life."
+  }
+ ],
+ "stats": {
+  "range": "2~3",
+  "power": 4,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)"
+}

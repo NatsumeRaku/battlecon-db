@@ -1,0 +1,27 @@
+{
+ "fighter": "Hikaru Soryama",
+ "crest": "<gray-moon>",
+ "name": "Palmstrike",
+ "category": "Unique Base",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance 1."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Regain an <i-sb>Element</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 5,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010511"
+}

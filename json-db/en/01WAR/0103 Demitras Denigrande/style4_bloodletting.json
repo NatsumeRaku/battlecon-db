@@ -1,0 +1,27 @@
+{
+ "fighter": "Demitras Denigrande",
+ "crest": "<green-tri-down>",
+ "name": "Bloodletting",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "1 or fewer Crescendo held",
+   "text": "<r-b>Hit, 1 or fewer Crescendo held:</r-b> Regain 2 life."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "speed": "+3",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010309"
+}

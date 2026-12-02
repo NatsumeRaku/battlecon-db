@@ -1,0 +1,62 @@
+{
+ "category": "Tuckbox",
+ "name": "拜伦·克兰",
+ "fighter": "拜伦·克兰",
+ "series": "DEV",
+ "title": "不朽束缚",
+ "archetype": "Mage",
+ "level": "Intermediate",
+ "age": "[待补]",
+ "gender": "[待补]",
+ "race": "[待补]",
+ "intro": [
+  "拜伦脆弱的生命直接与他的假面挂钩，每当他受到伤害时就会消耗假面。适合他的战斗方式是回避反击，在战场上快速移动，然后在距离内释放强大的法术对敌人造成致命一击。",
+  "保护你有限的假面，再用你的致命魔法击溃敌人！"
+ ],
+ "quote_1": "“我的飞升之时终于到来！”",
+ "kit_content": [
+  {
+   "carrier": "Fighter Card",
+   "count": 1,
+   "carrier_category": "Unique Ability",
+   "card_name": "缚魂假面"
+  },
+  {
+   "carrier": "Style",
+   "count": 5,
+   "carrier_category": "Style",
+   "card_name": [
+    "无心",
+    "无息",
+    "无死",
+    "无面",
+    "无魂"
+   ]
+  },
+  {
+   "carrier": "Basic Base",
+   "count": 1,
+   "carrier_category": "Unique Base",
+   "card_name": "烟幕"
+  },
+  {
+   "carrier": "Finisher",
+   "count": 1,
+   "carrier_category": "Finisher (Double-sided)",
+   "card_name": "灵魂陷阱(α)、灵魂之门(β)"
+  },
+  {
+   "carrier": "Token",
+   "count": 5,
+   "carrier_category": "Component",
+   "card_name": "假面计数物"
+  },
+  {
+   "carrier": "Status Effect",
+   "count": 1,
+   "carrier_category": "Status Effect",
+   "card_name": "无面之影"
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Pendros Schalla",
+ "name_zh": "潘卓罗斯·斯卡拉",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "",
+ "archetype": "Grappler",
+ "level": "Novice",
+ "mechanic_summary": "",
+ "mechanic_name": "",
+ "card_list": [
+  "unique_ability|023001b.json",
+  "unique_base_haymaker|023011.json",
+  "style1_tectonic|023006.json",
+  "style4_arboreal|023009.json",
+  "style3_wandering|023008.json",
+  "style2_eco|023007.json",
+  "style5_polymorphed|023010.json",
+  "finisher_a_landslide_punch|023005.json",
+  "finisher_b_continental_divide_back|023005b.json"
+ ],
+ "id": "0230",
+ "source": "Official Card",
+ "fighter": "Pendros Schalla",
+ "full_name_en": "Pendros Schalla",
+ "title_en": "Wandering Druid"
+}

@@ -1,0 +1,22 @@
+{
+ "fighter": "Malandrax Mecchi",
+ "name": "Wall Spike Trap",
+ "category": "Trap Card",
+ "series": "DEV",
+ "stats": {},
+ "flavor": "\"Perhaps now you see my point...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<p-b>Trigger:</p-b> The Opponent enters a space at the edge of the arena."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Spring:</b> Chip 2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "022417"
+}

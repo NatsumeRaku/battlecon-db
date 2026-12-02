@@ -1,0 +1,18 @@
+{
+ "category": "Form",
+ "name": "Virus",
+ "fighter": "Lixis Ran Kanda",
+ "series": "WAR",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> <i-sb>+3 Priority</i-sb> if the Opponent has 1 life. Otherwise, <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“How's my latest formula?”",
+ "id": "010912"
+}

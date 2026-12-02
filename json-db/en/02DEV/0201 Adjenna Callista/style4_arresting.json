@@ -1,0 +1,32 @@
+{
+ "category": "Style",
+ "name": "Arresting",
+ "fighter": "Adjenna Callista",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "2+ Petrify held",
+   "text": "<gy-b>Reveal, 2+ <i-sb>Petrify</i-sb> held:</gy-b> <b>Armor 2</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "4+ Petrify held",
+   "text": "<gy-b>Reveal, 4+ <i-sb>Petrify</i-sb> held:</gy-b> You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020109"
+}

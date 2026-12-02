@@ -1,0 +1,26 @@
+{
+ "fighter": "艾瑞克",
+ "crest": "<yellow-hexagon>",
+ "name": "Phantom",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Ignore Armor</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Regain an <i-sb>Influence</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

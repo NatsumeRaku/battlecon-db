@@ -1,0 +1,28 @@
+{
+ "fighter": "Zaamassal Kett",
+ "series": "WAR",
+ "source": "Official Card (TTS Mod)",
+ "crest": "<orange-pentagon>",
+ "name": "Sturdy",
+ "category": "Style",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "Stun Immunity. You cannot be Pushed or Pulled. Triggers on your <b>Base</b> are Optional."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After, Optional:</bl-b> Become <i-sb>Resilient</i-sb>.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "<stun-shield>"
+ },
+ "id": "011807"
+}

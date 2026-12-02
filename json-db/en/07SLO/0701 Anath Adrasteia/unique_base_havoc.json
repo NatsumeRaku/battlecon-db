@@ -1,0 +1,27 @@
+{
+ "fighter": "Anath Adraste",
+ "crest": "<gray-moon>",
+ "name": "Havoc",
+ "category": "Unique Base",
+ "series": "SLO",
+ "stats": {
+  "range": 2,
+  "power": 5,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance 3."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070111"
+}

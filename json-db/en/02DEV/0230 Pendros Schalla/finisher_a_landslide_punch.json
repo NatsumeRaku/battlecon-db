@@ -1,0 +1,28 @@
+{
+ "fighter": "Pendros Schalla",
+ "name": "Landslide Punch",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "\"Ready to eat dirt!?\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Close 6. Push as far as possible."
+  }
+ ],
+ "stats": {
+  "range": "3~4",
+  "power": 7,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_continental_divide_back.json",
+  "name": "Continental Divide"
+ },
+ "id": "023005"
+}

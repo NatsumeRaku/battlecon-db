@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "Levitation",
+ "fighter": "安德伯特",
+ "series": "DEV",
+ "crest": "<black-spade>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional:",
+   "text": "<g-b>Start:</g-b> Spend 2 Energy to Close 2."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional:",
+   "text": "<bl-b>After:</bl-b> Spend 1 Energy to Retreat 1-2."
+  }
+ ],
+ "source": "Pending Verification"
+}

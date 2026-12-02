@@ -1,0 +1,22 @@
+{
+ "fighter": "Alumis",
+ "crest": "<yellow-hexagon>",
+ "name": "Ghastly",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "You are on the Shadow",
+   "text": "<gy-b>Reveal, you are on the Shadow:</gy-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+3",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030108"
+}

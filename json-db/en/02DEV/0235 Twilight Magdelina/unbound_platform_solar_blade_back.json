@@ -1,0 +1,37 @@
+{
+ "fighter": "Twilight Magdelina",
+ "name": "Solar Blade",
+ "name_zh": "阳光之刃",
+ "category": "Unbound Platform Card",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": 0,
+  "power": 5,
+  "speed": "3<initiative>",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Unbreakable"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "This attack calculates Range from St. Avenlia's Marker."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "text": "Hit, Optional: Magdelina Advances or Retreats 1-2."
+  }
+ ],
+ "source": "Official Card (Scan)",
+ "linked": {
+  "side": "back",
+  "file": "spirit_platform_saint_avenlia.json",
+  "name": "Saint Avenlia's"
+ }
+}

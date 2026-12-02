@@ -1,0 +1,28 @@
+{
+ "category": "Style",
+ "name": "Cybernetic",
+ "fighter": "Ottavia Six",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <b>Armor 2</b>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "Optional",
+   "text": "<r-b>Damage, Optional:</r-b> Push or Pull 1–2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "022907"
+}

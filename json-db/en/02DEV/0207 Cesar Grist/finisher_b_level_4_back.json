@@ -1,0 +1,28 @@
+{
+ "category": "Finisher",
+ "name": "Level 4 Protocol",
+ "fighter": "Cesar Grist",
+ "series": "DEV",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "speed": "11<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity <i>(You can't be stunned, even by the Start trigger on your UA.)</i>"
+  }
+ ],
+ "flavor": "\"Don't underestimate me, child.\"",
+ "source": "Official Card",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_endless_vigil.json",
+  "name": "Endless Vigil"
+ },
+ "id": "020705b"
+}

@@ -1,0 +1,24 @@
+{
+ "category": "Familiar Card",
+ "name": "Raven Guide",
+ "fighter": "Lesandra Machan",
+ "series": "DEV",
+ "crest": "",
+ "stats": {},
+ "blood_cost": 9,
+ "flavor": "I call ye now, guide who art both servant and master to the arcane!",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "距离 1-2",
+   "text": "<bl-b>After, Range 1-2:</bl-b> Chip 1."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>Ante:</o-b> Trash this for <i-sb>+4 Priority</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022218"
+}

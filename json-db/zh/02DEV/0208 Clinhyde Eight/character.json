@@ -1,0 +1,54 @@
+{
+ "name": "克林海德·八",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "特工",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "flavor": "“这对你的伤害更甚于它对我的伤害。”",
+ "mechanic_summary": "克林海德的刺激剂组合包可以瞬间赋予他强大的数值，而后还能持续提供强化，但代价是他的生命。谨慎选择刺激剂来增强你的攻击和抵御敌人的攻势，否则它对你的伤害将会与对敌人的伤害一样大。以压倒性之力无畏地冲入战斗之中，迅速处决敌人吧！",
+ "name_en": "",
+ "mechanic_name": "刺激剂",
+ "crest_map": [
+  {
+   "style": "引力",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "震撼",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "激毒",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "弥散",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "相位",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "特技(UA)_强化服.json",
+  "独有招式_狂暴.json",
+  "风格_引力.json",
+  "风格_弥散.json",
+  "风格_激毒.json",
+  "风格_相位.json",
+  "风格_震撼.json",
+  "状态效果牌_活化银急涌.json",
+  "状态效果牌_瑞泽怀特急涌.json",
+  "刺激剂牌_克里斯玛注射.json",
+  "刺激剂牌_欧莱特注射.json",
+  "刺激剂牌_海拉汀注射.json",
+  "finisher_a_活化银注射.json",
+  "finisher_b_瑞泽怀特注射_back.json"
+ ],
+ "id": "0208",
+ "source": "Official Card",
+ "fighter": "克林海德·八"
+}

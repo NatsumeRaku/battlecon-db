@@ -1,0 +1,23 @@
+{
+ "category": "Beta Base",
+ "kit_name": "乙型",
+ "name": "发波",
+ "name_en": "Wave",
+ "stats": {
+  "range": "3~5",
+  "power": 3,
+  "speed": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "后退 1-2。"
+  }
+ ],
+ "source": "Official Card",
+ "crest": "<purple-square>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

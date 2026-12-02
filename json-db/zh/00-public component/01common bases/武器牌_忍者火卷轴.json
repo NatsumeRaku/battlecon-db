@@ -1,0 +1,33 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "忍者火卷轴",
+ "stats": {
+  "range": "1~3",
+  "power": 5,
+  "speed": 3,
+  "guard": 0
+ },
+ "flavor": "That's my way of the ninja!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "韧性 4 <b>无视护甲</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<b>削命 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "你下次攻击<b>无视韧性</b>"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

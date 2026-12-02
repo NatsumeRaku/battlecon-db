@@ -1,0 +1,23 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "手里剑",
+ "stats": {
+  "range": "1~4",
+  "power": 1,
+  "speed": 6,
+  "guard": 0
+ },
+ "flavor": "Believe it!",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "前进 1-2"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

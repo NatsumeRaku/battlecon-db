@@ -1,0 +1,27 @@
+{
+ "fighter": "Lucida Malephaise",
+ "crest": "<blue-circle>",
+ "name": "Insatiable",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit at Range 1",
+   "text": "<p-b>When</p-b> you are hit at Range 1, <i-sb>Stun Immunity</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Advance 3."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040710"
+}

@@ -1,0 +1,17 @@
+{
+ "fighter": "Kai",
+ "crest": "",
+ "name": "KNOB",
+ "category": "Function Card",
+ "series": "WAN",
+ "flavor": "“One good turn can change everything.”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "可选",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "stats": {},
+ "source": "Official Card (TTS Mod)"
+}

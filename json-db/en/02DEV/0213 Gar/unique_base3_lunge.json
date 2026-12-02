@@ -1,0 +1,16 @@
+{
+ "category": "Unique Base",
+ "name": "Lunge",
+ "fighter": "Gar",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card",
+ "id": "021315"
+}

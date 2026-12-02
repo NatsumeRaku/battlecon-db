@@ -1,0 +1,12 @@
+{
+ "fighter": "乔尔·卡尔莫",
+ "name": "兴奋符文",
+ "category": "Status Effect",
+ "series": "DEV",
+ "crest": "",
+ "effects": "<i>(在下个回合中，你拥有 <i-sb>+2 威力</i-sb>。)</i>",
+ "stats": {
+  "power": "+2"
+ },
+ "source": "Official Card"
+}

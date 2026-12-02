@@ -1,0 +1,31 @@
+{
+ "fighter": "塞萨尔·格里斯特",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "无尽守夜",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "护甲 4。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "消耗所有威胁。本次对决的剩余时间内，来自你的特技的威胁强化加倍。当你下一次拥有 4+ 威胁时，你被消灭。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_等级4协议_back.json",
+  "name": "等级4协议"
+ }
+}

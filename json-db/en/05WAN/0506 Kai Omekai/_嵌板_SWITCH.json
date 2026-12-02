@@ -1,0 +1,13 @@
+{
+ "fighter": "Kai",
+ "crest": "",
+ "name": "SWITCH",
+ "category": "Function Card",
+ "series": "WAN",
+ "flavor": "“A minor adjustment, but a powerful one.”",
+ "effects": [],
+ "stats": {
+  "speed": "+2"
+ },
+ "source": "Official Card (TTS Mod)"
+}

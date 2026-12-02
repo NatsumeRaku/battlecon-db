@@ -1,0 +1,28 @@
+{
+ "fighter": "拜伦·克兰",
+ "crest": "<green-tri-down>",
+ "name": "无死",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "text": "当你将要受到多于 1 伤害时,改为受到 1 伤害。",
+   "condition": "你将要受到多于 1 伤害时",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Hit",
+   "optional": true,
+   "condition": "距离 4",
+   "text": "将对手推动或拉动 1-3。"
+  }
+ ],
+ "stats": {
+  "range": "+1~3",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

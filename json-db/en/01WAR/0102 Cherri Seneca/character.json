@@ -1,0 +1,30 @@
+{
+ "name": "Cherri Seneca",
+ "name_zh": "切莉·塞内卡",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Dreamwalker",
+ "archetype": "Disruptor",
+ "level": "Advanced",
+ "mechanic_summary": "Cherri has an Insight Token. She can ante it to force a Clash; she regains it by clashing or taking 3+ damage in a beat.",
+ "mechanic_name": "Insight",
+ "card_list": [
+  "unique_base_stare|010211.json",
+  "unique_ability|010201b.json",
+  "_状态效果牌_Watched.json",
+  "finisher_a_soul_gaze|010205.json",
+  "_配件_洞察.json",
+  "style2_blind|010207.json",
+  "style4_catatonic|010209.json",
+  "style1_crimson|010206.json",
+  "style3_dreamscape|010208.json",
+  "style5_mirage|010210.json",
+  "finisher_b_watchers_back|010205b.json"
+ ],
+ "id": "0102",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Cherri",
+ "full_name_en": "Cherri Seneca",
+ "title_en": "Dreamwalker"
+}

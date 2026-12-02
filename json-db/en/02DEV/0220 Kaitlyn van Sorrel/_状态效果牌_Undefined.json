@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Undefined",
+ "fighter": "Kaitlyn van Sorrel",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "+2",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "For the rest of the duel, the Opponent has <i-sb>+2 Range</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

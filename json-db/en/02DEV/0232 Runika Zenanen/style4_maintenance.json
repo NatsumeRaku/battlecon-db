@@ -1,0 +1,28 @@
+{
+ "name": "Maintenance",
+ "name_zh": "维护",
+ "fighter": "Runika Zenanen",
+ "category": "Style",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "2+ 神器未激活",
+   "text": "<g-b>Reveal, 2+ <i-sb>Artifacts</i-sb> inactive:</g-b> Armor 3."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "023209"
+}

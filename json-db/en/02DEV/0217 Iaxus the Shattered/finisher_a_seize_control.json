@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Seize Control",
+ "fighter": "Iaxus the Shattered",
+ "series": "DEV",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~6",
+  "power": 3,
+  "speed": "0<initiative>",
+  "guard": 4
+ },
+ "flavor": "\"I will not let this world fall so easily…\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 3</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "Plane trashed this beat",
+   "text": "<bl-b>Before, Plane trashed this beat:</bl-b> <i-sb>+6 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_zone_eater_back.json",
+  "name": "Zone Eater"
+ },
+ "id": "021707"
+}

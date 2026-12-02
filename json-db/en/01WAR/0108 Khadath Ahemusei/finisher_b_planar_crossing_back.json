@@ -1,0 +1,28 @@
+{
+ "fighter": "Khadath Ahemusei",
+ "category": "Finisher",
+ "name": "Planar Crossing",
+ "series": "WAR",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "Teleport to any space. Push or Pull 0-6. Place the Gate on any space."
+  }
+ ],
+ "flavor": "\"You're in my world now.\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_dimensional_exile.json",
+  "name": "Dimensional Exile"
+ },
+ "id": "010805b"
+}

@@ -1,0 +1,28 @@
+{
+ "fighter": "Rin",
+ "crest": "<blue-circle>",
+ "name": "Ninja Mist",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "background": "Gray Bar",
+   "text": "<p-b>When you are hit,</p-b> Regain a <i-sb>Frost</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Stun Immunity</b>"
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "023110"
+}

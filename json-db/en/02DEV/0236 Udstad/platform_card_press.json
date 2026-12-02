@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Press",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "4<initiative>",
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Limited Ante:</i-sb> Trash 1 Force to give a Platform +2 Guard."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

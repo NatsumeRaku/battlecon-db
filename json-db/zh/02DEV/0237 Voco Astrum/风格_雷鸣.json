@@ -1,0 +1,27 @@
+{
+ "fighter": "沃客·巨星",
+ "crest": "<blue-circle>",
+ "name": "雷鸣",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>开始：</g-b>将 <i-sb>1 丧尸</i-sb>放置到你的所在格。若你如此做，前进 2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>推动 1-2。",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

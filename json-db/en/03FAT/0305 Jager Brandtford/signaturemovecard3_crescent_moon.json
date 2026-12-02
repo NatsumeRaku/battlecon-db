@@ -1,0 +1,23 @@
+{
+ "fighter": "Jager",
+ "crest": "<star8-alpha>",
+ "name": "Crescent Moon Claw",
+ "category": "Signature Move Card",
+ "series": "FAT",
+ "flavor": "“No escape!”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Advance <i-sb>1-2</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "speed": 6,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030514"
+}

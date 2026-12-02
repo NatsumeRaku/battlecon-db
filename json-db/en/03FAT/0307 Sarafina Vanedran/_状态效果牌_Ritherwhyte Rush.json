@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Ritherwhyte Rush",
+ "fighter": "Sarafina",
+ "series": "FAT",
+ "crest": "",
+ "stats": {
+  "range": "+0~2",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(<i-sb>+0~2 Range</i-sb> for the rest of the duel.)</i>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "category": "Fighter",
+ "name": "Anya Southwind",
+ "fighter": "Anya",
+ "full_name_en": "Anya Southwind",
+ "title": "Defender of Justice",
+ "mechanic_name": "Flying/Grounded",
+ "series": "WAN",
+ "source": "Official Card (TTS Mod)",
+ "card_list": [
+  "unique_ability|050101b.json",
+  "unique_base_kick|050111.json",
+  "_形态牌_Grounded.json",
+  "style4_diving|050109.json",
+  "style2_justice|050107.json",
+  "style3_liftoff|050108.json",
+  "_风格_Roundhouse.json",
+  "style5_tailwind|050110.json",
+  "_终结技_Sundowner_Dropkick_THEME_SONG.json",
+  "_状态效果牌_Hero Theme.json",
+  "_配件_地面.json",
+  "_配件_飞行.json",
+  "finisher_b_theme_song_back|050105b.json"
+ ],
+ "id": "0501"
+}

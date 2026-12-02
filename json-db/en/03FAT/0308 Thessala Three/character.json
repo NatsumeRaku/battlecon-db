@@ -1,0 +1,29 @@
+{
+ "fighter": "Thessala",
+ "crest": "",
+ "name": "Thessala Three",
+ "category": "Fighter",
+ "series": "FAT",
+ "effects": [],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "name_en": "Thessala Three",
+ "title": "Special Operative",
+ "card_list": [
+  "unique_base_lash|030811.json",
+  "traitcard4_morphing|030815.json",
+  "traitcard2_plating|030813.json",
+  "traitcard3_readying|030814.json",
+  "traitcard1_sharpening|030812.json",
+  "unique_ability|030801b.json",
+  "finisher_a_deadlock|030805.json",
+  "style2_galvanized|030807.json",
+  "style5_liquid|030810.json",
+  "style3_molten|030808.json",
+  "style1_slicing|030806.json",
+  "style4_tempered|030809.json",
+  "finisher_b_slaughterhouse_back|030805b.json"
+ ],
+ "name_zh": "塞萨莉亚·三",
+ "id": "0308"
+}

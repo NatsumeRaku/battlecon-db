@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Returning",
+ "fighter": "Arec Russel Zane",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1<initiative>",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base have the same name as yours",
+   "text": "<g-b>Start, the Opponent's <i-sb>Base</i-sb> have the same name as yours:</g-b> <i-sb>+0~5 Range</i-sb>."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "Range not N/A",
+   "text": "<b>Recycle, Range not N/A:</b> Pick up the <i-sb>Base</i-sb> paired with this attack."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020307"
+}

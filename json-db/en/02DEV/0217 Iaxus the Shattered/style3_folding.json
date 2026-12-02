@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Folding",
+ "fighter": "Iaxus the Shattered",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Choose One",
+   "text": "<r-b>Hit, Choose One:</r-b> Range 1: Push 1-5. Range 2+: Pull 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021710"
+}

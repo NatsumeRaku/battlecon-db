@@ -1,0 +1,20 @@
+{
+ "fighter": "Dragon Burman",
+ "name": "Guarded",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "0<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "This Platform avoids all attacks if no other Platform is broken."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

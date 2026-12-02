@@ -1,0 +1,27 @@
+{
+ "fighter": "Andrus",
+ "crest": "<red-diamond>",
+ "name": "Retrieval",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Blade</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070206"
+}

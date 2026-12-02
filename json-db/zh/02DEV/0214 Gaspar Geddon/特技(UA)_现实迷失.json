@@ -1,0 +1,42 @@
+{
+ "category": "Unique Ability",
+ "name": "现实迷失",
+ "name_zh": "现实迷失",
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "加斯帕拥有 1 张二重牌和 1 个克隆标记物。如果他使用招式来激活它们，它们就能在回合中共同执行额外的攻击。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "将克隆放置到战场的最远格。二重处于失效状态。（加斯帕的套件中不包含闪避，以翘曲代替。）"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "激活二重，并从你手中将 1 张招式面朝上放置在二重牌上。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "克隆位于未占据格，二重",
+   "text": "克隆变为一名会结算你的二重牌上的攻击组合的友方斗士。克隆作为一名斗士时，对它在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被消灭。更多信息请查看多人模式规则。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "二重",
+   "text": "弃置二重上的招式，并停用二重。"
+  }
+ ],
+ "source": "Official Card"
+}

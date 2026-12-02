@@ -1,0 +1,33 @@
+{
+ "fighter": "Sagas Seities",
+ "crest": "<blue-circle>",
+ "name": "Shadow",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Teleport to any space if you are on an edge of the arena. Otherwise, Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Pull 0-3 if the Opponent is on an edge of the arena. Otherwise, Push 1.",
+   "notes": "WAR校正2026-11-30:按TTS图包sagas_style_5实读还原句式(原断句误),末行\"Hit, Range 3: Spend Mirror for +2 Power.\"另条"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "text": "<r-b>Hit, Range 3:</r-b> Spend <i-sb>Mirror</i-sb> for <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011410"
+}

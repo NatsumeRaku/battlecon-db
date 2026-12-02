@@ -1,0 +1,26 @@
+{
+ "fighter": "艾瑞克",
+ "crest": "<red-diamond>",
+ "name": "Manipulate",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Name a Base in the Opponent's hand. Next beat, you have “Reveal: If the named Base is not part of the Opponent's attack, <i-sb>Chip 2</i-sb>.”"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Regain an <i-sb>Influence</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

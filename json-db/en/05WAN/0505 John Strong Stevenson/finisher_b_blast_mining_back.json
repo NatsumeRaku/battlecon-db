@@ -1,0 +1,28 @@
+{
+ "fighter": "John",
+ "crest": "<star8-beta>",
+ "name": "BLAST MINING",
+ "category": "Finisher",
+ "series": "WAN",
+ "flavor": "You might want to stand a little to the side there, friend.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Stun Immunity, Ignore Armor</b>"
+  }
+ ],
+ "stats": {
+  "range": 3,
+  "power": 8,
+  "speed": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_flesh_stone.json",
+  "name": "Flesh to Stone"
+ },
+ "id": "050505b"
+}

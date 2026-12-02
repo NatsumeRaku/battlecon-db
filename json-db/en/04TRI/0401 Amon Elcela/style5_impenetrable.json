@@ -1,0 +1,38 @@
+{
+ "fighter": "Amon",
+ "crest": "<blue-circle>",
+ "name": "Impenetrable",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 3</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <i-sb>Stun Immunity</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Lose all Armor."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040109"
+}

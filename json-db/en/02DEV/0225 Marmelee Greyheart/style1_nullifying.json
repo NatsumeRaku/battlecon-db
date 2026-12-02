@@ -1,0 +1,28 @@
+{
+ "category": "Style",
+ "name": "Nullifying",
+ "name_zh": "抵消",
+ "fighter": "Marmelee Greyheart",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for Armor 1 each."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022506"
+}

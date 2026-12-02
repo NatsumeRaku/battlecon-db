@@ -1,0 +1,32 @@
+{
+ "fighter": "Rheye",
+ "crest": "<gray-moon>",
+ "name": "Smite",
+ "category": "Unique Base",
+ "series": "SLO",
+ "stats": {
+  "range": "N/A",
+  "power": 4,
+  "speed": 0,
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "an Opponent enters a Talisman’s space",
+   "text": "<p-b>When</p-b> an Opponent enters a <i-sb>Talisman</i-sb>’s space, your Range becomes 1~6*."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Stun Immunity</i-sb>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Recover a <i-sb>Talisman</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071311"
+}

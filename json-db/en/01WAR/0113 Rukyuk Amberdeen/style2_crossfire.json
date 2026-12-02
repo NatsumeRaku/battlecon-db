@@ -1,0 +1,28 @@
+{
+ "fighter": "Rukyuk Amberdeen",
+ "crest": "<orange-pentagon>",
+ "name": "Crossfire",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<b>Armor 2</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Spend 1 <i-sb>Ammo</i-sb> for <i-sb>+2 Power</i-sb>.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+2~3",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+1"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011307"
+}

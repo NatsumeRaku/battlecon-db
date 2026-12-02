@@ -1,0 +1,27 @@
+{
+ "fighter": "Takeshi",
+ "crest": "<purple-star>",
+ "name": "Breeze Shooters",
+ "category": "Weapon Card",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~3",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <i-sb>Stun Immunity</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071422"
+}

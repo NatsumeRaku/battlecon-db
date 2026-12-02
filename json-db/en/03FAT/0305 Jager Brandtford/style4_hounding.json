@@ -1,0 +1,27 @@
+{
+ "fighter": "Jager",
+ "crest": "<green-tri-down>",
+ "name": "Hounding",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Next beat, gain \"<gy-b>Reveal, Signature Move anted:</gy-b> <i-sb>+3 Priority</i-sb>.\""
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat <i-sb>1-2</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030509"
+}

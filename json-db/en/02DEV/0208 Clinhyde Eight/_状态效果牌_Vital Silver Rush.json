@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Vital Silver Rush",
+ "fighter": "Clinhyde Eight",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "shield"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(<b>Armor 3</b> for the rest of the duel.)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

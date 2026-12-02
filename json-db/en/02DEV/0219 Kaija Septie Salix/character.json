@@ -1,0 +1,51 @@
+{
+ "name": "Kaija Septie Salix",
+ "fighter": "Kajia Septie Salix",
+ "title": "Forest Guardian",
+ "category": "Fighter",
+ "series": "DEV",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "mechanic_name": "飞虫",
+ "mechanic_summary": "[待补]",
+ "source": "Official Card",
+ "crest_map": [
+  {
+   "style": "Burrowing",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "Biting",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "Stinging",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "Swarming",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "Parasitic",
+   "crest": "<blue-circle>"
+  },
+  {
+   "style": "Mandibles",
+   "crest": "<gray-moon>"
+  }
+ ],
+ "card_list": [
+  "unique_base_mandibles|021910.json",
+  "style1_burrowing|021905.json",
+  "style2_biting|021906.json",
+  "style3_stinging|021907.json",
+  "style4_swarming|021908.json",
+  "style5_parasitic|021909.json",
+  "finisher_a_wormwood|021904.json",
+  "finisher_b_imago_emergence_back|021903b.json"
+ ],
+ "name_zh": "卡迦·塞蒂·柳",
+ "fighter_en": "Kajia Septie Salix",
+ "id": "0219"
+}

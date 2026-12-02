@@ -1,0 +1,22 @@
+{
+ "fighter": "Cindra",
+ "crest": "<green-tri-down>",
+ "name": "Fulminant",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Range 1",
+   "text": "<bl-b>Before, Range 1:</bl-b> Push 2, <b>Chip 2</b>."
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040315"
+}

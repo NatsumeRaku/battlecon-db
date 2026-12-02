@@ -1,0 +1,31 @@
+{
+ "fighter": "塔妮丝·崔弗斯",
+ "crest": "<red-diamond>",
+ "name": "嬉戏",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "厄里斯被操控",
+   "text": "<gy-b>展示，<i-sb>厄里斯</i-sb>被操控：</gy-b>造成一次激斗。若你无法做到，<b>削命 2</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "梅菲斯特被操控",
+   "text": "<bl-b>前置，<i-sb>梅菲斯特</i-sb>被操控：</bl-b>你的威力变为对手的威力。"
+  },
+  {
+   "timing": "Before",
+   "condition": "洛基被操控",
+   "text": "<bl-b>前置，<i-sb>洛基</i-sb>被操控：</bl-b>你的距离变为对手的距离。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+3"
+ },
+ "source": "Official Card"
+}

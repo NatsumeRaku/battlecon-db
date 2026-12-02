@@ -1,0 +1,31 @@
+{
+ "fighter": "神经算脑·楷",
+ "crest": "<gray-moon>",
+ "name": "重构",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "（本攻击的距离为 2~4，并且不受任何其他效果或你的风格的修正。）"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>撤回对手所在格与相邻格中的所有<i-sb>凝胶</i-sb>。若有任何<i-sb>凝胶</i-sb>被撤回，<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>瞬移至距离内的任意格。"
+  }
+ ],
+ "stats": {
+  "range": "2~4*",
+  "power": 2,
+  "speed": 1,
+  "guard": 4
+ },
+ "source": "Official Card"
+}

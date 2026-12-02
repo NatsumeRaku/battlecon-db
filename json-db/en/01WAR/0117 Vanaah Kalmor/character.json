@@ -1,0 +1,29 @@
+{
+ "name": "Vanaah Kalmor",
+ "name_zh": "瓦娜·卡尔莫",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "WAR",
+ "title": "Desert Paladin",
+ "archetype": "",
+ "level": "",
+ "mechanic_summary": "",
+ "mechanic_name": "",
+ "card_list": [
+  "unique_base_scythe|011711.json",
+  "unique_ability|011701b.json",
+  "finisher_a_hand_divinity|011705.json",
+  "_配件_神性.json",
+  "style5_avenging|011710.json",
+  "style1_glorious|011706.json",
+  "style4_judgment|011709.json",
+  "style2_paladin|011707.json",
+  "style3_reaping|011708.json",
+  "finisher_b_death_walks_back|011705b.json"
+ ],
+ "id": "0117",
+ "source": "Official Card (TTS Mod)",
+ "fighter": "Vanaah",
+ "full_name_en": "Vanaah Kalmor",
+ "title_en": "Desert Paladin"
+}

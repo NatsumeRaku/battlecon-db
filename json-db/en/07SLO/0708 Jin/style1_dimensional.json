@@ -1,0 +1,27 @@
+{
+ "fighter": "Jin",
+ "crest": "<red-diamond>",
+ "name": "Dimensional",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Retreat 1-3. Shift a <i-sb>Scouter</i-sb> 1 per space Retreated this way."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 4."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070806"
+}

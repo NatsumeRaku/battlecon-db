@@ -1,0 +1,22 @@
+{
+ "fighter": "Andrus",
+ "crest": "<orange-pentagon>",
+ "name": "Twin",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 3 if you anted both <i-sb>Blades</i-sb>. Otherwise, Advance 2 if you anted a <i-sb>Blade</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070207"
+}

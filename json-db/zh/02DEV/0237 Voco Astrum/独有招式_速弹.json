@@ -1,0 +1,26 @@
+{
+ "fighter": "沃客·巨星",
+ "crest": "<gray-moon>",
+ "name": "速弹",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "5+ 丧尸在战场中",
+   "text": "<g-b>开始，<i-sb>5+ 丧尸</i-sb>在战场中：</g-b><i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>结束：</g-b>将 <i-sb>3 丧尸</i-sb>放置到 3 个不同格。"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

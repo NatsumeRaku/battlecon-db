@@ -1,0 +1,33 @@
+{
+ "fighter": "Rin",
+ "crest": "",
+ "name": "FROSTBITE",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> All Frost is depleted."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Regain 2 Frost."
+  },
+  {
+   "timing": "End",
+   "condition": "did not hit the Opponent",
+   "text": "<g-b>End, did not hit the Opponent:</g-b> Deplete 1 Frost."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "023101b",
+ "mechanic_summary": "Rin has 5 Frost Counters. Rin's attacks build up p Frost, and future attacks are enhanced based on the amount of Frost she holds. If Rin fails to hit an opponent, she starts to lose Frost."
+}

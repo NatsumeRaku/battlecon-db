@@ -1,0 +1,17 @@
+{
+ "fighter": "Cesar Grist",
+ "name": "Unkillable",
+ "category": "Form",
+ "series": "DEV",
+ "stats": {},
+ "flavor": "\"I will not waver.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "If you would be eliminated, you are stunned and your life becomes 1 instead. Become <i>In Danger</i>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "020712"
+}

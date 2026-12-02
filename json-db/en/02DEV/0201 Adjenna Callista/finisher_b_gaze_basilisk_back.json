@@ -1,0 +1,33 @@
+{
+ "fighter": "Adjenna Callista",
+ "name": "Gaze of the Basilisk",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "\"Come closer... look into my eyes...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity, Armor 2"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Regain a <i>Petrify</i>."
+  }
+ ],
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "speed": "6<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_fossilize.json",
+  "name": "Fossilize"
+ },
+ "id": "020105b"
+}

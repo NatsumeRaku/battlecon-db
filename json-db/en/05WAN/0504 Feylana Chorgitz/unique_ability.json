@@ -1,0 +1,44 @@
+{
+ "fighter": "Feylana",
+ "crest": "",
+ "name": "REGULATION LIMITER",
+ "category": "Unique Ability",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Both Unique Bases begin in your hand. The Geas Pile is empty."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Put a Base from your hand into the Geas Pile.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Conviction: You have Conviction if the opponent's attack contains copy of a card in your Geas Pile."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> per card in the Geas Pile."
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "text": "<g-b>End, Optional:</g-b> Spend 2 life to pick up all cards in the Geas Pile. Return any opponents' cards in your hand to their"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050401b",
+ "mechanic_summary": "Feylana has a Geas Pile that can hold any number of Bases. By locking up her own Bases in this pile, she gains increased power."
+}

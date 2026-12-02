@@ -1,0 +1,53 @@
+{
+ "category": "Fighter",
+ "name": "Lymn",
+ "fighter": "Lymn",
+ "series": "DEV",
+ "source": "Official Card",
+ "card_list": [
+  "_独有招式_Vigor.json",
+  "unique_base_visions|022313.json",
+  "style1_surreal|022308.json",
+  "style2_fathomless|022309.json",
+  "style3_maddening|022310.json",
+  "style4_chimeric|022311.json",
+  "style5_reverie|022312.json",
+  "finisher_a_conceit|022307.json",
+  "_状态效果牌_Hope.json",
+  "finisher_b_megrim_back|022306b.json"
+ ],
+ "name_zh": "灵牧",
+ "title": "Dream Within a Dream",
+ "archetype": "",
+ "level": "",
+ "mechanic_name": "",
+ "mechanic_summary": "[待补]",
+ "full_name_en": "Lymn",
+ "crest_map": [
+  {
+   "style": "Surreal",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "Fathomless",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "Maddening",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "Chimeric",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "Reverie",
+   "crest": "<blue-circle>"
+  },
+  {
+   "style": "Visions",
+   "crest": "<gray-moon>"
+  }
+ ],
+ "id": "0223"
+}

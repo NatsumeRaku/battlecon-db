@@ -1,0 +1,22 @@
+{
+ "fighter": "Malandrax Mecchi",
+ "name": "Electroshock Trap",
+ "category": "Trap Card",
+ "series": "DEV",
+ "stats": {},
+ "flavor": "\"What a shocking turn of events...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<p-b>Trigger:</p-b> The Opponent enters the center space of the arena."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Spring:</b> <i-sb>+2 Power</i-sb>. The Opponent has <i-sb>-2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "022415"
+}

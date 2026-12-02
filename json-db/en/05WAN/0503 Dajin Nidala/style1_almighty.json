@@ -1,0 +1,22 @@
+{
+ "fighter": "Dajin",
+ "crest": "<red-diamond>",
+ "name": "Almighty",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Wish not anted",
+   "text": "<gy-b>Reveal, <i-sb>Wish not anted</i-sb>:</gy-b> <i-sb>+0~1 Range</i-sb>, <i-sb>+2 Power</i-sb>, and <i-sb>+1 Priority</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050306"
+}

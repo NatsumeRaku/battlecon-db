@@ -1,0 +1,26 @@
+{
+ "fighter": "米哈伊尔·艾森",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "第四<i-sb>封印</i-sb>",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 0,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "不拥有<i-sb>封印</i-sb>",
+   "text": "<i-sb>+7 威力</i-sb>"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_神力之锤.json",
+  "name": "神力之锤"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "fighter": "Tatsumi Nuoc & Juto",
+ "category": "Finisher",
+ "name": "Guardian Xandjinn",
+ "series": "WAR",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "0~1",
+  "power": 6,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "Ignore Guard, Check Range from Juto (this attack does not hit if Juto is not in the arena)."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "text": "Shift Juto 1-6."
+  }
+ ],
+ "flavor": "\"Rise from the waves, Xandjinn!\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_tsunamis_collide.json",
+  "name": "Tsunamis Collide"
+ },
+ "id": "011605b"
+}

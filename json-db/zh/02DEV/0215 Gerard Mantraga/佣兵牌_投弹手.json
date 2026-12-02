@@ -1,0 +1,18 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "投弹手",
+ "category": "Mercenary Card",
+ "flavor": "“我听说你想来点儿‘大动静’……”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "距离 5-6",
+   "text": "<bl-b>后置，距离 5-6：</bl-b>削命 1。"
+  }
+ ],
+ "stats": {
+  "gold_cost": 3
+ }
+}

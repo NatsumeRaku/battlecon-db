@@ -1,0 +1,32 @@
+{
+ "fighter": "Anya",
+ "crest": "<orange-pentagon>",
+ "name": "Justice",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Flying",
+   "text": "<p-b>Reveal, Flying:</p-b> <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Grounded",
+   "text": "<p-b>Reveal, Grounded:</p-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance <i-sb>1-2</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050107"
+}

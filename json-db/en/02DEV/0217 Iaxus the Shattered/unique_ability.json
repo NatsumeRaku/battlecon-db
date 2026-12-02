@@ -1,0 +1,39 @@
+{
+ "fighter": "Iaxus the Shattered",
+ "category": "Unique Ability",
+ "name": "Planar Overlay",
+ "series": "DEV",
+ "source": "Official Card (TTS Mod)",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Activate a Plane. All other Planes are inactive. Place 1 Growth in your supply, and the rest in depletion."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Regain 1 Growth and perform your Plane's Rift trigger."
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "text": "<p-b>When you are hit,</p-b> regain 1 Growth and perform your active Plane's Rift trigger.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> If all Planes are trashed, you are defeated."
+  }
+ ],
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "021701b",
+ "mechanic_summary": "laxus has S distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes."
+}

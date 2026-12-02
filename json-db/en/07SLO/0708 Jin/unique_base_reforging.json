@@ -1,0 +1,27 @@
+{
+ "fighter": "Jin",
+ "crest": "<gray-moon>",
+ "name": "Reforging",
+ "category": "Unique Base",
+ "series": "SLO",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Armor 1</i-sb> If a <i-sb>Scouter</i-sb> would be withdrawn, instead it remains on the board (you still gain <i-sb>Armor</i-sb>)."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Scouter</i-sb> in any space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070811"
+}

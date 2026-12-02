@@ -1,0 +1,40 @@
+{
+ "fighter": "Neuromille Kei",
+ "category": "Unique Ability",
+ "name": "Gelatinous Form",
+ "series": "DEV",
+ "source": "Official Card (TTS Mod)",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> All Gel is in your supply."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Gel: Unlike other Markers, multiple Gel may occupy the same space."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Place 1-2 Gel into different spaces between you and the Opponent for +0~1 Range each.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you enter a space with Gel",
+   "text": "<p-b>Whenever you enter a space with Gel,</p-b> withdraw 1 Gel from that space.",
+   "background": "Gray Bar"
+  }
+ ],
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "022701b",
+ "mechanic_summary": "Kei has 6 Gel Markers, which it uses to extend its range. It picks up Gel by moving around the board and using its styles."
+}

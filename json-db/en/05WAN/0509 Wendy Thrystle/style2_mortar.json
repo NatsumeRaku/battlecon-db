@@ -1,0 +1,27 @@
+{
+ "fighter": "Wendy",
+ "crest": "<orange-pentagon>",
+ "name": "Mortar",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <i-sb>+3 Power</i-sb> if the opponent is on a <i-sb>Target</i-sb>. <i-sb>+2 Power</i-sb> if the opponent is adjacent to a <i-sb>Target</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Shift a <i-sb>Target</i-sb> 1-2."
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "-2",
+  "speed": "-2",
+  "guard": "+4"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050907"
+}

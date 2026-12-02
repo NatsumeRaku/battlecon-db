@@ -1,0 +1,18 @@
+{
+ "fighter": "巨龙伯尔曼",
+ "name": "反冲",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Break",
+   "text": "若击破本攻击的对手在本攻击的距离内,则对这名对手造成 6 伤害。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "2~3",
+  "power": "N/A"
+ },
+ "source": "Pending Verification"
+}

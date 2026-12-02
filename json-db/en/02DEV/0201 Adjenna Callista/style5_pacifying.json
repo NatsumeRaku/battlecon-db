@@ -1,0 +1,28 @@
+{
+ "category": "Style",
+ "name": "Pacifying",
+ "fighter": "Adjenna Callista",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent moves",
+   "text": "<p-b>When the Opponent moves,</p-b> <b>Chip 1</b> per held <i-sb>Petrify</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020110"
+}

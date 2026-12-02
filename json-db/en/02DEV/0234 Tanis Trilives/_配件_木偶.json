@@ -1,0 +1,12 @@
+{
+ "fighter": "Tanis Trilives",
+ "name": "Puppets",
+ "category": "Component",
+ "series": "DEV",
+ "kind": "Marker",
+ "effects": "",
+ "count": 3,
+ "shape": "Square",
+ "source": "Official Card",
+ "id": "023498"
+}

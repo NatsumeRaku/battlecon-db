@@ -1,0 +1,12 @@
+{
+ "fighter": "Kora",
+ "name": "Thorn",
+ "category": "Component",
+ "series": "WAN",
+ "kind": "Marker",
+ "effects": "",
+ "count": 3,
+ "shape": "Square",
+ "source": "Official Card (TTS Mod)",
+ "id": "050798"
+}

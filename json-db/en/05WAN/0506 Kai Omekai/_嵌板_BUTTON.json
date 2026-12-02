@@ -1,0 +1,13 @@
+{
+ "fighter": "Kai",
+ "crest": "",
+ "name": "BUTTON",
+ "category": "Function Card",
+ "series": "WAN",
+ "flavor": "“Don't push that carelessly.”",
+ "effects": [],
+ "stats": {
+  "power": "+2"
+ },
+ "source": "Official Card (TTS Mod)"
+}

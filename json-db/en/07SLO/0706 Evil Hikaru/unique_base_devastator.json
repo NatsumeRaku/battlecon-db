@@ -1,0 +1,27 @@
+{
+ "fighter": "Evil Hikaru",
+ "crest": "<gray-moon>",
+ "name": "Devastator",
+ "category": "Unique Base",
+ "series": "SLO",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances past you",
+   "text": "<p-b>When</p-b> the Opponent Advances past you, this attack does not hit."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You cannot Advance or Retreat. You cannot be Pushed or Pulled. This attack’s Range includes Range 4."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070611"
+}

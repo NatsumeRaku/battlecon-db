@@ -1,0 +1,28 @@
+{
+ "fighter": "Tatsumi Nuoc & Juto",
+ "crest": "<green-tri-down>",
+ "name": "Fearless",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "Check Range from <i-sb>Juto</i-sb>. <i>(This attack cannot hit if <i-sb>Juto</i-sb> is not in the arena.)</i>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End, Optional:</g-b> Shift <i-sb>Juto</i-sb> to the edge of the arena behind the Opponent.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "-1~0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011609"
+}

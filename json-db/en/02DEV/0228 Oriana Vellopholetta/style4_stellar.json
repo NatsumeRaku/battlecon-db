@@ -1,0 +1,28 @@
+{
+ "category": "Style",
+ "name": "Stellar",
+ "fighter": "Oriana Vellopholetta",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "5+ <i-sb>Chaos</i-sb>",
+   "text": "<bl-b>Before, 5+ <i-sb>Chaos</i-sb>:</bl-b> Teleport to any space."
+  },
+  {
+   "timing": "Hit",
+   "condition": "2+ <i-sb>Chaos</i-sb>",
+   "text": "<r-b>Hit, Optional, 2+ <i-sb>Chaos</i-sb>:</r-b> Push or Pull 1–6.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "022810"
+}

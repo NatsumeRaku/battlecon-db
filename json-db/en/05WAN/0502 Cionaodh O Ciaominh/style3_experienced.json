@@ -1,0 +1,22 @@
+{
+ "fighter": "Cionaodh",
+ "crest": "<yellow-hexagon>",
+ "name": "Experienced",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End, Optional:</g-b> Reverse the direction of the <i-sb>Motorcycle</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+2~3",
+  "power": "+2",
+  "speed": "+1",
+  "guard": "+1"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050208"
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Unique Base",
+ "name": "Hand Canon",
+ "fighter": "Joal Kalmor",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~5",
+  "power": 5,
+  "speed": 3,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push 1-3, as far as possible. Next beat, you have \"Before: Advance 1-2.\""
+  },
+  {
+   "timing": "End",
+   "condition": "Range 4+:",
+   "text": "<g-b>End:</g-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021813"
+}

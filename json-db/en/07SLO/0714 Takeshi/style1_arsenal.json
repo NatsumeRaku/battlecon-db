@@ -1,0 +1,28 @@
+{
+ "fighter": "Takeshi",
+ "crest": "<red-diamond>",
+ "name": "Arsenal",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, Optional:</g-b> Activate a <i-sb>Weapon</i-sb> (you can have more than one active <i-sb>Weapon</i-sb>).",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "2+ active Weapons",
+   "text": "<g-b>End, 2+ active <i-sb>Weapons</i-sb>:</g-b> Trash an active <i-sb>Weapon</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071416"
+}

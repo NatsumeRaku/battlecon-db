@@ -1,0 +1,31 @@
+{
+ "fighter": "克莱夫·梅尔蒙特",
+ "crest": "<key>",
+ "name": "撤销",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "3+生效模块",
+   "text": "<bl-b>前置：</bl-b>+2 威力。"
+  },
+  {
+   "timing": "Before",
+   "condition": "5+生效模块",
+   "text": "<bl-b>前置：</bl-b>+2 威力。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>停用最多 2 模块。"
+  }
+ ],
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

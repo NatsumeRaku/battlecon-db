@@ -1,0 +1,28 @@
+{
+ "fighter": "Trias",
+ "crest": "<green-tri-down>",
+ "name": "Epic",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> Apply the stats and effects of all active <i-sb>Embellishments</i-sb> again."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+2~4",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040809"
+}

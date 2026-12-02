@@ -1,0 +1,34 @@
+{
+ "fighter": "Luc von Gott",
+ "category": "Finisher",
+ "name": "Temporal Recursion",
+ "series": "WAR",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, Optional:</g-b> Spend 1-2 <i-sb>Time</i-sb> for Advance 1 each.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Time</i-sb> for <i-sb>+2 Power</i-sb> each."
+  }
+ ],
+ "flavor": "\"This time, there's no way out for you!\"",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_stasis_charge_back.json",
+  "name": "Stasis Charge"
+ },
+ "id": "011005"
+}

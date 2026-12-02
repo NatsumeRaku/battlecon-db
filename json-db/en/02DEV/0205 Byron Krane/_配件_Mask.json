@@ -1,0 +1,12 @@
+{
+ "fighter": "Byron Krane",
+ "name": "Mask",
+ "category": "Component",
+ "series": "DEV",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 5,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "020598"
+}

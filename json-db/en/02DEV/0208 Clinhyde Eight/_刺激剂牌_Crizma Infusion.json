@@ -1,0 +1,23 @@
+{
+ "fighter": "Clinhyde Eight",
+ "name": "Crizma Infusion",
+ "category": "Stim Card",
+ "series": "DEV",
+ "flavor": "\"I'll power through!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Rush:</b> +1 Power (in addition to the +1 this active card already provides)."
+  },
+  {
+   "timing": "Sustain",
+   "condition": "",
+   "text": "<b>Sustain:</b> You suffer <b>Chip 1</b>."
+  }
+ ],
+ "stats": {
+  "power": "+1"
+ },
+ "source": "Official Card (TTS Mod)"
+}

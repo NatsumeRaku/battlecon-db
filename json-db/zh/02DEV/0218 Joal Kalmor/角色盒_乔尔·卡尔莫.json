@@ -1,0 +1,69 @@
+{
+ "category": "Tuckbox",
+ "name": "乔尔·卡尔莫",
+ "fighter": "乔尔·卡尔莫",
+ "series": "DEV",
+ "title": "传奇猎手",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "age": "42",
+ "gender": "男性",
+ "race": "人类",
+ "intro": [
+  "既然存在怪物，就会存在猎杀它们的人。狩猎越危险，狩猎所需要的技艺就越精湛，而乔尔·卡尔莫耗费一生，成为了世界上最精英的怪物猎人之一。从魔像到狼人再到不死者，他猎杀了一切可以找到的怪物——而他还梦想着找到并猎杀一条真正的龙。",
+  "在他最近一次旅途中，卡尔莫来到西南城市安赫拉卡西亚，传说一只可怕怪物正威胁这座城市，而他来此冒险便是为了发掘背后的真相。他未发觉这个所谓的“怪物”就是从圣柩中偷走“玛勒菲斯的左爪”、正处于其影响之下的年轻窃贼——谢珂图尔。在追踪她的过程中，卡尔莫被卷入了茹妮卡和埃力格的任务之中，他们正要阻止一只强大至极的怪物——龙族女王阿德婕娜。",
+  "在卡尔莫猎杀怪物的生涯之中，与远古巨龙对决是已知的最为纯粹的刺激之一。一路走来，年轻的冒险者们热切地吸收了他多年狩猎的专业知识，他也在此过程中收获了满足感。然而，这次挑战潜藏着巨大的风险，乔尔或许还未意识到狩猎他的最新猎物的旅途会有多远——以及他最终会付出怎样的代价。"
+ ],
+ "quote_1": "“你需要适当的工具来做这件事……这就是我随身携带所有工具的原因。”",
+ "kit_content": [
+  {
+   "carrier": "Fighter Card",
+   "count": 1,
+   "carrier_category": "Unique Ability",
+   "card_name": "武器大师"
+  },
+  {
+   "carrier": "Style",
+   "count": 5,
+   "carrier_category": "Style",
+   "card_name": [
+    "双持",
+    "割喉",
+    "招架",
+    "杀手的",
+    "无情"
+   ]
+  },
+  {
+   "carrier": "Basic Base",
+   "count": 5,
+   "carrier_category": "Unique Base",
+   "card_name": [
+    "指虎",
+    "魔缚匕",
+    "手炮",
+    "符文刃",
+    "钢星"
+   ]
+  },
+  {
+   "carrier": "Finisher",
+   "count": 1,
+   "carrier_category": "Finisher (Double-sided)",
+   "card_name": "歼灭者(α)、中和剂(β)"
+  },
+  {
+   "carrier": "Status Effect",
+   "count": 5,
+   "carrier_category": "Status Effect",
+   "card_name": [
+    "奥术魔缚",
+    "交叉指虎",
+    "手炮跟进",
+    "兴奋符文",
+    "钢星守卫"
+   ]
+  }
+ ],
+ "source": "Official Card"
+}

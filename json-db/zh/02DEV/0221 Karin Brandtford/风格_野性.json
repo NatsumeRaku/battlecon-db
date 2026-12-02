@@ -1,0 +1,36 @@
+{
+ "category": "Style",
+ "name": "野性",
+ "fighter": "卡琳·布兰德福德",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "前进 1-2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "后退 2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "对手位于雅格所在格",
+   "text": "眩晕对手。"
+  },
+  {
+   "timing": "End",
+   "condition": "可选",
+   "text": "移动 1。"
+  }
+ ],
+ "source": "Pending Verification"
+}

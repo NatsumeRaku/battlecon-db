@@ -1,0 +1,25 @@
+{
+ "fighter": "Dolores Malephaise",
+ "full_name_en": "Dolores Malephaise",
+ "title": "Mother of Monsters",
+ "series": "SLO",
+ "category": "Fighter",
+ "crest": "N/A",
+ "card_list": [
+  "unique_ability1|070401b.json",
+  "unique_base_barbs|070411.json",
+  "_状态效果牌_Dominated Mind.json",
+  "_状态效果牌_Manipulated.json",
+  "finisher_a_fatal_descent|070405.json",
+  "style3_minion|070408.json",
+  "style1_painful|070406.json",
+  "style2_terror|070407.json",
+  "style4_tormented|070409.json",
+  "style5_vice|070410.json",
+  "finisher_b_funerary_rites_back|070405b.json"
+ ],
+ "source": "Official Card (TTS Mod)",
+ "name_zh": "多洛蕾丝·玛勒菲斯",
+ "name": "Dolores Malephaise",
+ "id": "0704"
+}

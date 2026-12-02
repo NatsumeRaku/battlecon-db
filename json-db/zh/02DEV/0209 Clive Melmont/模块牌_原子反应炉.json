@@ -1,0 +1,12 @@
+{
+ "fighter": "克莱夫·梅尔蒙特",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "原子反应炉",
+ "category": "Module Card",
+ "flavor": "“要想占据上风，就得鼓起勇气，再加上一点儿运气。原子反应炉也是一大助力！”",
+ "effects": [],
+ "stats": {
+  "power": "+1"
+ }
+}

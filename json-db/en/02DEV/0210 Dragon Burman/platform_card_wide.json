@@ -1,0 +1,20 @@
+{
+ "fighter": "Dragon Burman",
+ "name": "Wide",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "2<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Limited Ante:</i-sb> Trash 1 Force to give this Platform +1~2 Range."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

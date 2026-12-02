@@ -1,0 +1,15 @@
+{
+ "fighter": "伽尔",
+ "name": "擒",
+ "category": "Unique Base",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 6,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card"
+}

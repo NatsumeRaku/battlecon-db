@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "恒星",
+ "fighter": "奥莉安娜=瓦伦法拉妲",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "5+<i-sb>混沌</i-sb>",
+   "text": "瞬移至任意格。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "可选;2+<i-sb>混沌</i-sb>",
+   "text": "推动或拉动 1-6。"
+  }
+ ],
+ "source": "Official Card"
+}

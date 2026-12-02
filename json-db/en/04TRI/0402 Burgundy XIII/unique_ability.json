@@ -1,0 +1,38 @@
+{
+ "fighter": "Burgundy",
+ "crest": "",
+ "name": "COLOR BURN",
+ "category": "Unique Ability",
+ "series": "TRI",
+ "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning.",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have 5 Paint. Place a Paint in front of you."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> You may withdraw a Paint to calculate your attack's Range from its space. Otherwise, your attack does not hit."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Place a Paint in your current space. (Limit of one Paint per space)."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "I"
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040201b"
+}

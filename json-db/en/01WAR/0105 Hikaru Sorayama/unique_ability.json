@@ -1,0 +1,35 @@
+{
+ "fighter": "Hikaru Soryama",
+ "category": "Unique Ability",
+ "name": "Geomantic Assault",
+ "series": "WAR",
+ "mechanic_summary": "Hikaru has 4 distinct Element Tokens. He can use these for different effects and gain them back over the course ofthe duel. Use them to power up his attacks at the right time.",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have 4 Elements."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Use an Element. The used Element cannot be regained this beat.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "· Fire: <i-sb>+3 Power</i-sb>. Earth: <b>Armor 3</b> · Water: 1 ~<i-sb>+1 Range</i-sb>. Wind: <i-sb>+2 Priority</i-sb>"
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "010501b"
+}

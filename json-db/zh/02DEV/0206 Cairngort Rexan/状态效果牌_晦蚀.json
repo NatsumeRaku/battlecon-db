@@ -1,0 +1,19 @@
+{
+ "category": "Status Effect",
+ "name": "晦蚀",
+ "fighter": "凯恩戈特·雷克森",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "target": "Opponent",
+ "visibility": "Public",
+ "granted_by": "凯恩戈特·雷克森·漆黑星蚀·β面",
+ "removal": "本次对决结束",
+ "effects": "<i>（在本次对决的剩余时间内，对手的风格拥有 <i-sb>+0 距离</i-sb>、<i-sb>+0 威力</i-sb>、<i-sb>+0 速度</i-sb>与 <i-sb>+0 韧性</i-sb>以取代它们的印刷数值。）</i>",
+ "source": "Official Card"
+}

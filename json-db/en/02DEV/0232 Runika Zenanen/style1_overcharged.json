@@ -1,0 +1,28 @@
+{
+ "name": "Overcharged",
+ "name_zh": "过载",
+ "fighter": "Runika Zenanen",
+ "category": "Style",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Choose an active <i-sb>Artifact</i-sb> and perform its Overcharge trigger."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Trash the Overcharged <i-sb>Artifact</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "023206"
+}

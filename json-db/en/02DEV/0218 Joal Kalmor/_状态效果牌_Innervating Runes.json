@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Innervating Runes",
+ "fighter": "Joal Kalmor",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "+2",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(Next beat, you have <i-sb>+2 Power</i-sb>.)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,33 @@
+{
+ "category": "Finisher",
+ "name": "Six Paths' Backstep",
+ "fighter": "Gar",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Sometimes, one step back is two steps forward.\"",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat as far as possible."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Pick up all cards in your Discard Piles."
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_trailblazer.json",
+  "name": "Trailblazer"
+ },
+ "id": "021306b"
+}

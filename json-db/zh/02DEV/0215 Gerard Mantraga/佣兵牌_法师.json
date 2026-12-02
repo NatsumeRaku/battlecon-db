@@ -1,0 +1,18 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "法师",
+ "category": "Mercenary Card",
+ "flavor": "“这钱可不够来一个陨星呢……来个增益怎么样，穷小子？”",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>投注：</o-b>支付 3 金币来获得 +1 威力与 +1 速度。"
+  }
+ ],
+ "stats": {
+  "gold_cost": 2
+ }
+}

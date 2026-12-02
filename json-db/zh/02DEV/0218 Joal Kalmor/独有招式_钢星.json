@@ -1,0 +1,31 @@
+{
+ "fighter": "乔尔·卡尔莫",
+ "crest": "<gray-moon>",
+ "name": "钢星",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "眩晕免疫"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>展示：</gy-b>对手不能前进越过你。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>在下个回合中，你拥有<b><b>护甲 2</b></b>。"
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 0,
+  "guard": "<stun-shield>"
+ },
+ "source": "Official Card"
+}

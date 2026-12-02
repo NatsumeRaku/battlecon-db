@@ -1,0 +1,17 @@
+{
+ "fighter": "多人模式",
+ "name": "Reactive Player 4",
+ "category": "Active/Reactive Cards",
+ "series": "多人模式",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You act fourth during all Phases."
+  }
+ ],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "crest": ""
+}

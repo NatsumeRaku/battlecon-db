@@ -1,0 +1,35 @@
+{
+ "category": "Unique Ability",
+ "name": "支援无人机",
+ "fighter": "咏叹",
+ "series": "DEV",
+ "crest": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "咏叹拥有 3 个无人机标记物,能以各种方式支援她作战。多个无人机标记物可以同处一格,当对手接近它们时,它们的效果就会激活。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "将 1 个无人机标记物放置到你的所在格。其余无人机处于你的供应区。"
+  },
+  {
+   "timing": "",
+   "condition": "你被命中时,对手位于阻尼器的所在格或相邻格",
+   "text": "<b>护甲 1</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "对手位于磁控管的所在格或相邻格",
+   "text": "<i-sb>+1 速度</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "对手位于防卫塔的所在格或相邻格",
+   "text": "<b>削命 1</b>。"
+  }
+ ],
+ "source": "Pending Verification"
+}

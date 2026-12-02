@@ -1,0 +1,26 @@
+{
+ "fighter": "卡迦·塞蒂·柳",
+ "crest": "<blue-circle>",
+ "name": "寄生",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>开始：</g-b>拉动 3（若你不能拉动全部 3 格，则完全不拉动）。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>前置：</bl-b>每有 1 个被消耗的<i-sb>飞虫</i-sb>，就 +0~1 距离。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

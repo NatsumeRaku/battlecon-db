@@ -1,0 +1,28 @@
+{
+ "name": "Adjenna Callista",
+ "name_zh": "阿德婕娜·卡莉丝塔",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "",
+ "archetype": "Mage",
+ "level": "Intermediate",
+ "mechanic_summary": "",
+ "mechanic_name": "",
+ "card_list": [
+  "unique_base_gaze|020111.json",
+  "style3_alluring|020108.json",
+  "style4_arresting|020109.json",
+  "style1_beckoning|020106.json",
+  "style2_irresistible|020107.json",
+  "style5_pacifying|020110.json",
+  "finisher_a_fossilize|020105.json",
+  "finisher_b_gaze_basilisk_back|020105b.json"
+ ],
+ "id": "0201",
+ "source": "Official Card",
+ "fighter": "Adjenna Callista",
+ "full_name_en": "Adjenna Callista",
+ "title_en": "Queen of the Dragons",
+ "flavor": "\"Join my collection, mortal...\""
+}

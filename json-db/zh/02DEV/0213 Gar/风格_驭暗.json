@@ -1,0 +1,26 @@
+{
+ "fighter": "伽尔",
+ "name": "驭暗",
+ "category": "Style",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "眩晕免疫"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "可选:前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card"
+}

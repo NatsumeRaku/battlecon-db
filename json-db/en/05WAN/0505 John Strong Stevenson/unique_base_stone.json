@@ -1,0 +1,12 @@
+{
+ "fighter": "John",
+ "name": "Stoneskin",
+ "category": "Component",
+ "series": "WAN",
+ "kind": "Indicator",
+ "effects": "<i-sb>Stoneskin</i-sb>: Use a Stoneskin to give yourself or the Opponent <b>Armor 2</b> and \"<b>When</b> this fighter would move for the first time this beat, prevent that movement.\"",
+ "count": 1,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "050598"
+}

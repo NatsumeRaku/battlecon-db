@@ -1,0 +1,23 @@
+{
+ "category": "Standard Base",
+ "kit_name": "基础",
+ "name": "闪避",
+ "name_en": "Dodge",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "移动 1-3,经过对手回避。"
+  }
+ ],
+ "source": "Official Rulebook",
+ "crest": "",
+ "fighter": "通用",
+ "series": "通用招式"
+}

@@ -1,0 +1,31 @@
+{
+ "fighter": "克林海德·八",
+ "crest": "<green-tri-down>",
+ "name": "弥散",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "推动 1-2。若对手在战场的边缘格，削命 2。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "停用 1 刺激剂。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "尽可能逼近。"
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

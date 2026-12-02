@@ -1,0 +1,22 @@
+{
+ "fighter": "Jager",
+ "crest": "<star8-alpha>",
+ "name": "Red Moon Rage",
+ "category": "Signature Move Card",
+ "series": "FAT",
+ "flavor": "“Are you afraid?”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "(No effects)"
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 8,
+  "speed": 3,
+  "guard": 5
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "fighter": "Magdelina Larington",
+ "crest": "<red-diamond>",
+ "name": "Sanctimonious",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~X Range</i-sb>, where X is half the number of held <i-sb>Trance</i-sb> <i>(rounded up)</i>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011106"
+}

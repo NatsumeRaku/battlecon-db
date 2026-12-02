@@ -1,0 +1,31 @@
+{
+ "fighter": "凯恩戈特·雷克森",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "发动时刻",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "每拥有 <i-sb>1 诅咒</i-sb>就造成 3 伤害。"
+  },
+  {
+   "timing": "End",
+   "condition": "拥有 <i-sb>3 诅咒</i-sb>",
+   "text": "消灭对手。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_漆黑星蚀_back.json",
+  "name": "漆黑星蚀"
+ }
+}

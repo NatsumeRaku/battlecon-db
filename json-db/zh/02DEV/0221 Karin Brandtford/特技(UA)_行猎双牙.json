@@ -1,0 +1,25 @@
+{
+ "category": "Unique Ability",
+ "name": "行猎双牙",
+ "fighter": "卡琳·布兰德福德",
+ "series": "DEV",
+ "crest": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "卡琳拥有 1 个雅格标记物。卡琳的攻击会以各种方式涉及到雅格,例如移动他、从他的位置发动攻击或根据他的位置获得强化。玩家可以与雅格同处一格,但不能攻击或伤害雅格。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "将雅格放置到战场的中央格。"
+  },
+  {
+   "timing": "End",
+   "condition": "可选,你未眩晕",
+   "text": "将雅格转移 1~2。"
+  }
+ ],
+ "source": "Pending Verification"
+}

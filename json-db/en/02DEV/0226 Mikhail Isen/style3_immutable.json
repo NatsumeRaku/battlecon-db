@@ -1,0 +1,23 @@
+{
+ "name": "Immutable",
+ "name_zh": "永恒",
+ "fighter": "Mikhail Isen",
+ "category": "Style",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "speed": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional:",
+   "text": "<g-b>Start, Optional:</g-b> Spend a <i-sb>Seal</i-sb> for Armor 3."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022608"
+}

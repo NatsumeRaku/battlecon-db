@@ -1,0 +1,26 @@
+{
+ "fighter": "塞萨尔·格里斯特",
+ "crest": "<blue-circle>",
+ "name": "必然",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "无视韧性。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "在下个回合中获得护甲 2。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+1"
+ },
+ "source": "Official Card"
+}

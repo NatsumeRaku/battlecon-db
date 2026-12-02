@@ -1,0 +1,33 @@
+{
+ "fighter": "Voco Astrum",
+ "crest": "<star8-alpha>",
+ "name": "Z-Mosh",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "“Come on, everybody get in here!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Armor 2</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <i-sb>+3 Power</i-sb> per <i-sb>Zombie</i-sb> on or adjacent to the Opponent."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": 0,
+  "speed": "0<initiative>",
+  "guard": 4
+ },
+ "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_wave_back.json",
+  "name": "The Wave"
+ },
+ "id": "023705"
+}

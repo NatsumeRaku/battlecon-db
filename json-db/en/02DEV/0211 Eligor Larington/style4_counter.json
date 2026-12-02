@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Counter",
+ "fighter": "Eligor Larington",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "text": "<g-b>Start, the Opponent's <i-sb>Base</i-sb> has the same name as yours:</g-b> Stun the Opponent."
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "text": "<bl-b>Before, you were hit:</bl-b> Advance 1-3."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021109"
+}

@@ -1,0 +1,28 @@
+{
+ "fighter": "Pendros Schalla",
+ "crest": "<gray-moon>",
+ "name": "Haymaker",
+ "category": "Unique Base",
+ "series": "DEV",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 2,
+  "guard": 4
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card",
+ "id": "023011"
+}

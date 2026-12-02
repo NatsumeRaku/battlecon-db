@@ -1,0 +1,18 @@
+{
+ "fighter": "Havoc",
+ "name": "Sweep",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+1"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

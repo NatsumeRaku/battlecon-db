@@ -1,0 +1,23 @@
+{
+ "category": "Delta Base",
+ "kit_name": "肆型",
+ "name": "震击",
+ "name_en": "Stagger",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 3,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "推动 1-2。若对手因此到达战场的边缘格，<b>无视韧性</b>。"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<red-diamond>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

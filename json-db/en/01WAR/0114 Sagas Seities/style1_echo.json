@@ -1,0 +1,27 @@
+{
+ "fighter": "Sagas Seities",
+ "crest": "<red-diamond>",
+ "name": "Echo",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> Stun Immunity, <i-sb>+2 Power</i-sb>, and the Opponent becomes Active Player."
+  },
+  {
+   "timing": "End",
+   "condition": "Reactive Player",
+   "text": "<g-b>End, Reactive Player:</g-b> Regain <i-sb>Mirror</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011406"
+}

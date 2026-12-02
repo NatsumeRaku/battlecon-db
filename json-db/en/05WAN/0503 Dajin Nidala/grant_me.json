@@ -1,0 +1,18 @@
+{
+ "category": "Wish Card",
+ "name": "Grant Me Flight!",
+ "fighter": "Dajin",
+ "series": "WAN",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Ascend, mortal!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Granted:</b> Gain the following effects: <br>• <bl-b>Before:</bl-b> Teleport to any space. <br>• <bl-b>After:</bl-b> Teleport to any space."
+  }
+ ],
+ "source": "Official Card",
+ "id": "050313"
+}

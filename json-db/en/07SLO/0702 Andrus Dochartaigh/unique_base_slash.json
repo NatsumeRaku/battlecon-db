@@ -1,0 +1,27 @@
+{
+ "fighter": "Andrus",
+ "crest": "<gray-moon>",
+ "name": "Slash",
+ "category": "Unique Base",
+ "series": "SLO",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Perform the <i-sb>Hit</i-sb> trigger of an anted <i-sb>Blade</i-sb> one additional time."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070211"
+}

@@ -1,0 +1,23 @@
+{
+ "fighter": "Oriax",
+ "crest": "<gray-moon>",
+ "name": "Wrath",
+ "category": "Unique Base",
+ "series": "SLO",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "speed": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, Optional:</g-b> Trash an inactive <i-sb>Deity</i-sb> for <i-sb>+2 Power</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071111"
+}

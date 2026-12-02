@@ -1,0 +1,12 @@
+{
+ "fighter": "Larimore",
+ "name": "Firepower",
+ "category": "Component",
+ "series": "FAT",
+ "kind": "Indicator",
+ "effects": "",
+ "count": 5,
+ "shape": "Pentagon",
+ "source": "Official Card (TTS Mod)",
+ "id": "030698"
+}

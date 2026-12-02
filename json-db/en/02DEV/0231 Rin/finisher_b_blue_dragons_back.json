@@ -1,0 +1,33 @@
+{
+ "fighter": "Rin",
+ "crest": "<star8-beta>",
+ "name": "BLUE DRAGON'S FROZEN CLAW",
+ "category": "Finisher",
+ "series": "DEV",
+ "flavor": "If only big brother could see me now!",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "3+ Frost held",
+   "text": "<gy-b>Reveal, 3+ <i-sb>Frost</i-sb> held:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance as far as possible. If you moved past the opponent, your Range becomes <i-sb>1~6*</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": 5,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_deep_freeze.json",
+  "name": "Deep Freeze"
+ },
+ "id": "023105b"
+}

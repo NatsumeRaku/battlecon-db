@@ -1,0 +1,12 @@
+{
+ "fighter": "Cadenza",
+ "name": "Shield",
+ "category": "Component",
+ "series": "WAR",
+ "kind": "Indicator",
+ "effects": "Use a Shield (to gain Stun Immunity). Whenever you are hit, you may spend a Shield for +99 Guard.",
+ "count": 3,
+ "shape": "Round",
+ "source": "Official Card (TTS Mod)",
+ "id": "010198"
+}

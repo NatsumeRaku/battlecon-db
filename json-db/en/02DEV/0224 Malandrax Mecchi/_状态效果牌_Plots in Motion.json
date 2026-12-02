@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Plots in Motion",
+ "fighter": "Malandrax Mecchi",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(Next beat, when you set a Trap, you may set one additional Trap.)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

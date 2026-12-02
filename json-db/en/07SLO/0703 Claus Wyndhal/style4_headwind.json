@@ -1,0 +1,22 @@
+{
+ "fighter": "Claus & Wyndhal",
+ "crest": "<green-tri-down>",
+ "name": "Headwind",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 1-3. Pull 2 and <i-sb>+2 Power</i-sb> if you moved past the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "070309"
+}

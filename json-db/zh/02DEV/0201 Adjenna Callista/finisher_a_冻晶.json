@@ -1,0 +1,31 @@
+{
+ "fighter": "阿德婕娜·卡莉丝塔",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "冻晶",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~4",
+  "power": -1,
+  "speed": 0,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>护甲 2</b>;被命中回收 <i-sb>1 晶化</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "每 <i-sb>1 晶化 </i-sb><i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_蛇怪凝视_back.json",
+  "name": "蛇怪凝视"
+ }
+}

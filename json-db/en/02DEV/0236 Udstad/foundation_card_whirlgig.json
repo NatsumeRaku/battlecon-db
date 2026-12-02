@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Whirlgig",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit, Optional:</r-b> Return another unrevealed Foundation to your hand. Then replace it with this one, face-down."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

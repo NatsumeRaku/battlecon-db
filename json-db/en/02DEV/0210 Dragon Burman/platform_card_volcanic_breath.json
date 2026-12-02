@@ -1,0 +1,20 @@
+{
+ "fighter": "Dragon Burman",
+ "name": "Volcanic Breath",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "2~5",
+  "power": 3,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Break:</i-sb> Push 0-7, as far as possible."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

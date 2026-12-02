@@ -1,0 +1,17 @@
+{
+ "fighter": "Victor",
+ "crest": "<gray-moon>",
+ "name": "There's No Escape...",
+ "category": "Suggestion Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<p-b>When</p-b> the Opponent Advances past you, trash this <i-sb>Suggestion</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071513"
+}

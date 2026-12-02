@@ -1,0 +1,31 @@
+{
+ "fighter": "伽尔",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "六道·返身",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "speed": "7<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "尽可能后退。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "拿起你的弃牌堆中的所有卡牌。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_开道.json",
+  "name": "开道"
+ }
+}

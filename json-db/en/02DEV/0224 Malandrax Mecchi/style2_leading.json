@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Leading",
+ "fighter": "Malandrax Mecchi",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> The Opponent chooses to be Pushed or Pulled 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent chooses to be Pushed or Pulled 1."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022409"
+}

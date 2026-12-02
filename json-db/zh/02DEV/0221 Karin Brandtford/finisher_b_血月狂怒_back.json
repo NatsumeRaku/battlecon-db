@@ -1,0 +1,26 @@
+{
+ "fighter": "卡琳·布兰德福德",
+ "series": "DEV",
+ "source": "Pending Verification",
+ "category": "Finisher",
+ "name": "血月狂怒",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "speed": "12<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "若雅格位于对手身后的最近格",
+   "text": "<i-sb>+10 威力</i-sb>"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_圆月十字.json",
+  "name": "圆月十字"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "fighter": "克林海德·八",
+ "crest": "<gray-moon>",
+ "name": "狂暴",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "前进 1。"
+  },
+  {
+   "timing": "Before",
+   "condition": "2+ 生效刺激剂",
+   "text": "+2 威力。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "停用任意数量的刺激剂。"
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

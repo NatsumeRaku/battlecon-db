@@ -1,0 +1,22 @@
+{
+ "fighter": "Xenitia",
+ "crest": "<yellow-hexagon>",
+ "name": "Draining",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "Range ⚙",
+   "text": "<r-b>Damage, Range ⚙:</r-b> Regain <i-sb>2 life</i-sb> and <b>Chip 2</b>."
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "031008"
+}

@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Parasitic",
+ "fighter": "Kajia Septie Salix",
+ "series": "DEV",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Pull 3 (<i>if you cannot pull all 3 spaces, do not pull at all</i>)."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~1 Range</i-sb> per depleted <i-sb>Insect</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021909"
+}

@@ -1,0 +1,24 @@
+{
+ "fighter": "玛玫莉·朽心",
+ "name": "<i-sb>专注</i-sb>",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Setup",
+   "text": "你拥有 <i-sb>2 专注</i-sb>。消耗其余所有<i-sb>专注</i-sb>。",
+   "condition": ""
+  },
+  {
+   "timing": "When",
+   "condition": "你被眩晕时",
+   "text": "消耗 <i-sb>3 专注</i-sb><i>(若你的<i-sb>专注</i-sb>少于 3，则消耗尽可能多的<i-sb>专注</i-sb>)</i>。"
+  },
+  {
+   "timing": "Recycle",
+   "text": "回收 <i-sb>1 专注</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "source": "Official Card"
+}

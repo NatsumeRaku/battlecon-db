@@ -1,0 +1,26 @@
+{
+ "fighter": "塞萨尔·格里斯特",
+ "crest": "<orange-pentagon>",
+ "name": "推进",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "回收 1 威胁。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "前进 1-2。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

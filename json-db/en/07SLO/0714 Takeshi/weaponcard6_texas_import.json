@@ -1,0 +1,22 @@
+{
+ "fighter": "Takeshi",
+ "crest": "<purple-star>",
+ "name": "Texas Import",
+ "category": "Weapon Card",
+ "series": "SLO",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Armor</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071427"
+}

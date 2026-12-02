@@ -1,0 +1,26 @@
+{
+ "fighter": "克林海德·八",
+ "crest": "<blue-circle>",
+ "name": "相位",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "当对手移动时",
+   "text": "回避攻击。"
+  },
+  {
+   "timing": "Before",
+   "condition": "对手未移动过",
+   "text": "你的距离变为 N/A。"
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "+1",
+  "speed": "-3",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,59 @@
+{
+ "name": "Joal Kalmor",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "传奇猎手",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "flavor": "“一个真正的猎人既尊重他的武器也尊重他的猎物。”",
+ "mechanic_summary": "乔尔拥有一组额外的招式，他可以将这些招式混搭来创造一套定制套件。这些特殊的猎人工具在每次命中敌人时都会有残留效果。利用它们的独特性能来应对对手的强处和弱点。选择恰当的武器去打破对手的策略，然后猎杀他们吧！",
+ "name_en": "",
+ "crest_map": [
+  {
+   "style": "双持",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "割喉",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "招架",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "杀手的",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "无情",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "unique_base5_binding_knife|021817.json",
+  "unique_base1_hand_canon|021813.json",
+  "unique_base3_ironstar|021815.json",
+  "unique_base4_knuckle|021816.json",
+  "_独有招式_Marbles.json",
+  "unique_base2_rifleblade|021814.json",
+  "_独有招式_Transposition.json",
+  "style2_cutthroat|021809.json",
+  "style1_dual_wield|021808.json",
+  "style3_warded|021810.json",
+  "style4_slayers|021811.json",
+  "style5_relentless|021812.json",
+  "finisher_a_annihilator|021807.json",
+  "_状态效果牌_Arcane Binding.json",
+  "_状态效果牌_Cannon Follow-Up.json",
+  "_状态效果牌_Innervating Runes.json",
+  "_状态效果牌_Ironstar Bulwark.json",
+  "_状态效果牌_Knuckle Cross.json",
+  "finisher_b_neutralizer_back|021806b.json"
+ ],
+ "id": "0218",
+ "source": "Official Card",
+ "fighter": "Joal Kalmor",
+ "name_zh": "乔尔·卡尔莫"
+}

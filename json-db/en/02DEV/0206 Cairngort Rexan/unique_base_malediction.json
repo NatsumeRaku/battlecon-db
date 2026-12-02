@@ -1,0 +1,32 @@
+{
+ "category": "Unique Base",
+ "name": "Malediction",
+ "fighter": "Cairngort Rexan",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~6",
+  "power": 2,
+  "speed": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Regain a Curse."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "This beat, whenever you would take more than 3 damage, take 3 damage instead."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Pull 0-1 per held Curse."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020611"
+}

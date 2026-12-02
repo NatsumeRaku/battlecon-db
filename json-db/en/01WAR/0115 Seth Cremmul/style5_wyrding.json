@@ -1,0 +1,23 @@
+{
+ "fighter": "Seth Grewmul",
+ "crest": "<blue-circle>",
+ "name": "Wyrding",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal, Foresight, Optional:</gy-b> Discard your Base and set a new one from your hand face-up. Continue resolving this attack using the new Base.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011510"
+}

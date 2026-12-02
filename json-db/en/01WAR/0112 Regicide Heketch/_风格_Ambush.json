@@ -1,0 +1,22 @@
+{
+ "fighter": "Regicide Heketch",
+ "crest": "<blue-circle>",
+ "name": "Ambush",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "text": "<r-b>Hit, Range 1, Optional:</r-b> Spend <i-sb>Shadowstep</i-sb>: If you did, next beat, the Opponent cannot Advance or Retreat.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

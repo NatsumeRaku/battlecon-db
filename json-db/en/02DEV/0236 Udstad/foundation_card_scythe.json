@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Scythe",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "2~3",
+  "power": 2,
+  "speed": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Pull 3. +3 Power if you pulled the Opponent past you."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

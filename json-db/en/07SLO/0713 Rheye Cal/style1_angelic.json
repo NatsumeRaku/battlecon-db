@@ -1,0 +1,27 @@
+{
+ "fighter": "Rheye",
+ "crest": "<red-diamond>",
+ "name": "Angelic",
+ "category": "Style",
+ "series": "SLO",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat as far as possible."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071306"
+}

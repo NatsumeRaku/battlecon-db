@@ -1,0 +1,33 @@
+{
+ "fighter": "Hayden",
+ "crest": "",
+ "name": "BREAKING POINT",
+ "category": "Unique Ability",
+ "series": "TRI",
+ "mechanic_summary": "Hayden has 7 double sided Fury/Control Counters which she can use to enhance her attacks. Most of her cards give abilities by spending a group of Counters,fipping them over to their opposite side.",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> Gain 2 Fury and 2 Control. Then, gain your choice of 1 Fury or 1 Control. Trash all remaning Fury/Control."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "If you deplete a Fury or Control, also flip it over to its opposite side. (Converting Fury to Control or vice versa.)"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "text": "<gy-b>Recycle:</gy-b> Regain all Fury/Control. They remain on their current side."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040601b"
+}

@@ -1,0 +1,31 @@
+{
+ "category": "Clone Card",
+ "name": "二重",
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "crest": "<special-spade>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0<initiative>",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "克隆被眩晕时",
+   "text": "加斯帕变为眩晕并受到削命 2。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "脆弱（克隆受到任何伤害都将被眩晕，除非它拥有眩晕免疫）。"
+  },
+  {
+   "timing": "Before",
+   "condition": "加斯帕被眩晕",
+   "text": "你的距离变为 N/A。"
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,33 @@
+{
+ "fighter": "Cindra",
+ "crest": "<star8-alpha>",
+ "name": "CINDER STORM",
+ "category": "Finisher",
+ "series": "TRI",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Ignore Guard</i-sb>, <i-sb>Ignore Armor</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <i-sb>+2 Priority</i-sb> and <b>Armor 2</b> next beat."
+  }
+ ],
+ "stats": {
+  "range": "3~4",
+  "power": 4,
+  "speed": "6<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_storm_rekindled_back.json",
+  "name": "STORM REKINDLED"
+ },
+ "id": "040307"
+}

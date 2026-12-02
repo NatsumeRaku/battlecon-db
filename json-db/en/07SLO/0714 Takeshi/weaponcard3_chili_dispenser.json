@@ -1,0 +1,22 @@
+{
+ "fighter": "Takeshi",
+ "crest": "<purple-star>",
+ "name": "Chili Dispenser",
+ "category": "Weapon Card",
+ "series": "SLO",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> The Opponent is <i-sb>Vulnerable</i-sb> next beat (ignore their Guard and Armor)."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071424"
+}

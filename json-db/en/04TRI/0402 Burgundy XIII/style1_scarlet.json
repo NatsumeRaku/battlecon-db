@@ -1,0 +1,27 @@
+{
+ "fighter": "Burgundy",
+ "crest": "<red-diamond>",
+ "name": "Scarlet",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "the Opponent is on a Paint",
+   "text": "<r-b>Hit, the Opponent is on a <i-sb>Paint</i-sb>:</r-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage:</r-b> Place a <i-sb>Paint</i-sb> in each space adjacent to the Opponent."
+  }
+ ],
+ "stats": {
+  "range": "-1~0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040206"
+}

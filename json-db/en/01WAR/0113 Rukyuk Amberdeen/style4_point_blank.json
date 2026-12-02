@@ -1,0 +1,23 @@
+{
+ "fighter": "Rukyuk Amberdeen",
+ "crest": "<green-tri-down>",
+ "name": "Point Blank",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage, Optional:</r-b> Push 1-2.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "011309"
+}

@@ -1,0 +1,32 @@
+{
+ "fighter": "茹妮卡·泽纳宁",
+ "series": "DEV",
+ "source": "Pending Verification",
+ "category": "Finisher",
+ "name": "犹斯塔光束",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "4~5",
+  "power": 7,
+  "speed": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "眩晕免疫;<i-sb>神器</i-sb>不应用于本攻击。"
+  },
+  {
+   "timing": "Start",
+   "optional": true,
+   "condition": "",
+   "text": "后退 1-2。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_炼器之强欲_back.json",
+  "name": "炼器之强欲"
+ }
+}

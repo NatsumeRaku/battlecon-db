@@ -1,0 +1,22 @@
+{
+ "category": "Plane Card",
+ "name": "Solar Field",
+ "fighter": "Iaxus the Shattered",
+ "series": "DEV",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "Rift, 1~4 Growth",
+   "text": "<i-sb>+1 Power.</i-sb> The Opponent has <i-sb>+1 Power</i-sb>."
+  },
+  {
+   "timing": "When",
+   "condition": "Rift, 5+ Growth",
+   "text": "<i-sb>+2 Power.</i-sb> Deplete all <i>Growth</i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021714"
+}

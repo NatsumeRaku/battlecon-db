@@ -1,0 +1,28 @@
+{
+ "fighter": "Lixis Ran Kanda",
+ "category": "Finisher",
+ "name": "Virulent Magma",
+ "series": "WAR",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 4,
+  "speed": "5<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Activate <i-sb>Virus</i-sb>."
+  }
+ ],
+ "flavor": "",
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_life_virus_back.json",
+  "name": "Life Virus"
+ },
+ "id": "010905"
+}

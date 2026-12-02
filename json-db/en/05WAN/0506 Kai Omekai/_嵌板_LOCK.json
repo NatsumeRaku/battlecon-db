@@ -1,0 +1,17 @@
+{
+ "fighter": "Kai",
+ "crest": "",
+ "name": "LOCK",
+ "category": "Function Card",
+ "series": "WAN",
+ "flavor": "“There's a good reason for this seal.”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Gain 2 <i-sb>Force</i-sb>."
+  }
+ ],
+ "stats": {},
+ "source": "Official Card (TTS Mod)"
+}

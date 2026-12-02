@@ -1,0 +1,22 @@
+{
+ "fighter": "Alumis",
+ "crest": "<blue-circle>",
+ "name": "Tenebrous",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent enters the Shadow's space",
+   "text": "<p-b>When the Opponent enters the Shadow's space,</p-b> <b>Chip 2</b> and stop the Opponent's movement."
+  }
+ ],
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030110"
+}

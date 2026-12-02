@@ -1,0 +1,48 @@
+{
+ "name": "Neuromille Kei",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "不定形的策划者",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "flavor": "“很高兴见到你！把它放那儿就好，老兄！”",
+ "mechanic_summary": "楷可以支付凝胶来扩展它的距离，这种资源供应有限，但能令它的攻击威胁距离扩大到非常规的程度。楷需要在战场中移动来回收失去的凝胶，以恢复它的全部能力。使用你那超越常规的距离和巧妙的诡计来使敌人大脑空白并宕机吧！",
+ "name_en": "",
+ "crest_map": [
+  {
+   "style": "分散",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "溅落",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "射钉",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "触须",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "结晶",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "unique_base_reconstitution|022713.json",
+  "style1_divergent|022708.json",
+  "style2_splattering|022709.json",
+  "style3_spiking|022710.json",
+  "style4_tentacular|022711.json",
+  "style5_crystal|022712.json",
+  "finisher_a_dehydrate|022707.json",
+  "finisher_b_restoring_control_back|022706b.json"
+ ],
+ "id": "0227",
+ "source": "Official Card",
+ "fighter": "Neuromille Kei",
+ "name_zh": "神经算脑·楷"
+}

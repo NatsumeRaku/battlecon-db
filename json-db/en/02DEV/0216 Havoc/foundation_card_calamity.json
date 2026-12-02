@@ -1,0 +1,12 @@
+{
+ "fighter": "Havoc",
+ "name": "Calamity",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0",
+  "power": "+4"
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

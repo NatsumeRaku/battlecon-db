@@ -1,0 +1,25 @@
+{
+ "category": "Form",
+ "name": "Fluid",
+ "fighter": "Zaamassal Kett",
+ "series": "WAR",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "flavor": "“I am everywhere, and nowhere.”",
+ "id": "011816"
+}

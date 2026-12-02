@@ -1,0 +1,33 @@
+{
+ "fighter": "Wendy",
+ "crest": "<green-tri-down>",
+ "name": "Suppressing",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the opponent enters a Target's space",
+   "background": "Gray Bar",
+   "text": "<p-b>When the opponent enters a <i-sb>Target</i-sb>'s space,</p-b> <b>Chip 2</b>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Targets</i-sb> do not <b>Chip</b> when shifting or being placed."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "<g-b>End:</g-b> Place a <i-sb>Target</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050909"
+}

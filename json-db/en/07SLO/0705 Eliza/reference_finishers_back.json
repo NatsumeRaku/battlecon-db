@@ -1,0 +1,11 @@
+{
+ "fighter": "Eliza",
+ "name": "Finishers",
+ "category": "Reference Card",
+ "series": "SLO",
+ "crest": "",
+ "stats": {},
+ "effects": "Reveal: Spend Force equal to Life to replace your attack with your Finisher. End: Regain a Force. You may switch your Finisher. Whenever you deactivate a Genre, +1 Power. Hit: Deactivate all your Genres for +3 Power per Genre deactivated this way. Eliza has 4 distinct Genre Cards. These have various triggers on them. Each time Eliza activates one of these triggers, she deactivates the Genre, and must reactivate it again before she can make use of its effects. Eliza can activate a Genre if she is not hit during a beat.",
+ "source": "Official Card (TTS Mod)",
+ "id": "070503b"
+}

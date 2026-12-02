@@ -1,0 +1,27 @@
+{
+ "category": "Style",
+ "name": "Photovoltaic",
+ "fighter": "Aria",
+ "series": "DEV",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "text": "<r-b>Hit, Optional:</r-b> Withdraw any number of <i-sb>Droids</i-sb> for <i-sb>+1 Power</i-sb> each."
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "text": "<g-b>End, Optional:</g-b> Place a <i-sb>Droid</i-sb> in your space."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020408"
+}

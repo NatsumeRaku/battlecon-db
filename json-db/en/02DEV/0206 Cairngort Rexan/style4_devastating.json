@@ -1,0 +1,28 @@
+{
+ "name": "Devastating",
+ "name_zh": "肃清",
+ "fighter": "Cairngort Rexan",
+ "category": "Style",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> Close 6."
+  },
+  {
+   "timing": "End",
+   "condition": "5+ damage taken:",
+   "text": "<g-b>End, 5+ damage taken:</g-b> Regain a <i-sb>Curse</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020609"
+}

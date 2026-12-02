@@ -1,0 +1,21 @@
+{
+ "category": "Plane Card",
+ "name": "奇点场",
+ "fighter": "亚克萨斯",
+ "series": "DEV",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "裂隙，1~4 生长",
+   "text": "<i-sb>+0~1 距离</i-sb>。"
+  },
+  {
+   "timing": "When",
+   "condition": "裂隙，5+ 生长",
+   "text": "你的距离变为 1~6*。消耗所有 <i>生长</i>。弃置此 <i>位面</i>。激活一个 <i>位面</i>。"
+  }
+ ],
+ "source": "Reconstructed Translation"
+}

@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Irresistible",
+ "fighter": "Adjenna Callista",
+ "series": "DEV",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional, you were hit",
+   "text": "<bl-b>Before, Optional, you were hit:</bl-b> Pull 1-3."
+  }
+ ],
+ "source": "Official Card",
+ "id": "020107"
+}

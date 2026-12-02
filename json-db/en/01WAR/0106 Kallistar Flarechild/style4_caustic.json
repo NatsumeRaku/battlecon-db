@@ -1,0 +1,27 @@
+{
+ "fighter": "Kallistar Flarechild",
+ "crest": "<green-tri-down>",
+ "name": "Caustic",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Elemental",
+   "text": "<g-b>Start, Elemental:</g-b> <b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Human",
+   "text": "<g-b>Start, Human:</g-b> <b>Armor 2</b>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010609"
+}

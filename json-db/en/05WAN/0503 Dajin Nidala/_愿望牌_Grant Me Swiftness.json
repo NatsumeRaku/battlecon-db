@@ -1,0 +1,17 @@
+{
+ "category": "Wish Card",
+ "name": "Grant Me Swiftness!",
+ "fighter": "Dajin",
+ "series": "WAN",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Such a speed, to outmatch even the wind!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Granted:</b> <i-sb>+4 Priority</i-sb>"
+  }
+ ],
+ "source": "Official Card"
+}

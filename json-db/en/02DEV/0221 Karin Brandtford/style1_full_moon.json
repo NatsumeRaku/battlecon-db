@@ -1,0 +1,32 @@
+{
+ "category": "Style",
+ "name": "Full Moon",
+ "fighter": "Karin Brandtford",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "你被命中时,若雅格位于卡琳与对手之间",
+   "text": "When you are hit, <b>Armor 2</b> if Jager is between Karin and the Opponent."
+  },
+  {
+   "timing": "Start",
+   "condition": "可选",
+   "text": "<g-b>Start, Optional:</g-b> Teleport to Jager. If you did, place Jager in the space you left."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> if Jager is behind the Opponent."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022108"
+}

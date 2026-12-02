@@ -1,0 +1,23 @@
+{
+ "fighter": "Claus & Wyndhal",
+ "full_name_en": "Claus & Wyndhal",
+ "title": "Guardians of Autumn",
+ "series": "SLO",
+ "category": "Fighter",
+ "crest": "N/A",
+ "card_list": [
+  "unique_base2_tempest|070311.json",
+  "unique_ability1|070301b.json",
+  "finisher_a_autumns_advance|070305.json",
+  "style3_blast|070308.json",
+  "style5_cyclone|070310.json",
+  "style2_downdraft|070307.json",
+  "style4_headwind|070309.json",
+  "style1_hurricane|070306.json",
+  "finisher_b_wind_crash_back|070305b.json"
+ ],
+ "source": "Official Card (TTS Mod)",
+ "name_zh": "克劳斯与温德尔",
+ "name": "Claus Wyndhal",
+ "id": "0703"
+}

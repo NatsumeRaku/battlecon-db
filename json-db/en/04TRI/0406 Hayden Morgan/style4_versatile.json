@@ -1,0 +1,29 @@
+{
+ "fighter": "Hayden",
+ "crest": "<green-tri-down>",
+ "name": "Versatile",
+ "category": "Style",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Control</i-sb> to Retreat 1.",
+   "optional": true
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend 3 <i-sb>Fury</i-sb> to Advance 3.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "040609"
+}

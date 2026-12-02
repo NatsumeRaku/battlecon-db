@@ -1,0 +1,31 @@
+{
+ "fighter": "沃客·巨星",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "群尸狂舞",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 0,
+  "speed": "0<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b><b>护甲 2</b></b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>对手的所在格或相邻格每有 <i-sb>1 丧尸</i-sb>，你就 <i-sb>+3 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_尸浪_back.json",
+  "name": "尸浪"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "category": "Style",
+ "name": "Pactbreaker",
+ "fighter": "Lesandra Machan",
+ "series": "DEV",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "未投注使魔",
+   "text": "<g-b>Start, did not Ante a <i>Familiar</i>:</g-b> Spend 3 life for <i-sb>+3 Blood</i-sb>."
+  }
+ ],
+ "source": "Official Card",
+ "id": "022211"
+}

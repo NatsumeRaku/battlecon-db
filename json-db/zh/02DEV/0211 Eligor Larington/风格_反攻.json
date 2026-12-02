@@ -1,0 +1,26 @@
+{
+ "fighter": "埃力格·拉灵顿",
+ "crest": "<green-tri-down>",
+ "name": "反攻",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "对手的招式与你的招式同名",
+   "text": "眩晕对手。"
+  },
+  {
+   "timing": "Before",
+   "condition": "你被命中",
+   "text": "前进 1-3。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "-2",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

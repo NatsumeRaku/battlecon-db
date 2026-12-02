@@ -1,0 +1,28 @@
+{
+ "fighter": "Joal Kalmor",
+ "category": "Unique Ability",
+ "name": "Weapon Master",
+ "series": "DEV",
+ "source": "Official Card (TTS Mod)",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have all of your Unique Bases. Select 7 Bases to form your initial hand. The remaining Bases are put into your Stockpile."
+  },
+  {
+   "timing": "持续",
+   "condition": "",
+   "text": "Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles."
+  }
+ ],
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "021801b",
+ "mechanic_summary": "Joal has s Unique Bases, and builds his hand of Bases before a duel begins. He can gain additional Bases from his Stockpile during a duel."
+}

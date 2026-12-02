@@ -1,0 +1,27 @@
+{
+ "fighter": "Cionaodh",
+ "crest": "<gray-moon>",
+ "name": "Stunt",
+ "category": "Unique Base",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "X is a space the <i-sb>Motorcycle</i-sb> entered during this beat."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push 1-2."
+  }
+ ],
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "speed": 3,
+  "guard": 2
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050211"
+}

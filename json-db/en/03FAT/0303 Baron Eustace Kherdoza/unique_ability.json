@@ -1,0 +1,30 @@
+{
+ "fighter": "Eustace",
+ "category": "Unique Ability",
+ "name": "Shendrassa's Embrace",
+ "series": "FAT",
+ "mechanic_summary": "Eustace has 3 Frostflow Tokens, which grant him increased power and defense. These resources are limited, however, and must be used carefully in order to gain the upper hand.",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> You have 3 Frostflow."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "<o-b>Limited Ante:</o-b> Use a Frostflow (<i-sb>+2 Power</i-sb> and <b>Armor 2</b>).",
+   "background": "Orange Bar"
+  }
+ ],
+ "flavor": "",
+ "source": "Pending Verification",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "id": "030301b"
+}

@@ -1,0 +1,31 @@
+{
+ "category": "Unique Base",
+ "name": "Vigor",
+ "fighter": "Lymn",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "speed": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity"
+  },
+  {
+   "timing": "Hit",
+   "condition": "A ≥ 4:",
+   "text": "<r-b>Hit:</r-b> +2 Power."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "Push or Pull 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

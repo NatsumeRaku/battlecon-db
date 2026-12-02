@@ -1,0 +1,17 @@
+{
+ "fighter": "Victor",
+ "crest": "<gray-moon>",
+ "name": "We're Not So Different...",
+ "category": "Suggestion Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<g-b>Start, the Opponent’s attack contains a copy of a <i-sb>Base</i-sb> in your Discard Piles:</g-b> Trash this <i-sb>Suggestion</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071516"
+}

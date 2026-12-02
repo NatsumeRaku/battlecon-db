@@ -1,0 +1,48 @@
+{
+ "name": "茹妮卡·泽纳宁",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "非凡神匠",
+ "archetype": "Tinkerer",
+ "mechanic_summary": "5张<i-sb>神器</i-sb>牌:生效强化+过载效果;被命中时对手选择<i-sb>1 神器</i-sb>停用;初始设置:所有<i-sb>神器</i-sb>生效;开始:选择1生效<i-sb>神器</i-sb>执行过载;结束:移除过载<i-sb>神器</i-sb>",
+ "id": "0232",
+ "level": "Advanced",
+ "card_list": [
+  "特技(UA)_高超炼器.json",
+  "独有招式_修复.json",
+  "风格_冲撞.json",
+  "风格_引爆.json",
+  "风格_维护.json",
+  "风格_调试.json",
+  "风格_过载.json",
+  "finisher_a_犹斯塔光束.json",
+  "finisher_b_炼器之强欲_back.json"
+ ],
+ "mechanic_name": "高超炼器",
+ "name_en": "Runika Zenanen",
+ "crest_map": [
+  {
+   "style": "过载",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "引爆",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "调试",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "维护",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "冲撞",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "source": "Pending Verification",
+ "fighter": "茹妮卡·泽纳宁"
+}

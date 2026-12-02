@@ -1,0 +1,36 @@
+{
+ "fighter": "亚历克希安三十七世",
+ "series": "DEV",
+ "source": "Pending Verification",
+ "category": "Finisher",
+ "name": "帝国斩击",
+ "crest": null,
+ "stats": {
+  "range": "1~2",
+  "power": 7,
+  "speed": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>护甲 4</b>,眩晕免疫"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "取消<i-sb>骑士精神</i-sb>的威力与速度强化。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "回收所有<i-sb>骑士精神</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_王者之势.json",
+  "name": "王者之势"
+ }
+}

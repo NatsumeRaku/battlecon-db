@@ -1,0 +1,23 @@
+{
+ "fighter": "Oriax",
+ "crest": "<gray-moon>",
+ "name": "Djare",
+ "category": "Deity Card",
+ "series": "SLO",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>-3 Priority</i-sb> and <i-sb>+5 Guard</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Desperation",
+   "text": "<g-b>Start, <i-sb>Desperation</i-sb>, Optional:</g-b> Spend 2 Life to become Active Player.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "id": "071113"
+}

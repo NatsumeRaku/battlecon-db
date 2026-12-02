@@ -1,0 +1,25 @@
+{
+ "category": "Fighter",
+ "name": "加斯帕·戈顿",
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "source": "Official Card",
+ "card_list": [
+  "角色盒_加斯帕.json",
+  "特技(UA)_现实迷失.json",
+  "独有招式_剑旋.json",
+  "独有招式_翘曲.json",
+  "风格_递归.json",
+  "风格_斩棘.json",
+  "风格_引证.json",
+  "风格_重复.json",
+  "风格_串联.json",
+  "终结技_源始归一_空白无限.json",
+  "克隆牌_二重.json",
+  "配件_克隆.json"
+ ],
+ "title": "终零之信徒",
+ "archetype": "Brawler",
+ "level": "Advanced",
+ "id": "0214"
+}

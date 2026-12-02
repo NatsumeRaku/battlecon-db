@@ -1,0 +1,21 @@
+{
+ "name": "符文骑士",
+ "category": "Familiar Card",
+ "blood_cost": 5,
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "你被命中",
+   "text": "获得2鲜血。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "弃置此牌,<b>护甲 2</b>。"
+  }
+ ],
+ "ante": "投注：移除本使魔来获得护甲2。",
+ "fighter": "莱姗德拉·玛楚",
+ "series": "DEV",
+ "source": "Official Card"
+}

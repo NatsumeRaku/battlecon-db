@@ -1,0 +1,59 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "杰拉德·马特兰加",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "title": "佣兵之王",
+ "archetype": "Tinkerer",
+ "level": "Intermediate",
+ "flavor": "“无论用什么方法，我都会拿到我应得的…”",
+ "mechanic_summary": "杰拉德会在战斗中积攒金币，并且可以用这些金币来雇佣各类佣兵。这些佣兵会支援战斗，每回合都能为他提供强化或额外的伤害。管理好你的资金，根据对手的弱点来组建你的佣兵团吧！",
+ "mechanic_name": "佣兵",
+ "name_en": "Gerard Matranga",
+ "crest_map": [
+  {
+   "style": "启动",
+   "crest": "<red-diamond>"
+  },
+  {
+   "style": "勒索",
+   "crest": "<orange-pentagon>"
+  },
+  {
+   "style": "恶棍",
+   "crest": "<yellow-hexagon>"
+  },
+  {
+   "style": "镀金",
+   "crest": "<green-tri-down>"
+  },
+  {
+   "style": "贪婪",
+   "crest": "<blue-circle>"
+  }
+ ],
+ "card_list": [
+  "特技(UA)_拉帮结派.json",
+  "独有招式_盗窃.json",
+  "风格_勒索.json",
+  "风格_启动.json",
+  "风格_恶棍.json",
+  "风格_贪婪.json",
+  "风格_镀金.json",
+  "佣兵牌_侍从.json",
+  "佣兵牌_弓箭手.json",
+  "佣兵牌_打手.json",
+  "佣兵牌_投弹手.json",
+  "佣兵牌_拉兹.json",
+  "佣兵牌_法师.json",
+  "佣兵牌_炫技者.json",
+  "佣兵牌_重骑士.json",
+  "finisher_a_天降横财.json",
+  "finisher_b_杀一儆百_back.json"
+ ],
+ "id": "0215",
+ "full_name_en": "Gerard Matranga",
+ "title_en": "The Mercenary King"
+}

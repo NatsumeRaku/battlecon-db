@@ -1,0 +1,31 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "crest": "<blue-circle>",
+ "name": "贪婪",
+ "category": "Style",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>展示：</gy-b>若你拥有比生效佣兵数量更多的金币，+1 威力。否则，+1 速度。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>开始：</g-b>前进 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>命中：</r-b>回收 2 金币。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ }
+}

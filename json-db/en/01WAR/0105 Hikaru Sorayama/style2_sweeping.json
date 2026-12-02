@@ -1,0 +1,28 @@
+{
+ "fighter": "Hikaru Soryama",
+ "crest": "<orange-pentagon>",
+ "name": "Sweeping",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<g-b>Start:</g-b> The Opponent has <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "text": "<r-b>Damage, Optional:</r-b> Advance 1-2.",
+   "optional": true
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+3",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010507"
+}

@@ -1,0 +1,22 @@
+{
+ "fighter": "Xenitia",
+ "crest": "<orange-pentagon>",
+ "name": "Rending",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Avoid attacks at Range ⚙."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "speed": "-3",
+  "guard": "+3"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "031007"
+}

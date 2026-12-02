@@ -1,0 +1,12 @@
+{
+ "fighter": "克林海德·八",
+ "name": "瑞泽怀特急涌",
+ "category": "Status Effect",
+ "series": "DEV",
+ "crest": "",
+ "effects": "<i>（在本次对决的剩余时间内，你拥有 +0~2 距离。）</i>",
+ "stats": {
+  "range": "+0~2"
+ },
+ "source": "Official Card"
+}

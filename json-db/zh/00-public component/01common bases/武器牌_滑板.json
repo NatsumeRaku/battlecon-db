@@ -1,0 +1,28 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "滑板",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 4,
+  "guard": 0
+ },
+ "flavor": "It takes an idiot to do cool things",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "前进或后退 3+。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "前进或后退 4+。"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

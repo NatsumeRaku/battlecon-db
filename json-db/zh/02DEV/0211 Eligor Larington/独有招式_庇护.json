@@ -1,0 +1,26 @@
+{
+ "fighter": "埃力格·拉灵顿",
+ "crest": "<gray-moon>",
+ "name": "庇护",
+ "category": "Unique Base",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "<i-sb>+X 威力</i-sb>。X 是对手的风格与招式的印刷威力。<i>(无法复制终结技的威力。)</i>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "text": "每投注了 <i-sb>1 报仇</i-sb>就获得<b>护甲 1</b>。"
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "speed": 0,
+  "guard": 0
+ },
+ "source": "Official Card"
+}

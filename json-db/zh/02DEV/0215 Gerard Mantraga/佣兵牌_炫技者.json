@@ -1,0 +1,18 @@
+{
+ "fighter": "杰拉德·马特兰加",
+ "series": "DEV",
+ "source": "Official Card",
+ "name": "炫技者",
+ "category": "Mercenary Card",
+ "flavor": "“来啊！来啊！哈哈哈！让我们看看你的舞步！”",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "text": "<o-b>投注：</o-b>支付 3 金币来推动或拉动 1。"
+  }
+ ],
+ "stats": {
+  "gold_cost": 2
+ }
+}

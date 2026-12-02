@@ -1,0 +1,33 @@
+{
+ "fighter": "Kora",
+ "crest": "<red-diamond>",
+ "name": "Bristling",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the opponent enters a space adjacent to you",
+   "background": "Gray Bar",
+   "text": "<p-b>When the opponent enters a space adjacent to you,</p-b> regain a <i-sb>Thorn</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "-2",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050709"
+}

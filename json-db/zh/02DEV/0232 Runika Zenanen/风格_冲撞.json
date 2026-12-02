@@ -1,0 +1,26 @@
+{
+ "fighter": "茹妮卡·泽纳宁",
+ "crest": "<blue-circle>",
+ "name": "冲撞",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Before",
+   "text": "前进 1。",
+   "condition": ""
+  },
+  {
+   "timing": "Hit",
+   "text": "推动 1-2。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Pending Verification"
+}

@@ -1,0 +1,26 @@
+{
+ "fighter": "凯恩戈特·雷克森",
+ "crest": "<green-tri-down>",
+ "name": "肃清",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Start",
+   "text": "逼近 6。",
+   "condition": ""
+  },
+  {
+   "timing": "End",
+   "condition": "受到 5+伤害",
+   "text": "回收 <i-sb>1 诅咒</i-sb>。"
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

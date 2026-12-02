@@ -1,0 +1,26 @@
+{
+ "fighter": "Feylana",
+ "crest": "<yellow-hexagon>",
+ "name": "LAWFUL",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Conviction",
+   "text": "<gy-b>Reveal, Conviction:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "no Conviction",
+   "text": "<gy-b>Reveal, no Conviction:</gy-b> <i-sb>+0~2 Range</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "speed": "+1<initiative>",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)"
+}

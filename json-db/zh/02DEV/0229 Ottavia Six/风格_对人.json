@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "对人",
+ "fighter": "奥塔维亚·六",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+2",
+  "speed": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "text": "脆弱<i>(对手无视你的韧性与护甲)</i>",
+   "condition": ""
+  },
+  {
+   "timing": "End",
+   "condition": "可选",
+   "text": "<i>(朝所选方向尽可能)</i>移动 1-3。"
+  }
+ ],
+ "source": "Official Card"
+}

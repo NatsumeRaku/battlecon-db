@@ -1,0 +1,27 @@
+{
+ "fighter": "Welsie",
+ "crest": "<blue-circle>",
+ "name": "Anomalous",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Put any cards in the Opponent's <i-sb>Discard Pile 2</i-sb> into their <i-sb>Discard Pile 1</i-sb> (they cycle as normal)."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Retreat <i-sb>1</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030910"
+}

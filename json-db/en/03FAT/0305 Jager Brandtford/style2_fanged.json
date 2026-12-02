@@ -1,0 +1,22 @@
+{
+ "fighter": "Jager",
+ "crest": "<orange-pentagon>",
+ "name": "Fanged",
+ "category": "Style",
+ "series": "FAT",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance <i-sb>1-2</i-sb>. <i-sb>+1 Power</i-sb> if you Advanced past the Opponent."
+  }
+ ],
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030507"
+}

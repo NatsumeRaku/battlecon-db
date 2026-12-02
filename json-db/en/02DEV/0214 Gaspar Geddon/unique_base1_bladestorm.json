@@ -1,0 +1,27 @@
+{
+ "category": "Unique Base",
+ "name": "Bladestorm",
+ "fighter": "Gaspar Geddon",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "speed": 3,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Stun Immunity"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Gaspar has +2 Power. Clone has +2 Power."
+  }
+ ],
+ "source": "Official Card",
+ "id": "021413"
+}

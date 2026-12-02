@@ -1,0 +1,24 @@
+{
+ "fighter": "Larimore",
+ "crest": "",
+ "name": "Larimore Burman",
+ "category": "Fighter",
+ "series": "FAT",
+ "effects": [],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "name_en": "Larimore Burman",
+ "title": "Warmage",
+ "card_list": [
+  "unique_base_might|030611.json",
+  "finisher_a_dragons_descent|030605.json",
+  "style4_blistering|030609.json",
+  "style2_dire|030607.json",
+  "style3_dragonbreath|030608.json",
+  "style5_incinerating|030610.json",
+  "style1_warmages|030606.json",
+  "finisher_b_dragonflare_back|030605b.json"
+ ],
+ "name_zh": "拉里莫尔·伯曼",
+ "id": "0306"
+}

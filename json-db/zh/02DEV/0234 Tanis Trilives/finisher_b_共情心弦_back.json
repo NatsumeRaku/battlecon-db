@@ -1,0 +1,31 @@
+{
+ "fighter": "塔妮丝·崔弗斯",
+ "series": "DEV",
+ "source": "Official Card",
+ "category": "Finisher",
+ "name": "共情心弦",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "0<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "当你被命中时",
+   "text": "<p-b>当你被命中时，</p-b>你与对手都受到该攻击的伤害（而不只是你）。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b>你的生命不会减少到 1 以下。</b>（你依然会受到全部伤害）"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_谢幕.json",
+  "name": "谢幕"
+ }
+}

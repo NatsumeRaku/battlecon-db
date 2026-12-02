@@ -1,0 +1,28 @@
+{
+ "category": "Weapon Card",
+ "kit_name": "武器",
+ "name": "回旋镖",
+ "stats": {
+  "range": "2~7",
+  "power": 3,
+  "speed": 3,
+  "guard": 0
+ },
+ "flavor": "No rules, just right!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "韧性 2"
+  },
+  {
+   "timing": "End",
+   "condition": "若本回合未移动",
+   "text": "此攻击组合回手不进循环"
+  }
+ ],
+ "source": "Pending Verification",
+ "crest": "<green-tri-down>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

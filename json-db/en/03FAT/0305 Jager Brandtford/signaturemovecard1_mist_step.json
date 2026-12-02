@@ -1,0 +1,28 @@
+{
+ "fighter": "Jager",
+ "crest": "<star8-alpha>",
+ "name": "Mist Step Massacre",
+ "category": "Signature Move Card",
+ "series": "FAT",
+ "flavor": "“Nothing personal.”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "Avoid attacks at Range <i-sb>5+</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Teleport to a space adjacent to the Opponent."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "speed": 1,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "030512"
+}

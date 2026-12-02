@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Lightning Struck",
+ "name_zh": "雷霆一击",
+ "fighter": "Eligor Larington",
+ "series": "DEV",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "target": "Opponent",
+ "visibility": "Public",
+ "granted_by": "埃力格·拉灵顿·Lightning Struckα面",
+ "removal": "对手的下个回合结束",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(The Opponent cannot move next beat.)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

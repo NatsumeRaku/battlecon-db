@@ -1,0 +1,28 @@
+{
+ "name": "Kaitlyn van Sorrel",
+ "name_zh": "凯特琳·韦佛",
+ "category": "Fighter",
+ "kind": "Fighter",
+ "series": "DEV",
+ "title": "Grand Marshal of the Planestalkers",
+ "archetype": "Disruptor",
+ "level": "Advanced",
+ "mechanic_summary": "",
+ "mechanic_name": "",
+ "card_list": [
+  "_状态效果牌_Illimitable Power.json",
+  "_状态效果牌_Illimitable Speed.json",
+  "_状态效果牌_Undefined.json",
+  "finisher_a_divide_by|022007.json",
+  "unique_base_transposition|022013.json",
+  "style5_axiomatic|022012.json",
+  "style4_illimitable|022011.json",
+  "style3_mobius|022010.json",
+  "style2_paradox|022009.json",
+  "style1_telepresent|022008.json",
+  "finisher_b_planar_disjunction_back|022006b.json"
+ ],
+ "id": "0220",
+ "source": "Official Card",
+ "fighter": "Kaitlyn van Sorrel"
+}

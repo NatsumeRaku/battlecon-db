@@ -1,0 +1,21 @@
+{
+ "category": "Status Effect",
+ "name": "Mastermind Plot",
+ "fighter": "Malandrax Mecchi",
+ "series": "DEV",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i>(For the rest of the duel, when you set a Trap, you may an additional Trap.)</i>"
+  }
+ ],
+ "source": "Official Card"
+}

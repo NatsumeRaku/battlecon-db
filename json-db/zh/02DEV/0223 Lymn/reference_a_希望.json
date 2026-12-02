@@ -1,0 +1,22 @@
+{
+ "fighter": "灵牧",
+ "series": "DEV",
+ "source": "Pending Verification",
+ "category": "Reference Card",
+ "name": "希望",
+ "crest": "<star8-alpha>",
+ "stats": "速度 +1",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "background": "Orange Bar",
+   "text": "<i-sb>+1 速度</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "front",
+  "file": "reference_b_绝望_back.json",
+  "name": "绝望"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "fighter": "Cindra",
+ "crest": "",
+ "name": "Cindra Flama",
+ "category": "Fighter",
+ "series": "TRI",
+ "effects": [],
+ "stats": {},
+ "source": "Official Card (TTS Mod)",
+ "card_list": [
+  "unique_base_wings|040313.json",
+  "unique_ability|040301b.json",
+  "finisher_a_cinder_storm|040307.json",
+  "_终结技_Blazing_Pyre.json",
+  "humanform_human_form|040316.json",
+  "phoenix_form_back|040319b.json",
+  "style1_cinder|040308.json",
+  "style2_rising|040309.json",
+  "style3_ashen|040310.json",
+  "style4_soaring|040311.json",
+  "perilous|040318.json",
+  "kindled|040317.json",
+  "ember|040314.json",
+  "smoldering|040320.json",
+  "fulminant|040315.json",
+  "style5_phoenix|040312.json",
+  "finisher_b_storm_rekindled_back|040307b.json"
+ ],
+ "name_en": "Cindra Flama",
+ "title": "Risen from the Ashes",
+ "name_zh": "辛德拉·弗拉马",
+ "id": "0403"
+}

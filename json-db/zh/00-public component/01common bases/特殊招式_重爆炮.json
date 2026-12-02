@@ -1,0 +1,25 @@
+{
+ "category": "Special Base",
+ "kit_name": "特殊",
+ "name": "重爆炮",
+ "name_en": "Mega Blaster",
+ "stats": {
+  "range": "1~4",
+  "power": 2,
+  "speed": 3,
+  "guard": 2
+ },
+ "flavor": "Party like its 20XX!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "如果你不是先手",
+   "text": "<i-sb>+2 威力</i-sb>"
+  }
+ ],
+ "meme": "洛克人",
+ "source": "Pending Verification",
+ "crest": "<blue-circle>",
+ "fighter": "通用",
+ "series": "通用招式"
+}

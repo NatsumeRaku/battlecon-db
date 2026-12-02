@@ -1,0 +1,28 @@
+{
+ "fighter": "Larimore",
+ "crest": "<star8-beta>",
+ "name": "Dragonflare",
+ "category": "Finisher",
+ "series": "FAT",
+ "flavor": "If you won't stand aside, you leave me no choice.",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend <i-sb>5 Firepower</i-sb> for <i-sb>+12 Power</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "speed": 5,
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_dragons_descent.json",
+  "name": "Dragon's Descent"
+ },
+ "id": "030605b"
+}

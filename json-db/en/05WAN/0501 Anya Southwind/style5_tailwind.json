@@ -1,0 +1,27 @@
+{
+ "fighter": "Anya",
+ "crest": "<blue-circle>",
+ "name": "Tailwind",
+ "category": "Style",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "you moved",
+   "text": "<r-b>Hit, you moved:</r-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push or Pull <i-sb>1</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+0~4",
+  "speed": "+1",
+  "guard": "+0"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050110"
+}

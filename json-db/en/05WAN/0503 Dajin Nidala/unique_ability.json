@@ -1,0 +1,23 @@
+{
+ "fighter": "Dajin",
+ "crest": "",
+ "name": "WISHFUL THINKING",
+ "category": "Unique Ability",
+ "series": "WAN",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "<b>Setup:</b> All Wishes are Active. Dajin is Empowered."
+  }
+ ],
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "speed": "N/A",
+  "guard": "N/A"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "050301b",
+ "mechanic_summary": "Dajin has 6 distinct Wish Cards. Opponents may use these Wishes to gain powerful effects. S. Until the opponent makes 3 wishes, Dajin is Empowered with bonus Power and Priority."
+}

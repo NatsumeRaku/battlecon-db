@@ -1,0 +1,23 @@
+{
+ "fighter": "Dareios",
+ "crest": "",
+ "name": "Aqueous Arbor",
+ "category": "Drink Card",
+ "series": "TRI",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "text": "<gy-b>Reveal:</gy-b> <b>Armor 2</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "your Power is less than or equal to the Opponent's Guard",
+   "text": "<r-b>Hit, your Power is less than or equal to the Opponent's Guard:</r-b> Your Power becomes 0*."
+  }
+ ],
+ "stats": {},
+ "flavor": "“Feelin' no pain!”",
+ "source": "Official Card (TTS Mod)",
+ "id": "040416"
+}

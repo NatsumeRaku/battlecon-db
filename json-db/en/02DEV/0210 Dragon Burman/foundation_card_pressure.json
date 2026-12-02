@@ -1,0 +1,38 @@
+{
+ "fighter": "Dragon Burman",
+ "name": "Pressure",
+ "category": "Foundation Card",
+ "series": "DEV",
+ "stats": {
+  "range": "1",
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "You must set this Foundation every beat."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Break:</i-sb> Retreat 1, your attacks do not hit the Opponent who broke this attack."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Push 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> Close 1. Inflict 5 damage on the Opponent at Range 1 if you could not move."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "text": "<i-sb>Recycle:</i-sb> Return this card to your hand."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

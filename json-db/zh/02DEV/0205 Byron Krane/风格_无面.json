@@ -1,0 +1,21 @@
+{
+ "fighter": "拜伦·克兰",
+ "crest": "<red-diamond>",
+ "name": "无面",
+ "category": "Style",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "Hit",
+   "text": "<b>护甲 4</b>。在下个回合中 <i-sb>+4 速度</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "source": "Official Card"
+}

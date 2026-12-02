@@ -1,0 +1,28 @@
+{
+ "fighter": "Eliza",
+ "name": "Genre Cross",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "Adventure exists only in the space between triumph and defeat.",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "text": "<r-b>Hit:</r-b> Deactivate all your <i-sb>Genres</i-sb> for <i-sb>+3 Power</i-sb> per <i-sb>Genre</i-sb> deactivated this way."
+  }
+ ],
+ "stats": {
+  "range": 2,
+  "power": 0,
+  "speed": "8<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-beta>",
+ "linked": {
+  "side": "back",
+  "file": "finisher_a_between_lines.json",
+  "name": "Between the Lines"
+ },
+ "id": "070505b"
+}

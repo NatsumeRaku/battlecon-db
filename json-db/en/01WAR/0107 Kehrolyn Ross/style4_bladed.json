@@ -1,0 +1,22 @@
+{
+ "fighter": "Kehrolyn Ross",
+ "crest": "<green-tri-down>",
+ "name": "Bladed",
+ "category": "Style",
+ "series": "WAR",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "text": "<i-sb>Morph</i-sb>: <i-sb>Blades</i-sb>."
+  }
+ ],
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "speed": "+0",
+  "guard": "+2"
+ },
+ "source": "Official Card (TTS Mod)",
+ "id": "010709"
+}

@@ -1,0 +1,26 @@
+{
+ "category": "Style",
+ "name": "递归",
+ "fighter": "加斯帕·戈顿",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "speed": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "克隆命中对手时",
+   "text": "推动或拉动 1-2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "可选",
+   "text": "推动或拉动 1。"
+  }
+ ],
+ "source": "Official Card"
+}

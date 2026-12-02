@@ -1,0 +1,60 @@
+{
+ "category": "Tuckbox",
+ "name": "伽尔",
+ "fighter": "伽尔",
+ "series": "DEV",
+ "title": "六道引路人",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "18",
+ "gender": "女",
+ "race": "人类",
+ "intro": [
+  "只要还有一人铭记，那么无论知识与技艺有多么古老，它们都不会真正失传。在她的修道院毁于一个怪异的二重体——戈顿——之手后，伽尔成了最后一位已知的六道武僧。现在，她在世界各地旅行，寻求保护已故大师传授给她的古老武术并使她的流派传承下去的方法。",
+  "在与黑峰佣兵团的冲突中，孤身一人的伽尔渐落下风，直到要去阻止阿德婕娜阴谋的冒险者们出手相助，黑峰佣兵团才被击退。在冒险者的任务之中，伽尔看到了志同道合的精神与新的目标。虽然她知道自己的力量与智慧仍归于青涩，但还是毅然加入到他们的任务之中，希望一边修炼精进，一边寻找值得她传授学识的学生。",
+  "现在，伽尔发现命运为她安排了奇妙的道路，因为在与阿德婕娜对抗的途中，她还会直面毁灭她的修道院的生物。但是，面对这个敌人，能带来她想要的清净与平和吗？还是会让手段上一条不断扭曲的复仇和流血之路？"
+ ],
+ "quote_1": "我正走在一条唯有我一人记得的道路之上。",
+ "quote_2": "高姆大师曾说过，引路人只能向你指出道路。你必须独自前进。",
+ "kit_content": [
+  {
+   "carrier": "Fighter Card",
+   "count": 1,
+   "carrier_category": "Unique Ability",
+   "card_name": "六道"
+  },
+  {
+   "carrier": "Style",
+   "count": 5,
+   "carrier_category": "Style",
+   "card_name": [
+    "驭暗",
+    "驾雨",
+    "燃阳",
+    "净空",
+    "冻雪"
+   ]
+  },
+  {
+   "carrier": "Basic Base",
+   "count": 7,
+   "carrier_category": "Unique Base",
+   "card_name": [
+    "道",
+    "击",
+    "袭",
+    "步",
+    "擒",
+    "破",
+    "射"
+   ]
+  },
+  {
+   "carrier": "Finisher",
+   "count": 1,
+   "carrier_category": "Finisher (Double-sided)",
+   "card_name": "开道(α)、六道·返身(β)"
+  }
+ ],
+ "source": "Official Card"
+}

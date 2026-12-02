@@ -1,0 +1,31 @@
+{
+ "fighter": "灵牧",
+ "name": "梦域疯狂",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "灵牧拥有一个被称为<i-sb>差异</i-sb>的数值，用Δ来表示。随着<i-sb>差异</i-sb>的变化，灵牧的攻击会呈现出不同的性能。"
+  },
+  {
+   "timing": "Setup",
+   "text": "当先手玩家被确定时,你的<i-sb>Δ</i-sb>变为你与对手的速度差值<i>(差异只会是零或正数)</i>。",
+   "condition": ""
+  },
+  {
+   "timing": "Ante",
+   "condition": "限定,选择一项",
+   "text": "<i-sb>+1 速度</i-sb>。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ante",
+   "condition": "限定,选择一项",
+   "text": "<i-sb>-1 速度</i-sb>。",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Pending Verification"
+}

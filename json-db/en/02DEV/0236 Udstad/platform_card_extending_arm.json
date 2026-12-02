@@ -1,0 +1,20 @@
+{
+ "fighter": "Udstad",
+ "name": "Extending Arm",
+ "category": "Platform Card",
+ "series": "DEV",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "speed": "2<initiative>",
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<i-sb>Limited Ante:</i-sb> Trash 1 Force to give a Platform +0~1 Range."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

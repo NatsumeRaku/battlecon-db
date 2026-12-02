@@ -1,0 +1,30 @@
+{
+ "fighter": "Lucius",
+ "name": "Skyfall Strike",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“Stand still, will ya?”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "text": "<bl-b>Before:</bl-b> Advance 4."
+  }
+ ],
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "speed": "8<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_power_sealing_back.json",
+  "name": "Power Sealing"
+ },
+ "id": "070905"
+}

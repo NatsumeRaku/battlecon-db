@@ -1,0 +1,31 @@
+{
+ "category": "Unique Base",
+ "name": "星陨",
+ "fighter": "奥莉安娜=瓦伦法拉妲",
+ "series": "DEV",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 0,
+  "power": 4,
+  "speed": 1,
+  "guard": 5
+ },
+ "effects": [
+  {
+   "timing": "",
+   "text": "你不能被推动或拉动。",
+   "condition": ""
+  },
+  {
+   "timing": "Before",
+   "text": "+X 距离,X 是你的<i-sb>混沌</i-sb><i>(这会同时增加你的最大与最小距离)</i>",
+   "condition": ""
+  },
+  {
+   "timing": "After",
+   "text": "回收 <i-sb>2 魔力</i-sb>。",
+   "condition": ""
+  }
+ ],
+ "source": "Official Card"
+}

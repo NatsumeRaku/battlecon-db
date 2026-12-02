@@ -1,0 +1,29 @@
+{
+ "fighter": "克林海德·八",
+ "name": "强化服",
+ "category": "Unique Ability",
+ "series": "DEV",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "克林海德拥有 3 张不同的刺激剂牌，它们能以生命作为代价来提供即时与持续性的强化。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "text": "所有刺激剂处于失效状态。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "text": "激活 1 刺激剂。执行此刺激剂上的急涌触发。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "text": "执行每个生效刺激剂上的维持触发。"
+  }
+ ],
+ "source": "Official Card"
+}

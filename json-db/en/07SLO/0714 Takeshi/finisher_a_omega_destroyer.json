@@ -1,0 +1,28 @@
+{
+ "fighter": "Takeshi",
+ "name": "Omega Destroyer",
+ "category": "Finisher",
+ "series": "SLO",
+ "flavor": "“I didn’t want to use this, but... ok, you got me, I was actually looking forward to it!”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "text": "<bl-b>After:</bl-b> You are eliminated."
+  }
+ ],
+ "stats": {
+  "range": "3~5",
+  "power": 9,
+  "speed": "4<initiative>",
+  "guard": 0
+ },
+ "source": "Official Card (TTS Mod)",
+ "crest": "<star8-alpha>",
+ "linked": {
+  "side": "front",
+  "file": "finisher_b_special_delivery_back.json",
+  "name": "Special Delivery"
+ },
+ "id": "071415"
+}
