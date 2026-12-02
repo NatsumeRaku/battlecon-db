@@ -19,7 +19,7 @@
   {
    "timing": "Ante (Limited)",
    "condition": "",
-   "text": "<o-b>Limited Ante:</o-b> S Shift the Motorcycle 1-3 in the direction it faces. If it reaches an edge of the arena, it reverses its direction and continues any remaining CER movement in the opposite direction.",
+   "text": "<o-b>Limited Ante:</o-b> Shift the Motorcycle 1-3 in the direction it faces. If it reaches an edge of the arena, it reverses its direction and continues any remaining movement in the opposite direction.",
    "background": "Orange Bar"
   }
  ],

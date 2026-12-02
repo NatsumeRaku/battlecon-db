@@ -13,18 +13,13 @@
   {
    "timing": "Ante (Limited)",
    "condition": "",
-   "text": "<o-b>Limited Ante:</o-b> I Place a Wisp on or adjacent to you (a space cannot ever contain more than 1 Wisp).",
+   "text": "<o-b>Limited Ante:</o-b> Place a Wisp on or adjacent to you (a space cannot ever contain more than 1 Wisp).",
    "background": "Orange Bar"
   },
   {
    "timing": "End",
    "condition": "",
-   "text": "<g-b>End:</g-b> Withdraw a Wisp on an opponent for <b>Chip 1</b>. Starting With the Wisp nearest to the opponent, shift each Wisp 1 towards the opponent, but not onto another Wisp."
-  },
-  {
-   "timing": "Ongoing",
-   "condition": "",
-   "text": "ASIN dSIM"
+   "text": "<g-b>End:</g-b> Withdraw a Wisp on an opponent for <b>Chip 1</b>. Starting with the Wisp nearest to the opponent, shift each Wisp 1 towards the opponent, but not onto another Wisp."
   }
  ],
  "stats": {

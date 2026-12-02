@@ -24,7 +24,7 @@
   {
    "timing": "Recycle",
    "condition": "Duplicated",
-   "text": "<gy-b>Recycle, Duplicated:</gy-b> Discard the Base on"
+   "text": "<gy-b>Recycle, Duplicated:</gy-b> Discard the Base on <i-sb>Duplicated</i-sb> and deactivate it."
   }
  ],
  "crest": "",

@@ -19,12 +19,12 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "text": "· Rimehazard: +0~1 Range and \"Hit: <b>Armor 2</b>.\" · Demonclaw: <i-sb>+2 Power</i-sb> and \"Hit: You have <i-sb>+1 Priority</i-sb> next beat\""
+   "text": "· Rimehazard: +0~1 Range and \"Hit: <b>Armor 2</b>.\" · Demonclaw: <i-sb>+2 Power</i-sb> and \"Hit: You have <i-sb>+1 Priority</i-sb> next beat.\""
   },
   {
    "timing": "Recycle",
    "condition": "",
-   "text": "<gy-b>Recycle:</gy-b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1"
+   "text": "<gy-b>Recycle:</gy-b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1."
   }
  ],
  "stats": {

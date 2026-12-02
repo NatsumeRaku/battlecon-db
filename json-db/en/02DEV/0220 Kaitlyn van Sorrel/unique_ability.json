@@ -24,7 +24,7 @@
   {
    "timing": "After",
    "condition": "Optional",
-   "text": "<bl-b>After, Optional:</bl-b> Place a Wormhole in an unoccupied space within your attack's range. E"
+   "text": "<bl-b>After, Optional:</bl-b> Place a Wormhole in an unoccupied space within your attack's range."
   }
  ],
  "crest": "",

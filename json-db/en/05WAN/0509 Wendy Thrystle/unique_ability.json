@@ -13,13 +13,13 @@
   {
    "timing": "Whenever",
    "condition": "a Target enters the Opponent's space",
-   "text": "<p-b>Whenever a Target enters the Opponent's space,</p-b> the Opponent may Advance or Retreat 1 in the direction the Target moved ((away from the space the Target left). After this, if the opponent is on a Target, <b>Chip 1</b>. P IJOVVT C 1EOvVI",
+   "text": "<p-b>Whenever a Target enters the Opponent's space,</p-b> the Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, <b>Chip 1</b>.",
    "background": "Gray Bar"
   },
   {
    "timing": "End",
    "condition": "",
-   "text": "<g-b>End:</g-b> Shift a Target 1. AAA (Multiple Targets may"
+   "text": "<g-b>End:</g-b> Shift a Target 1. (Multiple Targets may occupy the same space)"
   }
  ],
  "stats": {

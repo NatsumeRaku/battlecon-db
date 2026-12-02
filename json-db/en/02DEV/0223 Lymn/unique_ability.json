@@ -12,15 +12,10 @@
    "background": "Gray Bar"
   },
   {
-   "timing": "Ante (Limited)",
+   "timing": "Ante",
    "condition": "Choose One",
-   "text": "<o-b>Limited Ante, Choose One:</o-b>",
+   "text": "<o-b>Limited Ante, Choose One:</o-b> · <i-sb>+1 Priority</i-sb> · <i-sb>-1 Priority</i-sb>",
    "background": "Orange Bar"
-  },
-  {
-   "timing": "Ongoing",
-   "condition": "",
-   "text": "· <i-sb>+1 Priority</i-sb> · <i-sb>-1 Priority</i-sb>"
   }
  ],
  "crest": "",
