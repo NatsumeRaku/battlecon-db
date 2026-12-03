@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "official_packs": [
+    {
+      "pack_ref": "official:WAR",
+      "directory": "01WAR",
+      "ruleset_version": null,
+      "printing_version": null,
+      "text_provenance": {
+        "en": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        },
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "official:DEV",
+      "directory": "02DEV",
+      "ruleset_version": null,
+      "printing_version": null,
+      "text_provenance": {
+        "en": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        },
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "official:FAT",
+      "directory": "03FAT",
+      "ruleset_version": null,
+      "printing_version": null,
+      "text_provenance": {
+        "en": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        },
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "official:TRI",
+      "directory": "04TRI",
+      "ruleset_version": null,
+      "printing_version": null,
+      "text_provenance": {
+        "en": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        },
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "official:WAN",
+      "directory": "05WAN",
+      "ruleset_version": null,
+      "printing_version": null,
+      "text_provenance": {
+        "en": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        },
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "official:DEX",
+      "directory": "06DEX",
+      "ruleset_version": null,
+      "printing_version": null,
+      "text_provenance": {
+        "en": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        },
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "official:SLO",
+      "directory": "07SLO",
+      "ruleset_version": null,
+      "printing_version": null,
+      "text_provenance": {
+        "en": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        },
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    }
+  ],
+  "diy_packs": [
+    {
+      "pack_ref": "diy:downfall",
+      "directory": "崩坠(Downfall)",
+      "ruleset_version": null,
+      "printing_version": null,
+      "design_version": null,
+      "text_provenance": {
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "diy:sts1",
+      "directory": "杀戮尖塔1",
+      "ruleset_version": null,
+      "printing_version": null,
+      "design_version": null,
+      "text_provenance": {
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "diy:sts2",
+      "directory": "杀戮尖塔2",
+      "ruleset_version": null,
+      "printing_version": null,
+      "design_version": null,
+      "text_provenance": {
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "diy:street-fighter6",
+      "directory": "街霸6",
+      "ruleset_version": null,
+      "printing_version": null,
+      "design_version": null,
+      "text_provenance": {
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    },
+    {
+      "pack_ref": "diy:wuthering-waves",
+      "directory": "鸣潮",
+      "ruleset_version": null,
+      "printing_version": null,
+      "design_version": null,
+      "text_provenance": {
+        "zh": {
+          "status": "pending_verification",
+          "nature": null,
+          "evidence": []
+        }
+      },
+      "notes": null
+    }
+  ]
+}

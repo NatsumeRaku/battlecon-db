@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """id_note 台账的快速读写工具。
 
-台账位置：battlecon-diy-zh/convention/id_note.json
+台账位置：data/provenance/id_note.json
 键 = 条目唯一 id（四位角色 / 六位卡牌 / 六位+b 背面）
 值 = 备注文本
 
@@ -16,6 +16,7 @@
 """
 import sys
 import json
+import argparse
 from pathlib import Path
 
 if __package__:
@@ -24,13 +25,16 @@ else:
     from check_db import load_records, note_paths
 
 BASE = Path(__file__).resolve().parent.parent
-NOTE = BASE / "convention" / "id_note.json"
+NOTE = BASE / "data" / "provenance" / "id_note.json"
 META = ("_说明", "_用法", "_维护")
 
 
 def load():
     with open(NOTE, encoding="utf-8") as f:
-        return json.load(f)
+        data = json.load(f)
+    if not isinstance(data, dict):
+        raise ValueError("备注台账顶层应为对象")
+    return data
 
 
 def save(d):
@@ -87,7 +91,7 @@ def index_id():
         print("读入错误 %s : %s" % (error["path"], error["detail"]), file=sys.stderr)
     for tree, path, x in records:
         if x.get("id"):
-            m.setdefault(str(x["id"]), []).append(Path(path).relative_to("json-db").as_posix())
+            m.setdefault(str(x["id"]), []).append(Path(path).relative_to("data/cards").as_posix())
     return m
 
 
@@ -129,15 +133,22 @@ CMDS = {"get": cmd_get, "set": cmd_set, "del": cmd_del, "list": cmd_list,
         "find": cmd_find, "where": cmd_where, "audit": cmd_audit}
 
 
-def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in CMDS:
-        print(__doc__)
-        return
-    cmd, args = sys.argv[1], sys.argv[2:]
-    expected = {"get": 1, "del": 1, "where": 1, "find": 1, "set": 2}
-    if cmd in expected and len(args) < expected[cmd]:
-        print("参数不足，请参见脚本开头的用法。", file=sys.stderr)
-        return 2
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    for command in ("get", "del", "where"):
+        commands.add_parser(command).add_argument("id")
+    setter = commands.add_parser("set")
+    setter.add_argument("id")
+    setter.add_argument("text", nargs="+")
+    commands.add_parser("find").add_argument("text", nargs="+")
+    commands.add_parser("list")
+    commands.add_parser("audit")
+    parsed = parser.parse_args(argv)
+    cmd = parsed.command
+    args = [parsed.id] if hasattr(parsed, "id") else []
+    if hasattr(parsed, "text"):
+        args.extend(parsed.text if cmd == "set" else [" ".join(parsed.text)])
     # audit 不依赖备注台账能否读入，也不会改动它。
     try:
         d = None if cmd == "audit" else load()

@@ -3,14 +3,15 @@
 """鉴别登记：把用户已鉴别的目录锁定成快照，日后任何改动都要先过用户审核。
 
 用法（在库根目录执行，仅标准库）：
-    python scripts/verify_dir.py mark "json-db/en/01WAR/0101 Cadenza"
-    python scripts/verify_dir.py check [json-db/en/...]
+    python scripts/verify_dir.py mark "data/cards/en/01WAR/0101 Cadenza"
+    python scripts/verify_dir.py check [data/cards/en/...]
     python scripts/verify_dir.py list
-    python scripts/verify_dir.py status [json-db/en]
-    python scripts/verify_dir.py unmark json-db/en/xxx
+    python scripts/verify_dir.py status [data/cards/en]
+    python scripts/verify_dir.py unmark data/cards/en/xxx
     python scripts/verify_dir.py index
 
-登记表：鉴别登记/manifest.json   人读索引：鉴别登记/INDEX.md
+登记表：data/provenance/verification/manifest.json
+人读索引：data/provenance/verification/INDEX.md
 """
 import argparse
 import hashlib
@@ -23,7 +24,7 @@ if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REG_DIR = os.path.join(ROOT, '鉴别登记')
+REG_DIR = os.path.join(ROOT, 'data', 'provenance', 'verification')
 MANIFEST = os.path.join(REG_DIR, 'manifest.json')
 INDEX = os.path.join(REG_DIR, 'INDEX.md')
 SKIP_DIRS = {'.git', '__pycache__', '鉴别登记', '.workbuddy', 'node_modules'}
@@ -89,9 +90,16 @@ def digest(files):
 
 def load():
     if not os.path.exists(MANIFEST):
-        return {'schema': 1, '说明': '用户已鉴别目录的锁定快照；改动需用户审核。由 scripts/verify_dir.py 维护。', '已鉴别': {}}
+        raise SystemExit('登记册不存在：%s。请先确认迁移位置，不自动建立空基线。' % MANIFEST)
     with open(MANIFEST, encoding='utf-8') as f:
-        return json.load(f)
+        data = json.load(f)
+    if not isinstance(data, dict) or not isinstance(data.get('已鉴别'), dict):
+        raise SystemExit('登记册格式错误：应含“已鉴别”对象。')
+    legacy = [rel for rel in data['已鉴别'] if rel.replace('\\', '/').startswith('json-db/')]
+    if legacy:
+        raise SystemExit('登记册仍使用旧目录，须先人工确认路径迁移，保留原核验快照，不重新 mark：\n' +
+                         '\n'.join('  %s → data/cards/%s' % (rel, rel[len('json-db/'):]) for rel in legacy))
+    return data
 
 
 def save(data):
@@ -108,7 +116,7 @@ def write_index(data):
     rows = data['已鉴别']
     lines = ['# 鉴别登记索引', '',
              '> 本文件由 `scripts/verify_dir.py index` 自动生成。登记数据见 `manifest.json`。',
-             '> 登记与修改约定见 `鉴别登记/README.md`。', '']
+             '> 登记与修改约定见 `docs/data/人工核验.md`。', '']
     if not rows:
         lines.append('_（尚无已鉴别目录）_')
     else:
@@ -217,7 +225,7 @@ def cmd_list(args):
 
 
 def cmd_status(args):
-    base = args.path or 'json-db'
+    base = args.path or 'data/cards'
     base_abs = os.path.join(ROOT, base)
     if not os.path.isdir(base_abs):
         raise SystemExit('✗ 目录不存在：%s' % base)

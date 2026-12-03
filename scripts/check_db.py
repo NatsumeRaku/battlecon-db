@@ -2,7 +2,7 @@
 """只读检查卡牌库；结构错误返回 1，翻译覆盖与占位待核不阻断。
 
 用法：python scripts/check_db.py [仓库根目录] [--json]
-只读取 json-db/en、zh、zh-diy；不规范化、不修复、不写入数据。
+只读取 data/cards/en、zh、zh-diy；不规范化、不修复、不写入数据。
 """
 import argparse
 from collections import Counter, defaultdict
@@ -80,9 +80,9 @@ def load_records(root):
     records, errors = [], []
     counts = {tree: 0 for tree in TREES}
     for tree in TREES:
-        directory = root / "json-db" / tree
+        directory = root / "data" / "cards" / tree
         if not directory.is_dir():
-            errors.append(issue("missing_tree", f"json-db/{tree}", "目录不存在"))
+            errors.append(issue("missing_tree", f"data/cards/{tree}", "目录不存在"))
             continue
         for path in sorted(directory.rglob("*.json")):
             rel = path.relative_to(root).as_posix()

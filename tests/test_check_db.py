@@ -10,7 +10,7 @@ from check_db import audit_records, note_paths, parse_document
 def record(tree, entry_id, **fields):
     data = {"id": entry_id, "name": "Example", "category": "Style"}
     data.update(fields)
-    return tree, f"json-db/{tree}/{entry_id}_example.json", data
+    return tree, f"data/cards/{tree}/{entry_id}_example.json", data
 
 
 class CheckDatabaseTests(unittest.TestCase):
@@ -27,7 +27,7 @@ class CheckDatabaseTests(unittest.TestCase):
 
     def test_diy_legacy_model_is_reported_separately(self):
         errors, coverage = audit_records([
-            ("zh-diy", "json-db/zh-diy/角色/风格.json", {"名称": "示例", "备注": "旧资料"}),
+            ("zh-diy", "data/cards/zh-diy/角色/风格.json", {"名称": "示例", "备注": "旧资料"}),
         ])
         self.assertFalse(errors)
         self.assertEqual([item["code"] for item in coverage], ["diy_note_field"])
@@ -100,7 +100,7 @@ class CheckDatabaseTests(unittest.TestCase):
         tree, _, data = record("en", "010101")
         errors, _ = audit_records([
             record("en", "010101"),
-            (tree, "json-db/en/010102_wrong.json", data),
+            (tree, "data/cards/en/010102_wrong.json", data),
         ])
         self.assertEqual({item["code"] for item in errors}, {"filename_id", "duplicate_id"})
 
