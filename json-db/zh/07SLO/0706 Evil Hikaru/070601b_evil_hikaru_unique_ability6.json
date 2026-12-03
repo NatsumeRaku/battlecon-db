@@ -1,0 +1,29 @@
+{
+ "id": "070601b",
+ "name": "Vile Rage of the Ultimate Darkness",
+ "name_zh": "终极黑暗的邪恶暴怒",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Evil Elements",
+   "text": "<b>初始设置：</b>你拥有所有邪恶元素。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Spend an Evil Element to apply its effects to the Opponent. You cannot regain that Evil Element this beat",
+   "text": "<o-b>限定投注：</o-b>支付 1 个邪恶元素，将其效果施加于对手。本回合你不能回收该邪恶元素。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: -2 Guard (treat negative Guard as 0). Evil Wind: -1 Priority. Evil Fire: -1 Power",
+   "text": "<i-sb>邪恶水</i-sb>：获得「开始：前进 1。」<i-sb>邪恶土</i-sb>：<i-sb>-2 韧性</i-sb>（将负韧性视为 0）。<i-sb>邪恶风</i-sb>：<i-sb>-1 速度</i-sb>。<i-sb>邪恶火</i-sb>：<i-sb>-1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Evil Hikaru's Evil Elements provide penalty effects to the Opponent when anted. He gets stronger without these tokens, SO he should balance using them and regaining them."
+}

@@ -1,0 +1,22 @@
+{
+ "id": "040906",
+ "name": "Penumbral",
+ "name_zh": "半影",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Staff grants Armor 2 instead of +2 Power",
+   "text": "<i-sb>法杖</i-sb>改为提供<b>护甲 2</b>而非<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

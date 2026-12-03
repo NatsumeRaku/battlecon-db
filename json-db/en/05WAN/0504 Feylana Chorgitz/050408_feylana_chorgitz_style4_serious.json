@@ -1,0 +1,21 @@
+{
+ "id": "050408",
+ "name": "Serious",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "The opponent chooses a Base from your hand. Put that Base into the Geas Pile. You cannot pick up Bases from the Geas Pile this beat",
+   "text": "<bl-b>After:</bl-b> The opponent chooses a Base from your hand. Put that Base into the <i-sb>Geas Pile</i-sb>. You cannot pick up Bases from the <i-sb>Geas Pile</i-sb> this beat."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

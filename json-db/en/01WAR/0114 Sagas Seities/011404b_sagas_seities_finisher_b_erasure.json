@@ -1,0 +1,38 @@
+{
+ "id": "011404b",
+ "name": "Erasure",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~4",
+  "power": 3,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Everything can be replaced.\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "Ignore Guard, Ignore Armor."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain Mirror",
+   "text": "Regain <i-sb>Mirror</i-sb>."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "this attack hit",
+   "effect": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat",
+   "text": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "040606",
+ "name": "Latent",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "Spend all Fury and Control for +1 Power per Fury spent and Close 1 per Control spent",
+   "text": "<bl-b>Before, Optional, you were hit:</bl-b> Spend all <i-sb>Fury</i-sb> and <i-sb>Control</i-sb> for <i-sb>+1 Power</i-sb> per <i-sb>Fury</i-sb> spent and Close 1 per <i-sb>Control</i-sb> spent.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

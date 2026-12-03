@@ -1,0 +1,28 @@
+{
+ "id": "050511",
+ "name": "Figure",
+ "name_zh": "人形",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The opponent cannot Advance past you",
+   "text": "对手不能前进越过你。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Close 2",
+   "text": "<bl-b>后置：</bl-b>逼近 2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "070208",
+ "name": "Falling",
+ "name_zh": "坠落",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 3. Armor 3 if you Advanced past the Opponent",
+   "text": "<bl-b>前置：</bl-b>前进 3。若你越过对手，获得 <b>护甲 3</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

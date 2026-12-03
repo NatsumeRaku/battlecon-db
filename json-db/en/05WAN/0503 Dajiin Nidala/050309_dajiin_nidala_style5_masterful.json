@@ -1,0 +1,27 @@
+{
+ "id": "050309",
+ "name": "Masterful",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

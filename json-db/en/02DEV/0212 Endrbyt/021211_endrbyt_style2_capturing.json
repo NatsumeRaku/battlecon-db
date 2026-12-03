@@ -1,0 +1,21 @@
+{
+ "id": "021211",
+ "name": "Capturing",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Spend 3 Energy to Pull 3",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend 3 <i-sb>Energy</i-sb> to Pull 3."
+  }
+ ],
+ "source": "Official Card"
+}

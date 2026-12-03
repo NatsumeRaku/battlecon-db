@@ -1,0 +1,28 @@
+{
+ "id": "031007",
+ "name": "Draining",
+ "name_zh": "枯竭",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "Range <draw>",
+   "effect": "Regain 2 life",
+   "text": "<r-b>伤害，距离 <draw>：</r-b>回收 <i-sb>2 生命</i-sb> 且<b>削命 2</b>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "Range <draw>",
+   "effect": "Chip 2",
+   "text": "<r-b>伤害，距离 <draw>：</r-b>回收 <i-sb>2 生命</i-sb> 且<b>削命 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

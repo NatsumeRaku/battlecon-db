@@ -1,0 +1,11 @@
+{
+ "id": "010595",
+ "name": "Elemental Wind",
+ "name_zh": "风元素[待核]",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>+2 Priority</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

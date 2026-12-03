@@ -1,0 +1,32 @@
+{
+ "id": "021304b",
+ "name": "Six Paths' Backstep",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Sometimes, one step back is two steps forward.\"",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat as far as possible",
+   "text": "<bl-b>After:</bl-b> Retreat as far as possible."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Pick up all cards in your Discard Piles",
+   "text": "<g-b>End:</g-b> Pick up all cards in your Discard Piles."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021304"
+ },
+ "source": "Official Card"
+}

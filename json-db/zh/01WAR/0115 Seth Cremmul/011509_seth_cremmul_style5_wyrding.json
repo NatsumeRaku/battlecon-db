@@ -1,0 +1,23 @@
+{
+ "id": "011509",
+ "name": "Wyrding",
+ "name_zh": "宿命",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Discard your Base and set a new one from your hand face-up. Continue resolving this attack using the new Base",
+   "text": "<gy-b>展示，预知，可选：</gy-b>弃置你的招式，并从手牌中正面朝上设置 1 张新的。继续以新招式结算此攻击。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

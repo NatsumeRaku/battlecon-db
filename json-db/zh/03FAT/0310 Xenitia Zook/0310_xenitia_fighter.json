@@ -1,0 +1,30 @@
+{
+ "id": "0310",
+ "name": "Xenitia",
+ "name_zh": "泽妮提娅",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Life Tap",
+ "unique_ability_zh": "生命汲取",
+ "special_mechanic": "Draw",
+ "special_mechanic_zh": "血注",
+ "full_name": "Xenitia Zook",
+ "full_name_zh": "泽妮提娅·祖克",
+ "title": "Blood Mage",
+ "title_zh": "血法师",
+ "component_list": [
+  "031001b",
+  "031004",
+  "031004b",
+  "031005",
+  "031006",
+  "031007",
+  "031008",
+  "031009",
+  "031010",
+  "031099"
+ ]
+}

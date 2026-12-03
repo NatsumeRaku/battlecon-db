@@ -1,0 +1,34 @@
+{
+ "id": "070201b",
+ "name": "Twin Blades",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Both Blades",
+   "text": "<b>Setup:</b> You have both Blades."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Use a Blade",
+   "text": "<o-b>Ante:</o-b> Use a Blade.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Rimehazard: +0~1 Range and \"Hit: Armor 2.\" · Demonclaw: +2 Power and \"Hit: You have +1 Priority next beat.\"",
+   "text": "· <i-sb>Rimehazard</i-sb>: <i-sb>+0~1 Range</i-sb> and \"Hit: <b>Armor 2</b>.\" · <i-sb>Demonclaw</i-sb>: <i-sb>+2 Power</i-sb> and \"Hit: You have <i-sb>+1 Priority</i-sb> next beat.\""
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1",
+   "text": "<gy-b>Recycle:</gy-b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair."
+}

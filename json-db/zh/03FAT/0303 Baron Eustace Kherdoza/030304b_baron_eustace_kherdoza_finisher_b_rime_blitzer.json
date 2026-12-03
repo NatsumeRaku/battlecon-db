@@ -1,0 +1,39 @@
+{
+ "id": "030304b",
+ "name": "Rime Blitzer",
+ "name_zh": "白霜突袭",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 8,
+  "priority": 3,
+  "guard": 0
+ },
+ "flavor": "你的技艺令人钦佩。等你醒来后……务必来喝杯茶。",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Power and Armor bonuses from Frostflow",
+   "text": "<p-b>展示：</p-b>取消<i-sb>霜流</i-sb>提供的<i-sb>威力</i-sb>与<b>护甲</b>加成。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030304"
+ },
+ "source": "Official Card (TTS Mod)"
+}

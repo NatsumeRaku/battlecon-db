@@ -1,0 +1,20 @@
+{
+ "id": "010716",
+ "name": "Whiplash",
+ "name_zh": "鞭笞",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "+0~2"
+ },
+ "flavor": "「优雅、技艺、卓越——完美。」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<r-b>命中：</r-b>拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

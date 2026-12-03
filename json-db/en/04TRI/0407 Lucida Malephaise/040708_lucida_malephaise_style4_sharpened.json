@@ -1,0 +1,28 @@
+{
+ "id": "040708",
+ "name": "Sharpened",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Spend a Consume to Pull 1 (flip it to its Rend side as you deplete it)",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend a <i-sb>Consume</i-sb> to Pull 1 (flip it to its <i-sb>Rend</i-sb> side as you deplete it).",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "you did not hit",
+   "effect": "Regain a Rend, then flip it to its Consume side",
+   "text": "<bl-b>After, you did not hit:</bl-b> Regain a <i-sb>Rend</i-sb>, then flip it to its <i-sb>Consume</i-sb> side."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

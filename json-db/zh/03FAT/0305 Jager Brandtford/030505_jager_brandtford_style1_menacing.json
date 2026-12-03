@@ -1,0 +1,28 @@
+{
+ "id": "030505",
+ "name": "Menacing",
+ "name_zh": "威吓",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, Ignore Guard, Ignore Armor",
+   "text": "<b>眩晕免疫</b>，<b>无视韧性</b>，<b>无视护甲</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base's name matches a Base name in your Discard Piles",
+   "effect": "Become Active Player",
+   "text": "<g-b>开始，对手招式的名称与你弃牌堆中某个招式的名称相同：</g-b>成为<b>主动玩家</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

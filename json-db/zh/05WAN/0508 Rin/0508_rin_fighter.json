@@ -1,0 +1,26 @@
+{
+ "id": "0508",
+ "name": "Rin",
+ "name_zh": "凛",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "FROSTBITE",
+ "unique_ability_zh": "冻伤",
+ "special_mechanic": "Frost",
+ "special_mechanic_zh": "冻霜",
+ "full_name": "Rin Coldwater",
+ "full_name_zh": "凛",
+ "component_list": [
+  "050801b",
+  "050804",
+  "050804b",
+  "050805",
+  "050806",
+  "050807",
+  "050808",
+  "050809",
+  "050810",
+  "050898",
+  "050899"
+ ]
+}

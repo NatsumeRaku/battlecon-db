@@ -1,0 +1,22 @@
+{
+ "id": "070406",
+ "name": "Terror",
+ "name_zh": "恐惧",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard. Ignore Armor",
+   "text": "<b>无视韧性</b>。<b>无视护甲</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

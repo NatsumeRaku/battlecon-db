@@ -1,0 +1,32 @@
+{
+ "id": "010204b",
+ "name": "The Watchers",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "For us, there are no more secrets.",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to any space. Push or Pull 1-6",
+   "text": "<r-b>Hit:</r-b> Teleport to any space. Push or Pull 1-6."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "For the rest of the duel, gain “End: Regain Insight.”",
+   "text": "<bl-b>After:</bl-b> For the rest of the duel, gain “End: Regain <i-sb>Insight</i-sb>.”"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "030513",
+ "name": "Crescent Moon Claw",
+ "name_zh": "新月之爪",
+ "category": "Signature Move Card",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "priority": 6,
+  "guard": 0
+ },
+ "flavor": "“无处可逃！”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<r-b>命中：</r-b>前进 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

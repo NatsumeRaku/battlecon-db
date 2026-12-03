@@ -1,0 +1,27 @@
+{
+ "id": "041005",
+ "name": "Charging",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 5",
+   "text": "<g-b>Start:</g-b> Close 5."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible",
+   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

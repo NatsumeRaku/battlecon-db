@@ -1,0 +1,11 @@
+{
+ "id": "011394",
+ "name": "Flash Ammo",
+ "name_zh": "闪光弹药[待核]",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<b>Ignore Guard</b>.",
+ "source": "Official Card (TTS Mod)"
+}

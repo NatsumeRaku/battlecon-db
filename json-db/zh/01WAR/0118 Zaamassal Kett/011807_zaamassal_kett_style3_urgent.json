@@ -1,0 +1,30 @@
+{
+ "id": "011807",
+ "name": "Urgent",
+ "name_zh": "急迫",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1。",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Become Hasty",
+   "text": "<bl-b>后置，可选：</bl-b>变为<i-sb>急速</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

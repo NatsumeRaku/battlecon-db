@@ -1,0 +1,33 @@
+{
+ "id": "011804",
+ "name": "Open the Gate",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Become a Paradigm of your choice. Trash 1-2 inactive Paradigms and activate Gate Opened",
+   "text": "<r-b>Hit, Optional:</r-b> Become a <i-sb>Paradigm</i-sb> of your choice. Trash 1-2 inactive <i-sb>Paradigms</i-sb> and activate <i-sb>Gate</i-sb> Opened.",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011804b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

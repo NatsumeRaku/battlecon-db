@@ -1,0 +1,28 @@
+{
+ "id": "030707",
+ "name": "Tactical",
+ "name_zh": "谋策",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash 2 Force for +1 Power",
+   "text": "<r-b>命中，可选：</r-b>移除 <i-sb>2 能量</i-sb>来获得<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "you are not stunned",
+   "effect": "Place the Projection on either edge of the arena",
+   "text": "<g-b>结束，你未被眩晕：</g-b>将<i-sb>投影</i-sb>放置在竞技场的任一边缘。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

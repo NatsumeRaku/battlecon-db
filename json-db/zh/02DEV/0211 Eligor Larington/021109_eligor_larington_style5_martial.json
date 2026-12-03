@@ -1,0 +1,28 @@
+{
+ "id": "021109",
+ "name": "Martial",
+ "name_zh": "武技",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "+2 Power",
+   "text": "<bl-b>前置，你被命中：</bl-b> <i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "5 Vengeance",
+   "effect": "+2 Power",
+   "text": "<bl-b>前置，<i-sb>5 报仇</i-sb>：</bl-b> <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card"
+}

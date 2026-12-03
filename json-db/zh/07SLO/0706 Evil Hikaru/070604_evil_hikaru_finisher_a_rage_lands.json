@@ -1,0 +1,27 @@
+{
+ "id": "070604",
+ "name": "Rage of the Lands",
+ "name_zh": "大地之怒",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "「我只需要一记邪恶之拳！」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend all Evil Elements to regain 2 Life for each",
+   "text": "<r-b>命中：</r-b>支付所有 <i-sb>邪恶元素</i-sb>，每支付 1 个就回复 2 生命。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

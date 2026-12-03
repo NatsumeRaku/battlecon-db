@@ -1,0 +1,44 @@
+{
+ "id": "071304",
+ "name": "Celestial Nova",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "2<initiative>",
+  "guard": "N/A"
+ },
+ "flavor": "“The divines pour their wrath upon you!”",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "a Talisman is trashed",
+   "effect": "+2 Power",
+   "text": "<p-b>Whenever</p-b> a <i-sb>Talisman</i-sb> is trashed, <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>, <b>Stun Immunity</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Armor 2</b>, <b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push as far as possible",
+   "text": "<r-b>Hit:</r-b> Push as far as possible."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071304b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

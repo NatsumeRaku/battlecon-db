@@ -1,0 +1,29 @@
+{
+ "id": "0501",
+ "name": "Anya",
+ "name_zh": "安雅",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "TAKE FLIGHT",
+ "unique_ability_zh": "展翼",
+ "special_mechanic": "Grounded/Flying",
+ "special_mechanic_zh": "地面/飞行",
+ "full_name": "Anya Southwind",
+ "full_name_zh": "安雅·南风",
+ "title": "Defender of Justice",
+ "title_zh": "正义守护者[待核]",
+ "component_list": [
+  "050101b",
+  "050104",
+  "050104b",
+  "050106",
+  "050107",
+  "050108",
+  "050109",
+  "050110",
+  "050111",
+  "050111b",
+  "050180",
+  "050199"
+ ]
+}

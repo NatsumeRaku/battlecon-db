@@ -1,0 +1,33 @@
+{
+ "id": "040604",
+ "name": "Hemorrhage",
+ "name_zh": "血涌",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "2<initiative>",
+  "guard": 2
+ },
+ "flavor": "「好吧，那就不再保留了！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+2 Power per held Fury",
+   "text": "<gy-b>展示：</gy-b>每持有 1 <i-sb>狂怒</i-sb>就<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 2 per held Control",
+   "text": "<gy-b>展示：</gy-b>每持有 1 <i-sb>控制</i-sb>就<b>护甲 2</b>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "040305",
+ "name": "CINDER STORM",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~4",
+  "power": 4,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "<i-sb>Ignore Guard</i-sb>, <i-sb>Ignore Armor</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Priority and Armor 2 next beat",
+   "text": "<r-b>Hit:</r-b> <i-sb>+2 Priority</i-sb> and <b>Armor 2</b> next beat."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040305b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

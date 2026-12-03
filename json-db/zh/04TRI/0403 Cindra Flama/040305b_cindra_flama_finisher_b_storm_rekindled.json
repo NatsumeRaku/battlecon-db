@@ -1,0 +1,27 @@
+{
+ "id": "040305b",
+ "name": "STORM REKINDLED",
+ "name_zh": "风暴重燃",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "+2",
+  "guard": "N/A"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+2 Priority and Armor 2 next beat",
+   "text": "下回合<i-sb>+2 速度</i-sb>与<b>护甲 2</b>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040305"
+ },
+ "source": "Official Card (TTS Mod)"
+}

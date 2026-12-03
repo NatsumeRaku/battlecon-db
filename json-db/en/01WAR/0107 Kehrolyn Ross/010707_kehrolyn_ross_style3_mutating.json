@@ -1,0 +1,27 @@
+{
+ "id": "010707",
+ "name": "Mutating",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Morph: Mutated",
+   "text": "<i-sb>Morph</i-sb>: <i-sb>Mutated</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the stats and effects of your active Morph again. Suffer Chip 1",
+   "text": "<gy-b>Reveal:</gy-b> Apply the stats and effects of your active <i-sb>Morph</i-sb> again. Suffer <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

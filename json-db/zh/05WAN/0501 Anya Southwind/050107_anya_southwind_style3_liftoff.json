@@ -1,0 +1,28 @@
+{
+ "id": "050107",
+ "name": "Liftoff",
+ "name_zh": "起飞",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Flying",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>开始，飞行：</g-b>前进或后退1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Grounded",
+   "effect": "+2 Power. Become Flying. Advance or Retreat 0-1",
+   "text": "<r-b>命中，地面：</r-b><i-sb>+2 威力</i-sb>。变为<i-sb>飞行</i-sb>。前进或后退0-1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

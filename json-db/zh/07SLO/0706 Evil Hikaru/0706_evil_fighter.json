@@ -1,0 +1,32 @@
+{
+ "id": "0706",
+ "name": "Evil Hikaru",
+ "name_zh": "邪恶的光",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Vile Rage of the Ultimate Darkness",
+ "unique_ability_zh": "终极黑暗的邪恶暴怒",
+ "special_mechanic": "Evil Elements/Water/Earth/Wind/Fire",
+ "special_mechanic_zh": "邪恶元素[待核]/水/土/风/火",
+ "full_name": "Evil Hikaru",
+ "full_name_zh": "邪恶的光",
+ "title": "Bizarre Reflection",
+ "title_zh": "诡奇倒影",
+ "component_list": [
+  "070601b",
+  "070604",
+  "070604b",
+  "070605",
+  "070606",
+  "070607",
+  "070608",
+  "070609",
+  "070610",
+  "070695",
+  "070696",
+  "070697",
+  "070698",
+  "070699"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "030412",
+ "name": "Knight Form",
+ "name_zh": "骑士形态",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "Transform": {
+   "range": "+0",
+   "power": "+0",
+   "priority": "-2",
+   "guard": "+3"
+  },
+  "Stabilize": {
+   "range": "+0",
+   "power": "+0",
+   "priority": "+0",
+   "guard": "+0"
+  },
+  "Exceed": {
+   "range": "+0~1",
+   "power": "+1",
+   "priority": "+0",
+   "guard": "+0"
+  }
+ },
+ "effects": {
+  "Transform": [],
+  "Stabilize": [
+   {
+    "timing": "Reveal",
+    "condition": "Range 1~2",
+    "effect": "+2 Guard, Armor 1",
+    "text": "<gy-b>展示，距离 1~2：</gy-b> <i-sb>+2 韧性</i-sb>，<b>护甲 1</b>。"
+   }
+  ],
+  "Exceed": []
+ },
+ "source": "Official Card (TTS Mod)"
+}

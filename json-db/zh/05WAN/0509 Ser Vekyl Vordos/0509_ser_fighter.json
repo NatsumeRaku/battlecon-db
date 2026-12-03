@@ -1,0 +1,25 @@
+{
+ "id": "0509",
+ "name": "Ser Vekyl Vordos",
+ "name_zh": "维凯尔",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "ETERNAL SERVITUDE",
+ "unique_ability_zh": "永恒侍奉",
+ "special_mechanic": "Wisps",
+ "special_mechanic_zh": "魂奴",
+ "component_list": [
+  "050901b",
+  "050904",
+  "050904b",
+  "050905",
+  "050906",
+  "050907",
+  "050908",
+  "050909",
+  "050910",
+  "050980",
+  "050998",
+  "050999"
+ ]
+}

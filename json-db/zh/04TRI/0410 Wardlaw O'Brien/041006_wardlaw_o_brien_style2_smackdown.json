@@ -1,0 +1,23 @@
+{
+ "id": "041006",
+ "name": "Smackdown",
+ "name_zh": "重摔",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-3. -1 Power per space the Opponent moved this way",
+   "text": "<r-b>命中，可选：</r-b>推动 1-3。对手以此方式每移动 1 格，<i-sb>-1 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

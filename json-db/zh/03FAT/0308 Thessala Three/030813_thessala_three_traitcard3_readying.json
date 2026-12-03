@@ -1,0 +1,35 @@
+{
+ "id": "030813",
+ "name": "Readying",
+ "name_zh": "蓄势",
+ "category": "Trait Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“更快，对，我需要更快……”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "effect": "+1 Priority",
+   "text": "<i-sb>+1 速度</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "+2 Priority",
+   "text": "<i-sb>+2 速度</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "effect": "+4 Priority",
+   "text": "<i-sb>+4 速度</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

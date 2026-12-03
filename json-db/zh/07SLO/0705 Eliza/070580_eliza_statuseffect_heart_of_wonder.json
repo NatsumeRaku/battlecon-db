@@ -1,0 +1,22 @@
+{
+ "id": "070580",
+ "name": "Heart of Wonder",
+ "name_zh": "奇景之心",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "070514",
+ "stats": {
+  "power": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You have +2 Power next beat.",
+   "text": "（下回合你获得 +2 威力。）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

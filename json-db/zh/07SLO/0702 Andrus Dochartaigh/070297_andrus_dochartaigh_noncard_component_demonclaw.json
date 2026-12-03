@@ -1,0 +1,11 @@
+{
+ "id": "070297",
+ "name": "Demonclaw",
+ "name_zh": "魔爪",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>+2 Power</i-sb>, \"Hit: <i-sb>+1 Priority</i-sb> next beat.\"",
+ "source": "Official Card (TTS Mod)"
+}

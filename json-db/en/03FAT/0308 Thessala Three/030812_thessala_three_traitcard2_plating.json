@@ -1,0 +1,40 @@
+{
+ "id": "030812",
+ "name": "Plating",
+ "category": "Trait Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“Nothing can stop me now!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "effect": "+2 Guard",
+   "text": "<i-sb>+2 Guard</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "+2 Guard",
+   "text": "<i-sb>+2 Guard</i-sb>, <b>Armor 1</b>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "Armor 1",
+   "text": "<i-sb>+2 Guard</i-sb>, <b>Armor 1</b>"
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "effect": "+2 Guard, Armor 2, you cannot be Pushed or Pulled",
+   "text": "<i-sb>+2 Guard</i-sb>, <b>Armor 2</b>, you cannot be Pushed or Pulled."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

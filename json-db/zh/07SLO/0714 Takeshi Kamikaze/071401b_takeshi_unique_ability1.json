@@ -1,0 +1,23 @@
+{
+ "id": "071401b",
+ "name": "ARMED TO THE TEETH",
+ "name_zh": "武装到牙齿",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Select one Weapon and activate it. The rest are inactive",
+   "text": "<b>初始设置：</b>选择 1 张武器并激活它。其余武器未激活。"
+  },
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "effect": "Trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat)",
+   "text": "<p-b>当你被眩晕时，</p-b>移除所有已激活武器。然后激活 1 张武器（每回合你只能被眩晕 1 次）。",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases."
+}

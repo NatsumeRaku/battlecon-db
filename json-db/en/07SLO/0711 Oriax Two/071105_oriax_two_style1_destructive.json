@@ -1,0 +1,21 @@
+{
+ "id": "071105",
+ "name": "Destructive",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "your attack hit, Range 1~2",
+   "effect": "Deactivate all active Deities",
+   "text": "<bl-b>After, your attack hit, Range 1~2:</bl-b> Deactivate all active <i-sb>Deities</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

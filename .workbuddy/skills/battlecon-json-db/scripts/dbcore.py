@@ -16,7 +16,7 @@ ROOT_ORDER = [
 ]
 ORDERS = {
     'root': ROOT_ORDER,
-    'stats': ['range', 'power', 'speed', 'guard', 'gold_cost'],
+    'stats': ['range', 'power', 'priority', 'guard', 'gold_cost'],
     'effects[]': ['timing', 'condition', 'effect', 'text', 'optional', 'background', 'notes'],
     'effects': ['active', 'inactive'],
     'flavor': ['active', 'inactive'],
@@ -30,7 +30,7 @@ CREST_VALUES = {
     '<purple-star>', '<black-spade>', '<green-club>', '<purple-diamond>',
     '<purple-heart>',
 }
-NA_KEYS = {'range', 'power', 'speed', 'guard'}
+NA_KEYS = {'range', 'power', 'priority', 'guard'}
 LINKED_SIDES = {'face', 'back'}
 KIND_SHAPE = {'Token': 'Round', 'Marker': 'Square', 'Counter': 'Pentagon', 'Standup': 'Arch'}
 TIMING_EN = {

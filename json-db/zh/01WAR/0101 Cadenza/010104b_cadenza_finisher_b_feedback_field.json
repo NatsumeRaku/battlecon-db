@@ -1,0 +1,33 @@
+{
+ "id": "010104b",
+ "name": "Feedback Field",
+ "name_zh": "反馈力场",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"释放奇术电池。\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 5",
+   "text": "<b>护甲 5</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power per prevented damage",
+   "text": "<r-b>命中：</r-b>你的护甲每防止一点伤害，<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

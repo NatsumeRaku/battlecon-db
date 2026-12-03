@@ -1,0 +1,33 @@
+{
+ "id": "070104",
+ "name": "Devastation Now",
+ "name_zh": "即刻毁灭",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "1<initiative>",
+  "guard": 0
+ },
+ "flavor": "「世界已疲惫不堪。印第尼斯要求你们这类重负得到安息。」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>护甲 1</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "For the rest of the duel, +4 Power and gain “Start: Suffer Chip 2.”",
+   "text": "<bl-b>后置：</bl-b>本场对决剩余时间内，获得 <i-sb>+4 威力</i-sb> 与「<g-b>开始：</g-b>承受 <i-sb>削命 2</i-sb>」。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

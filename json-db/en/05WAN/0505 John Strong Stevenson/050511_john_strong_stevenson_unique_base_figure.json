@@ -1,0 +1,27 @@
+{
+ "id": "050511",
+ "name": "Figure",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The opponent cannot Advance past you",
+   "text": "The opponent cannot Advance past you."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Close 2",
+   "text": "<bl-b>After:</bl-b> Close 2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

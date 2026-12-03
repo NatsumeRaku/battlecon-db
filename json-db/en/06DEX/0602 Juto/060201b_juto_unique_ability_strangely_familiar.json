@@ -1,0 +1,15 @@
+{
+ "id": "060201b",
+ "name": "Strangely Familiar",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Add your 7 Unique Bases to your hand. You do not have Standard Bases",
+   "text": "<b>Setup:</b> Add your 7 Unique Bases to your hand. You do not have Standard Bases."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Juto uses 7 Unique Bases from other fighters in War of Indines! Use their strengths to offset your weaker Styles and show them who's the best familiar in town!"
+}

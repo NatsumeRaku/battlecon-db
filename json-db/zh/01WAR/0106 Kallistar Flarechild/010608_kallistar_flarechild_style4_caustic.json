@@ -1,0 +1,28 @@
+{
+ "id": "010608",
+ "name": "Caustic",
+ "name_zh": "苛蚀",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Elemental",
+   "effect": "Ignore Guard",
+   "text": "<g-b>开始，元素：</g-b> <b>无视韧性</b>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "Human",
+   "effect": "Armor 2",
+   "text": "<g-b>开始，人形：</g-b> <b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "070604b",
+ "name": "Four Disasters",
+ "name_zh": "四灾",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「什么都没来！」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Evil Elements. +2 Power per Evil Element regained this way",
+   "text": "<r-b>命中：</r-b>回收所有 <i-sb>邪恶元素</i-sb>。以此方式每回收 1 个 <i-sb>邪恶元素</i-sb>就 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

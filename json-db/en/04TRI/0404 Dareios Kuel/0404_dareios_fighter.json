@@ -4,12 +4,14 @@
  "category": "Fighter",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "DIPSOMANIA",
+ "special_mechanic": "Drink",
  "full_name": "Dareios Kuel",
  "title": "Wandering Brewmaster",
  "component_list": [
   "040401b",
+  "040404",
+  "040404b",
   "040405",
-  "040405b",
   "040406",
   "040407",
   "040408",
@@ -20,7 +22,6 @@
   "040413",
   "040414",
   "040415",
-  "040416",
   "040499"
  ]
 }

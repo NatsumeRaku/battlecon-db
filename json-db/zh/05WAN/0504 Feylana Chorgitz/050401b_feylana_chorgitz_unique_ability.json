@@ -1,0 +1,41 @@
+{
+ "id": "050401b",
+ "name": "REGULATION LIMITER",
+ "name_zh": "规则限制器",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Both Unique Bases begin in your hand. The Geas Pile is empty",
+   "text": "<b>初始设置：</b>两个专属招式起手置于你手中。<i-sb>缚约区</i-sb>为空。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "Limited Ante",
+   "effect": "Put a Base from your hand into the Geas Pile",
+   "text": "<o-b>限定投注：</o-b>将你手中的 1 张招式放入<i-sb>缚约区</i-sb>。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Conviction: You have Conviction if the opponent's attack contains copy of a card in your Geas Pile",
+   "text": "<i-sb>信念</i-sb>：若对手的攻击中包含你<i-sb>缚约区</i-sb>中某张牌的副本，你拥有<i-sb>信念</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power per card in the Geas Pile",
+   "text": "<gy-b>展示：</gy-b><i-sb>缚约区</i-sb>中每有 1 张牌就<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "effect": "Spend 2 life to pick up all cards in the Geas Pile. Return any opponents' cards in your hand to their owners",
+   "text": "<g-b>结束，可选：</g-b>支付 2 生命以拿起<i-sb>缚约区</i-sb>中的所有牌。将你手中属于对手的牌归还其主人。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Feylana has a Geas Pile that can hold any number of Bases. By locking up her own Bases in this pile, she gains increased power."
+}

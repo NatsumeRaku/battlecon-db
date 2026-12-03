@@ -1,0 +1,30 @@
+{
+ "id": "030609",
+ "name": "Incinerating",
+ "name_zh": "焚化",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 3 Firepower for Ignore Guard and Ignore Armor",
+   "text": "<r-b>命中，可选：</r-b>支付 <i-sb>3 火力</i-sb>来获得<i-sb>无视韧性</i-sb>与<i-sb>无视护甲</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Spend 1~2 Firepower for Push 1 each",
+   "text": "<r-b>伤害，可选：</r-b>支付 <i-sb>1~2 火力</i-sb>，每点推动 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

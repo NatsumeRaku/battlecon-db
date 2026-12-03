@@ -1,0 +1,27 @@
+{
+ "id": "011004b",
+ "name": "Stasis Charge",
+ "name_zh": "静滞充能[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": "3<initiative>",
+  "guard": 4
+ },
+ "flavor": "「静滞力场，启动！」",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent would perform a trigger",
+   "effect": "Prevent that trigger and regain a Time",
+   "text": "每当对手将执行一次触发时，阻止该触发并回收 <i-sb>1 时间</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

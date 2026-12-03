@@ -1,0 +1,22 @@
+{
+ "id": "070806",
+ "name": "Shocking",
+ "name_zh": "电击",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power and +2 Priority for each Scouter on or adjacent to the Opponent",
+   "text": "<gy-b>展示：</gy-b>每有 1 个位于对手所在格或相邻格的 <i-sb>侦察器</i-sb>，就获得 <i-sb>+1 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

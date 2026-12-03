@@ -1,0 +1,28 @@
+{
+ "id": "010808",
+ "name": "Portal",
+ "name_zh": "门径",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Avoid attacks from Opponents on the opposite side of the Gate",
+   "text": "回避<i-sb>门径</i-sb>另一侧对手的攻击。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport to any space. Shift the Gate 0-6",
+   "text": "<g-b>结束：</g-b>瞬移至任意一格。转移<i-sb>门径</i-sb> 0-6。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

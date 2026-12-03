@@ -1,0 +1,29 @@
+{
+ "id": "011609",
+ "name": "Wave",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+2~4",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-2",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Shift Juto 1-6 towards the edge of the arena behind the Opponent",
+   "text": "<bl-b>After, Optional:</bl-b> Shift <i-sb>Juto</i-sb> 1-6 towards the edge of the arena behind the Opponent.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

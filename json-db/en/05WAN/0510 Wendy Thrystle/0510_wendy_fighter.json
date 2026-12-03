@@ -1,0 +1,24 @@
+{
+ "id": "0510",
+ "name": "Wendy",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "AIR SUPPORT",
+ "special_mechanic": "Target",
+ "full_name": "Wendy Thrystle",
+ "component_list": [
+  "051001b",
+  "051004",
+  "051004b",
+  "051005",
+  "051006",
+  "051007",
+  "051008",
+  "051009",
+  "051010",
+  "051096",
+  "051097",
+  "051098",
+  "051099"
+ ]
+}

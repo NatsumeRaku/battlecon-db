@@ -1,0 +1,27 @@
+{
+ "id": "040909",
+ "name": "Quake",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<bl-b>Before:</bl-b> Retreat 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

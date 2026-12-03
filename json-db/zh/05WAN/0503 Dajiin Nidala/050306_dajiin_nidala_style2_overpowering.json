@@ -1,0 +1,28 @@
+{
+ "id": "050306",
+ "name": "Overpowering",
+ "name_zh": "压倒",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+2",
+  "priority": "-3",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1. You cannot be Pushed or Pulled",
+   "text": "<b>护甲 1</b>。你不能被推动或拉动。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Wish anted",
+   "effect": "The opponent cannot Advance or Retreat",
+   "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b>对手不能前进或后退。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

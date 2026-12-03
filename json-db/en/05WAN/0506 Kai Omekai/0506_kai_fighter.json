@@ -4,18 +4,18 @@
  "category": "Fighter",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "PUZZLING BOX",
- "special_mechanic": "Functions",
+ "special_mechanic": "Functions/Perplexed",
  "full_name": "Kai Omekai",
  "title": "Puzzle Box Maker",
  "component_list": [
   "050601b",
+  "050604",
+  "050604b",
   "050605",
-  "050605b",
   "050606",
   "050607",
-  "050608",
+  "050609",
   "050610",
-  "050611",
   "050699"
  ]
 }

@@ -1,0 +1,34 @@
+{
+ "id": "021107",
+ "name": "Vengeful",
+ "name_zh": "雪恨",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot be Pushed or Pulled",
+   "text": "你不能被推动或拉动。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置：</bl-b>前进 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 Vengeance",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>2 报仇</i-sb>。"
+  }
+ ],
+ "source": "Official Card"
+}

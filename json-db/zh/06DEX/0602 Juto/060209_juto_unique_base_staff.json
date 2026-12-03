@@ -1,0 +1,22 @@
+{
+ "id": "060209",
+ "name": "Staff",
+ "name_zh": "法杖",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 4,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1",
+   "text": "<r-b>命中：</r-b>推动 1。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "021511",
+ "name": "Bookie",
+ "category": "Mercenary Card",
+ "crest": "",
+ "stats": {
+  "gold_cost": 2
+ },
+ "flavor": "\"Who's ready to make some money?! Come place your bets against the Mercenary King!\"",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "[blank]",
+   "effect": "Regain 1 Gold",
+   "text": "<g-b>End, hit the Opponent:</g-b> Regain 1 <i><i-sb>Gold</i-sb></i>."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "050315",
+ "name": "Change My Past!",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Time and space bend before my might!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Pick up your discard piles and attack pair. Set a new attack pair",
+   "text": "<i-sb>Granted:</i-sb> Pick up your discard piles and attack pair. Set a new attack pair."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

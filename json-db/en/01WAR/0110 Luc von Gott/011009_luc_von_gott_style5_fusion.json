@@ -1,0 +1,27 @@
+{
+ "id": "011009",
+ "name": "Fusion",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-2",
+   "text": "<r-b>Hit:</r-b> Push 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "the Opponent on an edge of the arena",
+   "effect": "Chip 2",
+   "text": "<r-b>Hit, the Opponent on an edge of the arena:</r-b> <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "040710",
+ "name": "Teeth",
+ "name_zh": "獠牙",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Rend, then flip it to its Consume side",
+   "text": "<r-b>命中：</r-b>回收 1 个<i-sb>撕裂</i-sb>，然后将其翻面至<i-sb>吞噬</i-sb>面。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

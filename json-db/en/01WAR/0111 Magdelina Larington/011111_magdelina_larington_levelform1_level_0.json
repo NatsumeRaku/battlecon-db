@@ -1,0 +1,21 @@
+{
+ "id": "011111",
+ "name": "Level 0",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "flavor": "“Avenlia, hear my prayer.”",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 2 Trance to Level Up",
+   "text": "Recycle: Spend 2 <i-sb>Trance</i-sb> to <i-sb>Level Up</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "030808",
+ "name": "Tempered",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+1 Power per Trait with 3+ Trackers on it",
+   "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per <b>Trait</b> with <i-sb>3+ Trackers</i-sb> on it."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "050280",
+ "name": "Daring Gamble",
+ "name_zh": "冒险赌博",
+ "category": "Status Effect",
+ "origin_crest": "<green-tri-down>",
+ "produced_by": "050208",
+ "stats": {
+  "power": "+2",
+  "priority": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If you reveal the named Style next beat, you have +2 Power and +1 Priority",
+   "text": "（若你下回合展示指定风格，你获得 +2 威力和 +1 速度。）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

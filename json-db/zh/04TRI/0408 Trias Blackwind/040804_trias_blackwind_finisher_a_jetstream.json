@@ -1,0 +1,40 @@
+{
+ "id": "040804",
+ "name": "Jetstream",
+ "name_zh": "急流",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「觉得『喘不过气』？哈哈哈！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Ignore Priority penalties applied by your Unique Ability",
+   "text": "<gy-b>展示：</gy-b><i-sb>无视</i-sb>你的特技施加的速度惩罚。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Trash an Embellishment to Advance 3",
+   "text": "<bl-b>前置，可选：</bl-b>移除 1 个<i-sb>饰彩</i-sb>以前进 3。",
+   "optional": true
+  },
+  {
+   "timing": "Before",
+   "condition": "Range 1~3",
+   "effect": "Trash any number of Embellishments for +2 Power each",
+   "text": "<bl-b>前置，距离 1~3：</bl-b>移除任意数量的<i-sb>饰彩</i-sb>，每个获得<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040804b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

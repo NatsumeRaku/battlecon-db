@@ -1,0 +1,32 @@
+{
+ "id": "030404",
+ "name": "Limit Exceed",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "Prepare to be star-struck!",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For the rest of the duel, gain “Reveal: Apply your Facade's Exceed to your attack.”",
+   "text": "<r-b>Hit:</r-b> For the rest of the duel, gain “<gy-b>Reveal:</gy-b> Apply your <i-sb>Facade</i-sb>'s <i-sb>Exceed</i-sb> to your attack.”"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

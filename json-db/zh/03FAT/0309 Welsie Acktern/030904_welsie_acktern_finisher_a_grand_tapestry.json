@@ -1,0 +1,33 @@
+{
+ "id": "030904",
+ "name": "Grand Tapestry",
+ "name_zh": "宏伟织锦",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": 8,
+  "guard": 0
+ },
+ "flavor": "旧习难改。",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent discards all Styles and Bases from their hand",
+   "text": "<r-b>命中：</r-b>对手弃置手牌中所有风格与招式。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030904b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

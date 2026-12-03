@@ -1,0 +1,27 @@
+{
+ "id": "030804b",
+ "name": "Slaughterhouse",
+ "name_zh": "屠宰场",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "flavor": "孱弱的生物，你正合我意！",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Deplete all Trackers on a Trait. Gain its 4+ Tracker bonus (regardless of how many Trackers were depleted)",
+   "text": "<p-b>展示：</p-b>耗尽某一<b>特性</b>上的所有<b>追踪器</b>。获得其 <i-sb>4 个以上追踪器</i-sb>加成（无论耗尽了几个<b>追踪器</b>）。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030804"
+ },
+ "source": "Official Card (TTS Mod)"
+}

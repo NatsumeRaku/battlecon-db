@@ -1,0 +1,17 @@
+{
+ "id": "050314",
+ "name": "Grant Me Toughness!",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"With this power, none can stop you!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, Armor 3",
+   "text": "<i-sb>Granted:</i-sb> <b>Stun Immunity</b>, <b>Armor 3</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "040307",
+ "name": "Rising",
+ "name_zh": "升腾",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 2",
+   "text": "<bl-b>前置：</bl-b>前进 2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

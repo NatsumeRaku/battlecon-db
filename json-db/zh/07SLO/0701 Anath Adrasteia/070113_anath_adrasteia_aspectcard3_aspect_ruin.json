@@ -1,0 +1,29 @@
+{
+ "id": "070113",
+ "name": "Aspect of Ruin",
+ "name_zh": "废墟面相",
+ "category": "Aspect Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "flavor": "「我要将你化为废墟！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "Range 3+",
+   "effect": "This attack does not hit",
+   "text": "<bl-b>前置，距离 3+：</bl-b>本次攻击不命中。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

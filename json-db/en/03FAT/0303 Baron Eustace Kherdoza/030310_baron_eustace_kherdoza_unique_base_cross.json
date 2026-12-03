@@ -1,0 +1,27 @@
+{
+ "id": "030310",
+ "name": "Cross",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

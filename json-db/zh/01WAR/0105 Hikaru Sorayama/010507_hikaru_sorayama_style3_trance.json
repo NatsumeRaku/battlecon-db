@@ -1,0 +1,28 @@
+{
+ "id": "010507",
+ "name": "Trance",
+ "name_zh": "凝神",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate bonuses from Elements and return the anted Elements to your supply",
+   "text": "<gy-b>展示：</gy-b>取消<i-sb>元素</i-sb>带来的强化，并将已投注的<i-sb>元素</i-sb>返还至你的供给区。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain an Element",
+   "text": "<g-b>结束：</g-b>回收 <i-sb>1 元素</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

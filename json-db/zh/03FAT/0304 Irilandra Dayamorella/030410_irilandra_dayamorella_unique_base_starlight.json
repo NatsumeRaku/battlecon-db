@@ -1,0 +1,22 @@
+{
+ "id": "030410",
+ "name": "Starlight!",
+ "name_zh": "星光！",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Gain bonuses based on your active Facade",
+   "text": "<gy-b>展示：</gy-b>根据你当前激活的<i-sb>表相</i-sb>获得加成：<br>• <i-sb>魔法</i-sb>：<i-sb>+1 速度</i-sb>。<br>• <i-sb>骑士</i-sb>：<i-sb>+2 威力</i-sb>，<i-sb>-2 速度</i-sb>，<i-sb>+2 韧性</i-sb>。<br>• <i-sb>宇宙</i-sb>：<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

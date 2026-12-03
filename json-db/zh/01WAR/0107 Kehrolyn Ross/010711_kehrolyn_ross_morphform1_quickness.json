@@ -1,0 +1,20 @@
+{
+ "id": "010711",
+ "name": "Quickness",
+ "name_zh": "迅捷",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "priority": "+2"
+ },
+ "flavor": "「那便起舞吧。」",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

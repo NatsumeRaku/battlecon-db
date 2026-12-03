@@ -1,0 +1,27 @@
+{
+ "id": "071006",
+ "name": "Royal",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Armor 2 next beat",
+   "text": "<r-b>Hit:</r-b> <b>Armor 2</b> next beat."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "+1 Power next beat",
+   "text": "<bl-b>After:</bl-b> <i-sb>+1 Power</i-sb> next beat."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

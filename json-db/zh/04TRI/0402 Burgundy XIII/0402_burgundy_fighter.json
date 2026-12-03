@@ -1,0 +1,29 @@
+{
+ "id": "0402",
+ "name": "Burgundy XIII",
+ "name_zh": "勃艮第十二世",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "COLOR BURN",
+ "unique_ability_zh": "色彩灼烧",
+ "special_mechanic": "Paint",
+ "special_mechanic_zh": "颜料",
+ "title": "The Color Out of Space",
+ "title_zh": "星之彩[待核]",
+ "component_list": [
+  "040201b",
+  "040204",
+  "040204b",
+  "040205",
+  "040206",
+  "040207",
+  "040208",
+  "040209",
+  "040210",
+  "040298",
+  "040299"
+ ]
+}

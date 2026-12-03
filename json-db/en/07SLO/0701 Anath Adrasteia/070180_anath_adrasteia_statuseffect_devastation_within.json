@@ -1,0 +1,21 @@
+{
+ "id": "070180",
+ "name": "Devastation Within",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "070104",
+ "stats": {
+  "power": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+3 Power next beat.",
+   "text": "(+3 Power next beat.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

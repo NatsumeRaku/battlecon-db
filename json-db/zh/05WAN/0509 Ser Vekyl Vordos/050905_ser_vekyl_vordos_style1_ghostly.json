@@ -1,0 +1,22 @@
+{
+ "id": "050905",
+ "name": "Ghostly",
+ "name_zh": "幽灵般",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1-2 if the opponent is on a Wisp. Pull 1 if the opponent is adjacent to a Wisp",
+   "text": "<bl-b>前置：</bl-b>若对手位于<i-sb>魂奴</i-sb>上，拉动 1-2。若对手与<i-sb>魂奴</i-sb>相邻，拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

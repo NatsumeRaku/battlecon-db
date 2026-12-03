@@ -1,0 +1,33 @@
+{
+ "id": "0408",
+ "name": "Trias",
+ "name_zh": "特里亚斯",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "EMBELLISH",
+ "unique_ability_zh": "饰彩",
+ "special_mechanic": "Embellishment",
+ "special_mechanic_zh": "饰品",
+ "full_name": "Trias Blackwind",
+ "full_name_zh": "特里亚斯·黑风",
+ "title": "The One and Only",
+ "title_zh": "举世无双[待核]",
+ "component_list": [
+  "040801b",
+  "040804",
+  "040804b",
+  "040805",
+  "040806",
+  "040807",
+  "040808",
+  "040809",
+  "040810",
+  "040811",
+  "040812",
+  "040813",
+  "040899"
+ ]
+}

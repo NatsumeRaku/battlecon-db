@@ -1,0 +1,27 @@
+{
+ "id": "010805",
+ "name": "Hunter's",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Opponent on or adjacent to the Gate",
+   "effect": "+2 Power",
+   "text": "<gy-b>Reveal, Opponent on or adjacent to the Gate:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Opponent on or adjacent to the Gate",
+   "effect": "+2 Priority",
+   "text": "<gy-b>Reveal, Opponent on or adjacent to the Gate:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

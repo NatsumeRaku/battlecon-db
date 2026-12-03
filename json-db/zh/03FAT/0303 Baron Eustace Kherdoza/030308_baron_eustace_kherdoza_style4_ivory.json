@@ -1,0 +1,22 @@
+{
+ "id": "030308",
+ "name": "Ivory",
+ "name_zh": "象牙",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置：</bl-b>前进 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

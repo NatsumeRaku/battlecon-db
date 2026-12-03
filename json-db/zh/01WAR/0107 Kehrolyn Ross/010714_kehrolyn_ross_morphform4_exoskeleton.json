@@ -1,0 +1,20 @@
+{
+ "id": "010714",
+ "name": "Exoskeleton",
+ "name_zh": "重铠",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "guard": "+2"
+ },
+ "flavor": "「一尊雕像，坚不可摧，强大无匹。」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

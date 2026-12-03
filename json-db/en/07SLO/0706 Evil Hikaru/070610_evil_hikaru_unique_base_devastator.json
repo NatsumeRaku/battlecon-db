@@ -1,0 +1,27 @@
+{
+ "id": "070610",
+ "name": "Devastator",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances past you",
+   "effect": "This attack does not hit",
+   "text": "<p-b>When</p-b> the Opponent Advances past you, this attack does not hit."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot Advance or Retreat. You cannot be Pushed or Pulled. This attack's Range includes Range 4",
+   "text": "You cannot Advance or Retreat. You cannot be Pushed or Pulled. This attack's Range includes Range 4."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

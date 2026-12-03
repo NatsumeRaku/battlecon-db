@@ -1,0 +1,19 @@
+{
+ "id": "021881",
+ "name": "Knuckle Cross",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "021813",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, the Opponent is Vulnerable.",
+   "text": "(Next beat, the Opponent is Vulnerable.)"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

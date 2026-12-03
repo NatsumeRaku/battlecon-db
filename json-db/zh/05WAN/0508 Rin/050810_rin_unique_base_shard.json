@@ -1,0 +1,22 @@
+{
+ "id": "050810",
+ "name": "SHARD",
+ "name_zh": "冰棱",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Choose One",
+   "effect": "Chip 2 if you have 2+ Frost. Regain a Frost",
+   "text": "<r-b>命中，二选一：</r-b>若你拥有 2+ <i-sb>冻霜</i-sb>，<b>削命 2</b>。回收 1 个<i-sb>冻霜</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

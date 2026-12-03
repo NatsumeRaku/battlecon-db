@@ -1,0 +1,29 @@
+{
+ "id": "060208",
+ "name": "Whirlpool",
+ "name_zh": "漩涡",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<g-b>开始：</g-b>拉动 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-4",
+   "text": "<bl-b>后置，可选：</bl-b>前进或后退 1-4。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

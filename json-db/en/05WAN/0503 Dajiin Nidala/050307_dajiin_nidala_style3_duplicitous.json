@@ -1,0 +1,39 @@
+{
+ "id": "050307",
+ "name": "Duplicitous",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Wish anted",
+   "effect": "Stun Immunity",
+   "text": "<gy-b>Reveal, <i-sb>Wish anted</i-sb>:</gy-b> <b>Stun Immunity</b> and <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Wish anted",
+   "effect": "+2 Power",
+   "text": "<gy-b>Reveal, <i-sb>Wish anted</i-sb>:</gy-b> <b>Stun Immunity</b> and <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Powerless",
+   "effect": "+3 Guard",
+   "text": "<gy-b>Reveal, <i-sb>Powerless</i-sb>:</gy-b> <i-sb>+3 Guard</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

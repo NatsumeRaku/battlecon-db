@@ -1,0 +1,28 @@
+{
+ "id": "010306",
+ "name": "Vapid",
+ "name_zh": "索然",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-2",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "the Opponent is not stunned",
+   "effect": "Chip 2",
+   "text": "<r-b>伤害，对手未被眩晕：</r-b> <b>削命 2</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

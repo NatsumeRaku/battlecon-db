@@ -1,0 +1,19 @@
+{
+ "id": "011480",
+ "name": "Shattered",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "011407",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, Ignore Guard.",
+   "text": "(Next beat, Ignore Guard.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

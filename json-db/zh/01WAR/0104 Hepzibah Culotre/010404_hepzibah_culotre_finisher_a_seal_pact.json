@@ -1,0 +1,33 @@
+{
+ "id": "010404",
+ "name": "Seal the Pact",
+ "name_zh": "封印契约[待核]",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "0<initiative>",
+  "guard": 2
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "For the rest of the duel, gain “Ante: Trash 2 Force to activate a Pact.”",
+   "text": "<bl-b>后置：</bl-b>本场对决剩余时间内，获得「<o-b>投注：</o-b>移除 2 能量来激活 1 个契约。」"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

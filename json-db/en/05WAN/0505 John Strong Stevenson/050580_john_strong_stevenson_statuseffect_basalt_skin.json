@@ -1,0 +1,19 @@
+{
+ "id": "050580",
+ "name": "Basalt Skin",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "050504",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(Stoneskin provides you with Armor 3, instead of the usual 2).",
+   "text": "(Stoneskin provides you with Armor 3, instead of the usual 2)."
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

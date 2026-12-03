@@ -1,0 +1,11 @@
+{
+ "id": "011098",
+ "name": "Time",
+ "name_zh": "时间",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 2,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

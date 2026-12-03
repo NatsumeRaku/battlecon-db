@@ -1,0 +1,11 @@
+{
+ "id": "051098",
+ "name": "Target A",
+ "name_zh": "目标 A",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

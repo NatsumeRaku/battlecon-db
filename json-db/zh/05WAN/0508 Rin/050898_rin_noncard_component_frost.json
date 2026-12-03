@@ -1,0 +1,11 @@
+{
+ "id": "050898",
+ "name": "Frost",
+ "name_zh": "冻霜",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 5,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

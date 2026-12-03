@@ -1,0 +1,28 @@
+{
+ "id": "040709",
+ "name": "Insatiable",
+ "name_zh": "无餍",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit at Range 1",
+   "effect": "Stun Immunity",
+   "text": "<p-b>当</p-b>你在距离 1 被命中时，<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 3",
+   "text": "<g-b>开始：</g-b>前进 3。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

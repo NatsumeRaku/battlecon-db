@@ -1,0 +1,32 @@
+{
+ "id": "020204",
+ "name": "Hail the King",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"There will be no retreat! Now die with honor!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 6",
+   "text": "<b>Armor 6</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-5. +1 Power per space moved. +1 Power per damage prevented by your Armor",
+   "text": "<bl-b>Before:</bl-b> Advance 1-5. <i-sb>+1 Power</i-sb> per space moved. <i-sb>+1 Power</i-sb> per damage prevented by your Armor."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "020204b"
+ },
+ "source": "Official Card"
+}

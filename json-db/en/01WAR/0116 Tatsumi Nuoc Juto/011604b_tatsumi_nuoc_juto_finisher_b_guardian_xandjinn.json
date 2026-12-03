@@ -1,0 +1,32 @@
+{
+ "id": "011604b",
+ "name": "Guardian Xandjinn",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "0~1",
+  "power": 6,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Rise from the waves, Xandjinn!\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard, Check Range from Juto (this attack does not hit if Juto is not in the arena)",
+   "text": "Ignore Guard, Check Range from <i-sb>Juto</i-sb> (this attack does not hit if <i-sb>Juto</i-sb> is not in the arena)."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Shift Juto 1-6",
+   "text": "Shift <i-sb>Juto</i-sb> 1-6."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

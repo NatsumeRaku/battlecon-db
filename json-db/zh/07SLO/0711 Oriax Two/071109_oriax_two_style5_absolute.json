@@ -1,0 +1,34 @@
+{
+ "id": "071109",
+ "name": "Absolute",
+ "name_zh": "绝对",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Lose all Armor",
+   "text": "<bl-b>后置：</bl-b>失去所有 <i-sb>护甲</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<g-b>结束：</g-b>前进 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

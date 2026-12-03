@@ -1,0 +1,27 @@
+{
+ "id": "040904",
+ "name": "Mage Hunter",
+ "name_zh": "猎法师",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "X",
+  "power": 9,
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "「这场战斗只有一种结局！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is on the Staff",
+   "text": "X 位于<i-sb>法杖</i-sb>上。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040904b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

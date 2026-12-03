@@ -1,0 +1,29 @@
+{
+ "id": "0301",
+ "name": "Alumis",
+ "name_zh": "阿露米丝",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Shadow Manipulation",
+ "unique_ability_zh": "暗影操控",
+ "special_mechanic": "Shadow",
+ "special_mechanic_zh": "暗影",
+ "title": "Shadow Puppeteer",
+ "title_zh": "影偶师",
+ "component_list": [
+  "030101b",
+  "030104",
+  "030104b",
+  "030105",
+  "030106",
+  "030107",
+  "030108",
+  "030109",
+  "030110",
+  "030198",
+  "030199"
+ ]
+}

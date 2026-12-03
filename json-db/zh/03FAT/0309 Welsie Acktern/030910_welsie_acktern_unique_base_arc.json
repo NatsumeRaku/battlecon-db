@@ -1,0 +1,35 @@
+{
+ "id": "030910",
+ "name": "Arc",
+ "name_zh": "时弧",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>无视护甲</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "this attack was swapped in from your Discard Piles",
+   "effect": "+2 Power",
+   "text": "<g-b>开始，此攻击是从你的弃牌堆中换入的：</g-b> <i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>后置，可选：</bl-b>前进或后退 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

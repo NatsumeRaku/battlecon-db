@@ -1,0 +1,29 @@
+{
+ "id": "070404",
+ "name": "Fatal Descent",
+ "name_zh": "致命坠落",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": 5,
+  "power": 8,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "灵魂之井在向你召唤！",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Range 5",
+   "effect": "The Opponent cannot Advance or Retreat",
+   "text": "对手不能前进或后退。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

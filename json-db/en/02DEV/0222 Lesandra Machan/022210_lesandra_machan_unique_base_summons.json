@@ -1,0 +1,21 @@
+{
+ "id": "022210",
+ "name": "Summons",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "[blank]",
+   "effect": "Push or Pull 2",
+   "text": "<bl-b>After, Optional:</bl-b> Push or Pull 2."
+  }
+ ],
+ "source": "Official Card"
+}

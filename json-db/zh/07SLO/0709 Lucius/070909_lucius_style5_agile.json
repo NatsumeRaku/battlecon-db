@@ -1,0 +1,28 @@
+{
+ "id": "070909",
+ "name": "Agile",
+ "name_zh": "轻捷",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 2~3",
+   "text": "回避距离 2~3 的攻击。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<g-b>结束：</g-b>前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

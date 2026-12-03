@@ -1,0 +1,22 @@
+{
+ "id": "050408",
+ "name": "Serious",
+ "name_zh": "严肃",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "The opponent chooses a Base from your hand. Put that Base into the Geas Pile. You cannot pick up Bases from the Geas Pile this beat",
+   "text": "<bl-b>后置：</bl-b>对手从你手牌中选择 1 张招式。将该招式放入<i-sb>缚约区</i-sb>。本回合你不能从<i-sb>缚约区</i-sb>拿起招式。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "071217",
+ "name": "Onion Knight",
+ "name_zh": "洋葱骑士",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「？？？」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+1 Guard next beat per adjacent active Fate",
+   "text": "翻面：每有 1 个相邻的已激活 <i-sb>命运</i-sb>，下回合 <i-sb>+1 韧性</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

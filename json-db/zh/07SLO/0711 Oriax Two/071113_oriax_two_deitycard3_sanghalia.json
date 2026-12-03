@@ -1,0 +1,23 @@
+{
+ "id": "071113",
+ "name": "Sanghalia",
+ "name_zh": "桑格哈丽娅",
+ "category": "Deity Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<gy-b>展示：</gy-b><b>护甲 2</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Desperation",
+   "effect": "Regain 2 Life",
+   "text": "<r-b>命中，<i-sb>绝境</i-sb>：</r-b>回复 2 生命。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

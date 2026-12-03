@@ -1,0 +1,27 @@
+{
+ "id": "050909",
+ "name": "Ghost Form",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<r-b>Hit:</r-b> <b>Armor 2</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<g-b>End:</g-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "050111b",
+ "name": "Flying",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "effect": "Become Grounded",
+   "text": "<p-b>When you are stunned,</p-b> become <i-sb>Grounded</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The opponent has -1 Maximum Range (maximum range cannot be reduced below minimum range)",
+   "text": "The opponent has <b>-1 Maximum Range</b> (maximum range cannot be reduced below minimum range)."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Vulnerable (opponents ignore your Guard and Armor)",
+   "text": "<b>Vulnerable</b> (opponents ignore your Guard and Armor)."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050111"
+ },
+ "source": "Official Card (TTS Mod)"
+}

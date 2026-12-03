@@ -1,0 +1,22 @@
+{
+ "id": "040310",
+ "name": "Phoenix",
+ "name_zh": "凤凰",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Chip 1 per space the Opponent has moved",
+   "text": "<r-b>命中：</r-b>对手每移动 1 格就<b>削命 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

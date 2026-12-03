@@ -1,0 +1,28 @@
+{
+ "id": "071413",
+ "name": "Butter Knife",
+ "name_zh": "黄油刀",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>命中：</r-b>前进或后退 1。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "Range 3+",
+   "effect": "Trash this Weapon",
+   "text": "<r-b>伤害，距离 3+：</r-b>移除此 <i-sb>武器</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

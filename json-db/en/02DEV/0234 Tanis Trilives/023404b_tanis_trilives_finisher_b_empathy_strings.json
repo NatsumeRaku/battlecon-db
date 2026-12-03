@@ -1,0 +1,32 @@
+{
+ "id": "023404b",
+ "name": "Empathy Strings",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Things are looking grim for our heroes! Whatever shall they do!?\"",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "The attack's damage is inflicted on both you and the Opponent (instead of just you)",
+   "text": "<p-b>When you are hit,</p-b> the attack's damage is inflicted on both you and the Opponent (instead of just you)."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Your life cannot fall below 1. (You still take all damage dealt.)",
+   "text": "<b>Your life cannot fall below 1.</b> (You still take all damage dealt.)"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "023404"
+ },
+ "source": "Official Card"
+}

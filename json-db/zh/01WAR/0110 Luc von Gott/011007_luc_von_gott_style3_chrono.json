@@ -1,0 +1,22 @@
+{
+ "id": "011007",
+ "name": "Chrono",
+ "name_zh": "历时",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend any amount of Time for Close 1 each",
+   "text": "<g-b>开始：</g-b>支付任意数量的<i-sb>时间</i-sb>，每支付 1 就逼近 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

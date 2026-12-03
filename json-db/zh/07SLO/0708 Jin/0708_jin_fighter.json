@@ -1,0 +1,29 @@
+{
+ "id": "0708",
+ "name": "Jin",
+ "name_zh": "金",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Tactical Warfare",
+ "unique_ability_zh": "战术战",
+ "special_mechanic": "Scouter",
+ "special_mechanic_zh": "侦察器",
+ "full_name": "Jin",
+ "full_name_zh": "金",
+ "title": "The Dark King",
+ "title_zh": "暗黑之王",
+ "component_list": [
+  "070801b",
+  "070804",
+  "070804b",
+  "070805",
+  "070806",
+  "070807",
+  "070808",
+  "070809",
+  "070810",
+  "070898",
+  "070899"
+ ]
+}

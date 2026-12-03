@@ -1,0 +1,25 @@
+{
+ "id": "070514",
+ "name": "The Wonder",
+ "name_zh": "奇景",
+ "category": "Genre Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power next beat. Deactivate this Genre",
+   "text": "<r-b>命中，可选：</r-b>下回合 +2 <i-sb>威力</i-sb>。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Priority next beat. Deactivate this Genre",
+   "text": "<r-b>命中，可选：</r-b>下回合 +2 <i-sb>速度</i-sb>。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

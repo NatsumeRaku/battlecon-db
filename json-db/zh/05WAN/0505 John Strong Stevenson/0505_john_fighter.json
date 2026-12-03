@@ -1,0 +1,28 @@
+{
+ "id": "0505",
+ "name": "John",
+ "name_zh": "约翰",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "MARRIJANI CURSE",
+ "unique_ability_zh": "马里亚尼诅咒",
+ "special_mechanic": "Stoneskin",
+ "special_mechanic_zh": "石肤",
+ "full_name": "John Strong Stevenson",
+ "full_name_zh": "约翰·斯特朗·史蒂文森",
+ "title": "Adventurer, Explorer, Scholar",
+ "title_zh": "冒险家、探险家、学者[待核]",
+ "component_list": [
+  "050501b",
+  "050504",
+  "050504b",
+  "050505",
+  "050507",
+  "050508",
+  "050511",
+  "050580",
+  "050581",
+  "050598",
+  "050599"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "030708",
+ "name": "Locus",
+ "name_zh": "焦点",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "you Advanced past the Opponent",
+   "effect": "+4 Priority",
+   "text": "<p-b>展示，你前进越过了对手：</p-b> <i-sb>+4 速度</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent on the Projection",
+   "effect": "Regain 2 Force and Pull 1",
+   "text": "<g-b>开始，对手位于投影上：</g-b>回收 <i-sb>2 能量</i-sb>并拉动 1。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Projection 3",
+   "text": "<g-b>结束：</g-b> <b>投影 3</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

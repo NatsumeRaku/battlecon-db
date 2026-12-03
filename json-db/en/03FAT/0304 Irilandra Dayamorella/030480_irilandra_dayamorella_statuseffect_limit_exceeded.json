@@ -1,0 +1,19 @@
+{
+ "id": "030480",
+ "name": "Limit Exceeded",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "030404",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, gain \"Reveal: Apply your Facade's Exceed to your attack.\"",
+   "text": "(For the rest of the duel, gain \"Reveal: Apply your Facade's Exceed to your attack.\")"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "050311",
+ "name": "Empowered",
+ "name_zh": "强化",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "priority": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "[blank]",
+   "effect": "[Opponent] Limited Ante: Deactivate a Wish (flip it face-down) to perform its Granted effect",
+   "text": "<p-b>[对手] 限定投注：</p-b>停用 1 个<i-sb>愿望</i-sb>（<i>将其翻面朝下</i>）以执行其<i-sb>授予</i-sb>效果。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "If you have 3 or fewer active Wishes, become Powerless",
+   "text": "<g-b>结束：</g-b>若你拥有 3 个或更少的激活<i-sb>愿望</i-sb>，变为<i-sb>无力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050311b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

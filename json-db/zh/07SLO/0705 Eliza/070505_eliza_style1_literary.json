@@ -1,0 +1,28 @@
+{
+ "id": "070505",
+ "name": "Literary",
+ "name_zh": "文学",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置：</bl-b>前进 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 2",
+   "text": "<bl-b>后置：</bl-b>后退 2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

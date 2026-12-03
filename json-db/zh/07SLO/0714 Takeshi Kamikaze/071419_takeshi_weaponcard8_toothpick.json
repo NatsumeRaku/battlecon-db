@@ -1,0 +1,22 @@
+{
+ "id": "071419",
+ "name": "Toothpick",
+ "name_zh": "牙签",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt. Push as possible if you could not. Then, Chip 1 if the Opponent is on an edge of the arena",
+   "text": "<r-b>伤害：</r-b>每造成 1 点伤害就推动 1。若无法推动，则尽可能推动。然后，若对手位于场地边缘，<i-sb>削命 1</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

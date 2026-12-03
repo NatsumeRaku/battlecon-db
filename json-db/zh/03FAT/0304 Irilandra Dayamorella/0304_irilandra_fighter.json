@@ -1,0 +1,33 @@
+{
+ "id": "0304",
+ "name": "Irilandra",
+ "name_zh": "伊莉兰德拉",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Starlight Change!",
+ "unique_ability_zh": "星光变幻！",
+ "special_mechanic": "Facades/Magical/Transform/Stabilize/Knight/Cosmic",
+ "special_mechanic_zh": "表相/魔法/转化/稳定/骑士/宇宙",
+ "full_name": "Irilandra Dayamorella",
+ "full_name_zh": "伊莉兰德拉·达亚莫蕾拉[待核]",
+ "title": "Magical Star Knight",
+ "title_zh": "魔法星骑士",
+ "component_list": [
+  "030401b",
+  "030404",
+  "030404b",
+  "030405",
+  "030406",
+  "030407",
+  "030408",
+  "030409",
+  "030410",
+  "030411",
+  "030412",
+  "030413",
+  "030480"
+ ]
+}

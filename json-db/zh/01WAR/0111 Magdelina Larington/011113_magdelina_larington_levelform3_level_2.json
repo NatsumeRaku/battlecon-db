@@ -1,0 +1,22 @@
+{
+ "id": "011113",
+ "name": "Level 2",
+ "name_zh": "等级2",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+2",
+  "priority": "+2",
+  "guard": "+1"
+ },
+ "flavor": "「……并通过这具容器——你的剑——施行正义。」",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 3 Trance to Level Up",
+   "text": "循环：支付 <i-sb>3 凝神</i-sb> 来<i-sb>升级</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

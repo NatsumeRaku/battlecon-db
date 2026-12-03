@@ -1,0 +1,22 @@
+{
+ "id": "011210",
+ "name": "Knives",
+ "name_zh": "小刀",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>命中，距离 1：</r-b>对手获得 <b>眩晕免疫</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

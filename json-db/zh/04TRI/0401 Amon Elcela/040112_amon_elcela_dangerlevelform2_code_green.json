@@ -1,0 +1,13 @@
+{
+ "id": "040112",
+ "name": "Code Green",
+ "name_zh": "绿色代码",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "guard": "+3"
+ },
+ "flavor": "「重新评估威胁分类。我转入绿色代码。」",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

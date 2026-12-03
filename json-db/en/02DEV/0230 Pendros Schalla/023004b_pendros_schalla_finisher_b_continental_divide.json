@@ -1,0 +1,32 @@
+{
+ "id": "023004b",
+ "name": "Continental Divide",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "priority": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Let me break this down for you.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at range 1",
+   "text": "Avoid attacks at range 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "[blank]",
+   "effect": "Push 1-6",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-6."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "023004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

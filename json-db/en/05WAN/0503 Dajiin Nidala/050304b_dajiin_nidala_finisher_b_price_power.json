@@ -1,0 +1,34 @@
+{
+ "id": "050304b",
+ "name": "PRICE OF POWER",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "4<initiative>",
+  "guard": 2
+ },
+ "flavor": "Your ambition is too weak to wield such power!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Chip 2 per inactive Wish. Activate all Wishes (flip them to the active side, they are not Granted)",
+   "text": "<bl-b>After:</bl-b> <b>Chip 2</b> per inactive <i-sb>Wish</i-sb>. Activate all <i-sb>Wishes</i-sb> (flip them to the active side, they are not <i-sb>Granted</i-sb>)."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050304"
+ },
+ "source": "Official Card (TTS Mod)"
+}

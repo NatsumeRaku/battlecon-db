@@ -1,0 +1,33 @@
+{
+ "id": "050806",
+ "name": "Nimblest",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Close 2",
+   "text": "<bl-b>Before:</bl-b> Close 2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 0-2 Frost for +1 Power each",
+   "text": "<r-b>Hit:</r-b> Spend <i-sb>0-2</i-sb> <i-sb>Frost</i-sb> for <i-sb>+1 Power</i-sb> each."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

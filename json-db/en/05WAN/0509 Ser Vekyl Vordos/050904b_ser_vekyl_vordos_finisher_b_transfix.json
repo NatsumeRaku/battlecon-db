@@ -1,0 +1,26 @@
+{
+ "id": "050904b",
+ "name": "TRANSFIX",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": 5,
+  "guard": 0
+ },
+ "flavor": "Kneel before the master's voice!",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~2 Range and +3 Power per Wisp between you and the opponent",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~2 Range</i-sb> and <i-sb>+3 Power</i-sb> per <i-sb>Wisp</i-sb> between you and the opponent."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050904"
+ },
+ "source": "Official Card (TTS Mod)"
+}

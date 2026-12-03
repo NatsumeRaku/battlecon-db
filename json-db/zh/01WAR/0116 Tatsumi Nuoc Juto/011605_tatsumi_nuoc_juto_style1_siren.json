@@ -1,0 +1,29 @@
+{
+ "id": "011605",
+ "name": "Siren",
+ "name_zh": "塞壬",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent has -3 Power",
+   "text": "<r-b>命中：</r-b>对手拥有 <i-sb>-3 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Shift Juto 1-2",
+   "text": "<g-b>结束，可选：</g-b>转移<i-sb>朱托</i-sb> 1-2。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

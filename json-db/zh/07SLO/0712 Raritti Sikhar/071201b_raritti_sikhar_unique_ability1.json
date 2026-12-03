@@ -1,0 +1,28 @@
+{
+ "id": "071201b",
+ "name": "Heart of the Cards",
+ "name_zh": "牌之心",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Shuffle your Fate Deck and deal 6 of these cards in a line inactive. Those cards are your Spread. The rest remain inactive in your Fate Deck. Activate one of the Fates in your Spread (but do not perform its Flip Trigger)",
+   "text": "<b>初始设置：</b>洗混你的命运牌库，将其中 6 张以未激活状态排成一行发出。这些牌是你的牌阵。其余牌保持未激活留在命运牌库中。激活你牌阵中的 1 张命运（但不执行其翻面触发）。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Activate a Fate in your Spread. If you do, perform its Flip Trigger. After this, if 6 Fates are active, shuffle all Fates from your Spread, except the one you just activated, into your Fate Deck. Then, deal 5 new cards in a line into your Spread, in whichever positions you choose. They are inactive",
+   "text": "<g-b>结束：</g-b>激活你牌阵中的 1 个命运。若如此，执行其翻面触发。之后，若有 6 个命运已激活，将你牌阵中除刚激活的那张外的所有命运洗入你的命运牌库。然后，由你选择位置，发出 5 张新牌排成一行放入你的牌阵。它们处于未激活状态。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Raritti and Opponents cannot look at the face sides of her inactive Fates or the cards remaining in her Fate Deck unless told to do so. Raritti cannot rearrange her Fates unless told to do so",
+   "text": "除非被明确允许，拉丽蒂与对手均不能查看她未激活命运的正面或她命运牌库中剩余的牌。除非被明确允许，拉丽蒂不能重排她的命运。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Raritti's Fate Cards introduce a random element to gameplay. Use her styles to mitigate the unpredictable nature of the random Fate Deck!"
+}

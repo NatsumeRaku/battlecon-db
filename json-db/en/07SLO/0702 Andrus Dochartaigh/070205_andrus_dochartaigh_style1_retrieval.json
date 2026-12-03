@@ -1,0 +1,27 @@
+{
+ "id": "070205",
+ "name": "Retrieval",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Blade",
+   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Blade</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>After:</bl-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "021209",
+ "name": "Dispel",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~5",
+  "power": 3,
+  "priority": "7<initiative>*",
+  "guard": 0
+ },
+ "flavor": "\"Choke detection warning!\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers",
+   "text": "<r-b>Hit:</r-b> Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021209b"
+ },
+ "source": "Official Card"
+}

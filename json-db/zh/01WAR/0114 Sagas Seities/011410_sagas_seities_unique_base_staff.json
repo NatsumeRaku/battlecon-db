@@ -1,0 +1,28 @@
+{
+ "id": "011410",
+ "name": "Staff",
+ "name_zh": "法杖",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 4,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1",
+   "text": "<r-b>命中：</r-b>推动 1。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain Mirror",
+   "text": "<g-b>结束：</g-b>回收<i-sb>镜</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

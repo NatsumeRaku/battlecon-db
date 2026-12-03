@@ -1,0 +1,28 @@
+{
+ "id": "041009",
+ "name": "Dangerous",
+ "name_zh": "危险",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If the Opponent would Advance, they Retreat that many spaces instead",
+   "text": "若对手将要前进，改为后退相同格数。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<g-b>开始：</g-b>前进 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

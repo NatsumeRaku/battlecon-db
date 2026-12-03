@@ -1,0 +1,22 @@
+{
+ "id": "050507",
+ "name": "Fracturing",
+ "name_zh": "碎压",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+3",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 0-3, as far as possible. -1 Power per space pushed",
+   "text": "<r-b>命中：</r-b>推动0-3，尽可能远。每推动 1 格，<i-sb>-1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

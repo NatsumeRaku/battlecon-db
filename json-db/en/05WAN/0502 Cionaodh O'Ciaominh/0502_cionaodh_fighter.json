@@ -1,0 +1,24 @@
+{
+ "id": "0502",
+ "name": "Cionaodh",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "RIDE OF A LIFETIME",
+ "special_mechanic": "Motorcycle",
+ "full_name": "Cionaodh O'Ciaominh",
+ "title": "Phantom Thief",
+ "component_list": [
+  "050201b",
+  "050204",
+  "050204b",
+  "050205",
+  "050206",
+  "050207",
+  "050208",
+  "050210",
+  "050280",
+  "050281",
+  "050298",
+  "050299"
+ ]
+}

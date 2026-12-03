@@ -1,0 +1,29 @@
+{
+ "id": "011606",
+ "name": "Riptide",
+ "name_zh": "激流",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit, if the Opponent is behind Juto",
+   "effect": "The Opponent has -2 Power",
+   "text": "当你被命中时，若对手位于<i-sb>朱托</i-sb>后方，对手拥有 <i-sb>-2 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Shift Juto 1-6 towards you",
+   "text": "<g-b>结束，可选：</g-b>朝你方向转移<i-sb>朱托</i-sb> 1-6。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

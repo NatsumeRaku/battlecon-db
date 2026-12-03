@@ -1,0 +1,29 @@
+{
+ "id": "040606",
+ "name": "Latent",
+ "name_zh": "潜伏",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>护甲 1</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "Spend all Fury and Control for +1 Power per Fury spent and Close 1 per Control spent",
+   "text": "<bl-b>前置，可选，你被命中：</bl-b>支付所有<i-sb>狂怒</i-sb>与<i-sb>控制</i-sb>，每支付 1 <i-sb>狂怒</i-sb>获得<i-sb>+1 威力</i-sb>，每支付 1 <i-sb>控制</i-sb>逼近 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

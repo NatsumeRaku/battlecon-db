@@ -1,0 +1,22 @@
+{
+ "id": "030409",
+ "name": "Magical",
+ "name_zh": "魔法",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>后置：</bl-b>后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

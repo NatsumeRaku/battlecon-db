@@ -1,0 +1,27 @@
+{
+ "id": "031009",
+ "name": "Purging",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat <draw>",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat <draw>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat <draw>",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat <draw>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

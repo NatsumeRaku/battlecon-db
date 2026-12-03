@@ -1,0 +1,53 @@
+{
+ "id": "030413",
+ "name": "Cosmic Form",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "Transform": {
+   "range": "+0",
+   "power": "+2",
+   "priority": "+0",
+   "guard": "+0"
+  },
+  "Stabilize": {
+   "range": "+0",
+   "power": "+0",
+   "priority": "+0",
+   "guard": "+0"
+  },
+  "Exceed": {
+   "range": "+0",
+   "power": "+0",
+   "priority": "+1",
+   "guard": "+0"
+  }
+ },
+ "effects": {
+  "Transform": [
+   {
+    "timing": "Start",
+    "condition": "",
+    "effect": "Suffer Chip 1",
+    "text": "<g-b>Start:</g-b> Suffer <b>Chip 1</b>."
+   }
+  ],
+  "Stabilize": [
+   {
+    "timing": "Reveal",
+    "condition": "Range 1",
+    "effect": "+3 Priority",
+    "text": "<gy-b>Reveal, Range 1:</gy-b> <i-sb>+3 Priority</i-sb>."
+   }
+  ],
+  "Exceed": [
+   {
+    "timing": "",
+    "condition": "",
+    "effect": "Armor 1",
+    "text": "<b>Armor 1</b>."
+   }
+  ]
+ },
+ "source": "Official Card (TTS Mod)"
+}

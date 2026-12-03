@@ -1,0 +1,28 @@
+{
+ "id": "071412",
+ "name": "Breeze Shooters",
+ "name_zh": "微风射手",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0~3",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>命中：</r-b>对手获得 <b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1",
+   "text": "<r-b>命中：</r-b>推动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

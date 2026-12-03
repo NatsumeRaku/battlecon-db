@@ -1,0 +1,35 @@
+{
+ "id": "050601b",
+ "name": "PUZZLING BOX",
+ "name_zh": "谜盒",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Functions are deactivated",
+   "text": "<b>初始设置：</b>所有功能牌均未激活。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Select a Function secretly, then the opponent must guess its name. If the opponent is correct, Kai is Perplexed. Otherwise, activate the Function",
+   "text": "<o-b>投注：</o-b>秘密选择 1 张功能牌，然后对手必须猜测其名称。若对手猜中，凯陷入困惑。否则，激活该功能牌。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Perplexed: -1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat",
+   "text": "困惑：每有 1 张激活的功能牌就<i-sb>-1 速度</i-sb>，然后停用所有功能牌。本回合你不能再为功能牌投注。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Deactivate all Functions",
+   "text": "<g-b>结束：</g-b>停用所有功能牌。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kai has 5 distinct Functions, which provide him with various bonuses. By outwitting his opponent, Kai can activate multiple functions to customize his attacks."
+}

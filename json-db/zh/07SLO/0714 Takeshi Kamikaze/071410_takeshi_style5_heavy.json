@@ -1,0 +1,22 @@
+{
+ "id": "071410",
+ "name": "Heavy",
+ "name_zh": "重刃",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1 You cannot be Pushed or Pulled",
+   "text": "<b>护甲 1</b> 你不能被推动或拉动。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

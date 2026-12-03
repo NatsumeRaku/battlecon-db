@@ -1,0 +1,21 @@
+{
+ "id": "010713",
+ "name": "Blades",
+ "name_zh": "利刃",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "guard": "+1"
+ },
+ "flavor": "「那么，我们之间要开战了？」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，距离 1：</r-b> <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

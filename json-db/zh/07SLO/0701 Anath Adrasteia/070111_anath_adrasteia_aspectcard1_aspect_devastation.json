@@ -1,0 +1,16 @@
+{
+ "id": "070111",
+ "name": "Aspect of Devastation",
+ "name_zh": "毁灭面相",
+ "category": "Aspect Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "flavor": "「让毁灭降临，粉碎人类所有可悲的造物。」",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

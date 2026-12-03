@@ -1,0 +1,28 @@
+{
+ "id": "020405",
+ "name": "Catalyst",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit, if the Dampening Droid is between you and the Opponent",
+   "effect": "Armor 3",
+   "text": "<p-b>When you are hit, if the <i-sb>Dampening Droid</i-sb> is between you and the Opponent,</p-b> <b>Armor 3</b>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "you are on Magnetron Droid",
+   "effect": "+4 Priority",
+   "text": "<gy-b>Reveal, you are on <i-sb>Magnetron Droid</i-sb>:</gy-b> <i-sb>+4 Priority</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

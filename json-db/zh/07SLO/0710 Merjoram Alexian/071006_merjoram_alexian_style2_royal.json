@@ -1,0 +1,28 @@
+{
+ "id": "071006",
+ "name": "Royal",
+ "name_zh": "皇家",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Armor 2 next beat",
+   "text": "<r-b>命中：</r-b>下回合获得 <b>护甲 2</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "+1 Power next beat",
+   "text": "<bl-b>后置：</bl-b>下回合 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

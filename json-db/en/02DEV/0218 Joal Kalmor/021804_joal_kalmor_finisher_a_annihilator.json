@@ -1,0 +1,26 @@
+{
+ "id": "021804",
+ "name": "Annihilator",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": -2,
+  "priority": "3<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"One, two, three and done.\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Choose 3 Bases from your hand. This attack gains all triggers and the combined Power of all 3 Bases. (If you choose a Base with Power N/A, your whole attack's Power becomes N/A)",
+   "text": "<g-b>Start:</g-b> Choose 3 Bases from your hand. This attack gains all triggers and the combined Power of all 3 Bases. (<i>If you choose a Base with Power N/A, your whole attack's Power becomes N/A</i>)"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021804b"
+ },
+ "source": "Official Card"
+}

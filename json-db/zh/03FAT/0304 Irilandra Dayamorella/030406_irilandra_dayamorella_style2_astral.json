@@ -1,0 +1,30 @@
+{
+ "id": "030406",
+ "name": "Astral",
+ "name_zh": "星辉",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you take damage",
+   "effect": "+1 Power per damage taken (max 5)",
+   "text": "<p-b>每当你受到伤害，</p-b>每受到 1 伤害就<i-sb>+1 威力</i-sb>（<i>上限 5</i>）。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>结束，可选：</g-b>前进或后退 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

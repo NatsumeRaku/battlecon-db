@@ -1,0 +1,21 @@
+{
+ "id": "020707",
+ "name": "Phalanx",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional, you were hit",
+   "effect": "Advance 1-3",
+   "text": "<bl-b>Before, Optional, you were hit:</bl-b> Advance 1-3."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "071411",
+ "name": "Throw",
+ "name_zh": "投掷",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~4*",
+  "power": 4,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 2~4 and is not modified by any other effect, your Style, or your Weapon)",
+   "text": "（本次攻击的距离为 2~4，不受任何其他效果、你的风格或你的 <i-sb>武器</i-sb>影响。）"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Are stunned (you can only be stunned once per beat)",
+   "text": "<bl-b>后置：</bl-b>你被眩晕（每回合你只能被眩晕 1 次）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

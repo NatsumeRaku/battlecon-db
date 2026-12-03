@@ -1,0 +1,31 @@
+{
+ "id": "0108",
+ "name": "Khadath",
+ "name_zh": "卡达斯",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Gate Trap",
+ "unique_ability_zh": "门径陷阱[待核]",
+ "mechanic_summary": "",
+ "special_mechanic": "Gate",
+ "special_mechanic_zh": "门径",
+ "full_name": "Khadath Ahemusei",
+ "full_name_zh": "卡达斯·阿赫姆塞",
+ "title": "Dimensional Ranger",
+ "title_zh": "次元游侠[待核]",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010801b",
+  "010804",
+  "010804b",
+  "010805",
+  "010806",
+  "010807",
+  "010808",
+  "010809",
+  "010810",
+  "010898",
+  "010899"
+ ]
+}

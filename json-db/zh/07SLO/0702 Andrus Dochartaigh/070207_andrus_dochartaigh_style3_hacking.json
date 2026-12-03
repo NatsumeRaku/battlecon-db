@@ -1,0 +1,28 @@
+{
+ "id": "070207",
+ "name": "Hacking",
+ "name_zh": "劈砍",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "+2 Guard per Blade anted",
+   "text": "<g-b>开始：</g-b>每投注 1 把 <i-sb>刀刃</i-sb>就 <i-sb>+2 韧性</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<bl-b>后置：</bl-b>后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

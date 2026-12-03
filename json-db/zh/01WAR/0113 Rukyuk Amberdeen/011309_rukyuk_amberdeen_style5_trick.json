@@ -1,0 +1,29 @@
+{
+ "id": "011309",
+ "name": "Trick",
+ "name_zh": "诡计",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "-3",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "End",
+   "condition": "Range 1",
+   "effect": "Retreat 1",
+   "text": "<g-b>结束，距离 1，可选：</g-b>后退 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

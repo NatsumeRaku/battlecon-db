@@ -1,0 +1,11 @@
+{
+ "id": "030898",
+ "name": "Tracker",
+ "name_zh": "追踪器",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 8,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "030309",
+ "name": "Elementary",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Frostflow anted",
+   "effect": "Negate Power and Armor bonuses from Frostflow. Regain a Frostflow",
+   "text": "<p-b>Reveal, <i-sb>Frostflow</i-sb> anted:</p-b> Negate Power and Armor bonuses from <i-sb>Frostflow</i-sb>. Regain a <i-sb>Frostflow</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

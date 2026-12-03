@@ -1,0 +1,29 @@
+{
+ "id": "030406",
+ "name": "Astral",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you take damage",
+   "effect": "+1 Power per damage taken (max 5)",
+   "text": "<p-b>Whenever you take damage,</p-b> <i-sb>+1 Power</i-sb> per damage taken (<i>max 5</i>).",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "030307",
+ "name": "Baron's",
+ "name_zh": "男爵的",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent cannot Retreat. Vulnerable (The Opponent ignores your Guard and Armor)",
+   "text": "对手不能后退。<i-sb>易伤</i-sb>（对手无视你的韧性与护甲）。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 1 Frostflow",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 霜流</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

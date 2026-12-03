@@ -1,0 +1,35 @@
+{
+ "id": "040508",
+ "name": "Resonant",
+ "name_zh": "共鸣",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~3",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Ice",
+   "effect": "+1 Power per space between you and the Opponent",
+   "text": "<gy-b>展示，<i-sb>冰</i-sb>：</gy-b>你与对手之间每有 1 格就<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Steam",
+   "effect": "+1 Priority per space between you and the Opponent",
+   "text": "<gy-b>展示，<i-sb>蒸汽</i-sb>：</gy-b>你与对手之间每有 1 格就<i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Swap the positions of your Ice and Steam Markers",
+   "text": "<r-b>命中，可选：</r-b>交换你的<i-sb>冰</i-sb>与<i-sb>蒸汽</i-sb>标记的位置。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

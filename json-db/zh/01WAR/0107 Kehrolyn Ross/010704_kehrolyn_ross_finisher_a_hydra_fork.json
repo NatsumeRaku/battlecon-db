@@ -1,0 +1,33 @@
+{
+ "id": "010704",
+ "name": "Hydra Fork",
+ "name_zh": "九头蛇之叉",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 6,
+  "priority": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "「你以为会这么容易？」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 3 life",
+   "text": "<bl-b>后置：</bl-b>回复 3 生命。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010704b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

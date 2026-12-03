@@ -1,0 +1,32 @@
+{
+ "id": "021304",
+ "name": "Trailblazer",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~4",
+  "power": 5,
+  "priority": "4<initiative>",
+  "guard": 5
+ },
+ "flavor": "\"Time to step it up!\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<g-b>Start:</g-b> Retreat 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021304b"
+ },
+ "source": "Official Card"
+}

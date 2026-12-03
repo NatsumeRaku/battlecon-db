@@ -1,0 +1,18 @@
+{
+ "id": "071220",
+ "name": "Deathless Hero Malcombe",
+ "name_zh": "不死英雄马尔科姆",
+ "category": "Fate Card",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "flavor": "「我无惧死亡……」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Your Life cannot drop below 1 next beat. +1 Power next beat per adjacent active Fate",
+   "text": "<b>翻面：</b>下回合你的生命不能降至 1 以下。每有 1 个相邻的已激活 <i-sb>命运</i-sb>，下回合就 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

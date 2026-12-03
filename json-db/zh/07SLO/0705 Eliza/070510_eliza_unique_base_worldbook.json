@@ -1,0 +1,28 @@
+{
+ "id": "070510",
+ "name": "Worldbook",
+ "name_zh": "世界之书",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "3~6*",
+  "power": 4,
+  "priority": 1,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 3~6 and is not modified by any other effect or your Style)",
+   "text": "（本次攻击的距离为 3~6，不受任何其他效果或你的风格影响。）"
+  },
+  {
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Activate a Genre",
+   "text": "<g-b>结束，你被命中：</g-b>激活 1 个 <i-sb>流派</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

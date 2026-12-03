@@ -1,0 +1,33 @@
+{
+ "id": "011104b",
+ "name": "Solar Soul",
+ "name_zh": "太阳之魂[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「阿文莉娅，请护佑我！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend any amount of Trance for +1 Power each",
+   "text": "支付任意数量的<i-sb>凝神</i-sb>，每支付 1 就 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

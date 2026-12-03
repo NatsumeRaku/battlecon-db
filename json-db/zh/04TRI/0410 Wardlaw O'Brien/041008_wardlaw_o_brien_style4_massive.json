@@ -1,0 +1,28 @@
+{
+ "id": "041008",
+ "name": "Massive",
+ "name_zh": "沉重",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot be Pushed or Pulled",
+   "text": "你不能被推动或拉动。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 2",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，距离 2：</r-b><i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

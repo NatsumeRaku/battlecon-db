@@ -1,0 +1,22 @@
+{
+ "id": "071408",
+ "name": "Swift",
+ "name_zh": "迅捷",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>前置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

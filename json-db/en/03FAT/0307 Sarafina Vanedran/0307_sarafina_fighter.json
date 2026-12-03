@@ -7,18 +7,20 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Holoprojection",
+ "special_mechanic": "Projection",
  "full_name": "Sarafina Vanedran",
  "title": "Magister",
  "component_list": [
   "030701b",
+  "030704",
+  "030704b",
   "030705",
-  "030705b",
   "030706",
   "030707",
   "030708",
   "030709",
   "030710",
-  "030711",
+  "030780",
   "030798",
   "030799"
  ]

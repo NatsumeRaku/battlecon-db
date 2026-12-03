@@ -1,0 +1,27 @@
+{
+ "id": "050210",
+ "name": "Stunt",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "priority": 3,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is a space the Motorcycle entered during this beat",
+   "text": "X is a space the <i-sb>Motorcycle</i-sb> entered during this beat."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-2",
+   "text": "<r-b>Hit:</r-b> Push 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

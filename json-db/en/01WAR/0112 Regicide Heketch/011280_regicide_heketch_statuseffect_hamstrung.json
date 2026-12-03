@@ -1,0 +1,19 @@
+{
+ "id": "011280",
+ "name": "Hamstrung",
+ "category": "Status Effect",
+ "origin_crest": "<blue-circle>",
+ "produced_by": "011209",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, the Opponent cannot Advance or Retreat.",
+   "text": "(Next beat, the Opponent cannot Advance or Retreat.)"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

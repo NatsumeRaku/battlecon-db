@@ -1,0 +1,25 @@
+{
+ "id": "070512",
+ "name": "The Grim",
+ "name_zh": "幽冥",
+ "category": "Genre Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to a space adjacent to the Opponent. Deactivate this Genre",
+   "text": "<r-b>命中，可选：</r-b>瞬移至与对手相邻的 1 格。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Armor 2. Deactivate this Genre",
+   "text": "<r-b>伤害，可选：</r-b><b>护甲 2</b>。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

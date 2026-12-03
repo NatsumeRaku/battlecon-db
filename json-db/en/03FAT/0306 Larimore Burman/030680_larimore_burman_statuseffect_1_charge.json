@@ -1,0 +1,14 @@
+{
+ "id": "030680",
+ "name": "1 Charge",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "030601b",
+ "stats": {
+  "priority": "-1"
+ },
+ "effects": [],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

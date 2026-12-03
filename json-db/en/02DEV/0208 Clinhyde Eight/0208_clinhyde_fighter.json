@@ -6,20 +6,23 @@
  "source": "Official Card",
  "unique_ability": "Powersuit",
  "mechanic_summary": "[blank]",
- "special_mechanic": "[blank]",
+ "special_mechanic": "Stim/Rush/Sustain",
  "full_name": "Clinhyde Eight",
  "title": "Special Operative",
  "fighting_styles": "Disruptor",
  "level": "Intermediate",
  "component_list": [
+  "020801b",
+  "020804",
+  "020804b",
   "020805",
-  "020805b",
   "020806",
   "020807",
   "020808",
   "020809",
   "020810",
-  "020811",
+  "020880",
+  "020881",
   "020899"
  ]
 }

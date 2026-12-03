@@ -1,0 +1,21 @@
+{
+ "id": "022109",
+ "name": "Dual",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Place Jager in an unoccupied space. If the Opponent was on Jager before this move, Push or Pull the Opponent to Jager's space",
+   "text": "<bl-b>Before:</bl-b> Place <i-sb>Jager</i-sb> in an unoccupied space. If the Opponent was on <i-sb>Jager</i-sb> before this move, Push or Pull the Opponent to <i-sb>Jager</i-sb>'s space."
+  }
+ ],
+ "source": "Official Card"
+}

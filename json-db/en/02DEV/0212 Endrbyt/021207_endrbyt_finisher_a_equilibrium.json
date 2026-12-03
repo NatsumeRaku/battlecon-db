@@ -1,0 +1,32 @@
+{
+ "id": "021207",
+ "name": "Equilibrium",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "7<initiative>*",
+  "guard": 0
+ },
+ "flavor": "\"Hey now, don't you think we should even up the odds a bit, here?\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "The Opponent's life becomes equal to your life (after damage is dealt)",
+   "text": "<r-b>Damage:</r-b> The Opponent's life becomes equal to your life (after damage is dealt)."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021207b"
+ },
+ "source": "Official Card"
+}

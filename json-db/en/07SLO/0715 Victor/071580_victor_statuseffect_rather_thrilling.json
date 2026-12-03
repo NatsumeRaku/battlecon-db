@@ -1,0 +1,19 @@
+{
+ "id": "071580",
+ "name": "Rather Thrilling",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "071504b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Activate all Suggestions. For the rest of the Duel, Suggestions cannot be put into your Discard Piles.",
+   "text": "(Activate all Suggestions. For the rest of the Duel, Suggestions cannot be put into your Discard Piles.)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

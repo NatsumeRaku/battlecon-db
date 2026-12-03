@@ -1,0 +1,26 @@
+{
+ "id": "040204b",
+ "name": "THE FLYING CIRCUS",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "0~1",
+  "power": 3,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "Welcome to the main event!",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-4. +3 Power each time the Opponent leaves a space containing a Paint",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-4. <i-sb>+3 Power</i-sb> each time the Opponent leaves a space containing a <i-sb>Paint</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

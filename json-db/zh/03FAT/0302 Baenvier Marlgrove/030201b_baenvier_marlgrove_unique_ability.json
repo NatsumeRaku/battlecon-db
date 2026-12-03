@@ -1,0 +1,24 @@
+{
+ "id": "030201b",
+ "name": "Spellbreaker",
+ "name_zh": "破咒者",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "3 Spellbreaker",
+   "text": "<b>初始设置：</b>你拥有 <i-sb>3 破咒者</i-sb>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use a Spellbreaker (Return set Styles to a players' hand. In this case, fighters will execute only their Bases, and any effects that would care about a Style's stats see them as +0)",
+   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>破咒者</i-sb>（将已设置的风格返回玩家手牌。此时，斗士只执行其招式，任何会关注风格数值的效果将其视为 +0）。",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Baenvier has 3 Spellbreakers, which cause both players to return their Styles to their hands. With only fundamental tactics fighters must match wits and strength directly, never relying too much on their special tricks."
+}

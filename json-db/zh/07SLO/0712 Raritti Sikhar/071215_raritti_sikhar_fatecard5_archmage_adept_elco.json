@@ -1,0 +1,18 @@
+{
+ "id": "071215",
+ "name": "Archmage Adept Elco",
+ "name_zh": "大法师高徒埃尔科",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「看啊！一种更为神秘的力量！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+2 Priority next beat per adjacent active Fate",
+   "text": "翻面：每有 1 个相邻的已激活 <i-sb>命运</i-sb>，下回合 <i-sb>+2 速度</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

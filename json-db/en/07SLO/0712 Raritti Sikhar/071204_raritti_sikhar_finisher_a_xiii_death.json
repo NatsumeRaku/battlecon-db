@@ -1,0 +1,26 @@
+{
+ "id": "071204",
+ "name": "XIII: Death",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 13,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "“I cast your fate upon the cards!”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Name a Fate and reveal a Fate in your Fate Deck. If the card you named was revealed, this attack's Range becomes 1~4*",
+   "text": "<bl-b>Before:</bl-b> Name a <i-sb>Fate</i-sb> and reveal a <i-sb>Fate</i-sb> in your Fate Deck. If the card you named was revealed, this attack's Range becomes <i-sb>1~4*</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

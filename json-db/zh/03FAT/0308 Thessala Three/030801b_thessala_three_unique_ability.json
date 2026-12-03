@@ -1,0 +1,30 @@
+{
+ "id": "030801b",
+ "name": "Continuous Evolution",
+ "name_zh": "持续进化",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Put a Tracker on 2 different Traits (1 each Trait). Deplete the rest",
+   "text": "<b>初始设置：</b>将<i-sb>追踪器</i-sb>放在 2 个不同的特性上（每个特性 1 个）。将其余的耗尽。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Deplete all Trackers on a Trait. Gain a bonus from that trait based on the number of Trackers depleted this way (bonuses are not cumulative)",
+   "text": "<o-b>限定投注：</o-b>耗尽某一特性上的所有<i-sb>追踪器</i-sb>。根据以此方式耗尽的<i-sb>追踪器</i-sb>数量，获得该特性的加成（加成不累加）。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Choose 2 different Traits. Regain 2 Trackers, placing one on each of them",
+   "text": "<g-b>结束：</g-b>选择 2 个不同的特性。回收 <i-sb>2 追踪器</i-sb>，每个特性各放 1 个。"
+  }
+ ],
+ "source": "Pending Verification",
+ "mechanic_summary": "Thessala builds up Trackers on four different Traits and may clear one of them for a benefit proportional to the amount of buildup."
+}

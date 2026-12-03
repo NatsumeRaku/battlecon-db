@@ -1,0 +1,26 @@
+{
+ "id": "010904",
+ "name": "Virulent Magma",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 4,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Activate Virus",
+   "text": "<bl-b>After:</bl-b> Activate <i-sb>Virus</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010904b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

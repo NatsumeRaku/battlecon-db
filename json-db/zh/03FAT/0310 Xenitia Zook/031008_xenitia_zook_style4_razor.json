@@ -1,0 +1,28 @@
+{
+ "id": "031008",
+ "name": "Razor",
+ "name_zh": "剃刃",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Vulnerable (The Opponent ignores your Guard and Armor)",
+   "text": "<i-sb>易伤</i-sb>（对手无视你的韧性与护甲）。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Chip <draw>",
+   "text": "<r-b>伤害：</r-b> <b>削命 <draw></b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

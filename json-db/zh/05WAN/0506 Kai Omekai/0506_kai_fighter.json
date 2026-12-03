@@ -1,0 +1,26 @@
+{
+ "id": "0506",
+ "name": "Kai",
+ "name_zh": "凯",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "PUZZLING BOX",
+ "unique_ability_zh": "谜盒",
+ "special_mechanic": "Functions/Perplexed",
+ "special_mechanic_zh": "功能牌[待核]/困惑",
+ "full_name": "Kai Omekai",
+ "full_name_zh": "凯·欧梅凯",
+ "title": "Puzzle Box Maker",
+ "title_zh": "谜盒匠人[待核]",
+ "component_list": [
+  "050601b",
+  "050604",
+  "050604b",
+  "050605",
+  "050606",
+  "050607",
+  "050609",
+  "050610",
+  "050699"
+ ]
+}

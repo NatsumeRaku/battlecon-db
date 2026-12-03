@@ -1,0 +1,29 @@
+{
+ "id": "030501b",
+ "name": "Signature Move",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Add all Signature Moves to your hand. Your Signature Moves are hidden",
+   "text": "<b>Setup:</b> Add all Signature Moves to your hand. Your Signature Moves are hidden."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Place a Signature Move from your hand face-down next to your attack pair. Reveal it and execute its attack this beat instead of your attack pair",
+   "text": "<o-b>Limited Ante:</o-b> Place a Signature Move from your hand face-down next to your attack pair. Reveal it and execute its attack this beat instead of your attack pair.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally",
+   "text": "<gy-b>Recycle:</gy-b> If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally."
+  }
+ ],
+ "source": "Pending Verification",
+ "mechanic_summary": "Jager has 4 Signature Moves. 2 These powerful attacks are represented by a single card each. Each can be used once per duel."
+}

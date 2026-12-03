@@ -1,0 +1,29 @@
+{
+ "id": "040210",
+ "name": "Slaughter",
+ "name_zh": "屠杀",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to a Paint's space, then withdraw that Paint",
+   "text": "<bl-b>前置，可选：</bl-b>瞬移至<i-sb>颜料</i-sb>所在格，然后收回该<i-sb>颜料</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Paint in any space",
+   "text": "<g-b>结束：</g-b>在任意格放置<i-sb>1 颜料</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

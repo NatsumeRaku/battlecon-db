@@ -1,0 +1,21 @@
+{
+ "id": "030408",
+ "name": "Aurora",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent discards a Base",
+   "text": "<r-b>Hit:</r-b> The Opponent discards a <i-sb>Base</i-sb>. (<i>The discarded <i-sb>Base</i-sb> cycles with their current attack pair during recycle.</i>)"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

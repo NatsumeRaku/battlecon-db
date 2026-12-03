@@ -1,0 +1,35 @@
+{
+ "id": "011601b",
+ "name": "Tidal Bond",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place Juto in your space",
+   "text": "<b>Setup:</b> Place <i-sb>Juto</i-sb> in your space."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Tatsumi gains stats and effects passively based on Juto's positioning on the arena. · Behind Tatsumi: +0~1 Range, +1 Power. On Tatsumi's space: Armor 3. · Between Tatsumi and Opponent: +4 Guard. On or behind Opponent: +1 Priority",
+   "text": "Tatsumi gains stats and effects passively based on <i-sb>Juto</i-sb>'s positioning on the arena. · Behind Tatsumi: <i-sb>+0~1 Range</i-sb>, <i-sb>+1 Power</i-sb>. On Tatsumi's space: <b>Armor 3</b>. · Between Tatsumi and Opponent: <i-sb>+4 Guard</i-sb>. On or behind Opponent: <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "When",
+   "condition": "you prevent damage using Armor",
+   "effect": "Withdraw Juto",
+   "text": "<p-b>When you prevent damage using Armor,</p-b> withdraw <i-sb>Juto</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "(In Multiplayer, it is possible that Juto may provide multiple bonuses simultaneously.)",
+   "text": "(In Multiplayer, it is possible that <i-sb>Juto</i-sb> may provide multiple bonuses simultaneously.)"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning."
+}

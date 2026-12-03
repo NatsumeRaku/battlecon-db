@@ -1,0 +1,21 @@
+{
+ "id": "050411",
+ "name": "Verdict",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~3",
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent discards a Base. Pick up any number of Bases from the Geas Pile",
+   "text": "<r-b>Hit:</r-b> The opponent discards a Base. Pick up any number of Bases from the Geas Pile."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

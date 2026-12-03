@@ -1,0 +1,25 @@
+{
+ "id": "011816",
+ "name": "Distorted",
+ "name_zh": "扭曲",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「正中我手……」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Avoid attacks at Range 4+",
+   "text": "回避距离 4+ 的攻击。"
+  },
+  {
+   "timing": "Before",
+   "condition": "this attack's Range is not N/A",
+   "effect": "This attack's Range becomes 3*",
+   "text": "<bl-b>前置，此攻击的距离不为 N/A，可选：</bl-b>此攻击的距离变为 3*。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

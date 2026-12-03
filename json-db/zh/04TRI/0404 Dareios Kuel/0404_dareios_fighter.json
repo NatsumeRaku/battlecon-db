@@ -1,0 +1,32 @@
+{
+ "id": "0404",
+ "name": "Dareios",
+ "name_zh": "达雷俄斯",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "DIPSOMANIA",
+ "unique_ability_zh": "酗酒癖",
+ "special_mechanic": "Drink",
+ "special_mechanic_zh": "饮料牌",
+ "full_name": "Dareios Kuel",
+ "full_name_zh": "达雷俄斯·库尔",
+ "title": "Wandering Brewmaster",
+ "title_zh": "流浪酿酒大师[待核]",
+ "component_list": [
+  "040401b",
+  "040404",
+  "040404b",
+  "040405",
+  "040406",
+  "040407",
+  "040408",
+  "040409",
+  "040410",
+  "040411",
+  "040412",
+  "040413",
+  "040414",
+  "040415",
+  "040499"
+ ]
+}

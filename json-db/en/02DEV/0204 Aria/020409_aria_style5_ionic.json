@@ -1,0 +1,33 @@
+{
+ "id": "020409",
+ "name": "Ionic",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "you are on Turret",
+   "effect": "+2 Power",
+   "text": "<gy-b>Reveal, you are on <i-sb>Turret</i-sb>:</gy-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Push or Pull 1 toward Magnetron. Otherwise, Push or Pull 1-2 if the Opponent is on Magnetron",
+   "text": "<g-b>Start:</g-b> Push or Pull 1 toward <i-sb>Magnetron</i-sb>. Otherwise, Push or Pull 1-2 if the Opponent is on <i-sb>Magnetron</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Shift a Droid 1",
+   "text": "<bl-b>After, Optional:</bl-b> Shift a <i-sb>Droid</i-sb> 1."
+  }
+ ],
+ "source": "Official Card"
+}

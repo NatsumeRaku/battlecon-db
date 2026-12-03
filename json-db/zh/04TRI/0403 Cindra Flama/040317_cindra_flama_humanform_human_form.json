@@ -1,0 +1,27 @@
+{
+ "id": "040317",
+ "name": "Human Form",
+ "name_zh": "人形",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "「我的信念不会动摇。」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Set your life to 10. Replace your Styles them with the matching-colored Phoenix Styles, wherever they are (your original Styles are trashed). Become Phoenix",
+   "text": "循环，生命 10 或更少：将你的生命设为 10。将你的风格替换为对应颜色的凤凰风格，无论它们位于何处（你的原风格被移除）。变身为<i-sb>凤凰</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "face",
+  "id": "040317b"
+ }
+}

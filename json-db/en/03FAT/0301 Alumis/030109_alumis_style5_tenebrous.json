@@ -1,0 +1,21 @@
+{
+ "id": "030109",
+ "name": "Tenebrous",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent enters the Shadow's space",
+   "effect": "Chip 2 and stop the Opponent's movement",
+   "text": "<p-b>When the Opponent enters the Shadow's space,</p-b> <b>Chip 2</b> and stop the Opponent's movement."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

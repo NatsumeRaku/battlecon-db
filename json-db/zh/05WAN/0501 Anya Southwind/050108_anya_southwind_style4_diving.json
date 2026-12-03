@@ -1,0 +1,34 @@
+{
+ "id": "050108",
+ "name": "Diving",
+ "name_zh": "俯冲",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Push 0~2, as far as possible",
+   "text": "推动0~2，尽可能远。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Flying",
+   "effect": "Ignore Guard",
+   "text": "<r-b>命中，飞行：</r-b><b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Grounded",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，地面：</r-b><i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

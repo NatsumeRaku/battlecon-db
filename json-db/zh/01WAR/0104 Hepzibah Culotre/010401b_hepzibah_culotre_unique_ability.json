@@ -1,0 +1,30 @@
+{
+ "id": "010401b",
+ "name": "Dark Pact",
+ "name_zh": "暗契约[待核]",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "5 inactive Pacts",
+   "text": "<b>初始设置：</b>你拥有 5 个未激活的契约。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 1 life to activate a Pact",
+   "text": "<o-b>投注：</o-b>支付 1 生命来激活 1 个契约。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Deactivate all Pacts",
+   "text": "<gy-b>循环：</gy-b>停用所有契约。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Hebzibah has 5 Pact Cards. She can spend life each turn to gain their benefits. While they are powerful, she must be careful to keep an eye on her life as missing attack's can be costly."
+}

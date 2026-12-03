@@ -1,0 +1,29 @@
+{
+ "id": "030405",
+ "name": "Comet",
+ "name_zh": "彗星",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 3. If you Advanced past the Opponent, your Range becomes N/A",
+   "text": "<bl-b>前置，可选：</bl-b> <i-sb>+1 威力</i-sb>。前进 3。若你前进越过了对手，你的距离变为<i-sb>N/A</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1-2",
+   "text": "<r-b>伤害：</r-b>推动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

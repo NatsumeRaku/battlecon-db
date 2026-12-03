@@ -1,0 +1,27 @@
+{
+ "id": "021410",
+ "name": "Bladestorm",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 3,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Gaspar has +2 Power. Clone has +2 Power",
+   "text": "<bl-b>After:</bl-b> Gaspar has <i-sb>+2 Power</i-sb>. <i-sb>Clone</i-sb> has <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "050101b",
+ "name": "TAKE FLIGHT",
+ "name_zh": "展翼",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Are Grounded",
+   "text": "<b>初始设置：</b>你处于地面。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "Limited Ante",
+   "effect": "Become Flying or Grounded. After changing to Grounded, you have -1 Power during this beat",
+   "text": "<o-b>限定投注：</o-b>变为飞行或地面。变为地面后，本回合你获得<i-sb>-1 威力</i-sb>。",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Anya switches between Flying and Grounded forms. While Flying, she is more diffcult to hit at range and more mobile, but also becomes more vulnerable to any kind of incoming damage."
+}

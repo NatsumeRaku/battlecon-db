@@ -1,0 +1,28 @@
+{
+ "id": "071305",
+ "name": "Angelic",
+ "name_zh": "天使",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat as far as possible",
+   "text": "<bl-b>后置：</bl-b>尽可能前进或后退。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

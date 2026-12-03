@@ -1,0 +1,33 @@
+{
+ "id": "010404b",
+ "name": "Altazzar",
+ "name_zh": "阿尔塔扎尔[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "priority": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "「影之古神，垂听我的献祭，再次向此世展现你无尽的力量！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the effects of all active Pacts again",
+   "text": "再次应用所有已激活契约的效果。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Your life becomes 1",
+   "text": "你的生命变为 1。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

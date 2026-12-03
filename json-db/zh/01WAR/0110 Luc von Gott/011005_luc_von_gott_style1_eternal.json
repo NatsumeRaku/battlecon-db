@@ -1,0 +1,22 @@
+{
+ "id": "011005",
+ "name": "Eternal",
+ "name_zh": "永恒",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Spend any amount of Time for Armor 1 each",
+   "text": "当你被命中时，支付任意数量的<i-sb>时间</i-sb>，每支付 1 就获得 <b>护甲 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "060110",
+ "name": "Scene Shift",
+ "name_zh": "转场",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1~6. If you moved past the Opponent, your Range becomes 1~6*",
+   "text": "<bl-b>前置，可选：</bl-b>前进或后退 1~6。若你越过对手，你的距离变为 <i-sb>1~6*</i-sb>。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

@@ -5,14 +5,14 @@
  "crest": "",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Realm Bound",
+ "special_mechanic": "Genre",
  "full_name": "Eliza",
  "title": "Storyteller",
  "component_list": [
   "070501b",
-  "070503b",
+  "070504",
   "070504b",
   "070505",
-  "070505b",
   "070506",
   "070507",
   "070508",
@@ -22,7 +22,8 @@
   "070512",
   "070513",
   "070514",
-  "070515",
+  "070580",
+  "070581",
   "070599"
  ]
 }

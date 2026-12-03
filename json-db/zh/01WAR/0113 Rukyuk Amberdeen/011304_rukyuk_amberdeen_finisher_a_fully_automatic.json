@@ -1,0 +1,33 @@
+{
+ "id": "011304",
+ "name": "Fully Automatic",
+ "name_zh": "全自动",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~6",
+  "power": 2,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "「该全力一搏了！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate all bonuses and effects from Ammo",
+   "text": "<gy-b>展示：</gy-b>取消<i-sb>弹药</i-sb>带来的所有强化与效果。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend all Ammo for +2 Power each",
+   "text": "<r-b>命中：</r-b>支付所有<i-sb>弹药</i-sb>，每支付 1 就 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011304b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

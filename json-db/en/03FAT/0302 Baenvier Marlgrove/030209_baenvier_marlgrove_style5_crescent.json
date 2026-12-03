@@ -1,0 +1,21 @@
+{
+ "id": "030209",
+ "name": "Crescent",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "011201b",
+ "name": "Shadowstep",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Shadowstep",
+   "text": "<b>Setup:</b> You have <i-sb>Shadowstep</i-sb>."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use Shadowstep (+3 Priority. Teleport to any space adjacent to the Opponent)",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Shadowstep</i-sb> (<i-sb>+3 Priority</i-sb>. Teleport to any space adjacent to the Opponent).",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "Range 3+",
+   "effect": "Regain Shadowstep",
+   "text": "<g-b>End, Range 3+:</g-b> Regain <i-sb>Shadowstep</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Heketch has a Shadowstep Token. He can ante this to teleport near the opponent and gain a Priority bonus. Use this at the right time to catch the Opponent off guard."
+}

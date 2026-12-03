@@ -1,0 +1,29 @@
+{
+ "id": "041010",
+ "name": "Clothesline",
+ "name_zh": "金刚臂",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 4,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 2-3. If you Advanced past the Opponent, this attack's Range becomes 1~6*",
+   "text": "<bl-b>前置：</bl-b>前进 2-3。若你前进越过对手，此次攻击的距离变为 1~6*。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Pull 1-2",
+   "text": "<r-b>伤害，可选：</r-b>拉动 1-2。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

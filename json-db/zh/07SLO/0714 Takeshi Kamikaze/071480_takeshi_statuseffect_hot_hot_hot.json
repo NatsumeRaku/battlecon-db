@@ -1,0 +1,20 @@
+{
+ "id": "071480",
+ "name": "Hot Hot Hot!",
+ "name_zh": "热热热！",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071414",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent is Vulnerable next beat.",
+   "text": "（下回合对手易伤。）"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

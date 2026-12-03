@@ -1,0 +1,32 @@
+{
+ "id": "010104b",
+ "name": "Feedback Field",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Discharging thaumatic battery.\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 5",
+   "text": "<b>Armor 5</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power per prevented damage",
+   "text": "<r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> per point of damage prevented by your Armor."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

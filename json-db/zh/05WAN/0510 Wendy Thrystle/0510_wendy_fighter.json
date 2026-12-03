@@ -1,0 +1,28 @@
+{
+ "id": "0510",
+ "name": "Wendy",
+ "name_zh": "温蒂",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "AIR SUPPORT",
+ "unique_ability_zh": "空中支援",
+ "special_mechanic": "Target",
+ "special_mechanic_zh": "目标",
+ "full_name": "Wendy Thrystle",
+ "full_name_zh": "温蒂·瑟斯特",
+ "component_list": [
+  "051001b",
+  "051004",
+  "051004b",
+  "051005",
+  "051006",
+  "051007",
+  "051008",
+  "051009",
+  "051010",
+  "051096",
+  "051097",
+  "051098",
+  "051099"
+ ]
+}

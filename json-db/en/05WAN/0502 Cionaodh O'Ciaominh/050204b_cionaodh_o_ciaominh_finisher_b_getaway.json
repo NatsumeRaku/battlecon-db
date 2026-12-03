@@ -1,0 +1,38 @@
+{
+ "id": "050204b",
+ "name": "THE GETAWAY",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "It's nothing personal, just another job.",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Avoid the opponent's attack",
+   "text": "<bl-b>After:</bl-b> Avoid the opponent's attack."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport on or adjacent to the Motorcycle",
+   "text": "<g-b>End:</g-b> Teleport on or adjacent to the <i-sb>Motorcycle</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "+3 Power next beat",
+   "text": "<g-b>End:</g-b> <i-sb>+3 Power</i-sb> next beat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

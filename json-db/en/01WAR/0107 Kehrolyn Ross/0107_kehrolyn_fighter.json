@@ -5,16 +5,17 @@
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Shapeshifting",
  "mechanic_summary": "",
- "special_mechanic": "Morph",
+ "special_mechanic": "Morph/Whiplash/Mutated/Blades/Exoskeleton/Switch",
  "full_name": "Kehrolyn Ross",
  "title": "Shapeshifter",
  "fighting_styles": "",
  "level": "",
  "component_list": [
   "010701b",
+  "010704",
+  "010704b",
   "010705",
-  "010705b",
-  "010706",
+  "010707",
   "010708",
   "010709",
   "010710",
@@ -24,7 +25,7 @@
   "010714",
   "010715",
   "010716",
-  "010717",
+  "010780",
   "010799"
  ]
 }

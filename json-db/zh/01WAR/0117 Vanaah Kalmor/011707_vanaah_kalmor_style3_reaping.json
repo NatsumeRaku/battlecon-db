@@ -1,0 +1,22 @@
+{
+ "id": "011707",
+ "name": "Reaping",
+ "name_zh": "收割",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Chip 2. Perform the Recycle trigger on your Unique Ability",
+   "text": "<r-b>命中：</r-b> <b>削命 2</b>。执行你特技上的循环触发。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

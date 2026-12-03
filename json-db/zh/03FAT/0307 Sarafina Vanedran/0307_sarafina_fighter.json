@@ -1,0 +1,32 @@
+{
+ "id": "0307",
+ "name": "Sarafina",
+ "name_zh": "萨拉菲娜",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Holoprojection",
+ "unique_ability_zh": "全息投射",
+ "special_mechanic": "Projection",
+ "special_mechanic_zh": "投影",
+ "full_name": "Sarafina Vanedran",
+ "full_name_zh": "萨拉菲娜·范娜德兰",
+ "title": "Magister",
+ "title_zh": "大魔导师",
+ "component_list": [
+  "030701b",
+  "030704",
+  "030704b",
+  "030705",
+  "030706",
+  "030707",
+  "030708",
+  "030709",
+  "030710",
+  "030780",
+  "030798",
+  "030799"
+ ]
+}

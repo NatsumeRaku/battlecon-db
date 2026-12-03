@@ -1,0 +1,22 @@
+{
+ "id": "010708",
+ "name": "Bladed",
+ "name_zh": "刃化",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Morph: Blades",
+   "text": "<i-sb>形态</i-sb>：<i-sb>利刃</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

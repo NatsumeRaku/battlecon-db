@@ -1,0 +1,21 @@
+{
+ "id": "050906",
+ "name": "Undead",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible. Chip 1 for each Wisp's space the Opponent enters during this movement",
+   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible. <b>Chip 1</b> for each <i-sb>Wisp</i-sb>'s space the Opponent enters during this movement."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

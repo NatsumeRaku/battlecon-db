@@ -1,0 +1,19 @@
+{
+ "id": "011580",
+ "name": "Clarity",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "011504",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat.",
+   "text": "(For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat.)"
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

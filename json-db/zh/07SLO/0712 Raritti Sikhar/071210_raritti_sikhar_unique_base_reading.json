@@ -1,0 +1,28 @@
+{
+ "id": "071210",
+ "name": "Reading",
+ "name_zh": "占卜",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>无视韧性</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Look at the face side of an inactive Fate in your Spread",
+   "text": "<r-b>命中：</r-b>查看你牌阵中 1 张未激活 <i-sb>命运</i-sb>的正面。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

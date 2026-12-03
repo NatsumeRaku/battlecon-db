@@ -1,0 +1,22 @@
+{
+ "id": "010508",
+ "name": "Focused",
+ "name_zh": "聚气",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain an Element",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 元素</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

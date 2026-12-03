@@ -1,0 +1,17 @@
+{
+ "id": "010601b",
+ "name": "Form of Disaster",
+ "name_zh": "灾厄形态[待核]",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Are Human",
+   "text": "<b>初始设置：</b>你是人形。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kallistar switches between Human and Elemental Form. In Human form she is more defensive and in Elemental form she is faster and more offensive, but loses life."
+}

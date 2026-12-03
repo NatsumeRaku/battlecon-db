@@ -1,0 +1,40 @@
+{
+ "id": "060107",
+ "name": "Divider",
+ "name_zh": "分隔者",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 2,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-3",
+   "text": "<r-b>命中，可选：</r-b>推动 1-3。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Next beat, the Opponent has +1 Power and +1 Priority",
+   "text": "<g-b>结束：</g-b>下回合，对手获得 <i-sb>+1 威力</i-sb> 和 <i-sb>+1 速度</i-sb>。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

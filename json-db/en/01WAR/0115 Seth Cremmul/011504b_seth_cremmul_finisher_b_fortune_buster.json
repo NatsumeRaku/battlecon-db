@@ -1,0 +1,32 @@
+{
+ "id": "011504b",
+ "name": "Fortune Buster",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~6",
+  "power": 0,
+  "priority": "13<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"There's just one fate for you...\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's attack is a Finisher",
+   "effect": "Become Active Player",
+   "text": "Become Active Player."
+  },
+  {
+   "timing": "Hit",
+   "condition": "the Opponent's attack is a Finisher",
+   "effect": "The Opponent is eliminated",
+   "text": "The Opponent is eliminated."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

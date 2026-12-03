@@ -1,0 +1,19 @@
+{
+ "id": "071381",
+ "name": "Chains",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071301b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Push or Pull 1 (after the Opponent stops moving).",
+   "text": "Push or Pull 1 (after the Opponent stops moving)."
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

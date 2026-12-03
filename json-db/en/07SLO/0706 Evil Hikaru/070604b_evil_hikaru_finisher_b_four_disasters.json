@@ -1,0 +1,33 @@
+{
+ "id": "070604b",
+ "name": "Four Disasters",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Here comes nothing!”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance 1.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Evil Elements. +2 Power per Evil Element regained this way",
+   "text": "<r-b>Hit:</r-b> Regain all <i-sb>Evil Elements</i-sb>. <i-sb>+2 Power</i-sb> per <i-sb>Evil Element</i-sb> regained this way."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

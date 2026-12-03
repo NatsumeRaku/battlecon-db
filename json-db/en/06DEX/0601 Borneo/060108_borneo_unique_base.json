@@ -1,0 +1,21 @@
+{
+ "id": "060108",
+ "name": "Claw",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

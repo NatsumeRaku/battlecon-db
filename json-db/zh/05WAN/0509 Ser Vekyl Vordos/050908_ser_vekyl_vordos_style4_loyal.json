@@ -1,0 +1,28 @@
+{
+ "id": "050908",
+ "name": "Loyal",
+ "name_zh": "忠诚",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you inflict Chip",
+   "effect": "+1 Power this Beat and next Beat",
+   "text": "<p-b>每当你造成削命，</p-b>本回合和下回合<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Perform the End trigger on your Unique Ability",
+   "text": "<r-b>命中：</r-b>执行你特技上的结束触发。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "011607",
+ "name": "Empathic",
+ "name_zh": "共感",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Preventing damage with Armor does not cause Juto to be withdrawn",
+   "text": "使用护甲防止伤害不会导致<i-sb>朱托</i-sb>被收回。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Teleport to Juto. If you did, place Juto on the space you left",
+   "text": "<g-b>开始，可选：</g-b>瞬移至<i-sb>朱托</i-sb>处。若你如此做，将<i-sb>朱托</i-sb>放置在你离开的格。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

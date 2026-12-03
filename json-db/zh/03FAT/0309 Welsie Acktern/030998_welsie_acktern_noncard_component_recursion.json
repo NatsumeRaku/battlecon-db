@@ -1,0 +1,11 @@
+{
+ "id": "030998",
+ "name": "Recursion",
+ "name_zh": "递归",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 5,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

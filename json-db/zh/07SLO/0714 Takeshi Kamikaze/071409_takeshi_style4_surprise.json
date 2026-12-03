@@ -1,0 +1,28 @@
+{
+ "id": "071409",
+ "name": "Surprise",
+ "name_zh": "奇袭",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Trash an active Weapon",
+   "text": "<gy-b>展示：</gy-b>移除 1 张已激活 <i-sb>武器</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "no active Weapon",
+   "effect": "Activate a Weapon",
+   "text": "<g-b>结束，没有已激活 <i-sb>武器</i-sb>：</g-b>激活 1 张 <i-sb>武器</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

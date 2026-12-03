@@ -1,0 +1,33 @@
+{
+ "id": "051004b",
+ "name": "FIRE AT WILL!",
+ "name_zh": "随意开火",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "2<initiative>",
+  "guard": 1
+ },
+ "flavor": "「我的空中支援呢？！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2, Targets inflict Chip 2 (instead of the usual Chip 1)",
+   "text": "<b>护甲 2</b>，<i-sb>目标</i-sb>造成<b>削命 2</b>（而非通常的<b>削命 1</b>）。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Place Target C on you. Shift each Target 1-2",
+   "text": "<bl-b>前置：</bl-b>将<i-sb>目标 C</i-sb>放在你身上。将每个<i-sb>目标</i-sb>转移 1-2。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "051004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

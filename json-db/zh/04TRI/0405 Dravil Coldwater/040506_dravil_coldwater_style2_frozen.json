@@ -1,0 +1,28 @@
+{
+ "id": "040506",
+ "name": "Frozen",
+ "name_zh": "冰封",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>无视韧性</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Ice",
+   "effect": "Armor 2",
+   "text": "<gy-b>展示，<i-sb>冰</i-sb>：</gy-b><b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

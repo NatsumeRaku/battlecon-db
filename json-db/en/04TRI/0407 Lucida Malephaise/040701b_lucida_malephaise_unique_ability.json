@@ -1,0 +1,34 @@
+{
+ "id": "040701b",
+ "name": "JAWS OF MALEPHAISE",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Deplete all Rend/Consume Tokens and place them with their Rend side up",
+   "text": "<b>Setup:</b> Deplete all Rend/Consume Tokens and place them with their Rend side up."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use a Consume Token, and flip it to its Rend side as you deplete it",
+   "text": "<o-b>Limited Ante:</o-b> Use a Consume Token, and flip it to its Rend side as you deplete it.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the effects of all Rend Tokens to the Opponent, then flip those tokens to their Consume side",
+   "text": "<gy-b>Reveal:</gy-b> Apply the effects of all Rend Tokens to the Opponent, then flip those tokens to their Consume side."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Rend Token",
+   "text": "<r-b>Hit:</r-b> Regain a Rend Token."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Lucida has 4 double-sided Rend/Consume Tokens. When she hits the opponent, she gains a Rend Token, which automatically applies its effects next beat. The Rend Token then becomes an Ingest Token, which can be used on a future turn to empower Lucida."
+}

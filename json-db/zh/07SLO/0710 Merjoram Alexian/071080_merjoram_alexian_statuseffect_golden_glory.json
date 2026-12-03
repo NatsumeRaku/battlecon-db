@@ -1,0 +1,22 @@
+{
+ "id": "071080",
+ "name": "Golden Glory",
+ "name_zh": "金色荣光",
+ "category": "Status Effect",
+ "origin_crest": "<red-diamond>",
+ "produced_by": "071005",
+ "stats": {
+  "power": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent has +2 Power next beat.",
+   "text": "（下回合对手获得 +2 威力。）"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

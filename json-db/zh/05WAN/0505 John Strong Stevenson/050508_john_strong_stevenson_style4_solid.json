@@ -1,0 +1,34 @@
+{
+ "id": "050508",
+ "name": "Solid",
+ "name_zh": "坚实",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Active Player",
+   "effect": "Ignore Armor",
+   "text": "<gy-b>展示，主动玩家：</gy-b><b>无视护甲</b>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Reactive Player",
+   "effect": "+2 Power",
+   "text": "<gy-b>展示，响应玩家：</gy-b><i-sb>+2 威力</i-sb>与<i-sb>+2 韧性</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Reactive Player",
+   "effect": "+2 Guard",
+   "text": "<gy-b>展示，响应玩家：</gy-b><i-sb>+2 威力</i-sb>与<i-sb>+2 韧性</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

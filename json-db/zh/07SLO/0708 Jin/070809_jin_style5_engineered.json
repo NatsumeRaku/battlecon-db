@@ -1,0 +1,28 @@
+{
+ "id": "070809",
+ "name": "Engineered",
+ "name_zh": "工程",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "X",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is all spaces between Jin and a Scouter",
+   "text": "X 为金与 1 个 <i-sb>侦察器</i-sb>之间的所有格。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Scouter between you and the Opponent",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，你与对手之间有 <i-sb>侦察器</i-sb>：</r-b><i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

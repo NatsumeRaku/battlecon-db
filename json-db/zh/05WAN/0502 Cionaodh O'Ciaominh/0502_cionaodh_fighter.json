@@ -1,0 +1,29 @@
+{
+ "id": "0502",
+ "name": "Cionaodh",
+ "name_zh": "齐奥瑙",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "RIDE OF A LIFETIME",
+ "unique_ability_zh": "一生座驾",
+ "special_mechanic": "Motorcycle",
+ "special_mechanic_zh": "摩托",
+ "full_name": "Cionaodh O'Ciaominh",
+ "full_name_zh": "齐奥瑙·奥齐奥明",
+ "title": "Phantom Thief",
+ "title_zh": "幻影神偷[待核]",
+ "component_list": [
+  "050201b",
+  "050204",
+  "050204b",
+  "050205",
+  "050206",
+  "050207",
+  "050208",
+  "050210",
+  "050280",
+  "050281",
+  "050298",
+  "050299"
+ ]
+}

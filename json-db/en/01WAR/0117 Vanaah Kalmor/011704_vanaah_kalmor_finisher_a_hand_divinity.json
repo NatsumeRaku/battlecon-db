@@ -1,0 +1,39 @@
+{
+ "id": "011704",
+ "name": "Hand of Divinity",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "4~5",
+  "power": 7,
+  "priority": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"The divine twilight calls for your soul!\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>Armor 3</b>, <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Armor 3</b>, <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1-6",
+   "text": "<bl-b>After, Optional:</bl-b> Advance 1-6.",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011704b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

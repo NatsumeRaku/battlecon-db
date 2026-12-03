@@ -1,0 +1,33 @@
+{
+ "id": "010304b",
+ "name": "Accelerando",
+ "name_zh": "渐快[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「现在我们迎来盛大的终曲……」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-6, as far as possible",
+   "text": "<r-b>前置：</r-b>尽可能远地前进 1-6。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend any amount of Crescendo for +2 Power each",
+   "text": "<r-b>命中：</r-b>支付任意数量的 <i-sb>渐强</i-sb>，每支付 1 渐强就 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010304"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "070504",
+ "name": "Between the Lines",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Step into a legend of your own making.”",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you deactivate a Genre",
+   "effect": "+1 Power",
+   "text": "<p-b>Whenever</p-b> you deactivate a <i-sb>Genre</i-sb>, <i-sb>+1 Power</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

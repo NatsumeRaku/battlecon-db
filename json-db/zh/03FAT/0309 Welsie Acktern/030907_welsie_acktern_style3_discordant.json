@@ -1,0 +1,28 @@
+{
+ "id": "030907",
+ "name": "Discordant",
+ "name_zh": "失调",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+2~5",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>无视韧性</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power and -1 Priority per Recursion on this attack",
+   "text": "<gy-b>展示：</gy-b>此攻击上每有 1 个<i-sb>递归</i-sb>就<i-sb>+1 威力</i-sb>且<i-sb>-1 速度</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "022706",
+ "name": "Splattering",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Place up to 2 Gel into different spaces behind you for Armor 1 each",
+   "text": "<p-b>When</p-b> you are hit, place up to 2 <i-sb>Gel</i-sb> into different spaces behind you for <b>Armor 1</b> each.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card"
+}

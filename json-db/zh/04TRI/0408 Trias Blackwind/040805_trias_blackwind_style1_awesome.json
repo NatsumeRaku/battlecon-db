@@ -1,0 +1,22 @@
+{
+ "id": "040805",
+ "name": "Awesome",
+ "name_zh": "卓绝",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>开始：</g-b>后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

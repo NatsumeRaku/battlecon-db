@@ -1,0 +1,19 @@
+{
+ "id": "010711",
+ "name": "Quickness",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "priority": "+2"
+ },
+ "flavor": "“Let us dance, then.”",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

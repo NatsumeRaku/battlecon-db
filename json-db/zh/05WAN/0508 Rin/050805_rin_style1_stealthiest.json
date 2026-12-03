@@ -1,0 +1,34 @@
+{
+ "id": "050805",
+ "name": "Stealthiest",
+ "name_zh": "最隐秘",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Teleport to the nearest space behind the opponent",
+   "text": "<g-b>开始：</g-b>瞬移至对手身后最近的 1 格。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Retreat 1-2",
+   "text": "<r-b>命中，可选：</r-b>后退 1-2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Frost 2+",
+   "effect": "Armor 2",
+   "text": "<r-b>命中，<i-sb>冻霜</i-sb> 2+：</r-b><b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

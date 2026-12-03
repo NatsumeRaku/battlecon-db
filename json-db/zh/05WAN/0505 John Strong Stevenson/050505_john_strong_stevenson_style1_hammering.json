@@ -1,0 +1,22 @@
+{
+ "id": "050505",
+ "name": "Hammering",
+ "name_zh": "锤击",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2. +2 Power if you did not move",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。若你未移动，<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

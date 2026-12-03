@@ -1,0 +1,18 @@
+{
+ "id": "010415",
+ "name": "Corruption",
+ "name_zh": "腐化",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「你的生命在我手中将成就更伟大的用途……」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Chip 1",
+   "text": "<r-b>命中：</r-b> <b>削命 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

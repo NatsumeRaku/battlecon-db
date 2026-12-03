@@ -1,0 +1,30 @@
+{
+ "id": "040413",
+ "name": "Zocean Zudd",
+ "name_zh": "桶中沧海",
+ "category": "Drink Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「感知只是视角问题。」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Range",
+   "text": "<gy-b>展示：</gy-b><i-sb>+1 距离</i-sb>、<i-sb>+1 威力</i-sb>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power",
+   "text": "<gy-b>展示：</gy-b><i-sb>+1 距离</i-sb>、<i-sb>+1 威力</i-sb>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 2",
+   "text": "<bl-b>前置：</bl-b>前进 2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

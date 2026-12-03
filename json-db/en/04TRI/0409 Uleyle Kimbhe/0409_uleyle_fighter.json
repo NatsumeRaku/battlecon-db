@@ -6,19 +6,20 @@
  "stats": {},
  "effects": [],
  "source": "Official Card (TTS Mod)",
- "unique_ability": "ARCHMAGE’S STAFF",
+ "unique_ability": "ARCHMAGE'S STAFF",
+ "special_mechanic": "Staff",
  "full_name": "Uleyle Kimbhe",
  "title": "",
  "component_list": [
   "040901b",
+  "040904",
+  "040904b",
   "040905",
-  "040905b",
   "040906",
   "040907",
   "040908",
   "040909",
   "040910",
-  "040911",
   "040998",
   "040999"
  ]

@@ -1,0 +1,21 @@
+{
+ "id": "070208",
+ "name": "Falling",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 3. Armor 3 if you Advanced past the Opponent",
+   "text": "<bl-b>Before:</bl-b> Advance 3. <b>Armor 3</b> if you Advanced past the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

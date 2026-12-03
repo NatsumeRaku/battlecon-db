@@ -1,0 +1,23 @@
+{
+ "id": "011814",
+ "name": "Resilient",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "“You cannot break me!”",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Lose all Armor",
+   "text": "<bl-b>After:</bl-b> Lose all Armor."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

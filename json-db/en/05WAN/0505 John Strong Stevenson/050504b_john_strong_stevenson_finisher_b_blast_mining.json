@@ -1,0 +1,32 @@
+{
+ "id": "050504b",
+ "name": "BLAST MINING",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 3,
+  "power": 8,
+  "priority": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "You might want to stand a little to the side there, friend.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity, Ignore Armor</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>Stun Immunity, Ignore Armor</b>"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

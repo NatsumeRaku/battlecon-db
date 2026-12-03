@@ -1,0 +1,32 @@
+{
+ "id": "041004",
+ "name": "Pain Train",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "“You've got a train to catch!”",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 5. +2 Power per space moved",
+   "text": "<g-b>Start:</g-b> Close 5. <i-sb>+2 Power</i-sb> per space moved."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible",
+   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "041004b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

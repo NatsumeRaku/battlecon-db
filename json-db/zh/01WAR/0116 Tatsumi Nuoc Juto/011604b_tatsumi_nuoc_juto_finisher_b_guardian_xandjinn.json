@@ -1,0 +1,33 @@
+{
+ "id": "011604b",
+ "name": "Guardian Xandjinn",
+ "name_zh": "守护者赞金[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "0~1",
+  "power": 6,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「自浪中升起吧，赞金！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard, Check Range from Juto (this attack does not hit if Juto is not in the arena)",
+   "text": "无视韧性，从<i-sb>朱托</i-sb>处计算距离（若<i-sb>朱托</i-sb>不在竞技场上，此攻击不命中）。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Shift Juto 1-6",
+   "text": "转移<i-sb>朱托</i-sb> 1-6。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

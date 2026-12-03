@@ -1,0 +1,21 @@
+{
+ "id": "011505",
+ "name": "Fool's",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "The Opponent has -1 Range (maximum and minimum Range)",
+   "text": "<g-b>Start:</g-b> The Opponent has <i-sb>-1 Range</i-sb> <i>(maximum and minimum Range)</i>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

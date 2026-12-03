@@ -1,0 +1,22 @@
+{
+ "id": "040707",
+ "name": "Devouring",
+ "name_zh": "吞噬",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the effects of all Rend tokens applied to the Opponent again",
+   "text": "<gy-b>展示：</gy-b>再次施加所有施加于对手的<i-sb>撕裂</i-sb>指示物效果。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

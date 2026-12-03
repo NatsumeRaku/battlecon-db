@@ -1,0 +1,24 @@
+{
+ "id": "030301b",
+ "name": "Shendrassa's Embrace",
+ "name_zh": "申德拉萨之拥",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "3 Frostflow",
+   "text": "<b>初始设置：</b>你拥有 <i-sb>3 霜流</i-sb>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use a Frostflow (+2 Power and Armor 2)",
+   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>霜流</i-sb>（<i-sb>+2 威力</i-sb>且<b>护甲 2</b>）。",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Pending Verification",
+ "mechanic_summary": "Eustace has 3 Frostflow Tokens, which grant him increased power and defense. These resources are limited, however, and must be used carefully in order to gain the upper hand."
+}

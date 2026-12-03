@@ -1,0 +1,28 @@
+{
+ "id": "040101b",
+ "name": "DAMAGE CONTROL",
+ "name_zh": "损害管制",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Activate Code White (Lvl 0). Your other Danger Levels are inactive",
+   "text": "<b>初始设置：</b>激活白色代码（等级 0）。你的其他危险等级未激活。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one",
+   "text": "同一时间只能激活 1 个危险等级。激活新的危险等级时，停用任意较旧的危险等级。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Raise your Danger Level by activating the next one in this sequence (White → Green > Yellow > Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow > Green > White)",
+   "text": "<g-b>结束：</g-b>若你受到伤害，通过激活此顺序中的下一个等级来提升你的危险等级（白色 → 绿色 > 黄色 > 红色）。否则，通过激活此顺序中的下一个等级来降低你的危险等级（红色 → 黄色 > 绿色 > 白色）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits."
+}

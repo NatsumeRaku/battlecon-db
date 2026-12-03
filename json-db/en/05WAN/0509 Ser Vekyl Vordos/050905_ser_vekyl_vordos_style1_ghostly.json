@@ -1,0 +1,21 @@
+{
+ "id": "050905",
+ "name": "Ghostly",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1-2 if the opponent is on a Wisp. Pull 1 if the opponent is adjacent to a Wisp",
+   "text": "<bl-b>Before:</bl-b> Pull 1-2 if the opponent is on a <i-sb>Wisp</i-sb>. Pull 1 if the opponent is adjacent to a <i-sb>Wisp</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

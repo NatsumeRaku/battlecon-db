@@ -1,0 +1,21 @@
+{
+ "id": "070507",
+ "name": "Indexing",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "Opponent stunned",
+   "effect": "Activate a Genre",
+   "text": "<g-b>End, Opponent stunned:</g-b> Activate a <i-sb>Genre</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

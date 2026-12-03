@@ -1,0 +1,29 @@
+{
+ "id": "071206",
+ "name": "Fused",
+ "name_zh": "熔合",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1 per active Fate",
+   "text": "<bl-b>前置：</bl-b>每有 1 个已激活 <i-sb>命运</i-sb>就前进 1。"
+  },
+  {
+   "timing": "End",
+   "condition": "this attack hit, 4 or fewer active Fates",
+   "effect": "Activate a Fate (do not perform its Flip Trigger)",
+   "text": "<g-b>结束，本次攻击命中，已激活 <i-sb>命运</i-sb>为 4 个或更少，可选：</g-b>激活 1 个 <i-sb>命运</i-sb>（不执行其翻面触发）。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

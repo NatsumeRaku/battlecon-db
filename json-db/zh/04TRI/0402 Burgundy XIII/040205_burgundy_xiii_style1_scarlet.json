@@ -1,0 +1,28 @@
+{
+ "id": "040205",
+ "name": "Scarlet",
+ "name_zh": "猩红",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "-1~0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "the Opponent is on a Paint",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，对手位于<i-sb>颜料</i-sb>上：</r-b><i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Place a Paint in each space adjacent to the Opponent",
+   "text": "<r-b>伤害：</r-b>在与对手相邻的每 1 格放置<i-sb>1 颜料</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

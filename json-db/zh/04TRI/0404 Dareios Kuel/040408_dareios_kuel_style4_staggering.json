@@ -1,0 +1,22 @@
+{
+ "id": "040408",
+ "name": "Staggering",
+ "name_zh": "摇晃",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1. Perform this effect an additional time per damage taken",
+   "text": "<bl-b>前置：</bl-b>前进或后退 1。每受到 1 点伤害就额外执行 1 次此效果。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "011309",
+ "name": "Trick",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "-3",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "Range 1",
+   "effect": "Retreat 1",
+   "text": "<g-b>End, Range 1, Optional:</g-b> Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

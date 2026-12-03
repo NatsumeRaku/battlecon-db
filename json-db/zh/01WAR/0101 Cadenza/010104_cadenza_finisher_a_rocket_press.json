@@ -1,0 +1,39 @@
+{
+ "id": "010104",
+ "name": "Rocket Press",
+ "name_zh": "火箭冲压",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 8,
+  "priority": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"启动火箭推进器。\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>护甲 3</b>，<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>护甲 3</b>，<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 2-6",
+   "text": "前进 2-6。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

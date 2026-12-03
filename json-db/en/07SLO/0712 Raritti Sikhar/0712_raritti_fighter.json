@@ -5,13 +5,14 @@
  "crest": "",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Heart of the Cards",
- "special_mechanic": "Fates",
+ "special_mechanic": "Fate/Flip Trigger",
  "full_name": "Raritti Sikhar",
  "title": "Cartomancer",
  "component_list": [
   "071201b",
+  "071204",
+  "071204b",
   "071205",
-  "071205b",
   "071206",
   "071207",
   "071208",
@@ -27,7 +28,6 @@
   "071218",
   "071219",
   "071220",
-  "071221",
   "071299"
  ]
 }

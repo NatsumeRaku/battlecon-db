@@ -1,0 +1,41 @@
+{
+ "id": "030812",
+ "name": "Plating",
+ "name_zh": "镀层",
+ "category": "Trait Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“现在没什么能阻止我了！”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "effect": "+2 Guard",
+   "text": "<i-sb>+2 韧性</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "+2 Guard",
+   "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 1</b>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "Armor 1",
+   "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 1</b>"
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "effect": "+2 Guard, Armor 2, you cannot be Pushed or Pulled",
+   "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 2</b>，你不能被推动或拉动。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

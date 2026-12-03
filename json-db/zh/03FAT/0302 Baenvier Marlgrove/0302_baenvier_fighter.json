@@ -1,0 +1,31 @@
+{
+ "id": "0302",
+ "name": "Baenvier",
+ "name_zh": "贝恩维尔",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Spellbreaker",
+ "unique_ability_zh": "破咒者",
+ "special_mechanic": "Spellbreakers",
+ "special_mechanic_zh": "破咒者",
+ "full_name": "Baenvier Marlgrove",
+ "full_name_zh": "贝恩维尔·玛尔森园",
+ "title": "Knight Commander",
+ "title_zh": "骑士指挥官",
+ "component_list": [
+  "030201b",
+  "030204",
+  "030204b",
+  "030205",
+  "030206",
+  "030207",
+  "030208",
+  "030209",
+  "030210",
+  "030298",
+  "030299"
+ ]
+}

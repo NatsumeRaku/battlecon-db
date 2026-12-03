@@ -1,0 +1,11 @@
+{
+ "id": "070695",
+ "name": "Evil Fire",
+ "name_zh": "邪恶火",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>-1 Power</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

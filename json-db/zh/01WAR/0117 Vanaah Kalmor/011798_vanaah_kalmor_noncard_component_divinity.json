@@ -1,0 +1,11 @@
+{
+ "id": "011798",
+ "name": "Divinity",
+ "name_zh": "神性",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "Use Divinity (+2 Power, +2 Priority).",
+ "source": "Official Card (TTS Mod)"
+}

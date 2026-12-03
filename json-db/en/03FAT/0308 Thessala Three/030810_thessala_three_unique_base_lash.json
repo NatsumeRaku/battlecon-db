@@ -1,0 +1,21 @@
+{
+ "id": "030810",
+ "name": "Lash",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1-2. Armor 2 if you Pulled the Opponent past you",
+   "text": "<r-b>Hit:</r-b> Pull 1-2. <b>Armor 2</b> if you Pulled the Opponent past you."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

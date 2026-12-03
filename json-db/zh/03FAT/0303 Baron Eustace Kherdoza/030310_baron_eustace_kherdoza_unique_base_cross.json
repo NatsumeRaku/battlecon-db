@@ -1,0 +1,28 @@
+{
+ "id": "030310",
+ "name": "Cross",
+ "name_zh": "寒冰十字",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

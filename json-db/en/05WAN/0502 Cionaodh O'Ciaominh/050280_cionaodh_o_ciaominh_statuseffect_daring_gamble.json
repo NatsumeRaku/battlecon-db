@@ -1,0 +1,22 @@
+{
+ "id": "050280",
+ "name": "Daring Gamble",
+ "category": "Status Effect",
+ "origin_crest": "<green-tri-down>",
+ "produced_by": "050208",
+ "stats": {
+  "power": "+2",
+  "priority": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If you reveal the named Style next beat, you have +2 Power and +1 Priority",
+   "text": "(If you reveal the named Style next beat, you have +2 Power and +1 Priority)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "030606",
+ "name": "Dire",
+ "name_zh": "暴虐",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Priority 0 or less",
+   "effect": "Stun Immunity",
+   "text": "<g-b>开始，速度 <i-sb>0</i-sb> 或更低：</g-b> <b>眩晕免疫</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

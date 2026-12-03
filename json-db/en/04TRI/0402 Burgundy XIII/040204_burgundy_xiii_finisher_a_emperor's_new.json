@@ -1,0 +1,26 @@
+{
+ "id": "040204",
+ "name": "EMPEROR'S NEW CLOTHES",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 0,
+  "power": 8,
+  "priority": "1<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "You'll look lovely in red!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

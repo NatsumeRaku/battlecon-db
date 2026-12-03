@@ -1,0 +1,16 @@
+{
+ "id": "070112",
+ "name": "Aspect of Hate",
+ "name_zh": "憎恨面相",
+ "category": "Aspect Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "flavor": "「见识我的憎恨，感受我的愤怒！」",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

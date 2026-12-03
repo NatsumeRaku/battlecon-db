@@ -1,0 +1,21 @@
+{
+ "id": "022380",
+ "name": "Hope",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "022301b",
+ "stats": {
+  "priority": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+1 Priority",
+   "text": "(+1 Priority)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

@@ -7,11 +7,14 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Time Loop",
+ "special_mechanic": "Recursion",
  "full_name": "Welsie Acktern",
  "title": "Time Traveler",
  "component_list": [
+  "030901b",
+  "030904",
+  "030904b",
   "030905",
-  "030905b",
   "030906",
   "030907",
   "030908",
@@ -20,7 +23,6 @@
   "030911",
   "030912",
   "030913",
-  "030914",
   "030998",
   "030999"
  ]

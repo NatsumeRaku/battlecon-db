@@ -1,0 +1,28 @@
+{
+ "id": "040314",
+ "name": "Fulminant",
+ "name_zh": "怒燃",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Range 1",
+   "effect": "Push 2",
+   "text": "<bl-b>前置，距离 1：</bl-b>推动 2，<b>削命 2</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "Range 1",
+   "effect": "Chip 2",
+   "text": "<bl-b>前置，距离 1：</bl-b>推动 2，<b>削命 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "070810",
+ "name": "Reforging",
+ "name_zh": "重铸",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1 If a Scouter would be withdrawn, instead it remains on the board (you still gain Armor)",
+   "text": "<b>护甲 1</b> 若 1 个 <i-sb>侦察器</i-sb>将被撤回，改为让它留在场上（你仍获得 <i-sb>护甲</i-sb>）。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Scouter in any space",
+   "text": "<g-b>结束：</g-b>将 1 个 <i-sb>侦察器</i-sb>放置在任意格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

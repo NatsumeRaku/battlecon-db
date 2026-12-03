@@ -1,0 +1,39 @@
+{
+ "id": "031004b",
+ "name": "Phlebotomy",
+ "name_zh": "抽血术",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "<draw>",
+  "power": 5,
+  "priority": 5,
+  "guard": 0
+ },
+ "flavor": "生命这样浪费掉，太可惜了。",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor <draw>",
+   "text": "<b>护甲 <draw></b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash any amount of Force to regain 1 life each",
+   "text": "<r-b>命中：</r-b>移除任意数量的能量，每点回收 <i-sb>1</i-sb> 生命。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Trash up to 5 Force from the Opponent. Regain that much Force",
+   "text": "<r-b>伤害：</r-b>从对手处移除至多 <i-sb>5</i-sb> 点能量。回收等量的能量。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "031004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

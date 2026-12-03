@@ -1,0 +1,31 @@
+{
+ "id": "0115",
+ "name": "Seth",
+ "name_zh": "赛思",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Beyond Eyes",
+ "unique_ability_zh": "目外之眼",
+ "mechanic_summary": "",
+ "special_mechanic": "Foresight",
+ "special_mechanic_zh": "预知",
+ "full_name": "Seth Cremmul",
+ "full_name_zh": "赛思·克雷穆尔",
+ "title": "Oracle",
+ "title_zh": "先知[待核]",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011501b",
+  "011504",
+  "011504b",
+  "011505",
+  "011506",
+  "011507",
+  "011508",
+  "011509",
+  "011510",
+  "011580",
+  "011599"
+ ]
+}

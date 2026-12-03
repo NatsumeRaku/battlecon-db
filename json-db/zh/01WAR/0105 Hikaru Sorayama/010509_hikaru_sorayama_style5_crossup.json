@@ -1,0 +1,22 @@
+{
+ "id": "010509",
+ "name": "CrossUp",
+ "name_zh": "连携",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1. +1 Power if you Advanced past the Opponent",
+   "text": "<g-b>开始：</g-b>前进 1。若你前进穿过对手，则 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "020204b",
+ "name": "Empire Divider",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 7,
+  "priority": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"A worthy challenge, but a fool none the less!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 4",
+   "text": "<b>Armor 4</b>, <b>Stun Immunity</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Armor 4</b>, <b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Power and Priority bonuses from Chivalry",
+   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Chivalry",
+   "text": "<r-b>Hit:</r-b> Regain all <i-sb>Chivalry</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "020204"
+ },
+ "source": "Official Card"
+}

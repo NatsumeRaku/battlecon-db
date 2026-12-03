@@ -1,0 +1,39 @@
+{
+ "id": "010304",
+ "name": "Symphony of Demise",
+ "name_zh": "终焉交响",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<g-b>开始：</g-b>瞬移至任意一格。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 3 Crescendo",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>3 渐强</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<bl-b>后置：</bl-b>瞬移至任意一格。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010304b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

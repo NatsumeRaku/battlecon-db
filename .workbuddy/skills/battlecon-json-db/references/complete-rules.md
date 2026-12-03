@@ -76,7 +76,7 @@
 
 **插入新键必须先在 `convention/键序表.md`「锚点登记」写明 before/after 哪个键。** 禁私自补键。`fighter_en` 已清除，不得复用。
 
-zh 树唯一专属锚点：`name_zh` 紧接 `name`（仅 zh 树；en/zh-diy 禁出现）。登记见 `convention/键序表.md`，本次不改动 db。
+zh 树专属锚点（en/zh-diy 禁出现）：`name_zh` 紧接 `name`；`full_name_zh` 紧接 `full_name`（值暂 `[blank]`，待译名批次）。登记见 `convention/键序表.md`。
 
 `effect` 短句规则：英文；去掉存储层标签、时点前缀、条件前缀；只保留效果本身。可安全识别的并列效果（如 `Armor 3, Stun Immunity`、`Stun Immunity, +2 Power, and ...`）拆成多条 `effects[]`，`text` 原文复用；复杂复合句保留单条，不强拆。`text` 始终是权威原文，冲突时改 `effect`。
 
@@ -128,6 +128,8 @@ zh 树唯一专属锚点：`name_zh` 紧接 `name`（仅 zh 树；en/zh-diy 禁�
 格式标签：`<gy-b>`（展示前缀，深灰粗）、`<p-b>`（紫粗·当/每当）、`<bl-b>`（蓝粗·前置/后置）、`<r-b>`（红粗·伤害/命中）、`<o-b>`（橙粗·投注系）、`<g-b>`（绿粗·开始/结束）、`<b>`（Heavy·关键词/护甲N/削命N）、`<i-sb>`（斜半粗·专名/计数物/状态/修正值短语）、`<i>`（斜体括注）、`<sb>`、`<s>`。
 
 时点色粗默认：展示=`<gy-b>`、开始/结束=`<g-b>`、前置/后置=`<bl-b>`、伤害/命中=`<r-b>`、当/每当=`<p-b>`、投注系=`<o-b>`、专属时点整行 `<i-sb>`。**UA 卡与未列时点按实卡照录，不机械套用。**
+
+配件名默认（2026-12-02 用户裁定）：时点色粗前缀内的 Token/Counter/Marker 名**默认入 `<i-sb>`**，用内嵌式保持前缀色粗连续（`<gy-b>Reveal, Opponent on or adjacent to <i-sb>Magnetron</i-sb>:</gy-b>`）；仅卡面在该名后色粗确实中断时才拆收尾式（`<gy-b>Reveal,</gy-b> <i-sb>Frostflow</i-sb> not anted:`）。实拍确认为正体者例外，按「文件 id + 词」登记 `convention/符号映射表.md` §五，禁按词类/系列一刀切（同词跨卡字体可不同）。未核一律走默认，核出正体后回改并补登 §五。
 
 ## 8. 改前自检（官方 JSON 写操作前必过）
 

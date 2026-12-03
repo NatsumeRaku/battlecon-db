@@ -1,0 +1,34 @@
+{
+ "id": "051009",
+ "name": "Sprinting",
+ "name_zh": "疾跑",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Opponent on an edge of the arena",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，对手位于场地边缘：</r-b><i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Shift a Target 1-2",
+   "text": "<bl-b>后置：</bl-b>将 1 个<i-sb>目标</i-sb>转移 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

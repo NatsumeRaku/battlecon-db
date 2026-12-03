@@ -1,0 +1,35 @@
+{
+ "id": "060104",
+ "name": "Mama Mazzaroth",
+ "name_zh": "马扎罗斯之母",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「呱！」",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Trash Force from the Force Counter Pile until only 4 Force remains (do not trash if there is 4 or less Force)",
+   "text": "开始：移除能量计数物堆中的能量，直到只剩 4 能量（若为 4 或更少则不移除）。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 4 life",
+   "text": "后置：回复 4 生命。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "060104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

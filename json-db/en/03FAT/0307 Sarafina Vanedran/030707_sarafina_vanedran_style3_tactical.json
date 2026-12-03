@@ -1,0 +1,27 @@
+{
+ "id": "030707",
+ "name": "Tactical",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash 2 Force for +1 Power",
+   "text": "<r-b>Hit, Optional:</r-b> Trash <i-sb>2 Force</i-sb> for <i-sb>+1 Power</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "you are not stunned",
+   "effect": "Place the Projection on either edge of the arena",
+   "text": "<g-b>End, you are not stunned:</g-b> Place the <i-sb>Projection</i-sb> on either edge of the arena."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

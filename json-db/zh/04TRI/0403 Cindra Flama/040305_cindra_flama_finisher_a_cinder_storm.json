@@ -1,0 +1,33 @@
+{
+ "id": "040305",
+ "name": "CINDER STORM",
+ "name_zh": "熔渣风暴",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~4",
+  "power": 4,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "<i-sb>无视韧性</i-sb>、<i-sb>无视护甲</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Priority and Armor 2 next beat",
+   "text": "<r-b>命中：</r-b>下回合<i-sb>+2 速度</i-sb>与<b>护甲 2</b>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040305b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

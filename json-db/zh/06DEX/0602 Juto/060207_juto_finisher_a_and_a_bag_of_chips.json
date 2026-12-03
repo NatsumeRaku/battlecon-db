@@ -1,0 +1,35 @@
+{
+ "id": "060207",
+ "name": "And a Bag of Chips",
+ "name_zh": "再来袋薯片",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": "1~4",
+  "power": 2,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "「咕呜！」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash a Base from your hand face-down. The Opponent must guess that Base's name. Afterwards, reveal it. +4 Power if they guessed wrong",
+   "text": "命中：从你的手牌中面朝下移除 1 张招式。对手必须猜出该招式的名称。之后展示它。若猜错，<i-sb>+4 威力</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Recover all trashed Bases",
+   "text": "后置：回收所有被移除的招式。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "060206"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "021104b",
+ "name": "Sheet Lightning",
+ "name_zh": "[blank]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~6",
+  "power": 5,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"你不配成为我传说的一部分。\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Close 6. The Opponent cannot move next beat",
+   "text": "<r-b>命中：</r-b>逼近 6。对手下回合不能移动。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

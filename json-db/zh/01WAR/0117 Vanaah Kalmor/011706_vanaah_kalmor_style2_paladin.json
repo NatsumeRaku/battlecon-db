@@ -1,0 +1,22 @@
+{
+ "id": "011706",
+ "name": "Paladin",
+ "name_zh": "圣骑",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport to any space adjacent to the Opponent",
+   "text": "<g-b>结束：</g-b>瞬移至与对手相邻的任意一格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

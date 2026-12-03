@@ -1,0 +1,28 @@
+{
+ "id": "070407",
+ "name": "Minion",
+ "name_zh": "仆从",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "3~4*",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 3~4*, regardless of your Base and other effects.) This attack does not hit if your Base's Range is N/A",
+   "text": "（本次攻击的距离为 3~4*，无视你的招式和其他效果。）若你的招式距离为 N/A，本次攻击不命中。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

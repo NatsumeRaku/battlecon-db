@@ -1,0 +1,11 @@
+{
+ "id": "071398",
+ "name": "Talisman",
+ "name_zh": "护符",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 8,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

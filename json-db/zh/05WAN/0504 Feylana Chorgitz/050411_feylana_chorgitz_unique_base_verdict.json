@@ -1,0 +1,22 @@
+{
+ "id": "050411",
+ "name": "Verdict",
+ "name_zh": "裁决",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~3",
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent discards a Base. Pick up any number of Bases from the Geas Pile",
+   "text": "<r-b>命中：</r-b>对手弃置 1 张招式。从缚约区拿起任意数量的招式。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "050316",
+ "name": "Reveal My Future!",
+ "name_zh": "揭示我的未来！",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「看啊，未来已显现！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Look at Dajiin's attack pair (do not perform Reveal triggers yet). You may put it into his Discard Pile 1. If you did, Dajiin sets a new attack pair",
+   "text": "<i-sb>授予：</i-sb>查看达金的攻击组合（<i>暂不执行展示触发</i>）。你可将其放入他的弃牌堆 1。若如此，达金设置新的攻击组合。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "021704",
+ "name": "Seize Control",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~6",
+  "power": 3,
+  "priority": "0<initiative>",
+  "guard": 4
+ },
+ "flavor": "\"I will not let this world fall so easily…\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>Armor 3</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "Plane trashed this beat",
+   "effect": "+6 Power",
+   "text": "<bl-b>Before, Plane trashed this beat:</bl-b> <i-sb>+6 Power</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021704b"
+ },
+ "source": "Official Card"
+}

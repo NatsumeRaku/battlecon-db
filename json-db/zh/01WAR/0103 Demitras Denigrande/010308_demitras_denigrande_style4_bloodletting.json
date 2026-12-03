@@ -1,0 +1,28 @@
+{
+ "id": "010308",
+ "name": "Bloodletting",
+ "name_zh": "放血",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>无视护甲</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "1 or fewer Crescendo held",
+   "effect": "Regain 2 life",
+   "text": "<r-b>命中，持有渐强 1 或更少：</r-b>回复 2 生命。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

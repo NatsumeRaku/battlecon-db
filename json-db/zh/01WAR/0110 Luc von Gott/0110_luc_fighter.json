@@ -1,0 +1,31 @@
+{
+ "id": "0110",
+ "name": "Luc",
+ "name_zh": "卢克",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Temporal Battery",
+ "unique_ability_zh": "时序蓄能[待核]",
+ "mechanic_summary": "",
+ "special_mechanic": "Time",
+ "special_mechanic_zh": "时间",
+ "full_name": "Luc von Gott",
+ "full_name_zh": "卢克·冯·格特",
+ "title": "Royal Historian",
+ "title_zh": "皇家史官[待核]",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011001b",
+  "011004",
+  "011004b",
+  "011005",
+  "011006",
+  "011007",
+  "011008",
+  "011009",
+  "011010",
+  "011098",
+  "011099"
+ ]
+}

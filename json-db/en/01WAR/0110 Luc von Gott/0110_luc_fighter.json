@@ -6,20 +6,20 @@
  "unique_ability": "Temporal Battery",
  "mechanic_summary": "",
  "special_mechanic": "Time",
- "full_name": "Luc Von Gott",
+ "full_name": "Luc von Gott",
  "title": "Royal Historian",
  "fighting_styles": "",
  "level": "",
  "component_list": [
   "011001b",
+  "011004",
+  "011004b",
   "011005",
-  "011005b",
   "011006",
   "011007",
   "011008",
   "011009",
   "011010",
-  "011011",
   "011098",
   "011099"
  ]

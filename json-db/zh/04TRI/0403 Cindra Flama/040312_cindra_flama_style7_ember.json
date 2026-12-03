@@ -1,0 +1,22 @@
+{
+ "id": "040312",
+ "name": "Ember",
+ "name_zh": "余烬",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

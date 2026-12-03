@@ -1,0 +1,28 @@
+{
+ "id": "051006",
+ "name": "Mortar",
+ "name_zh": "迫击炮",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-2",
+  "priority": "-2",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+3 Power if the opponent is on a Target. +2 Power if the opponent is adjacent to a Target",
+   "text": "<r-b>命中：</r-b>若对手位于<i-sb>目标</i-sb>上，<i-sb>+3 威力</i-sb>。若对手与<i-sb>目标</i-sb>相邻，<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Shift a Target 1-2",
+   "text": "<r-b>伤害：</r-b>将 1 个<i-sb>目标</i-sb>转移 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

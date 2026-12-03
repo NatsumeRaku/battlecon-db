@@ -1,0 +1,18 @@
+{
+ "id": "071213",
+ "name": "Timebot Crushtron",
+ "name_zh": "时械碾碎者",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「碾碎时间到了……再来一次！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Perform the Flip Trigger of an adjacent active Fate",
+   "text": "翻面：执行 1 个相邻的已激活 <i-sb>命运</i-sb>的翻面触发。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

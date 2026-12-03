@@ -1,0 +1,33 @@
+{
+ "id": "040704",
+ "name": "Whet the Jaws",
+ "name_zh": "垂涎磨牙",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「多么精致的一口……」",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 2",
+   "text": "<g-b>开始：</g-b>前进 2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Rend",
+   "text": "<r-b>命中：</r-b>回收所有<i-sb>撕裂</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040704b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

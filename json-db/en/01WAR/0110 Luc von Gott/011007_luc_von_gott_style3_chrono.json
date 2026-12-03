@@ -1,0 +1,21 @@
+{
+ "id": "011007",
+ "name": "Chrono",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend any amount of Time for Close 1 each",
+   "text": "<g-b>Start:</g-b> Spend any amount of <i-sb>Time</i-sb> for Close 1 each."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "031005",
+ "name": "Guilty",
+ "name_zh": "罪咎",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "You are hit, if the Opponent's Power is <draw> or less",
+   "effect": "Are stunned",
+   "text": "<p-b>当你被命中时，</p-b>若对手的威力为 <draw> 或更低，你被眩晕。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor <draw>",
+   "text": "<b>护甲 <draw></b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>前置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

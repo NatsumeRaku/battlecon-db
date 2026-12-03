@@ -1,0 +1,32 @@
+{
+ "id": "070804",
+ "name": "Siphon",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 7,
+  "priority": 0,
+  "guard": "N/A"
+ },
+ "flavor": "“Give your power to me!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity. You cannot be Pushed or Pulled",
+   "text": "<b>Stun Immunity</b>. You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "This attack's Range becomes 1~3*",
+   "text": "<bl-b>Before, you were hit:</bl-b> This attack's Range becomes 1~3*."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070804b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "030107",
+ "name": "Ghastly",
+ "name_zh": "鬼厉",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "You are on the Shadow",
+   "effect": "+2 Power",
+   "text": "<gy-b>展示，你位于暗影上：</gy-b> <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

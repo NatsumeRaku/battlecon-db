@@ -1,0 +1,22 @@
+{
+ "id": "071113",
+ "name": "Sanghalia",
+ "category": "Deity Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<gy-b>Reveal:</gy-b> <b>Armor 2</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Desperation",
+   "effect": "Regain 2 Life",
+   "text": "<r-b>Hit, <i-sb>Desperation</i-sb>:</r-b> Regain 2 Life."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

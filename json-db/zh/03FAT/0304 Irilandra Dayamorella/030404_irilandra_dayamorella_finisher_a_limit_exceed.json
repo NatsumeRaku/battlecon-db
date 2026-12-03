@@ -1,0 +1,33 @@
+{
+ "id": "030404",
+ "name": "Limit Exceed",
+ "name_zh": "超越极限",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "准备被星光震撼吧！",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For the rest of the duel, gain “Reveal: Apply your Facade's Exceed to your attack.”",
+   "text": "<r-b>命中：</r-b>本场对决余下的时间里，你获得“<gy-b>展示：</gy-b>对你的攻击应用你的<i-sb>表相</i-sb>的<i-sb>超越</i-sb>。”"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

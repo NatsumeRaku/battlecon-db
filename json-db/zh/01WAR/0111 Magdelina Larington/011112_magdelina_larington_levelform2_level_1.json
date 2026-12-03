@@ -1,0 +1,22 @@
+{
+ "id": "011112",
+ "name": "Level 1",
+ "name_zh": "等级1",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+1"
+ },
+ "flavor": "「召唤光明之女引导我的双手……」",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 2 Trance to Level Up",
+   "text": "循环：支付 <i-sb>2 凝神</i-sb> 来<i-sb>升级</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

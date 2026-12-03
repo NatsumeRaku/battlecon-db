@@ -1,0 +1,20 @@
+{
+ "id": "011812",
+ "name": "Hasty",
+ "name_zh": "急速",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "priority": "+0"
+ },
+ "flavor": "「你已处下风，但此刻已无退路！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "(You have a tiebreaker.)",
+   "text": "（你拥有一次破局。）"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

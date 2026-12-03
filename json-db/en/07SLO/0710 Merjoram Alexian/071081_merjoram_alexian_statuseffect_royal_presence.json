@@ -1,0 +1,19 @@
+{
+ "id": "071081",
+ "name": "Royal Presence",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "071007",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You have Armor 2 next beat.",
+   "text": "(You have Armor 2 next beat.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

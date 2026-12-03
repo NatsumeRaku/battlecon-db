@@ -1,0 +1,28 @@
+{
+ "id": "041005",
+ "name": "Charging",
+ "name_zh": "冲撞",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 5",
+   "text": "<g-b>开始：</g-b>逼近 5。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible",
+   "text": "<r-b>伤害：</r-b>每造成 1 点伤害就推动 1，尽可能远。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

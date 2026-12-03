@@ -1,0 +1,54 @@
+{
+ "id": "030413",
+ "name": "Cosmic Form",
+ "name_zh": "宇宙形态",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "Transform": {
+   "range": "+0",
+   "power": "+2",
+   "priority": "+0",
+   "guard": "+0"
+  },
+  "Stabilize": {
+   "range": "+0",
+   "power": "+0",
+   "priority": "+0",
+   "guard": "+0"
+  },
+  "Exceed": {
+   "range": "+0",
+   "power": "+0",
+   "priority": "+1",
+   "guard": "+0"
+  }
+ },
+ "effects": {
+  "Transform": [
+   {
+    "timing": "Start",
+    "condition": "",
+    "effect": "Suffer Chip 1",
+    "text": "<g-b>开始：</g-b>承受<b>削命 1</b>。"
+   }
+  ],
+  "Stabilize": [
+   {
+    "timing": "Reveal",
+    "condition": "Range 1",
+    "effect": "+3 Priority",
+    "text": "<gy-b>展示，距离 1：</gy-b> <i-sb>+3 速度</i-sb>。"
+   }
+  ],
+  "Exceed": [
+   {
+    "timing": "",
+    "condition": "",
+    "effect": "Armor 1",
+    "text": "<b>护甲 1</b>。"
+   }
+  ]
+ },
+ "source": "Official Card (TTS Mod)"
+}

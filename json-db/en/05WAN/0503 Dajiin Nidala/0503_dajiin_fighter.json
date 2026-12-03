@@ -1,0 +1,30 @@
+{
+ "id": "0503",
+ "name": "Dajiin",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "WISHFUL THINKING",
+ "special_mechanic": "Wish/Granted/Powerless/Empowered",
+ "full_name": "Dajiin Nidala",
+ "title": "Unbound Genie",
+ "component_list": [
+  "050301b",
+  "050304",
+  "050304b",
+  "050305",
+  "050306",
+  "050307",
+  "050308",
+  "050309",
+  "050310",
+  "050311",
+  "050311b",
+  "050312",
+  "050313",
+  "050314",
+  "050315",
+  "050316",
+  "050317",
+  "050399"
+ ]
+}

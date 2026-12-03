@@ -1,0 +1,32 @@
+{
+ "id": "070204b",
+ "name": "Dancing Blade",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~4",
+  "power": 3,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Care to join me for a spin?”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>Hit, Optional:</r-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Spend a Blade for +3 Power",
+   "text": "<r-b>Hit, Optional:</r-b> Spend a <i-sb>Blade</i-sb> for <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

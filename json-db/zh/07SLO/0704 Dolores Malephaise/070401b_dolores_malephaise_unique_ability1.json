@@ -1,0 +1,41 @@
+{
+ "id": "070401b",
+ "name": "Unfurl the Wings",
+ "name_zh": "解缚之翼",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Wings",
+   "text": "<b>初始设置：</b>你拥有 <i-sb>双翼</i-sb>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use Wings (Close or Retreat 1 immediately. +1 Priority during the beat)",
+   "text": "<o-b>限定投注：</o-b>使用 <i-sb>双翼</i-sb>（立即逼近或后退 1。本回合 <i-sb>+1 速度</i-sb>）。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "Wings Depleted, Choose One",
+   "effect": "Choose One",
+   "text": "<g-b>结束，双翼已消耗，选择一项：</g-b>"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Regain 1 Force",
+   "text": "· 回收 1 能量。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Spend 3 Force to regain your Wings",
+   "text": "支付 3 能量，回收你的 <i-sb>双翼</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Dolores uses her Wings of Malephaise to manipulate priority and positioning. Disrupt your foes' plans and appear where they least expect it!"
+}

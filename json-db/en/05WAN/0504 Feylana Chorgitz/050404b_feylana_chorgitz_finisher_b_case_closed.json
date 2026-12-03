@@ -1,0 +1,26 @@
+{
+ "id": "050404b",
+ "name": "CASE CLOSED",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "Let's move to closing arguments.",
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Pick up any number of Bases from the Geas Pile, then put any number of Bases into the Geas Pile",
+   "text": "<r-b>Damage:</r-b> Pick up any number of Bases from the <i-sb>Geas Pile</i-sb>, then put any number of Bases into the <i-sb>Geas Pile</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

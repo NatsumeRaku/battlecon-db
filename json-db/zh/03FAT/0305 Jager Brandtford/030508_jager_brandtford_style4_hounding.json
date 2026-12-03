@@ -1,0 +1,28 @@
+{
+ "id": "030508",
+ "name": "Hounding",
+ "name_zh": "追猎",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Next beat, gain \"Reveal, Signature Move anted: +3 Priority.\"",
+   "text": "<r-b>命中：</r-b>下个回合，获得“<gy-b>展示，已投注招牌招式：</gy-b> <i-sb>+3 速度</i-sb>。”"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

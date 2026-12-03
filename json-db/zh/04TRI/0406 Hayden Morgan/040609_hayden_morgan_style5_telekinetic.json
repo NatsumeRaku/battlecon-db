@@ -1,0 +1,22 @@
+{
+ "id": "040609",
+ "name": "Telekinetic",
+ "name_zh": "念动",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend any amount of Control for Pull 1 each.• Spend any amount of Fury for Push 1 each",
+   "text": "<r-b>命中，二选一：</r-b><br>• 支付任意数量的<i-sb>控制</i-sb>，每 1 个拉动 1。<br>• 支付任意数量的<i-sb>狂怒</i-sb>，每 1 个推动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

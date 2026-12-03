@@ -1,0 +1,27 @@
+{
+ "id": "070504",
+ "name": "Between the Lines",
+ "name_zh": "言外之意",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「踏入你自己缔造的传说。」",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you deactivate a Genre",
+   "effect": "+1 Power",
+   "text": "<p-b>每当</p-b>你停用 1 个 <i-sb>流派</i-sb>时，<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

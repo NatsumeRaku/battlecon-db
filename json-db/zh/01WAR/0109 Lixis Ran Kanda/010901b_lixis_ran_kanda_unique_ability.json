@@ -1,0 +1,23 @@
+{
+ "id": "010901b",
+ "name": "Withering Touch",
+ "name_zh": "凋零之触[待核]",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Virus is inactive",
+   "text": "<b>初始设置：</b>病毒处于未激活状态。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent discards a Base. (Discarded cards go into the Discard Pile alongside the Opponent's Attack Pair during recycle.)",
+   "text": "<r-b>命中：</r-b>对手弃置 1 张招式。（被弃置的牌在循环时与对手的攻击组合一同进入弃牌堆。）"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Lixis can discard Bases from the Opponent's hand when she hits them, limiting their options on future beats."
+}

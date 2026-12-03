@@ -1,0 +1,33 @@
+{
+ "id": "070304b",
+ "name": "Wind Crash",
+ "name_zh": "风崩",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~4",
+  "power": 7,
+  "priority": "1<initiative>",
+  "guard": 3
+ },
+ "flavor": "「让我的风成为你的护盾！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 3-4. The Opponent cannot Retreat",
+   "text": "回避距离 3-4 的攻击。对手不能后退。"
+  },
+  {
+   "timing": "Start",
+   "condition": "Range 1",
+   "effect": "Push 1-2",
+   "text": "<g-b>开始，距离 1：</g-b>推动 1-2。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070304"
+ },
+ "source": "Official Card (TTS Mod)"
+}

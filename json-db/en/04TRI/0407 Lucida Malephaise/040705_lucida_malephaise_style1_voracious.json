@@ -1,0 +1,27 @@
+{
+ "id": "040705",
+ "name": "Voracious",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent cannot Retreat",
+   "text": "The Opponent cannot Retreat."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "030905",
+ "name": "Parallax",
+ "name_zh": "视差",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 1 Recursion, placing it on Discard Pile 1",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 递归</i-sb>，放在<i-sb>弃牌堆 1</i-sb> 上。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Teleport to any space behind Opponent",
+   "text": "<bl-b>后置：</bl-b>瞬移至对手身后的任意一格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

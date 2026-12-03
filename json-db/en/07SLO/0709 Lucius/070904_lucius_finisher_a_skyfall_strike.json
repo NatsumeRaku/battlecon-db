@@ -1,0 +1,28 @@
+{
+ "id": "070904",
+ "name": "Skyfall Strike",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Stand still, will ya?”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 4",
+   "text": "<bl-b>Before:</bl-b> Advance 4."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070904b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

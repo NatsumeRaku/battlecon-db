@@ -1,0 +1,34 @@
+{
+ "id": "050305",
+ "name": "Almighty",
+ "name_zh": "全能",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Wish not anted",
+   "effect": "+0~1 Range",
+   "text": "<gy-b>展示，<i-sb>愿望未投注</i-sb>：</gy-b><i-sb>+0~1 距离</i-sb>、<i-sb>+2 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Wish not anted",
+   "effect": "+2 Power",
+   "text": "<gy-b>展示，<i-sb>愿望未投注</i-sb>：</gy-b><i-sb>+0~1 距离</i-sb>、<i-sb>+2 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Wish not anted",
+   "effect": "+1 Priority",
+   "text": "<gy-b>展示，<i-sb>愿望未投注</i-sb>：</gy-b><i-sb>+0~1 距离</i-sb>、<i-sb>+2 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

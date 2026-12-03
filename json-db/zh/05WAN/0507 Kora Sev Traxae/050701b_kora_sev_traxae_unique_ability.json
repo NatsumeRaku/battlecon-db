@@ -1,0 +1,34 @@
+{
+ "id": "050701b",
+ "name": "DESERT'S EMBRACE",
+ "name_zh": "沙漠之拥",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Thorns are depleted",
+   "text": "<b>初始设置：</b>所有<i-sb>毒刺</i-sb>均被消耗。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "[Opponent] Limited Ante: Deplete all Thorns in Kora's supply. Discard a Style (it goes to your discard pile alongside your attack pair during Recycle)",
+   "text": "[对手] 限定投注：消耗科拉补给区中的所有<i-sb>毒刺</i-sb>。弃置 1 张风格（循环时它与你的攻击组合一起进入你的弃牌堆）。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Chip 1 per Thorn in your supply",
+   "text": "<g-b>开始：</g-b>你的补给区中每有 1 个<i-sb>毒刺</i-sb>就<b>削命 1</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Thorn",
+   "text": "<r-b>命中：</r-b>回收 1 个<i-sb>毒刺</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kora has 3 Thorn Counters. When she hits an opponent, she gains a Thorn which deals damage over time. The opponent can remove her thorns, but at a cost to their hand."
+}

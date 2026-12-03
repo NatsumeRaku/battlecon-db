@@ -1,0 +1,27 @@
+{
+ "id": "010604b",
+ "name": "Chain of Destruction",
+ "name_zh": "毁灭连锁[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "4~6",
+  "power": 5,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "「看看谁先烧尽！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "无视护甲。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

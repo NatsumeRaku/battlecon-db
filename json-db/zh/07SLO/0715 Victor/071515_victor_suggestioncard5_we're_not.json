@@ -1,0 +1,17 @@
+{
+ "id": "071515",
+ "name": "We're Not So Different...",
+ "name_zh": "我们并无不同……",
+ "category": "Suggestion Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Trash this Suggestion",
+   "text": "<g-b>开始，对手的攻击中含有你弃牌堆中 1 张 <i-sb>招式</i-sb>的副本：</g-b>移除此 <i-sb>建议</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

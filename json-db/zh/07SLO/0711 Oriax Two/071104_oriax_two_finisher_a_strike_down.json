@@ -1,0 +1,39 @@
+{
+ "id": "071104",
+ "name": "Strike Down",
+ "name_zh": "打倒",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~3",
+  "power": 6,
+  "priority": "0<initiative>",
+  "guard": 3
+ },
+ "flavor": "「你竟敢违抗我？！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Deactivate all active Deities. Ignore their effects this beat",
+   "text": "<gy-b>展示：</gy-b>停用所有已激活 <i-sb>神祇</i-sb>。本回合忽略它们的效果。"
+  },
+  {
+   "timing": "End",
+   "condition": "1+ damage taken",
+   "effect": "Recover a trashed Deity. It is inactive",
+   "text": "<g-b>结束，受到 1+ 伤害：</g-b>找回 1 张被移除的 <i-sb>神祇</i-sb>。它处于未激活状态。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

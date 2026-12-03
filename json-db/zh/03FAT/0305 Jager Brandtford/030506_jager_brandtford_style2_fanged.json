@@ -1,0 +1,22 @@
+{
+ "id": "030506",
+ "name": "Fanged",
+ "name_zh": "獠牙",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2. +1 Power if you Advanced past the Opponent",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。若你前进越过了对手，<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

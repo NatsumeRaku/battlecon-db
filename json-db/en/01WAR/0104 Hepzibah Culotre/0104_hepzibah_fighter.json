@@ -5,15 +5,16 @@
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Dark Pact",
  "mechanic_summary": "",
- "special_mechanic": "Pacts",
+ "special_mechanic": "Pact",
  "full_name": "Hepzibah Culotre",
  "title": "Vivimancer",
  "fighting_styles": "",
  "level": "",
  "component_list": [
   "010401b",
+  "010404",
+  "010404b",
   "010405",
-  "010405b",
   "010406",
   "010407",
   "010408",
@@ -24,7 +25,7 @@
   "010413",
   "010414",
   "010415",
-  "010416",
+  "010480",
   "010499"
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "id": "060215",
+ "name": "Fuzzy",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+5"
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

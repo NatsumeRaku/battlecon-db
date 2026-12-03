@@ -1,0 +1,32 @@
+{
+ "id": "011104b",
+ "name": "Solar Soul",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Avenlia, please protect me!\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend any amount of Trance for +1 Power each",
+   "text": "Spend any amount of <i-sb>Trance</i-sb> for <i-sb>+1 Power</i-sb> each."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

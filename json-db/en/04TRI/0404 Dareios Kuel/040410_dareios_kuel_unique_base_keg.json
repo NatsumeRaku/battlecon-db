@@ -1,0 +1,33 @@
+{
+ "id": "040410",
+ "name": "Keg",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 4,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Drinks in your Discard Piles do not cycle",
+   "text": "<i-sb>Drinks</i-sb> in your Discard Piles do not cycle."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>Hit:</r-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

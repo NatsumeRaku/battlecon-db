@@ -1,0 +1,40 @@
+{
+ "id": "040109",
+ "name": "Impenetrable",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>Armor 3</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Lose all Armor",
+   "text": "<bl-b>After:</bl-b> Lose all Armor."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "011812",
+ "name": "Hasty",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "priority": "+0"
+ },
+ "flavor": "“You find yourself outmatched, but there's no retreating now!”",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "(You have a tiebreaker.)",
+   "text": "(You have a tiebreaker.)"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

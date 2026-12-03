@@ -1,0 +1,17 @@
+{
+ "id": "071217",
+ "name": "Onion Knight",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "“???”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+1 Guard next beat per adjacent active Fate",
+   "text": "Flip: <i-sb>+1 Guard</i-sb> next beat per adjacent active <i-sb>Fate</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

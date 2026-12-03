@@ -1,0 +1,27 @@
+{
+ "id": "040204b",
+ "name": "THE FLYING CIRCUS",
+ "name_zh": "飞行马戏团",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "0~1",
+  "power": 3,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「欢迎来到压轴好戏！」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-4. +3 Power each time the Opponent leaves a space containing a Paint",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-4。对手每次离开含有<i-sb>颜料</i-sb>的格时，<i-sb>+3 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

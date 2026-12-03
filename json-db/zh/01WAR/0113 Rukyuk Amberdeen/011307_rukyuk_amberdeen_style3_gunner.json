@@ -1,0 +1,29 @@
+{
+ "id": "011307",
+ "name": "Gunner",
+ "name_zh": "枪手",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Spend 1 Ammo for -1~+1 Range",
+   "text": "<bl-b>前置，可选：</bl-b>支付 <i-sb>1 弹药</i-sb> 来 <i-sb>-1~+1 距离</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

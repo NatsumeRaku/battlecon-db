@@ -1,0 +1,40 @@
+{
+ "id": "050307",
+ "name": "Duplicitous",
+ "name_zh": "奸诈",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Wish anted",
+   "effect": "Stun Immunity",
+   "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b><b>眩晕免疫</b>与<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Wish anted",
+   "effect": "+2 Power",
+   "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b><b>眩晕免疫</b>与<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Powerless",
+   "effect": "+3 Guard",
+   "text": "<gy-b>展示，<i-sb>无力</i-sb>：</gy-b><i-sb>+3 韧性</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "010805",
+ "name": "Hunter's",
+ "name_zh": "猎人的",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Opponent on or adjacent to the Gate",
+   "effect": "+2 Power",
+   "text": "<gy-b>展示，对手在门径上或与其相邻：</gy-b> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Opponent on or adjacent to the Gate",
+   "effect": "+2 Priority",
+   "text": "<gy-b>展示，对手在门径上或与其相邻：</gy-b> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

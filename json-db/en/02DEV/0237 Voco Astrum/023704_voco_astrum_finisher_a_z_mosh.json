@@ -1,0 +1,32 @@
+{
+ "id": "023704",
+ "name": "Z-Mosh",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 0,
+  "priority": "0<initiative>",
+  "guard": 4
+ },
+ "flavor": "“Come on, everybody get in here!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+3 Power per Zombie on or adjacent to the Opponent",
+   "text": "<r-b>Hit:</r-b> <i-sb>+3 Power</i-sb> per <i-sb>Zombie</i-sb> on or adjacent to the Opponent."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "023704b"
+ },
+ "source": "Official Card"
+}

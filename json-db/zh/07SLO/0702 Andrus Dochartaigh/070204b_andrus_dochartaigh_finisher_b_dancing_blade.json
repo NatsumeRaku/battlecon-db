@@ -1,0 +1,33 @@
+{
+ "id": "070204b",
+ "name": "Dancing Blade",
+ "name_zh": "舞刃",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~4",
+  "power": 3,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "「要陪我转一圈吗？」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>命中，可选：</r-b>前进或后退 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Spend a Blade for +3 Power",
+   "text": "<r-b>命中，可选：</r-b>支付 1 把 <i-sb>刀刃</i-sb>，获得 <i-sb>+3 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

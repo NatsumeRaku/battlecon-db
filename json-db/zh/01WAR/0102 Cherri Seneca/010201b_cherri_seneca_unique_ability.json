@@ -1,0 +1,36 @@
+{
+ "id": "010201b",
+ "name": "Nightmarish Visions",
+ "name_zh": "梦魇幻景[待核]",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Insight",
+   "text": "<b>初始设置：</b>你拥有 <i-sb>洞察</i-sb>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use Insight (Cause a Clash. +2 Power if you could not)",
+   "text": "<o-b>限定投注：</o-b>使用 <i-sb>洞察</i-sb>（造成一次激斗。若无法造成，则 <i-sb>+2 威力</i-sb>）。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you Clash or extend a Clash",
+   "effect": "Chip 1",
+   "text": "<p-b>每当</p-b>你激斗或延长激斗时，<b>削命 1</b>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "3+ damage taken",
+   "effect": "Regain Insight",
+   "text": "<g-b>结束，受到 3+ 伤害：</g-b>回收 <i-sb>洞察</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Cherri has an Insight Token. She can ante this to force a Clash, allowing her to set up for attacks the Opponent wasn't expecting to play."
+}

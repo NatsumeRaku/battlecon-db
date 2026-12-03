@@ -1,0 +1,24 @@
+{
+ "id": "011814",
+ "name": "Resilient",
+ "name_zh": "坚韧",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「你打不垮我！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Lose all Armor",
+   "text": "<bl-b>后置：</bl-b>失去所有护甲。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

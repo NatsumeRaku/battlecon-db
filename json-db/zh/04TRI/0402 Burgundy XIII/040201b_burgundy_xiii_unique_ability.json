@@ -1,0 +1,28 @@
+{
+ "id": "040201b",
+ "name": "COLOR BURN",
+ "name_zh": "色彩灼烧",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "5 Paint. Place a Paint in front of you",
+   "text": "<b>初始设置：</b>你拥有 5 颜料。在你面前放置 1 颜料。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Withdraw a Paint to calculate your attack's Range from its space. Otherwise, your attack does not hit",
+   "text": "<bl-b>前置：</bl-b>你可以收回 1 颜料，从该格计算你攻击的距离。否则，你的攻击不命中。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Paint in your current space. (Limit of one Paint per space)",
+   "text": "<g-b>结束：</g-b>在你当前所在格放置 1 颜料。（每格至多 1 颜料。）"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning."
+}

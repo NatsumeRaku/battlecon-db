@@ -1,0 +1,39 @@
+{
+ "id": "040104",
+ "name": "Code Black",
+ "name_zh": "黑色代码",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "priority": "1<initiative>",
+  "guard": 0
+ },
+ "flavor": "「我要转入黑色代码。」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 4",
+   "text": "<b>护甲 4</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 1 Life per prevented damage",
+   "text": "<bl-b>后置：</bl-b>你的护甲每防止 1 点伤害就回收 1 生命。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Activate Code Yellow (Lvl 2)",
+   "text": "<g-b>结束：</g-b>激活<i-sb>黄色代码</i-sb>（等级 2）。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

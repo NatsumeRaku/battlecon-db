@@ -1,0 +1,35 @@
+{
+ "id": "030811",
+ "name": "Sharpening",
+ "name_zh": "磨砺",
+ "category": "Trait Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“我要把你刺穿！”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "effect": "+1 Power",
+   "text": "<i-sb>+1 威力</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "+2 Power",
+   "text": "<i-sb>+2 威力</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "effect": "+2 Power and gain \"Damage: Chip 2\".",
+   "text": "<i-sb>+2 威力</i-sb>并获得“<b>伤害：削命 2</b>”。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

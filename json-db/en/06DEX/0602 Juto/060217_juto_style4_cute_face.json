@@ -1,0 +1,22 @@
+{
+ "id": "060217",
+ "name": "Cute",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "Start, Optional: Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

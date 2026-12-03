@@ -1,0 +1,22 @@
+{
+ "id": "011110",
+ "name": "Blessing",
+ "name_zh": "祝福",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": "N/A",
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "And the Opponent regain 3 life. Regain a Trance",
+   "text": "<r-b>命中：</r-b>你与对手回复 3 生命。回收 <i-sb>1 凝神</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "071418",
+ "name": "The Spinner",
+ "name_zh": "回旋者",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+1~4",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances (regardless of how many spaces moved)",
+   "effect": "Chip 1",
+   "text": "<p-b>每当</p-b>对手前进（无论移动多少格），<i-sb>削命 1</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

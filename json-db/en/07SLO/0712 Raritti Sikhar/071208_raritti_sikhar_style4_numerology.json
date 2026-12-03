@@ -1,0 +1,28 @@
+{
+ "id": "071208",
+ "name": "Numerology",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>Ignore Armor</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Perform the Flip Trigger of an active Fate",
+   "text": "<g-b>Start, Optional:</g-b> Perform the Flip Trigger of an active <i-sb>Fate</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

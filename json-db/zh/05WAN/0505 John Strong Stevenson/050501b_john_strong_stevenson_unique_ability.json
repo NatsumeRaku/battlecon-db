@@ -1,0 +1,29 @@
+{
+ "id": "050501b",
+ "name": "MARRIJANI CURSE",
+ "name_zh": "马里亚尼诅咒",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "A Stoneskin. Deplete the remaining Stoneskin",
+   "text": "<b>初始设置：</b>你拥有 1 个<i-sb>石肤</i-sb>。消耗剩余的<i-sb>石肤</i-sb>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use a Stoneskin to give yourself or the Opponent Armor 2 and “When this fighter would move for the first time this beat, prevent that movement.”",
+   "text": "<o-b>限定投注：</o-b>使用 1 个<i-sb>石肤</i-sb>，给自己或对手<b>护甲 2</b>与「当该斗士本回合首次移动时，阻止该移动」。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "you moved",
+   "effect": "Regain a Stoneskin",
+   "text": "<g-b>结束，你已移动：</g-b>回收 1 个<i-sb>石肤</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "John has Stoneskin Tokens, which he uses to grant Armor and prevent movement. He uses these Tokens creatively to restrict opponents' movement and to protect himself from their attacks."
+}

@@ -1,0 +1,27 @@
+{
+ "id": "071306",
+ "name": "Enraptured",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<g-b>Start:</g-b> Pull 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 3",
+   "text": "<r-b>Hit:</r-b> Push 3."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

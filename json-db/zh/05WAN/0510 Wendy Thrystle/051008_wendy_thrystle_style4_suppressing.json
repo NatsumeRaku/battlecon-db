@@ -1,0 +1,35 @@
+{
+ "id": "051008",
+ "name": "Suppressing",
+ "name_zh": "压制",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the opponent enters a Target's space",
+   "effect": "Chip 2",
+   "text": "<p-b>当对手进入<i-sb>目标</i-sb>所在格时，</p-b><b>削命 2</b>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Targets do not Chip when shifting or being placed",
+   "text": "<i-sb>目标</i-sb>被转移或被放置时不触发<b>削命</b>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Target",
+   "text": "<g-b>结束：</g-b>放置 1 个<i-sb>目标</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

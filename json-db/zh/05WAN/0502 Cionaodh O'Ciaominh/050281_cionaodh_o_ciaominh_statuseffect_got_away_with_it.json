@@ -1,0 +1,22 @@
+{
+ "id": "050281",
+ "name": "Got Away With It",
+ "name_zh": "成功脱身",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "050204b",
+ "stats": {
+  "power": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+3 Power next beat.",
+   "text": "（下回合 +3 威力。）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

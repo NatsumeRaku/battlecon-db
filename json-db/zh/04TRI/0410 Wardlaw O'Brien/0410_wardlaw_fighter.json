@@ -1,0 +1,30 @@
+{
+ "id": "0410",
+ "name": "Wardlaw",
+ "name_zh": "沃德劳",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Beatdown",
+ "unique_ability_zh": "痛殴",
+ "mechanic_summary": "Gains bonuses at arena edge; movement effects that move Opponent to edge Chip 2; can Chip 2 again if Opponent already at edge; Reveal at edge: +2 Priority and Before: Advance 1",
+ "special_mechanic": "Arena Edge",
+ "special_mechanic_zh": "场地边缘[待核]",
+ "full_name": "Wardlaw O'Brien",
+ "full_name_zh": "沃德劳·奥布莱恩",
+ "title": "Self-Styled Villain",
+ "title_zh": "自封恶棍[待核]",
+ "fighting_styles": "Slugger",
+ "level": "Intermediate",
+ "component_list": [
+  "041001b",
+  "041004",
+  "041004b",
+  "041005",
+  "041006",
+  "041007",
+  "041008",
+  "041009",
+  "041010",
+  "041099"
+ ]
+}

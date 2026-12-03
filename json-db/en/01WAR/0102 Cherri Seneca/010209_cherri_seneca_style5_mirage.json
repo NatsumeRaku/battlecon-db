@@ -1,0 +1,27 @@
+{
+ "id": "010209",
+ "name": "Mirage",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent's Style has +0 Priority instead of its printed value",
+   "text": "<gy-b>Reveal:</gy-b> The Opponent's <i-sb>Style</i-sb> has <i-sb>+0 Priority</i-sb> instead of its printed value."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Teleport to any space at Range 3 from the Opponent",
+   "text": "<bl-b>After:</bl-b> Teleport to any space at Range 3 from the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "011398",
+ "name": "Explosive Ammo",
+ "name_zh": "爆破弹药[待核]",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>+2 Power</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

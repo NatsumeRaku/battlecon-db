@@ -1,0 +1,34 @@
+{
+ "id": "060207",
+ "name": "And a Bag of Chips",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": "1~4",
+  "power": 2,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Gruuu!\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash a Base from your hand face-down. The Opponent must guess that Base's name. Afterwards, reveal it. +4 Power if they guessed wrong",
+   "text": "Hit: Trash a Base from your hand face-down. The Opponent must guess that Base's name. Afterwards, reveal it. <i-sb>+4 Power</i-sb> if they guessed wrong."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Recover all trashed Bases",
+   "text": "After: Recover all trashed Bases."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "060206"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "060111",
+ "name": "Master Plan",
+ "name_zh": "宏图",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 4,
+  "priority": 0,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "Opponent moved",
+   "effect": "Your Range becomes 1~6*",
+   "text": "<bl-b>前置，对手移动：</bl-b>你的距离变为 <i-sb>1~6*</i-sb>。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

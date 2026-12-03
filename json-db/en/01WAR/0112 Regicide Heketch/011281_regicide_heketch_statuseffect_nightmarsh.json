@@ -1,0 +1,19 @@
+{
+ "id": "011281",
+ "name": "Nightmarish",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "011204b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, gain \"End: Regain Shadowstep.\"",
+   "text": "(For the rest of the duel, gain \"End: Regain Shadowstep.\")"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

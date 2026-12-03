@@ -1,0 +1,28 @@
+{
+ "id": "010705",
+ "name": "Whip",
+ "name_zh": "鞭袭",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Morph: Whiplash",
+   "text": "<i-sb>形态</i-sb>：<i-sb>鞭笞</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Ignore Guard if the Opponent is at Range 1. Otherwise, Pull 1",
+   "text": "<r-b>命中：</r-b>若对手处于距离 1，<b>无视韧性</b>。否则，拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

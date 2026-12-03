@@ -1,0 +1,32 @@
+{
+ "id": "010204",
+ "name": "Soul Gaze",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 3,
+  "power": 6,
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "Behold the darkness beyond this veil.",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain Insight",
+   "text": "<r-b>Hit:</r-b> Regain <i-sb>Insight</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

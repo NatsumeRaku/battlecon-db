@@ -1,0 +1,22 @@
+{
+ "id": "070807",
+ "name": "Split-Second",
+ "name_zh": "刹那",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "Teleport to a Scouter. If you did, place that Scouter in the space you left (you are still hit and may then withdraw Scouters with your UA)",
+   "text": "<p-b>当</p-b>你被命中时，你可以瞬移至 1 个 <i-sb>侦察器</i-sb>处。若如此，将该 <i-sb>侦察器</i-sb>放在你离开的位置（你仍被命中，之后可用你的特技撤回 <i-sb>侦察器</i-sb>）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

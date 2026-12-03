@@ -1,0 +1,11 @@
+{
+ "id": "011397",
+ "name": "Longshot Ammo",
+ "name_zh": "远射弹药[待核]",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<i-sb>-1~+1 Range</i-sb>.",
+ "source": "Official Card (TTS Mod)"
+}

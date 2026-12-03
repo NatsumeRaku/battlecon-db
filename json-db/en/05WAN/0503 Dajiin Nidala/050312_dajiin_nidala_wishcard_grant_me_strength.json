@@ -1,0 +1,17 @@
+{
+ "id": "050312",
+ "name": "Grant Me Strength!",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Such strength, to level empires!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+4 Power",
+   "text": "<i-sb>Granted:</i-sb> <i-sb>+4 Power</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

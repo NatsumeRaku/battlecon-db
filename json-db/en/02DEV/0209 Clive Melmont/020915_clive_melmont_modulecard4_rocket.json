@@ -1,0 +1,27 @@
+{
+ "id": "020915",
+ "name": "Rocket",
+ "category": "Module Card",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "[blank]",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "020609",
+ "name": "Enervating",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 1 per held Curse",
+   "text": "<g-b>Reveal:</g-b> <b>Armor 1</b> per held <i-sb>Curse</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+1 Power per held Curse",
+   "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per held <i-sb>Curse</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "071109",
+ "name": "Absolute",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Lose all Armor",
+   "text": "<bl-b>After:</bl-b> Lose all <i-sb>Armor</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<g-b>End:</g-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

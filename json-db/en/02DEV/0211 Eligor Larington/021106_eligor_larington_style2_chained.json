@@ -1,0 +1,21 @@
+{
+ "id": "021106",
+ "name": "Chained",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Spend any amount of Vengeance for Pull 1 each",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Vengeance</i-sb> for Pull 1 each."
+  }
+ ],
+ "source": "Official Card"
+}

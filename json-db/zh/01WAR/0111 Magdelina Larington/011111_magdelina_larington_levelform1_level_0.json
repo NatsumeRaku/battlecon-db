@@ -1,0 +1,22 @@
+{
+ "id": "011111",
+ "name": "Level 0",
+ "name_zh": "等级0",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "flavor": "「阿文莉娅，聆听我的祈祷。」",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 2 Trance to Level Up",
+   "text": "循环：支付 <i-sb>2 凝神</i-sb> 来<i-sb>升级</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

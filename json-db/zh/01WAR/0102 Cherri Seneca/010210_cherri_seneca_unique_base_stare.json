@@ -1,0 +1,28 @@
+{
+ "id": "010210",
+ "name": "Stare",
+ "name_zh": "凝视",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~3",
+  "power": 2,
+  "priority": "X",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "X is the Opponent's Base's printed Priority",
+   "text": "X 为对手招式的印刷速度。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain Insight",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>洞察</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

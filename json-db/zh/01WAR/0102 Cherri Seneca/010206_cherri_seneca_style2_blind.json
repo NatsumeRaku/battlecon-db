@@ -1,0 +1,22 @@
+{
+ "id": "010206",
+ "name": "Blind",
+ "name_zh": "盲目",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "the Opponent's printed Priority is 3 or less",
+   "effect": "Avoid the Opponent's attacks",
+   "text": "<bl-b>后置，对手的印刷速度为 3 或更低：</bl-b>回避对手的攻击。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

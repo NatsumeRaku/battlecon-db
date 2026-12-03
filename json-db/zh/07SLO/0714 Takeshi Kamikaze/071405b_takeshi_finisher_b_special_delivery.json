@@ -1,0 +1,27 @@
+{
+ "id": "071405b",
+ "name": "Special Delivery",
+ "name_zh": "特快专递",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "priority": "4<initiative>",
+  "guard": 5
+ },
+ "flavor": "「这一招我一直留着用在特殊场合！」",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Teleport to any space. Recover a trashed Weapon, then activate it",
+   "text": "<bl-b>后置：</bl-b>瞬移至任意格。找回 1 张被移除的 <i-sb>武器</i-sb>，然后激活它。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071405"
+ },
+ "source": "Official Card (TTS Mod)"
+}

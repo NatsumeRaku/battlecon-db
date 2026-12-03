@@ -5,14 +5,16 @@
  "source": "Official Card",
  "unique_ability": "Artifice",
  "mechanic_summary": "",
- "special_mechanic": "",
+ "special_mechanic": "Artifact/Overcharge",
  "full_name": "Runika Zenanen",
  "title": "Artificer Extraordinaire",
  "fighting_styles": "Tinkerer",
  "level": "Advanced",
  "component_list": [
+  "023201b",
+  "023204",
+  "023204b",
   "023205",
-  "023205b",
   "023206",
   "023207",
   "023208",
@@ -23,7 +25,6 @@
   "023213",
   "023214",
   "023215",
-  "023216",
   "023299"
  ]
 }

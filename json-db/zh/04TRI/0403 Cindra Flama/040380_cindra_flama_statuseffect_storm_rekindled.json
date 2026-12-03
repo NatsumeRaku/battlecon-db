@@ -1,0 +1,22 @@
+{
+ "id": "040380",
+ "name": "Storm Rekindled",
+ "name_zh": "风暴重燃",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "040305",
+ "stats": {
+  "priority": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+2 Priority and Armor 2 next beat.",
+   "text": "下回合 +2 速度与护甲 2。"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

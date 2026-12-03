@@ -1,0 +1,21 @@
+{
+ "id": "021883",
+ "name": "Innervating Runes",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "021811",
+ "stats": {
+  "power": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, you have +2 Power.",
+   "text": "(Next beat, you have +2 Power.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

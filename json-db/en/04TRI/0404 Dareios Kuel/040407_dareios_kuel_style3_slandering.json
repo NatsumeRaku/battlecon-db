@@ -1,0 +1,27 @@
+{
+ "id": "040407",
+ "name": "Slandering",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "1+ active Drinks",
+   "effect": "Avoid attacks at Range X, where X is 1 plus the number of active Drinks",
+   "text": "<gy-b>Reveal, 1+ active <i-sb>Drinks</i-sb>:</gy-b> Avoid attacks at Range X, where X is 1 plus the number of active <i-sb>Drinks</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

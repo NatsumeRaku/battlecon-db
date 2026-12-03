@@ -1,0 +1,28 @@
+{
+ "id": "071508",
+ "name": "Confident",
+ "name_zh": "自信",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "The Opponent Advances or Retreats",
+   "effect": "-2 Power",
+   "text": "<p-b>当对手前进或后退时，</p-b><i-sb>-2 威力</i-sb> 且 <i-sb>+0~1 距离</i-sb>。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "The Opponent Advances or Retreats",
+   "effect": "+0~1 Range",
+   "text": "<p-b>当对手前进或后退时，</p-b><i-sb>-2 威力</i-sb> 且 <i-sb>+0~1 距离</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

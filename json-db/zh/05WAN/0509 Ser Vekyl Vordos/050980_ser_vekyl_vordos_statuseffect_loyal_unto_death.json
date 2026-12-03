@@ -1,0 +1,15 @@
+{
+ "id": "050980",
+ "name": "Loyal Unto Death",
+ "name_zh": "至死不渝",
+ "category": "Status Effect",
+ "origin_crest": "<green-tri-down>",
+ "produced_by": "050908",
+ "stats": {
+  "power": "+1"
+ },
+ "effects": [],
+ "target": "self",
+ "duration": "this_and_next_beat",
+ "source": "Official Card (TTS Mod)"
+}

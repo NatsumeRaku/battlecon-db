@@ -1,0 +1,22 @@
+{
+ "id": "030205",
+ "name": "Curse",
+ "name_zh": "诅咒",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "The Opponent has +4 Power",
+   "text": "<bl-b>后置：</bl-b>对手获得<i-sb>+4 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

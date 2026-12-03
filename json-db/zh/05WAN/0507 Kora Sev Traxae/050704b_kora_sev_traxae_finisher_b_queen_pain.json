@@ -1,0 +1,27 @@
+{
+ "id": "050704b",
+ "name": "QUEEN OF PAIN",
+ "name_zh": "痛苦女王",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你越是挣扎，它就越快见效……」",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Inflict 2 damage per Thorn depleted this beat",
+   "text": "<bl-b>后置：</bl-b>本回合每消耗 1 个<i-sb>毒刺</i-sb>就造成 <i-sb>2</i-sb> 点伤害。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050704"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "050904",
+ "name": "Spectral Assault",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "In time, you'll serve too...",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is on a Wisp's space",
+   "text": "X is on a <i-sb>Wisp</i-sb>'s space."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 0-4. +2 Power per Wisp's space the opponent left during this movement",
+   "text": "<r-b>Hit:</r-b> Push or Pull 0-4. <i-sb>+2 Power</i-sb> per <i-sb>Wisp</i-sb>'s space the opponent left during this movement."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050904b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

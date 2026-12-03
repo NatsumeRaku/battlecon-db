@@ -1,0 +1,29 @@
+{
+ "id": "071406",
+ "name": "Arsenal",
+ "name_zh": "武库",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Activate a Weapon (you can have more than one active Weapon)",
+   "text": "<g-b>开始，可选：</g-b>激活 1 张 <i-sb>武器</i-sb>（你可以同时拥有多张已激活 <i-sb>武器</i-sb>）。",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "2+ active Weapons",
+   "effect": "Trash an active Weapon",
+   "text": "<g-b>结束，有 2+ 张已激活 <i-sb>武器</i-sb>：</g-b>移除 1 张已激活 <i-sb>武器</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

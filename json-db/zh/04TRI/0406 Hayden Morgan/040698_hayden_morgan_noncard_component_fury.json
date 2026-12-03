@@ -1,0 +1,11 @@
+{
+ "id": "040698",
+ "name": "Fury",
+ "name_zh": "狂怒",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 7,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

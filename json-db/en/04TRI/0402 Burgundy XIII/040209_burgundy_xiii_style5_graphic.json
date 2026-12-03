@@ -1,0 +1,21 @@
+{
+ "id": "040209",
+ "name": "Graphic",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "-1~0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "Armor 2 if there is Paint between you and the Opponent",
+   "text": "<p-b>When</p-b> you are hit, <b>Armor 2</b> if there is <i-sb>Paint</i-sb> between you and the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

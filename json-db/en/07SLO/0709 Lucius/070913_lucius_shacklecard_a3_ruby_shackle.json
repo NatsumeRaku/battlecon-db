@@ -1,0 +1,22 @@
+{
+ "id": "070913",
+ "name": "Ruby Shackle",
+ "category": "Shackle Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": {
+  "active": "",
+  "inactive": "“A spirit ready for a challenge...”"
+ },
+ "effects": {
+  "active": [
+   {
+    "timing": "Bind",
+    "condition": "",
+    "text": "<i-sb>Bind:</i-sb> +3 Power."
+   }
+  ],
+  "inactive": []
+ },
+ "source": "Official Card (TTS Mod)"
+}

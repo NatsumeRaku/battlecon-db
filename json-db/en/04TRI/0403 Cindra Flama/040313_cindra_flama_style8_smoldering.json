@@ -1,0 +1,21 @@
+{
+ "id": "040313",
+ "name": "Smoldering",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~4",
+  "power": "+2",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 2~3. Ignore Guard",
+   "text": "Avoid attacks at Range 2~3. <i-sb>Ignore Guard</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

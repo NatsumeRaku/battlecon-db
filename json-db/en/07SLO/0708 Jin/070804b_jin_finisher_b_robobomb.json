@@ -1,0 +1,32 @@
+{
+ "id": "070804b",
+ "name": "Robobomb",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "X",
+  "power": 7,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"It's time to prove your worth!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is all spaces containing or adjacent to a Scouter",
+   "text": "X is all spaces containing or adjacent to a <i-sb>Scouter</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Withdraw all Scouters",
+   "text": "<bl-b>After:</bl-b> Withdraw all <i-sb>Scouters</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070804"
+ },
+ "source": "Official Card (TTS Mod)"
+}

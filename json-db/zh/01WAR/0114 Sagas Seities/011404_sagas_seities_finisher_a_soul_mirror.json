@@ -1,0 +1,33 @@
+{
+ "id": "011404",
+ "name": "Soul Mirror",
+ "name_zh": "灵魂镜",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent's life becomes 7. Your life becomes 7",
+   "text": "<r-b>命中：</r-b>对手的生命变为 7。你的生命变为 7。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

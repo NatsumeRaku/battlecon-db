@@ -1,0 +1,33 @@
+{
+ "id": "050904",
+ "name": "Spectral Assault",
+ "name_zh": "魂灵突击",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「时候到了，你也会侍奉……」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is on a Wisp's space",
+   "text": "X 位于<i-sb>魂奴</i-sb>所在格。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 0-4. +2 Power per Wisp's space the opponent left during this movement",
+   "text": "<r-b>命中：</r-b>推动或拉动0-4。对手在此移动中每离开 1 个<i-sb>魂奴</i-sb>所在格就<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050904b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

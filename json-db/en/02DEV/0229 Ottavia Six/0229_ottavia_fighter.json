@@ -5,20 +5,22 @@
  "source": "Pending Verification",
  "unique_ability": "Target Lock",
  "mechanic_summary": "[blank]",
- "special_mechanic": "[blank]",
+ "special_mechanic": "Locked On/Target Lock",
  "full_name": "Ottavia Six",
  "title": "Cybernetic Sniper",
  "fighting_styles": "Brawler",
  "level": "Novice",
  "component_list": [
+  "022901b",
+  "022904",
+  "022904b",
   "022905",
-  "022905b",
   "022906",
   "022907",
   "022908",
   "022909",
   "022910",
-  "022911",
+  "022980",
   "022999"
  ]
 }

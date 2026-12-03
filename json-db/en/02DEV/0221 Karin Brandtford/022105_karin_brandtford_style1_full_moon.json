@@ -1,0 +1,33 @@
+{
+ "id": "022105",
+ "name": "Full Moon",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "[blank]",
+   "effect": "Armor 2 if Jager is between Karin and the Opponent",
+   "text": "When you are hit, <b>Armor 2</b> if <i-sb>Jager</i-sb> is between Karin and the Opponent."
+  },
+  {
+   "timing": "Start",
+   "condition": "[blank]",
+   "effect": "Teleport to Jager. If you did, place Jager in the space you left",
+   "text": "<g-b>Start, Optional:</g-b> Teleport to <i-sb>Jager</i-sb>. If you did, place <i-sb>Jager</i-sb> in the space you left."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+2 Power if Jager is behind the Opponent",
+   "text": "<r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> if <i-sb>Jager</i-sb> is behind the Opponent."
+  }
+ ],
+ "source": "Official Card"
+}

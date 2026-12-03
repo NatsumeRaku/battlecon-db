@@ -1,0 +1,18 @@
+{
+ "id": "071212",
+ "name": "Gale Summoner Hailey",
+ "name_zh": "疾风召唤师海莉",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「风随我意而动！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+0~1 Range next beat per adjacent active Fate",
+   "text": "翻面：每有 1 个相邻的已激活 <i-sb>命运</i-sb>，下回合 <i-sb>+0~1 距离</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

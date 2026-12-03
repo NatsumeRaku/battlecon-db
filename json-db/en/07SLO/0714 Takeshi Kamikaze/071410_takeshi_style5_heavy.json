@@ -1,0 +1,21 @@
+{
+ "id": "071410",
+ "name": "Heavy",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1 You cannot be Pushed or Pulled",
+   "text": "<b>Armor 1</b> You cannot be Pushed or Pulled."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

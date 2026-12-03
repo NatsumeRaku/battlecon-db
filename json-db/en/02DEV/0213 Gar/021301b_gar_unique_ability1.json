@@ -1,0 +1,22 @@
+{
+ "id": "021301b",
+ "name": "The Six Paths",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Add your 7 Unique Bases to your hand. You do not have Standard Bases",
+   "text": "<b>Setup:</b> Add your 7 Unique Bases to your hand. You do not have Standard Bases."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "an opponent's effect would check if your Base has the same name as theirs",
+   "effect": "Compare color instead. This effect does not apply to your Path unique base",
+   "text": "<p-b>Whenever an opponent's effect would check if your Base has the same name as theirs,</p-b> compare color instead. This effect does not apply to your Path unique base.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Gar has 7 Unique Bases, which she uses instead of the Standard Bases."
+}

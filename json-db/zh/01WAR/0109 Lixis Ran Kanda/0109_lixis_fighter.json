@@ -1,0 +1,31 @@
+{
+ "id": "0109",
+ "name": "Lixis",
+ "name_zh": "莉克希斯",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Withering Touch",
+ "unique_ability_zh": "凋零之触[待核]",
+ "mechanic_summary": "",
+ "special_mechanic": "Virus",
+ "special_mechanic_zh": "病毒",
+ "full_name": "Lixis Ran Kanda",
+ "full_name_zh": "莉克希斯·兰·坎达",
+ "title": "Biomancer",
+ "title_zh": "生术师[待核]",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010901b",
+  "010904",
+  "010904b",
+  "010905",
+  "010906",
+  "010907",
+  "010908",
+  "010909",
+  "010910",
+  "010911",
+  "010999"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "011505",
+ "name": "Fool's",
+ "name_zh": "愚者的",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "The Opponent has -1 Range (maximum and minimum Range)",
+   "text": "<g-b>开始：</g-b>对手拥有 <i-sb>-1 距离</i-sb> <i>（距离上限与下限）</i>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

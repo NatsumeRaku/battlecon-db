@@ -1,0 +1,38 @@
+{
+ "id": "031004b",
+ "name": "Phlebotomy",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "<draw>",
+  "power": 5,
+  "priority": 5,
+  "guard": 0
+ },
+ "flavor": "A life is a terrible thing to waste.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor <draw>",
+   "text": "<b>Armor <draw></b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash any amount of Force to regain 1 life each",
+   "text": "<r-b>Hit:</r-b> Trash any amount of Force to regain <i-sb>1</i-sb> life each."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Trash up to 5 Force from the Opponent. Regain that much Force",
+   "text": "<r-b>Damage:</r-b> Trash up to <i-sb>5</i-sb> Force from the Opponent. Regain that much Force."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "031004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

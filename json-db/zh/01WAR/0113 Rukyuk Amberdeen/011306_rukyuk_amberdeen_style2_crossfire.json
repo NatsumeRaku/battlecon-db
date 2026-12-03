@@ -1,0 +1,29 @@
+{
+ "id": "011306",
+ "name": "Crossfire",
+ "name_zh": "火线",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 1 Ammo for +2 Power",
+   "text": "<r-b>命中，可选：</r-b>支付 <i-sb>1 弹药</i-sb> 来 <i-sb>+2 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

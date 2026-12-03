@@ -1,0 +1,33 @@
+{
+ "id": "051004",
+ "name": "Precision Strike",
+ "name_zh": "精准打击",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "X",
+  "power": 9,
+  "priority": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "「向左三度，开火！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, X is a space containing 2 Targets",
+   "text": "<b>眩晕免疫</b>，X 为含有<i-sb>2 个目标</i-sb>的 1 格。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "The opponent cannot Advance or Retreat. Shift a Target 0-1",
+   "text": "<bl-b>前置：</bl-b>对手不能前进或后退。将 1 个<i-sb>目标</i-sb>转移 0-1。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "051004b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

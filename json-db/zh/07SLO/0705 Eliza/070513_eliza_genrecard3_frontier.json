@@ -1,0 +1,25 @@
+{
+ "id": "070513",
+ "name": "The Frontier",
+ "name_zh": "边疆",
+ "category": "Genre Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 0-3, as far as possible. Deactivate this Genre",
+   "text": "<r-b>命中，可选：</r-b>拉动 0-3，尽可能远。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "you are not stunned",
+   "effect": "Advance or Retreat 1-2. Deactivate this Genre",
+   "text": "<g-b>结束，可选，你未被眩晕：</g-b>前进或后退 1-2。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

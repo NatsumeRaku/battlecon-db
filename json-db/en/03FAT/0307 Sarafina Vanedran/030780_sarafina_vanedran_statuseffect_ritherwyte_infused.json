@@ -1,0 +1,21 @@
+{
+ "id": "030780",
+ "name": "Ritherwyte Infused",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "030704",
+ "stats": {
+  "range": "+0~2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, +0~2 Range and gain \"End: Suffer Chip 1\".",
+   "text": "(For the rest of the duel, +0~2 Range and gain \"End: Suffer Chip 1\".)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

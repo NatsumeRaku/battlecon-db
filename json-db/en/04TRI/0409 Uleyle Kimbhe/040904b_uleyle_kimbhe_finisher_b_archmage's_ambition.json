@@ -1,0 +1,32 @@
+{
+ "id": "040904b",
+ "name": "ARCHMAGE'S AMBITION",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": 9,
+  "priority": "1<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "“Better than expected, but still no match for me!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you are on the Staff",
+   "effect": "This attack's Range becomes 1~4*",
+   "text": "<bl-b>Before, you are on the <i-sb>Staff</i-sb>:</bl-b> This attack's Range becomes <i-sb>1~4*</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040904"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "050998",
+ "name": "Wisp",
+ "name_zh": "魂奴",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 3,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

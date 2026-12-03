@@ -1,0 +1,20 @@
+{
+ "id": "071180",
+ "name": "Forsaken Heart",
+ "name_zh": "被弃之心",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "071104b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 3 next beat.",
+   "text": "（下回合获得护甲 3。）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

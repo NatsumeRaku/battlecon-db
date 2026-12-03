@@ -1,0 +1,27 @@
+{
+ "id": "071405",
+ "name": "Omega Destroyer",
+ "name_zh": "究极毁灭者",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~5",
+  "power": 9,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「我本不想用这招，但……好吧，被你说中了，其实我一直挺期待的！」",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Are eliminated",
+   "text": "<bl-b>后置：</bl-b>你被消灭。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071405b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

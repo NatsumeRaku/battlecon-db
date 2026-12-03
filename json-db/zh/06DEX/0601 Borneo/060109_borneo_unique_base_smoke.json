@@ -1,0 +1,28 @@
+{
+ "id": "060109",
+ "name": "Smoke",
+ "name_zh": "烟幕",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~5*",
+  "power": 2,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 1~5 and cannot be modified by any other effect or your Style.)",
+   "text": "（<i>本次攻击的距离为 <i-sb>1~5</i-sb>，不能被任何其他效果或你的风格改变。</i>）"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>命中，可选：</r-b>推动或拉动 1。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

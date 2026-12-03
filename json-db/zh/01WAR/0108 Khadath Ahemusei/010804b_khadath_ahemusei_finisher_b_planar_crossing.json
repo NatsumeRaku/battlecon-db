@@ -1,0 +1,27 @@
+{
+ "id": "010804b",
+ "name": "Planar Crossing",
+ "name_zh": "位面穿越[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「现在你在我的世界里了。」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to any space. Push or Pull 0-6. Place the Gate on any space",
+   "text": "瞬移至任意一格。推动或拉动 0-6。将<i-sb>门径</i-sb>放置在任意一格。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010804"
+ },
+ "source": "Official Card (TTS Mod)"
+}

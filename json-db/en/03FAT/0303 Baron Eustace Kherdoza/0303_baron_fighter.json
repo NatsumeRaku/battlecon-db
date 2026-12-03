@@ -7,17 +7,18 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Shendrassa's Embrace",
+ "special_mechanic": "Frostflow",
  "title": "The Frozen Baron",
  "component_list": [
   "030301b",
+  "030304",
+  "030304b",
   "030305",
-  "030305b",
   "030306",
   "030307",
   "030308",
   "030309",
   "030310",
-  "030311",
   "030398",
   "030399"
  ]

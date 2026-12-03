@@ -1,0 +1,33 @@
+{
+ "id": "010204",
+ "name": "Soul Gaze",
+ "name_zh": "灵魂凝视",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 3,
+  "power": 6,
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "「凝视这帷幕之后的黑暗。」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain Insight",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>洞察</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

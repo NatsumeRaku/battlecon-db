@@ -1,0 +1,29 @@
+{
+ "id": "050311",
+ "name": "Empowered",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "priority": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "[blank]",
+   "effect": "[Opponent] Limited Ante: Deactivate a Wish (flip it face-down) to perform its Granted effect",
+   "text": "<p-b>[Opponent] Limited Ante:</p-b> Deactivate a <i-sb>Wish</i-sb> (<i>flip it face-down</i>) to perform its <i-sb>Granted</i-sb> effect."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "If you have 3 or fewer active Wishes, become Powerless",
+   "text": "<g-b>End:</g-b> If you have 3 or fewer active <i-sb>Wishes</i-sb>, become <i-sb>Powerless</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050311b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

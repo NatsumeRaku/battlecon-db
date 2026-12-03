@@ -1,0 +1,35 @@
+{
+ "id": "070501b",
+ "name": "Realm Bound",
+ "name_zh": "境界束缚",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All of your Genres are active",
+   "text": "<b>初始设置：</b>你的所有流派均已激活。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Cannot activate a Genre that was deactivated this beat",
+   "text": "你不能激活本回合已停用的流派。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Your attacks have the triggers on your active Genres",
+   "text": "你的攻击拥有你已激活流派上的触发。"
+  },
+  {
+   "timing": "End",
+   "condition": "you were not hit",
+   "effect": "Activate a Genre",
+   "text": "<g-b>结束，你未被命中：</g-b>激活 1 个流派。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Eliza has 4 distinct Genre Cards. These have various triggers on them. Each time Eliza activates one of these triggers, she deactivates the Genre, and must reactivate it again before she can make use of its effects."
+}

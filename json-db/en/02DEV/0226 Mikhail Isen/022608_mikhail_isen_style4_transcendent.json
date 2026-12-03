@@ -1,0 +1,21 @@
+{
+ "id": "022608",
+ "name": "Transcendent",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+5"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "3+ damage taken:",
+   "effect": "+3 Power",
+   "text": "<bl-b>Before, 3+ damage taken:</bl-b> <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

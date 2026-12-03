@@ -1,0 +1,23 @@
+{
+ "id": "010505",
+ "name": "Geomantic",
+ "name_zh": "地占",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Use an Element. (Deplete the token, gain its innate effects.)",
+   "text": "<g-b>开始，可选：</g-b>使用 <i-sb>1 元素</i-sb>。（消耗该指示物，获得其固有效果。）",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

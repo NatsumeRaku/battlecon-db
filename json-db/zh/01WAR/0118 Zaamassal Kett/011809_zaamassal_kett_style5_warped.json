@@ -1,0 +1,29 @@
+{
+ "id": "011809",
+ "name": "Warped",
+ "name_zh": "畸变",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>开始：</g-b>后退 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Become Distorted",
+   "text": "<bl-b>后置，可选：</bl-b>变为<i-sb>扭曲</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

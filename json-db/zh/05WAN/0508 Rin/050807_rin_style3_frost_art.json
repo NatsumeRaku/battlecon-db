@@ -1,0 +1,28 @@
+{
+ "id": "050807",
+ "name": "Frost Art",
+ "name_zh": "霜艺",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Priority per Frost in your supply",
+   "text": "<gy-b>展示：</gy-b>你补给区中每有 1 个<i-sb>冻霜</i-sb>就<i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "3+ Frost held",
+   "effect": "Spend all Frost for +3 Power. Do not regain Frost this beat",
+   "text": "<r-b>命中，持有 3+ <i-sb>冻霜</i-sb>：</r-b>支付所有<i-sb>冻霜</i-sb>以获得<i-sb>+3 威力</i-sb>。本回合不回收<i-sb>冻霜</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

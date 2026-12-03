@@ -1,0 +1,22 @@
+{
+ "id": "011114",
+ "name": "Level 3",
+ "name_zh": "等级3",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+3",
+  "priority": "+3",
+  "guard": "+3"
+ },
+ "flavor": "「占据你这卑微的仆人……」",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 4 Trance to Level Up",
+   "text": "循环：支付 <i-sb>4 凝神</i-sb> 来<i-sb>升级</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "040106",
+ "name": "Regulation",
+ "name_zh": "规章",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>命中：</r-b>对手获得<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<bl-b>后置：</bl-b><b>护甲 3</b>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<g-b>结束：</g-b>前进 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

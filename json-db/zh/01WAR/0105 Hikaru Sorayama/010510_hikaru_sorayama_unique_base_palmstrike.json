@@ -1,0 +1,28 @@
+{
+ "id": "010510",
+ "name": "Palmstrike",
+ "name_zh": "掌击",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<g-b>开始：</g-b>前进 1。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain an Element",
+   "text": "<r-b>伤害：</r-b>回收 <i-sb>1 元素</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

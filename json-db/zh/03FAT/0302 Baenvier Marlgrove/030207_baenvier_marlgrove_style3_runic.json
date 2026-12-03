@@ -1,0 +1,28 @@
+{
+ "id": "030207",
+ "name": "Runic",
+ "name_zh": "符文",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit, if the Opponent's Power is greater than their printed Power",
+   "effect": "+2 Power",
+   "text": "<p-b>当你被命中时，</p-b>若对手的威力高于其印刷威力，<i-sb>+2 威力</i-sb>且<b>护甲 2</b>。"
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit, if the Opponent's Power is greater than their printed Power",
+   "effect": "Armor 2",
+   "text": "<p-b>当你被命中时，</p-b>若对手的威力高于其印刷威力，<i-sb>+2 威力</i-sb>且<b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

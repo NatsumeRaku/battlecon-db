@@ -1,0 +1,32 @@
+{
+ "id": "050504",
+ "name": "Flesh to Stone",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "This blasted curse will not have me yet!",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For the rest of the duel, Stoneskin provides you Armor 3",
+   "text": "<r-b>Hit:</r-b> For the rest of the duel, <i-sb>Stoneskin</i-sb> provides you <b>Armor 3</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "For the rest of the duel, Stoneskin provides no Armor to the opponent",
+   "text": "<bl-b>After:</bl-b> For the rest of the duel, <i-sb>Stoneskin</i-sb> provides no <b>Armor</b> to the opponent."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

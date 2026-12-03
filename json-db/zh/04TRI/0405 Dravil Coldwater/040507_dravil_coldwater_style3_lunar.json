@@ -1,0 +1,34 @@
+{
+ "id": "040507",
+ "name": "Lunar",
+ "name_zh": "月相",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you Advance past the Opponent",
+   "effect": "+1 Power",
+   "text": "<p-b>每当</p-b>你前进越过对手，<i-sb>+1 威力</i-sb>与<b>护甲 1</b>。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you Advance past the Opponent",
+   "effect": "Armor 1",
+   "text": "<p-b>每当</p-b>你前进越过对手，<i-sb>+1 威力</i-sb>与<b>护甲 1</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>前置：</bl-b>前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

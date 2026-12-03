@@ -1,0 +1,18 @@
+{
+ "id": "011813",
+ "name": "Punishing",
+ "name_zh": "惩罚",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「与我同苦！」",
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Chip 2",
+   "text": "<r-b>伤害：</r-b> <b>削命 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

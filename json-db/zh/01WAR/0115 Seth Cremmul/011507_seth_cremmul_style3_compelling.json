@@ -1,0 +1,28 @@
+{
+ "id": "011507",
+ "name": "Compelling",
+ "name_zh": "强令",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<bl-b>前置：</bl-b>推动或拉动 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<bl-b>后置：</bl-b>推动或拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

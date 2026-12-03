@@ -1,0 +1,33 @@
+{
+ "id": "050110",
+ "name": "KICK!",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional, Flying",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>Start, Optional, Flying:</g-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Push 1. Become Grounded. If you did, +2 Power",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1. Become <i-sb>Grounded</i-sb>. If you did, <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional Flying",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After, Optional Flying:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

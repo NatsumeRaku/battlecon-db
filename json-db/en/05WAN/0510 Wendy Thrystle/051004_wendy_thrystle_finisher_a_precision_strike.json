@@ -1,0 +1,32 @@
+{
+ "id": "051004",
+ "name": "Precision Strike",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "X",
+  "power": 9,
+  "priority": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "Three degrees left, and fire!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, X is a space containing 2 Targets",
+   "text": "<b>Stun Immunity</b>, X is a space containing <i-sb>2 Targets</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "The opponent cannot Advance or Retreat. Shift a Target 0-1",
+   "text": "<bl-b>Before:</bl-b> The opponent cannot Advance or Retreat. Shift a <i-sb>Target</i-sb> 0-1."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "051004b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

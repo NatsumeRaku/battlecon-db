@@ -1,0 +1,22 @@
+{
+ "id": "010910",
+ "name": "Lance",
+ "name_zh": "藤枪",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 2,
+  "power": 3,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "The Opponent cannot enter spaces adjacent to you",
+   "text": "对手不能进入与你相邻的格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

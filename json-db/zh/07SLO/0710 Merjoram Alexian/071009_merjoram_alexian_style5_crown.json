@@ -1,0 +1,22 @@
+{
+ "id": "071009",
+ "name": "Crown",
+ "name_zh": "王冠",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+5"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "+2 Power",
+   "text": "<bl-b>前置，你被命中：</bl-b><i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

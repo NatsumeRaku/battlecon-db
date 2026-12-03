@@ -1,0 +1,17 @@
+{
+ "id": "071219",
+ "name": "Exaltus the Untenable",
+ "category": "Fate Card",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "flavor": "“Prepare yourself for obliteration, mortal!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+5 Power next beat if you have 6 active Fates. Otherwise, +2 Power next beat",
+   "text": "<b>Flip:</b> <i-sb>+5 Power</i-sb> next beat if you have 6 active <i-sb>Fates</i-sb>. Otherwise, <i-sb>+2 Power</i-sb> next beat."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "070280",
+ "name": "Demon Enervation",
+ "name_zh": "恶魔虚弱",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "070204",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent must discard a card from their hand at random.",
+   "text": "（对手必须随机弃掉其手牌中的 1 张牌。）"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

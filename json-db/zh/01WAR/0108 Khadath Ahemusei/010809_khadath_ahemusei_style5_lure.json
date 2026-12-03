@@ -1,0 +1,22 @@
+{
+ "id": "010809",
+ "name": "Lure",
+ "name_zh": "诱饵",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~5",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1-6, without pulling the Opponent past you. This movement is not stopped by the Gate",
+   "text": "<r-b>命中：</r-b>拉动 1-6，不得将对手拉过你。此移动不会被<i-sb>门径</i-sb>阻止。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

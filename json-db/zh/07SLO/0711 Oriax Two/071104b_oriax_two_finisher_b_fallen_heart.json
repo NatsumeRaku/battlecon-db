@@ -1,0 +1,33 @@
+{
+ "id": "071104b",
+ "name": "Fallen Heart",
+ "name_zh": "陨落之心",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你的诸神现在在哪？」",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional",
+   "effect": "Trash an inactive Deity to stun the Opponent",
+   "text": "<g-b>开始，可选：</g-b>移除 1 张未激活 <i-sb>神祇</i-sb>，使对手眩晕。"
+  },
+  {
+   "timing": "End",
+   "condition": "Range 1~2",
+   "effect": "Trash an inactive Deity for Armor 3 next beat",
+   "text": "<g-b>结束，距离 1~2：</g-b>移除 1 张未激活 <i-sb>神祇</i-sb>，下回合获得 <b>护甲 3</b>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

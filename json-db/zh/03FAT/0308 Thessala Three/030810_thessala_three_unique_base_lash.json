@@ -1,0 +1,22 @@
+{
+ "id": "030810",
+ "name": "Lash",
+ "name_zh": "钢鞭",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1-2. Armor 2 if you Pulled the Opponent past you",
+   "text": "<r-b>命中：</r-b>拉动 1-2。若你将对手拉动越过了你，<b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

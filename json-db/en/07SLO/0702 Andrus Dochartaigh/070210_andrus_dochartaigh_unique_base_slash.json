@@ -1,0 +1,27 @@
+{
+ "id": "070210",
+ "name": "Slash",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Perform the Hit trigger of an anted Blade one additional time",
+   "text": "<r-b>Hit:</r-b> Perform the <i-sb>Hit</i-sb> trigger of an anted <i-sb>Blade</i-sb> one additional time."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "021880",
+ "name": "Arcane Binding",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "021814",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, the Opponent cannot Advance.",
+   "text": "(Next beat, the Opponent cannot Advance.)"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

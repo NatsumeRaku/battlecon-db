@@ -1,0 +1,21 @@
+{
+ "id": "050281",
+ "name": "Got Away With It",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "050204b",
+ "stats": {
+  "power": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+3 Power next beat.",
+   "text": "(+3 Power next beat.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

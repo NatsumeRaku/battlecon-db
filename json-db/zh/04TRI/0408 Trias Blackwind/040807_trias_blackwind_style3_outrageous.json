@@ -1,0 +1,28 @@
+{
+ "id": "040807",
+ "name": "Outrageous",
+ "name_zh": "骇俗",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Armor 1 per active Embellishment",
+   "text": "<g-b>开始：</g-b>每有 1 个激活<i-sb>饰彩</i-sb>就<b>护甲 1</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

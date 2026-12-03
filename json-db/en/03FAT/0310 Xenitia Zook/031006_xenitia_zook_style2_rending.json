@@ -1,0 +1,21 @@
+{
+ "id": "031006",
+ "name": "Rending",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-3",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range <draw>",
+   "text": "Avoid attacks at Range <draw>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

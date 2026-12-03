@@ -1,0 +1,21 @@
+{
+ "id": "011112",
+ "name": "Level 1",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+1"
+ },
+ "flavor": "“Beckon the Lady of light to guide my hands...”",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 2 Trance to Level Up",
+   "text": "Recycle: Spend 2 <i-sb>Trance</i-sb> to <i-sb>Level Up</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "010504",
+ "name": "Wrath of the Elements",
+ "name_zh": "元素之怒",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Use all Elements",
+   "text": "<gy-b>展示：</gy-b>使用所有<i-sb>元素</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

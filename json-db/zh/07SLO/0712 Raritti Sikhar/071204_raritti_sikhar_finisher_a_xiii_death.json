@@ -1,0 +1,27 @@
+{
+ "id": "071204",
+ "name": "XIII: Death",
+ "name_zh": "XIII: 死神",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 13,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "「我将你的命运掷于牌上！」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Name a Fate and reveal a Fate in your Fate Deck. If the card you named was revealed, this attack's Range becomes 1~4*",
+   "text": "<bl-b>前置：</bl-b>说出 1 个 <i-sb>命运</i-sb>的名称，并从你的命运牌库中展示 1 张 <i-sb>命运</i-sb>。若展示的正是你所说的牌，本次攻击的距离变为 <i-sb>1~4*</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

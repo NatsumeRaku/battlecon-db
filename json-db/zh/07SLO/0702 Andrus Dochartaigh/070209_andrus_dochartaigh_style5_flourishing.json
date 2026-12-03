@@ -1,0 +1,28 @@
+{
+ "id": "070209",
+ "name": "Flourishing",
+ "name_zh": "繁茂",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Blade anted",
+   "effect": "Avoid attacks at Ranges outside this attack's Range (ignore if your Range is N/A)",
+   "text": "<g-b>开始，已投注 <i-sb>刀刃</i-sb>：</g-b>回避距离在本攻击距离之外的攻击（若你的距离为 N/A 则忽略）。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~1 Range",
+   "text": "<bl-b>前置：</bl-b><i-sb>+0~1 距离</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

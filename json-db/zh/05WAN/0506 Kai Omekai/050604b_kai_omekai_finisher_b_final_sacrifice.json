@@ -1,0 +1,39 @@
+{
+ "id": "050604b",
+ "name": "FINAL SACRIFICE",
+ "name_zh": "最终献祭",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 0,
+  "priority": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "「永世封印吧！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "5 Functions Active",
+   "effect": "+15 Power",
+   "text": "<gy-b>展示，5 张<i-sb>功能牌</i-sb>激活：</gy-b><i-sb>+15 威力</i-sb>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "Perplexed",
+   "effect": "+3 Power per Function deactivated during ante",
+   "text": "<bl-b>前置，<i-sb>困惑</i-sb>：</bl-b>投注阶段每停用 1 张<i-sb>功能牌</i-sb>就<i-sb>+3 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

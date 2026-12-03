@@ -1,0 +1,22 @@
+{
+ "id": "030513",
+ "name": "Crescent Moon Claw",
+ "category": "Signature Move Card",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "priority": 6,
+  "guard": 0
+ },
+ "flavor": "“No escape!”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<r-b>Hit:</r-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

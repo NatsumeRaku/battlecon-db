@@ -1,0 +1,22 @@
+{
+ "id": "030407",
+ "name": "Galactic",
+ "name_zh": "银河",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Your active Facade's Transform and Stabilize are both applied to this attack",
+   "text": "你当前激活的<i-sb>表相</i-sb>的<i-sb>转化</i-sb>与<i-sb>稳定</i-sb>均应用于此攻击（<i>而非通常只应用其一</i>）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

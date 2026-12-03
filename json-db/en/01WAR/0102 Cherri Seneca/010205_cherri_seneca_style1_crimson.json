@@ -1,0 +1,21 @@
+{
+ "id": "010205",
+ "name": "Crimson",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Cause a Clash if the Opponent's printed Priority is less than yours. +2 Power if you could not",
+   "text": "<gy-b>Reveal:</gy-b> Cause a Clash if the Opponent's printed Priority is less than yours. <i-sb>+2 Power</i-sb> if you could not."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

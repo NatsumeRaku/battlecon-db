@@ -7,12 +7,15 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "REBIRTH",
+ "special_mechanic": "Human/Phoenix",
  "full_name": "Cindra Flama",
  "title": "Risen from the Ashes",
  "component_list": [
   "040301b",
+  "040305",
+  "040305b",
+  "040306",
   "040307",
-  "040307b",
   "040308",
   "040309",
   "040310",
@@ -23,9 +26,8 @@
   "040315",
   "040316",
   "040317",
-  "040318",
-  "040319",
-  "040320",
+  "040317b",
+  "040380",
   "040399"
  ]
 }

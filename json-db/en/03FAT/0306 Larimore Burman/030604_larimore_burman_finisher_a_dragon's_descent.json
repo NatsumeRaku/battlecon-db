@@ -1,0 +1,32 @@
+{
+ "id": "030604",
+ "name": "Dragon's Descent",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "priority": 1,
+  "guard": 0
+ },
+ "flavor": "Enough games!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks from Opponents who have not moved",
+   "text": "Avoid attacks from Opponents who have not moved."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to a space adjacent to the Opponent",
+   "text": "<bl-b>Before:</bl-b> Teleport to a space adjacent to the Opponent."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

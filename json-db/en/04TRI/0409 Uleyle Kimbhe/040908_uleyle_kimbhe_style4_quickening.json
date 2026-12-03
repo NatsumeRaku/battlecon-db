@@ -1,0 +1,27 @@
+{
+ "id": "040908",
+ "name": "Quickening",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "you are on the Staff",
+   "effect": "+2 Priority",
+   "text": "<gy-b>Reveal, you are on the <i-sb>Staff</i-sb>:</gy-b> <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

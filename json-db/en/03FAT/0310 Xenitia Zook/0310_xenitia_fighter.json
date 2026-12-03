@@ -7,17 +7,19 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Life Tap",
+ "special_mechanic": "Draw",
  "full_name": "Xenitia Zook",
  "title": "Blood Mage",
  "component_list": [
+  "031001b",
+  "031004",
+  "031004b",
   "031005",
-  "031005b",
   "031006",
   "031007",
   "031008",
   "031009",
   "031010",
-  "031011",
   "031099"
  ]
 }

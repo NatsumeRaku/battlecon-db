@@ -1,0 +1,22 @@
+{
+ "id": "070409",
+ "name": "Vice",
+ "name_zh": "恶癖",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1-3. +2 Power if you pulled the Opponent past you",
+   "text": "<r-b>命中：</r-b>拉动 1-3。若你将对手拉至越过你，获得 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

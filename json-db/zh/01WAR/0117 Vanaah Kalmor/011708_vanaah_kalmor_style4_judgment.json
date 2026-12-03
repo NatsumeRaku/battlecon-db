@@ -1,0 +1,22 @@
+{
+ "id": "011708",
+ "name": "Judgment",
+ "name_zh": "审判",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent cannot Advance past you. The Opponent cannot Retreat",
+   "text": "<gy-b>展示：</gy-b>对手不能前进越过你。对手不能后退。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

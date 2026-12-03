@@ -1,0 +1,19 @@
+{
+ "id": "050180",
+ "name": "Hero Theme",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "050104b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Whenever you become Grounded or Flying, Advance or Retreat 0-3.",
+   "text": "(Whenever you become Grounded or Flying, Advance or Retreat 0-3.)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "071304b",
+ "name": "Rain of Swords",
+ "name_zh": "剑雨",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "X",
+  "power": 7,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "「恶者无处可逃……」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is all spaces adjacent to two Talismans",
+   "text": "<i-sb>X</i-sb> 为与两个 <i-sb>护符</i-sb>相邻的所有格。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071304"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "070307",
+ "name": "Blast",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 1. Then, if you have not moved this beat, inflict 1 damage to the Opponent",
+   "text": "<g-b>Start:</g-b> Close 1. Then, if you have not moved this beat, inflict 1 damage to the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

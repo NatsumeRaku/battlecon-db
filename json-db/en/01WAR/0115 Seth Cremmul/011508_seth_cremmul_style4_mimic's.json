@@ -1,0 +1,27 @@
+{
+ "id": "011508",
+ "name": "Mimic's",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent would Advance",
+   "effect": "Retreat the same distance first, as far as possible",
+   "text": "Whenever the Opponent would Advance, Retreat the same distance first, as far as possible."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Retreats",
+   "effect": "Advance the same distance",
+   "text": "Whenever the Opponent Retreats, Advance the same distance."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

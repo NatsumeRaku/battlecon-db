@@ -1,0 +1,28 @@
+{
+ "id": "030106",
+ "name": "Sinister",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1~2",
+   "text": "<g-b>Start:</g-b> Retreat 1~2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to the Shadow's space",
+   "text": "<r-b>Hit, Optional:</r-b> Teleport to the <i-sb>Shadow</i-sb>'s space.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

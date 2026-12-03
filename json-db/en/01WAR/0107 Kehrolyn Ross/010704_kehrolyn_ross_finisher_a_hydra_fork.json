@@ -1,0 +1,32 @@
+{
+ "id": "010704",
+ "name": "Hydra Fork",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 6,
+  "priority": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"Did you think it was going to be that easy?\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 3 life",
+   "text": "<bl-b>After:</bl-b> Regain 3 life."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010704b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

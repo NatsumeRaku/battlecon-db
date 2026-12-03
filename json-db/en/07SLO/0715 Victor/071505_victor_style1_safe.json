@@ -1,0 +1,27 @@
+{
+ "id": "071505",
+ "name": "Safe",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "shield"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "You are hit",
+   "effect": "+3 Power",
+   "text": "<p-b>When you are hit,</p-b> <i-sb>+3 Power</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

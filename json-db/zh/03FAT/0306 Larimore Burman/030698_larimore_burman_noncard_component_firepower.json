@@ -1,0 +1,11 @@
+{
+ "id": "030698",
+ "name": "Firepower",
+ "name_zh": "火力",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 5,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

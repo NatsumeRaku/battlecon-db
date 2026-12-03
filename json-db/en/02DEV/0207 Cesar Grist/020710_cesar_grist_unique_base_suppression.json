@@ -1,0 +1,27 @@
+{
+ "id": "020710",
+ "name": "Suppression",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 2,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent cannot Advance past you",
+   "text": "The Opponent cannot Advance past you."
+  },
+  {
+   "timing": "End",
+   "condition": "Optional, you were hit:",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

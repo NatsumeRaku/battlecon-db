@@ -1,0 +1,28 @@
+{
+ "id": "040806",
+ "name": "Resounding",
+ "name_zh": "嘹亮",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>无视护甲</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "Range 1",
+   "effect": "Push 1-2",
+   "text": "<g-b>开始，距离 1：</g-b>推动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "030204",
+ "name": "Spellbreak",
+ "name_zh": "断咒",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 7,
+  "priority": 0,
+  "guard": 0
+ },
+ "flavor": "你永远无法理解真正的力量！",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, you cannot be Pushed or Pulled",
+   "text": "<b>眩晕免疫</b>，你不能被推动或拉动。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置：</bl-b>前进 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 4 life",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>4</i-sb> 生命。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

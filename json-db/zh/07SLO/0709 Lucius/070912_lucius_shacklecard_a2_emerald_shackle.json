@@ -1,0 +1,23 @@
+{
+ "id": "070912",
+ "name": "Emerald Shackle",
+ "name_zh": "翡翠",
+ "category": "Shackle Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": {
+  "active": "",
+  "inactive": "「一个在逆境中坚强的魂灵……」"
+ },
+ "effects": {
+  "active": [
+   {
+    "timing": "Bind",
+    "condition": "",
+    "text": "<i-sb>Bind:</i-sb> Armor 3."
+   }
+  ],
+  "inactive": []
+ },
+ "source": "Official Card (TTS Mod)"
+}

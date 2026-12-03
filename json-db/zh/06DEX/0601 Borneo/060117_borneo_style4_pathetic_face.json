@@ -1,0 +1,22 @@
+{
+ "id": "060117",
+ "name": "Pathetic",
+ "name_zh": "可悲",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "无视韧性。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

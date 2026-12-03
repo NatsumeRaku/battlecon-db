@@ -1,0 +1,32 @@
+{
+ "id": "0701",
+ "name": "Anath",
+ "name_zh": "阿娜思",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Aspect of Devastation",
+ "unique_ability_zh": "毁灭面相",
+ "special_mechanic": "Aspects",
+ "special_mechanic_zh": "面相[待核]",
+ "full_name": "Anath Adrasteia",
+ "full_name_zh": "阿娜思·阿德拉斯特亚",
+ "title": "Avatar of Havoc",
+ "title_zh": "浩劫化身",
+ "component_list": [
+  "070101b",
+  "070104",
+  "070104b",
+  "070105",
+  "070106",
+  "070107",
+  "070108",
+  "070110",
+  "070111",
+  "070112",
+  "070113",
+  "070114",
+  "070180",
+  "070199"
+ ]
+}

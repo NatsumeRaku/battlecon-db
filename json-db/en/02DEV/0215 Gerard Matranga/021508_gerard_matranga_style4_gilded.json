@@ -1,0 +1,27 @@
+{
+ "id": "021508",
+ "name": "Gilded",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "[blank]",
+   "effect": "If you have more Gold than active Mercenaries, Armor 2. Otherwise, +4 Guard",
+   "text": "<gy-b>Reveal:</gy-b> If you have more <i><i-sb>Gold</i-sb></i> than active <i>Mercenaries</i>, <b>Armor 2</b>. Otherwise, <i-sb>+4 Guard</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "[blank]",
+   "effect": "Pull 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card"
+}

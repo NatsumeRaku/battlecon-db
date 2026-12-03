@@ -1,0 +1,34 @@
+{
+ "id": "050806",
+ "name": "Nimblest",
+ "name_zh": "最敏捷",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Close 2",
+   "text": "<bl-b>前置：</bl-b>逼近 2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 0-2 Frost for +1 Power each",
+   "text": "<r-b>命中：</r-b>支付<i-sb>0-2</i-sb> <i-sb>冻霜</i-sb>，每 1 个获得<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

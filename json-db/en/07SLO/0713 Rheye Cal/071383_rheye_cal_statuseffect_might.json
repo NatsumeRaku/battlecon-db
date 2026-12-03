@@ -1,0 +1,21 @@
+{
+ "id": "071383",
+ "name": "Might",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071301b",
+ "stats": {
+  "power": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+3 Power",
+   "text": "+3 Power"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

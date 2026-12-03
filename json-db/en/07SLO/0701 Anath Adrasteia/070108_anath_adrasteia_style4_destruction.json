@@ -1,0 +1,27 @@
+{
+ "id": "070108",
+ "name": "Destruction",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent enters a space adjacent to you",
+   "effect": "Chip 1",
+   "text": "<p-b>Whenever</p-b> the Opponent enters a space adjacent to you, <i-sb>Chip 1</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<r-b>Hit:</r-b> Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "030504",
+ "name": "Blood Hunt",
+ "name_zh": "血猎",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 7,
+  "priority": 4,
+  "guard": 0
+ },
+ "flavor": "我已经闻到你的气味了……",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1-4. If you Advanced past the Opponent, your Range becomes 1~6*",
+   "text": "<g-b>开始：</g-b>前进 1-4。若你前进越过了对手，你的距离变为 <i-sb>1~6*</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

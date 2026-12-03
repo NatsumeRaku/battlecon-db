@@ -5,13 +5,14 @@
  "crest": "",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Godlike Power",
- "special_mechanic": "Deities",
+ "special_mechanic": "Deity/Desperation",
  "full_name": "Oriax Two",
  "title": "Godhacker",
  "component_list": [
   "071101b",
+  "071104",
+  "071104b",
   "071105",
-  "071105b",
   "071106",
   "071107",
   "071108",
@@ -23,7 +24,7 @@
   "071114",
   "071115",
   "071116",
-  "071117",
+  "071180",
   "071199"
  ]
 }

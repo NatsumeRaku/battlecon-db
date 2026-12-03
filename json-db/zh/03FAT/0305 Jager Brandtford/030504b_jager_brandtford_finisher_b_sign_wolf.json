@@ -1,0 +1,27 @@
+{
+ "id": "030504b",
+ "name": "Sign of the Wolf",
+ "name_zh": "狼之印记",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": 9,
+  "guard": 0
+ },
+ "flavor": "我期待这一刻很久了！",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Recover any Signature Move. Replace this attack with a Signature Move of your choice",
+   "text": "<p-b>展示，可选：</p-b>回收任意<b>招牌招式</b>。将此次攻击替换为你选择的 1 张<b>招牌招式</b>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

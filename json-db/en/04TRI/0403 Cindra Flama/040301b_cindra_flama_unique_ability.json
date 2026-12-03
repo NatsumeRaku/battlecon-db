@@ -1,0 +1,21 @@
+{
+ "id": "040301b",
+ "name": "REBIRTH",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Are Human",
+   "text": "<b>Setup:</b> You are Human."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "10 or less life",
+   "effect": "Your life becomes 10. Become Phoenix",
+   "text": "<gy-b>Recycle, 10 or less life:</gy-b> Your life becomes 10. Become Phoenix."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Cindra has a Human and Phoenix Form. She starts in her safer Human form, then changes to her dangerous Phoenix Form at half life. Each Form has its own set of Styles."
+}

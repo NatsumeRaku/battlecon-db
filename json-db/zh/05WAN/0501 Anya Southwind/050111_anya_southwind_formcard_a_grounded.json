@@ -1,0 +1,15 @@
+{
+ "id": "050111",
+ "name": "Grounded",
+ "name_zh": "地面",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「天空才是极限！」",
+ "effects": [],
+ "linked": {
+  "side": "face",
+  "id": "050111b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

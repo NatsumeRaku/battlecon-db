@@ -1,0 +1,29 @@
+{
+ "id": "070106",
+ "name": "Cataclysmic",
+ "name_zh": "灾变",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible",
+   "text": "<r-b>伤害：</r-b>每造成 1 点伤害就推动 1，尽可能远。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport to any space behind the Opponent",
+   "text": "<g-b>结束，可选：</g-b>瞬移至对手身后的任意格。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

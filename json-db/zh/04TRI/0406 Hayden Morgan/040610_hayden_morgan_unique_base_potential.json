@@ -1,0 +1,34 @@
+{
+ "id": "040610",
+ "name": "Potential",
+ "name_zh": "潜能",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "3+ Fury (in supply and depletion)",
+   "effect": "+2 Power",
+   "text": "<bl-b>前置，3+ <i-sb>狂怒</i-sb>（补给区与消耗区中）：</bl-b><i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "3+ Control (in supply and depletion)",
+   "effect": "+0~2 Range",
+   "text": "<bl-b>前置，3+ <i-sb>控制</i-sb>（补给区与消耗区中）：</bl-b><i-sb>+0~2 距离</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Spend any number of Fury and/or Control (for no effect)",
+   "text": "<g-b>结束：</g-b>你可支付任意数量的<i-sb>狂怒</i-sb>和/或<i-sb>控制</i-sb>（无效果）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

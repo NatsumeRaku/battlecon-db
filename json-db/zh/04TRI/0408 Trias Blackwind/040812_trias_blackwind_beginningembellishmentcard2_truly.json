@@ -1,0 +1,20 @@
+{
+ "id": "040812",
+ "name": "Truly+",
+ "name_zh": "真·+",
+ "category": "Embellishment Card",
+ "crest": "",
+ "stats": {
+  "guard": "+2"
+ },
+ "flavor": "「你竟敢站在伟大的特里亚斯面前？准备受败吧！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>护甲 1</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

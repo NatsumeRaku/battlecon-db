@@ -1,0 +1,14 @@
+{
+ "id": "010180",
+ "name": "Battery Charged",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "010107",
+ "stats": {
+  "priority": "+4"
+ },
+ "effects": [],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

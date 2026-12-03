@@ -1,0 +1,33 @@
+{
+ "id": "071310",
+ "name": "Smite",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 4,
+  "priority": 0,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "an Opponent enters a Talisman's space",
+   "effect": "Your Range becomes 1~6*",
+   "text": "<p-b>When</p-b> an Opponent enters a <i-sb>Talisman</i-sb>'s space, your Range becomes 1~6*."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Recover a Talisman",
+   "text": "<g-b>End:</g-b> Recover a <i-sb>Talisman</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

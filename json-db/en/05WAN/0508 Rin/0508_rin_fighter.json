@@ -1,0 +1,22 @@
+{
+ "id": "0508",
+ "name": "Rin",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "FROSTBITE",
+ "special_mechanic": "Frost",
+ "full_name": "Rin Coldwater",
+ "component_list": [
+  "050801b",
+  "050804",
+  "050804b",
+  "050805",
+  "050806",
+  "050807",
+  "050808",
+  "050809",
+  "050810",
+  "050898",
+  "050899"
+ ]
+}

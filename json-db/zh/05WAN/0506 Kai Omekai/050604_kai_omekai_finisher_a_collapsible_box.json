@@ -1,0 +1,45 @@
+{
+ "id": "050604",
+ "name": "Collapsible Box",
+ "name_zh": "折叠盒",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "「秘密全在构造里。」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫，护甲 2</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>眩晕免疫，护甲 2</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Functions provide +0-1 Range and +2 Power instead of printed effects",
+   "text": "<i-sb>功能牌</i-sb>改为提供<i-sb>+0-1 距离</i-sb>与<i-sb>+2 威力</i-sb>，而非牌面印刷的效果。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull the opponent to a space adjacent to you",
+   "text": "<r-b>命中：</r-b>将对手拉至与你相邻的 1 格。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "040998",
+ "name": "Staff Marker",
+ "name_zh": "法杖",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

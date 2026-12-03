@@ -1,0 +1,22 @@
+{
+ "id": "011308",
+ "name": "Point Blank",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1-2",
+   "text": "<r-b>Damage, Optional:</r-b> Push 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

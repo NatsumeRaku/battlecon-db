@@ -1,0 +1,27 @@
+{
+ "id": "010308",
+ "name": "Bloodletting",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "1 or fewer Crescendo held",
+   "effect": "Regain 2 life",
+   "text": "<r-b>Hit, 1 or fewer Crescendo held:</r-b> Regain 2 life."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

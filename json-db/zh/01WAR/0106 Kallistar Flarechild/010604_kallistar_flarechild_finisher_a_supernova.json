@@ -1,0 +1,27 @@
+{
+ "id": "010604",
+ "name": "Supernova",
+ "name_zh": "超新星",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 10,
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "「心中之火，吞噬我的心！」",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Are eliminated",
+   "text": "<g-b>结束：</g-b>你被消灭。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

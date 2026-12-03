@@ -1,0 +1,22 @@
+{
+ "id": "050207",
+ "name": "Experienced",
+ "name_zh": "老练",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+2",
+  "priority": "+1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Reverse the direction of the Motorcycle",
+   "text": "<g-b>结束，可选：</g-b>反转<i-sb>摩托</i-sb>的方向。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

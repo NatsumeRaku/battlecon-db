@@ -1,0 +1,29 @@
+{
+ "id": "011705",
+ "name": "Glorious",
+ "name_zh": "荣耀",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "Active Player",
+   "effect": "+3 Power",
+   "text": "<r-b>命中，主动玩家：</r-b> <i-sb>+3 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

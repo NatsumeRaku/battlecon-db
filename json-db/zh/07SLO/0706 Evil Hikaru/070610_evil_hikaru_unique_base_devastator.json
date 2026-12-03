@@ -1,0 +1,28 @@
+{
+ "id": "070610",
+ "name": "Devastator",
+ "name_zh": "毁灭者",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances past you",
+   "effect": "This attack does not hit",
+   "text": "<p-b>当</p-b>对手越过你时，本次攻击不命中。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot Advance or Retreat. You cannot be Pushed or Pulled. This attack's Range includes Range 4",
+   "text": "你不能前进或后退。你不能被推动或拉动。本次攻击的距离包含距离 4。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

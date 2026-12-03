@@ -1,0 +1,22 @@
+{
+ "id": "030913",
+ "name": "Past",
+ "name_zh": "过去",
+ "category": "Decision Card",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "If your Discard Pile 2 has one or more Recursions, exactly 1 Style, and exactly 1 Base that does not have a Range of N/A, swap your set Attack with that Attack",
+   "text": "展示：若你的<b>弃牌堆 2</b> 中有 1 个以上<i-sb>递归</i-sb>、恰好 <i-sb>1</i-sb> 张风格，以及恰好 <i-sb>1</i-sb> 张距离不为<i-sb>N/A</i-sb>的招式，则将你已设置的攻击与该攻击交换。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

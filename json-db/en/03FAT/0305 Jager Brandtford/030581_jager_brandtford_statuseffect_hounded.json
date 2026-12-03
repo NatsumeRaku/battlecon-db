@@ -1,0 +1,19 @@
+{
+ "id": "030581",
+ "name": "Hounded",
+ "category": "Status Effect",
+ "origin_crest": "<green-tri-down>",
+ "produced_by": "030508",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, gain \"Reveal, Signature Move anted: +3 Priority.\"",
+   "text": "(Next beat, gain \"Reveal, Signature Move anted: +3 Priority.\")"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

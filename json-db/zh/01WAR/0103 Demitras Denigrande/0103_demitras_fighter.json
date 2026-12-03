@@ -1,0 +1,31 @@
+{
+ "id": "0103",
+ "name": "Demitras",
+ "name_zh": "德米特拉斯",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Crescendo",
+ "unique_ability_zh": "渐强",
+ "mechanic_summary": "",
+ "special_mechanic": "Crescendo",
+ "special_mechanic_zh": "渐强",
+ "full_name": "Demitras Denigrande",
+ "full_name_zh": "德米特拉斯·丹尼格兰德",
+ "title": "Vault Knight",
+ "title_zh": "拱顶骑士[待核]",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "010301b",
+  "010304",
+  "010304b",
+  "010305",
+  "010306",
+  "010307",
+  "010308",
+  "010309",
+  "010310",
+  "010398",
+  "010399"
+ ]
+}

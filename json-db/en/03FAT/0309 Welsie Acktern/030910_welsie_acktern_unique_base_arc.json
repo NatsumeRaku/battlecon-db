@@ -1,0 +1,34 @@
+{
+ "id": "030910",
+ "name": "Arc",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>Ignore Armor</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "this attack was swapped in from your Discard Piles",
+   "effect": "+2 Power",
+   "text": "<g-b>Start, this attack was swapped in from your Discard Piles:</g-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

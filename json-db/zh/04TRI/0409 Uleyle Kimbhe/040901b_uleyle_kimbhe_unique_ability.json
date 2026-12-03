@@ -1,0 +1,23 @@
+{
+ "id": "040901b",
+ "name": "ARCHMAGE'S STAFF",
+ "name_zh": "大法师之杖",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place the Staff in the center of the board",
+   "text": "<b>初始设置：</b>将法杖放在棋盘中央。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "any fighter hits (after other Hit triggers)",
+   "effect": "If that fighter is on the Staff they gain +2 Power",
+   "text": "<p-b>每当任意斗士命中（在其他命中触发后），</p-b>若该斗士站在法杖上，他们获得<i-sb>+2 威力</i-sb>。",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kimbhe has a Staff Marker that gives Power to whoever stands on it. Her Styles and Unique Base let her control the Marker, leveraging it to enhance her attacks."
+}

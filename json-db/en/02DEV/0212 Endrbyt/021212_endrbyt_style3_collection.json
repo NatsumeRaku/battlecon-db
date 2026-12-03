@@ -1,0 +1,27 @@
+{
+ "id": "021212",
+ "name": "Collection",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "+2 Power",
+   "text": "<bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1."
+  }
+ ],
+ "source": "Official Card"
+}

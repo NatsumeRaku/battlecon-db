@@ -1,0 +1,18 @@
+{
+ "id": "071012",
+ "name": "Ready Defenses",
+ "name_zh": "戒备就绪",
+ "category": "Tactics Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": "「想阻止我可没那么容易！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 2 if your printed Power is less than the Opponent",
+   "text": "<gy-b>展示：</gy-b>若你的印刷威力低于对手，获得 <b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

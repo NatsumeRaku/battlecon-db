@@ -1,0 +1,19 @@
+{
+ "id": "020781",
+ "name": "Unending Vigil",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "020704",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Double Threat bonuses from your UA. When you have 4+ Threat, you are eliminated.",
+   "text": "(Double Threat bonuses from your UA. When you have 4+ Threat, you are eliminated.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

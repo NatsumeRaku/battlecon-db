@@ -1,0 +1,27 @@
+{
+ "id": "060109",
+ "name": "Smoke",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~5*",
+  "power": 2,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 1~5 and cannot be modified by any other effect or your Style.)",
+   "text": "(<i>This attack's Range is <i-sb>1~5</i-sb> and cannot be modified by any other effect or your Style.</i>)"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1",
+   "text": "<r-b>Hit, Optional:</r-b> Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

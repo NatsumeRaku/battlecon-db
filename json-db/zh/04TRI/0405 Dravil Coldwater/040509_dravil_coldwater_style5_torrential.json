@@ -1,0 +1,34 @@
+{
+ "id": "040509",
+ "name": "Torrential",
+ "name_zh": "激流",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 6, Advance 1, Retreat 0-1",
+   "text": "<g-b>开始：</g-b>逼近 6，前进 1，后退 0-1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Ice",
+   "effect": "+1 Power",
+   "text": "<r-b>命中，冰：</r-b><i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Steam",
+   "effect": "Push 1-2",
+   "text": "<r-b>命中，蒸汽：</r-b>推动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

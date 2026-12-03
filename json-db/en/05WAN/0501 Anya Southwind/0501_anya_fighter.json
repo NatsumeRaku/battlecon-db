@@ -4,20 +4,21 @@
  "category": "Fighter",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "TAKE FLIGHT",
- "special_mechanic": "Flying/Grounded",
+ "special_mechanic": "Grounded/Flying",
  "full_name": "Anya Southwind",
  "title": "Defender of Justice",
  "component_list": [
   "050101b",
-  "050105",
-  "050105b",
+  "050104",
+  "050104b",
+  "050106",
   "050107",
   "050108",
   "050109",
   "050110",
   "050111",
-  "050112",
-  "050113",
+  "050111b",
+  "050180",
   "050199"
  ]
 }

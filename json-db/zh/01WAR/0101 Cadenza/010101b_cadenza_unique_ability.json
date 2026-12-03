@@ -1,0 +1,31 @@
+{
+ "id": "010101b",
+ "name": "Iron Body",
+ "name_zh": "钢铁之躯",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "3 Shields",
+   "text": "<b>初始设置：</b>你拥有 <i-sb>3 护盾</i-sb>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use Shield for Stun Immunity",
+   "text": "<o-b>限定投注：</o-b>使用 <i-sb>1 护盾</i-sb><i>（来获得</i> <i-sb>眩晕免疫</i-sb> <i>）</i>。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "Spend Shield for +99 Guard",
+   "text": "<p-b>每当</p-b>你被命中时，你可以支付 <i-sb>1 护盾</i-sb> 来 <i-sb>+99 韧性</i-sb>。",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Cadenza has 3 Shield Tokens he can use to gain 99 Guard or Stun Immunity. Use these along with his already great defenses to strike back at the Opponent with overwhelming force."
+}

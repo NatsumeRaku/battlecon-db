@@ -1,0 +1,33 @@
+{
+ "id": "040509",
+ "name": "Torrential",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 6, Advance 1, Retreat 0-1",
+   "text": "<g-b>Start:</g-b> Close 6, Advance 1, Retreat 0-1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Ice",
+   "effect": "+1 Power",
+   "text": "<r-b>Hit, Ice:</r-b> <i-sb>+1 Power</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Steam",
+   "effect": "Push 1-2",
+   "text": "<r-b>Hit, Steam:</r-b> Push 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "030705",
+ "name": "Silver",
+ "name_zh": "银辉",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads",
+   "text": "<p-b>展示：</p-b>取消对手能量超载提供的威力、速度与韧性加成。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<g-b>结束：</g-b> <b>投影 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

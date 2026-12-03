@@ -1,0 +1,31 @@
+{
+ "id": "0406",
+ "name": "Hayden",
+ "name_zh": "海登",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "BREAKING POINT",
+ "unique_ability_zh": "临界点",
+ "special_mechanic": "Fury/Control",
+ "special_mechanic_zh": "狂怒/控制",
+ "full_name": "Hayden Morgan",
+ "full_name_zh": "海登·摩根",
+ "title": "Latent Psionic",
+ "title_zh": "潜伏灵能者[待核]",
+ "component_list": [
+  "040601b",
+  "040604",
+  "040604b",
+  "040605",
+  "040606",
+  "040607",
+  "040608",
+  "040609",
+  "040610",
+  "040698",
+  "040699"
+ ]
+}

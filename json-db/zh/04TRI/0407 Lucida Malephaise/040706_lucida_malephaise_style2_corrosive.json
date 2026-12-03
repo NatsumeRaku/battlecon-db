@@ -1,0 +1,28 @@
+{
+ "id": "040706",
+ "name": "Corrosive",
+ "name_zh": "腐蚀",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>无视护甲</i-sb>"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>后置：</bl-b>前进 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

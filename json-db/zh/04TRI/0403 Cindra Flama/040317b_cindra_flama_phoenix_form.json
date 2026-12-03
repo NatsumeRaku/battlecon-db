@@ -1,0 +1,33 @@
+{
+ "id": "040317b",
+ "name": "Phoenix Form",
+ "name_zh": "凤凰形态",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "「我从火焰中重生！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<gy-b>展示：</gy-b><b>护甲 2</b>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Suffer Chip 2",
+   "text": "<g-b>结束：</g-b><b>受到削命 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "linked": {
+  "side": "back",
+  "id": "040317"
+ }
+}

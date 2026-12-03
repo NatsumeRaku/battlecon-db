@@ -1,0 +1,34 @@
+{
+ "id": "010409",
+ "name": "Accursed",
+ "name_zh": "笃定",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "Trash a Pact (active or inactive)",
+   "text": "每当你被命中时，移除 1 个契约（已激活或未激活）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

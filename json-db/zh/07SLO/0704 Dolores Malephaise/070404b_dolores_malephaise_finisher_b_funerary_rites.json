@@ -1,0 +1,29 @@
+{
+ "id": "070404b",
+ "name": "Funeral Rites",
+ "name_zh": "葬礼",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": 3,
+  "power": 1,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "你的时日无多了。",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For the rest of the duel, gain “Whenever the Opponent Advances or Retreats, Chip 1 per space they move.”",
+   "text": "本场对决剩余时间内，获得「每当对手前进或后退时，每移动 1 格就 <b>削命 1</b>」。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

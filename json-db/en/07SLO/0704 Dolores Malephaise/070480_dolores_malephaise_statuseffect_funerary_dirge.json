@@ -1,0 +1,19 @@
+{
+ "id": "070480",
+ "name": "Funerary Dirge",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "070404",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Whenever the Opponent Advances or Retreats, Chip 1 per space they move.",
+   "text": "(Whenever the Opponent Advances or Retreats, Chip 1 per space they move.)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

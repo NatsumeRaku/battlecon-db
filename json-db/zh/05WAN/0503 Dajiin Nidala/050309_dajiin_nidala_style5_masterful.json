@@ -1,0 +1,28 @@
+{
+ "id": "050309",
+ "name": "Masterful",
+ "name_zh": "精湛",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>开始：</g-b>后退 1。"
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<g-b>结束，可选：</g-b>前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

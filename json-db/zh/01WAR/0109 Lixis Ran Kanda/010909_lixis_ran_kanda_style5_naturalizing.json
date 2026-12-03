@@ -1,0 +1,22 @@
+{
+ "id": "010909",
+ "name": "Naturalizing",
+ "name_zh": "归野",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads",
+   "text": "<gy-b>展示：</gy-b>取消对手<i-sb>能量超载</i-sb>带来的威力、速度与韧性强化。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

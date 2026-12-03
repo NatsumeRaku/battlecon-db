@@ -1,0 +1,22 @@
+{
+ "id": "031010",
+ "name": "Bloodweapon",
+ "name_zh": "血刃",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "0~<draw>",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash <draw> Force to regain <draw> life",
+   "text": "<r-b>命中：</r-b>移除 <draw> 点能量来回收 <draw> 生命。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

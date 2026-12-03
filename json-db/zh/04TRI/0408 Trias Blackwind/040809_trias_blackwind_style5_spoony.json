@@ -1,0 +1,22 @@
+{
+ "id": "040809",
+ "name": "Spoony",
+ "name_zh": "迂腐",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Priority penalties from your Unique Ability. The Opponent has +1 Power per active Embellishment",
+   "text": "<gy-b>展示：</gy-b>抵消来自你特技的速度惩罚。每有 1 个激活<i-sb>饰彩</i-sb>，对手获得<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

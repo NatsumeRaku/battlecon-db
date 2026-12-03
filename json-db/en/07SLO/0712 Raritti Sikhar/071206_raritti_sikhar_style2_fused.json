@@ -1,0 +1,28 @@
+{
+ "id": "071206",
+ "name": "Fused",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1 per active Fate",
+   "text": "<bl-b>Before:</bl-b> Advance 1 per active <i-sb>Fate</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "this attack hit, 4 or fewer active Fates",
+   "effect": "Activate a Fate (do not perform its Flip Trigger)",
+   "text": "<g-b>End, this attack hit, 4 or fewer active <i-sb>Fates</i-sb>, Optional:</g-b> Activate a <i-sb>Fate</i-sb> (do not perform its Flip Trigger).",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

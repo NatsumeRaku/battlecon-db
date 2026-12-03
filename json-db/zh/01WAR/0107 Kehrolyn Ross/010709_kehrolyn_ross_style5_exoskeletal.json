@@ -1,0 +1,22 @@
+{
+ "id": "010709",
+ "name": "Exoskeletal",
+ "name_zh": "铠化",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Morph: Exoskeleton. Armor 2. You cannot be Pushed or Pulled",
+   "text": "<i-sb>形态</i-sb>：<i-sb>重铠</i-sb>。<b>护甲 2</b>。你不能被推动或拉动。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

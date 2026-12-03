@@ -1,0 +1,28 @@
+{
+ "id": "050609",
+ "name": "Strange",
+ "name_zh": "奇异",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "2+ Functions active",
+   "effect": "Swap your active and inactive Functions",
+   "text": "<gy-b>展示，2+ 功能牌激活：</gy-b>交换你激活与未激活的<i-sb>功能牌</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Perplexed",
+   "effect": "Your Priority penalties become bonuses instead (all -X Priority becomes +X Priority)",
+   "text": "<gy-b>展示，<i-sb>困惑</i-sb>：</gy-b>你的速度惩罚改为加成（所有<i-sb>-X 速度</i-sb>变为<i-sb>+X 速度</i-sb>）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

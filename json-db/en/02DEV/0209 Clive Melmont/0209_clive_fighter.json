@@ -6,14 +6,16 @@
  "source": "Official Card",
  "unique_ability": "Modular Systems",
  "mechanic_summary": "[blank]",
- "special_mechanic": "[blank]",
+ "special_mechanic": "Module",
  "full_name": "Clive Melmont",
  "title": "The Hero's Apprentice",
  "fighting_styles": "Tinkerer",
  "level": "Advanced",
  "component_list": [
+  "020901b",
+  "020904",
+  "020904b",
   "020905",
-  "020905b",
   "020906",
   "020907",
   "020908",
@@ -21,11 +23,10 @@
   "020910",
   "020911",
   "020912",
-  "020913",
+  "020914",
   "020915",
   "020916",
   "020917",
-  "020918",
   "020999"
  ]
 }

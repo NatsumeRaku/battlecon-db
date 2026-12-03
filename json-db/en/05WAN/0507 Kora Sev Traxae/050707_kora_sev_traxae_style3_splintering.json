@@ -1,0 +1,33 @@
+{
+ "id": "050707",
+ "name": "Splintering",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~4",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "1+ Thorns depleted this beat",
+   "effect": "+1 Power",
+   "text": "<gy-b>Reveal, 1+ <i-sb>Thorns</i-sb> depleted this beat:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "1+ Thorns depleted this beat",
+   "effect": "+2 Priority",
+   "text": "<gy-b>Reveal, 1+ <i-sb>Thorns</i-sb> depleted this beat:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Choose One",
+   "effect": "Push 0-2, as far as possible. Regain a Thorn",
+   "text": "<r-b>Hit, Choose One:</r-b><br>• Push 0-2, as far as possible.<br>• Regain a <i-sb>Thorn</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

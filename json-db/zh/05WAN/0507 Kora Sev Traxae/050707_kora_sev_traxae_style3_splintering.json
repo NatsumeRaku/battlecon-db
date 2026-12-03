@@ -1,0 +1,34 @@
+{
+ "id": "050707",
+ "name": "Splintering",
+ "name_zh": "碎裂",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~4",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "1+ Thorns depleted this beat",
+   "effect": "+1 Power",
+   "text": "<gy-b>展示，本回合消耗 1+ <i-sb>毒刺</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "1+ Thorns depleted this beat",
+   "effect": "+2 Priority",
+   "text": "<gy-b>展示，本回合消耗 1+ <i-sb>毒刺</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Choose One",
+   "effect": "Push 0-2, as far as possible. Regain a Thorn",
+   "text": "<r-b>命中，二选一：</r-b><br>• 推动0-2，尽可能远。<br>• 回收 1 个<i-sb>毒刺</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

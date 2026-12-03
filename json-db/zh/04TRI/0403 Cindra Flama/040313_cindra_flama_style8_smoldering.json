@@ -1,0 +1,22 @@
+{
+ "id": "040313",
+ "name": "Smoldering",
+ "name_zh": "阴燃",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~4",
+  "power": "+2",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 2~3. Ignore Guard",
+   "text": "回避距离 2~3 的攻击。<i-sb>无视韧性</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

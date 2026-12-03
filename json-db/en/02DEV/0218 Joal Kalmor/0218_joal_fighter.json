@@ -6,12 +6,17 @@
  "source": "Official Card",
  "unique_ability": "Weapon Master",
  "mechanic_summary": "[blank]",
+ "special_mechanic": "Stockpile",
  "full_name": "Joal Kalmor",
  "title": "[blank]",
  "fighting_styles": "Brawler",
  "level": "Intermediate",
  "component_list": [
-  "021806b",
+  "021801b",
+  "021804",
+  "021804b",
+  "021805",
+  "021806",
   "021807",
   "021808",
   "021809",
@@ -20,9 +25,11 @@
   "021812",
   "021813",
   "021814",
-  "021815",
-  "021816",
-  "021817",
+  "021880",
+  "021881",
+  "021882",
+  "021883",
+  "021884",
   "021899"
  ]
 }

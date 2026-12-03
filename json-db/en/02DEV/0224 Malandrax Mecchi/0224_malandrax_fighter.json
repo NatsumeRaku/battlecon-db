@@ -4,9 +4,14 @@
  "category": "Fighter",
  "source": "Official Card",
  "unique_ability": "Perfect Planning",
+ "special_mechanic": "Trap/Spring",
  "full_name": "Malandrax Mecchi",
  "component_list": [
-  "022406b",
+  "022401b",
+  "022404",
+  "022404b",
+  "022405",
+  "022406",
   "022407",
   "022408",
   "022409",
@@ -15,9 +20,8 @@
   "022412",
   "022413",
   "022414",
-  "022415",
-  "022416",
-  "022417",
+  "022480",
+  "022481",
   "022499"
  ]
 }

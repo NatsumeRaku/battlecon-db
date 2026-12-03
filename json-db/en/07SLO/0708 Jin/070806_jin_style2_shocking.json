@@ -1,0 +1,21 @@
+{
+ "id": "070806",
+ "name": "Shocking",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power and +2 Priority for each Scouter on or adjacent to the Opponent",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb> for each <i-sb>Scouter</i-sb> on or adjacent to the Opponent."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

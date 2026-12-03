@@ -1,0 +1,33 @@
+{
+ "id": "0308",
+ "name": "Thessala Three",
+ "name_zh": "赛萨拉·三",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Continuous Evolution",
+ "unique_ability_zh": "持续进化",
+ "special_mechanic": "Tracker/Traits",
+ "special_mechanic_zh": "追踪器/特性",
+ "title": "Special Operative",
+ "title_zh": "特种特工",
+ "component_list": [
+  "030801b",
+  "030804",
+  "030804b",
+  "030805",
+  "030806",
+  "030807",
+  "030808",
+  "030809",
+  "030810",
+  "030811",
+  "030812",
+  "030813",
+  "030814",
+  "030898",
+  "030899"
+ ]
+}

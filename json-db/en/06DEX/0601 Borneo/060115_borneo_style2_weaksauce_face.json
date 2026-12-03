@@ -1,0 +1,22 @@
+{
+ "id": "060115",
+ "name": "Weaksauce",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "After, Optional: Retreat 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

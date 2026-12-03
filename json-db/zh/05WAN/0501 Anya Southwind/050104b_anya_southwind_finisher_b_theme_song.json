@@ -1,0 +1,33 @@
+{
+ "id": "050104b",
+ "name": "THEME SONG",
+ "name_zh": "主题曲",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "黄金之翼载正义飞翔，影落之时，风暴高歌！",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 0-3",
+   "text": "<r-b>命中：</r-b>此后整场决斗，当你变为<i-sb>地面</i-sb>或<i-sb>飞行</i-sb>时，前进或后退 0-3。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

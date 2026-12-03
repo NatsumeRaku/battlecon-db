@@ -1,0 +1,24 @@
+{
+ "id": "071114",
+ "name": "Tridan",
+ "name_zh": "特里丹",
+ "category": "Deity Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>开始，可选：</g-b>前进或后退 1。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "Desperation",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>命中，<i-sb>绝境</i-sb>：</r-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

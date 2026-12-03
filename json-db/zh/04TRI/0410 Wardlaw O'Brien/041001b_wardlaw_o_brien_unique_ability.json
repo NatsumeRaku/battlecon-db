@@ -1,0 +1,34 @@
+{
+ "id": "041001b",
+ "name": "Beatdown",
+ "name_zh": "痛殴",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Laugh raucously and insult the Opponent",
+   "text": "<b>初始设置：</b>放声大笑并辱骂对手。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, Chip 2",
+   "text": "若沃德劳控制的移动效果将对手移至场地边缘，<b>削命 2</b>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead Chip 2",
+   "text": "若沃德劳要对已位于场地边缘的对手应用移动效果，他可改为<b>削命 2</b>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "you are on n an e edge of the arena",
+   "effect": "+2 Priority and \"Before: Advance 1\"",
+   "text": "<gy-b>展示，你位于场地边缘：</gy-b><i-sb>+2 速度</i-sb>与「前置：前进 1」。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Wardlaw gains various bonuses from the edge of the Arena, flinging opponents around and using the wall to enhance his Priority."
+}

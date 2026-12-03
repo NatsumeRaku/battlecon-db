@@ -1,0 +1,32 @@
+{
+ "id": "040104b",
+ "name": "LOCKDOWN",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~5",
+  "power": 3,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "Sorry, but that's going in the locker.",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Choose and trash a Style or Base in the Opponent's hand or Discard Pile",
+   "text": "<r-b>Hit:</r-b> Choose and trash a Style or Base in the Opponent's hand or Discard Pile."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

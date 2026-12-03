@@ -7,11 +7,13 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Battlefield Tactics",
+ "special_mechanic": "Tactics",
  "full_name": "Merjoram Alexian",
  "component_list": [
   "071001b",
+  "071004",
+  "071004b",
   "071005",
-  "071005b",
   "071006",
   "071007",
   "071008",
@@ -19,7 +21,10 @@
   "071010",
   "071011",
   "071012",
-  "071013",
+  "071080",
+  "071081",
+  "071082",
+  "071083",
   "071099"
  ]
 }

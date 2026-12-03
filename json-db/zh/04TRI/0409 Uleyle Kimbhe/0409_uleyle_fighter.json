@@ -1,0 +1,31 @@
+{
+ "id": "0409",
+ "name": "Uleyle",
+ "name_zh": "金碧",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "ARCHMAGE'S STAFF",
+ "unique_ability_zh": "大法师之杖",
+ "special_mechanic": "Staff",
+ "special_mechanic_zh": "法杖",
+ "full_name": "Uleyle Kimbhe",
+ "full_name_zh": "优莱尔·金碧",
+ "title": "",
+ "title_zh": "",
+ "component_list": [
+  "040901b",
+  "040904",
+  "040904b",
+  "040905",
+  "040906",
+  "040907",
+  "040908",
+  "040909",
+  "040910",
+  "040998",
+  "040999"
+ ]
+}

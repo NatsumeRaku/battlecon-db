@@ -1,0 +1,33 @@
+{
+ "id": "050701b",
+ "name": "DESERT'S EMBRACE",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Thorns are depleted",
+   "text": "<b>Setup:</b> All <i-sb>Thorns</i-sb> are depleted."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "[Opponent] Limited Ante: Deplete all Thorns in Kora's supply. Discard a Style (it goes to your discard pile alongside your attack pair during Recycle)",
+   "text": "[Opponent] Limited Ante: Deplete all <i-sb>Thorns</i-sb> in Kora's supply. Discard a Style (it goes to your discard pile alongside your attack pair during Recycle)."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Chip 1 per Thorn in your supply",
+   "text": "<g-b>Start:</g-b> <b>Chip 1</b> per <i-sb>Thorn</i-sb> in your supply."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Thorn",
+   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Thorn</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kora has 3 Thorn Counters. When she hits an opponent, she gains a Thorn which deals damage over time. The opponent can remove her thorns, but at a cost to their hand."
+}

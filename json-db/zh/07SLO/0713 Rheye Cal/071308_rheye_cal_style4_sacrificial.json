@@ -1,0 +1,28 @@
+{
+ "id": "071308",
+ "name": "Sacrificial",
+ "name_zh": "献祭",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Choose a placed Talisman. Turn it face-up, perform its effect, then trash it",
+   "text": "<g-b>开始：</g-b>选择 1 个已放置的 <i-sb>护符</i-sb>。将其翻面朝上，执行其效果，然后移除它。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>后置：</bl-b>后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

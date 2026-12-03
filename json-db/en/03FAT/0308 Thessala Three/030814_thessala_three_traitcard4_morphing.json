@@ -1,0 +1,34 @@
+{
+ "id": "030814",
+ "name": "Morphing",
+ "category": "Trait Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“It's just within my reach...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>Hit:</r-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "Advance or Retreat 1 immediately. +0~1 Range",
+   "text": "Advance or Retreat 1 immediately. <i-sb>+0~1 Range</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "effect": "+0~1 Range, Avoid attacks at Range 1",
+   "text": "<i-sb>+0~1 Range</i-sb>, Avoid attacks at Range <i-sb>1</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

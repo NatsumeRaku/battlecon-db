@@ -1,0 +1,16 @@
+{
+ "id": "050301b",
+ "name": "WISHFUL THINKING",
+ "name_zh": "痴心妄想",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Wishes are Active. Dajiin is Empowered",
+   "text": "<b>初始设置：</b>所有愿望均为激活。达金处于强化状态。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Dajiin has 6 distinct Wish Cards. Opponents may use these Wishes to gain powerful effects. S. Until the opponent makes 3 wishes, Dajin is Empowered with bonus Power and Priority."
+}

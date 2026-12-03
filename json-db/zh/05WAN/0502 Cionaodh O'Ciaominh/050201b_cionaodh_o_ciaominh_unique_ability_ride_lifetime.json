@@ -1,0 +1,30 @@
+{
+ "id": "050201b",
+ "name": "RIDE OF A LIFETIME",
+ "name_zh": "一生座驾",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place the Motorcycle in your space. Choose an initial Motorcycle direction, either Advance or Retreat",
+   "text": "<b>初始设置：</b>将<i-sb>摩托</i-sb>放在你所在格。选择初始<i-sb>摩托</i-sb>方向：前进或后退。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Motorcycle leaves your space",
+   "effect": "Advance or Retreat 0-1 in the same direction it moved",
+   "text": "<p-b>每当摩托离开你所在格时，</p-b>沿其移动方向前进或后退 0-1。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Shift the Motorcycle 1-3 in the direction it faces. If it reaches an edge of the arena, it reverses its direction and continues any remaining movement in the opposite direction",
+   "text": "<o-b>限定投注：</o-b>将<i-sb>摩托</i-sb>沿其朝向转移 1-3。若抵达场地边缘，则反转方向并继续转移剩余距离。",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Cionaodh has a Motorcycle Marker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility."
+}

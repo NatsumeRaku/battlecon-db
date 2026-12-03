@@ -1,0 +1,28 @@
+{
+ "id": "010309",
+ "name": "Illusory",
+ "name_zh": "幻象",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0-1 Range per held Crescendo (max 2)",
+   "text": "<bl-b>前置：</bl-b>每持有 <i-sb>1 渐强</i-sb> 就 <i-sb>+0-1 距离</i-sb>（上限 2）。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

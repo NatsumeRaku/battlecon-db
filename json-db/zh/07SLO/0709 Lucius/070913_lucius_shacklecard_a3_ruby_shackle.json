@@ -1,0 +1,23 @@
+{
+ "id": "070913",
+ "name": "Ruby Shackle",
+ "name_zh": "红宝石",
+ "category": "Shackle Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": {
+  "active": "",
+  "inactive": "「一个准备好迎接挑战的魂灵……」"
+ },
+ "effects": {
+  "active": [
+   {
+    "timing": "Bind",
+    "condition": "",
+    "text": "<i-sb>Bind:</i-sb> +3 Power."
+   }
+  ],
+  "inactive": []
+ },
+ "source": "Official Card (TTS Mod)"
+}

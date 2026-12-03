@@ -1,0 +1,33 @@
+{
+ "id": "071005",
+ "name": "Golden",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "this attack hit or you were hit",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>After, this attack hit or you were hit:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "The Opponent has +2 Power next beat",
+   "text": "<bl-b>After:</bl-b> The Opponent has <i-sb>+2 Power</i-sb> next beat."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

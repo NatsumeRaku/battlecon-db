@@ -1,0 +1,21 @@
+{
+ "id": "040108",
+ "name": "Containment",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If the Opponent would Advance 2 or more spaces, instead they Advance 1. If the Opponent would Retreat 2 or more spaces, instead they Retreat 1",
+   "text": "If the Opponent would Advance 2 or more spaces, instead they Advance 1. If the Opponent would Retreat 2 or more spaces, instead they Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

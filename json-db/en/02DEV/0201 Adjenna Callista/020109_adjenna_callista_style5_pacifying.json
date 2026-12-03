@@ -1,0 +1,28 @@
+{
+ "id": "020109",
+ "name": "Pacifying",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent moves",
+   "effect": "Chip 1 per held Petrify",
+   "text": "<p-b>When the Opponent moves,</p-b> <b>Chip 1</b> per held <i-sb>Petrify</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

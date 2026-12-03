@@ -1,0 +1,17 @@
+{
+ "id": "071514",
+ "name": "Tread Carefully...",
+ "name_zh": "步步小心……",
+ "category": "Suggestion Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Trash this Suggestion",
+   "text": "<g-b>开始，对手的攻击具有 <i-sb>速度 5+</i-sb>：</g-b>移除此 <i-sb>建议</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

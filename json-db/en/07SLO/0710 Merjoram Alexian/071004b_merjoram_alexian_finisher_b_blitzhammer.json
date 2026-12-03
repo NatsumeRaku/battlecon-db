@@ -1,0 +1,32 @@
+{
+ "id": "071004b",
+ "name": "Blitzhammer",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "“You call this a challenge?”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>Ignore Guard</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+4 Priority next beat",
+   "text": "<r-b>Hit:</r-b> <i-sb>+4 Priority</i-sb> next beat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "0703",
+ "name": "Claus",
+ "name_zh": "克劳斯",
+ "category": "Fighter",
+ "crest": "",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Gale Force",
+ "unique_ability_zh": "疾风",
+ "special_mechanic": "Wyndhal",
+ "special_mechanic_zh": "温德尔",
+ "full_name": "Claus & Wyndhal",
+ "full_name_zh": "克劳斯与温德尔",
+ "title": "Guardians of Autumn",
+ "title_zh": "秋之守护者",
+ "component_list": [
+  "070301b",
+  "070304",
+  "070304b",
+  "070305",
+  "070306",
+  "070307",
+  "070308",
+  "070309",
+  "070310",
+  "070399"
+ ]
+}

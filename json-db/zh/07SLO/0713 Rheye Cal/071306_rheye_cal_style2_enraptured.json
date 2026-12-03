@@ -1,0 +1,28 @@
+{
+ "id": "071306",
+ "name": "Enraptured",
+ "name_zh": "狂喜",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<g-b>开始：</g-b>拉动 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 3",
+   "text": "<r-b>命中：</r-b>推动 3。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

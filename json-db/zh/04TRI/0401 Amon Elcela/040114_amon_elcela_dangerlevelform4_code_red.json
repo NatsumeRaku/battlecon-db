@@ -1,0 +1,27 @@
+{
+ "id": "040114",
+ "name": "Code Red",
+ "name_zh": "红色代码",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+2",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "「场地突破！启动应急响应。」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot be Pushed or Pulled",
+   "text": "你不能被推动或拉动。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent has +3 Power",
+   "text": "<gy-b>展示：</gy-b>对手获得<i-sb>+3 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

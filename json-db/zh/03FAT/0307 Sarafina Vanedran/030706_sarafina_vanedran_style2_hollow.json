@@ -1,0 +1,40 @@
+{
+ "id": "030706",
+ "name": "Hollow",
+ "name_zh": "虚像",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，距离 3：</r-b> <i-sb>+2 威力</i-sb>且<i-sb>无视护甲</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "Ignore Armor",
+   "text": "<r-b>命中，距离 3：</r-b> <i-sb>+2 威力</i-sb>且<i-sb>无视护甲</i-sb>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain a Force",
+   "text": "<r-b>伤害：</r-b>回收 1 <i-sb>能量</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<g-b>结束：</g-b> <b>投影 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

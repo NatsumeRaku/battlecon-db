@@ -1,0 +1,18 @@
+{
+ "id": "071216",
+ "name": "Florian, Keeper of the Grove",
+ "name_zh": "林地守护者弗洛兰",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「自然不可阻挡！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1 next beat per adjacent active Fate",
+   "text": "翻面：每有 1 个相邻的已激活 <i-sb>命运</i-sb>，下回合获得 <b>护甲 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "040298",
+ "name": "Paint Marker",
+ "name_zh": "颜料",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 5,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

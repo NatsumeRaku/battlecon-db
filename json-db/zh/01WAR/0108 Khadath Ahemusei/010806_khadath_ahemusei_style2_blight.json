@@ -1,0 +1,22 @@
+{
+ "id": "010806",
+ "name": "Blight",
+ "name_zh": "枯萎",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Place the Gate in an unoccupied space in this attack's Range",
+   "text": "<g-b>开始：</g-b>将<i-sb>门径</i-sb>放置在此攻击距离内一个未被占据的格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

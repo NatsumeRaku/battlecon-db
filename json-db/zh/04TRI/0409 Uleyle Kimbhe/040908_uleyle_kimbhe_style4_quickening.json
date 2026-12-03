@@ -1,0 +1,28 @@
+{
+ "id": "040908",
+ "name": "Quickening",
+ "name_zh": "加速",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "you are on the Staff",
+   "effect": "+2 Priority",
+   "text": "<gy-b>展示，你位于<i-sb>法杖</i-sb>上：</gy-b><i-sb>+2 速度</i-sb>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>前置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

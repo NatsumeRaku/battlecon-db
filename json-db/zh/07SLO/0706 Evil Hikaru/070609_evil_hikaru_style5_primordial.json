@@ -1,0 +1,28 @@
+{
+ "id": "070609",
+ "name": "Primordial",
+ "name_zh": "太古",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "+0~2 Range. Become Active Player",
+   "text": "<g-b>开始，对手的招式与你的招式同名：</g-b><i-sb>+0~2 距离</i-sb>。成为先攻玩家。"
+  },
+  {
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Regain an Evil Element",
+   "text": "<g-b>结束，你被命中：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

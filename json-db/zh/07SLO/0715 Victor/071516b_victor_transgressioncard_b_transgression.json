@@ -1,0 +1,18 @@
+{
+ "id": "071516b",
+ "name": "Transgression",
+ "name_zh": "越界",
+ "category": "Transgression Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "flavor": "「我真希望你没那么做……」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Advance or Retreat 1.\n2. Reveal: +0* Priority.\n3. Reveal: Armor 1.\n4. Reveal: +1 Power and +1 Priority.\n5. Reveal: Your Range becomes 1~6*",
+   "text": "根据已移除 <i-sb>建议</i-sb>的数量获得累积加成。\n1. <g-b>结束：</g-b>前进或后退 1。\n2. <gy-b>展示：</gy-b><i-sb>+0* 速度</i-sb>。\n3. <gy-b>展示：</gy-b><b>护甲 1</b>。\n4. <gy-b>展示：</gy-b><i-sb>+1 威力</i-sb> 与 <i-sb>+1 速度</i-sb>。\n5. <gy-b>展示：</gy-b>你的距离变为 1~6*。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

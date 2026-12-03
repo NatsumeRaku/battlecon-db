@@ -1,0 +1,34 @@
+{
+ "id": "070608",
+ "name": "Dark Raging",
+ "name_zh": "暗涌",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "priority": "+0",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent has +3 Power and +3 Priority if their Base has a different name from yours",
+   "text": "<gy-b>展示：</gy-b>若对手的招式与你的招式名称不同，对手获得 <i-sb>+3 威力</i-sb> 与 <i-sb>+3 速度</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "you moved",
+   "effect": "Regain an Evil Element",
+   "text": "<g-b>结束，你移动过：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

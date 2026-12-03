@@ -1,0 +1,28 @@
+{
+ "id": "050901b",
+ "name": "ETERNAL SERVITUDE",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place a Wisp on the center of the arena. The remaining Wisps are in your supply",
+   "text": "<b>Setup:</b> Place a <i-sb>Wisp</i-sb> on the center of the arena. The remaining <i-sb>Wisps</i-sb> are in your supply."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Place a Wisp on or adjacent to you (a space cannot ever contain more than 1 Wisp)",
+   "text": "<o-b>Limited Ante:</o-b> Place a <i-sb>Wisp</i-sb> on or adjacent to you (a space cannot ever contain more than <i-sb>1 Wisp</i-sb>).",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Withdraw a Wisp on an opponent for Chip 1. Starting with the Wisp nearest to the opponent, shift each Wisp 1 towards the opponent, but not onto another Wisp",
+   "text": "<g-b>End:</g-b> Withdraw a <i-sb>Wisp</i-sb> on an opponent for <b>Chip 1</b>. Starting with the <i-sb>Wisp</i-sb> nearest to the opponent, shift each <i-sb>Wisp</i-sb> 1 towards the opponent, but not onto another <i-sb>Wisp</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Vekyl has 3 Wisps, which begin the duel in his supply. He places these each beat, and they chase down opponents to inflict damage."
+}

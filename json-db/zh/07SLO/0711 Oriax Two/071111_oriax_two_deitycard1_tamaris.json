@@ -1,0 +1,23 @@
+{
+ "id": "071111",
+ "name": "Tamaris",
+ "name_zh": "塔玛里斯",
+ "category": "Deity Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Cause a Clash. +2 Power if you could not",
+   "text": "<gy-b>展示：</gy-b>引发激斗。若无法引发，则 <i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Desperation",
+   "effect": "The Opponent discards a Base",
+   "text": "<gy-b>展示，<i-sb>绝境</i-sb>：</gy-b>对手弃掉 1 张招式。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "071381",
+ "name": "Chains",
+ "name_zh": "锁链",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071301b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Push or Pull 1 (after the Opponent stops moving).",
+   "text": "推动或拉动 1（在对手停止移动后）。"
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

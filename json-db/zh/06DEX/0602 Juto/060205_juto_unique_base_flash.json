@@ -1,0 +1,28 @@
+{
+ "id": "060205",
+ "name": "Flash",
+ "name_zh": "闪光",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "无视韧性。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<g-b>开始：</g-b>前进 1。"
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

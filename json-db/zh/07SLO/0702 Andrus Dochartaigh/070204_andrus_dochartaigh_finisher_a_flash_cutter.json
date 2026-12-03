@@ -1,0 +1,33 @@
+{
+ "id": "070204",
+ "name": "Flash Cutter",
+ "name_zh": "闪光斩",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 5,
+  "priority": "4<initiative>",
+  "guard": 4
+ },
+ "flavor": "「一眨眼，你就死了。」",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain all Blades",
+   "text": "<bl-b>后置：</bl-b>回收所有 <i-sb>刀刃</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<g-b>结束：</g-b>前进或后退 1-2。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

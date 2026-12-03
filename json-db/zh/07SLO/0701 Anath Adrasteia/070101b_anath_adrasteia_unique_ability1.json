@@ -1,0 +1,28 @@
+{
+ "id": "070101b",
+ "name": "Aspect of Devastation",
+ "name_zh": "毁灭面相",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Activate one of your Aspects. The rest are inactive",
+   "text": "<b>初始设置：</b>激活你的 1 个面相。其余面相未激活。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect",
+   "text": "<gy-b>循环：</gy-b>将弃牌堆 2 中的任何面相放入供给区。将弃牌堆 1 中的任何面相放入弃牌堆 2。若你被眩晕，将任何已激活面相放入弃牌堆 1，然后激活 1 个面相。否则，你可以将任何已激活面相放入弃牌堆 1，然后激活 1 个面相。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive",
+   "text": "当面相位于你的弃牌堆中时，它处于未激活状态且无法被激活。放入供给区的面相处于未激活状态。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Anath has 4 Forms, called Aspects. Each one gives her a powerful boon with specific drawbacks."
+}

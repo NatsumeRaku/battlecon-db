@@ -1,0 +1,29 @@
+{
+ "id": "060206",
+ "name": "Ban Hammer",
+ "name_zh": "封禁锤",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「布鲁-哔普！」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Name a Base and a Style in the Opponent's hand. The Opponent trashes those cards",
+   "text": "命中：说出对手手牌中的 1 张招式和 1 个风格。对手移除那些牌。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "060207"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "051010",
+ "name": "Spanner",
+ "name_zh": "大扳手",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1. The opponent cannot Advance or Retreat",
+   "text": "<r-b>命中：</r-b>推动或拉动 1。对手不能前进或后退。"
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Shift a Target 1-6",
+   "text": "<bl-b>后置，可选：</bl-b>将 1 个<i-sb>目标</i-sb>转移 1-6。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "011008",
+ "name": "Memento",
+ "name_zh": "纪念",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 3 Time for +X Power where X is your Base's printed Power",
+   "text": "<r-b>命中，可选：</r-b>支付 <i-sb>3 时间</i-sb> 来 <i-sb>+X 威力</i-sb>，X 为你招式的印刷威力。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

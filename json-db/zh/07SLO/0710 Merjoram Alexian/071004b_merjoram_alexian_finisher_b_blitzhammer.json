@@ -1,0 +1,33 @@
+{
+ "id": "071004b",
+ "name": "Blitzhammer",
+ "name_zh": "闪击锤",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你管这叫挑战？」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>无视韧性</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+4 Priority next beat",
+   "text": "<r-b>命中：</r-b>下回合 <i-sb>+4 速度</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

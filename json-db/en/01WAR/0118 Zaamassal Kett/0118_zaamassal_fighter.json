@@ -5,15 +5,16 @@
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Subjective Reality",
  "mechanic_summary": "",
- "special_mechanic": "Paradigms",
+ "special_mechanic": "Paradigm/Gate Opened/Punishing/Resilient/Hasty/Fluid/Distorted",
  "full_name": "Zaamassal Kett",
  "title": "Corrupted Planestalker",
  "fighting_styles": "",
  "level": "",
  "component_list": [
   "011801b",
+  "011804",
+  "011804b",
   "011805",
-  "011805b",
   "011806",
   "011807",
   "011808",
@@ -26,7 +27,6 @@
   "011815",
   "011816",
   "011817",
-  "011818",
   "011899"
  ]
 }

@@ -1,0 +1,39 @@
+{
+ "id": "071504",
+ "name": "Stroke of Midnight",
+ "name_zh": "午夜钟声",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 57,
+  "power": 58,
+  "priority": 59,
+  "guard": 60
+ },
+ "flavor": "「哎呀呀，看看现在几点了？」",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you trash a Suggestion",
+   "effect": "Avoid all attacks",
+   "text": "<p-b>当</p-b>你移除 1 张 <i-sb>建议</i-sb>时，回避所有攻击。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack has a tiebreaker",
+   "text": "<i-sb>本次攻击具有决胜标记。</i-sb>"
+  },
+  {
+   "timing": "End",
+   "condition": "trashed a Suggestion",
+   "effect": "Eliminate the Opponent",
+   "text": "<g-b>结束，已移除 1 张建议：</g-b>消灭对手。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

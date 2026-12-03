@@ -1,0 +1,34 @@
+{
+ "id": "071310",
+ "name": "Smite",
+ "name_zh": "天罚",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": 4,
+  "priority": 0,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "an Opponent enters a Talisman's space",
+   "effect": "Your Range becomes 1~6*",
+   "text": "<p-b>当</p-b>对手进入 1 个 <i-sb>护符</i-sb>所在格时，你的距离变为 1~6*。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Recover a Talisman",
+   "text": "<g-b>结束：</g-b>找回 1 个 <i-sb>护符</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

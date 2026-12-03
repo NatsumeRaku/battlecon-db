@@ -1,0 +1,39 @@
+{
+ "id": "050804b",
+ "name": "BLUE DRAGON'S FROZEN CLAW",
+ "name_zh": "青龙冰爪",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": 5,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「要是哥哥能看到现在的我就好了！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "3+ Frost held",
+   "effect": "+1 Power",
+   "text": "<gy-b>展示，持有 3+ <i-sb>冻霜</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "3+ Frost held",
+   "effect": "+2 Priority",
+   "text": "<gy-b>展示，持有 3+ <i-sb>冻霜</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance as far as possible. If you moved past the opponent, your Range becomes 1~6*",
+   "text": "<bl-b>前置：</bl-b>尽可能前进。若你前进越过对手，你的距离变为<i-sb>1~6*</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050804"
+ },
+ "source": "Official Card (TTS Mod)"
+}

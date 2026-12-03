@@ -1,0 +1,16 @@
+{
+ "id": "070114",
+ "name": "Aspect of Death",
+ "name_zh": "死亡面相",
+ "category": "Aspect Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "flavor": "「只有死亡的寒意等着你！」",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

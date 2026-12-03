@@ -1,0 +1,28 @@
+{
+ "id": "040316",
+ "name": "Wings",
+ "name_zh": "翼",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~4",
+  "power": 3,
+  "priority": 3,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 Life",
+   "text": "<r-b>命中：</r-b>回收 2 生命。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

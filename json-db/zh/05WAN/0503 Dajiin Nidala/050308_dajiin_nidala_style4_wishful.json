@@ -1,0 +1,28 @@
+{
+ "id": "050308",
+ "name": "Wishful",
+ "name_zh": "如愿",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Activate a Wish (flip it back to its active side, it is not Granted)",
+   "text": "<r-b>命中：</r-b>激活 1 个<i-sb>愿望</i-sb>（将其翻回激活面，它不是<i-sb>已授予</i-sb>）。"
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>结束，可选：</g-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

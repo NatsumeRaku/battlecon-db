@@ -1,0 +1,21 @@
+{
+ "id": "070301b",
+ "name": "Gale Force",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "No special rules",
+   "text": "<b>Setup:</b> No special rules."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "If you would Advance past the Opponent, instead you may end your movement adjacent to them (without Advancing past). Push 1 per point of movement you had remaining. Then, Chip 1 per space the Opponent moved due to the Push",
+   "text": "If you would Advance past the Opponent, instead you may end your movement adjacent to them (without Advancing past). Push 1 per point of movement you had remaining. Then, <b>Chip 1</b> per space the Opponent moved due to the Push."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Claus moves quickly y around the arena, pushed along by his elemental companion Wyndhal. When Claus would move past his opponent, he can slam into them instead, pushing them back and causing damage."
+}

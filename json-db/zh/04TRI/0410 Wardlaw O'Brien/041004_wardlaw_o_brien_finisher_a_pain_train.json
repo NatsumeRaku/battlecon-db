@@ -1,0 +1,33 @@
+{
+ "id": "041004",
+ "name": "Pain Train",
+ "name_zh": "痛苦列车",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你有列车要赶！」",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 5. +2 Power per space moved",
+   "text": "<g-b>开始：</g-b>逼近 5。每移动 1 格就<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible",
+   "text": "<r-b>伤害：</r-b>每造成 1 点伤害就推动 1，尽可能远。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "041004b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

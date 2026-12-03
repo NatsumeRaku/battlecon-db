@@ -1,0 +1,33 @@
+{
+ "id": "030708",
+ "name": "Locus",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "you Advanced past the Opponent",
+   "effect": "+4 Priority",
+   "text": "<p-b>Reveal, you Advanced past the Opponent:</p-b> <i-sb>+4 Priority</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent on the Projection",
+   "effect": "Regain 2 Force and Pull 1",
+   "text": "<g-b>Start, the Opponent on the Projection:</g-b> Regain <i-sb>2 Force</i-sb> and Pull 1."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Projection 3",
+   "text": "<g-b>End:</g-b> <b>Projection 3</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

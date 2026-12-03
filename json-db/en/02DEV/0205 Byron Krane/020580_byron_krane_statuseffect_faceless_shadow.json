@@ -1,0 +1,21 @@
+{
+ "id": "020580",
+ "name": "Faceless Shadow",
+ "category": "Status Effect",
+ "origin_crest": "<red-diamond>",
+ "produced_by": "020505",
+ "stats": {
+  "priority": "+4"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+4 Priority next beat.",
+   "text": "(+4 Priority next beat.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

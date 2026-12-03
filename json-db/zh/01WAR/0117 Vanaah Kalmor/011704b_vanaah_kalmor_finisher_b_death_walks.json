@@ -1,0 +1,33 @@
+{
+ "id": "011704b",
+ "name": "Death Walks",
+ "name_zh": "死亡行走[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 5,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "「死亡之女，我前来将又一个灵魂托付于你的伟大奥秘。」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "无视韧性。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Next beat, you have +4 Priority",
+   "text": "下个回合，你拥有 <i-sb>+4 速度</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011704"
+ },
+ "source": "Official Card (TTS Mod)"
+}

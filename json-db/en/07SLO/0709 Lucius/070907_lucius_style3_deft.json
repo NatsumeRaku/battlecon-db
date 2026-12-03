@@ -1,0 +1,21 @@
+{
+ "id": "070907",
+ "name": "Deft",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "The Opponent must choose and discard a Base",
+   "text": "<r-b>Damage:</r-b> The Opponent must choose and discard a Base."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

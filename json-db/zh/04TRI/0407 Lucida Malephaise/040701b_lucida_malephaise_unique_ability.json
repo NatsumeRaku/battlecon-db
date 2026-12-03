@@ -1,0 +1,35 @@
+{
+ "id": "040701b",
+ "name": "JAWS OF MALEPHAISE",
+ "name_zh": "玛勒菲斯之颚",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Deplete all Rend/Consume Tokens and place them with their Rend side up",
+   "text": "<b>初始设置：</b>消耗所有撕裂/吞噬指示物，并以撕裂面朝上放置。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use a Consume Token, and flip it to its Rend side as you deplete it",
+   "text": "<o-b>限定投注：</o-b>使用 1 个吞噬指示物，并在消耗时将其翻面至撕裂面。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the effects of all Rend Tokens to the Opponent, then flip those tokens to their Consume side",
+   "text": "<gy-b>展示：</gy-b>将撕裂指示物的所有效果施加于对手，然后将这些指示物翻面至吞噬面。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Rend Token",
+   "text": "<r-b>命中：</r-b>回收 1 个撕裂指示物。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Lucida has 4 double-sided Rend/Consume Tokens. When she hits the opponent, she gains a Rend Token, which automatically applies its effects next beat. The Rend Token then becomes an Ingest Token, which can be used on a future turn to empower Lucida."
+}

@@ -1,0 +1,33 @@
+{
+ "id": "010704b",
+ "name": "The August Strain",
+ "name_zh": "奥古斯特血系[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": "5<initiative>",
+  "guard": 2
+ },
+ "flavor": "「若我必须化为怪物才能活下去，那就这样吧！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Trash a Style in your hand and that Style's listed Morph. For the rest of the duel, apply the trashed Morph's stats and effects to your attack",
+   "text": "<r-b>伤害：</r-b>移除你手牌中的 1 张风格，以及该风格所列的<i-sb>形态</i-sb>。本场对决剩余时间内，将被移除的<i-sb>形态</i-sb>的数值与效果应用至你的攻击。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010704"
+ },
+ "source": "Official Card (TTS Mod)"
+}

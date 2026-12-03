@@ -1,0 +1,24 @@
+{
+ "id": "011811",
+ "name": "Gate Opened",
+ "name_zh": "敞门",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「万源之源，借我你的力量！」",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are stunned or become a Paradigm",
+   "effect": "Recover all trashed Paradigms and deactivate this card",
+   "text": "当你被眩晕或变为<i-sb>范式</i-sb>时，恢复所有被移除的<i-sb>范式</i-sb>并停用此卡。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the stats and effects of all trashed Paradigms to your attack",
+   "text": "<gy-b>展示：</gy-b>将所有被移除的<i-sb>范式</i-sb>的数值与效果应用至你的攻击。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

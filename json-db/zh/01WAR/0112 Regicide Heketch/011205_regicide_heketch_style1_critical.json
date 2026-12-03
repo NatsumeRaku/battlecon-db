@@ -1,0 +1,29 @@
+{
+ "id": "011205",
+ "name": "Critical",
+ "name_zh": "绝杀",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "Spend Shadowstep for +3 Power",
+   "text": "<r-b>命中，距离 1，可选：</r-b>支付<i-sb>影步</i-sb>来 <i-sb>+3 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

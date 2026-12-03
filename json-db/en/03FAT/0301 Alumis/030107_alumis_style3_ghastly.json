@@ -1,0 +1,21 @@
+{
+ "id": "030107",
+ "name": "Ghastly",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "You are on the Shadow",
+   "effect": "+2 Power",
+   "text": "<gy-b>Reveal, you are on the Shadow:</gy-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

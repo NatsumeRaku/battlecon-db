@@ -1,0 +1,35 @@
+{
+ "id": "030814",
+ "name": "Morphing",
+ "name_zh": "变形",
+ "category": "Trait Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“就差一点，触手可及……”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "effect": "Advance or Retreat 1",
+   "text": "<r-b>命中：</r-b>前进或后退 1。"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "Advance or Retreat 1 immediately. +0~1 Range",
+   "text": "立即前进或后退 1。<i-sb>+0~1 距离</i-sb>。"
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "effect": "+0~1 Range, Avoid attacks at Range 1",
+   "text": "<i-sb>+0~1 距离</i-sb>，回避距离 <i-sb>1</i-sb> 的攻击。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "010506",
+ "name": "Sweeping",
+ "name_zh": "横扫",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "The Opponent has +2 Power",
+   "text": "<g-b>开始：</g-b>对手拥有 <i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<r-b>伤害，可选：</r-b>前进 1-2。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

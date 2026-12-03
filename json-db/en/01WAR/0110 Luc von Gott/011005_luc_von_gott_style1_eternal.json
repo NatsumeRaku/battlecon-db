@@ -1,0 +1,21 @@
+{
+ "id": "011005",
+ "name": "Eternal",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Spend any amount of Time for Armor 1 each",
+   "text": "When you are hit, spend any amount of <i-sb>Time</i-sb> for <b>Armor 1</b> each."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

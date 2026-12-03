@@ -1,0 +1,22 @@
+{
+ "id": "060218",
+ "name": "Snuggly",
+ "name_zh": "依偎",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 life",
+   "text": "命中：回复 2 生命。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

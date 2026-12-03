@@ -1,0 +1,25 @@
+{
+ "id": "070511",
+ "name": "The Beyond",
+ "name_zh": "彼界",
+ "category": "Genre Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Ignore Armor. Deactivate this Genre",
+   "text": "<r-b>命中，可选：</r-b><i-sb>无视护甲</i-sb>。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1-2. Deactivate this Genre",
+   "text": "<bl-b>后置，可选：</bl-b>后退 1-2。停用此 <i-sb>流派</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

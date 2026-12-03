@@ -1,0 +1,20 @@
+{
+ "id": "070480",
+ "name": "Funerary Dirge",
+ "name_zh": "葬礼挽歌",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "070404",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Whenever the Opponent Advances or Retreats, Chip 1 per space they move.",
+   "text": "（每当对手前进或后退，每移动 1 格就削命 1。）"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

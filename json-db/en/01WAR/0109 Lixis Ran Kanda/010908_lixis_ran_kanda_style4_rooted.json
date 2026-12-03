@@ -1,0 +1,21 @@
+{
+ "id": "010908",
+ "name": "Rooted",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "-1~0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2. You cannot be Pushed or Pulled. Triggers on your Base are Optional",
+   "text": "<b>Armor 2</b>. You cannot be Pushed or Pulled. Triggers on your <b>Base</b> are Optional."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

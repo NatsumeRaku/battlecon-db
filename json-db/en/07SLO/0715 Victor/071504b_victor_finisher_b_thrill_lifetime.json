@@ -1,0 +1,26 @@
+{
+ "id": "071504b",
+ "name": "Thrill of a Lifetime",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "“There is only one thing you can do now: Scream! Scream for your life!”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Put any Suggestions in your Discard Piles into your supply. Then, activate all Suggestions. For the rest of the duel, Suggestions cannot be put into your Discard Piles",
+   "text": "<r-b>Hit:</r-b> Put any <i-sb>Suggestions</i-sb> in your Discard Piles into your supply. Then, activate all <i-sb>Suggestions</i-sb>. For the rest of the duel, <i-sb>Suggestions</i-sb> cannot be put into your Discard Piles."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

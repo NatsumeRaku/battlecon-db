@@ -1,0 +1,25 @@
+{
+ "id": "0504",
+ "name": "Feylana",
+ "name_zh": "菲拉娜",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "REGULATION LIMITER",
+ "unique_ability_zh": "规则限制器",
+ "special_mechanic": "Geas/Conviction",
+ "special_mechanic_zh": "缚约/信念",
+ "full_name": "Feylana Chorgitz",
+ "full_name_zh": "菲拉娜·乔吉茨",
+ "title": "Regulamancer",
+ "title_zh": "律法师[待核]",
+ "component_list": [
+  "050401b",
+  "050404",
+  "050404b",
+  "050408",
+  "050410",
+  "050411",
+  "050498",
+  "050499"
+ ]
+}

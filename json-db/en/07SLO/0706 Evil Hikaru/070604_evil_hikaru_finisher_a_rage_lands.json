@@ -1,0 +1,26 @@
+{
+ "id": "070604",
+ "name": "Rage of the Lands",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "“All I need is one evil punch!”",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend all Evil Elements to regain 2 Life for each",
+   "text": "<r-b>Hit:</r-b> Spend all <i-sb>Evil Elements</i-sb> to regain 2 Life for each."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "040401b",
+ "name": "DIPSOMANIA",
+ "name_zh": "酗酒癖",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Your Drinks are inactive",
+   "text": "<b>初始设置：</b>你的饮品牌未激活。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Activate a Drink",
+   "text": "<o-b>限定投注：</o-b>激活 1 张饮品牌。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles",
+   "text": "饮品牌：饮品牌保持激活并适用于攻击，即使位于弃牌堆中。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put any active Drinks into Discard Pile 1",
+   "text": "<gy-b>循环：</gy-b>移除弃牌堆 2 中的所有饮品牌。将弃牌堆 1 中的所有饮品牌放入弃牌堆 2。将所有激活的饮品牌放入弃牌堆 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Dareios has 5 Drink Cards that give him both a bonus and a penalty. They remain active until they leave his Discard Piles and then are gone for good, so careful use of his intoxicants is key."
+}

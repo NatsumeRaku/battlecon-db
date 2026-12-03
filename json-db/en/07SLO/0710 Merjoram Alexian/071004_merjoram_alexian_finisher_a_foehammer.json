@@ -1,0 +1,38 @@
+{
+ "id": "071004",
+ "name": "Foehammer",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 6,
+  "priority": "3<initiative>",
+  "guard": 2
+ },
+ "flavor": "“My quest is not yet over...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>Armor 3</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push as far as possible",
+   "text": "<r-b>Hit:</r-b> Push as far as possible."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Close as far as possible",
+   "text": "<bl-b>After:</bl-b> Close as far as possible."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071004b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

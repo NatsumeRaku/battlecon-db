@@ -1,0 +1,28 @@
+{
+ "id": "071307",
+ "name": "Divine",
+ "name_zh": "神圣",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If a Talisman would be trashed, it remains in play face-up instead. A Talisman's effect cannot be performed twice during the same beat",
+   "text": "若 1 个 <i-sb>护符</i-sb>将被移除，改为让其翻面朝上留在场上。同一回合内，1 个 <i-sb>护符</i-sb>的效果不能执行两次。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>护甲 1</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

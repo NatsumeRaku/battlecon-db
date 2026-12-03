@@ -1,0 +1,22 @@
+{
+ "id": "050907",
+ "name": "Haunted",
+ "name_zh": "闹鬼",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Choose One",
+   "effect": "Teleport to a Wisp, withdraw it, and gain +1 Power. Retreat 1",
+   "text": "<bl-b>前置，二选一：</bl-b>瞬移至 1 个<i-sb>魂奴</i-sb>，收回它并获得<i-sb>+1 威力</i-sb>。后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

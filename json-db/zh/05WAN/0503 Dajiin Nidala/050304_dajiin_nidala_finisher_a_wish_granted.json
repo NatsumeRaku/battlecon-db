@@ -1,0 +1,35 @@
+{
+ "id": "050304",
+ "name": "Wish Granted",
+ "name_zh": "黄粱美梦",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 6,
+  "priority": "1<initiative>",
+  "guard": 0
+ },
+ "flavor": "「多么脆弱又欠考虑的愿望。」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Wish anted",
+   "effect": "Stun Immunity. Your life cannot fall below 1",
+   "text": "<p-b>展示，愿望已投注：</p-b><b>眩晕免疫</b>。你的生命不能降至 <i-sb>1</i-sb> 以下。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Powerless",
+   "effect": "+4 Priority",
+   "text": "<p-b>展示，无力：</p-b><i-sb>+4 速度</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050304b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

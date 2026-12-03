@@ -1,0 +1,15 @@
+{
+ "id": "070114",
+ "name": "Aspect of Death",
+ "category": "Aspect Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "flavor": "“Only the chill of death awaits you!”",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

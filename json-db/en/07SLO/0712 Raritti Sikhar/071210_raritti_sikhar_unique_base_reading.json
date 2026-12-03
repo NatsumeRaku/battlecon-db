@@ -1,0 +1,27 @@
+{
+ "id": "071210",
+ "name": "Reading",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<i-sb>Ignore Guard</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Look at the face side of an inactive Fate in your Spread",
+   "text": "<r-b>Hit:</r-b> Look at the face side of an inactive <i-sb>Fate</i-sb> in your Spread."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

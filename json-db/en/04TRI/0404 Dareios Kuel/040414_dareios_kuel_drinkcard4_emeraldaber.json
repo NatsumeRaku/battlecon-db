@@ -1,0 +1,23 @@
+{
+ "id": "040414",
+ "name": "Emeraldaber",
+ "category": "Drink Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "“Strength for the body, mind, and soul. Mostly the body though.”",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+2 Power",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+2 Power</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "The Opponent may choose to Push 1 or Pull 1",
+   "text": "<g-b>Start:</g-b> The Opponent may choose to Push 1 or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "010305",
+ "name": "Jousting",
+ "name_zh": "枪骑",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 6",
+   "text": "<g-b>开始：</g-b>逼近 6。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance 1-6, as far as possible",
+   "text": "<r-b>命中：</r-b>尽可能远地前进 1-6。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

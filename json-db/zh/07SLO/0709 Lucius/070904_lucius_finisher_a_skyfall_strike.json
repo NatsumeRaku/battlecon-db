@@ -1,0 +1,29 @@
+{
+ "id": "070904",
+ "name": "Skyfall Strike",
+ "name_zh": "天坠击",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "「站住别动，行吗？」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 4",
+   "text": "<bl-b>前置：</bl-b>前进 4。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070904b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

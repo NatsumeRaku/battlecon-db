@@ -1,0 +1,28 @@
+{
+ "id": "030807",
+ "name": "Molten",
+ "name_zh": "熔铸",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "you were hit",
+   "effect": "Deplete any 3 Trackers for +2 Power. (From any combination of Traits.)",
+   "text": "<bl-b>前置，你被命中，可选：</bl-b>耗尽任意 <i-sb>3 追踪器</i-sb>来获得<i-sb>+2 威力</i-sb>。（可来自任意<b>特性</b>的组合。）"
+  },
+  {
+   "timing": "End",
+   "condition": "damage taken",
+   "effect": "Regain a Tracker, placing it on any Trait",
+   "text": "<g-b>结束，受到伤害：</g-b>回收 1 个<i-sb>追踪器</i-sb>，放在任意<b>特性</b>上。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

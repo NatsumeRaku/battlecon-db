@@ -1,0 +1,26 @@
+{
+ "id": "071304b",
+ "name": "Rain of Swords",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "X",
+  "power": 7,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "“No escape for the wicked...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is all spaces adjacent to two Talismans",
+   "text": "<i-sb>X</i-sb> is all spaces adjacent to two <i-sb>Talismans</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071304"
+ },
+ "source": "Official Card (TTS Mod)"
+}

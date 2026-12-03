@@ -1,0 +1,29 @@
+{
+ "id": "040907",
+ "name": "Expulsion",
+ "name_zh": "驱逐",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent not on the Staff",
+   "effect": "Push or Pull 1 towards the Staff",
+   "text": "<g-b>开始，对手不在<i-sb>法杖</i-sb>上：</g-b>朝<i-sb>法杖</i-sb>推动或拉动 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Place the Staff in any space",
+   "text": "<bl-b>后置，可选：</bl-b>将<i-sb>法杖</i-sb>放在任意格。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

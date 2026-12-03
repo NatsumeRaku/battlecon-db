@@ -1,0 +1,28 @@
+{
+ "id": "021501b",
+ "name": "Band of Brigands",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "3 Gold. Deplete all remaining Gold. All Mercenaries are inactive",
+   "text": "<b>Setup:</b> You have <i-sb>3 Gold</i-sb>. Deplete all remaining <i-sb>Gold</i-sb>. All Mercenaries are inactive."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend Gold equal to a Mercenary's Gold Cost to activate it",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>Gold</i-sb> equal to a Mercenary's <i-sb>Gold</i-sb> Cost to activate it.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 Gold",
+   "text": "<g-b>End:</g-b> Regain <i-sb>1 Gold</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Gerard has 10 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel."
+}

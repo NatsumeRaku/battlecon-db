@@ -1,0 +1,32 @@
+{
+ "id": "010404b",
+ "name": "Altazzar",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 6,
+  "priority": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Ancient of shadows, heed my sacrifice and reveal to this world once more your limitless power!\"",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the effects of all active Pacts again",
+   "text": "Apply the effects of all active Pacts again."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Your life becomes 1",
+   "text": "Your life becomes 1."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

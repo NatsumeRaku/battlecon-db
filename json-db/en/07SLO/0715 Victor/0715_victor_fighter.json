@@ -7,22 +7,24 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Inner Fears",
+ "special_mechanic": "Suggestion",
  "title": "Master of Terror",
  "component_list": [
   "071501b",
+  "071504",
+  "071504b",
   "071505",
-  "071505b",
   "071506",
   "071507",
   "071508",
   "071509",
-  "071510",
+  "071511",
   "071512",
   "071513",
   "071514",
   "071515",
-  "071516",
-  "071517b",
+  "071516b",
+  "071580",
   "071599"
  ]
 }

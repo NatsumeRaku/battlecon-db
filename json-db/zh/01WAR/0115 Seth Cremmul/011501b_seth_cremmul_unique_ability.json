@@ -1,0 +1,30 @@
+{
+ "id": "011501b",
+ "name": "Beyond Eyes",
+ "name_zh": "目外之眼",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Name a Base",
+   "text": "<o-b>限定投注：</o-b>指定 1 个招式名。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight",
+   "text": "预知：当对手的招式是你以投注指定的那个时，你拥有预知。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Foresight",
+   "effect": "+2 Power and +2 Priority. Lose these bonuses if the Opponent's attack is replaced with a Finisher",
+   "text": "<gy-b>展示，预知：</gy-b> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。若对手的攻击被替换为终结技，则失去这些强化。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly."
+}

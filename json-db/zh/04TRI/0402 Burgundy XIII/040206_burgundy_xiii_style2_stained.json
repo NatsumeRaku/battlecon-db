@@ -1,0 +1,28 @@
+{
+ "id": "040206",
+ "name": "Stained",
+ "name_zh": "污渍",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "-1~0",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent enters a Paint's space",
+   "effect": "+2 Power",
+   "text": "<p-b>每当</p-b>对手进入<i-sb>颜料</i-sb>所在格时，<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Place a Paint in the Opponent's space",
+   "text": "<r-b>命中：</r-b>在对手所在格放置<i-sb>1 颜料</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

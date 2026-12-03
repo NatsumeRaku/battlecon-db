@@ -1,0 +1,35 @@
+{
+ "id": "050705",
+ "name": "Bristling",
+ "name_zh": "竖刺",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the opponent enters a space adjacent to you",
+   "effect": "Regain a Thorn",
+   "text": "<p-b>当对手进入与你相邻的 1 格时，</p-b>回收 1 个<i-sb>毒刺</i-sb>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<bl-b>前置：</bl-b>拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "050804",
+ "name": "Deep Freeze",
+ "name_zh": "冻霜牢狱",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~3",
+  "power": 2,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "「寒水血脉绝技：冻霜牢狱，发动！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Frost",
+   "text": "<r-b>命中：</r-b>回收所有<i-sb>冻霜</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050804b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

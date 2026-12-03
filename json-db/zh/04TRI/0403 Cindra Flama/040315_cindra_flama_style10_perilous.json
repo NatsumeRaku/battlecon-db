@@ -1,0 +1,29 @@
+{
+ "id": "040315",
+ "name": "Perilous",
+ "name_zh": "危殆",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+2",
+  "power": "+4",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances past you",
+   "effect": "Chip 2",
+   "text": "<p-b>当</p-b>对手前进越过你时，<b>削命 2</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>前置，可选：</bl-b>前进或后退 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

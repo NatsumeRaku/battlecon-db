@@ -1,0 +1,29 @@
+{
+ "id": "011401b",
+ "name": "Shadow Mirror",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Mirror",
+   "text": "<b>Setup:</b> You have <i-sb>Mirror</i-sb>."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use Mirror (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing Mirror)",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Mirror</i-sb> (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing <i-sb>Mirror</i-sb>).",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "a Base in the Opponent's Discard Pile 1 has the same name as your attack's Base",
+   "effect": "Regain Mirror",
+   "text": "<g-b>End, a Base in the Opponent's Discard Pile 1 has the same name as your attack's Base:</g-b> Regain <i-sb>Mirror</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks."
+}

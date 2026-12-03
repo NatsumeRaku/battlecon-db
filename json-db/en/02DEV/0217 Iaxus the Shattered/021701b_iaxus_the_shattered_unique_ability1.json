@@ -1,0 +1,34 @@
+{
+ "id": "021701b",
+ "name": "Planar Overlay",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Activate a Plane. All other Planes are inactive. Place 1 Growth in your supply, and the rest in depletion",
+   "text": "<b>Setup:</b> Activate a Plane. All other Planes are inactive. Place <i-sb>1 Growth</i-sb> in your supply, and the rest in depletion."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Regain 1 Growth and perform your Plane's Rift trigger",
+   "text": "<gy-b>Reveal:</gy-b> Regain <i-sb>1 Growth</i-sb> and perform your Plane's Rift trigger."
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Regain 1 Growth and perform your active Plane's Rift trigger",
+   "text": "<p-b>When you are hit,</p-b> regain <i-sb>1 Growth</i-sb> and perform your active Plane's Rift trigger.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "If all Planes are trashed, you are defeated",
+   "text": "<g-b>End:</g-b> If all Planes are trashed, you are defeated."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes."
+}

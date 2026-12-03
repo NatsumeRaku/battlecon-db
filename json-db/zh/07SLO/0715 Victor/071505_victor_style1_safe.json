@@ -1,0 +1,28 @@
+{
+ "id": "071505",
+ "name": "Safe",
+ "name_zh": "安全",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "shield"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "You are hit",
+   "effect": "+3 Power",
+   "text": "<p-b>当你被命中时，</p-b><i-sb>+3 威力</i-sb>。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

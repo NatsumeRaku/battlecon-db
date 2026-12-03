@@ -1,0 +1,40 @@
+{
+ "id": "011704",
+ "name": "Hand of Divinity",
+ "name_zh": "神性之手",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "4~5",
+  "power": 7,
+  "priority": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "「神圣的暮光在召唤你的灵魂！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>护甲 3</b>，<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>护甲 3</b>，<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1-6",
+   "text": "<bl-b>后置，可选：</bl-b>前进 1-6。",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011704b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

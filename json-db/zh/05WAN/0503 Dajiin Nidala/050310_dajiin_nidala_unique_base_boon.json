@@ -1,0 +1,28 @@
+{
+ "id": "050310",
+ "name": "Boon",
+ "name_zh": "惠赐",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": 3,
+  "guard": 5
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional, Powerless:",
+   "effect": "Push 1",
+   "text": "<bl-b>前置：</bl-b>推动 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "And the opponent regain 2 life",
+   "text": "<r-b>命中：</r-b>你和对手各回收 2 生命。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "031006",
+ "name": "Rending",
+ "name_zh": "撕裂",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-3",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range <draw>",
+   "text": "回避距离 <draw> 的攻击。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

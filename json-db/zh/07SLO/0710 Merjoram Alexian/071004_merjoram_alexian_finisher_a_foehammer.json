@@ -1,0 +1,39 @@
+{
+ "id": "071004",
+ "name": "Foehammer",
+ "name_zh": "破敌锤",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 6,
+  "priority": "3<initiative>",
+  "guard": 2
+ },
+ "flavor": "「我的任务还没结束……」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>护甲 3</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push as far as possible",
+   "text": "<r-b>命中：</r-b>尽可能推动。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Close as far as possible",
+   "text": "<bl-b>后置：</bl-b>尽可能逼近。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "071004b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

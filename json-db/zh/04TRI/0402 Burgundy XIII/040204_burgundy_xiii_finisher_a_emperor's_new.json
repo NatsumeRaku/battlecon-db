@@ -1,0 +1,27 @@
+{
+ "id": "040204",
+ "name": "EMPEROR'S NEW CLOTHES",
+ "name_zh": "皇帝的新衣",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 0,
+  "power": 8,
+  "priority": "1<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "「你穿红色会很可爱！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "030410",
+ "name": "Starlight!",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Gain bonuses based on your active Facade",
+   "text": "<gy-b>Reveal:</gy-b> Gain bonuses based on your active <i-sb>Facade</i-sb>:<br>• <i-sb>Magical</i-sb>: <i-sb>+1 Priority</i-sb>.<br>• <i-sb>Knight</i-sb>: <i-sb>+2 Power</i-sb>, <i-sb>-2 Priority</i-sb>, <i-sb>+2 Guard</i-sb>.<br>• <i-sb>Cosmic</i-sb>: <i-sb>+1 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

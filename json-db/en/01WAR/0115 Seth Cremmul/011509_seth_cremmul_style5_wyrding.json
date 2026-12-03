@@ -1,0 +1,22 @@
+{
+ "id": "011509",
+ "name": "Wyrding",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Discard your Base and set a new one from your hand face-up. Continue resolving this attack using the new Base",
+   "text": "<gy-b>Reveal, Foresight, Optional:</gy-b> Discard your Base and set a new one from your hand face-up. Continue resolving this attack using the new Base.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

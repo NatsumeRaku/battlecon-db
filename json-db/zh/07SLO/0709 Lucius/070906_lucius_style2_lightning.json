@@ -1,0 +1,28 @@
+{
+ "id": "070906",
+ "name": "Lightning",
+ "name_zh": "闪电",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+0~1 Range per active Shackle",
+   "text": "<gy-b>展示：</gy-b>每有 1 个已激活 <i-sb>灵铐</i-sb>就 <i-sb>+0~1 距离</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to any space behind the Opponent",
+   "text": "<r-b>命中：</r-b>瞬移至对手身后的任意格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

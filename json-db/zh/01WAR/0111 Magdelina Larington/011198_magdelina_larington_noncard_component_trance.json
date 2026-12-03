@@ -1,0 +1,11 @@
+{
+ "id": "011198",
+ "name": "Trance",
+ "name_zh": "凝神",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 1,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

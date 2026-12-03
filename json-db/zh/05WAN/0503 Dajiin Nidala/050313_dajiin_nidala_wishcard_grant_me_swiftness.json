@@ -1,0 +1,18 @@
+{
+ "id": "050313",
+ "name": "Grant Me Swiftness!",
+ "name_zh": "给予我敏捷！",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「如此速度，连风都追不上！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+4 Priority",
+   "text": "<i-sb>授予：</i-sb><i-sb>+4 速度</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

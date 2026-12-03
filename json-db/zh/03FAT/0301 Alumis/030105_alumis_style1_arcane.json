@@ -1,0 +1,28 @@
+{
+ "id": "030105",
+ "name": "Arcane",
+ "name_zh": "玄秘",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>开始：</g-b>前进或后退 1。"
+  },
+  {
+   "timing": "Start",
+   "condition": "You are on the Shadow",
+   "effect": "Armor 2",
+   "text": "<g-b>开始，你位于暗影上：</g-b> <b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

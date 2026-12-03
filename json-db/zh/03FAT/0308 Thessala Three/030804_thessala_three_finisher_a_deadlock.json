@@ -1,0 +1,27 @@
+{
+ "id": "030804",
+ "name": "Deadlock",
+ "name_zh": "僵局",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 6,
+  "guard": 0
+ },
+ "flavor": "我会让你见识为何我是究极生命体！",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Deplete all Trackers. Regain 8 Trackers, divided among Traits however you choose",
+   "text": "<r-b>命中：</r-b>耗尽所有<b>追踪器</b>。回收 <i-sb>8 追踪器</i-sb>，由你任意分配到各<b>特性</b>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030804b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

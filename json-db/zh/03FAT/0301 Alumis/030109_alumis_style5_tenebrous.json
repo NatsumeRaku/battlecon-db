@@ -1,0 +1,22 @@
+{
+ "id": "030109",
+ "name": "Tenebrous",
+ "name_zh": "晦影",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent enters the Shadow's space",
+   "effect": "Chip 2 and stop the Opponent's movement",
+   "text": "<p-b>每当对手进入暗影所在格，</p-b> <b>削命 2</b> 并停止对手的移动。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

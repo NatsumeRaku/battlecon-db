@@ -1,0 +1,32 @@
+{
+ "id": "070304",
+ "name": "Autumn's Advance",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Wait! Wyndhal! I'm not so sure about—”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Close 3. +2 Power per space moved",
+   "text": "<bl-b>Before:</bl-b> Close 3. <i-sb>+2 Power</i-sb> per space moved."
+  },
+  {
+   "timing": "Hit",
+   "condition": "the Opponent is on an edge of the arena",
+   "effect": "+2 Power",
+   "text": "<r-b>Hit, the Opponent is on an edge of the arena:</r-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070304b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

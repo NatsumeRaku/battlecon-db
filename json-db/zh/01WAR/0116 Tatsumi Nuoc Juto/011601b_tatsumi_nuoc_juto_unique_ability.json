@@ -1,0 +1,36 @@
+{
+ "id": "011601b",
+ "name": "Tidal Bond",
+ "name_zh": "潮汐羁绊",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place Juto in your space",
+   "text": "<b>初始设置：</b>将<i-sb>朱托</i-sb>放置在你所在格。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Tatsumi gains stats and effects passively based on Juto's positioning on the arena. · Behind Tatsumi: +0~1 Range, +1 Power. On Tatsumi's space: Armor 3. · Between Tatsumi and Opponent: +4 Guard. On or behind Opponent: +1 Priority",
+   "text": "塔丝蜜根据<i-sb>朱托</i-sb>在竞技场上的位置被动获得数值与效果。· 在塔丝蜜后方：<i-sb>+0~1 距离</i-sb>，<i-sb>+1 威力</i-sb>。在塔丝蜜所在格：<b>护甲 3</b>。· 在塔丝蜜与对手之间：<i-sb>+4 韧性</i-sb>。在对手上或其后方：<i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "When",
+   "condition": "you prevent damage using Armor",
+   "effect": "Withdraw Juto",
+   "text": "<p-b>当你使用护甲防止伤害时，</p-b>收回<i-sb>朱托</i-sb>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "(In Multiplayer, it is possible that Juto may provide multiple bonuses simultaneously.)",
+   "text": "（在多人模式中，<i-sb>朱托</i-sb>可能同时提供多项强化。）"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning."
+}

@@ -1,0 +1,27 @@
+{
+ "id": "070505",
+ "name": "Literary",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 2",
+   "text": "<bl-b>After:</bl-b> Retreat 2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

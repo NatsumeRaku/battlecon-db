@@ -1,0 +1,28 @@
+{
+ "id": "030210",
+ "name": "Spire",
+ "name_zh": "尖峰",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "3~5*",
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack's Range is 3~5 and cannot be modified by your Style or other effects.)",
+   "text": "（<i>此攻击的距离为 <i-sb>3~5</i-sb>，且不能被你的风格或其它效果改变。</i>）"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to a space adjacent to the Opponent",
+   "text": "<r-b>命中：</r-b>瞬移至与对手相邻的一格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

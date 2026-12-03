@@ -1,0 +1,17 @@
+{
+ "id": "071512",
+ "name": "There's No Escape...",
+ "name_zh": "你无路可逃……",
+ "category": "Suggestion Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Trash this Suggestion",
+   "text": "<p-b>当</p-b>对手越过你时，移除此 <i-sb>建议</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

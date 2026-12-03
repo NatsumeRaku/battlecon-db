@@ -1,0 +1,39 @@
+{
+ "id": "011304b",
+ "name": "Force Grenade",
+ "name_zh": "能量手雷[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": "4<initiative>",
+  "guard": 0
+ },
+ "flavor": "「当精巧不够用时，就该动用过量的力量了！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate all bonuses and effects from Ammo. This attack can hit even if you did not ante Ammo",
+   "text": "<gy-b>展示：</gy-b>取消<i-sb>弹药</i-sb>带来的所有强化与效果。即使你未投注<i-sb>弹药</i-sb>，此攻击仍可命中。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Push 1-6",
+   "text": "<r-b>命中，可选：</r-b>推动 1-6。"
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Retreat 1-5",
+   "text": "<bl-b>后置，可选：</bl-b>后退 1-5。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011304"
+ },
+ "source": "Official Card (TTS Mod)"
+}

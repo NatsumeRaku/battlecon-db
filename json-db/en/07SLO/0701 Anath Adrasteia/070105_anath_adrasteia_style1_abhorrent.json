@@ -1,0 +1,27 @@
+{
+ "id": "070105",
+ "name": "Abhorrent",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If you would be Pushed or Pulled, instead Chip 1 and prevent that movement",
+   "text": "If you would be Pushed or Pulled, instead <i-sb>Chip 1</i-sb> and prevent that movement."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

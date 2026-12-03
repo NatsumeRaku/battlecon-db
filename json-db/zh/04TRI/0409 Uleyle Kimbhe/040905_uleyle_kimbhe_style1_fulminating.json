@@ -1,0 +1,30 @@
+{
+ "id": "040905",
+ "name": "Fulminating",
+ "name_zh": "怒霆",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Shift the Staff 1",
+   "text": "<bl-b>前置，可选：</bl-b>将<i-sb>法杖</i-sb>转移 1。",
+   "optional": true
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

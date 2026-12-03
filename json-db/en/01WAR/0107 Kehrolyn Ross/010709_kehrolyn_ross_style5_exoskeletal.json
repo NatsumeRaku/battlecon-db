@@ -1,0 +1,21 @@
+{
+ "id": "010709",
+ "name": "Exoskeletal",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Morph: Exoskeleton. Armor 2. You cannot be Pushed or Pulled",
+   "text": "<i-sb>Morph</i-sb>: <i-sb>Exoskeleton</i-sb>. <b>Armor 2</b>. You cannot be Pushed or Pulled."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

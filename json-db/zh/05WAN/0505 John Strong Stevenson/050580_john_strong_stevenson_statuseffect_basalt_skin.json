@@ -1,0 +1,20 @@
+{
+ "id": "050580",
+ "name": "Basalt Skin",
+ "name_zh": "玄武岩之肤",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "050504",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(Stoneskin provides you with Armor 3, instead of the usual 2).",
+   "text": "（石肤为你提供护甲 3，而非通常的 2。）"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

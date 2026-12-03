@@ -1,0 +1,22 @@
+{
+ "id": "011008",
+ "name": "Memento",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 3 Time for +X Power where X is your Base's printed Power",
+   "text": "<r-b>Hit, Optional:</r-b> Spend 3 <i-sb>Time</i-sb> for <i-sb>+X Power</i-sb> where X is your Base's printed Power.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

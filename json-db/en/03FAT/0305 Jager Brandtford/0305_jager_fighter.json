@@ -7,12 +7,14 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Signature Move",
+ "special_mechanic": "Signature",
  "full_name": "Jager Brandtford",
  "title": "Pack Hunter / Werewolf Twin",
  "component_list": [
   "030501b",
+  "030504",
+  "030504b",
   "030505",
-  "030505b",
   "030506",
   "030507",
   "030508",
@@ -20,7 +22,10 @@
   "030510",
   "030511",
   "030512",
+  "030513",
   "030514",
+  "030580",
+  "030581",
   "030599"
  ]
 }

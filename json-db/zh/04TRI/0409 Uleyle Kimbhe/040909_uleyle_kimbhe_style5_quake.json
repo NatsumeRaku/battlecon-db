@@ -1,0 +1,28 @@
+{
+ "id": "040909",
+ "name": "Quake",
+ "name_zh": "地震",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<bl-b>前置：</bl-b>后退 1-2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "010504b",
+ "name": "Four Winds",
+ "name_zh": "四风[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「管他呢，拼了！」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate bonuses from Elements",
+   "text": "取消元素带来的强化。"
+  },
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance 1",
+   "text": "前进 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all Elements. +2 Power per Element regained",
+   "text": "回收所有元素。每回收 1 元素就 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

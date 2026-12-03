@@ -4,9 +4,17 @@
  "category": "Fighter",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "EBBING TIDE",
+ "special_mechanic": "Ice/Steam",
  "full_name": "Dravil Coldwater",
  "title": "Chronicler from the North",
  "component_list": [
+  "040501b",
+  "040505",
+  "040506",
+  "040507",
+  "040508",
+  "040509",
+  "040510",
   "040597",
   "040598",
   "040599"

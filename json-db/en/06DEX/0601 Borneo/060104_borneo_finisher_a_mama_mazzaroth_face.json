@@ -1,0 +1,34 @@
+{
+ "id": "060104",
+ "name": "Mama Mazzaroth",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Bwark!\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Trash Force from the Force Counter Pile until only 4 Force remains (do not trash if there is 4 or less Force)",
+   "text": "Start: Trash Force from the Force Counter Pile until only 4 Force remains (do not trash if there is 4 or less Force)."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 4 life",
+   "text": "After: Regain 4 life."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "060104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

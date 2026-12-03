@@ -1,0 +1,27 @@
+{
+ "id": "051005",
+ "name": "Warning",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You and the opponent cannot end movement in a space with a Target",
+   "text": "You and the opponent cannot end movement in a space with a <i-sb>Target</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1. Shift a Target 1-2",
+   "text": "<g-b>End:</g-b> Advance or Retreat 1. Shift a <i-sb>Target</i-sb> 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "022509",
+ "name": "Barrier",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Optional:",
+   "effect": "Spend 3 Concentration for Stun Immunity",
+   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> for <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional:",
+   "effect": "Push 1-2",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

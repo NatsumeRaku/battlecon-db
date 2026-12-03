@@ -1,0 +1,28 @@
+{
+ "id": "040505",
+ "name": "Cloying",
+ "name_zh": "腻人",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Steam",
+   "effect": "+1 Priority",
+   "text": "<gy-b>展示，<i-sb>蒸汽</i-sb>：</gy-b><i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-2",
+   "text": "<r-b>命中：</r-b>推动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

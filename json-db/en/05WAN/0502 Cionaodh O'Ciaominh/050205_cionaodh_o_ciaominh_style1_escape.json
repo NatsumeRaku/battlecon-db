@@ -1,0 +1,21 @@
+{
+ "id": "050205",
+ "name": "Escape",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+3~5",
+  "power": "+1",
+  "priority": "-3",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<bl-b>Before, Reactive Player:</bl-b> Teleport to any space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

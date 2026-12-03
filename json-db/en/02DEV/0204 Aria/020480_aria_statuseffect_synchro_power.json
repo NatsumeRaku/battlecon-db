@@ -1,0 +1,22 @@
+{
+ "id": "020480",
+ "name": "Synchro Power",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "020404b",
+ "stats": {
+  "power": "+1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You have +1 Power and +1 Guard for the rest of the duel.",
+   "text": "(You have +1 Power and +1 Guard for the rest of the duel.)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

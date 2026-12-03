@@ -1,0 +1,30 @@
+{
+ "id": "071112",
+ "name": "Djare",
+ "name_zh": "珈芮",
+ "category": "Deity Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "-3 Priority",
+   "text": "<gy-b>展示：</gy-b><i-sb>-3 速度</i-sb> 与 <i-sb>+5 韧性</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+5 Guard",
+   "text": "<gy-b>展示：</gy-b><i-sb>-3 速度</i-sb> 与 <i-sb>+5 韧性</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "Desperation",
+   "effect": "Spend 2 Life to become Active Player",
+   "text": "<g-b>开始，<i-sb>绝境</i-sb>，可选：</g-b>支付 2 生命，成为先攻玩家。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

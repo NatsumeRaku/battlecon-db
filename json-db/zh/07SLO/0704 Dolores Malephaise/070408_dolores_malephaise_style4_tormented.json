@@ -1,0 +1,23 @@
+{
+ "id": "070408",
+ "name": "Tormented",
+ "name_zh": "受难",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 2 Life for +1 Power and regain Wings",
+   "text": "<r-b>命中，可选：</r-b>支付 <i-sb>2 生命</i-sb>，获得 <i-sb>+1 威力</i-sb> 并回收 <i-sb>双翼</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

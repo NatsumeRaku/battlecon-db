@@ -1,0 +1,32 @@
+{
+ "id": "022204b",
+ "name": "Invoke Duskstalker",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Master of life and death, take your due and grant my desire!\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend as much life as possible for +1 Power each",
+   "text": "<g-b>Start:</g-b> Spend as much life as possible for <i-sb>+1 Power</i-sb> each."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain life equal to the damage dealt",
+   "text": "<r-b>Damage:</r-b> Regain life equal to the damage dealt."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022204"
+ },
+ "source": "Official Card"
+}

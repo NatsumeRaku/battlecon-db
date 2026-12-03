@@ -1,0 +1,33 @@
+{
+ "id": "040904b",
+ "name": "ARCHMAGE'S AMBITION",
+ "name_zh": "大法师的野心",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "N/A",
+  "power": 9,
+  "priority": "1<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "「比预想的更好，但仍不是我的对手！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "you are on the Staff",
+   "effect": "This attack's Range becomes 1~4*",
+   "text": "<bl-b>前置，你位于<i-sb>法杖</i-sb>上：</bl-b>此次攻击的距离变为<i-sb>1~4*</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040904"
+ },
+ "source": "Official Card (TTS Mod)"
+}

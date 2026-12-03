@@ -1,0 +1,28 @@
+{
+ "id": "030305",
+ "name": "Frigid",
+ "name_zh": "严寒",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Frostflow not anted",
+   "effect": "+1 Power per depleted Frostflow",
+   "text": "<gy-b>展示，</gy-b>未投注<i-sb>霜流</i-sb>：每有 1 个耗尽的<i-sb>霜流</i-sb>就<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Close 6",
+   "text": "<g-b>结束：</g-b>逼近 6。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "040605",
+ "name": "Telestatic",
+ "name_zh": "遥电",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Spend 2 Control for +1~2 Range",
+   "text": "<bl-b>前置，可选：</bl-b>支付 2 <i-sb>控制</i-sb>以获得<i-sb>+1~2 距离</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1~2",
+   "effect": "Spend 2 Fury. If you did, the Opponent discards a Style",
+   "text": "<r-b>命中，距离 1~2，可选：</r-b>支付 2 <i-sb>狂怒</i-sb>。若如此，对手弃置 1 张风格。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

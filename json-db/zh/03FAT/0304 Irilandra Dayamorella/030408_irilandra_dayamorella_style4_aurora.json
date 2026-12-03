@@ -1,0 +1,22 @@
+{
+ "id": "030408",
+ "name": "Aurora",
+ "name_zh": "极光",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent discards a Base",
+   "text": "<r-b>命中：</r-b>对手弃置 1 张<i-sb>招式</i-sb>。（<i>弃置的<i-sb>招式</i-sb>在其循环时随当前攻击组合一同循环。</i>）"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

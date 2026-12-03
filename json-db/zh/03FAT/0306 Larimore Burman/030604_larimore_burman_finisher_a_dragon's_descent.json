@@ -1,0 +1,33 @@
+{
+ "id": "030604",
+ "name": "Dragon's Descent",
+ "name_zh": "巨龙降临",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "priority": 1,
+  "guard": 0
+ },
+ "flavor": "游戏到此为止！",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks from Opponents who have not moved",
+   "text": "回避未移动过的对手的攻击。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to a space adjacent to the Opponent",
+   "text": "<bl-b>前置：</bl-b>瞬移至与对手相邻的一格。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

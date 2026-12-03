@@ -1,0 +1,33 @@
+{
+ "id": "070304",
+ "name": "Autumn's Advance",
+ "name_zh": "深秋进军",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「等等！温德尔！我不太确定——」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Close 3. +2 Power per space moved",
+   "text": "<bl-b>前置：</bl-b>逼近 3。每移动 1 格就 <i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "the Opponent is on an edge of the arena",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，对手位于场地边缘：</r-b><i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070304b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

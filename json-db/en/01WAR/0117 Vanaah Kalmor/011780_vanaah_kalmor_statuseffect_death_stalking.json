@@ -1,0 +1,14 @@
+{
+ "id": "011780",
+ "name": "Death Stalking",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "011704b",
+ "stats": {
+  "priority": "+4"
+ },
+ "effects": [],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "010804b",
+ "name": "Planar Crossing",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"You're in my world now.\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to any space. Push or Pull 0-6. Place the Gate on any space",
+   "text": "Teleport to any space. Push or Pull 0-6. Place the <i-sb>Gate</i-sb> on any space."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "010804"
+ },
+ "source": "Official Card (TTS Mod)"
+}

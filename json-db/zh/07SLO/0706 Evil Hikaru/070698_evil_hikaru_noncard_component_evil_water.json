@@ -1,0 +1,11 @@
+{
+ "id": "070698",
+ "name": "Evil Water",
+ "name_zh": "邪恶水",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "Gain \"Start: Advance 1.\"",
+ "source": "Official Card (TTS Mod)"
+}

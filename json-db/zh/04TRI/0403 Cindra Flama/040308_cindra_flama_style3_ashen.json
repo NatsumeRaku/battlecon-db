@@ -1,0 +1,36 @@
+{
+ "id": "040308",
+ "name": "Ashen",
+ "name_zh": "烬灰",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+2",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 3+",
+   "text": "回避距离 3+ 的攻击。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>开始，可选：</g-b>后退 1。",
+   "optional": true
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

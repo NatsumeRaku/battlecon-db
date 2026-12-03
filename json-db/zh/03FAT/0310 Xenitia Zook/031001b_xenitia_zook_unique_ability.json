@@ -1,0 +1,37 @@
+{
+ "id": "031001b",
+ "name": "Life Tap",
+ "name_zh": "生命汲取",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "5 inactive Draws. Activate Draw 1. <draw> represents your current Draw value",
+   "text": "<b>初始设置：</b>你拥有 5 个未激活的血注。激活血注 1。<draw> 代表你当前的血注值。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Select an inactive Draw then deactivate your current Draw. Activate the selected Draw when you reveal your Attack Pair (keep it hidden until then)",
+   "text": "<o-b>限定投注：</o-b>选择 1 个未激活的血注，然后停用你当前的血注。当你展示攻击组合时激活所选的血注（在此之前保持隐藏）。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Spend 0-2 Life to gain a Force each",
+   "text": "<o-b>限定投注：</o-b>支付 0-2 生命，每点获得 1 能量。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "When",
+   "condition": "you are stunned",
+   "effect": "Must spend any combination of life and/or Force equal to your Draw (you may be forced to spend your last life in this way)",
+   "text": "<p-b>当你被眩晕时，</p-b>你必须支付等同于你血注值的生命和/或能量组合（你可能因此被迫支付最后 1 点生命）。",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Xenitia has 5 Draw cards. These cards represent how much of her life she is risking to empower her abilities"
+}

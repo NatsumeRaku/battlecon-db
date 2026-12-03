@@ -1,0 +1,39 @@
+{
+ "id": "031004",
+ "name": "Exsanguinate",
+ "name_zh": "放血",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~5",
+  "power": "<draw>",
+  "priority": 1,
+  "guard": 0
+ },
+ "flavor": "联结我们的这根线，何其脆弱……",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+4 Power",
+   "text": "<r-b>命中：</r-b> <i-sb>+4 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Are eliminated",
+   "text": "<g-b>结束：</g-b>你被消灭。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "031004b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

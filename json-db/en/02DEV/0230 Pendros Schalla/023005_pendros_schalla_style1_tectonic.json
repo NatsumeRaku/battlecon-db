@@ -1,0 +1,27 @@
+{
+ "id": "023005",
+ "name": "Tectonic",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "[blank]",
+   "effect": "Avoid the attack",
+   "text": "Whenever you would be hit by an opponent on a face-up <i>Environment</i>, avoid the attack."
+  },
+  {
+   "timing": "Before",
+   "condition": "[blank]",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

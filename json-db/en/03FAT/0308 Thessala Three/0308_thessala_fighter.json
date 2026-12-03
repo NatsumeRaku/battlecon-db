@@ -7,11 +7,13 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Continuous Evolution",
+ "special_mechanic": "Tracker/Traits",
  "title": "Special Operative",
  "component_list": [
   "030801b",
+  "030804",
+  "030804b",
   "030805",
-  "030805b",
   "030806",
   "030807",
   "030808",
@@ -21,7 +23,6 @@
   "030812",
   "030813",
   "030814",
-  "030815",
   "030898",
   "030899"
  ]

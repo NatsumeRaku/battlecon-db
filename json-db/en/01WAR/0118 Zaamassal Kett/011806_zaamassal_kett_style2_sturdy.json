@@ -1,0 +1,28 @@
+{
+ "id": "011806",
+ "name": "Sturdy",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity. You cannot be Pushed or Pulled. Triggers on your Base are Optional",
+   "text": "<b>Stun Immunity</b>. You cannot be Pushed or Pulled. Triggers on your <b>Base</b> are Optional."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Become Resilient",
+   "text": "<bl-b>After, Optional:</bl-b> Become <i-sb>Resilient</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

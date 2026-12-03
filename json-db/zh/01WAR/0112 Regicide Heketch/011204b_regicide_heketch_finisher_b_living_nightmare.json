@@ -1,0 +1,33 @@
+{
+ "id": "011204b",
+ "name": "Living Nightmare",
+ "name_zh": "活夜魇[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你害怕吗？」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For the rest of the duel, gain “End: Regain Shadowstep.”",
+   "text": "<r-b>命中：</r-b>本场对决剩余时间内，获得「结束：回收<i-sb>影步</i-sb>。」"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

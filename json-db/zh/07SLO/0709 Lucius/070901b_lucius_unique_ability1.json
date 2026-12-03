@@ -1,0 +1,36 @@
+{
+ "id": "070901b",
+ "name": "Chained Strength",
+ "name_zh": "锁链之力",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Shackles are inactive",
+   "text": "<b>初始设置：</b>所有灵铐处于未激活状态。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Deactivate an active Shackle to gain its Bind effect",
+   "text": "<o-b>限定投注：</o-b>停用 1 个已激活灵铐，获得其束缚效果。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Gain the bonuses on any active Shackles",
+   "text": "<gy-b>展示：</gy-b>获得任何已激活灵铐上的加成。"
+  },
+  {
+   "timing": "End",
+   "condition": "your attack hit",
+   "effect": "Activate a Shackle that was not anted this beat",
+   "text": "<g-b>结束，你的攻击命中：</g-b>激活 1 个本回合未投注的灵铐。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "inactive. When he hits an opponent, he can activate these shackles to gain increased power."
+}

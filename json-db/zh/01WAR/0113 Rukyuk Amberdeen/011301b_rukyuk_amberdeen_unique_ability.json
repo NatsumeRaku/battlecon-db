@@ -1,0 +1,30 @@
+{
+ "id": "011301b",
+ "name": "Custom Ammunition",
+ "name_zh": "定制弹药[待核]",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "6 Ammo",
+   "text": "<b>初始设置：</b>你拥有 6 弹药。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use an Ammo. · Explosive: +2 Power · Longshot: -1~ +1 Range · AP: Ignore Armor· Swift: +2 Priority · Flash: Ignore Guard· Impact: Hit: Push 2",
+   "text": "<o-b>限定投注：</o-b>使用 1 弹药。· 爆破：<i-sb>+2 威力</i-sb> · 远射：-1~ <i-sb>+1 距离</i-sb> · 穿甲：<b>无视护甲</b>· 迅捷：<i-sb>+2 速度</i-sb> · 闪光：<b>无视韧性</b>· 冲击：命中：推动 2。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Before",
+   "condition": "Ammo not anted",
+   "effect": "This attack does not hit",
+   "text": "<bl-b>前置，未投注弹药：</bl-b>此攻击不命中。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Rukyuk has 6 Ammo Tokens that give him different benefits on his attacks. He must use Ammo to hit with his attacks, so he must be careful when he uses which Ammo."
+}

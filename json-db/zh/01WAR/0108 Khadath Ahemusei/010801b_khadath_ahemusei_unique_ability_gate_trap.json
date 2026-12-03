@@ -1,0 +1,36 @@
+{
+ "id": "010801b",
+ "name": "Gate Trap",
+ "name_zh": "门径陷阱[待核]",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Put the Gate in your supply (it is not on the arena)",
+   "text": "<b>初始设置：</b>将<i-sb>门径</i-sb>放入你的供给区（它不在竞技场上）。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent enters the Gate's space",
+   "effect": "Stop the Opponent's movement",
+   "text": "<p-b>每当</p-b>对手进入门径所在格时，停止对手的移动。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Opponent on the Gate",
+   "effect": "+3 Priority",
+   "text": "<gy-b>展示，对手在门径上：</gy-b> <i-sb>+3 速度</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Opponent adjacent to the Gate",
+   "effect": "+1 Priority",
+   "text": "<gy-b>展示，对手与门径相邻：</gy-b> <i-sb>+1 速度</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Khadath has a Gate Marker. Opponents moving onto the marker stop their movement and grant Khadath an advantage when on or adjacent to it. Position your Gate well to hinder Opponents."
+}

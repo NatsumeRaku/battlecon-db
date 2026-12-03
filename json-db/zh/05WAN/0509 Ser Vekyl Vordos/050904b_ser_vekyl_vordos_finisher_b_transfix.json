@@ -1,0 +1,27 @@
+{
+ "id": "050904b",
+ "name": "TRANSFIX",
+ "name_zh": "慑服",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": 5,
+  "guard": 0
+ },
+ "flavor": "「跪倒在主人之声前！」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~2 Range and +3 Power per Wisp between you and the opponent",
+   "text": "<bl-b>前置：</bl-b>你与对手之间每有 1 个<i-sb>魂奴</i-sb>就<i-sb>+0~2 距离</i-sb>与<i-sb>+3 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050904"
+ },
+ "source": "Official Card (TTS Mod)"
+}

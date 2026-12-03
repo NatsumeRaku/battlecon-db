@@ -1,0 +1,27 @@
+{
+ "id": "010208",
+ "name": "Catatonic",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Regain Insight",
+   "text": "<g-b>End, you were hit:</g-b> Regain <i-sb>Insight</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

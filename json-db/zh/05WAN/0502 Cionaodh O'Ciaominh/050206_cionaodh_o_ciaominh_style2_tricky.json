@@ -1,0 +1,22 @@
+{
+ "id": "050206",
+ "name": "Tricky",
+ "name_zh": "诡诈",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent discards a Base to Discard Pile 1. The opponent loses Guard, Armor, and Stun Immunity. The opponent gains any of those effects on the discarded Base",
+   "text": "<r-b>命中：</r-b>对手将 1 张招式弃置到弃牌堆 1。对手失去<b>韧性、护甲</b>与<b>眩晕免疫</b>。对手从被弃置的招式上获得上述任意效果。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

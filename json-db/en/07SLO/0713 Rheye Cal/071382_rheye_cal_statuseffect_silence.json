@@ -1,0 +1,19 @@
+{
+ "id": "071382",
+ "name": "Silence",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071301b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Prevent all further triggered effects printed on the Opponent's Styles and Bases.",
+   "text": "Prevent all further triggered effects printed on the Opponent's Styles and Bases."
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

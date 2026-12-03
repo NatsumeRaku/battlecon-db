@@ -1,0 +1,28 @@
+{
+ "id": "011606",
+ "name": "Riptide",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit, if the Opponent is behind Juto",
+   "effect": "The Opponent has -2 Power",
+   "text": "When you are hit, if the Opponent is behind <i-sb>Juto</i-sb>, the Opponent has <i-sb>-2 Power</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Shift Juto 1-6 towards you",
+   "text": "<g-b>End, Optional:</g-b> Shift <i-sb>Juto</i-sb> 1-6 towards you.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

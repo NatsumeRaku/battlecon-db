@@ -1,0 +1,27 @@
+{
+ "id": "010607",
+ "name": "Flare",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Human",
+   "effect": "+3 Priority and suffer Chip 3",
+   "text": "<gy-b>Reveal, Human:</gy-b> <i-sb>+3 Priority</i-sb> and suffer <b>Chip 3</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "Elemental",
+   "effect": "Become Human",
+   "text": "<g-b>End, Elemental:</g-b> Become <i-sb>Human</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

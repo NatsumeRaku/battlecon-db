@@ -1,0 +1,18 @@
+{
+ "id": "071219",
+ "name": "Exaltus the Untenable",
+ "name_zh": "崇高者埃克萨图斯",
+ "category": "Fate Card",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "flavor": "「准备好迎接湮灭吧，凡人！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+5 Power next beat if you have 6 active Fates. Otherwise, +2 Power next beat",
+   "text": "<b>翻面：</b>若你有 6 个已激活 <i-sb>命运</i-sb>，下回合 <i-sb>+5 威力</i-sb>。否则，下回合 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

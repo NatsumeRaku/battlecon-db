@@ -1,0 +1,19 @@
+{
+ "id": "010780",
+ "name": "August Legacy",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "010704b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, apply the trashed Morph's stats and effects to your attack.",
+   "text": "(For the rest of the duel, apply the trashed Morph's stats and effects to your attack.)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

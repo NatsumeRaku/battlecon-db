@@ -4,16 +4,17 @@
  "category": "Fighter",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "DESERT'S EMBRACE",
+ "special_mechanic": "Thorn",
  "full_name": "Kora Sev Traxae",
  "component_list": [
   "050701b",
-  "050708",
-  "050708b",
+  "050704",
+  "050704b",
+  "050705",
+  "050706",
+  "050707",
   "050709",
   "050710",
-  "050711",
-  "050713",
-  "050714",
   "050798",
   "050799"
  ]

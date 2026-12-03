@@ -1,0 +1,28 @@
+{
+ "id": "030309",
+ "name": "Elementary",
+ "name_zh": "元素",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Frostflow anted",
+   "effect": "Negate Power and Armor bonuses from Frostflow. Regain a Frostflow",
+   "text": "<p-b>展示，已投注<i-sb>霜流</i-sb>：</p-b>取消<i-sb>霜流</i-sb>提供的威力与护甲加成。回收 1 <i-sb>霜流</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>开始：</g-b>后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

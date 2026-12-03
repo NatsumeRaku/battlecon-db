@@ -1,0 +1,27 @@
+{
+ "id": "030704b",
+ "name": "Fulminating Vortex",
+ "name_zh": "爆裂漩涡",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 3,
+  "power": 7,
+  "priority": 8,
+  "guard": 0
+ },
+ "flavor": "这一切会在电光石火间结束。",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(No effects)",
+   "text": "（无效果）"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030704"
+ },
+ "source": "Official Card (TTS Mod)"
+}

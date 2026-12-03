@@ -1,0 +1,27 @@
+{
+ "id": "050311b",
+ "name": "Powerless",
+ "name_zh": "无力",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(The opponent cannot ante Wishes.)",
+   "text": "（<i>对手不能为愿望投注。</i>）"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "If you have 4 or more active Wishes, become Empowered",
+   "text": "<g-b>结束：</g-b>若你拥有 4 个或更多激活<i-sb>愿望</i-sb>，变为<i-sb>强化</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050311"
+ },
+ "source": "Official Card (TTS Mod)"
+}

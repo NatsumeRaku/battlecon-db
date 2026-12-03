@@ -1,0 +1,29 @@
+{
+ "id": "050809",
+ "name": "Ninja Mist",
+ "name_zh": "忍者迷雾",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Regain a Frost",
+   "text": "<p-b>当你被命中时，</p-b>回收 1 个<i-sb>冻霜</i-sb>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

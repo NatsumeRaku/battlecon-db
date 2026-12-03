@@ -1,0 +1,19 @@
+{
+ "id": "030580",
+ "name": "Refinement",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "030507",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, gain \"Reveal, Signature Move anted: +1 Power and +1 Priority.\"",
+   "text": "(Next beat, gain \"Reveal, Signature Move anted: +1 Power and +1 Priority.\")"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

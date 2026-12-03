@@ -1,0 +1,28 @@
+{
+ "id": "010506",
+ "name": "Sweeping",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "The Opponent has +2 Power",
+   "text": "<g-b>Start:</g-b> The Opponent has <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<r-b>Damage, Optional:</r-b> Advance 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

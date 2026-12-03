@@ -1,0 +1,28 @@
+{
+ "id": "070606",
+ "name": "Ultimate Chaos",
+ "name_zh": "终极混沌",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Cause a Clash. Chip 2 if you could not",
+   "text": "<gy-b>展示：</gy-b>引发激斗。若无法引发，则 <i-sb>削命 2</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "Priority greater than the Opponent",
+   "effect": "Regain an Evil Element",
+   "text": "<g-b>结束，<i-sb>速度</i-sb>高于对手：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

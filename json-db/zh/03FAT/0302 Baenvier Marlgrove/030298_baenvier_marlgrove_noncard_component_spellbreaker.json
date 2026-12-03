@@ -1,0 +1,11 @@
+{
+ "id": "030298",
+ "name": "Spellbreaker",
+ "name_zh": "破咒者",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 3,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

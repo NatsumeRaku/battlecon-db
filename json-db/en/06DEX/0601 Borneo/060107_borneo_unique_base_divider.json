@@ -1,0 +1,39 @@
+{
+ "id": "060107",
+ "name": "Divider",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 2,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-3",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-3."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Next beat, the Opponent has +1 Power and +1 Priority",
+   "text": "<g-b>End:</g-b> Next beat, the Opponent has <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}

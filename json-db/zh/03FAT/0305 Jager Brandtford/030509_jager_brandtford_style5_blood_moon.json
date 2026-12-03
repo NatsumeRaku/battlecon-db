@@ -1,0 +1,28 @@
+{
+ "id": "030509",
+ "name": "Blood Moon",
+ "name_zh": "血月",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent Advances past you",
+   "effect": "Your Range becomes N/A",
+   "text": "<p-b>当对手前进越过你时，</p-b>你的距离变为<i-sb>N/A</i-sb>。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2, Avoid attacks at Range 4+",
+   "text": "<b>护甲 2</b>，回避距离 <i-sb>4+</i-sb>的攻击"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

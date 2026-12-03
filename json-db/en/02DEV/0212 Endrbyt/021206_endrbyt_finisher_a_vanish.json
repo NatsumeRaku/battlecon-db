@@ -1,0 +1,26 @@
+{
+ "id": "021206",
+ "name": "Vanish",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~3",
+  "power": 6,
+  "priority": "0<initiative>*",
+  "guard": 0
+ },
+ "flavor": "\"Behold! I mean, wait, you can't behold, because I'm invisible!\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend 5 Energy to avoid attacks",
+   "text": "<g-b>Start:</g-b> Spend <i-sb>5 Energy</i-sb> to avoid attacks."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021206b"
+ },
+ "source": "Official Card"
+}

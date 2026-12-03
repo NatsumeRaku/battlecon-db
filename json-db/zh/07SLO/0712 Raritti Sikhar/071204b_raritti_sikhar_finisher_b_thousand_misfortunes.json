@@ -1,0 +1,27 @@
+{
+ "id": "071204b",
+ "name": "Thousand Misfortunes",
+ "name_zh": "千重厄运",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "「在你的未来，失败的阴影正在逼近……」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Name a card. Then, activate a Fate in your Spread (do not perform its Flip Trigger). If the named card was activated, +3 Power. If you have 4 or less active Fates, repeat this triggered effect",
+   "text": "<bl-b>前置：</bl-b>说出 1 张牌的名称。然后激活你牌阵中的 1 个 <i-sb>命运</i-sb>（不执行其翻面触发）。若激活的正是你所说的牌，获得 <i-sb>+3 威力</i-sb>。若你有 4 个或更少的已激活 <i-sb>命运</i-sb>，重复此触发效果。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "071204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "071082",
+ "name": "Royal Will",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "071007",
+ "stats": {
+  "power": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You have +1 Power next beat.",
+   "text": "(You have +1 Power next beat.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

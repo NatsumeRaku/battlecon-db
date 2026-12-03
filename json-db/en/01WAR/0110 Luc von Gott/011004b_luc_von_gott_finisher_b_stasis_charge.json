@@ -1,0 +1,26 @@
+{
+ "id": "011004b",
+ "name": "Stasis Charge",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": "3<initiative>",
+  "guard": 4
+ },
+ "flavor": "\"Stasis Field, activate!\"",
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent would perform a trigger",
+   "effect": "Prevent that trigger and regain a Time",
+   "text": "Each time the Opponent would perform a trigger, prevent that trigger and regain a <i-sb>Time</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011004"
+ },
+ "source": "Official Card (TTS Mod)"
+}

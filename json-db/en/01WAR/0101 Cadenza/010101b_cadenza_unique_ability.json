@@ -1,0 +1,30 @@
+{
+ "id": "010101b",
+ "name": "Iron Body",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "3 Shields",
+   "text": "<b>Setup:</b> You have <i-sb>3 Shields</i-sb>."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use Shield for Stun Immunity",
+   "text": "<o-b>Limited Ante:</o-b> Use a <i-sb>Shield</i-sb> <i>(to gain</i> <i-sb>Stun Immunity</i-sb> <i>)</i>.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "Spend Shield for +99 Guard",
+   "text": "<p-b>Whenever you are hit,</p-b> you may spend a <i-sb>Shield</i-sb> for <i-sb>+99 Guard</i-sb>.",
+   "background": "Gray Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Cadenza has 3 Shield Tokens he can use to gain 99 Guard or Stun Immunity. Use these along with his already great defenses to strike back at the Opponent with overwhelming force."
+}

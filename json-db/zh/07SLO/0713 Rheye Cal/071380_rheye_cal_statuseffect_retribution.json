@@ -1,0 +1,20 @@
+{
+ "id": "071380",
+ "name": "Retribution",
+ "name_zh": "报应",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071301b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Gain \"End, 1+ damage taken: Chip 3.\"",
+   "text": "获得「结束，受到 1+ 伤害：削命 3。」"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

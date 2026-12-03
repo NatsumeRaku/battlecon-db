@@ -1,0 +1,21 @@
+{
+ "id": "021308",
+ "name": "Clear Sky",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2. If you Pulled the Opponent past you, Armor 3",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-2. If you Pulled the Opponent past you, <b>Armor 3</b>."
+  }
+ ],
+ "source": "Official Card"
+}

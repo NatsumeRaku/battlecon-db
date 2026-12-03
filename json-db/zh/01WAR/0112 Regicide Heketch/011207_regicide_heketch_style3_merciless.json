@@ -1,0 +1,28 @@
+{
+ "id": "011207",
+ "name": "Merciless",
+ "name_zh": "无情",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent enters a space adjacent to you",
+   "effect": "Chip 2",
+   "text": "每当对手进入与你相邻的格时，<b>削命 2</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "1 Shadowstep held",
+   "effect": "Avoid the Opponent's attacks",
+   "text": "<r-b>命中，持有 1 影步：</r-b>回避对手的攻击。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

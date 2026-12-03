@@ -1,0 +1,27 @@
+{
+ "id": "022110",
+ "name": "Claw",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Shift Jager 1. +2 Power if Jager left the Opponent's space",
+   "text": "<r-b>Hit:</r-b> Shift <i-sb>Jager</i-sb> 1. <i-sb>+2 Power</i-sb> if <i-sb>Jager</i-sb> left the Opponent's space."
+  }
+ ],
+ "source": "Official Card"
+}

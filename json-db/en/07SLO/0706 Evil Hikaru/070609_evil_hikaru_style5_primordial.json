@@ -1,0 +1,27 @@
+{
+ "id": "070609",
+ "name": "Primordial",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "+0~2 Range. Become Active Player",
+   "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <i-sb>+0~2 Range</i-sb>. Become Active Player."
+  },
+  {
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Regain an Evil Element",
+   "text": "<g-b>End, you were hit:</g-b> Regain an <i-sb>Evil Element</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

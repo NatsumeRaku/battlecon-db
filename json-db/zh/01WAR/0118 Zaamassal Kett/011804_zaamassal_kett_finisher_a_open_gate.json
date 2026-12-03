@@ -1,0 +1,34 @@
+{
+ "id": "011804",
+ "name": "Open the Gate",
+ "name_zh": "开门",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Become a Paradigm of your choice. Trash 1-2 inactive Paradigms and activate Gate Opened",
+   "text": "<r-b>命中，可选：</r-b>变为你选择的 1 个<i-sb>范式</i-sb>。移除 1-2 个未激活的<i-sb>范式</i-sb>并激活<i-sb>门径</i-sb>敞开。",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011804b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

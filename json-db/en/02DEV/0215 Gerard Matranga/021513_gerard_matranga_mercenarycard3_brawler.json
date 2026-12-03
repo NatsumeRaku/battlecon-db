@@ -1,0 +1,19 @@
+{
+ "id": "021513",
+ "name": "Brawler",
+ "category": "Mercenary Card",
+ "crest": "",
+ "stats": {
+  "gold_cost": 3
+ },
+ "flavor": "\"Back off, I'm next! Let me at 'em! I've been waiting for this!\"",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "[blank]",
+   "effect": "Chip 1",
+   "text": "<bl-b>After, Range 1~2:</bl-b> <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card"
+}

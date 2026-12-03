@@ -1,0 +1,22 @@
+{
+ "id": "040108",
+ "name": "Containment",
+ "name_zh": "遏制",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If the Opponent would Advance 2 or more spaces, instead they Advance 1. If the Opponent would Retreat 2 or more spaces, instead they Retreat 1",
+   "text": "若对手将要前进 2 格或更多，改为前进 1 格。若对手将要后退 2 格或更多，改为后退 1 格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

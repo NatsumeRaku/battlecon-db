@@ -1,0 +1,22 @@
+{
+ "id": "030306",
+ "name": "Frostbite",
+ "name_zh": "冻伤",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

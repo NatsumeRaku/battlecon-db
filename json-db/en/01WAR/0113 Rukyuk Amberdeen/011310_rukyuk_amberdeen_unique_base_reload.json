@@ -1,0 +1,27 @@
+{
+ "id": "011310",
+ "name": "Reload",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<bl-b>After:</bl-b> Teleport to any space."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain all Ammo",
+   "text": "<g-b>End:</g-b> Regain all <i-sb>Ammo</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

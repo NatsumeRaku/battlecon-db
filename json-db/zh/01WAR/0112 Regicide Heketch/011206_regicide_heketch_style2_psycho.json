@@ -1,0 +1,29 @@
+{
+ "id": "011206",
+ "name": "Psycho",
+ "name_zh": "癫狂",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 6",
+   "text": "<g-b>开始：</g-b>逼近 6。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "Spend Shadowstep: If you did, the Opponent must discard a Base of your choice",
+   "text": "<r-b>命中，距离 1，可选：</r-b>支付<i-sb>影步</i-sb>：若你如此做，对手必须弃置 1 张由你选择的招式。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

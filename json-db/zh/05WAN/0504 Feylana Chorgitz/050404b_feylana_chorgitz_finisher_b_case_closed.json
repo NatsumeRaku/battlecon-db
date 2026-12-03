@@ -1,0 +1,27 @@
+{
+ "id": "050404b",
+ "name": "CASE CLOSED",
+ "name_zh": "结案",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "「我们进入结案陈词。」",
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Pick up any number of Bases from the Geas Pile, then put any number of Bases into the Geas Pile",
+   "text": "<r-b>伤害：</r-b>从<i-sb>缚约区</i-sb>拿起任意数量的招式，然后将任意数量的招式放入<i-sb>缚约区</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "050404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

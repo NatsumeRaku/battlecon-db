@@ -1,0 +1,21 @@
+{
+ "id": "040409",
+ "name": "Stumbling",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "1+ active Drinks",
+   "effect": "Advance or Retreat X, where X is the number of active Drinks",
+   "text": "<bl-b>Before, 1+ active <i-sb>Drinks</i-sb>:</bl-b> Advance or Retreat X, where X is the number of active <i-sb>Drinks</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

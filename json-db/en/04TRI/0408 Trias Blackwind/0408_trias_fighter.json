@@ -7,12 +7,14 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "EMBELLISH",
+ "special_mechanic": "Embellishment",
  "full_name": "Trias Blackwind",
  "title": "The One and Only",
  "component_list": [
   "040801b",
+  "040804",
+  "040804b",
   "040805",
-  "040805b",
   "040806",
   "040807",
   "040808",
@@ -21,7 +23,6 @@
   "040811",
   "040812",
   "040813",
-  "040814",
   "040899"
  ]
 }

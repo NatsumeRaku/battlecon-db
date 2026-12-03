@@ -5,21 +5,21 @@
  "source": "Official Card",
  "unique_ability": "[blank]",
  "mechanic_summary": "",
- "special_mechanic": "",
+ "special_mechanic": "Environment",
  "full_name": "Pendros Schalla",
  "title": "Wandering Druid",
  "fighting_styles": "Grappler",
  "level": "Novice",
  "component_list": [
   "023001b",
+  "023004",
+  "023004b",
   "023005",
-  "023005b",
   "023006",
   "023007",
   "023008",
   "023009",
   "023010",
-  "023011",
   "023099"
  ]
 }

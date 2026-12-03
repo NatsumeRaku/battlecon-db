@@ -1,0 +1,26 @@
+{
+ "id": "011815",
+ "name": "Fluid",
+ "name_zh": "流质",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「我无处不在，亦无所不在。」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>前置，可选：</bl-b>前进或后退 1。",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>结束，可选：</g-b>前进或后退 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

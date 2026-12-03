@@ -1,0 +1,29 @@
+{
+ "id": "030106",
+ "name": "Sinister",
+ "name_zh": "邪祟",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1~2",
+   "text": "<g-b>开始：</g-b>后退 1~2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Teleport to the Shadow's space",
+   "text": "<r-b>命中，可选：</r-b>瞬移至<i-sb>暗影</i-sb>所在格。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "010804",
+ "name": "Dimensional Exile",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "X",
+  "power": 25,
+  "priority": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity. X is on the Gate",
+   "text": "<b>Stun Immunity</b>. X is on the <i-sb>Gate</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010804b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

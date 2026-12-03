@@ -1,0 +1,33 @@
+{
+ "id": "011409",
+ "name": "Shadow",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Teleport to any space if you are on an edge of the arena. Otherwise, Advance 1",
+   "text": "<g-b>Start:</g-b> Teleport to any space if you are on an edge of the arena. Otherwise, Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 0-3 if the Opponent is on an edge of the arena. Otherwise, Push 1",
+   "text": "<r-b>Hit:</r-b> Pull 0-3 if the Opponent is on an edge of the arena. Otherwise, Push 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "Spend Mirror for +2 Power",
+   "text": "<r-b>Hit, Range 3:</r-b> Spend <i-sb>Mirror</i-sb> for <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

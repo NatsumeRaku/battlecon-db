@@ -1,0 +1,28 @@
+{
+ "id": "010208",
+ "name": "Catatonic",
+ "name_zh": "木僵",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>护甲 1</b>。"
+  },
+  {
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Regain Insight",
+   "text": "<g-b>结束，你被命中：</g-b>回收 <i-sb>洞察</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

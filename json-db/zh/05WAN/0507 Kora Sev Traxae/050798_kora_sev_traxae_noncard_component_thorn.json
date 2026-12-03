@@ -1,0 +1,11 @@
+{
+ "id": "050798",
+ "name": "Thorn",
+ "name_zh": "毒刺",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 3,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

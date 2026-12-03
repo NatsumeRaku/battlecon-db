@@ -1,0 +1,34 @@
+{
+ "id": "071005",
+ "name": "Golden",
+ "name_zh": "金黄",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "After",
+   "condition": "this attack hit or you were hit",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>后置，本次攻击命中或你被命中：</bl-b>前进 1-2。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "The Opponent has +2 Power next beat",
+   "text": "<bl-b>后置：</bl-b>下回合对手获得 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

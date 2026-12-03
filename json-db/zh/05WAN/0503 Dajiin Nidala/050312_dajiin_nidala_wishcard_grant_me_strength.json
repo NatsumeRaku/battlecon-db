@@ -1,0 +1,18 @@
+{
+ "id": "050312",
+ "name": "Grant Me Strength!",
+ "name_zh": "给予我力量！",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「如此力量，足以倾覆帝国！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+4 Power",
+   "text": "<i-sb>授予：</i-sb><i-sb>+4 威力</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

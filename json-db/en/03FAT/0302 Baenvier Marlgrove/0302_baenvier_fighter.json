@@ -7,18 +7,19 @@
  "effects": [],
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Spellbreaker",
+ "special_mechanic": "Spellbreakers",
  "full_name": "Baenvier Marlgrove",
  "title": "Knight Commander",
  "component_list": [
   "030201b",
+  "030204",
+  "030204b",
   "030205",
-  "030205b",
   "030206",
   "030207",
   "030208",
   "030209",
   "030210",
-  "030211",
   "030298",
   "030299"
  ]

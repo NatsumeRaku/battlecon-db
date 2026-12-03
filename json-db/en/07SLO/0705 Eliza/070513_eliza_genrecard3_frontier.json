@@ -1,0 +1,24 @@
+{
+ "id": "070513",
+ "name": "The Frontier",
+ "category": "Genre Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 0-3, as far as possible. Deactivate this Genre",
+   "text": "<r-b>Hit, Optional:</r-b> Pull 0-3, as far as possible. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "you are not stunned",
+   "effect": "Advance or Retreat 1-2. Deactivate this Genre",
+   "text": "<g-b>End, Optional, you are not stunned:</g-b> Advance or Retreat 1-2. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

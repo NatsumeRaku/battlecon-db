@@ -1,0 +1,22 @@
+{
+ "id": "050906",
+ "name": "Undead",
+ "name_zh": "不死",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible. Chip 1 for each Wisp's space the Opponent enters during this movement",
+   "text": "<r-b>伤害：</r-b>每造成 1 点伤害就推动 1，尽可能远。对手在此移动中每进入 1 个<i-sb>魂奴</i-sb>所在格就<b>削命 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

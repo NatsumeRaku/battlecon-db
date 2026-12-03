@@ -1,0 +1,19 @@
+{
+ "id": "071380",
+ "name": "Retribution",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071301b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Gain \"End, 1+ damage taken: Chip 3.\"",
+   "text": "Gain \"End, 1+ damage taken: Chip 3.\""
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

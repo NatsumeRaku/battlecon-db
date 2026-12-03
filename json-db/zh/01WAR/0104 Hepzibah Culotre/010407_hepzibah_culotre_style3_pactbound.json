@@ -1,0 +1,28 @@
+{
+ "id": "010407",
+ "name": "Pactbound",
+ "name_zh": "契缚",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "2+ active Pacts",
+   "effect": "Regain 2 life",
+   "text": "<g-b>开始，已激活契约 2+：</g-b>回复 2 生命。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Choose an active Pact. It cannot be deactivated this beat",
+   "text": "<g-b>结束：</g-b>选择 1 个已激活的契约。它在本次回合中不能被停用。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "050508",
+ "name": "Solid",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Active Player",
+   "effect": "Ignore Armor",
+   "text": "<gy-b>Reveal, Active Player:</gy-b> <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Reactive Player",
+   "effect": "+2 Power",
+   "text": "<gy-b>Reveal, Reactive Player:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Reactive Player",
+   "effect": "+2 Guard",
+   "text": "<gy-b>Reveal, Reactive Player:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

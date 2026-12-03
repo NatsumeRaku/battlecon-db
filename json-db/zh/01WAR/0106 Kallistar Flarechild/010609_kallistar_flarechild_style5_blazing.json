@@ -1,0 +1,34 @@
+{
+ "id": "010609",
+ "name": "Blazing",
+ "name_zh": "炽燃",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Elemental",
+   "effect": "+0~1 Range",
+   "text": "<gy-b>展示，元素：</gy-b> <i-sb>+0~1 距离</i-sb> 与 <i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Elemental",
+   "effect": "+1 Priority",
+   "text": "<gy-b>展示，元素：</gy-b> <i-sb>+0~1 距离</i-sb> 与 <i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "Human",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>后置，人形：</bl-b>前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

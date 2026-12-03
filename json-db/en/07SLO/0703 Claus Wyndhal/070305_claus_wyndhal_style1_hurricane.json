@@ -1,0 +1,28 @@
+{
+ "id": "070305",
+ "name": "Hurricane",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<r-b>Hit, Optional:</r-b> Advance 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

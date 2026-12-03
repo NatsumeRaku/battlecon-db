@@ -1,0 +1,38 @@
+{
+ "id": "010104",
+ "name": "Rocket Press",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 8,
+  "priority": "0<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"Activating rocket thrusters.\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 3",
+   "text": "<b>Armor 3</b>, <b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Armor 3</b>, <b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 2-6",
+   "text": "Advance 2-6."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "010104b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

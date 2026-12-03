@@ -1,0 +1,24 @@
+{
+ "id": "022212",
+ "name": "Wyvern",
+ "category": "Familiar Card",
+ "crest": "",
+ "stats": {},
+ "blood_cost": 4,
+ "flavor": "Servant of the winds, take wing at my command!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 4",
+   "text": "Avoid attacks at Range 4."
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Trash this to Advance or Retreat 1-2",
+   "text": "<o-b>Ante:</o-b> Trash this to Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

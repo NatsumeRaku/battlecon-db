@@ -1,0 +1,27 @@
+{
+ "id": "030104b",
+ "name": "Umbral Vice",
+ "name_zh": "晦影之钳",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~5",
+  "power": 7,
+  "priority": 1,
+  "guard": 0
+ },
+ "flavor": "你会成为我的新傀儡！",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent may not leave spaces adjacent to the Shadow, except to enter the Shadow's space",
+   "text": "<p-b>展示：</p-b>对手不能离开与<i-sb>暗影</i-sb>相邻的格子，除非进入<i-sb>暗影</i-sb>所在格。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030104"
+ },
+ "source": "Official Card (TTS Mod)"
+}

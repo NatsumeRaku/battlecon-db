@@ -1,0 +1,22 @@
+{
+ "id": "071110",
+ "name": "Wrath",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Trash an inactive Deity for +2 Power",
+   "text": "<g-b>Start, Optional:</g-b> Trash an inactive <i-sb>Deity</i-sb> for <i-sb>+2 Power</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "040910",
+ "name": "Caster",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 5,
+  "priority": 1,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, X is on the Staff",
+   "text": "<b>Stun Immunity</b>, X is on the <i-sb>Staff</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Place the Staff in any space",
+   "text": "<g-b>Start, Optional:</g-b> Place the <i-sb>Staff</i-sb> in any space.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

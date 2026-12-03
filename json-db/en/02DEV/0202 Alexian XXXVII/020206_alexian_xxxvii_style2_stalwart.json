@@ -1,0 +1,21 @@
+{
+ "id": "020206",
+ "name": "Stalwart",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-3",
+  "guard": "+5"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance 1-3. +2 Power if you moved 2 or more spaces this way and did not move past the Opponent",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance 1-3. <i-sb>+2 Power</i-sb> if you moved 2 or more spaces this way and did not move past the Opponent."
+  }
+ ],
+ "source": "Official Card"
+}

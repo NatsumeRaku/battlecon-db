@@ -1,0 +1,22 @@
+{
+ "id": "070206",
+ "name": "Twin",
+ "name_zh": "双子",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 3 if you anted both Blades. Otherwise, Advance 2 if you anted a Blade",
+   "text": "<bl-b>前置：</bl-b>若你投注了两把 <i-sb>刀刃</i-sb>，前进 3。否则，若你投注了 1 把 <i-sb>刀刃</i-sb>，前进 2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

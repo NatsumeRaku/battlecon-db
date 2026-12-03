@@ -1,0 +1,30 @@
+{
+ "id": "030701b",
+ "name": "Holoprojection",
+ "name_zh": "全息投射",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Put the Projection in your supply (it is not on the arena)",
+   "text": "<b>初始设置：</b>将<i-sb>投影</i-sb>放入你的补给区（它不在竞技场上）。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Teleport to the Projection. Withdraw the Projection",
+   "text": "<o-b>投注：</o-b>瞬移至<i-sb>投影</i-sb>处。收回<i-sb>投影</i-sb>。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Projection X: Place the Projection on a space at Range X (in either direction)",
+   "text": "<i-sb>投影</i-sb> X：将<i-sb>投影</i-sb>放置在距离 X 的一格（任一方向）。"
+  }
+ ],
+ "source": "Pending Verification",
+ "mechanic_summary": "Sarafina has a Projection Marker. She uses this marker to quickly reposition around the arena during the ante phase, mixing up her positioning to baffle opponents."
+}

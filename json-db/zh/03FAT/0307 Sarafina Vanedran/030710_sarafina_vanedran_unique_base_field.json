@@ -1,0 +1,28 @@
+{
+ "id": "030710",
+ "name": "Field",
+ "name_zh": "力场",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is on or adjacent to the Projection",
+   "text": "<i-sb>X</i-sb> 位于<i-sb>投影</i-sb>上或与之相邻。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 Force. The Opponent cannot Advance or Retreat",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>2 能量</i-sb>。对手不能前进或后退。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

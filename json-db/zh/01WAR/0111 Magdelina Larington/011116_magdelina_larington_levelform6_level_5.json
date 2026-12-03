@@ -1,0 +1,15 @@
+{
+ "id": "011116",
+ "name": "Level 5",
+ "name_zh": "等级5",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+5",
+  "priority": "+5",
+  "guard": "+5"
+ },
+ "flavor": "「让所有凡人见证你神圣的正义与力量！」",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

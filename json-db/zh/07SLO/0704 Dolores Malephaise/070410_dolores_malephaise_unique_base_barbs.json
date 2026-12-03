@@ -1,0 +1,28 @@
+{
+ "id": "070410",
+ "name": "Barbs",
+ "name_zh": "倒刺",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~6",
+  "power": 1,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent is Pushed or Pulled",
+   "effect": "+2 Power",
+   "text": "<p-b>当</p-b>对手被推动或拉动时，<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances or Retreats",
+   "effect": "Chip 1 (regardless of how many spaces moved)",
+   "text": "<p-b>当</p-b>对手前进或后退时，<i-sb>削命 1</i-sb>（无论移动多少格）。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

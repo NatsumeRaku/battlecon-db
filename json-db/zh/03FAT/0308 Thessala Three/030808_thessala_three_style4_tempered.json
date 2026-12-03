@@ -1,0 +1,22 @@
+{
+ "id": "030808",
+ "name": "Tempered",
+ "name_zh": "淬炼",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+1 Power per Trait with 3+ Trackers on it",
+   "text": "<r-b>命中：</r-b>每有一个放置了 <i-sb>3 个以上追踪器</i-sb>的<b>特性</b>就<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

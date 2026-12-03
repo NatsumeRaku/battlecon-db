@@ -1,0 +1,32 @@
+{
+ "id": "0117",
+ "name": "Vanaah",
+ "name_zh": "瓦娜",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Divine Rush",
+ "unique_ability_zh": "神圣突进",
+ "mechanic_summary": "",
+ "special_mechanic": "Divinity",
+ "special_mechanic_zh": "神性",
+ "full_name": "Vanaah Kalmor",
+ "full_name_zh": "瓦娜·卡莫尔",
+ "title": "Desert Paladin",
+ "title_zh": "荒漠圣骑[待核]",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "011701b",
+  "011704",
+  "011704b",
+  "011705",
+  "011706",
+  "011707",
+  "011708",
+  "011709",
+  "011710",
+  "011780",
+  "011798",
+  "011799"
+ ]
+}

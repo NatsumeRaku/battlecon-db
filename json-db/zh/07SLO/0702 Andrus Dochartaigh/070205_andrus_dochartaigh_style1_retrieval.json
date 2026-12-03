@@ -1,0 +1,28 @@
+{
+ "id": "070205",
+ "name": "Retrieval",
+ "name_zh": "回收",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Blade",
+   "text": "<r-b>命中：</r-b>回收 1 把 <i-sb>刀刃</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>后置：</bl-b>后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

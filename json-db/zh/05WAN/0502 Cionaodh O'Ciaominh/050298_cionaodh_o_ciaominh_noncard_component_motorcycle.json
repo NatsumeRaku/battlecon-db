@@ -1,0 +1,11 @@
+{
+ "id": "050298",
+ "name": "Motorcycle",
+ "name_zh": "摩托",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "071081",
+ "name": "Royal Presence",
+ "name_zh": "王者威仪",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "071007",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You have Armor 2 next beat.",
+   "text": "（下回合你获得护甲 2。）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

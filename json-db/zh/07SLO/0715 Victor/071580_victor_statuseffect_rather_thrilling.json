@@ -1,0 +1,20 @@
+{
+ "id": "071580",
+ "name": "Rather Thrilling",
+ "name_zh": "相当刺激",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "071504b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Activate all Suggestions. For the rest of the Duel, Suggestions cannot be put into your Discard Piles.",
+   "text": "（激活所有建议。本场对决剩余时间内，建议不能被放入你的弃牌堆。）"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

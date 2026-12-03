@@ -1,0 +1,15 @@
+{
+ "id": "060215",
+ "name": "Fuzzy",
+ "name_zh": "软绒",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+5"
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

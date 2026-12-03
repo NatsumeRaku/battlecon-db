@@ -5,12 +5,14 @@
  "crest": "",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Chained Strength",
+ "special_mechanic": "Shackle",
  "full_name": "Lucius",
  "title": "The Trickster",
  "component_list": [
   "070901b",
+  "070904",
+  "070904b",
   "070905",
-  "070905b",
   "070906",
   "070907",
   "070908",
@@ -19,7 +21,6 @@
   "070911",
   "070912",
   "070913",
-  "070914",
   "070999"
  ]
 }

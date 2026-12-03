@@ -1,0 +1,24 @@
+{
+ "id": "070511",
+ "name": "The Beyond",
+ "category": "Genre Card",
+ "crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Ignore Armor. Deactivate this Genre",
+   "text": "<r-b>Hit, Optional:</r-b> <i-sb>Ignore Armor</i-sb>. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1-2. Deactivate this Genre",
+   "text": "<bl-b>After, Optional:</bl-b> Retreat 1-2. Deactivate this <i-sb>Genre</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

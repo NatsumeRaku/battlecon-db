@@ -1,0 +1,34 @@
+{
+ "id": "030813",
+ "name": "Readying",
+ "category": "Trait Card",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "“Faster, yes, I need to be faster...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "1 Tracker",
+   "effect": "+1 Priority",
+   "text": "<i-sb>+1 Priority</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "2-3 Tracker",
+   "effect": "+2 Priority",
+   "text": "<i-sb>+2 Priority</i-sb>"
+  },
+  {
+   "timing": "",
+   "condition": "4+ Tracker",
+   "effect": "+4 Priority",
+   "text": "<i-sb>+4 Priority</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

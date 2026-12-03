@@ -5,21 +5,23 @@
  "crest": "",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Aspect of Devastation",
- "full_name": "Anath Adraste",
+ "special_mechanic": "Aspects",
+ "full_name": "Anath Adrasteia",
  "title": "Avatar of Havoc",
  "component_list": [
   "070101b",
+  "070104",
+  "070104b",
   "070105",
-  "070105b",
   "070106",
   "070107",
   "070108",
-  "070109",
+  "070110",
   "070111",
   "070112",
   "070113",
   "070114",
-  "070115",
+  "070180",
   "070199"
  ]
 }

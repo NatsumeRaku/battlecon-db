@@ -1,0 +1,27 @@
+{
+ "id": "030604b",
+ "name": "Dragonflare",
+ "name_zh": "龙焰",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "priority": 5,
+  "guard": 0
+ },
+ "flavor": "若你不肯让开，我就别无选择。",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Spend 5 Firepower for +12 Power",
+   "text": "<bl-b>前置，可选：</bl-b>支付 <i-sb>5 火力</i-sb>来获得<i-sb>+12 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

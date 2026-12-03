@@ -1,0 +1,16 @@
+{
+ "id": "060101b",
+ "name": "Oddly Familiar",
+ "name_zh": "似曾相识",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Add your 7 Unique Bases to your hand. You do not have Standard Bases",
+   "text": "<b>初始设置：</b>将你的 7 张独有招式加入手牌。你没有普通招式。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Borneo uses 7 Unique Bases from other fighters in Devastation of Indines! Use their strengths to offset your weaker Styles show them who's the baddest familiar in town!"
+}

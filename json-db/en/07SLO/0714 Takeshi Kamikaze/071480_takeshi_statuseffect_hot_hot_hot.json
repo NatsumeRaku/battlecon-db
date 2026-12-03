@@ -1,0 +1,19 @@
+{
+ "id": "071480",
+ "name": "Hot Hot Hot!",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071414",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent is Vulnerable next beat.",
+   "text": "(The Opponent is Vulnerable next beat.)"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

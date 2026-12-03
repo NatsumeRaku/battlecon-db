@@ -1,0 +1,30 @@
+{
+ "id": "011401b",
+ "name": "Shadow Mirror",
+ "name_zh": "影镜",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Mirror",
+   "text": "<b>初始设置：</b>你拥有<i-sb>镜</i-sb>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Use Mirror (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing Mirror)",
+   "text": "<o-b>限定投注：</o-b>使用<i-sb>镜</i-sb>（获得当前施加于对手的距离、威力、速度与韧性上的所有强化与弱化。不获得在投注<i-sb>镜</i-sb>之后施加的强化与弱化）。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "End",
+   "condition": "a Base in the Opponent's Discard Pile 1 has the same name as your attack's Base",
+   "effect": "Regain Mirror",
+   "text": "<g-b>结束，对手弃牌堆 1 中的 1 张招式与你攻击的招式同名：</g-b>回收<i-sb>镜</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks."
+}

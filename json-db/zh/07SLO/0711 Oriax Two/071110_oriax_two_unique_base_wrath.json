@@ -1,0 +1,23 @@
+{
+ "id": "071110",
+ "name": "Wrath",
+ "name_zh": "神怒",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Trash an inactive Deity for +2 Power",
+   "text": "<g-b>开始，可选：</g-b>移除 1 张未激活 <i-sb>神祇</i-sb>，获得 <i-sb>+2 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

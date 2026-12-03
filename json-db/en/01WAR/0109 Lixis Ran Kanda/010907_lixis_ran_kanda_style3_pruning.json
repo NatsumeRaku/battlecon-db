@@ -1,0 +1,27 @@
+{
+ "id": "010907",
+ "name": "Pruning",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Power and +1 Priority per Base in the Opponent's Discard Piles",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb> per Base in the Opponent's Discard Piles."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent discards a Base",
+   "text": "<r-b>Hit:</r-b> The Opponent discards a Base."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

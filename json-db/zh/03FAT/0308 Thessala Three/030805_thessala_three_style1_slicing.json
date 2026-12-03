@@ -1,0 +1,22 @@
+{
+ "id": "030805",
+ "name": "Slicing",
+ "name_zh": "切削",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "the Opponent Retreats",
+   "effect": "+0~2 Range",
+   "text": "<p-b>当对手后退时，</p-b> <i-sb>+0~2 距离</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "071205",
+ "name": "Karma",
+ "name_zh": "业报",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "+2 Power and look at the face side of an inactive Fate in your Spread",
+   "text": "<p-b>当</p-b>你被命中时，获得 <i-sb>+2 威力</i-sb> 并查看你牌阵中 1 张未激活 <i-sb>命运</i-sb>的正面。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

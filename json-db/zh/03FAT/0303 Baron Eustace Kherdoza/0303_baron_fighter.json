@@ -1,0 +1,29 @@
+{
+ "id": "0303",
+ "name": "Baron Eustace Kherdoza",
+ "name_zh": "尤斯塔斯",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "Shendrassa's Embrace",
+ "unique_ability_zh": "申德拉萨之拥",
+ "special_mechanic": "Frostflow",
+ "special_mechanic_zh": "霜流",
+ "title": "The Frozen Baron",
+ "title_zh": "冰封男爵",
+ "component_list": [
+  "030301b",
+  "030304",
+  "030304b",
+  "030305",
+  "030306",
+  "030307",
+  "030308",
+  "030309",
+  "030310",
+  "030398",
+  "030399"
+ ]
+}

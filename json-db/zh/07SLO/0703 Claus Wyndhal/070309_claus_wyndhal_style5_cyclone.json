@@ -1,0 +1,34 @@
+{
+ "id": "070309",
+ "name": "Cyclone",
+ "name_zh": "气旋",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent cannot Advance past you",
+   "text": "对手不能越过你。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Pull 1-2",
+   "text": "<g-b>结束：</g-b>拉动 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

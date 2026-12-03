@@ -1,0 +1,23 @@
+{
+ "id": "011406",
+ "name": "Shattering",
+ "name_zh": "散逸",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend Mirror. If you did, next beat, Ignore Guard",
+   "text": "<r-b>命中，可选：</r-b>支付<i-sb>镜</i-sb>。若你如此做，下个回合，<b>无视韧性</b>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

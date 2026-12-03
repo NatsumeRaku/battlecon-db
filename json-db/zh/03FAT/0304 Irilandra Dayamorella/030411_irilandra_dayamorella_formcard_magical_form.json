@@ -1,0 +1,40 @@
+{
+ "id": "030411",
+ "name": "Magical Form",
+ "name_zh": "魔法形态",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "Transform": {
+   "range": "+0",
+   "power": "-1",
+   "priority": "+2",
+   "guard": "+0"
+  },
+  "Stabilize": {
+   "range": "+0~1",
+   "power": "+0",
+   "priority": "+0",
+   "guard": "+0"
+  },
+  "Exceed": {
+   "range": "+0",
+   "power": "+1",
+   "priority": "+0",
+   "guard": "+2"
+  }
+ },
+ "effects": {
+  "Transform": [],
+  "Stabilize": [
+   {
+    "timing": "Hit",
+    "condition": "Range 3+",
+    "effect": "Gain +1 Power",
+    "text": "<r-b>命中，距离 3 以上：</r-b>获得<i-sb>+1 威力</i-sb>。"
+   }
+  ],
+  "Exceed": []
+ },
+ "source": "Official Card (TTS Mod)"
+}

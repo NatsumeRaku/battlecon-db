@@ -1,0 +1,28 @@
+{
+ "id": "050801b",
+ "name": "FROSTBITE",
+ "name_zh": "冻伤",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Frost is depleted",
+   "text": "<b>初始设置：</b>所有<i-sb>冻霜</i-sb>均被消耗。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain 2 Frost",
+   "text": "<r-b>伤害：</r-b>回收 <i-sb>2 冻霜</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "did not hit the Opponent",
+   "effect": "Deplete 1 Frost",
+   "text": "<g-b>结束，未命中对手：</g-b>消耗 <i-sb>1 冻霜</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Rin has 5 Frost Counters. Rin's attacks build up p Frost, and future attacks are enhanced based on the amount of Frost she holds. If Rin fails to hit an opponent, she starts to lose Frost."
+}

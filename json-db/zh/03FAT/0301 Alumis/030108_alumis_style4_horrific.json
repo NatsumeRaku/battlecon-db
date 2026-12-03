@@ -1,0 +1,28 @@
+{
+ "id": "030108",
+ "name": "Horrific",
+ "name_zh": "悚然",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "<i-sb>无视韧性</i-sb>，<i-sb>无视护甲</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "The Opponent is not on the Shadow",
+   "effect": "Push or Pull 1 towards the Shadow",
+   "text": "<g-b>开始，对手不在暗影上：</g-b>朝<i-sb>暗影</i-sb>推动或拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

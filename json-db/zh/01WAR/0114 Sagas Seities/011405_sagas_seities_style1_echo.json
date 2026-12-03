@@ -1,0 +1,40 @@
+{
+ "id": "011405",
+ "name": "Echo",
+ "name_zh": "余响",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "Stun Immunity",
+   "text": "<g-b>开始，对手的招式与你的同名：</g-b> <b>眩晕免疫</b>，<i-sb>+2 威力</i-sb>，且对手成为主动玩家。"
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "+2 Power",
+   "text": "<g-b>开始，对手的招式与你的同名：</g-b> <b>眩晕免疫</b>，<i-sb>+2 威力</i-sb>，且对手成为主动玩家。"
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "Opponent becomes Active Player",
+   "text": "<g-b>开始，对手的招式与你的同名：</g-b> <b>眩晕免疫</b>，<i-sb>+2 威力</i-sb>，且对手成为主动玩家。"
+  },
+  {
+   "timing": "End",
+   "condition": "Reactive Player",
+   "effect": "Regain Mirror",
+   "text": "<g-b>结束，响应玩家：</g-b>回收<i-sb>镜</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

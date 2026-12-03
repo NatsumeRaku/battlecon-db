@@ -1,0 +1,33 @@
+{
+ "id": "040604b",
+ "name": "TOTAL CONTROL",
+ "name_zh": "完全控制",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你根本不知道我能做到什么！」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "5 Fury or 5 Control",
+   "effect": "The Opponent discards 2 Bases",
+   "text": "<r-b>命中，5 <i-sb>狂怒</i-sb>或 5 <i-sb>控制</i-sb>：</r-b>对手弃置 2 张招式。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Recover the 2 Fury/Control trashed at the start of the game, set to the side of your choice",
+   "text": "<bl-b>后置：</bl-b>恢复游戏开始时移除的 2 <i-sb>狂怒</i-sb>/<i-sb>控制</i-sb>，置于你选择的一侧。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040604"
+ },
+ "source": "Official Card (TTS Mod)"
+}

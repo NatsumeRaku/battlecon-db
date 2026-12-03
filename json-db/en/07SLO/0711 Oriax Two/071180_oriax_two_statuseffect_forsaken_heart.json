@@ -1,0 +1,19 @@
+{
+ "id": "071180",
+ "name": "Forsaken Heart",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "071104b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 3 next beat.",
+   "text": "(Armor 3 next beat.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

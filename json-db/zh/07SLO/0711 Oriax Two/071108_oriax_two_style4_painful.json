@@ -1,0 +1,28 @@
+{
+ "id": "071108",
+ "name": "Painful",
+ "name_zh": "痛苦",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Desperation",
+   "effect": "Armor 2",
+   "text": "<r-b>命中，<i-sb>绝境</i-sb>：</r-b><b>护甲 2</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

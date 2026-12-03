@@ -1,0 +1,17 @@
+{
+ "id": "071214",
+ "name": "Lotto the Famous Genie",
+ "category": "Fate Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "“Wishes? Yeah, I'll think about it...”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Activate a Fate in your Spread. If you do, perform its Flip Trigger",
+   "text": "Flip: Activate a <i-sb>Fate</i-sb> in your Spread. If you do, perform its Flip Trigger."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

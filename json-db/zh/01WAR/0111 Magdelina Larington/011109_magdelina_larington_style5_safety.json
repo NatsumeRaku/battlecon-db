@@ -1,0 +1,29 @@
+{
+ "id": "011109",
+ "name": "Safety",
+ "name_zh": "平安",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Cannot take more than X damage, where X is 3 plus your current Level",
+   "text": "你不能承受超过 X 点伤害，X 为 3 加上你当前的等级。"
+  },
+  {
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Advance or Retreat 1-3",
+   "text": "<g-b>结束，你被命中，可选：</g-b>前进或后退 1-3。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

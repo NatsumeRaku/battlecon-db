@@ -1,0 +1,33 @@
+{
+ "id": "070804b",
+ "name": "Robobomb",
+ "name_zh": "机器炸弹",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "X",
+  "power": 7,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "「是时候证明你的价值了！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is all spaces containing or adjacent to a Scouter",
+   "text": "X 为所有包含 <i-sb>侦察器</i-sb>或与其相邻的格。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Withdraw all Scouters",
+   "text": "<bl-b>后置：</bl-b>撤回所有 <i-sb>侦察器</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070804"
+ },
+ "source": "Official Card (TTS Mod)"
+}

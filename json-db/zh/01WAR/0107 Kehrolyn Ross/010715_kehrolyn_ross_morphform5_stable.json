@@ -1,0 +1,18 @@
+{
+ "id": "010715",
+ "name": "Stable",
+ "name_zh": "稳定",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「动荡之海中的片刻宁静。」",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 Force",
+   "text": "<g-b>结束：</g-b>回收 1 能量。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "030705",
+ "name": "Silver",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads",
+   "text": "<p-b>Reveal:</p-b> Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<g-b>End:</g-b> <b>Projection 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

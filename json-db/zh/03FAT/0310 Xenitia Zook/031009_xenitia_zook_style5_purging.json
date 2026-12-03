@@ -1,0 +1,28 @@
+{
+ "id": "031009",
+ "name": "Purging",
+ "name_zh": "净化",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat <draw>",
+   "text": "<bl-b>前置：</bl-b>前进或后退 <draw>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat <draw>",
+   "text": "<bl-b>后置：</bl-b>前进或后退 <draw>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

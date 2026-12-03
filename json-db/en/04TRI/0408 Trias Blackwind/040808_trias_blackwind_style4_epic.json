@@ -1,0 +1,28 @@
+{
+ "id": "040808",
+ "name": "Epic",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+2~4",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply the stats and effects of all active Embellishments again",
+   "text": "<gy-b>Reveal:</gy-b> Apply the stats and effects of all active <i-sb>Embellishments</i-sb> again."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

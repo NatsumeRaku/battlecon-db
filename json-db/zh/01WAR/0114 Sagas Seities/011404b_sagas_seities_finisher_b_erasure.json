@@ -1,0 +1,39 @@
+{
+ "id": "011404b",
+ "name": "Erasure",
+ "name_zh": "抹除",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~4",
+  "power": 3,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "「一切都可以被替换。」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "无视韧性，无视护甲。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain Mirror",
+   "text": "回收<i-sb>镜</i-sb>。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "this attack hit",
+   "effect": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat",
+   "text": "循环：移除对手的攻击组合。他们在本次回合中跳过弃牌堆的循环。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

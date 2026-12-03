@@ -1,0 +1,28 @@
+{
+ "id": "040208",
+ "name": "Flattened",
+ "name_zh": "压平",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "-1",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 3+",
+   "text": "回避距离 3+ 的攻击。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>结束：</g-b>前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

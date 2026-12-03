@@ -1,0 +1,48 @@
+{
+ "id": "011001b",
+ "name": "Temporal Battery",
+ "name_zh": "时序蓄能[待核]",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "2 Time. Deplete the rest",
+   "text": "<b>初始设置：</b>你拥有 <i-sb>2 时间</i-sb>。消耗其余。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Spend any amount of Time for no effect (your Unique Ability's triggers are affected by how much Time is spent using this ante)",
+   "text": "<o-b>限定投注：</o-b>支付任意数量的<i-sb>时间</i-sb>，不产生任何效果（你的特技触发受用此投注支付的<i-sb>时间</i-sb>数量影响）。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "1-2 Time anted",
+   "effect": "+1 Priority",
+   "text": "<g-b>展示，投注 1-2 时间：</g-b> <i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "3 4 Time anted, Optional",
+   "effect": "Advance 1-2",
+   "text": "<g-b>开始，投注 3-4 时间，可选：</g-b>前进 1-2。"
+  },
+  {
+   "timing": "Start",
+   "condition": "5 Time anted",
+   "effect": "Become Active Player",
+   "text": "<g-b>开始，投注 5 时间：</g-b>成为主动玩家。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 Time",
+   "text": "<g-b>结束：</g-b>回收 <i-sb>1 时间</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend these to activate his Temporal Battery's power. The more Time he uses, the better the effects become."
+}

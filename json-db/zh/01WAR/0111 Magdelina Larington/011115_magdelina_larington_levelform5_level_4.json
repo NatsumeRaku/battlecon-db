@@ -1,0 +1,22 @@
+{
+ "id": "011115",
+ "name": "Level 4",
+ "name_zh": "等级4",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+4",
+  "priority": "+4",
+  "guard": "+4"
+ },
+ "flavor": "「……让卡辛的意志透过你、透过我而闪耀。」",
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Spend 5 Trance to Level Up",
+   "text": "循环：支付 <i-sb>5 凝神</i-sb> 来<i-sb>升级</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "030404b",
+ "name": "Final Galaxy Spear Atamos",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~6",
+  "power": 6,
+  "priority": "2<initiative>",
+  "guard": 0
+ },
+ "flavor": "Get ready for a universe of pain!",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Gain bonuses based on your active Facade",
+   "text": "<gy-b>Reveal:</gy-b> Gain bonuses based on your active <i-sb>Facade</i-sb>:<br>• <i-sb>Magical</i-sb>: <i-sb>-1~0 Range</i-sb>, <i-sb>+2 Priority</i-sb><br>• <i-sb>Knight</i-sb>: <i-sb>+2 Power</i-sb>, <i-sb>+4 Guard</i-sb><br>• <i-sb>Cosmic</i-sb>: Avoid attacks at Range 4+."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "030404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

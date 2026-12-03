@@ -1,0 +1,33 @@
+{
+ "id": "011504b",
+ "name": "Fortune Buster",
+ "name_zh": "破运者[待核]",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~6",
+  "power": 0,
+  "priority": "13<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你的命运只有一个……」",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's attack is a Finisher",
+   "effect": "Become Active Player",
+   "text": "成为主动玩家。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "the Opponent's attack is a Finisher",
+   "effect": "The Opponent is eliminated",
+   "text": "对手被消灭。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "011504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

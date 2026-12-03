@@ -1,0 +1,28 @@
+{
+ "id": "011006",
+ "name": "Feinting",
+ "name_zh": "佯动",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>开始：</g-b>后退 1。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<g-b>结束：</g-b>前进 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "040209",
+ "name": "Graphic",
+ "name_zh": "如绘",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "-1~0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you are hit",
+   "effect": "Armor 2 if there is Paint between you and the Opponent",
+   "text": "<p-b>当</p-b>你被命中时，若你与对手之间有<i-sb>颜料</i-sb>，则<b>护甲 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

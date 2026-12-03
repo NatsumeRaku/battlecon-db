@@ -1,0 +1,21 @@
+{
+ "id": "050207",
+ "name": "Experienced",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+2",
+  "priority": "+1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Reverse the direction of the Motorcycle",
+   "text": "<g-b>End, Optional:</g-b> Reverse the direction of the <i-sb>Motorcycle</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

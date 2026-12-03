@@ -1,0 +1,38 @@
+{
+ "id": "030204",
+ "name": "Spellbreak",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 7,
+  "priority": 0,
+  "guard": 0
+ },
+ "flavor": "You'll never understand real power!",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, you cannot be Pushed or Pulled",
+   "text": "<b>Stun Immunity</b>, you cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 4 life",
+   "text": "<r-b>Hit:</r-b> Regain <i-sb>4</i-sb> life."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

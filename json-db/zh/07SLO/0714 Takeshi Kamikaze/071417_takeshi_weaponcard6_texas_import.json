@@ -1,0 +1,22 @@
+{
+ "id": "071417",
+ "name": "Texas Import",
+ "name_zh": "德州进口货",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>无视护甲</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

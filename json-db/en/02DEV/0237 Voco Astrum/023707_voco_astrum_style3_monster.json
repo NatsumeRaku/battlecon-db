@@ -1,0 +1,27 @@
+{
+ "id": "023707",
+ "name": "Monster",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "[blank]",
+   "effect": "Withdraw Zombies adjacent to the Opponent for Armor 1 each",
+   "text": "<p-b>Whenever</p-b> you are hit, withdraw <i-sb>Zombies</i-sb> adjacent to the Opponent for <b>Armor 1</b> each."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1. If you entered a space containing a Zombie, you may then Advance 2",
+   "text": "<bl-b>Before:</bl-b> Advance 1. If you entered a space containing a <i-sb>Zombie</i-sb>, you may then Advance 2."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "011808",
+ "name": "Sinuous",
+ "name_zh": "蛇曲",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Become Fluid",
+   "text": "<bl-b>后置，可选：</bl-b>变为<i-sb>流质</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport to any space",
+   "text": "<g-b>结束：</g-b>瞬移至任意一格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

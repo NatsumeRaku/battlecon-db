@@ -1,0 +1,18 @@
+{
+ "id": "050314",
+ "name": "Grant Me Toughness!",
+ "name_zh": "给予我坚韧！",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "「有此力量，无人能阻挡你！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, Armor 3",
+   "text": "<i-sb>授予：</i-sb><b>眩晕免疫</b>，<b>护甲 3</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

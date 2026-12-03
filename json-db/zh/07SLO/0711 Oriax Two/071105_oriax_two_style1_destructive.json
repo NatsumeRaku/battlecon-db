@@ -1,0 +1,22 @@
+{
+ "id": "071105",
+ "name": "Destructive",
+ "name_zh": "破坏",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "your attack hit, Range 1~2",
+   "effect": "Deactivate all active Deities",
+   "text": "<bl-b>后置，你的攻击命中，距离 1~2：</bl-b>停用所有已激活 <i-sb>神祇</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

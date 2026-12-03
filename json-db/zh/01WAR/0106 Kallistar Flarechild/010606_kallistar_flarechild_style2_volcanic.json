@@ -1,0 +1,28 @@
+{
+ "id": "010606",
+ "name": "Volcanic",
+ "name_zh": "火山",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Elemental",
+   "effect": "Next beat, +1 Power",
+   "text": "<r-b>命中，元素：</r-b>下个回合，<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "Human",
+   "effect": "Teleport to any space",
+   "text": "<g-b>结束，人形：</g-b>瞬移至任意一格。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

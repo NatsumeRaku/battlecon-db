@@ -1,0 +1,22 @@
+{
+ "id": "070910",
+ "name": "Somersault",
+ "name_zh": "空翻",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2 if you have 2+ active Shackles. Otherwise, Advance or Retreat 1",
+   "text": "<bl-b>前置：</bl-b>若你有 2+ 个已激活 <i-sb>灵铐</i-sb>，前进或后退 1-2。否则，前进或后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

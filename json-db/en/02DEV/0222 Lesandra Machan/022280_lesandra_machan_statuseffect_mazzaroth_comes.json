@@ -1,0 +1,19 @@
+{
+ "id": "022280",
+ "name": "Mazzaroth Comes...",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "022204",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "At the end of the next beat, eliminate the Opponent.",
+   "text": "(At the end of the next beat, eliminate the Opponent.)"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

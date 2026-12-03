@@ -1,0 +1,39 @@
+{
+ "id": "030304",
+ "name": "Bone Breaker",
+ "name_zh": "碎骨者",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "priority": 5,
+  "guard": 0
+ },
+ "flavor": "我向你保证，绝不止一根。",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Power and Armor bonuses from Frostflow",
+   "text": "<p-b>展示：</p-b>取消<i-sb>霜流</i-sb>提供的<i-sb>威力</i-sb>与<b>护甲</b>加成。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1-5",
+   "text": "<g-b>开始，可选：</g-b>前进 1-5。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-5",
+   "text": "<r-b>命中，可选：</r-b>推动 1-5。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "030304b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

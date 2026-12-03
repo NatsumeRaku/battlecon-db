@@ -1,0 +1,20 @@
+{
+ "id": "0707",
+ "name": "Himel",
+ "name_zh": "海梅尔",
+ "category": "Fighter",
+ "unique_ability": "[blank]",
+ "unique_ability_zh": "[blank]",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "Invincible/Exposed",
+ "special_mechanic_zh": "无敌/暴露",
+ "full_name": "Himel Nine",
+ "full_name_zh": "海梅尔九号",
+ "title": "The Most Powerful of All Robots",
+ "title_zh": "史上最强机器人[待核]",
+ "fighting_styles": "Boss",
+ "level": "",
+ "component_list": [
+  "070799"
+ ]
+}

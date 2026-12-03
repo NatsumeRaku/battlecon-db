@@ -1,0 +1,33 @@
+{
+ "id": "011604",
+ "name": "Tsunamis Collide",
+ "name_zh": "海啸相撞",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": 0,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "This attack does not hit Opponents Adjacent to Juto",
+   "text": "此攻击不命中与<i-sb>朱托</i-sb>相邻的对手。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "the Opponent between Tatsumi and Juto",
+   "effect": "+3 Power and +2 Priority per space between you and Juto",
+   "text": "<gy-b>展示，对手位于塔丝蜜与朱托之间：</gy-b>你与<i-sb>朱托</i-sb>之间每有 1 格就 <i-sb>+3 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011604b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

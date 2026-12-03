@@ -1,0 +1,21 @@
+{
+ "id": "071416",
+ "name": "Skull Blaster",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>After:</bl-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

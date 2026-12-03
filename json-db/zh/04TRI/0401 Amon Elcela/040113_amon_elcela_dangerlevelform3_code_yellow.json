@@ -1,0 +1,14 @@
+{
+ "id": "040113",
+ "name": "Code Yellow",
+ "name_zh": "黄色代码",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "power": "+1",
+  "guard": "+4"
+ },
+ "flavor": "「启动高功率护盾！」",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

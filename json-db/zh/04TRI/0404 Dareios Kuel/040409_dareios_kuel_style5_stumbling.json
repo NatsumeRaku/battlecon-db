@@ -1,0 +1,22 @@
+{
+ "id": "040409",
+ "name": "Stumbling",
+ "name_zh": "绊足",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "1+ active Drinks",
+   "effect": "Advance or Retreat X, where X is the number of active Drinks",
+   "text": "<bl-b>前置，1+ 激活<i-sb>饮品牌</i-sb>：</bl-b>前进或后退 X，X 为激活<i-sb>饮品牌</i-sb>的数量。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "040207",
+ "name": "Scrawled",
+ "name_zh": "潦草",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "-1",
+  "power": "+2",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Push or Pull 1 toward a Paint the Opponent is not on. Withdraw that Paint",
+   "text": "<g-b>开始，可选：</g-b>朝对手未站立的<i-sb>颜料</i-sb>推动或拉动 1。收回该<i-sb>颜料</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "071382",
+ "name": "Silence",
+ "name_zh": "寂静",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "071301b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Prevent all further triggered effects printed on the Opponent's Styles and Bases.",
+   "text": "阻止对手的风格与招式上印刷的所有后续触发效果。"
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

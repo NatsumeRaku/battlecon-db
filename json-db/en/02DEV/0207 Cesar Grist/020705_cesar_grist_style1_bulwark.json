@@ -1,0 +1,33 @@
+{
+ "id": "020705",
+ "name": "Bulwark",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Cannot be Pushed or Pulled",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "Start",
+   "condition": "Range 1-2",
+   "effect": "Push 1",
+   "text": "<g-b>Start, Range 1-2:</g-b> Push 1."
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

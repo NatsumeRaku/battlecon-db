@@ -1,0 +1,22 @@
+{
+ "id": "030809",
+ "name": "Liquid",
+ "name_zh": "液态",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Close 6",
+   "text": "<g-b>结束：</g-b>逼近 6。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

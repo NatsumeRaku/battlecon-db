@@ -1,0 +1,34 @@
+{
+ "id": "071301b",
+ "name": "Sacred Seal",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "8 Talisman Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, Talismans are considered Markers)",
+   "text": "<b>Setup:</b> You have <i-sb>8 Talisman</i-sb> Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, <i-sb>Talismans</i-sb> are considered Markers)."
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Place a Talisman face-down in a space with no Talisman",
+   "text": "<o-b>Limited Ante:</o-b> Place a <i-sb>Talisman</i-sb> face-down in a space with no <i-sb>Talisman</i-sb>.",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "If an Opponent enters a Talisman's space, turn it face-up, perform its effect, then trash it",
+   "text": "If an Opponent enters a <i-sb>Talisman</i-sb>'s space, turn it face-up, perform its effect, then trash it."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Opponents cannot look at Talismans in your supply or face-down Talismans on the board",
+   "text": "Opponents cannot look at <i-sb>Talismans</i-sb> in your supply or face-down <i-sb>Talismans</i-sb> on the board."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Rheye has 8 Talisman Markers which she sets face-down in order to place traps for her opponent. When the opponent moves onto one of her Talismans, it is flipped over and its effect takes place immediately."
+}

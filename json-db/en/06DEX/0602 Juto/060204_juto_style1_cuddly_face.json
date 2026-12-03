@@ -1,0 +1,21 @@
+{
+ "id": "060204",
+ "name": "Cuddly",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "Hit: The Opponent gains <b>Stun Immunity</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

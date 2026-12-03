@@ -1,0 +1,33 @@
+{
+ "id": "011504",
+ "name": "Reading Fate",
+ "name_zh": "命运解读",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "<b>无视韧性</b>，<b>无视护甲</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat",
+   "text": "<r-b>命中：</r-b>本场对决剩余时间内，对手必须在你在本回合选择并设置攻击之前，正面朝上设置其风格。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "011504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "010810",
+ "name": "Snare",
+ "name_zh": "陷阱",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 3,
+  "priority": "1",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity, Ignore Armor, the Gate cannot be placed or shifted. X is on or adjacent to the Gate",
+   "text": "<b>眩晕免疫</b>，<b>无视护甲</b>，<i-sb>门径</i-sb>不能被放置或移动。X 位于<i-sb>门径</i-sb>上或与其相邻。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "the Opponent on the Gate",
+   "effect": "+2 Power",
+   "text": "<r-b>命中，对手在门径上：</r-b> <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

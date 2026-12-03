@@ -1,0 +1,29 @@
+{
+ "id": "071208",
+ "name": "Numerology",
+ "name_zh": "数秘",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>无视护甲</i-sb>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Perform the Flip Trigger of an active Fate",
+   "text": "<g-b>开始，可选：</g-b>执行 1 个已激活 <i-sb>命运</i-sb>的翻面触发。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "023214",
+ "name": "Shield Prism",
+ "category": "Artifact Card",
+ "crest": "<red-diamond>",
+ "stats": {
+  "guard": "+3"
+ },
+ "flavor": "“It's not over yet!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity. You cannot be Pushed or Pulled",
+   "text": "<i-sb>GUARD +3</i-sb>\n<i-sb>◆Overcharge:</i-sb> <b>Stun Immunity</b>. You cannot be Pushed or Pulled."
+  }
+ ],
+ "source": "Official Card"
+}

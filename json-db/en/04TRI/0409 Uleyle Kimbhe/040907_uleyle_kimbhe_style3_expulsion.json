@@ -1,0 +1,28 @@
+{
+ "id": "040907",
+ "name": "Expulsion",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent not on the Staff",
+   "effect": "Push or Pull 1 towards the Staff",
+   "text": "<g-b>Start, the Opponent not on the <i-sb>Staff</i-sb>:</g-b> Push or Pull 1 towards the <i-sb>Staff</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Place the Staff in any space",
+   "text": "<bl-b>After, Optional:</bl-b> Place the <i-sb>Staff</i-sb> in any space.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

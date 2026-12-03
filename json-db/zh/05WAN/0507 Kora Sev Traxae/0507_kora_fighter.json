@@ -1,0 +1,25 @@
+{
+ "id": "0507",
+ "name": "Kora",
+ "name_zh": "科拉",
+ "category": "Fighter",
+ "source": "Official Card (TTS Mod)",
+ "unique_ability": "DESERT'S EMBRACE",
+ "unique_ability_zh": "沙漠之拥",
+ "special_mechanic": "Thorn",
+ "special_mechanic_zh": "毒刺",
+ "full_name": "Kora Sev Traxae",
+ "full_name_zh": "科拉·塞芙·特拉赛",
+ "component_list": [
+  "050701b",
+  "050704",
+  "050704b",
+  "050705",
+  "050706",
+  "050707",
+  "050709",
+  "050710",
+  "050798",
+  "050799"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "030610",
+ "name": "Might",
+ "name_zh": "龙威",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend any amount of Firepower for +1 Power each",
+   "text": "<r-b>命中：</r-b>支付任意数量的<i-sb>火力</i-sb>，每点<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Push 1 per damage dealt, as far as possible",
+   "text": "<r-b>伤害：</r-b>每造成 1 伤害就推动 1，尽可能远。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

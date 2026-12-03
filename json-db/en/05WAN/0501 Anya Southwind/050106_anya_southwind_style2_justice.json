@@ -1,0 +1,39 @@
+{
+ "id": "050106",
+ "name": "Justice",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Flying",
+   "effect": "+2 Priority",
+   "text": "<p-b>Reveal, Flying:</p-b> <i-sb>+2 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Grounded",
+   "effect": "+3 Guard",
+   "text": "<p-b>Reveal, Grounded:</p-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Grounded",
+   "effect": "Armor 1",
+   "text": "<p-b>Reveal, Grounded:</p-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

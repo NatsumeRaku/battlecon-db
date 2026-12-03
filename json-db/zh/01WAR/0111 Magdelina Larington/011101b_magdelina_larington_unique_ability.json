@@ -1,0 +1,29 @@
+{
+ "id": "011101b",
+ "name": "Divine Conduit",
+ "name_zh": "神圣导管[待核]",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Activate Level 0. Your other Levels are inactive. Deplete all Trance",
+   "text": "<b>初始设置：</b>激活等级 0。你的其它等级处于未激活状态。消耗所有<i-sb>凝神</i-sb>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Level Up: Level Up by activating g the next Level in sequence (o → 1 > 2 →3 > 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one",
+   "text": "升级：按顺序激活下一个等级来升级（0 → 1 → 2 → 3 → 4 → 5）。同一时间只能有 1 个等级处于激活状态。激活新等级时停用任何较旧的等级。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain a Trance",
+   "text": "<g-b>结束：</g-b>回收 <i-sb>1 凝神</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Magdelina gains Trance Counters over time. She can spend Trance to Level Up, growing permanently more powerful."
+}

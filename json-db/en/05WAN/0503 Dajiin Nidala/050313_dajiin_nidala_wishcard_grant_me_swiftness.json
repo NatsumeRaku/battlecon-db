@@ -1,0 +1,17 @@
+{
+ "id": "050313",
+ "name": "Grant Me Swiftness!",
+ "category": "Wish Card",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Such a speed, to outmatch even the wind!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+4 Priority",
+   "text": "<i-sb>Granted:</i-sb> <i-sb>+4 Priority</i-sb>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

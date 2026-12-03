@@ -1,0 +1,11 @@
+{
+ "id": "011396",
+ "name": "AP Ammo",
+ "name_zh": "穿甲弹药[待核]",
+ "category": "Noncard Component",
+ "kind": "Token",
+ "shape": "Round",
+ "count": 1,
+ "effects": "<b>Ignore Armor</b>.",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "070898",
+ "name": "Scouter",
+ "name_zh": "侦察器",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 2,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

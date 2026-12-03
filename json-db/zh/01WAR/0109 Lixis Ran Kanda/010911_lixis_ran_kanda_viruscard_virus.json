@@ -1,0 +1,18 @@
+{
+ "id": "010911",
+ "name": "Virus",
+ "name_zh": "病毒",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "「我最新的配方如何？」",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "+3 Priority if the Opponent has 1 life. Otherwise, Chip 2",
+   "text": "<o-b>限定投注：</o-b>若对手只有 1 生命，<i-sb>+3 速度</i-sb>。否则，<b>削命 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

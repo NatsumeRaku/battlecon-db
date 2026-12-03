@@ -1,0 +1,39 @@
+{
+ "id": "011405",
+ "name": "Echo",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "Stun Immunity",
+   "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <b>Stun Immunity</b>, <i-sb>+2 Power</i-sb>, and the Opponent becomes Active Player."
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "+2 Power",
+   "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <b>Stun Immunity</b>, <i-sb>+2 Power</i-sb>, and the Opponent becomes Active Player."
+  },
+  {
+   "timing": "Start",
+   "condition": "the Opponent's Base has the same name as yours",
+   "effect": "Opponent becomes Active Player",
+   "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <b>Stun Immunity</b>, <i-sb>+2 Power</i-sb>, and the Opponent becomes Active Player."
+  },
+  {
+   "timing": "End",
+   "condition": "Reactive Player",
+   "effect": "Regain Mirror",
+   "text": "<g-b>End, Reactive Player:</g-b> Regain <i-sb>Mirror</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

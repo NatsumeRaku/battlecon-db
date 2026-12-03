@@ -1,0 +1,27 @@
+{
+ "id": "071412",
+ "name": "Breeze Shooters",
+ "category": "Weapon Card",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0~3",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent gains Stun Immunity",
+   "text": "<r-b>Hit:</r-b> The Opponent gains <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1",
+   "text": "<r-b>Hit:</r-b> Push 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

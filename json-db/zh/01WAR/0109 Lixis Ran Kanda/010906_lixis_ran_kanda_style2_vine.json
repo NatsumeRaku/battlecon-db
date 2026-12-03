@@ -1,0 +1,23 @@
+{
+ "id": "010906",
+ "name": "Vine",
+ "name_zh": "藤蔓",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1-2",
+   "text": "<r-b>命中，可选：</r-b>拉动 1-2。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "030599",
+ "name": "Jager",
+ "name_zh": "雅格",
+ "category": "Noncard Component",
+ "kind": "Standup",
+ "shape": "Arch",
+ "count": 1,
+ "effects": "",
+ "source": "Official Card (TTS Mod)"
+}

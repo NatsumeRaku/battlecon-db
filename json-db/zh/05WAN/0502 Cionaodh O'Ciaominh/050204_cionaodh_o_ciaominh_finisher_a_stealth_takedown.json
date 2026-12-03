@@ -1,0 +1,33 @@
+{
+ "id": "050204",
+ "name": "Stealth Takedown",
+ "name_zh": "潜行突袭",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": "4<initiative>",
+  "guard": 3
+ },
+ "flavor": "「他们绝不会料到……」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard, Ignore Armor",
+   "text": "<b>无视韧性与护甲</b>"
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "The opponent's Life becomes 2",
+   "text": "<r-b>伤害：</r-b>对手的<i-sb>生命</i-sb>变为<i-sb>2</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "050204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

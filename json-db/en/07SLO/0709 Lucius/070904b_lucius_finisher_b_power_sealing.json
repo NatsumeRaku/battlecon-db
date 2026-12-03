@@ -1,0 +1,34 @@
+{
+ "id": "070904b",
+ "name": "Power Sealing",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "“Are you ready for this?!”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+3 Power per active Shackle",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+3 Power</i-sb> per active Shackle."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Deactivate all Shackles",
+   "text": "<r-b>Damage:</r-b> Deactivate all Shackles."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "070904"
+ },
+ "source": "Official Card (TTS Mod)"
+}

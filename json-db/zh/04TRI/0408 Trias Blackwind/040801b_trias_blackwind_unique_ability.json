@@ -1,0 +1,42 @@
+{
+ "id": "040801b",
+ "name": "EMBELLISH",
+ "name_zh": "饰彩",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "6 inactive Embellishments (3 Beginnings and 3 Endings). Embellishments in your supply are always hidden from Opponents",
+   "text": "<b>初始设置：</b>你拥有 6 个未激活的饰彩（3 个起始与 3 个终结）。补给区中的饰彩始终对对手隐藏。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Select 3 Beginning. It is activated when you reveal your Attack Pair",
+   "text": "<o-b>限定投注：</o-b>选择 3 个起始。它将在你展示攻击组合时激活。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Select an Ending. It is activated when you reveal your Attack Pair",
+   "text": "<o-b>限定投注：</o-b>选择 1 个终结。它将在你展示攻击组合时激活。",
+   "background": "Orange Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "1+ active Embellishments",
+   "effect": "-3 Priority if. you have 2 active Embellishments. Otherwise, -1 Priority. Revealed Embellishments are applied to your attack",
+   "text": "<gy-b>展示，1+ 激活饰彩：</gy-b>若你有 2 个激活饰彩，<i-sb>-3 速度</i-sb>。否则，<i-sb>-1 速度</i-sb>。展示的饰彩适用于你的攻击。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1",
+   "text": "<gy-b>循环：</gy-b>将弃牌堆 2 中的所有饰彩放入你的补给区。将弃牌堆 1 中的所有饰彩放入弃牌堆 2。将所有激活的饰彩放入弃牌堆 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Trias has 6 Embellishment Cards, 3 Beginnings and 3 Endings. He can use these to enhance his attacks' powers and names. The longer his attack however, the slower he will be!"
+}

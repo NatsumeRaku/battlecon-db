@@ -1,0 +1,18 @@
+{
+ "id": "071218",
+ "name": "Darkhunter Vmenne",
+ "name_zh": "暗猎者伊门",
+ "category": "Fate Card",
+ "crest": "<star8-beta>",
+ "stats": {},
+ "flavor": "「我攻击那黑暗！」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent discards a Base per adjacent active Fate",
+   "text": "<b>翻面：</b>每有 1 个相邻的已激活 <i-sb>命运</i-sb>，对手就弃掉 1 张 <i-sb>招式</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

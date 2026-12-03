@@ -1,0 +1,28 @@
+{
+ "id": "070210",
+ "name": "Slash",
+ "name_zh": "挥砍",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置：</bl-b>前进 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Perform the Hit trigger of an anted Blade one additional time",
+   "text": "<r-b>命中：</r-b>额外执行 1 次已投注 <i-sb>刀刃</i-sb>的 <i-sb>命中</i-sb>触发。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

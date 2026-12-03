@@ -1,0 +1,21 @@
+{
+ "id": "040805",
+ "name": "Awesome",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

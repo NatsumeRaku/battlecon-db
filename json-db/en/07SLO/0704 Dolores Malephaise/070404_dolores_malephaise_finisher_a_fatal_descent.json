@@ -1,0 +1,28 @@
+{
+ "id": "070404",
+ "name": "Fatal Descent",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>",
+ "stats": {
+  "range": 5,
+  "power": 8,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "The Well of Souls beckons for you!",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Range 5",
+   "effect": "The Opponent cannot Advance or Retreat",
+   "text": "The Opponent cannot Advance or Retreat."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

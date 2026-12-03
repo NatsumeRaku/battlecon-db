@@ -1,0 +1,23 @@
+{
+ "id": "010207",
+ "name": "Dreamscape",
+ "name_zh": "梦境",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to any space behind the Opponent",
+   "text": "<bl-b>前置，可选：</bl-b>瞬移至对手后方的任意一格。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
