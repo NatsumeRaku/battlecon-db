@@ -1,26 +1,27 @@
 {
  "id": "021901b",
  "name": "Infestation",
+ "name_zh": "飞虫横行",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Insects",
-   "text": "<b>Setup:</b> You have all <i-sb>Insects</i-sb>."
+   "text": "<b>初始设置：</b>你拥有所有<i-sb>飞虫</i-sb>。"
   },
   {
    "timing": "Whenever",
    "condition": "the Opponent Advances or is Pulled past you",
    "effect": "Deplete an Insect",
-   "text": "<p-b>Whenever the Opponent Advances or is Pulled past you,</p-b> deplete an <i-sb>Insect</i-sb>.",
+   "text": "<p-b>每当对手前进或被拉动越过你时，</p-b>消耗 1 个<i-sb>飞虫</i-sb>。",
    "background": "Gray Bar"
   },
   {
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain all Insects in your Discard Pile 2. Chip 1 per Insect regained this way. Move all Insects in Discard 1 into Discard Pile 2. Place all Insects depleted this beat into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Regain all <i-sb>Insects</i-sb> in your Discard Pile 2. <b>Chip 1</b> per <i-sb>Insect</i-sb> regained this way. Move all <i-sb>Insects</i-sb> in Discard 1 into Discard Pile 2. Place all <i-sb>Insects</i-sb> depleted this beat into Discard Pile 1."
+   "text": "<gy-b>循环：</gy-b>回收所有<i-sb>飞虫</i-sb> 在 你的 弃牌堆 2. <b>削命 1</b>就<i-sb>1 飞虫</i-sb> 本 . 所有 <i-sb>飞虫</i-sb> 在 弃置 1 进入 弃牌堆 2. 放置 所有 <i-sb>飞虫</i-sb>放入弃牌堆 1。"
   }
  ],
  "source": "Official Card (TTS Mod)",

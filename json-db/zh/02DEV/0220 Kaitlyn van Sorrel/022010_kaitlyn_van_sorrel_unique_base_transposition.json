@@ -1,6 +1,7 @@
 {
  "id": "022010",
  "name": "Transposition",
+ "name_zh": "换位",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "This attack's damage does not stun the Opponent",
-   "text": "This attack's damage does not stun the Opponent."
+   "text": "本次攻击的伤害不会使对手眩晕。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 3. +2 Power if a Wormhole was withdrawn due to this movement",
-   "text": "<r-b>Hit:</r-b> Push or Pull 3. <i-sb>+2 Power</i-sb> if a <i-sb>Wormhole</i-sb> was withdrawn due to this movement."
+   "text": "<r-b>命中：</r-b>推动或拉动 3。若此移动导致撤回 1 个<i-sb>虫洞</i-sb>，则<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -1,6 +1,7 @@
 {
  "id": "021214",
  "name": "Sonic",
+ "name_zh": "音爆",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1 Energy. If you did, the Opponent must choose and discard a Base",
-   "text": "<r-b>Hit, Optional:</r-b> Spend 1 <i-sb>Energy</i-sb>. If you did, the Opponent must choose and discard a <i-sb>Base</i-sb>.",
+   "text": "<r-b>可选，命中：</r-b>支付<i-sb>1 能量</i-sb>。若如此，对手必须选择并弃置 1 张<i-sb>招式</i-sb>。",
    "optional": true
   }
  ],

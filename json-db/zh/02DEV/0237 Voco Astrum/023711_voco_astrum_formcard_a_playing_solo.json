@@ -1,6 +1,7 @@
 {
  "id": "023711",
  "name": "Playing Solo",
+ "name_zh": "独奏",
  "category": "Form",
  "crest": "",
  "stats": {},
@@ -9,14 +10,14 @@
    "timing": "Before",
    "condition": "",
    "effect": "Activate the Chorus",
-   "text": "<bl-b>Before, Optional:</bl-b> Activate the <i-sb>Chorus</i-sb>.",
+   "text": "<bl-b>前置：</bl-b>激活<i-sb>合唱</i-sb>。",
    "optional": true
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Place a Zombie in each space in your attack's Range that doesn't contain one. (Range is only counted towards the Opponent)",
-   "text": "<bl-b>After:</bl-b> Place a <i-sb>Zombie</i-sb> in each space in your attack's Range that doesn't contain one. (Range is only counted towards the Opponent)"
+   "text": "<bl-b>后置：</bl-b>将<i-sb>1 丧尸</i-sb> 在 每 格 在 你的 攻击' 距离 该 1. (距离 朝 对手)"
   }
  ],
  "linked": {

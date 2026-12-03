@@ -1,6 +1,7 @@
 {
  "id": "020810",
  "name": "Frenzy",
+ "name_zh": "狂暴",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,25 +15,25 @@
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<g-b>Start:</g-b> Advance 1."
+   "text": "<g-b>开始：</g-b>前进 1。"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "+2 Power",
-   "text": "+2 active Stims: <i-sb>+2 Power</i-sb>."
+   "text": "2 种以上生效刺激剂：<i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "+2 active Stims: +2 Power",
-   "text": "<bl-b>Before:</bl-b> +2 active Stims: <i-sb>+2 Power</i-sb>."
+   "text": "<bl-b>前置：</bl-b>2 种以上生效刺激剂：<i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Deactivate any number of Stims",
-   "text": "<bl-b>After:</bl-b> Deactivate any number of Stims."
+   "text": "<bl-b>后置：</bl-b>停用任意数量的刺激剂。"
   }
  ],
  "source": "Official Card"

@@ -1,25 +1,26 @@
 {
  "id": "022214",
  "name": "Salamander",
+ "name_zh": "火蜥蜴",
  "category": "Familiar Card",
  "crest": "",
  "stats": {
   "power": "+1"
  },
  "blood_cost": 7,
- "flavor": "Child of fire, hear my voice and serve my will!",
+ "flavor": "「火之骄子，听我之声，服从我意！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "+1 Power",
-   "text": "<i-sb>+1 Power</i-sb>."
+   "text": "<i-sb>+1 威力</i-sb>。"
   },
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for Ignore Guard and Ignore Armor",
-   "text": "<o-b>Ante:</o-b> Trash this for Ignore Guard and Ignore Armor."
+   "text": "<o-b>投注：</o-b>弃置此牌,无视韧性且无视护甲。"
   }
  ],
  "source": "Official Card"

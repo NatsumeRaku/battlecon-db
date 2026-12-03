@@ -1,6 +1,7 @@
 {
  "id": "020107",
  "name": "Alluring",
+ "name_zh": "魅惑",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "3+ Petrify held",
    "effect": "+3 Power",
-   "text": "<r-b>Hit, 3+ <i-sb>Petrify</i-sb> held:</r-b> <i-sb>+3 Power</i-sb>."
+   "text": "<r-b>命中，持有 3+ <i-sb>晶化</i-sb>：</r-b><i-sb>+3 威力</i-sb>。"
   }
  ],
  "source": "Official Card"

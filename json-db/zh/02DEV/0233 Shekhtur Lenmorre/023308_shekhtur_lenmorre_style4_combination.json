@@ -1,6 +1,7 @@
 {
  "id": "023308",
  "name": "Combination",
+ "name_zh": "组合",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,25 +15,25 @@
    "timing": "Reveal",
    "condition": "hit the opponent last beat:",
    "effect": "+1 Power",
-   "text": "Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>."
+   "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
    "timing": "Reveal",
    "condition": "hit the opponent last beat:",
    "effect": "+1 Priority",
-   "text": "Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>."
+   "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
    "timing": "Start",
    "condition": "Priority 7+:",
    "effect": "Ignore Armor",
-   "text": "<g-b>Start, Priority 7+:</g-b> Ignore Armor."
+   "text": "<g-b>开始，速度 7+：</g-b>无视护甲。"
   },
   {
    "timing": "Before",
    "condition": "Range 3+:",
    "effect": "This attack does not hit the opponent",
-   "text": "<bl-b>Before, Range 3+:</bl-b> This attack does not hit the opponent."
+   "text": "<bl-b>前置，距离 3+：</bl-b>本次攻击不命中对手。"
   }
  ],
  "source": "Official Card"

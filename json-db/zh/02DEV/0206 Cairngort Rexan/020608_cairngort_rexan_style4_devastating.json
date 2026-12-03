@@ -1,6 +1,7 @@
 {
  "id": "020608",
  "name": "Devastating",
+ "name_zh": "肃清",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Close 6",
-   "text": "<g-b>Start:</g-b> Close 6."
+   "text": "<g-b>开始：</g-b>逼近 6。"
   },
   {
    "timing": "End",
    "condition": "5+ damage taken:",
    "effect": "Regain a Curse",
-   "text": "<g-b>End, 5+ damage taken:</g-b> Regain a <i-sb>Curse</i-sb>."
+   "text": "<g-b>结束，受到 5+伤害：</g-b>回收 <i-sb>1 诅咒</i-sb>。"
   }
  ],
  "source": "Official Card"

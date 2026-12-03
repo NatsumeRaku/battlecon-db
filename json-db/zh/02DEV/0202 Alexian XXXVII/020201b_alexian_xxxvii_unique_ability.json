@@ -1,25 +1,26 @@
 {
  "id": "020201b",
  "name": "Chivalry",
+ "name_zh": "骑士精神",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "1 Chivalry. Deplete all remaining Chivalry",
-   "text": "<b>Setup:</b> You have <i-sb>1 Chivalry</i-sb>. Deplete all remaining <i-sb>Chivalry</i-sb>."
+   "text": "<b>初始设置：</b>你拥有<i-sb>1 骑士精神</i-sb>。消耗其余所有<i-sb>骑士精神</i-sb>。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "[Opponent] Ante: Spend one of Alexian's Chivalry for +1 Power and +1 Priority",
-   "text": "[Opponent] Ante: Spend one of Alexian's <i-sb>Chivalry</i-sb> for <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+   "text": "支付亚历克希安的 <i-sb>1 骑士精神</i-sb>,获得 <i-sb>+1 威力</i-sb>与 <i-sb>+1 速度</i-sb>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Chivalry",
-   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Chivalry</i-sb>."
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 骑士精神</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)",

@@ -1,6 +1,7 @@
 {
  "id": "022204b",
  "name": "Invoke Duskstalker",
+ "name_zh": "恭请薄暮巡者",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "5<initiative>",
   "guard": 0
  },
- "flavor": "\"Master of life and death, take your due and grant my desire!\"",
+ "flavor": "「生死之主，收下你应得的，并赐我所愿！」",
  "effects": [
   {
    "timing": "Start",
    "condition": "",
    "effect": "Spend as much life as possible for +1 Power each",
-   "text": "<g-b>Start:</g-b> Spend as much life as possible for <i-sb>+1 Power</i-sb> each."
+   "text": "<g-b>开始：</g-b> 支付 作为 生命 作为 为 <i-sb>+1 威力</i-sb> 每."
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Regain life equal to the damage dealt",
-   "text": "<r-b>Damage:</r-b> Regain life equal to the damage dealt."
+   "text": "<r-b>伤害：</r-b>回复等于你所造成伤害的生命。"
   }
  ],
  "linked": {

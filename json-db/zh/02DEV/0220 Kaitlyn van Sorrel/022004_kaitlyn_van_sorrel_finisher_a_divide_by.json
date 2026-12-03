@@ -1,6 +1,7 @@
 {
  "id": "022004",
  "name": "Divide by Zero",
+ "name_zh": "除以零",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "6<initiative>",
   "guard": 0
  },
- "flavor": "\"Let me give you a hand...\"",
+ "flavor": "「让我搭把手……」",
  "effects": [
   {
    "timing": "Damage",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent has +2 Range",
-   "text": "<r-b>Damage:</r-b> For the rest of the duel, the Opponent has <b>+2 Range</b>."
+   "text": "<r-b>伤害：</r-b>本场对决剩余时间内，对手获得<b>+2 距离</b>。"
   }
  ],
  "linked": {

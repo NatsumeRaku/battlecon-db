@@ -1,6 +1,7 @@
 {
  "id": "023704",
  "name": "Z-Mosh",
+ "name_zh": "群尸狂舞",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "0<initiative>",
   "guard": 4
  },
- "flavor": "“Come on, everybody get in here!”",
+ "flavor": "「快来，大家都进来！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
-   "text": "<b>Armor 2</b>"
+   "text": "<b>护甲 2</b>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "+3 Power per Zombie on or adjacent to the Opponent",
-   "text": "<r-b>Hit:</r-b> <i-sb>+3 Power</i-sb> per <i-sb>Zombie</i-sb> on or adjacent to the Opponent."
+   "text": "<r-b>命中：</r-b>对手的所在格或相邻格每有 <i-sb>1 丧尸</i-sb>，你就 <i-sb>+3 威力</i-sb>。"
   }
  ],
  "linked": {

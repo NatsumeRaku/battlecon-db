@@ -1,6 +1,7 @@
 {
  "id": "022106",
  "name": "Feral",
+ "name_zh": "野性",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,25 +15,25 @@
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-2",
-   "text": "<g-b>Start:</g-b> Advance 1-2."
+   "text": "<g-b>开始：</g-b>前进 1-2。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat 2",
-   "text": "<r-b>Hit:</r-b> Retreat 2."
+   "text": "<r-b>命中：</r-b>后退 2。"
   },
   {
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Stun the Opponent",
-   "text": "<r-b>Hit, Opponent on Jager:</r-b> Stun the Opponent."
+   "text": "<r-b>命中，对手位于雅格所在格：</r-b>眩晕对手。"
   },
   {
    "timing": "End",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1",
-   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1.",
+   "text": "<g-b>可选，结束：</g-b>移动 1。",
    "optional": true
   }
  ],

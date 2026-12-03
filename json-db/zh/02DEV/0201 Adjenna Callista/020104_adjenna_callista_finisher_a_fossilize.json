@@ -1,6 +1,7 @@
 {
  "id": "020104",
  "name": "Fossilize",
+ "name_zh": "冻晶",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,25 +10,25 @@
   "priority": "0<initiative>",
   "guard": 2
  },
- "flavor": "\"Join my collection, mortal.\"",
+ "flavor": "「加入我的收藏吧，凡人。」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
-   "text": "<b>Armor 2</b>"
+   "text": "<b>护甲 2</b>"
   },
   {
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain a Petrify",
-   "text": "<p-b>When</p-b> you are hit, regain a <i><i-sb>Petrify</i-sb></i>."
+   "text": "<p-b>当你受到伤害时，</p-b> 你被命中时， 回收 1 个 <i><i-sb>晶化</i-sb></i>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power per held Petrify",
-   "text": "<r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> per held <i-sb>Petrify</i-sb>."
+   "text": "<r-b>命中：</r-b>每持有<i-sb>1 晶化</i-sb>就<i-sb>+2 威力</i-sb>。"
   }
  ],
  "linked": {

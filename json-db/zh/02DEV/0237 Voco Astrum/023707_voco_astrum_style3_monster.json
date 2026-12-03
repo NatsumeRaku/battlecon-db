@@ -1,6 +1,7 @@
 {
  "id": "023707",
  "name": "Monster",
+ "name_zh": "怪物",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Withdraw Zombies adjacent to the Opponent for Armor 1 each",
-   "text": "<p-b>Whenever</p-b> you are hit, withdraw <i-sb>Zombies</i-sb> adjacent to the Opponent for <b>Armor 1</b> each."
+   "text": "<p-b>每当</p-b> 你被命中时， 撤回 <i-sb>僵尸</i-sb>以获得<b>护甲 1</b> 每."
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1. If you entered a space containing a Zombie, you may then Advance 2",
-   "text": "<bl-b>Before:</bl-b> Advance 1. If you entered a space containing a <i-sb>Zombie</i-sb>, you may then Advance 2."
+   "text": "<bl-b>前置：</bl-b>前进 1。若你进入 1 个包含<i-sb>丧尸</i-sb>的格，你可以再前进 2。"
   }
  ],
  "source": "Official Card"

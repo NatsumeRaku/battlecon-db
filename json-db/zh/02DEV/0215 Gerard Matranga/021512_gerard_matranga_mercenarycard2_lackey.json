@@ -1,24 +1,25 @@
 {
  "id": "021512",
  "name": "Lackey",
+ "name_zh": "侍从",
  "category": "Mercenary Card",
  "crest": "",
  "stats": {
   "gold_cost": 7
  },
- "flavor": "\"Um... Mr. Gerard... are you sure that's a good ideaaaaa—\"",
+ "flavor": "“唔……杰拉德先生……你真的确定这是一个好主意噫噫——",
  "effects": [
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 5",
-   "text": "<b>Armor 5</b>"
+   "text": "<b>护甲 5</b>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Trash this card",
-   "text": "<g-b>End:</g-b> Trash this card."
+   "text": "<g-b>结束：</g-b>移除本牌。"
   }
  ],
  "source": "Official Card"

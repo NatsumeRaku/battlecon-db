@@ -1,6 +1,7 @@
 {
  "id": "020904",
  "name": "System Reset",
+ "name_zh": "系统复位",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "2<initiative>",
   "guard": 2
  },
- "flavor": "\"Don't worry, I can fix that!\"",
+ "flavor": "「别担心，这个我能修！」",
  "effects": [
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
-   "text": "<b>Armor 2</b>."
+   "text": "<b>护甲 2</b>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Return all trashed Modules to play. Deactivate all Modules. Activate 2 Modules",
-   "text": "<bl-b>After:</bl-b> Return all trashed Modules to play. Deactivate all Modules. Activate 2 Modules."
+   "text": "<bl-b>后置：</bl-b>将所有被移除的模块返回游戏。停用所有模块。激活 2 模块。"
   }
  ],
  "linked": {

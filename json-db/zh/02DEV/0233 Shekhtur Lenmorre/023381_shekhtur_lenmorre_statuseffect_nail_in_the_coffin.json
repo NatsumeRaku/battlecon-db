@@ -1,6 +1,7 @@
 {
  "id": "023381",
  "name": "Nail in the Coffin",
+ "name_zh": "盖棺之钉",
  "category": "Status Effect",
  "origin_crest": "<star8-alpha>",
  "produced_by": "023304",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
-   "text": "(Ignore Guard, Ignore Armor)"
+   "text": "(无视 韧性， 无视 护甲)"
   }
  ],
  "target": "self",

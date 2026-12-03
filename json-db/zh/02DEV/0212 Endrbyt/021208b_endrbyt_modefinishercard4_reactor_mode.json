@@ -1,6 +1,7 @@
 {
  "id": "021208b",
  "name": "Reactor Mode",
+ "name_zh": "反应炉模式",
  "category": "Form",
  "crest": "",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"This couldn't possibly go wrong...\"",
+ "flavor": "「这不可能出错……」",
  "effects": [
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Energy to gain 1 Force",
-   "text": "<o-b>Ante:</o-b> Spend <i-sb>3 Energy</i-sb> to gain 1 Force."
+   "text": "<o-b>投注：</o-b>支付<i-sb>3 能量</i-sb>以获得 1 原力。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Regain 3 Energy",
-   "text": "<g-b>End:</g-b> Regain <i-sb>3 Energy</i-sb>."
+   "text": "<g-b>结束：</g-b>回收<i-sb>3 能量</i-sb>。"
   }
  ],
  "linked": {

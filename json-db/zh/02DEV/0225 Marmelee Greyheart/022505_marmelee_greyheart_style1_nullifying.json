@@ -1,6 +1,7 @@
 {
  "id": "022505",
  "name": "Nullifying",
+ "name_zh": "抵消",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1",
-   "text": "<g-b>Start:</g-b> Retreat 1."
+   "text": "<g-b>开始：</g-b>后退 1。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1-5 Concentration for Armor 1 each",
-   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for <b>Armor 1</b> each.",
+   "text": "<r-b>命中，可选：</r-b> 支付 1-5 <i-sb>专注</i-sb>来<b>护甲 1</b> 每.",
    "optional": true
   }
  ],

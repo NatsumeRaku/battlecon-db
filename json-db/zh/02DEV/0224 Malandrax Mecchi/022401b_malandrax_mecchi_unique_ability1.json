@@ -1,33 +1,34 @@
 {
  "id": "022401b",
  "name": "Perfect Planning",
+ "name_zh": "完美计划",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "Your Traps are all in your hand",
-   "text": "<b>Setup:</b> Your Traps are all in your hand."
+   "text": "<b>初始设置：</b>你的所有陷阱牌在你的手牌中。"
   },
   {
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select and set a Trap face-down with your attack pair",
-   "text": "<o-b>Limited Ante:</o-b> Select and set a Trap face-down with your attack pair.",
+   "text": "<o-b>限定投注：</o-b>选择 1 张陷阱牌，与你的攻击组合一起背面朝上设置。",
    "background": "Orange Bar"
   },
   {
    "timing": "Whenever",
    "condition": "the opponent fulfills the Trigger condition on a set Trap Card",
    "effect": "Reveal it and perform its Spring effect, then pick it up",
-   "text": "<p-b>Whenever the opponent fulfills the Trigger condition on a set Trap Card,</p-b> reveal it and perform its Spring effect, then pick it up.",
+   "text": "<p-b>每当对手满足某个已设置陷阱牌上的触发条件时，</p-b>将其翻开并执行其触发效果，然后拿起它。",
    "background": "Gray Bar"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Pick up any Traps which are still set",
-   "text": "<g-b>End:</g-b> Pick up any Traps which are still set."
+   "text": "<g-b>结束：</g-b>拿起所有仍处于设置状态的陷阱。"
   }
  ],
  "source": "Official Card (TTS Mod)",

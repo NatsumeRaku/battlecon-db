@@ -1,6 +1,7 @@
 {
  "id": "021905",
  "name": "Burrowing",
+ "name_zh": "钻挖",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power and +1 Priority per discard pile containing depleted Insects",
-   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb> per discard pile containing depleted <i-sb>Insects</i-sb>."
+   "text": "<gy-b>展示：</gy-b> <i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb> 每 弃牌堆 消耗 <i-sb>飞虫</i-sb>。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",
-   "text": "<bl-b>Before:</bl-b> Pull 1."
+   "text": "<bl-b>前置：</bl-b>拉动 1。"
   }
  ],
  "source": "Official Card"

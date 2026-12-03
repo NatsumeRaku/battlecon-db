@@ -1,6 +1,7 @@
 {
  "id": "021207",
  "name": "Equilibrium",
+ "name_zh": "均衡",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "7<initiative>*",
   "guard": 0
  },
- "flavor": "\"Hey now, don't you think we should even up the odds a bit, here?\"",
+ "flavor": "「嘿，坏蛋们，不觉得该让胜算公平点时吗？」",
  "effects": [
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<b>Ignore Guard</b>."
+   "text": "<b>无视韧性</b>。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "The Opponent's life becomes equal to your life (after damage is dealt)",
-   "text": "<r-b>Damage:</r-b> The Opponent's life becomes equal to your life (after damage is dealt)."
+   "text": "<r-b>伤害：</r-b>对手的生命变为与你的生命相等（在伤害结算后）。"
   }
  ],
  "linked": {

@@ -1,6 +1,7 @@
 {
  "id": "022710",
  "name": "Reconstitution",
+ "name_zh": "重组",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "",
    "effect": "Withdraw all Go on and adjacent to the Opponent. +2 Power if any Go was withdrawn",
-   "text": "<bl-b>Before:</bl-b> Withdraw all Go on and adjacent to the Opponent. <i-sb>+2 Power</i-sb> if any Go was withdrawn."
+   "text": "<bl-b>前置：</bl-b>撤回所有位于对手身上及相邻格的「前进」。若撤回过任何「前进」，则<i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Teleport to a space within Range",
-   "text": "<g-b>End:</g-b> Teleport to a space within Range."
+   "text": "<g-b>结束：</g-b>瞬移至距离内的一格。"
   }
  ],
  "source": "Official Card"

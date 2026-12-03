@@ -1,6 +1,7 @@
 {
  "id": "021206",
  "name": "Vanish",
+ "name_zh": "隐没",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "0<initiative>*",
   "guard": 0
  },
- "flavor": "\"Behold! I mean, wait, you can't behold, because I'm invisible!\"",
+ "flavor": "「看哪！我的意思是，等等，你看不见我，因为我是隐形的！」",
  "effects": [
   {
    "timing": "Start",
    "condition": "",
    "effect": "Spend 5 Energy to avoid attacks",
-   "text": "<g-b>Start:</g-b> Spend <i-sb>5 Energy</i-sb> to avoid attacks."
+   "text": "<g-b>开始：</g-b>支付<i-sb>5 能量</i-sb>来回避攻击。"
   }
  ],
  "linked": {

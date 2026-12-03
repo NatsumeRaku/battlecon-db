@@ -1,32 +1,33 @@
 {
  "id": "022001b",
  "name": "Spatial Manipulation",
+ "name_zh": "空间操纵",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Wormholes are in your supply",
-   "text": "<b>Setup:</b> All <i-sb>Wormholes</i-sb> are in your supply."
+   "text": "<b>初始设置：</b>所有<i-sb>虫洞</i-sb>在你的供应区。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Wormhole: You and the Opponent have -1 Range per Wormhole between them and you. You may ignore any amount of this penalty when checking your range",
-   "text": "<i-sb>Wormhole</i-sb>: You and the Opponent have <i-sb>-1 Range</i-sb> per <i-sb>Wormhole</i-sb> between them and you. You may ignore any amount of this penalty when checking your range."
+   "text": "<i-sb>虫洞</i-sb>：你与对手之间每有 1 个<i-sb>虫洞</i-sb>，双方距离就<i-sb>-1 距离</i-sb>。检查距离时你可以忽略任意数量的此惩罚。"
   },
   {
    "timing": "Whenever",
    "condition": "the Opponent enters a Wormhole's space",
    "effect": "Withdraw the Wormhole and Armor 1",
-   "text": "<p-b>Whenever the Opponent enters a Wormhole's space,</p-b> withdraw the <i-sb>Wormhole</i-sb> and <b>Armor 1</b>.",
+   "text": "<p-b>每当对手进入某个虫洞所在格时，</p-b>撤回该<i-sb>虫洞</i-sb>并获得<b>护甲 1</b>。",
    "background": "Gray Bar"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Place a Wormhole in an unoccupied space within your attack's range",
-   "text": "<bl-b>After, Optional:</bl-b> Place a <i-sb>Wormhole</i-sb> in an unoccupied space within your attack's range.",
+   "text": "<bl-b>可选，后置：</bl-b>在你的攻击距离内的一格未占据格放置 1 个<i-sb>虫洞</i-sb>。",
    "optional": true
   }
  ],

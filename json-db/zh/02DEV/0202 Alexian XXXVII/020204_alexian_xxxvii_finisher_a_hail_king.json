@@ -1,6 +1,7 @@
 {
  "id": "020204",
  "name": "Hail the King",
+ "name_zh": "王者之势",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "0<initiative>",
   "guard": 0
  },
- "flavor": "\"There will be no retreat! Now die with honor!\"",
+ "flavor": "「绝不后退！现在就带着荣耀去死吧！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 6",
-   "text": "<b>Armor 6</b>"
+   "text": "<b>护甲 6</b>"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-5. +1 Power per space moved. +1 Power per damage prevented by your Armor",
-   "text": "<bl-b>Before:</bl-b> Advance 1-5. <i-sb>+1 Power</i-sb> per space moved. <i-sb>+1 Power</i-sb> per damage prevented by your Armor."
+   "text": "<bl-b>前置：</bl-b>前进 1-5。每移动 1 格 <i-sb>+1 威力</i-sb>；你的护甲每防止 1 伤害 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "linked": {

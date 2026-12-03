@@ -1,6 +1,7 @@
 {
  "id": "022908",
  "name": "Demolition",
+ "name_zh": "爆破",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Hit",
    "condition": "<i-sb>Locked On</i-sb>",
    "effect": "Ignore Guard",
-   "text": "<r-b>Hit, <i-sb>Locked On</i-sb>:</r-b> <b>Ignore Guard</b>."
+   "text": "<r-b>命中，<i-sb>锁定目标</i-sb>：</r-b><b>无视韧性</b>"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance 3–4. (If you cannot advance 3 or 4 spaces, do not move at all.)",
-   "text": "<bl-b>After:</bl-b> Advance 3–4. <i>(If you cannot advance 3 or 4 spaces, do not move at all.)</i>"
+   "text": "<bl-b>后置：</bl-b>前进 3–4。<i>(若你不能前进 3 或 4 格,则完全不移动。)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

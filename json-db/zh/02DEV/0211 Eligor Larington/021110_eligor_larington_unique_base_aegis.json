@@ -21,7 +21,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Armor 1 per Vengeance anted",
-   "text": "<g-b>开始：</g-b>每投注 <i-sb>1 报仇</i-sb> 就获得 <b>护甲 1</b>。"
+   "text": "<g-b>开始：</g-b> <b>护甲 1</b>就<i-sb>报仇</i-sb> 投注."
   }
  ],
  "source": "Official Card"

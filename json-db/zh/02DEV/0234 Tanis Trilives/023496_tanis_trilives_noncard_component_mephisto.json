@@ -1,6 +1,7 @@
 {
  "id": "023496",
  "name": "Mephisto",
+ "name_zh": "梅菲斯特",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

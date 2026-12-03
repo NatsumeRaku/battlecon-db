@@ -1,6 +1,7 @@
 {
  "id": "020705",
  "name": "Bulwark",
+ "name_zh": "堡垒",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
-   "text": "You cannot be Pushed or Pulled."
+   "text": "你不能被推动或拉动。"
   },
   {
    "timing": "Start",
    "condition": "Range 1-2",
    "effect": "Push 1",
-   "text": "<g-b>Start, Range 1-2:</g-b> Push 1."
+   "text": "<g-b>开始，距离 1-2：</g-b>推动 1。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",
-   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2.",
+   "text": "<bl-b>可选，后置：</bl-b>前进或后退 1-2。",
    "optional": true
   }
  ],

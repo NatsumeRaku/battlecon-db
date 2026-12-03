@@ -1,6 +1,7 @@
 {
  "id": "020908",
  "name": "Rocket Boots",
+ "name_zh": "火箭靴",
  "category": "Style",
  "crest": "",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"Woah woah woah!\"",
+ "flavor": "「哇哦哇哦哇哦！」",
  "effects": [
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<bl-b>Before:</bl-b> Advance 1."
+   "text": "<bl-b>前置：</bl-b>前进 1。"
   }
  ],
  "source": "Official Card"

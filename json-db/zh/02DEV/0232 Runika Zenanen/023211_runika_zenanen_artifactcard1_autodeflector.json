@@ -1,16 +1,17 @@
 {
  "id": "023211",
  "name": "Autodeflector",
+ "name_zh": "自动反射器",
  "category": "Artifact Card",
  "crest": "<red-diamond>",
  "stats": {},
- "flavor": "“Get through this!”",
+ "flavor": "「冲破这个！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Regain 2 life.\n◆Overcharge: Armor 4, and prevent incoming Chip",
-   "text": "<g-b>End, 2+ damage taken:</g-b> Regain 2 life.\n<i-sb>◆Overcharge:</i-sb> <b>Armor 4</b>, and prevent incoming <i-sb>Chip</i-sb>."
+   "text": "<g-b>结束，受到 2+ 伤害：</g-b>回复 2 生命。\n<i-sb>◆过载：</i-sb><b>护甲 4</b>，并防止即将受到的<i-sb>削命</i-sb>。"
   }
  ],
  "source": "Official Card"

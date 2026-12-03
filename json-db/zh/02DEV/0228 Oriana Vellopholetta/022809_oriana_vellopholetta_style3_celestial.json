@@ -1,6 +1,7 @@
 {
  "id": "022809",
  "name": "Celestial",
+ "name_zh": "天体",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>"
+   "text": "<b>眩晕免疫</b>"
   },
   {
    "timing": "Start",
    "condition": "3+ <i-sb>Chaos</i-sb>",
    "effect": "Armor 1",
-   "text": "<b>Armor 1</b>."
+   "text": "<b>护甲 1</b>"
   },
   {
    "timing": "Start",
    "condition": "7+ <i-sb>Chaos</i-sb>",
    "effect": "Armor 2",
-   "text": "<b>Armor 2</b>."
+   "text": "<b>护甲 2</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

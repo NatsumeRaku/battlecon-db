@@ -1,8 +1,9 @@
 {
  "id": "0208",
  "name": "Clinhyde",
+ "name_zh": "克林海德",
  "category": "Fighter",
- "flavor": "\"I can't stop here.\"",
+ "flavor": "「我不能停在这里。」",
  "source": "Official Card",
  "unique_ability": "Powersuit",
  "mechanic_summary": "[blank]",

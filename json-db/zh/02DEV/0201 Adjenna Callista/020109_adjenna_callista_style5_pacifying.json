@@ -1,6 +1,7 @@
 {
  "id": "020109",
  "name": "Pacifying",
+ "name_zh": "抚慰",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "When",
    "condition": "the Opponent moves",
    "effect": "Chip 1 per held Petrify",
-   "text": "<p-b>When the Opponent moves,</p-b> <b>Chip 1</b> per held <i-sb>Petrify</i-sb>.",
+   "text": "<p-b>每当，当对手移动时：</p-b> <b>削命 1</b>就<i-sb>晶化</i-sb>。",
    "background": "Gray Bar"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",
-   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+   "text": "<bl-b>后置：</bl-b>移动 1-2。"
   }
  ],
  "source": "Official Card"

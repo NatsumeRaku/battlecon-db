@@ -1,6 +1,7 @@
 {
  "id": "021811",
  "name": "Rifleblade",
+ "name_zh": "符文刃",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have +2 Power",
-   "text": "<r-b>Hit:</r-b> Next beat, you have <i-sb>+2 Power</i-sb>."
+   "text": "<r-b>命中：</r-b>在下个回合中，你拥有 <i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Opponent stunned: Regain 2 life",
-   "text": "<bl-b>After:</bl-b> Opponent stunned: Regain 2 life."
+   "text": "<bl-b>后置，对手被眩晕：</bl-b>回复 2 生命。"
   }
  ],
  "source": "Official Card"

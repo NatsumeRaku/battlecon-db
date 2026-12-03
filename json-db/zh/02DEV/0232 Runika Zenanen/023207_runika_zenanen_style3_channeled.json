@@ -1,6 +1,7 @@
 {
  "id": "023207",
  "name": "Channeled",
+ "name_zh": "调试",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "",
    "condition": "",
    "effect": "You choose which Artifact to deactivate instead of the opponent",
-   "text": "When you are hit, you choose which <i-sb>Artifact</i-sb> to deactivate instead of the opponent."
+   "text": "当 你被命中时， 你 选择 <i-sb>1 神器</i-sb> 停用 作为代替 的 对手."
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Activate an Artifact",
-   "text": "<g-b>Start:</g-b> Activate an <i-sb>Artifact</i-sb>."
+   "text": "<g-b>开始：</g-b>激活 <i-sb>1 神器</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Deactivate an Artifact",
-   "text": "<g-b>End:</g-b> Deactivate an <i-sb>Artifact</i-sb>."
+   "text": "<g-b>结束：</g-b>停用 <i-sb>1 神器</i-sb>。"
   }
  ],
  "source": "Official Card"

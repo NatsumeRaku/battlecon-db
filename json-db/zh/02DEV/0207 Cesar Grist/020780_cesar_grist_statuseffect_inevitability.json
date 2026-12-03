@@ -1,6 +1,7 @@
 {
  "id": "020780",
  "name": "Inevitability",
+ "name_zh": "势不可挡",
  "category": "Status Effect",
  "origin_crest": "<blue-circle>",
  "produced_by": "020709",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
-   "text": "(Armor 2)"
+   "text": "（护甲 2）"
   }
  ],
  "target": "self",

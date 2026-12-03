@@ -1,6 +1,7 @@
 {
  "id": "020604",
  "name": "Zero Hour",
+ "name_zh": "零时",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "0<initiative>",
   "guard": 0
  },
- "flavor": "“My curse will consume you!”",
+ "flavor": "「我的诅咒会吞噬你！」",
  "effects": [
   {
    "timing": "Start",
    "condition": "",
    "effect": "Inflict 3 damage per held Curse",
-   "text": "<g-b>Start:</g-b> Inflict 3 damage per held <i-sb>Curse</i-sb>."
+   "text": "<g-b>开始：</g-b>每持有 1 个<i-sb>诅咒</i-sb>就造成 3 伤害。"
   },
   {
    "timing": "End",
    "condition": "3 held Curses:",
    "effect": "Eliminate the Opponent",
-   "text": "<g-b>End, 3 held Curses:</g-b> Eliminate the Opponent."
+   "text": "<g-b>结束，持有 3 个诅咒：</g-b>消灭对手。"
   }
  ],
  "linked": {

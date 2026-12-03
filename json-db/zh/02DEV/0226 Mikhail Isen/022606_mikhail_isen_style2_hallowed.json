@@ -1,6 +1,7 @@
 {
  "id": "022606",
  "name": "Hallowed",
+ "name_zh": "受颂",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Pull 1",
-   "text": "<g-b>Start:</g-b> Pull 1."
+   "text": "<g-b>开始：</g-b>拉动 1。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",
-   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible."
+   "text": "<r-b>伤害：</r-b>每造成 1 伤害推动 1;若无法做到,则尽可能推动。"
   }
  ],
  "source": "Official Card"

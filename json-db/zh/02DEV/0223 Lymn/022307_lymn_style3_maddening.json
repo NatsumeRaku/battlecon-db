@@ -1,6 +1,7 @@
 {
  "id": "022307",
  "name": "Maddening",
+ "name_zh": "发狂",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Start",
    "condition": "",
    "effect": "Your Power becomes Δ. The Opponent's Power becomes Δ",
-   "text": "<g-b>Start:</g-b> Your Power becomes Δ. The Opponent's Power becomes Δ."
+   "text": "<g-b>开始：</g-b> 你的 威力 变为 Δ. 对手's 威力 变为 Δ."
   },
   {
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Armor 2",
-   "text": "<g-b>Start, Δ ≥ 3:</g-b> <b>Armor 2</b>."
+   "text": "<g-b>开始，Δ≥3：</g-b><b>护甲 2</b>。"
   },
   {
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "Armor 3",
-   "text": "<g-b>Start, Δ ≥ 5:</g-b> <b>Armor 3</b>."
+   "text": "<g-b>开始，Δ≥5：</g-b><b>护甲 3</b>。"
   }
  ],
  "source": "Official Card"

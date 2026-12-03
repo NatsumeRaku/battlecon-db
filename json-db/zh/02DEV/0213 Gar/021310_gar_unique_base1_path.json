@@ -1,6 +1,7 @@
 {
  "id": "021310",
  "name": "Path",
+ "name_zh": "道",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Start",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<g-b>Start:</g-b> Advance or Retreat 1."
+   "text": "<g-b>开始：</g-b>前进或后退 1。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1-2."
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",
-   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+   "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
   }
  ],
  "source": "Official Card"

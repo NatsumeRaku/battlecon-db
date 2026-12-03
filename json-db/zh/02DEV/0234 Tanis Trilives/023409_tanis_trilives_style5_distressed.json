@@ -1,6 +1,7 @@
 {
  "id": "023409",
  "name": "Distressed",
+ "name_zh": "烦扰",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1-2 towards Eris. If the Opponent is on Eris, Push or Pull 1-2 instead",
-   "text": "<g-b>Start:</g-b> Push or Pull 1-2 towards <i-sb>Eris</i-sb>. If the Opponent is on <i-sb>Eris</i-sb>, Push or Pull 1-2 instead."
+   "text": "<g-b>开始：</g-b>朝<i-sb>厄里斯</i-sb>推动或拉动 1-2。若对手位于<i-sb>厄里斯</i-sb>的所在格，则改为推动或拉动 1-2。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Shift a Puppet 1-6",
-   "text": "<g-b>End, Optional:</g-b> Shift a <i-sb>Puppet</i-sb> 1-6.",
+   "text": "<g-b>结束，可选：</g-b> 移动 1 个 <i-sb>木偶</i-sb> 1-6.",
    "optional": true
   }
  ],

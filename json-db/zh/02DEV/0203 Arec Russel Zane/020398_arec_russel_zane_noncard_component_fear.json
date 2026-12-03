@@ -1,6 +1,7 @@
 {
  "id": "020398",
  "name": "Fear",
+ "name_zh": "恐惧",
  "category": "Noncard Component",
  "kind": "Token",
  "shape": "Round",

@@ -1,6 +1,7 @@
 {
  "id": "022704b",
  "name": "Restoring Control",
+ "name_zh": "恢复控制",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,25 +10,25 @@
   "priority": "5<initiative>",
   "guard": 0
  },
- "flavor": "\"I must confess to feeling a tad parched, dear fellow...\"",
+ "flavor": "「我得承认，我有点口渴了，亲爱的同行……」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "X is a space containing Gel",
-   "text": "X is a space containing <i-sb>Gel</i-sb>."
+   "text": "X 是 1 个包含<i-sb>凝胶</i-sb>的格。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "+3 Power per Gel in the Opponent's space",
-   "text": "<bl-b>Before:</bl-b> <i-sb>+3 Power</i-sb> per <i-sb>Gel</i-sb> in the Opponent's space."
+   "text": "<bl-b>前置：</bl-b>对手所在格每有 <i-sb>1 凝胶</i-sb>就 <i-sb>+3 威力</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Withdraw all Gel",
-   "text": "<g-b>End:</g-b> Withdraw all <i-sb>Gel</i-sb>."
+   "text": "<g-b>结束：</g-b>撤回所有<i-sb>凝胶</i-sb>。"
   }
  ],
  "linked": {

@@ -1,6 +1,7 @@
 {
  "id": "022009",
  "name": "Axiomatic",
+ "name_zh": "公理",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1. If you Advanced, place a Wormhole in an unoccupied space",
-   "text": "<r-b>Hit:</r-b> Advance or Retreat 1. If you Advanced, place a <i-sb>Wormhole</i-sb> in an unoccupied space."
+   "text": "<r-b>命中：</r-b>前进或后退 1。若你前进了，在未被占据的一格放置 1 个<i-sb>虫洞</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -1,6 +1,7 @@
 {
  "id": "021810",
  "name": "Hand Canon",
+ "name_zh": "手炮",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-3, as far as possible. Next beat, you have \"Before: Advance 1-2.\"",
-   "text": "<r-b>Hit:</r-b> Push 1-3, as far as possible. Next beat, you have \"Before: Advance 1-2.\""
+   "text": "<r-b>命中：</r-b>尽可能推动 1-3。在下个回合中，你拥有“前置：前进 1-2。”"
   },
   {
    "timing": "End",
    "condition": "Range 4+:",
    "effect": "Advance 1-2",
-   "text": "<g-b>End:</g-b> Advance 1-2."
+   "text": "<g-b>结束，距离 4+：</g-b>前进 1-2。"
   }
  ],
  "source": "Official Card"

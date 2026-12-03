@@ -1,6 +1,7 @@
 {
  "id": "021711",
  "name": "Solar Field",
+ "name_zh": "日轮场",
  "category": "Plane Card",
  "crest": "",
  "stats": {},
@@ -9,13 +10,13 @@
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "+1 Power. The Opponent has +1 Power",
-   "text": "<i-sb>+1 Power.</i-sb> The Opponent has <i-sb>+1 Power</i-sb>."
+   "text": "<i-sb>+1 威力</i-sb>。对手拥有 <i-sb>+1 威力</i-sb>。"
   },
   {
    "timing": "When",
    "condition": "Rift, 5+ Growth",
    "effect": "+2 Power. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "<i-sb>+2 Power.</i-sb> Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+   "text": "<i-sb>+2 威力.</i-sb>耗尽某一特性上的所有<i><i-sb>生长</i-sb></i>. 移除 本 <i>位面</i>. 激活 1 个 <i>位面</i>。"
   }
  ],
  "source": "Official Card"

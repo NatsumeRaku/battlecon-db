@@ -1,6 +1,7 @@
 {
  "id": "021207b",
  "name": "Balance Mode",
+ "name_zh": "平衡模式",
  "category": "Form",
  "crest": "",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"Hey bad guys, watch this!\"",
+ "flavor": "「嘿，坏蛋们，看这个！」",
  "effects": [
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 4 Energy for +1 Power, +1 Priority, and +1 Guard",
-   "text": "<o-b>Ante:</o-b> Spend <i-sb>4 Energy</i-sb> for <i-sb>+1 Power</i-sb>, <i-sb>+1 Priority</i-sb>, and <i-sb>+1 Guard</i-sb>."
+   "text": "<o-b>投注：</o-b>支付<i-sb>4 能量</i-sb>以获得<i-sb>+1 威力</i-sb>、<i-sb>+1 速度</i-sb>与<i-sb>+1 韧性</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Regain 2 Energy",
-   "text": "<g-b>End:</g-b> Regain <i-sb>2 Energy</i-sb>."
+   "text": "<g-b>结束：</g-b>回收<i-sb>2 能量</i-sb>。"
   }
  ],
  "linked": {

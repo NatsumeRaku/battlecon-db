@@ -1,6 +1,7 @@
 {
  "id": "021298",
  "name": "Energy",
+ "name_zh": "能源",
  "category": "Noncard Component",
  "kind": "Counter",
  "shape": "Pentagon",

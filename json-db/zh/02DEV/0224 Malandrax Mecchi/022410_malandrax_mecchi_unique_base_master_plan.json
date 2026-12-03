@@ -1,6 +1,7 @@
 {
  "id": "022410",
  "name": "Master Plan",
+ "name_zh": "宏图",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>"
+   "text": "<b>眩晕免疫</b>"
   },
   {
    "timing": "When",
    "condition": "you Spring a Trap",
    "effect": "Your Range becomes 1~6*",
-   "text": "<p-b>When</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, your Range becomes 1~6*.",
+   "text": "<p-b>当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，你的距离变为 1~6*。",
    "background": "Gray Bar"
   }
  ],

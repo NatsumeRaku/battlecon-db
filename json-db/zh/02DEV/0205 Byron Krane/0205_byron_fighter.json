@@ -1,8 +1,9 @@
 {
  "id": "0205",
  "name": "Byron",
+ "name_zh": "拜伦",
  "category": "Fighter",
- "flavor": "\"I'll add yours to my collection...\"",
+ "flavor": "「我会把你的也收进收藏……」",
  "source": "Official Card",
  "unique_ability": "Soulbound Mask",
  "mechanic_summary": "",

@@ -1,32 +1,33 @@
 {
  "id": "021701b",
  "name": "Planar Overlay",
+ "name_zh": "平面相叠",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "Activate a Plane. All other Planes are inactive. Place 1 Growth in your supply, and the rest in depletion",
-   "text": "<b>Setup:</b> Activate a Plane. All other Planes are inactive. Place <i-sb>1 Growth</i-sb> in your supply, and the rest in depletion."
+   "text": "<b>初始设置：</b>激活 1 个位面。其余位面处于失效状态。将<i-sb>1 生长</i-sb>放入你的供应区，其余放入消耗区。"
   },
   {
    "timing": "Reveal",
    "condition": "",
    "effect": "Regain 1 Growth and perform your Plane's Rift trigger",
-   "text": "<gy-b>Reveal:</gy-b> Regain <i-sb>1 Growth</i-sb> and perform your Plane's Rift trigger."
+   "text": "<gy-b>展示：</gy-b>回收<i-sb>1 生长</i-sb>并执行你的位面的裂隙触发。"
   },
   {
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain 1 Growth and perform your active Plane's Rift trigger",
-   "text": "<p-b>When you are hit,</p-b> regain <i-sb>1 Growth</i-sb> and perform your active Plane's Rift trigger.",
+   "text": "<p-b>当你被命中时，</p-b>回收<i-sb>1 生长</i-sb>并执行你当前位面的裂隙触发。",
    "background": "Gray Bar"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "If all Planes are trashed, you are defeated",
-   "text": "<g-b>End:</g-b> If all Planes are trashed, you are defeated."
+   "text": "<g-b>结束：</g-b>若所有位面均被移除，你被击败。"
   }
  ],
  "source": "Official Card (TTS Mod)",

@@ -1,6 +1,7 @@
 {
  "id": "020404",
  "name": "Laser Lattice",
+ "name_zh": "光栅",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "6<initiative>",
   "guard": 0
  },
- "flavor": "\"As it turns out, they all have lasers too!\"",
+ "flavor": "「结果证明，它们也都有镭射！」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-3. +2 Power each time the opponent leaves a Droid's space",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1-3. <i-sb>+2 Power</i-sb> each time the opponent leaves a Droid's space."
+   "text": "<r-b>命中：</r-b>推动或拉动 1-3。对手每次离开无人机的所在格就<i-sb>+2 威力</i-sb>。"
   }
  ],
  "linked": {

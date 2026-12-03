@@ -1,6 +1,7 @@
 {
  "id": "022508",
  "name": "Magnificent",
+ "name_zh": "宏伟",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1-5 Concentration for +1 Power each",
-   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for +1 <i-sb>Power</i-sb> each.",
+   "text": "<r-b>命中，可选：</r-b> 支付 1-5 <i-sb>专注</i-sb> 为 +1 <i-sb>+1 威力</i-sb> 每.",
    "optional": true
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Spend 2 Concentration to Teleport to any space",
-   "text": "<bl-b>After, Optional:</bl-b> Spend 2 <i-sb>Concentration</i-sb> to Teleport to any space.",
+   "text": "<bl-b>可选，后置：</bl-b>支付 <i-sb>2 专注</i-sb>，瞬移至任意格。",
    "optional": true
   }
  ],

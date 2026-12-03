@@ -1,6 +1,7 @@
 {
  "id": "020580",
  "name": "Faceless Shadow",
+ "name_zh": "无面之影",
  "category": "Status Effect",
  "origin_crest": "<red-diamond>",
  "produced_by": "020505",
@@ -12,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "+4 Priority next beat.",
-   "text": "(+4 Priority next beat.)"
+   "text": "(+4 速度 下回合.)"
   }
  ],
  "target": "self",

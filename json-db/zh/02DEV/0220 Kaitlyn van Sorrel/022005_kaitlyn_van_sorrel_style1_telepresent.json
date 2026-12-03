@@ -1,6 +1,7 @@
 {
  "id": "022005",
  "name": "Telepresent",
+ "name_zh": "遥现",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Before",
    "condition": "",
    "effect": "Check range from that Wormhole's space, then withdraw that Wormhole",
-   "text": "<bl-b>Before, Optional:</bl-b> Check range from that <i-sb>Wormhole</i-sb>'s space, then withdraw that <i-sb>Wormhole</i-sb>.",
+   "text": "<bl-b>可选，前置：</bl-b>从该<i-sb>虫洞</i-sb>所在格检查距离，然后撤回该<i-sb>虫洞</i-sb>。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power per Wormhole withdrawn",
-   "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per <i-sb>Wormhole</i-sb> withdrawn."
+   "text": "<r-b>命中：</r-b>每撤回 1 个<i-sb>虫洞</i-sb>就<i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

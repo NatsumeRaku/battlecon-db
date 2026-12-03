@@ -1,6 +1,7 @@
 {
  "id": "020397",
  "name": "Hesitation",
+ "name_zh": "犹豫",
  "category": "Noncard Component",
  "kind": "Token",
  "shape": "Round",

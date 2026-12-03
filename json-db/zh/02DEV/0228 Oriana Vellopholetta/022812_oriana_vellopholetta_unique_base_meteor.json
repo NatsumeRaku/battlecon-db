@@ -1,6 +1,7 @@
 {
  "id": "022812",
  "name": "Meteor",
+ "name_zh": "星陨",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
-   "text": "You cannot be Pushed or Pulled."
+   "text": "你不能被推动或拉动。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "+X Range, X is your Chaos. (This increases both your maximum and minimum range.)",
-   "text": "<bl-b>Before:</bl-b> +X Range, X is your Chaos. (This increases both your maximum and minimum range.)"
+   "text": "<bl-b>前置：</bl-b> + 距离， 你的 . (本 你的 与 距离.)"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Regain 2 Magic",
-   "text": "Regain <i-sb>2 Magic</i-sb>."
+   "text": "回收 <i-sb>2 魔力</i-sb>。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "021205b",
  "name": "Acquisition Mode",
+ "name_zh": "获取模式",
  "category": "Form",
  "crest": "",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"I'll just take that, thank you, bye!\"",
+ "flavor": "「那我就拿走啦，谢谢，再见！」",
  "effects": [
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Energy for +2 Priority",
-   "text": "<o-b>Ante:</o-b> Spend <i-sb>3 Energy</i-sb> for <i-sb>+2 Priority</i-sb>."
+   "text": "<o-b>投注：</o-b>支付<i-sb>3 能量</i-sb>以获得<i-sb>+2 速度</i-sb>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 3 Energy",
-   "text": "<r-b>Hit:</r-b> Regain <i-sb>3 Energy</i-sb>."
+   "text": "<r-b>命中：</r-b>回收<i-sb>3 能量</i-sb>。"
   }
  ],
  "linked": {

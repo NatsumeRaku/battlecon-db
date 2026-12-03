@@ -1,6 +1,7 @@
 {
  "id": "020909",
  "name": "Burnout",
+ "name_zh": "耗竭",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "For each active Module you may spend 3 Force instead of trashing that Module",
-   "text": "<o-b>When you are stunned,</o-b> for each active <i>Module</i> you may spend 3 <i-sb>Force</i-sb> instead of trashing that <i>Module</i>."
+   "text": "<o-b>当你被眩晕时，</o-b> 为 每 生效 <i>模块</i> 你可以 支付 3 <i-sb>能量</i-sb> 作为代替 的 该 <i>模块</i>。"
   },
   {
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Trash an active Module for +2 Power",
-   "text": "<r-b>Hit, Optional:</r-b> Trash an active <i>Module</i> for <i-sb>+2 Power</i-sb>.",
+   "text": "<r-b>命中，可选：</r-b> 移除 1 个 生效 <i>模块</i>来<i-sb>+2 威力</i-sb>。",
    "optional": true
   }
  ],

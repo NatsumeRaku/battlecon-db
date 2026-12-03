@@ -1,6 +1,7 @@
 {
  "id": "022507",
  "name": "Petrifying",
+ "name_zh": "石化",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 3 Concentration to become Active Player",
-   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> to become Active Player.",
+   "text": "<g-b>可选，开始：</g-b>支付 <i-sb>3 专注</i-sb>，变为先手玩家。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 2 Concentration for Ignore Guard",
-   "text": "<r-b>Hit, Optional:</r-b> Spend 2 <i-sb>Concentration</i-sb> for Ignore Guard.",
+   "text": "<r-b>可选，命中：</r-b>支付<i-sb>2 专注</i-sb>以获得无视韧性。",
    "optional": true
   }
  ],

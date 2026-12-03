@@ -1,26 +1,27 @@
 {
  "id": "020101b",
  "name": "Crystal Gaze",
+ "name_zh": "晶化凝视",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Petrify is depleted",
-   "text": "<b>Setup:</b> All <i-sb>Petrify</i-sb> is depleted."
+   "text": "<b>初始设置：</b>消耗所有<i-sb>晶化</i-sb>。"
   },
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 6 Petrify to eliminate the Opponent",
-   "text": "<o-b>Ante:</o-b> Spend <i-sb>6 Petrify</i-sb> to eliminate the Opponent.",
+   "text": "<o-b>投注：</o-b>支付 <i-sb>6 晶化</i-sb>来消灭对手。",
    "background": "Orange Bar"
   },
   {
    "timing": "Recycle",
    "condition": "Range 1, you are not stunned",
    "effect": "Regain a Petrify",
-   "text": "<gy-b>Recycle, Range 1, you are not stunned:</gy-b> Regain a <i-sb>Petrify</i-sb>."
+   "text": "<gy-b>循环，距离 1,你未被眩晕：</gy-b>回收 <i-sb>1 晶化</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)",

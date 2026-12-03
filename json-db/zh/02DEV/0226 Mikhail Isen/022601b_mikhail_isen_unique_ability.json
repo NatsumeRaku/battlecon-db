@@ -1,32 +1,33 @@
 {
  "id": "022601b",
  "name": "Sealed Power",
+ "name_zh": "被封印的力量",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "3 Seals",
-   "text": "<b>Setup:</b> You have <i-sb>3 Seals</i-sb>."
+   "text": "<b>初始设置：</b>你拥有<i-sb>3</i-sb>。"
   },
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Use a Seal Token",
-   "text": "<o-b>Ante:</o-b> Use a <i-sb>Seal</i-sb> Token.",
+   "text": "<o-b>投注，限定：</o-b>使用 <i-sb>1 封印</i-sb>。",
    "background": "Orange Bar"
   },
   {
    "timing": "Reveal",
    "condition": "no Seal anted",
    "effect": "If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)",
-   "text": "<b>Reveal, no Seal anted:</b> If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)."
+   "text": "<b>展示， 无 投注：</b> 若 你 1 个 风格 比 '， 你的 风格 ( +0 与 执行 不 )."
   },
   {
    "timing": "End",
    "condition": "damage taken",
    "effect": "Regain a Seal",
-   "text": "<g-b>End, damage taken:</g-b> Regain a <i-sb>Seal</i-sb>."
+   "text": "<g-b>结束，受到伤害：</g-b>回收 <i-sb>1 封印</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)",

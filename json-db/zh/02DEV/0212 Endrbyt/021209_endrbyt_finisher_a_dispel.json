@@ -1,6 +1,7 @@
 {
  "id": "021209",
  "name": "Dispel",
+ "name_zh": "消除",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "7<initiative>*",
   "guard": 0
  },
- "flavor": "\"Choke detection warning!\"",
+ "flavor": "「窒息检测警告！」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers",
-   "text": "<r-b>Hit:</r-b> Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers."
+   "text": "<r-b>命中：</r-b>下回合，防止对手所有开始、前置、命中、伤害与后置触发。"
   }
  ],
  "linked": {

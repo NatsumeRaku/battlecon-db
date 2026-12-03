@@ -1,6 +1,7 @@
 {
  "id": "021407",
  "name": "Instanced",
+ "name_zh": "引证",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Reveal",
    "condition": "Duplicated active",
    "effect": "Clone has +2 Priority",
-   "text": "<g-b>Reveal, <i-sb>Duplicated</i-sb> active:</g-b> <i-sb>Clone</i-sb> has <i-sb>+2 Priority</i-sb>."
+   "text": "<g-b>展示，<i-sb>二重</i-sb> 生效：</g-b> <i-sb>克隆</i-sb>拥有<i-sb>+2 速度</i-sb>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance 1–2",
-   "text": "<bl-b>After:</bl-b> Advance 1–2."
+   "text": "<bl-b>后置：</bl-b>前进 1–2。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -1,6 +1,7 @@
 {
  "id": "021223",
  "name": "Leap",
+ "name_zh": "腾跃",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore your Style's printed Range",
-   "text": "Ignore your Style's printed Range."
+   "text": "无视你的风格的印刷距离。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Advance 3. Push or Pull 1-2",
-   "text": "<r-b>Hit:</r-b> Advance 3. Push or Pull 1-2."
+   "text": "<r-b>命中：</r-b>前进 3。推动或拉动 1-2。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "021510",
  "name": "Larceny",
+ "name_zh": "盗窃",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1. Advance 1. +3 Power if you advanced past the Opponent",
-   "text": "<bl-b>Before:</bl-b> Pull 1. Advance 1. <i-sb>+3 Power</i-sb> if you advanced past the Opponent."
+   "text": "<bl-b>前置：</bl-b>拉动 1。前进 1。若你前进越过对手，<i-sb>+3 威力</i-sb>。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Regain 2 Gold",
-   "text": "<r-b>Damage:</r-b> Regain 2 <i><i-sb>Gold</i-sb></i>."
+   "text": "<r-b>伤害：</r-b>回收<i><i-sb>2 金币</i-sb></i>。"
   }
  ],
  "source": "Official Card"

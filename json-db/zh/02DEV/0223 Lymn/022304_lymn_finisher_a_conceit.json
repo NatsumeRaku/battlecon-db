@@ -1,6 +1,7 @@
 {
  "id": "022304",
  "name": "Conceit",
+ "name_zh": "狂妄",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "6<initiative>",
   "guard": 0
  },
- "flavor": "\"Climb with me as high as your hope.\"",
+ "flavor": "「随我一同攀上与你希望同高之处。」",
  "effects": [
   {
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Avoid attacks",
-   "text": "<g-b>Start, Δ ≥ 3:</g-b> Avoid attacks."
+   "text": "<g-b>开始，Δ≥3：</g-b>回避攻击。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Chip Δ",
-   "text": "<g-b>End:</g-b> Chip Δ."
+   "text": "<g-b>结束：</g-b> 削命 Δ."
   }
  ],
  "linked": {

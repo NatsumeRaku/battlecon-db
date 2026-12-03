@@ -1,6 +1,7 @@
 {
  "id": "023007",
  "name": "Wandering",
+ "name_zh": "流浪",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1-2",
-   "text": "<r-b>Hit:</r-b> Pull 1-2."
+   "text": "<r-b>命中：</r-b>拉动 1-2。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Place an Environment face-down in an unoccupied space",
-   "text": "<r-b>Damage:</r-b> Place an <i>Environment</i> face-down in an unoccupied space."
+   "text": "<r-b>伤害：</r-b>在未被占据的一格背面朝上放置 1 个<i>环境</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

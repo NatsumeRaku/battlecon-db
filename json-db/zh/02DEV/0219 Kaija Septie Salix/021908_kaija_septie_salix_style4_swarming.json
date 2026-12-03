@@ -1,6 +1,7 @@
 {
  "id": "021908",
  "name": "Swarming",
+ "name_zh": "虫群",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 1",
    "effect": "Avoid attacks at Range 1",
-   "text": "<gy-b>Reveal, 1+ <i-sb>Insects</i-sb> in Discard Pile 1:</gy-b> Avoid attacks at Range 1."
+   "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 1：</gy-b>回避在距离 1 的攻击。"
   },
   {
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 2",
    "effect": "Avoid attacks at Range 2",
-   "text": "<gy-b>Reveal, 1+ <i-sb>Insects</i-sb> in Discard Pile 2:</gy-b> Avoid attacks at Range 2."
+   "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 2：</gy-b>回避距离 2 的攻击。"
   },
   {
    "timing": "End",
    "condition": "Range 1",
    "effect": "Deplete an Insect",
-   "text": "<g-b>End, Range 1:</g-b> Deplete an <i-sb>Insect</i-sb>."
+   "text": "<g-b>结束，距离 1：</g-b>消耗 <i-sb>1 飞虫</i-sb>。"
   }
  ],
  "source": "Official Card"

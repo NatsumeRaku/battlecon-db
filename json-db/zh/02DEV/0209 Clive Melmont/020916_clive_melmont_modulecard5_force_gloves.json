@@ -1,6 +1,7 @@
 {
  "id": "020916",
  "name": "Force Gloves",
+ "name_zh": "力场手套",
  "category": "Module Card",
  "crest": "",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"Here's something with a little extra oomph!\"",
+ "flavor": "「这个可有点额外冲劲！」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1",
-   "text": "<r-b>Hit:</r-b> Push 1."
+   "text": "<r-b>命中：</r-b>推动 1。"
   }
  ],
  "source": "Official Card"

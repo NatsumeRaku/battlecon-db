@@ -1,6 +1,7 @@
 {
  "id": "021219",
  "name": "Terrifying",
+ "name_zh": "恐怖",
  "category": "Style",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "+1 Power and Chip 1 for each time you Clashed",
-   "text": "<g-b>Start:</g-b> <i-sb>+1 Power</i-sb> and <b>Chip 1</b> for each time you Clashed."
+   "text": "<g-b>开始：</g-b>你每激斗过 1 次就<i-sb>+1 威力</i-sb>并<b>削命 1</b>。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1.",
+   "text": "<bl-b>可选，前置：</bl-b>前进或后退 1。",
    "optional": true
   }
  ],

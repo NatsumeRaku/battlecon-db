@@ -1,6 +1,7 @@
 {
  "id": "020406",
  "name": "Dimensional",
+ "name_zh": "次元",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent gains Stun Immunity",
-   "text": "<r-b>Hit:</r-b> The Opponent gains <b>Stun Immunity</b>."
+   "text": "<r-b>命中：</r-b>对手获得<b>眩晕免疫</b>。"
   },
   {
    "timing": "Hit",
    "condition": "Range 3",
    "effect": "+3 Power. Push or Pull 1",
-   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+3 Power</i-sb>. Push or Pull 1."
+   "text": "<r-b>命中，距离 3：</r-b><i-sb>+3 威力</i-sb>。推动或拉动 1。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space",
-   "text": "<g-b>End:</g-b> Teleport to any space."
+   "text": "<g-b>结束：</g-b>瞬移至任意一格。"
   }
  ],
  "source": "Official Card"

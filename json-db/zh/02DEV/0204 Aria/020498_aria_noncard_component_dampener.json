@@ -1,6 +1,7 @@
 {
  "id": "020498",
  "name": "Dampener",
+ "name_zh": "阻尼器",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

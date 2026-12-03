@@ -1,6 +1,7 @@
 {
  "id": "020704",
  "name": "Endless Vigil",
+ "name_zh": "无尽守夜",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": 0,
   "guard": 0
  },
- "flavor": "\"No rest for the wicked... no rest for me.\"",
+ "flavor": "「恶人不得安歇……我也不得安歇。」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 4",
-   "text": "<b>Armor 4</b>"
+   "text": "<b>护甲 4</b>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Deplete all Threat. For the rest of the duel, double Threat Bonuses from your UA. The next time you have 4+ Threat, you are eliminated",
-   "text": "<g-b>End:</g-b> Deplete all <i-sb>Threat</i-sb>. For the rest of the duel, double <i><i-sb>Threat</i-sb> Bonuses</i> from your UA. The next time you have 4+ <i><i-sb>Threat</i-sb></i>, you are eliminated."
+   "text": "<g-b>结束：</g-b>耗尽某一特性上的所有<i-sb>威胁</i-sb>. 本场对决剩余时间内， <i><i-sb>威胁</i-sb> </i> 从 你的 . 次 你拥有 4+ <i><i-sb>威胁</i-sb></i>， 你 ."
   }
  ],
  "linked": {

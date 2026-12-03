@@ -1,6 +1,7 @@
 {
  "id": "020504",
  "name": "Soul Trap",
+ "name_zh": "灵魂陷阱",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "2<initiative>",
   "guard": "<stun-shield>"
  },
- "flavor": "I'll add yours to my collection...",
+ "flavor": "我会把你的也收进收藏……",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>."
+   "text": "<b>眩晕免疫</b>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Mask",
-   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Mask</i-sb>."
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 假面</i-sb>。"
   }
  ],
  "linked": {

@@ -1,25 +1,26 @@
 {
  "id": "023001b",
  "name": "[blank]",
+ "name_zh": "[blank]",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Environment Markers",
-   "text": "<b>Setup:</b> You have all Environment Markers."
+   "text": "<b>初始设置：</b>你拥有所有环境标记。"
   },
   {
    "timing": "Reveal",
    "condition": "",
    "effect": "Perform the effects of each face-up Environment on the fighter occupying that Environment's space. Withdraw all face-up Environments. Flip all face-down Environments face-up",
-   "text": "<gy-b>Reveal:</gy-b> Perform the effects of each face-up Environment on the fighter occupying that Environment's space. Withdraw all face-up Environments. Flip all face-down Environments face-up."
+   "text": "<gy-b>展示：</gy-b>对每个正面朝上的环境，对其所在格上的斗士执行该环境的效果。撤回所有正面朝上的环境。翻转所有背面朝上的环境。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Place an Environment in a space without another Environment",
-   "text": "<bl-b>Before, Optional:</bl-b> Place an Environment in a space without another Environment.",
+   "text": "<bl-b>可选，前置：</bl-b>在没有其它环境的格放置 1 个环境。",
    "optional": true
   }
  ],

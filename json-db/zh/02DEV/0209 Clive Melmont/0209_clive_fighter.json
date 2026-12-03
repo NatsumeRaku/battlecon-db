@@ -1,8 +1,9 @@
 {
  "id": "0209",
  "name": "Clive",
+ "name_zh": "克莱夫",
  "category": "Fighter",
- "flavor": "I can fix that!",
+ "flavor": "「那个我能修！」",
  "source": "Official Card",
  "unique_ability": "Modular Systems",
  "mechanic_summary": "[blank]",

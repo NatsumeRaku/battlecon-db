@@ -1,6 +1,7 @@
 {
  "id": "021206b",
  "name": "Analysis Mode",
+ "name_zh": "分析模式",
  "category": "Form",
  "crest": "",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"I'll need to confiscate those relics for 'science'.\"",
+ "flavor": "「我试过解释这是怎么运作的，你懂的……」",
  "effects": [
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 2 Energy to add an Endrbyt Style from outside the game to your hand",
-   "text": "<o-b>Ante:</o-b> Spend <i-sb>2 Energy</i-sb> to add an Endrbyt Style from outside the game to your hand."
+   "text": "<o-b>投注：</o-b>支付<i-sb>2 能量</i-sb>，从游戏外将 1 张安德伯特风格加入你的手牌。"
   },
   {
    "timing": "When",
    "condition": "you take damage",
    "effect": "Regain 1 Energy per damage taken",
-   "text": "<p-b>When</p-b> you take damage, regain <i-sb>1 Energy</i-sb> per damage taken."
+   "text": "<p-b>当你受到伤害时，</p-b>每受到 1 伤害就回收<i-sb>1 能量</i-sb>。"
   }
  ],
  "linked": {

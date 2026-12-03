@@ -1,19 +1,20 @@
 {
  "id": "023201b",
  "name": "Artifice",
+ "name_zh": "炼器",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Artifacts are active",
-   "text": "<b>Setup:</b> All Artifacts are active."
+   "text": "<b>初始设置：</b>所有神器处于生效状态。"
   },
   {
    "timing": "When",
    "condition": "you are hit",
    "effect": "The opponent chooses an Artifact. Deactivate that Artifact",
-   "text": "<p-b>When you are hit,</p-b> the opponent chooses an Artifact. Deactivate that Artifact.",
+   "text": "<p-b>当你被命中时，</p-b>对手选择 1 个神器。使该神器失效。",
    "background": "Gray Bar"
   }
  ],

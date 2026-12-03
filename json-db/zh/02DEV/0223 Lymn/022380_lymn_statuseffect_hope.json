@@ -1,6 +1,7 @@
 {
  "id": "022380",
  "name": "Hope",
+ "name_zh": "希望",
  "category": "Status Effect",
  "origin_crest": "",
  "produced_by": "022301b",
@@ -12,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "+1 Priority",
-   "text": "(+1 Priority)"
+   "text": "（+1 速度）"
   }
  ],
  "target": "self",

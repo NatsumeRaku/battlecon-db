@@ -1,6 +1,7 @@
 {
  "id": "021704b",
  "name": "Zone Eater",
+ "name_zh": "噬域",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "5<initiative>",
   "guard": 0
  },
- "flavor": "\"The very land rises against you!\"",
+ "flavor": "「连这片大地都会起来反抗你！」",
  "effects": [
   {
    "timing": "Before",
    "condition": "",
    "effect": "Spend any amount of Growth. Regain 1 life and gain +1 Power per Growth spent",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Growth</i-sb>. Regain 1 life and gain <i-sb>+1 Power</i-sb> per <i-sb>Growth</i-sb> spent.",
+   "text": "<bl-b>前置，可选：</bl-b>支付任意数量的 <i-sb>生长</i-sb>。每支付 1 <i-sb>生长</i-sb>，回复 1 生命并获得 <i-sb>+1 威力</i-sb>。",
    "optional": true
   }
  ],

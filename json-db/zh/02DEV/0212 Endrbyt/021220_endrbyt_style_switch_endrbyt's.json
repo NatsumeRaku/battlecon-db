@@ -1,6 +1,7 @@
 {
  "id": "021220",
  "name": "Endrbyt's Switch",
+ "name_zh": "安德伯特之切换",
  "category": "Style",
  "style_class": "style_switch",
  "crest": "<purple-star>",
@@ -15,13 +16,13 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Spend Force equal to your life to replace your attack with your Finisher, remove this card from play, and pick up your Base",
-   "text": "<gy-b>Reveal:</gy-b> Spend <i-sb>Force</i-sb> equal to your life to replace your attack with your <i-sb>Finisher</i-sb>, remove this card from play, and pick up your <i-sb>Base</i-sb>."
+   "text": "<gy-b>展示：</gy-b>支付等于你生命的<i-sb>原力</i-sb>来将你的攻击替换为你的<i-sb>终结技</i-sb>，将本卡移出游戏，并拿起你的<i-sb>招式</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Regain a Force. You may flip both your Finisher and Mode to their reverse sides",
-   "text": "<g-b>End:</g-b> Regain a <i-sb>Force</i-sb>. You may flip both your <i-sb>Finisher</i-sb> and <i-sb>Mode</i-sb> to their reverse sides."
+   "text": "<g-b>结束：</g-b>回收<i-sb>1 原力</i-sb>。你可以翻转你的<i-sb>终结技</i-sb>与<i-sb>模式</i-sb>至背面。"
   }
  ],
  "source": "Official Card"

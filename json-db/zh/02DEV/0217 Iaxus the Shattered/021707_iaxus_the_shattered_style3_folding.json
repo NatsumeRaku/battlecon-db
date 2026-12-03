@@ -1,6 +1,7 @@
 {
  "id": "021707",
  "name": "Folding",
+ "name_zh": "折叠",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "Choose One",
    "effect": "Range 1: Push 1-5. Range 2+: Pull 1-2",
-   "text": "<r-b>Hit, Choose One:</r-b> Range 1: Push 1-5. Range 2+: Pull 1-2."
+   "text": "<r-b>命中，选择一项：</r-b>距离 1：推动 1-5。距离 2+：拉动 1-2。"
   }
  ],
  "source": "Official Card"

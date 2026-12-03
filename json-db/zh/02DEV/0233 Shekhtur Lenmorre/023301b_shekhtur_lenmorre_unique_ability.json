@@ -1,26 +1,27 @@
 {
  "id": "023301b",
  "name": "",
+ "name_zh": "[blank]",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "3 Malice. Deplete all remaining Malice",
-   "text": "<b>Setup:</b> You have <i-sb>3 Malice</i-sb>. Deplete all remaining <i-sb>Malice</i-sb>."
+   "text": "<b>初始设置：</b>你拥有<i-sb>3 恶意</i-sb>。消耗其余所有<i-sb>恶意</i-sb>。"
   },
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Use a Malice for +1 Priority",
-   "text": "<o-b>Ante:</o-b> Use a <i-sb>Malice</i-sb> for <i-sb>+1 Priority</i-sb>.",
+   "text": "<o-b>投注：</o-b>使用 1 个<i-sb>恶意</i-sb>以获得<i-sb>+1 速度</i-sb>。",
    "background": "Orange Bar"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Regain one Malice per damage dealt",
-   "text": "<r-b>Damage:</r-b> Regain one <i-sb>Malice</i-sb> per damage dealt."
+   "text": "<r-b>伤害：</r-b>每造成 1 伤害就回收 1 个<i-sb>恶意</i-sb>。"
   }
  ],
  "source": "Pending Verification",

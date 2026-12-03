@@ -1,6 +1,7 @@
 {
  "id": "021506",
  "name": "Hooked",
+ "name_zh": "勒索",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Retreat as far as possible",
-   "text": "<g-b>Start:</g-b> Retreat as far as possible."
+   "text": "<g-b>开始：</g-b>尽可能后退。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Pull 1 per damage dealt, as far as possible",
-   "text": "<r-b>Damage:</r-b> Pull 1 per damage dealt, as far as possible."
+   "text": "<r-b>伤害：</r-b>每造成 1 伤害就拉动 1。若你无法做到，则尽可能拉动。"
   }
  ],
  "source": "Official Card"

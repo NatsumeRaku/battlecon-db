@@ -1,6 +1,7 @@
 {
  "id": "022909",
  "name": "Cover",
+ "name_zh": "掩蔽",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Armor 2",
-   "text": "<bl-b>After:</bl-b> <b>Armor 2</b>."
+   "text": "<bl-b>后置：</bl-b><b>护甲 2</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

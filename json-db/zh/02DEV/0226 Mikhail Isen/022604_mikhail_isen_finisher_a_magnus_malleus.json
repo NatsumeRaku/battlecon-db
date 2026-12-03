@@ -1,6 +1,7 @@
 {
  "id": "022604",
  "name": "Magnus Malleus",
+ "name_zh": "巨锤",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "5<initiative>",
   "guard": 5
  },
- "flavor": "“No mortal may escape the reach of the Celestials—or of me.”",
+ "flavor": "「凡人无法触及天神之手——也无法触及我。」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any number of Seals for +3 Power each",
-   "text": "<r-b>Hit, Optional:</r-b> Spend any number of <i-sb>Seals</i-sb> for <i-sb>+3 Power</i-sb> each.",
+   "text": "<r-b>可选，命中：</r-b>支付任意数量的<i-sb>封印</i-sb>，每支付 1 就<i-sb>+3 威力</i-sb>。",
    "optional": true
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "021904b",
  "name": "Imago Emergence",
+ "name_zh": "成虫羽化",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "7<initiative>",
   "guard": 0
  },
- "flavor": "\"Even in death, there is new life.\"",
+ "flavor": "「即便死亡之中，也有新生。」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<b>Ignore Guard.</b>"
+   "text": "<b>无视韧性</b>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete all Insects. Place half the Insects depleted this way (round up) in your Discard 1",
-   "text": "<r-b>Hit:</r-b> Deplete all <i-sb>Insects</i-sb>. Place half the <i-sb>Insects</i-sb> depleted this way (<i>round up</i>) in your Discard 1."
+   "text": "<r-b>命中：</r-b>耗尽某一特性上的所有<i-sb>飞虫</i-sb>. 放置 <i-sb>飞虫</i-sb> 消耗 本 (<i>向上</i>) 在 你的 弃置 1."
   }
  ],
  "linked": {

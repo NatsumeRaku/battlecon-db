@@ -1,6 +1,7 @@
 {
  "id": "022305",
  "name": "Surreal",
+ "name_zh": "离奇",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 0-Δ",
-   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 0-Δ.",
+   "text": "<bl-b>可选，后置：</bl-b>前进或后退 0-Δ。",
    "optional": true
   }
  ],

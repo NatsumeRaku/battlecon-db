@@ -1,6 +1,7 @@
 {
  "id": "021412",
  "name": "Duplicated",
+ "name_zh": "复制",
  "category": "Clone Card",
  "crest": "",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "When",
    "condition": "Clone is stunned",
    "effect": "Gaspar becomes stunned and suffers Chip 2",
-   "text": "<p-b>When</p-b> <i-sb>Clone</i-sb> is stunned, Gaspar becomes stunned and suffers <i-sb>Chip 2</i-sb>."
+   "text": "<p-b>当</p-b><i-sb>克隆</i-sb>被眩晕时，加斯帕被眩晕并承受<i-sb>削命 2</i-sb>。"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (any damage taken by Clone will stun it, unless it has Stun Immunity)",
-   "text": "<b>Vulnerable</b> (any damage taken by <i-sb>Clone</i-sb> will stun it, unless it has <b>Stun Immunity</b>)"
+   "text": "<b>易伤</b>（<i-sb>克隆</i-sb>受到的任意伤害都会使其眩晕，除非它拥有<b>眩晕免疫</b>）"
   },
   {
    "timing": "Before",
    "condition": "Gaspar stunned",
    "effect": "Your range becomes N/A",
-   "text": "<bl-b>Before, Gaspar stunned:</bl-b> Your range becomes N/A."
+   "text": "<bl-b>前置，加斯帕被眩晕：</bl-b>你的距离变为 N/A。"
   }
  ],
  "source": "Official Card (TTS Mod)"

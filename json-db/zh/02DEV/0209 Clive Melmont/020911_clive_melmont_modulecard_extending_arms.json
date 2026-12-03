@@ -1,6 +1,7 @@
 {
  "id": "020911",
  "name": "Extending Arms",
+ "name_zh": "延展手臂",
  "category": "Module Card",
  "crest": "",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"If you can imagine it, you can reach it!\"",
+ "flavor": "“只有想不到，没有抓不到！”",
  "effects": [
   {
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",
-   "text": "<bl-b>Before:</bl-b> Pull 1."
+   "text": "<bl-b>前置：</bl-b>拉动 1。"
   }
  ],
  "source": "Official Card"

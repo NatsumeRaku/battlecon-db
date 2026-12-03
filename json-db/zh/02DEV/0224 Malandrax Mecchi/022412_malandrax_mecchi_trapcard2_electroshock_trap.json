@@ -1,21 +1,22 @@
 {
  "id": "022412",
  "name": "Electroshock Trap",
+ "name_zh": "电击陷阱",
  "category": "Trap Card",
  "stats": {},
- "flavor": "\"What a shocking turn of events...\"",
+ "flavor": "「真是令人震惊的转折……」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "The Opponent enters the center space of the arena",
-   "text": "<p-b>Trigger:</p-b> The Opponent enters the center space of the arena."
+   "text": "<p-b>触发：</p-b>对手进入竞技场中央格。"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "+2 Power. The Opponent has -2 Power",
-   "text": "<b>Spring:</b> <i-sb>+2 Power</i-sb>. The Opponent has <i-sb>-2 Power</i-sb>."
+   "text": "<b>触发效果：</b><i-sb>+2 威力</i-sb>。对手获得<i-sb>-2 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

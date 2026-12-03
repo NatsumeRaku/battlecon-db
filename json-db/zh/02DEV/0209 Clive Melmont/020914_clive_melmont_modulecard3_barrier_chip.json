@@ -1,6 +1,7 @@
 {
  "id": "020914",
  "name": "Barrier Chip",
+ "name_zh": "屏障芯片",
  "category": "Module Card",
  "crest": "",
  "stats": {
@@ -9,7 +10,7 @@
   "priority": "N/A",
   "guard": "+1"
  },
- "flavor": "\"I won't let anything get to me!\"",
+ "flavor": "“我不会让任何东西影响到我！”",
  "effects": [],
  "source": "Official Card"
 }

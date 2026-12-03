@@ -1,6 +1,7 @@
 {
  "id": "022806",
  "name": "Galaxy Conduit",
+ "name_zh": "银河通道",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "4<initiative>",
   "guard": 0
  },
- "flavor": "“Behold, my true form!”",
+ "flavor": "「看啊，我真正的形态！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<i-sb>Ignore Guard</i-sb>"
+   "text": "<i-sb>无视韧性</i-sb>"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Regain all Magic",
-   "text": "<bl-b>After:</bl-b> Regain all <i-sb>Magic</i-sb>."
+   "text": "<bl-b>后置：</bl-b>回收所有<i-sb>魔力</i-sb>。"
   }
  ],
  "linked": {

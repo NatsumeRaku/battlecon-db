@@ -1,26 +1,27 @@
 {
  "id": "020901b",
  "name": "Modular Systems",
+ "name_zh": "模块化系统",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Modules are inactive",
-   "text": "<b>Setup:</b> All Modules are inactive."
+   "text": "<b>初始设置：</b>所有模块处于失效状态。"
   },
   {
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Module",
-   "text": "<o-b>Limited Ante:</o-b> Activate a Module.",
+   "text": "<o-b>限定投注：</o-b>激活 1 个模块。",
    "background": "Orange Bar"
   },
   {
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Modules",
-   "text": "<p-b>When you are stunned,</p-b> trash all active Modules.",
+   "text": "<p-b>当你被眩晕时，</p-b>移除所有生效的模块。",
    "background": "Gray Bar"
   }
  ],

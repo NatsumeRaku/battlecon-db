@@ -1,6 +1,7 @@
 {
  "id": "022407",
  "name": "Plotting",
+ "name_zh": "谋划",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",
-   "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
+   "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "You may set one additional Trap",
-   "text": "<g-b>End:</g-b> Next beat, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>."
+   "text": "<g-b>结束：</g-b>下回合，当你设置 1 张<i-sb>陷阱</i-sb>时，你可以额外设置 1 张<i-sb>陷阱</i-sb>。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "022504",
  "name": "Astral Barrier",
+ "name_zh": "星界障壁",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "7<initiative>",
   "guard": 3
  },
- "flavor": "\"Focus, Marmelee, focus!\"",
+ "flavor": "「专注，玛玫莉，专注！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 2, Ignore Guard",
-   "text": "<b>Armor 2</b>, <b>Ignore Guard</b>."
+   "text": "<b>护甲 2</b>，<b>无视韧性</b>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Regain all Concentration",
-   "text": "<bl-b>After:</bl-b> Regain all <i-sb>Concentration</i-sb>."
+   "text": "<bl-b>后置：</bl-b>回收所有<i-sb>专注</i-sb>。"
   }
  ],
  "linked": {

@@ -1,6 +1,7 @@
 {
  "id": "021882",
  "name": "Cannon Follow-Up",
+ "name_zh": "手炮跟进",
  "category": "Status Effect",
  "origin_crest": "",
  "produced_by": "021810",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, you have \"Before: Advance 1-2.\"",
-   "text": "(Next beat, you have \"Before: Advance 1-2.\")"
+   "text": "(下回合， 你拥有 \"之前： 前进 1-2.\")"
   }
  ],
  "target": "self",

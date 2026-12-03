@@ -1,6 +1,7 @@
 {
  "id": "021812",
  "name": "Ironstar",
+ "name_zh": "钢星",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>"
+   "text": "<b>眩晕免疫</b>"
   },
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "The Opponent cannot Advance past you",
-   "text": "The Opponent cannot Advance past you."
+   "text": "对手不能前进越过你。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have Armor 2",
-   "text": "<r-b>Hit:</r-b> Next beat, you have <b>Armor 2</b>."
+   "text": "<r-b>命中：</r-b>在下个回合中，你拥有<b>护甲 2</b>。"
   }
  ],
  "source": "Official Card"

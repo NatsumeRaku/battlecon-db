@@ -1,6 +1,7 @@
 {
  "id": "020407",
  "name": "Photovoltaic",
+ "name_zh": "光电",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Withdraw any number of Droids for +1 Power each",
-   "text": "<r-b>Hit, Optional:</r-b> Withdraw any number of <i-sb>Droids</i-sb> for <i-sb>+1 Power</i-sb> each.",
+   "text": "<r-b>命中，可选：</r-b> 撤回 任意数量的 <i-sb>无人机</i-sb>来<i-sb>+1 威力</i-sb> 每.",
    "optional": true
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Place a Droid in your space",
-   "text": "<g-b>End, Optional:</g-b> Place a <i-sb>Droid</i-sb> in your space.",
+   "text": "<g-b>结束，可选：</g-b>将<i-sb>无人机</i-sb>放置在你所在格。",
    "optional": true
   }
  ],

@@ -1,24 +1,25 @@
 {
  "id": "023212",
  "name": "Battlefist",
+ "name_zh": "战斗拳套",
  "category": "Artifact Card",
  "crest": "<red-diamond>",
  "stats": {
   "power": "+1"
  },
- "flavor": "“It packs a lot of punch!”",
+ "flavor": "「这一拳可够劲！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "+2 Power",
-   "text": "<i-sb>POWER +1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>."
+   "text": "<i-sb>威力 +1</i-sb>\n<i-sb>◆过载：</i-sb><i-sb>+2 威力</i-sb>，<i-sb>无视护甲</i-sb>。"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",
-   "text": "<i-sb>POWER +1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>."
+   "text": "<i-sb>威力 +1</i-sb>\n<i-sb>◆过载：</i-sb> <i-sb>+2 威力</i-sb>，<i-sb>无视护甲</i-sb>。"
   }
  ],
  "source": "Official Card"

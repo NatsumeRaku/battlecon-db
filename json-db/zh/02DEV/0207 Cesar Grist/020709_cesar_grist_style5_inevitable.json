@@ -1,6 +1,7 @@
 {
  "id": "020709",
  "name": "Inevitable",
+ "name_zh": "必然",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<b>Ignore Guard</b>"
+   "text": "<b>无视韧性</b>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2 next beat",
-   "text": "<r-b>Hit:</r-b> <b>Armor 2</b> next beat."
+   "text": "<r-b>命中：</r-b> <b>护甲 2</b> 下回合."
   }
  ],
  "source": "Official Card"

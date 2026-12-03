@@ -1,6 +1,7 @@
 {
  "id": "021706",
  "name": "Minimized",
+ "name_zh": "极微",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "When",
    "condition": "[blank]",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b> and <b>Armor 2</b>."
+   "text": "<b>眩晕免疫</b>与<b>护甲 2</b>。"
   },
   {
    "timing": "When",
    "condition": "[blank]",
    "effect": "Armor 2",
-   "text": "<b>Stun Immunity</b> and <b>Armor 2</b>."
+   "text": "<b>眩晕免疫</b>与<b>护甲 2</b>。"
   }
  ],
  "source": "Official Card"

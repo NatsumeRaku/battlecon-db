@@ -1,6 +1,7 @@
 {
  "id": "022707",
  "name": "Spiking",
+ "name_zh": "射钉",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Place 1 or 2 Gel into different spaces behind the Opponent for +1 Power each",
-   "text": "<r-b>Hit, Optional:</r-b> Place <i-sb>1</i-sb> or <i-sb>2 Gel</i-sb> into different spaces behind the Opponent for <i-sb>+1 Power</i-sb> each.",
+   "text": "<r-b>命中：</r-b>放置 1 或 <i-sb>2 凝胶</i-sb>到对手身后的不同格中，每放置 <i-sb>1 凝胶</i-sb>就 <i-sb>+1 威力</i-sb>。",
    "optional": true
   }
  ],

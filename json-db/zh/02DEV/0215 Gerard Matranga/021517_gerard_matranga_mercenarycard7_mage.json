@@ -1,18 +1,19 @@
 {
  "id": "021517",
  "name": "Mage",
+ "name_zh": "法师",
  "category": "Mercenary Card",
  "crest": "",
  "stats": {
   "gold_cost": 2
  },
- "flavor": "\"That's not nearly enough to cover the meteor spell... how about a buff, poor boy?\"",
+ "flavor": "“这钱可不够来一个陨星呢……来个增益怎么样，穷小子？”",
  "effects": [
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Gold for +1 Power and +1 Priority",
-   "text": "<o-b>Ante:</o-b> Spend 3 <i><i-sb>Gold</i-sb></i> for <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+   "text": "<o-b>投注：</o-b>支付<i><i-sb>3 金币</i-sb></i>以获得<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   }
  ],
  "source": "Official Card"

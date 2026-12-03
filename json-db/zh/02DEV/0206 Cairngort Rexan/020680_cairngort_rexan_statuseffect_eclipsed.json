@@ -1,6 +1,7 @@
 {
  "id": "020680",
  "name": "Eclipsed",
+ "name_zh": "晦蚀",
  "category": "Status Effect",
  "origin_crest": "<star8-beta>",
  "produced_by": "020604b",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.",
-   "text": "(For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.)"
+   "text": "(本场对决剩余时间内， 对手' 风格 拥有 +0 距离， +0 威力， +0 速度， 与 +0 韧性 作为代替 的 印刷 .)"
   }
  ],
  "target": "opponent",

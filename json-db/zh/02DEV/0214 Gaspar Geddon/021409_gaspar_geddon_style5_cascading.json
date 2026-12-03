@@ -1,6 +1,7 @@
 {
  "id": "021409",
  "name": "Cascading",
+ "name_zh": "串联",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Teleport or Shift Clone to any unoccupied space",
-   "text": "<bl-b>Before:</bl-b> Teleport or Shift <i-sb>Clone</i-sb> to any unoccupied space."
+   "text": "<bl-b>前置：</bl-b>将<i-sb>克隆</i-sb>瞬移至任意格，或将克隆转移至任意未占据格。"
   }
  ],
  "source": "Official Card (TTS Mod)"

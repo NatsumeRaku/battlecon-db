@@ -1,18 +1,19 @@
 {
  "id": "021513",
  "name": "Brawler",
+ "name_zh": "打手",
  "category": "Mercenary Card",
  "crest": "",
  "stats": {
   "gold_cost": 3
  },
- "flavor": "\"Back off, I'm next! Let me at 'em! I've been waiting for this!\"",
+ "flavor": "“你滚开，我是下一个！让我干掉他们！我已经等好久了！”",
  "effects": [
   {
    "timing": "After",
    "condition": "[blank]",
    "effect": "Chip 1",
-   "text": "<bl-b>After, Range 1~2:</bl-b> <b>Chip 1</b>."
+   "text": "<bl-b>后置，距离 1~2：</bl-b><b>削命 1</b>。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "020110",
  "name": "Gaze",
+ "name_zh": "凝视",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "Ignore Guard"
+   "text": "无视韧性"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Petrify. You cannot regain additional Petrify during this beat",
-   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Petrify</i-sb>. You cannot regain additional <i-sb>Petrify</i-sb> during this beat."
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 晶化</i-sb>;你无法在本回合回收额外的<i-sb>晶化</i-sb>。"
   }
  ],
  "source": "Official Card"

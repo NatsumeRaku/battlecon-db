@@ -1,6 +1,7 @@
 {
  "id": "022406",
  "name": "Leading",
+ "name_zh": "引领",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "The Opponent chooses to be Pushed or Pulled 1",
-   "text": "<g-b>Start:</g-b> The Opponent chooses to be Pushed or Pulled 1."
+   "text": "<g-b>开始：</g-b>对手选择被推动或拉动 1。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent chooses to be Pushed or Pulled 1",
-   "text": "<r-b>Hit:</r-b> The Opponent chooses to be Pushed or Pulled 1."
+   "text": "<r-b>命中：</r-b>对手选择被推动或拉动 1。"
   }
  ],
  "source": "Official Card"

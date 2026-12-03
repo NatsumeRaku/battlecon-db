@@ -1,13 +1,18 @@
 {
  "id": "0223",
  "name": "Lymn",
+ "name_zh": "灵牧",
  "category": "Fighter",
  "source": "Official Card",
  "unique_ability": "Dreamscape Madness",
+ "unique_ability_zh": "疯梦狂域",
  "mechanic_summary": "[blank]",
  "special_mechanic": "Disparity",
+ "special_mechanic_zh": "差异",
  "full_name": "Lymn",
+ "full_name_zh": "灵牧",
  "title": "Dream Within a Dream",
+ "title_zh": "梦中之梦",
  "fighting_styles": "",
  "level": "",
  "component_list": [

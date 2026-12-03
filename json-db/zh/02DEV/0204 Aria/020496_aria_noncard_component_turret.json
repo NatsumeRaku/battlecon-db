@@ -1,6 +1,7 @@
 {
  "id": "020496",
  "name": "Turret",
+ "name_zh": "防卫塔",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

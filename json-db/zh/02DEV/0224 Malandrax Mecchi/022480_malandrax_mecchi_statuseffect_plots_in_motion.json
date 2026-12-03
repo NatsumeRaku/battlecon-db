@@ -1,6 +1,7 @@
 {
  "id": "022480",
  "name": "Plots in Motion",
+ "name_zh": "计谋进行中[待核]",
  "category": "Status Effect",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "022407",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, when you set a Trap, you may set one additional Trap.",
-   "text": "(Next beat, when you set a Trap, you may set one additional Trap.)"
+   "text": "（下回合，当你设置 1 张陷阱时，你可以额外设置 1 张陷阱。）"
   }
  ],
  "target": "self",

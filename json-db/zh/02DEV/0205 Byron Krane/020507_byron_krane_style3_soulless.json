@@ -1,6 +1,7 @@
 {
  "id": "020507",
  "name": "Soulless",
+ "name_zh": "无魂",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,25 +15,25 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. Prevent all incoming damage",
-   "text": "<b>Stun Immunity</b>. Prevent all incoming damage."
+   "text": "<b>眩晕免疫</b>。防止所有即将受到的伤害。"
   },
   {
    "timing": "Reveal",
    "condition": "Range 1",
    "effect": "+2 Power",
-   "text": "<gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>."
+   "text": "<gy-b>展示，距离 1：</gy-b><i-sb>+2 威力</i-sb>，<b>削命 2</b>。"
   },
   {
    "timing": "Reveal",
    "condition": "Range 1",
    "effect": "Chip 2",
-   "text": "<gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>."
+   "text": "<gy-b>展示，距离 1：</gy-b><i-sb>+2 威力</i-sb>，<b>削命 2</b>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Deplete a Mask. You are eliminated if you could not",
-   "text": "<g-b>End:</g-b> Deplete a <i-sb>Mask</i-sb>. You are eliminated if you could not."
+   "text": "<g-b>结束：</g-b>消耗 1 个<i-sb>假面</i-sb>。若无法做到，你被消灭。"
   }
  ],
  "source": "Official Card"

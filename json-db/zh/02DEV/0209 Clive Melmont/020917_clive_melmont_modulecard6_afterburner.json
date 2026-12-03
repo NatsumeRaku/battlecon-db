@@ -1,6 +1,7 @@
 {
  "id": "020917",
  "name": "Afterburner",
+ "name_zh": "加力燃烧室",
  "category": "Module Card",
  "crest": "",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"This seems like a great idea!\"",
+ "flavor": "“这似乎是个好主意！”",
  "effects": [
   {
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",
-   "text": "<bl-b>After:</bl-b> Retreat 1."
+   "text": "<bl-b>后置：</bl-b>后退 1。"
   }
  ],
  "source": "Official Card"

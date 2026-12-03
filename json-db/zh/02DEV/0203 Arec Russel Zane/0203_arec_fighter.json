@@ -1,8 +1,9 @@
 {
  "id": "0203",
  "name": "Arec",
+ "name_zh": "艾瑞克",
  "category": "Fighter",
- "flavor": "\"You're about to be out-voted!\"",
+ "flavor": "「你就要被投票赶下台了！」",
  "source": "Official Card",
  "unique_ability": "Subtle Influence",
  "mechanic_summary": "",

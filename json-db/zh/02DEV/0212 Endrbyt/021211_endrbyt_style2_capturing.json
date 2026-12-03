@@ -1,6 +1,7 @@
 {
  "id": "021211",
  "name": "Capturing",
+ "name_zh": "捕获",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Spend 3 Energy to Pull 3",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend 3 <i-sb>Energy</i-sb> to Pull 3.",
+   "text": "<bl-b>可选，前置：</bl-b>支付<i-sb>3 能量</i-sb>来拉动 3。",
    "optional": true
   }
  ],

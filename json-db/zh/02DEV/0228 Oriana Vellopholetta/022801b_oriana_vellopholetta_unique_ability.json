@@ -1,26 +1,27 @@
 {
  "id": "022801b",
  "name": "Chaos Magic",
+ "name_zh": "混沌魔法",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "Place 6 Magic in your supply, and the remaining 4 in depletion",
-   "text": "<b>Setup:</b> Place <i-sb>6 Magic</i-sb> in your supply, and the remaining 4 in depletion."
+   "text": "<b>初始设置：</b>将<i-sb>6 魔力</i-sb>放入你的供应区，其余 4 个放入消耗区。"
   },
   {
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend any amount of Magic and/or Force. Your Chaos is the amount spent",
-   "text": "<o-b>Limited Ante:</o-b> Spend any amount of <i-sb>Magic</i-sb> and/or Force. Your Chaos is the amount spent.",
+   "text": "<o-b>限定投注：</o-b>支付任意数量的<i-sb>魔力</i-sb>和／或原力。你的混沌等于支付的总量。",
    "background": "Orange Bar"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Magic",
-   "text": "<r-b>Hit:</r-b> Regain <i-sb>2 Magic</i-sb>."
+   "text": "<r-b>命中：</r-b>回收<i-sb>2 魔力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)",

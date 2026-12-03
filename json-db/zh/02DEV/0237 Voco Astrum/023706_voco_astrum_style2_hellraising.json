@@ -1,6 +1,7 @@
 {
  "id": "023706",
  "name": "Hellraising",
+ "name_zh": "喧哗",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2. Armor 2 if you are on a Zombie after this movement",
-   "text": "<g-b>Start:</g-b> Retreat 1-2. <b>Armor 2</b> if you are on a <i-sb>Zombie</i-sb> after this movement."
+   "text": "<g-b>开始：</g-b>后退 1-2。<b>护甲 2</b> 若 你 在 1 个 <i-sb>1 丧尸</i-sb> 之后 本 ."
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Place a Zombie in any space",
-   "text": "<g-b>End:</g-b> Place a <i-sb>Zombie</i-sb> in any space."
+   "text": "<g-b>结束：</g-b>将 <i-sb>1 丧尸</i-sb>放置到任意格。"
   }
  ],
  "source": "Official Card"

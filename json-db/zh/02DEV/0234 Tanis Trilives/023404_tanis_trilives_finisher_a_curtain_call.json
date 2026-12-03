@@ -1,6 +1,7 @@
 {
  "id": "023404",
  "name": "Curtain Call",
+ "name_zh": "谢幕",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "5<initiative>",
   "guard": 0
  },
- "flavor": "\"Thank you, ladies and gentlemen, on behalf of our whole crew—and most especially our esteemed actors!\"",
+ "flavor": "「女士们先生们，感谢各位，代表我们全体剧组——尤其是我们尊敬的演员们！」",
  "effects": [
   {
    "timing": "Before",
    "condition": "",
    "effect": "+4 Power per adjacent Puppet",
-   "text": "<bl-b>Before:</bl-b> <i-sb>+4 Power</i-sb> per adjacent <i-sb>Puppet</i-sb>."
+   "text": "<bl-b>前置：</bl-b> <i-sb>+4 威力</i-sb> 每 相邻 <i-sb>木偶</i-sb>。"
   }
  ],
  "linked": {

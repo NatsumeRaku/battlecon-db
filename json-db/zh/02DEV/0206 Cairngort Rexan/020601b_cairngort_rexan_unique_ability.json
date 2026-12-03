@@ -1,32 +1,33 @@
 {
  "id": "020601b",
  "name": "Cairngort's Curse",
+ "name_zh": "凯恩戈特的诅咒[待核]",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Curses are depleted",
-   "text": "<b>Setup:</b> All <i-sb>Curses</i-sb> are depleted."
+   "text": "<b>初始设置：</b>所有<i-sb>诅咒</i-sb>处于消耗状态。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "[Opponent] Ante: Use a Curse to give Rexan +1 Priority and Armor 1",
-   "text": "[Opponent] Ante: Use a <i-sb>Curse</i-sb> to give Rexan <i-sb>+1 Priority</i-sb> and <b>Armor 1</b>."
+   "text": "【对手】投注：使用 1 个<i-sb>诅咒</i-sb>使雷克森获得<i-sb>+1 速度</i-sb>与<b>护甲 1</b>。"
   },
   {
    "timing": "When",
    "condition": "you are hit",
    "effect": "If no Curses were anted, regain a Curse. If you could not (due to having all Curses already), Chip 2",
-   "text": "<p-b>When you are hit,</p-b> if no <i-sb>Curses</i-sb> were anted, regain a <i-sb>Curse</i-sb>. If you could not (due to having all <i-sb>Curses</i-sb> already), <b>Chip 2</b>.",
+   "text": "<p-b>当你被命中时，</p-b>若未投注任何<i-sb>诅咒</i-sb>，回收 1 个<i-sb>诅咒</i-sb>。若无法做到（因已持有全部<i-sb>诅咒</i-sb>），<b>削命 2</b>。",
    "background": "Gray Bar"
   },
   {
    "timing": "Recycle",
    "condition": "you were not hit and you did not hit any Opponent",
    "effect": "Regain all anted Curses",
-   "text": "<gy-b>Recycle, you were not hit and you did not hit any Opponent:</gy-b> Regain all anted <i-sb>Curses</i-sb>."
+   "text": "<gy-b>循环，你未被命中且未命中任何对手：</gy-b>回收所有已投注的<i-sb>诅咒</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)",

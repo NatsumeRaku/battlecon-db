@@ -1,6 +1,7 @@
 {
  "id": "023208",
  "name": "Maintenance",
+ "name_zh": "维护",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "Armor 3",
-   "text": "<g-b>Reveal, 2+ <i-sb>Artifacts</i-sb> inactive:</g-b> <b>Armor 3</b>."
+   "text": "<g-b>展示，2+失效<i-sb>神器</i-sb>：</g-b><b>护甲 3</b>"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-2",
-   "text": "<bl-b>After:</bl-b> Retreat 1-2."
+   "text": "<bl-b>后置：</bl-b>后退 1-2。"
   }
  ],
  "source": "Official Card"

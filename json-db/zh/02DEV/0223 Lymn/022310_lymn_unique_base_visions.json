@@ -1,6 +1,7 @@
 {
  "id": "022310",
  "name": "Visions",
+ "name_zh": "景象",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Before",
    "condition": "Δ ≥ 2",
    "effect": "Advance 1-2",
-   "text": "<bl-b>Before, Δ ≥ 2:</bl-b> Advance 1-2."
+   "text": "<bl-b>前置，Δ≥2：</bl-b>前进 1-2。"
   },
   {
    "timing": "Hit",
    "condition": "Δ ≥ 4",
    "effect": "+2 Power",
-   "text": "<r-b>Hit, Δ ≥ 4:</r-b> <i-sb>+2 Power</i-sb>."
+   "text": "<r-b>命中，Δ≥4：</r-b><i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Push or Pull 1-2",
-   "text": "<r-b>Damage:</r-b> Push or Pull 1-2."
+   "text": "<r-b>伤害：</r-b>推动或拉动 1-2。"
   }
  ],
  "source": "Official Card"

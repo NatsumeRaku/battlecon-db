@@ -1,18 +1,19 @@
 {
  "id": "023214",
  "name": "Shield Prism",
+ "name_zh": "护盾棱镜",
  "category": "Artifact Card",
  "crest": "<red-diamond>",
  "stats": {
   "guard": "+3"
  },
- "flavor": "“It's not over yet!”",
+ "flavor": "「还没结束呢！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. You cannot be Pushed or Pulled",
-   "text": "<i-sb>GUARD +3</i-sb>\n<i-sb>◆Overcharge:</i-sb> <b>Stun Immunity</b>. You cannot be Pushed or Pulled."
+   "text": "<i-sb>韧性 +3</i-sb>\n<i-sb>◆过载：</i-sb><b>眩晕免疫</b>。你不能被推动或拉动。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "023095",
  "name": "Earth Wall",
+ "name_zh": "大地之墙",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

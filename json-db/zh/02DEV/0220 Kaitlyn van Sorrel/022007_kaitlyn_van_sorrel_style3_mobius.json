@@ -1,6 +1,7 @@
 {
  "id": "022007",
  "name": "Mobius",
+ "name_zh": "莫比乌斯",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Withdraw a Wormhole adjacent to the Opponent for +1 Power and Push or Pull 2",
-   "text": "<r-b>Hit, Optional:</r-b> Withdraw a <i-sb>Wormhole</i-sb> adjacent to the Opponent for <i-sb>+1 Power</i-sb> and Push or Pull 2.",
+   "text": "<r-b>可选，命中：</r-b>撤回 1 个与对手相邻的<i-sb>虫洞</i-sb>以获得<i-sb>+1 威力</i-sb>并推动或拉动 2。",
    "optional": true
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "022207",
  "name": "Invocation",
+ "name_zh": "乞灵",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Deactivate a Familiar for Armor 2",
-   "text": "<g-b>Start, Optional:</g-b> Deactivate a <i>Familiar</i> for <b>Armor 2</b>.",
+   "text": "<g-b>可选，开始：</g-b> 停用 1 个 <i>使魔</i>来<b>护甲 2</b>。",
    "optional": true
   },
   {
    "timing": "Before",
    "condition": "[blank]",
    "effect": "-2 Power",
-   "text": "<bl-b>Before, 2+ damage taken:</bl-b> <i-sb>-2 Power</i-sb>."
+   "text": "<bl-b>之前， 2+ 伤害 ：</bl-b> <i-sb>-2 威力</i-sb>。"
   }
  ],
  "source": "Official Card"

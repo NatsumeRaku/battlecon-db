@@ -1,32 +1,33 @@
 {
  "id": "020401b",
  "name": "Support Droids",
+ "name_zh": "支援无人机",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Droid Marker in your space. The remaining Droids are in your supply",
-   "text": "<b>Setup:</b> Place a Droid Marker in your space. The remaining Droids are in your supply."
+   "text": "<b>初始设置：</b>在你的所在格放置 1 个无人机标记。其余无人机在你的供应区。"
   },
   {
    "timing": "When",
    "condition": "you are hit",
    "effect": "If the Opponent is on or adjacent to the Dampener, Armor 1",
-   "text": "<p-b>When you are hit,</p-b> if the Opponent is on or adjacent to the <i-sb>Dampener</i-sb>, <b>Armor 1</b>.",
+   "text": "<p-b>当你被命中时，</p-b>若对手位于<i-sb>阻尼器</i-sb>所在格或相邻格，获得<b>护甲 1</b>。",
    "background": "Gray Bar"
   },
   {
    "timing": "Reveal",
    "condition": "Opponent on or adjacent to Magnetron",
    "effect": "+1 Priority",
-   "text": "<gy-b>Reveal, Opponent on or adjacent to <i-sb>Magnetron</i-sb>:</gy-b> <i-sb>+1 Priority</i-sb>."
+   "text": "<gy-b>展示，对手位于<i-sb>磁控管</i-sb>所在格或相邻格：</gy-b><i-sb>+1 速度</i-sb>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Chip 1",
-   "text": "<r-b>Hit, Opponent on or adjacent to <i-sb>Turret</i-sb>:</r-b> <b>Chip 1</b>."
+   "text": "<r-b>命中，对手位于<i-sb>防卫塔</i-sb>所在格或相邻格：</r-b><b>削命 1</b>。"
   }
  ],
  "source": "Official Card (TTS Mod)",

@@ -1,8 +1,9 @@
 {
  "id": "0204",
  "name": "Aria",
+ "name_zh": "阿莉娅",
  "category": "Fighter",
- "flavor": "\"As it turns out, they all have lasers too!\"",
+ "flavor": "「结果证明，它们也都有镭射！」",
  "source": "Official Card",
  "unique_ability": "Support Droids",
  "special_mechanic": "Droid/Dampener/Magnetron/Turret/Dampening Droid",

@@ -1,6 +1,7 @@
 {
  "id": "020999",
  "name": "Clive",
+ "name_zh": "克莱夫",
  "category": "Noncard Component",
  "kind": "Standup",
  "shape": "Arch",

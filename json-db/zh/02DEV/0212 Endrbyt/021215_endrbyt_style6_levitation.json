@@ -1,6 +1,7 @@
 {
  "id": "021215",
  "name": "Levitation",
+ "name_zh": "悬浮",
  "category": "Style",
  "crest": "<black-spade>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 2 Energy to Close 2",
-   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> to Close 2.",
+   "text": "<g-b>可选，开始：</g-b>支付<i-sb>2 能量</i-sb>来逼近 2。",
    "optional": true
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Spend 1 Energy to Retreat 1-2",
-   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Retreat 1-2.",
+   "text": "<bl-b>可选，后置：</bl-b>支付<i-sb>1 能量</i-sb>来后退 1-2。",
    "optional": true
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "020505",
  "name": "Faceless",
+ "name_zh": "无面",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 4. +4 Priority next beat",
-   "text": "<r-b>Hit:</r-b> <b>Armor 4</b>. <i-sb>+4 Priority</i-sb> next beat."
+   "text": "<r-b>命中：</r-b><b>护甲 4</b>。在下个回合中 <i-sb>+4 速度</i-sb>。"
   }
  ],
  "source": "Official Card"

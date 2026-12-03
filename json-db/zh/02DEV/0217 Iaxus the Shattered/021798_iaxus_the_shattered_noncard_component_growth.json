@@ -1,6 +1,7 @@
 {
  "id": "021798",
  "name": "Growth",
+ "name_zh": "生长",
  "category": "Noncard Component",
  "kind": "Counter",
  "shape": "Pentagon",

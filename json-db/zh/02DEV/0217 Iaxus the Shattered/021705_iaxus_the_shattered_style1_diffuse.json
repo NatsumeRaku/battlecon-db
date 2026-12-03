@@ -1,6 +1,7 @@
 {
  "id": "021705",
  "name": "Diffuse",
+ "name_zh": "漫散",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1-2."
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "022008",
  "name": "Illimitable",
+ "name_zh": "无限",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "you were hit",
    "effect": "+2 Power, Advance or Retreat 1–2, and Ignore Armor",
-   "text": "<bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>, Advance or Retreat 1–2, and <b>Ignore Armor</b>."
+   "text": "<bl-b>前置，你被命中：</bl-b><i-sb>+2 威力</i-sb>，前进或后退 1–2，且<b>无视护甲</b>。"
   },
   {
    "timing": "End",
    "condition": "Choose One",
    "effect": "Advance 1. Next beat, +2 Priority. / Retreat 1. Next beat, +2 Power",
-   "text": "<g-b>End, Choose One:</g-b> Advance 1. Next beat, <i-sb>+2 Priority</i-sb>. / Retreat 1. Next beat, <i-sb>+2 Power</i-sb>."
+   "text": "<g-b>结束，选择一项：</g-b>前进 1。下回合，<i-sb>+2 速度</i-sb>。／后退 1。下回合，<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

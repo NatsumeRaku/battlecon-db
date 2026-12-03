@@ -1,6 +1,7 @@
 {
  "id": "020905",
  "name": "Megaton",
+ "name_zh": "兆吨",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat as far as possible",
-   "text": "<r-b>Hit:</r-b> Retreat as far as possible."
+   "text": "<r-b>命中：</r-b>尽可能后退。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -1,6 +1,7 @@
 {
  "id": "021408",
  "name": "Replicated",
+ "name_zh": "重复",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "After",
    "condition": "Duplicated inactive, Clone's space unoccupied",
    "effect": "Activate Duplicated and move the Base from this attack to it. Clone becomes an allied fighter that performs the Duplicated Attack Pair after this Attack Step ends",
-   "text": "<bl-b>After, <i-sb>Duplicated</i-sb> inactive, <i-sb>Clone</i-sb>'s space unoccupied:</bl-b> Activate <i-sb>Duplicated</i-sb> and move the Base from this attack to it. <i-sb>Clone</i-sb> becomes an allied fighter that performs the <i-sb>Duplicated</i-sb> Attack Pair after this Attack Step ends."
+   "text": "<bl-b>之后， <i-sb>二重</i-sb> 失效， <i-sb>克隆</i-sb>所在格未被占据：</bl-b>激活<i-sb>二重</i-sb> 与 招式 从 本 攻击 它. <i-sb>克隆</i-sb> 变为 1 个 该 <i-sb>二重</i-sb> 攻击 之后 本 攻击 ."
   }
  ],
  "source": "Official Card (TTS Mod)"

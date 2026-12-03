@@ -1,6 +1,7 @@
 {
  "id": "020308",
  "name": "Perceptional",
+ "name_zh": "感知",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Use an Influence (even if you anted another Influence this beat). The used Influence cannot be regained this beat",
-   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Influence</i-sb> <i>(even if you anted another <i-sb>Influence</i-sb> this beat)</i>. The used <i-sb>Influence</i-sb> cannot be regained this beat.",
+   "text": "<g-b>可选，开始：</g-b>使用<i-sb>1 影响</i-sb><i>（即使你本回合已投注另一枚<i-sb>影响</i-sb>）</i>。使用过的<i-sb>影响</i-sb>本回合不能回收。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1",
-   "text": "<r-b>Hit, Optional:</r-b> Pull 1.",
+   "text": "<r-b>可选，命中：</r-b>拉动 1。",
    "optional": true
   }
  ],

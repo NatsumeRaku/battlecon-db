@@ -1,8 +1,9 @@
 {
  "id": "0207",
  "name": "Cesar",
+ "name_zh": "塞萨尔",
  "category": "Fighter",
- "flavor": "\"I will not waver.\"",
+ "flavor": "「我绝不动摇。」",
  "source": "Official Card",
  "unique_ability": "Threat Level",
  "mechanic_summary": "[blank]",

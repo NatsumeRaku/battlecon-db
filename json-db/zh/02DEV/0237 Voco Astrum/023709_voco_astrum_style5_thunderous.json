@@ -1,6 +1,7 @@
 {
  "id": "023709",
  "name": "Thunderous",
+ "name_zh": "雷鸣",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Place a Zombie in your space. If you did, Advance 2",
-   "text": "<g-b>Start:</g-b> Place a <i-sb>Zombie</i-sb> in your space. If you did, Advance 2."
+   "text": "<g-b>开始：</g-b>将 <i-sb>1 丧尸</i-sb>放置到你的所在格。若你如此做，前进 2。"
   },
   {
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-2",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
+   "text": "<r-b>命中：</r-b>推动 1-2。",
    "optional": true
   }
  ],

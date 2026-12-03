@@ -1,6 +1,7 @@
 {
  "id": "021504",
  "name": "Winfall",
+ "name_zh": "天降横财",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "5<initiative>",
   "guard": 0
  },
- "flavor": "\"Time to cash out!\"",
+ "flavor": "「是时候兑现了！」",
  "effects": [
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",
-   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Gold. +1 Power per Gold you have",
-   "text": "<r-b>Hit:</r-b> Regain 2 <i><i-sb>Gold</i-sb></i>. <i-sb>+1 Power</i-sb> per <i><i-sb>Gold</i-sb></i> you have."
+   "text": "<r-b>命中：</r-b>回收<i><i-sb>2 金币</i-sb></i>。<i-sb>+1 威力</i-sb>，每拥有<i><i-sb>1 金币</i-sb></i>。"
   }
  ],
  "linked": {

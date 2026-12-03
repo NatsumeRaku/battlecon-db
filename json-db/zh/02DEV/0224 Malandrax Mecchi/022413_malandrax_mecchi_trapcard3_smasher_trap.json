@@ -1,21 +1,22 @@
 {
  "id": "022413",
  "name": "Smasher Trap",
+ "name_zh": "冲击陷阱",
  "category": "Trap Card",
  "stats": {},
- "flavor": "\"I promise you this one's a real hit!\"",
+ "flavor": "「我保证这个一定打得很实在！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "The Opponent concludes their attack, having not moved this beat",
-   "text": "<p-b>Trigger:</p-b> The Opponent concludes their attack, having not moved this beat."
+   "text": "<p-b>触发：</p-b>对手结束其攻击，且本回合未移动。"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Inflict 2 damage",
-   "text": "<b>Spring:</b> Inflict 2 damage."
+   "text": "<b>触发效果：</b>造成 2 伤害。"
   }
  ],
  "source": "Official Card (TTS Mod)"

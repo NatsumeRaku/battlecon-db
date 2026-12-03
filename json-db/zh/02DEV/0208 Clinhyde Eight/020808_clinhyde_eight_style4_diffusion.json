@@ -1,6 +1,7 @@
 {
  "id": "020808",
  "name": "Diffusion",
+ "name_zh": "弥散",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2. Chip 2 if the Opponent is on an edge of the arena",
-   "text": "<r-b>Hit:</r-b> Push 1-2. <b>Chip 2</b> if the Opponent is on an edge of the arena."
+   "text": "<r-b>命中：</r-b>推动 1-2。<b>削命 2</b> 若 对手 在 1 个 边缘 的 竞技场."
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Deactivate a Stim",
-   "text": "<r-b>Damage:</r-b> Deactivate a <i-sb>Stim</i-sb>."
+   "text": "<r-b>伤害：</r-b> 停用 1 个 <i-sb>刺激剂</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Close as far as possible",
-   "text": "<g-b>End:</g-b> Close as far as possible."
+   "text": "<g-b>结束：</g-b>尽可能逼近。"
   }
  ],
  "source": "Official Card"

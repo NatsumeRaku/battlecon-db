@@ -1,6 +1,7 @@
 {
  "id": "022708",
  "name": "Tentacular",
+ "name_zh": "触须",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2. Withdraw all Gel in the Opponent's space",
-   "text": "<r-b>Hit:</r-b> Push 1-2. Withdraw all <i-sb>Gel</i-sb> in the Opponent's space."
+   "text": "<r-b>命中：</r-b>推动 1-2。撤回对手所在格中的所有<i-sb>凝胶</i-sb>。"
   }
  ],
  "source": "Official Card"

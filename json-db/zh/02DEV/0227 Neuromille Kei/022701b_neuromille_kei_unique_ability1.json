@@ -1,32 +1,33 @@
 {
  "id": "022701b",
  "name": "Gelatinous Form",
+ "name_zh": "凝胶形态",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Gel is in your supply",
-   "text": "<b>Setup:</b> All <i-sb>Gel</i-sb> is in your supply."
+   "text": "<b>初始设置：</b>所有<i-sb>凝胶</i-sb>在你的供应区。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Gel: Unlike other Markers, multiple Gel may occupy the same space",
-   "text": "<i-sb>Gel</i-sb>: Unlike other Markers, multiple <i-sb>Gel</i-sb> may occupy the same space."
+   "text": "<i-sb>凝胶</i-sb>：与其它标记不同，多个<i-sb>凝胶</i-sb>可占据同一格。"
   },
   {
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place 1-2 Gel into different spaces between you and the Opponent for +0~1 Range each",
-   "text": "<o-b>Limited Ante:</o-b> Place 1-<i-sb>2 Gel</i-sb> into different spaces between you and the Opponent for <i-sb>+0~1 Range</i-sb> each.",
+   "text": "<o-b>限定投注：</o-b>在你与对手之间的不同格放置 1-<i-sb>2 凝胶</i-sb>，每放置 1 个就<i-sb>+0~1 距离</i-sb>。",
    "background": "Orange Bar"
   },
   {
    "timing": "Whenever",
    "condition": "you enter a space with Gel",
    "effect": "Withdraw 1 Gel from that space",
-   "text": "<p-b>Whenever you enter a space with Gel,</p-b> withdraw <i-sb>1 Gel</i-sb> from that space.",
+   "text": "<p-b>每当</p-b>你进入有凝胶的格时，从该格撤回<i-sb>1 凝胶</i-sb>。",
    "background": "Gray Bar"
   }
  ],

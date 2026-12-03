@@ -1,21 +1,22 @@
 {
  "id": "022411",
  "name": "Alarm Trap",
+ "name_zh": "告警陷阱",
  "category": "Trap Card",
  "stats": {},
- "flavor": "\"I predicted this would come in handy!\"",
+ "flavor": "「我早料到这会派上用场！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "The Opponent enters a space adjacent to you",
-   "text": "<p-b>Trigger:</p-b> The Opponent enters a space adjacent to you."
+   "text": "<p-b>触发：</p-b>对手进入与你相邻的格。"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Retreat 1-3. Avoid attacks at Range 3+",
-   "text": "<b>Spring:</b> Retreat 1-3. Avoid attacks at Range 3+."
+   "text": "<b>触发效果：</b>后退 1-3。回避距离 3+ 的攻击。"
   }
  ],
  "source": "Official Card (TTS Mod)"

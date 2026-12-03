@@ -1,6 +1,7 @@
 {
  "id": "022980",
  "name": "Double Tap",
+ "name_zh": "双发快射",
  "category": "Status Effect",
  "origin_crest": "<star8-beta>",
  "produced_by": "022904b",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "You may specify two consecutive numbers for your Target Lock.",
-   "text": "(You may specify two consecutive numbers for your Target Lock.)"
+   "text": "(你可以 2 为 你的 .)"
   }
  ],
  "target": "self",

@@ -1,6 +1,7 @@
 {
  "id": "020204b",
  "name": "Empire Divider",
+ "name_zh": "帝国斩断",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,31 +10,31 @@
   "priority": "4<initiative>",
   "guard": "<stun-shield>"
  },
- "flavor": "\"A worthy challenge, but a fool none the less!\"",
+ "flavor": "「值得称道的挑战，不过仍是个蠢货！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 4",
-   "text": "<b>Armor 4</b>, <b>Stun Immunity</b>"
+   "text": "<b>护甲 4</b>，<b>眩晕免疫</b>"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Armor 4</b>, <b>Stun Immunity</b>"
+   "text": "<b>护甲 4</b>，<b>眩晕免疫</b>"
   },
   {
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power and Priority bonuses from Chivalry",
-   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
+   "text": "<gy-b>展示：</gy-b>取消来自<i-sb>骑士精神</i-sb>的威力与速度强化。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Chivalry",
-   "text": "<r-b>Hit:</r-b> Regain all <i-sb>Chivalry</i-sb>."
+   "text": "<r-b>命中：</r-b>回收所有<i-sb>骑士精神</i-sb>。"
   }
  ],
  "linked": {

@@ -1,6 +1,7 @@
 {
  "id": "020806",
  "name": "Shock",
+ "name_zh": "震撼",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 3+. (If you cannot move at least 3 spaces, don't move at all.)",
-   "text": "<bl-b>Before:</bl-b> Advance or Retreat 3+. <i>(If you cannot move at least 3 spaces, don't move at all.)</i>"
+   "text": "<bl-b>前置：</bl-b> 前进 或 后退 3+. <i>(若你无法做到 在 最少 3 格， 在 所有.)</i>"
   },
   {
    "timing": "Hit",
    "condition": "Range 1",
    "effect": "Ignore Guard",
-   "text": "<r-b>Hit, Range 1:</r-b> <b>Ignore Guard</b>."
+   "text": "<r-b>命中，距离 1：</r-b><b>无视韧性</b>。"
   }
  ],
  "source": "Official Card"

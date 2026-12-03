@@ -1,6 +1,7 @@
 {
  "id": "021498",
  "name": "Clone",
+ "name_zh": "克隆",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

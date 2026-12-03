@@ -1,6 +1,7 @@
 {
  "id": "021807",
  "name": "Warded",
+ "name_zh": "招架",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Start",
    "condition": "Reactive Player",
    "effect": "+2 Guard",
-   "text": "<g-b>Start, Reactive Player:</g-b> <i-sb>+2 Guard</i-sb>, <b>Armor 1</b>."
+   "text": "<g-b>开始，后手玩家：</g-b><i-sb>+2 韧性</i-sb>，<b>护甲 1</b>。"
   },
   {
    "timing": "Start",
    "condition": "Reactive Player",
    "effect": "Armor 1",
-   "text": "<g-b>Start, Reactive Player:</g-b> <i-sb>+2 Guard</i-sb>, <b>Armor 1</b>."
+   "text": "<g-b>开始，后手玩家：</g-b><i-sb>+2 韧性</i-sb>，<b>护甲 1</b>。"
   },
   {
    "timing": "Hit",
    "condition": "Active Player",
    "effect": "+1 Power. The Opponent Discards a Base",
-   "text": "<r-b>Hit, Active Player:</r-b> <i-sb>+1 Power</i-sb>. The Opponent Discards a Base."
+   "text": "<r-b>命中，先手玩家：</r-b><i-sb>+1 威力</i-sb>。对手弃置 1 张招式。"
   }
  ],
  "source": "Official Card"

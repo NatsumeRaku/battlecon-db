@@ -1,6 +1,7 @@
 {
  "id": "020207",
  "name": "Gestalt",
+ "name_zh": "全力",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",
-   "text": "<b>Ignore Armor</b>"
+   "text": "<b>无视护甲</b>"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
-   "text": "You cannot be Pushed or Pulled."
+   "text": "你不能被推动或拉动。"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<g-b>Start, Optional:</g-b> Advance 1.",
+   "text": "<g-b>可选，开始：</g-b>前进 1。",
    "optional": true
   }
  ],

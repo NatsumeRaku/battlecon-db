@@ -1,6 +1,7 @@
 {
  "id": "020409",
  "name": "Ionic",
+ "name_zh": "离子",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Reveal",
    "condition": "you are on Turret",
    "effect": "+2 Power",
-   "text": "<gy-b>Reveal, you are on <i-sb>Turret</i-sb>:</gy-b> <i-sb>+2 Power</i-sb>."
+   "text": "<gy-b>展示， 你 在 <i-sb></i-sb>：</gy-b> <i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1 toward Magnetron. Otherwise, Push or Pull 1-2 if the Opponent is on Magnetron",
-   "text": "<g-b>Start:</g-b> Push or Pull 1 toward <i-sb>Magnetron</i-sb>. Otherwise, Push or Pull 1-2 if the Opponent is on <i-sb>Magnetron</i-sb>."
+   "text": "<g-b>开始：</g-b> 推动 或 拉动 1 朝 <i-sb></i-sb>. 否则， 推动 或 拉动 1-2 若 对手 在 <i-sb></i-sb>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Shift a Droid 1",
-   "text": "<bl-b>After, Optional:</bl-b> Shift a <i-sb>Droid</i-sb> 1.",
+   "text": "<bl-b>后置，可选：</bl-b> 移动 1 个 <i-sb>无人机</i-sb> 1.",
    "optional": true
   }
  ],

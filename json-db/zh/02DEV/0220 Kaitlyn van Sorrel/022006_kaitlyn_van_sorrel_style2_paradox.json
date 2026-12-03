@@ -1,6 +1,7 @@
 {
  "id": "022006",
  "name": "Paradox",
+ "name_zh": "悖论",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Whenever",
    "condition": "the Opponent would Advance or Retreat",
    "effect": "They do the other instead",
-   "text": "<p-b>Whenever</p-b> the Opponent would Advance or Retreat, they do the other instead."
+   "text": "<p-b>每当</p-b>对手将要前进或后退时，改为执行另一项。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Place a Wormhole in your space. Retreat 1",
-   "text": "<g-b>End:</g-b> Place a <i-sb>Wormhole</i-sb> in your space. Retreat 1."
+   "text": "<g-b>结束：</g-b>在你的所在格放置 1 个<i-sb>虫洞</i-sb>。后退 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

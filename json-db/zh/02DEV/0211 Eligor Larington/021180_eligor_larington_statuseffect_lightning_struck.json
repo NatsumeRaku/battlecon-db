@@ -1,6 +1,7 @@
 {
  "id": "021180",
  "name": "Lightning Struck",
+ "name_zh": "雷霆一击[待核]",
  "category": "Status Effect",
  "origin_crest": "<star8-beta>",
  "produced_by": "021104b",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot move next beat.",
-   "text": "(The Opponent cannot move next beat.)"
+   "text": "（下回合对手不能移动。）"
   }
  ],
  "target": "opponent",

@@ -1,6 +1,7 @@
 {
  "id": "022906",
  "name": "Cybernetic",
+ "name_zh": "赛博",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2",
-   "text": "<r-b>Hit:</r-b> <b>Armor 2</b>."
+   "text": "<r-b>命中：</r-b><b>护甲 2</b>"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Push or Pull 1–2",
-   "text": "<r-b>Damage, Optional:</r-b> Push or Pull 1–2.",
+   "text": "<r-b>可选，伤害：</r-b>推动或拉动 1–2。",
    "optional": true
   }
  ],

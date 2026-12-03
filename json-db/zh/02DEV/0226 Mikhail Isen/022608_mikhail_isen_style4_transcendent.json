@@ -1,6 +1,7 @@
 {
  "id": "022608",
  "name": "Transcendent",
+ "name_zh": "超然",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Before",
    "condition": "3+ damage taken:",
    "effect": "+3 Power",
-   "text": "<bl-b>Before, 3+ damage taken:</bl-b> <i-sb>+3 Power</i-sb>."
+   "text": "<bl-b>前置，受到 3+伤害：</bl-b><i-sb>+3 威力</i-sb>"
   }
  ],
  "source": "Official Card"

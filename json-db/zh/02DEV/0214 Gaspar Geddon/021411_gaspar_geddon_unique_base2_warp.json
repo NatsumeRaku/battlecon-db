@@ -1,6 +1,7 @@
 {
  "id": "021411",
  "name": "Warp",
+ "name_zh": "翘曲",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Duplicated (inactive): Teleport to Clone's space. If you did, place Clone in the space you left. If you moved past the Opponent, avoid attacks",
-   "text": "<g-b>Start:</g-b> Duplicated (inactive): Teleport to <i-sb>Clone</i-sb>'s space. If you did, place <i-sb>Clone</i-sb> in the space you left. If you moved past the Opponent, avoid attacks."
+   "text": "<g-b>开始：</g-b> 二重 (失效)： 瞬移 <i-sb>克隆</i-sb>'s 格. 若如此， 放置 <i-sb>克隆</i-sb> 在 格 你 . 若 你 越过 对手， 回避 攻击."
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Duplicated (active): Advance or Retreat Gaspar 1~2. Advance or Retreat Clone 1~2",
-   "text": "<bl-b>Before:</bl-b> Duplicated (active): Advance or Retreat Gaspar 1~2. Advance or Retreat <i-sb>Clone</i-sb> 1~2."
+   "text": "<bl-b>前置：</bl-b>二重生效：加斯帕前进或后退 1~2。<i-sb>克隆</i-sb>前进或后退 1~2。"
   }
  ],
  "source": "Official Card"

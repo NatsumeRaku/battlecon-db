@@ -1,6 +1,7 @@
 {
  "id": "020599",
  "name": "Byron",
+ "name_zh": "拜伦",
  "category": "Noncard Component",
  "kind": "Standup",
  "shape": "Arch",

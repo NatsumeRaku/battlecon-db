@@ -1,6 +1,7 @@
 {
  "id": "020310",
  "name": "Hex",
+ "name_zh": "恶咒",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "",
    "condition": "",
    "effect": "This attack's Range is 1~6 and cannot be modified by any other effect or your Style",
-   "text": "This attack's Range is 1~6 and cannot be modified by any other effect or your Style."
+   "text": "本攻击的距离为 1~6，且不会被其它任何效果或你的风格改变。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent gains Stun Immunity",
-   "text": "<r-b>Hit:</r-b> the Opponent gains <b>Stun Immunity</b>."
+   "text": "<r-b>命中：</r-b>对手获得<b>眩晕免疫</b>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1. Regain an Influence",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1. Regain an Influence."
+   "text": "<r-b>命中：</r-b> 推动 或 拉动 1. 回收 1 个 ."
   }
  ],
  "source": "Official Card"

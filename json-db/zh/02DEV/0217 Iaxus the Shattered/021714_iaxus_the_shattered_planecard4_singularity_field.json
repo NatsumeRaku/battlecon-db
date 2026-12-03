@@ -1,6 +1,7 @@
 {
  "id": "021714",
  "name": "Singularity Field",
+ "name_zh": "奇点场",
  "category": "Plane Card",
  "crest": "",
  "stats": {},
@@ -9,13 +10,13 @@
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "+0~1 Range",
-   "text": "<i-sb>+0~1 Range</i-sb>."
+   "text": "<i-sb>+0~1 距离</i-sb>。"
   },
   {
    "timing": "When",
    "condition": "Rift, 5+ Growth",
    "effect": "Your Range becomes 1~6*. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "Your Range becomes 1~6*. Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+   "text": "你的 距离 变为 1~6*. 消耗 所有 <i><i-sb>生长</i-sb></i>. 移除 本 <i>位面</i>. 激活 1 个 <i>位面</i>。"
   }
  ],
  "source": "Official Card"

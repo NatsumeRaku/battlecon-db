@@ -1,6 +1,7 @@
 {
  "id": "022798",
  "name": "Gel",
+ "name_zh": "凝胶",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

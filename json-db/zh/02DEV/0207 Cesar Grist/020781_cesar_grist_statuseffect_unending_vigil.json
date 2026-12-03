@@ -1,6 +1,7 @@
 {
  "id": "020781",
  "name": "Unending Vigil",
+ "name_zh": "不休守夜",
  "category": "Status Effect",
  "origin_crest": "<star8-alpha>",
  "produced_by": "020704",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Double Threat bonuses from your UA. When you have 4+ Threat, you are eliminated.",
-   "text": "(Double Threat bonuses from your UA. When you have 4+ Threat, you are eliminated.)"
+   "text": "（你的 特技 的威胁加成翻倍。当你拥有 4+ 威胁时，你被消灭。）"
   }
  ],
  "target": "self",

@@ -1,6 +1,7 @@
 {
  "id": "020807",
  "name": "Toxic",
+ "name_zh": "激毒",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Double the stats on active Stims (not their Rush effects)",
-   "text": "<gy-b>Reveal:</gy-b> Double the stats on active <i-sb>Stims</i-sb> (not their Rush effects)."
+   "text": "<gy-b>展示：</gy-b> 在 生效 <i-sb>刺激剂</i-sb> (不 )."
   },
   {
    "timing": "Start",
    "condition": "2+ active Stims",
    "effect": "Close 3",
-   "text": "<g-b>Start, 2+ active <i-sb>Stims</i-sb>:</g-b> Close 3."
+   "text": "<g-b>开始， 2+ 生效 <i-sb>刺激剂</i-sb>：</g-b> 逼近 3."
   }
  ],
  "source": "Official Card"

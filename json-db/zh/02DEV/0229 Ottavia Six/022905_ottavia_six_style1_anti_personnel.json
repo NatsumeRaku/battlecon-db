@@ -1,6 +1,7 @@
 {
  "id": "022905",
  "name": "Anti-Personnel",
+ "name_zh": "对人",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (opponents ignore your Guard and Armor)",
-   "text": "<i>Vulnerable</i> (opponents ignore your Guard and Armor)"
+   "text": "脆弱<i>(对手无视你的韧性与护甲)</i>"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1–3, as far as possible in the chosen direction",
-   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1–3, as far as possible in the chosen direction.",
+   "text": "<g-b>结束，可选：</g-b> 前进 或 后退 1–3， 尽可能 在 .",
    "optional": true
   }
  ],

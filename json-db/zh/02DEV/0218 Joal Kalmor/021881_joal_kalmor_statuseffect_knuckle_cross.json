@@ -1,6 +1,7 @@
 {
  "id": "021881",
  "name": "Knuckle Cross",
+ "name_zh": "交叉指虎",
  "category": "Status Effect",
  "origin_crest": "",
  "produced_by": "021813",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent is Vulnerable.",
-   "text": "(Next beat, the Opponent is Vulnerable.)"
+   "text": "(下回合， 对手 .)"
   }
  ],
  "target": "opponent",

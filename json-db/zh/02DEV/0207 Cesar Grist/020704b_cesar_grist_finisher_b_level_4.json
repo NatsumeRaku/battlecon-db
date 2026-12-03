@@ -1,6 +1,7 @@
 {
  "id": "020704b",
  "name": "Level 4 Protocol",
+ "name_zh": "等级4协议",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "11<initiative>",
   "guard": "<stun-shield>"
  },
- "flavor": "\"Don't underestimate me, child.\"",
+ "flavor": "「别小看我，孩子。」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity (You can't be stunned, even by the Start trigger on your UA.)",
-   "text": "<b>Stun Immunity</b> <i>(You can't be stunned, even by the Start trigger on your UA.)</i>"
+   "text": "<b>眩晕免疫</b> <i>(你 可以' 被 被眩晕， 通过 开始 在 你的 .)</i>"
   }
  ],
  "linked": {

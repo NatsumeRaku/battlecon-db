@@ -1,26 +1,27 @@
 {
  "id": "020801b",
  "name": "Powersuit",
+ "name_zh": "强化服",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Stims are inactive",
-   "text": "<b>Setup:</b> All Stims are inactive."
+   "text": "<b>初始设置：</b>所有刺激剂处于失效状态。"
   },
   {
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Stim. Perform the Rush trigger on that Stim",
-   "text": "<o-b>Limited Ante:</o-b> Activate a Stim. Perform the Rush trigger on that Stim.",
+   "text": "<o-b>限定投注：</o-b>激活 1 种刺激剂。执行该刺激剂的充能触发。",
    "background": "Orange Bar"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Perform the Sustain trigger on each active Stim",
-   "text": "<g-b>End:</g-b> Perform the Sustain trigger on each active Stim."
+   "text": "<g-b>结束：</g-b>对每种生效的刺激剂执行其维持触发。"
   }
  ],
  "source": "Official Card (TTS Mod)",

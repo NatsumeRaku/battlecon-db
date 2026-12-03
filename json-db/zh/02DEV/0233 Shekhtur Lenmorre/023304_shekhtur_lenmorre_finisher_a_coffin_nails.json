@@ -1,6 +1,7 @@
 {
  "id": "023304",
  "name": "Coffin Nails",
+ "name_zh": "收殓千钉",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "Ignore Guard."
+   "text": "无视韧性。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "For the rest of the duel, Ignore Guard and Ignore Armor",
-   "text": "<r-b>Damage:</r-b> For the rest of the duel, Ignore Guard and Ignore Armor."
+   "text": "<r-b>伤害：</r-b>本场对决剩余时间内，无视韧性与无视护甲。"
   }
  ],
  "linked": {

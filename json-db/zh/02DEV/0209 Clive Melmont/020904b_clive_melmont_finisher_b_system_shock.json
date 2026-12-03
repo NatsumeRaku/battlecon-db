@@ -1,6 +1,7 @@
 {
  "id": "020904b",
  "name": "System Shock",
+ "name_zh": "系统震荡",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "7<initiative>",
   "guard": 0
  },
- "flavor": "\"Ummm... maybe it's time for Plan B...\"",
+ "flavor": "「嗯……也许该用 B 计划了……」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<b>Ignore Guard</b>"
+   "text": "<b>无视韧性</b>。"
   },
   {
    "timing": "Start",
    "condition": "no Modules in play",
    "effect": "+5 Power",
-   "text": "<g-b>Start, no Modules in play:</g-b> <i-sb>+5 Power</i-sb>."
+   "text": "<g-b>开始， 无 模块 在 ：</g-b> <i-sb>+5 威力</i-sb>。"
   }
  ],
  "linked": {

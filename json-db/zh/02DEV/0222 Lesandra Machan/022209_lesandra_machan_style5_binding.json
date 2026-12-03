@@ -1,6 +1,7 @@
 {
  "id": "022209",
  "name": "Binding",
+ "name_zh": "魔缚",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "[blank]",
    "effect": "+2 Power",
-   "text": "<bl-b>Before, Opponent moved:</bl-b> <i-sb>+2 Power</i-sb> and regain 1 life."
+   "text": "<bl-b>前置，对手移动过：</bl-b><i-sb>+2 威力</i-sb>并回复 1 生命。"
   },
   {
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Regain 1 life",
-   "text": "<bl-b>Before, Opponent moved:</bl-b> <i-sb>+2 Power</i-sb> and regain 1 life."
+   "text": "<bl-b>前置，对手移动过：</bl-b><i-sb>+2 威力</i-sb>并回复 1 生命。"
   }
  ],
  "source": "Official Card"

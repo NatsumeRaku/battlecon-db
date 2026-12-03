@@ -1,6 +1,7 @@
 {
  "id": "023307",
  "name": "Unleashed",
+ "name_zh": "释放",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1–2",
-   "text": "<bl-b>After:</bl-b> Retreat 1–2."
+   "text": "<bl-b>后置：</bl-b>后退 1–2。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Regain 2 Malice. +1 Power next beat",
-   "text": "<o-b>End:</o-b> Regain 2 <i-sb>Malice</i-sb>. +1 <i-sb>Power</i-sb> next beat."
+   "text": "<o-b>结束：</o-b>回收 <i-sb>2 恶意</i-sb>;下回合 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "Official Card"

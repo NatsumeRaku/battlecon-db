@@ -1,6 +1,7 @@
 {
  "id": "023210",
  "name": "Tinker",
+ "name_zh": "修复",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Activate an Artifact. The Opponent cannot choose that Artifact to deactivate",
-   "text": "<bl-b>Before:</bl-b> Activate an Artifact. The Opponent cannot choose that Artifact to deactivate."
+   "text": "<bl-b>前置：</bl-b> 激活 1 个 神器. 对手不能 选择 该 神器 停用."
   }
  ],
  "source": "Official Card"

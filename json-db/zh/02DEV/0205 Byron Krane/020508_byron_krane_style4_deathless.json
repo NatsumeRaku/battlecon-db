@@ -1,6 +1,7 @@
 {
  "id": "020508",
  "name": "Deathless",
+ "name_zh": "无死",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Whenever",
    "condition": "you would take more than 1 damage",
    "effect": "Take 1 damage instead",
-   "text": "<p-b>Whenever you would take more than 1 damage,</p-b> take 1 damage instead.",
+   "text": "<p-b>每当，你将要受到多于 1 伤害时：</p-b>当你将要受到多于 1 伤害时,改为受到 1 伤害。",
    "background": "Gray Bar"
   },
   {
    "timing": "Hit",
    "condition": "Range 4",
    "effect": "Push or Pull the opponent 1-3",
-   "text": "<r-b>Hit, Optional, Range 4:</r-b> Push or Pull the opponent 1-3.",
+   "text": "<r-b>可选，命中，距离 4：</r-b>将对手推动或拉动 1-3。",
    "optional": true
   }
  ],

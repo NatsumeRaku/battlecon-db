@@ -1,6 +1,7 @@
 {
  "id": "022208",
  "name": "Pactbreaker",
+ "name_zh": "毁契",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Spend 3 life for +3 Blood",
-   "text": "<g-b>Start, did not Ante a <i>Familiar</i>:</g-b> Spend 3 life for <i-sb>+3 Blood</i-sb>."
+   "text": "<g-b>开始， 如此 不 投注 1 个 <i>使魔</i>：</g-b> 支付 3 生命 为 <i-sb>+3</i-sb>。"
   }
  ],
  "source": "Official Card"

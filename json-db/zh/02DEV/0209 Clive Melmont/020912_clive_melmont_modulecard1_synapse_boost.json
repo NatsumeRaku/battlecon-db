@@ -1,6 +1,7 @@
 {
  "id": "020912",
  "name": "Synapse Boost",
+ "name_zh": "突触强化",
  "category": "Module Card",
  "crest": "",
  "stats": {
@@ -9,7 +10,7 @@
   "priority": "+1",
   "guard": "N/A"
  },
- "flavor": "\"I'm feeling smarter already!\"",
+ "flavor": "“我感觉自己更加灵敏了！”",
  "effects": [],
  "source": "Official Card"
 }

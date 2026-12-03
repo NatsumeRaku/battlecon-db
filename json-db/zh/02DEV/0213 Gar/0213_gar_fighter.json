@@ -1,13 +1,17 @@
 {
  "id": "0213",
  "name": "Gar",
+ "name_zh": "伽尔",
  "category": "Fighter",
  "source": "Official Card",
  "unique_ability": "The Six Paths",
  "mechanic_summary": "[blank]",
  "special_mechanic": "Path",
+ "special_mechanic_zh": "六道",
  "full_name": "Gar",
+ "full_name_zh": "伽尔",
  "title": "[blank]",
+ "title_zh": "六道引路人",
  "fighting_styles": "Brawler",
  "level": "Novice",
  "component_list": [

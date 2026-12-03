@@ -1,6 +1,7 @@
 {
  "id": "020304b",
  "name": "Uncanny Oblivion",
+ "name_zh": "诡奇湮灭",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "8<initiative>",
   "guard": 0
  },
- "flavor": "\"You won't forget this one—oh, wait...\"",
+ "flavor": "「你绝不会忘记这一次的——哦，等等……」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard. You and the Opponent ignore the effects of Influence",
-   "text": "<b>Ignore Guard</b>. You and the Opponent ignore the effects of <i-sb>Influence</i-sb>."
+   "text": "<b>无视韧性</b>。你与对手无视<i-sb>影响</i-sb>的效果。"
   },
   {
    "timing": "Recycle",
    "condition": "hit the Opponent",
    "effect": "Trash the Opponent's attack pair. The Opponent skips cycling their Discard Piles",
-   "text": "<p-b>Recycle, hit the Opponent:</p-b> Trash the Opponent's attack pair. The Opponent skips cycling their Discard Piles."
+   "text": "<p-b>循环，命中对手：</p-b>移除对手的攻击组合。对手跳过循环其弃牌堆。"
   }
  ],
  "linked": {

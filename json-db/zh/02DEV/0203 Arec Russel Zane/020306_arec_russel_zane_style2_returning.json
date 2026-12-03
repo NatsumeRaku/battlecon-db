@@ -1,6 +1,7 @@
 {
  "id": "020306",
  "name": "Returning",
+ "name_zh": "回返",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "the Opponent's Base have the same name as yours",
    "effect": "+0~5 Range",
-   "text": "<g-b>Start, the Opponent's <i-sb>Base</i-sb> have the same name as yours:</g-b> <i-sb>+0~5 Range</i-sb>."
+   "text": "<g-b>开始，对手的<i-sb>招式</i-sb>与你的同名：</g-b><i-sb>+0~5 距离</i-sb>。"
   },
   {
    "timing": "Recycle",
    "condition": "Range not N/A",
    "effect": "Pick up the Base paired with this attack",
-   "text": "<b>Recycle, Range not N/A:</b> Pick up the <i-sb>Base</i-sb> paired with this attack."
+   "text": "<b>循环，距离非 N/A：</b>拿起与本次攻击配对的<i-sb>招式</i-sb>。"
   }
  ],
  "source": "Official Card"

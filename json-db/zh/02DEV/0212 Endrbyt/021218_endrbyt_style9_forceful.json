@@ -1,6 +1,7 @@
 {
  "id": "021218",
  "name": "Forceful",
+ "name_zh": "强取",
  "category": "Style",
  "crest": "<purple-diamond>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 2 Energy for +0~2 Range",
-   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> for <i-sb>+0~2 Range</i-sb>.",
+   "text": "<g-b>可选，开始：</g-b>支付<i-sb>2 能量</i-sb>以获得<i-sb>+0~2 距离</i-sb>。",
    "optional": true
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Spend 2 Energy for +2 Power",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend 2 <i-sb>Energy</i-sb> for <i-sb>+2 Power</i-sb>.",
+   "text": "<bl-b>可选，前置：</bl-b>支付<i-sb>2 能量</i-sb>以获得<i-sb>+2 威力</i-sb>。",
    "optional": true
   }
  ],

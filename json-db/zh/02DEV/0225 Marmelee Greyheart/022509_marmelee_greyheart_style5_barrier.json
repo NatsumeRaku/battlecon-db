@@ -1,6 +1,7 @@
 {
  "id": "022509",
  "name": "Barrier",
+ "name_zh": "障壁",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 3 Concentration for Stun Immunity",
-   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> for <b>Stun Immunity</b>.",
+   "text": "<g-b>可选，开始：</g-b>支付<i-sb>3 专注</i-sb>以获得<b>眩晕免疫</b>。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
+   "text": "<r-b>可选，命中：</r-b>推动 1-2。",
    "optional": true
   }
  ],

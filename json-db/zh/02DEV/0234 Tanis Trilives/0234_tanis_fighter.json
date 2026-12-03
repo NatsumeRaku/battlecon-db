@@ -1,8 +1,9 @@
 {
  "id": "0234",
  "name": "Tanis",
+ "name_zh": "塔妮丝",
  "category": "Fighter",
- "flavor": "[blank]",
+ "flavor": "[空白]",
  "source": "Official Card",
  "unique_ability": "Grand Play",
  "mechanic_summary": "[blank]",

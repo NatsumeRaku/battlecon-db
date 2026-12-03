@@ -1,6 +1,7 @@
 {
  "id": "023098",
  "name": "Geyser",
+ "name_zh": "间歇喷泉",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

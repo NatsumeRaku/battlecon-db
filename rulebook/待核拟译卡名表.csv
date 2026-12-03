@@ -71,14 +71,83 @@
 011780,WAR,Vanaah Kalmor,Status Effect,Death Stalking,死亡追猎[待核],拟译,英文源 en 树「Death Stalking」；参照「死亡行走[待核]」,2026-12-03
 0118,WAR,Zaamassal Kett,Fighter·称号,Corrupted Planestalker,堕落位面追猎者[待核],拟译,英文源 en 树「Corrupted Planestalker」；中文无官方中译，自拟,2026-12-02
 011805,WAR,Zaamassal Kett,Finisher α,Plane Diver,位面潜行者[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
+0201,DEV,Adjenna Callista,Fighter,Adjenna,阿德婕娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020199,DEV,Adjenna Callista,Noncard Component,Adjenna,阿德婕娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020207,DEV,Alexian XXXVII,Style,Gestalt,全力,官方来源,用户2026-12-03更正；DEV 译名改正来源按官方来源登记（原「完全」作废）,2026-12-03
+0203,DEV,Arec Russel Zane,Fighter,Arec,艾瑞克,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020381,DEV,Arec Russel Zane,Status Effect,Manipulated,受操纵[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
+020382,DEV,Arec Russel Zane,Status Effect,Dominated Mind,支配心智[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
+020395,DEV,Arec Russel Zane,Noncard Component,Determination,决心,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020396,DEV,Arec Russel Zane,Noncard Component,Mercy,仁慈,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020397,DEV,Arec Russel Zane,Noncard Component,Hesitation,犹豫,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020398,DEV,Arec Russel Zane,Noncard Component,Fear,恐惧,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020399,DEV,Arec Russel Zane,Noncard Component,Arec,艾瑞克,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0205,DEV,Byron Krane,Fighter,Byron,拜伦,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020599,DEV,Byron Krane,Noncard Component,Byron,拜伦,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0206,DEV,Cairngort Rexan,Fighter,Cairngort,凯恩戈特,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020601b,DEV,Cairngort Rexan,Unique Ability,Cairngort's Curse,凯恩戈特的诅咒[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
+020699,DEV,Cairngort Rexan,Noncard Component,Cairngort,凯恩戈特,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0207,DEV,Cesar Grist,Fighter,Cesar,塞萨尔,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020799,DEV,Cesar Grist,Noncard Component,Cesar,塞萨尔,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0208,DEV,Clinhyde Eight,Fighter,Clinhyde,克林海德,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020899,DEV,Clinhyde Eight,Noncard Component,Clinhyde,克林海德,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0209,DEV,Clive Melmont,Fighter,Clive,克莱夫,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020999,DEV,Clive Melmont,Noncard Component,Clive,克莱夫,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0211,DEV,Eligor Larington,Fighter·角色名,Eligor,埃力格,待核,同上；赤鸮全名埃力格·拉灵顿,2026-12-02
 0211,DEV,Eligor Larington,Fighter·称号,Successor to Saint Kelbran,圣凯尔布兰的继任者,待核,赤鸮译名库+对照表行1803 改定，无实卡照片核对,2026-12-02
 021101b,DEV,Eligor Larington,Unique Ability,Sword of Vengeance,[blank],缺名,仅赤鸮「复仇之刃」（3.5级、未采纳），待定名,2026-12-02
 021105,DEV,Eligor Larington,Finisher α,Sweet Revenge,甜美的复仇,拟译,赤鸮作「甜蜜的复仇」（3.5级）、对照表行1068 拟译「甜蜜复仇」；现用「甜美的复仇」无来源,2026-12-02
 021105b,DEV,Eligor Larington,Finisher β,Sheet Lightning,[blank],缺名,仅赤鸮「斩电」（3.5级），待定名,2026-12-02
 021111,DEV,Eligor Larington,Unique Base,Aegis,庇护,待核,双树官方对照「庇护」 vs 对照表行1069 拟译「神盾」，两源冲突,2026-12-02
+021180,DEV,Eligor Larington,Status Effect,Lightning Struck,雷霆一击[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
 021198,DEV,Eligor Larington,Noncard Component,Vengeance,[blank],缺名,仅赤鸮「复仇」（3.5级）；effects.text 内暂用「报仇」（自拟）,2026-12-02
 021199,DEV,Eligor Larington,Noncard Component,Eligor,埃力格,待核,赤鸮全名「埃力格·拉灵顿」，现取简称，无实卡核对,2026-12-02
+021301b,DEV,Gar,Unique Ability,The Six Paths,六道,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0214,DEV,Gaspar Geddon,Fighter,Gaspar,加斯帕,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+021499,DEV,Gaspar Geddon,Noncard Component,Gaspar,加斯帕,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0215,DEV,Gerard Matranga,Fighter,Gerard,杰拉德,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+021597,DEV,Gerard Matranga,Noncard Component,3 Gold,3 金币,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+021598,DEV,Gerard Matranga,Noncard Component,Gold,金币,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+021599,DEV,Gerard Matranga,Noncard Component,Gerard,杰拉德,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0217,DEV,Iaxus the Shattered,Fighter,Iaxus,亚克萨斯,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+021799,DEV,Iaxus the Shattered,Noncard Component,Iaxus,亚克萨斯,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0218,DEV,Joal Kalmor,Fighter,Joal,乔尔,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+021899,DEV,Joal Kalmor,Noncard Component,Joal,乔尔,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0219,DEV,Kaija Septie Salix,Fighter,Kaija,卡迦,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+021999,DEV,Kaija Septie Salix,Noncard Component,Kaija,卡迦,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0220,DEV,Kaitlyn van Sorrel,Fighter,Kaitlyn,凯特琳,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022099,DEV,Kaitlyn van Sorrel,Noncard Component,Kaitlyn,凯特琳,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0221,DEV,Karin Brandtford,Fighter,Karin,卡琳,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022199,DEV,Karin Brandtford,Noncard Component,Karin,卡琳,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0222,DEV,Lesandra Machan,Fighter,Lesandra,莱姗德拉,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022299,DEV,Lesandra Machan,Noncard Component,Lesandra,莱姗德拉,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022404,DEV,Malandrax Mecchi,Finisher,Plots Within Plots,计中之计,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022480,DEV,Malandrax Mecchi,Status Effect,Plots in Motion,计谋进行中[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
+022499,DEV,Malandrax Mecchi,Noncard Component,Malandrax,马兰德克斯,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022501b,DEV,Marmelee Greyheart,Unique Ability,,[blank],沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0226,DEV,Mikhail Isen,Fighter,Mikhail,米哈伊尔,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022698,DEV,Mikhail Isen,Noncard Component,Seal,封印,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022699,DEV,Mikhail Isen,Noncard Component,Mikhail,米哈伊尔,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0227,DEV,Neuromille Kei,Fighter,Neuromille,神经算脑,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022799,DEV,Neuromille Kei,Noncard Component,Neuromille,神经算脑,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0228,DEV,Oriana Vellopholetta,Fighter,Oriana,奥莉安娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022899,DEV,Oriana Vellopholetta,Noncard Component,Oriana,奥莉安娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0229,DEV,Ottavia Six,Fighter,Ottavia,奥塔维亚,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022999,DEV,Ottavia Six,Noncard Component,Ottavia,奥塔维亚,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0230,DEV,Pendros Schalla,Fighter,Pendros,潘德洛斯,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023001b,DEV,Pendros Schalla,Unique Ability,[blank],[blank],沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023097,DEV,Pendros Schalla,Noncard Component,Lightning Storm,雷暴[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
+023099,DEV,Pendros Schalla,Noncard Component,Pendros,潘德洛斯,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0232,DEV,Runika Zenanen,Fighter,Runika,茹妮卡,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023299,DEV,Runika Zenanen,Noncard Component,Runika,茹妮卡,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023301b,DEV,Shekhtur Lenmorre,Unique Ability,,[blank],沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023398,DEV,Shekhtur Lenmorre,Noncard Component,Malice,恶意,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0234,DEV,Tanis Trilives,Fighter,Tanis,塔妮丝,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023499,DEV,Tanis Trilives,Noncard Component,Tanis,塔妮丝,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023598,DEV,Twilight Magdelina,Noncard Component,[blank],[blank],沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+0237,DEV,Voco Astrum,Fighter,Voco,沃客,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023711b,DEV,Voco Astrum,Form,The Chorus,合唱[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
+023799,DEV,Voco Astrum,Noncard Component,Voco,沃客,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0301,FAT,Alumis,Fighter·称号,Shadow Puppeteer,影偶师,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030101b,FAT,Alumis,Unique Ability,Shadow Manipulation,暗影操控,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030104,FAT,Alumis,Finisher α,Aphotic Terror,无光恐惧,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
@@ -116,8 +185,8 @@
 030680,FAT,Larimore Burman,Status Effect,1 Charge,1 充能,拟译,英文源 en 树「1 Charge」；Charge 依专属机制「火力/充能」,2026-12-03
 030681,FAT,Larimore Burman,Status Effect,2 Charge,2 充能,拟译,英文源 en 树「2 Charge」；Charge 依专属机制「火力/充能」,2026-12-03
 030682,FAT,Larimore Burman,Status Effect,3 Charge,3 充能,拟译,英文源 en 树「3 Charge」；Charge 依专属机制「火力/充能」,2026-12-03
-0307,FAT,Sarafina Vanedran,Fighter·角色名,Sarafina,萨拉菲娜,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 0307,FAT,Sarafina Vanedran,Fighter·称号,Magister,大魔导师,拟译,FAT 批量汉化；自拟,2026-12-03
+0307,FAT,Sarafina Vanedran,Fighter·角色名,Sarafina,萨拉菲娜,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030701b,FAT,Sarafina Vanedran,Unique Ability,Holoprojection,全息投射,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030704b,FAT,Sarafina Vanedran,Finisher β,Fulminating Vortex,爆裂漩涡,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030780,FAT,Sarafina Vanedran,Status Effect,Ritherwyte Infused,瑞泽怀特注入[待核],拟译,英文源 en 树「Ritherwyte Infused」；参照「瑞泽怀特注射」,2026-12-03
@@ -136,8 +205,8 @@
 030911,FAT,Welsie Acktern,Decision,Future,未来,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030912,FAT,Welsie Acktern,Decision,Present,现在,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030913,FAT,Welsie Acktern,Decision,Past,过去,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
-0310,FAT,Xenitia Zook,Fighter·角色名,Xenitia,泽妮提娅,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 0310,FAT,Xenitia Zook,Fighter·称号,Blood Mage,血法师,拟译,FAT 批量汉化；自拟,2026-12-03
+0310,FAT,Xenitia Zook,Fighter·角色名,Xenitia,泽妮提娅,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 031001b,FAT,Xenitia Zook,Unique Ability,Life Tap,生命汲取,拟译,Indines Wiki 背景 vivimancer「draw out life force…as a weapon」；Draw＝投注的生命量；机制值拟「血注」；双树/裁决/赤鸮均无该卡名,2026-12-03
 031004,FAT,Xenitia Zook,Finisher α,Exsanguinate,放血,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 031004b,FAT,Xenitia Zook,Finisher β,Phlebotomy,抽血术,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
@@ -240,34 +309,34 @@
 0602,DEX,Juto,Fighter·机制,Borrowed Bases,借用招式[待核],拟译,同上,2026-12-03
 0602,DEX,Juto,Fighter·称号,Team Mascot,队伍吉祥物[待核],拟译,Team Mascot 按字面,2026-12-03
 0701,SLO,Anath Adrasteia,Fighter·机制,Aspects,面相[待核],拟译,同上；已有「死亡面相」形态牌,2026-12-03
-0702,SLO,Andrus Dochartaigh,Fighter·机制,Rimehazard,霜险[待核],拟译,同上,2026-12-03
 0702,SLO,Andrus Dochartaigh,Fighter·机制,Demonclaw,魔爪[待核],拟译,同上,2026-12-03
+0702,SLO,Andrus Dochartaigh,Fighter·机制,Rimehazard,霜险[待核],拟译,同上,2026-12-03
 0702,SLO,Andrus Dochartaigh,Unique Ability,Twin Blades,双刃[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0704,SLO,Dolores Malephaise,Status Effect,Funerary Dirge,葬礼挽歌[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0704,SLO,Dolores Malephaise,Unique Ability,Unfurl the Wings,解缚之翼[待核],拟译,模式指南D第5领域「玛勒菲斯之翼束缚了来世的时间和空间」；翼即枷锁，故取「解缚」；与安雅TAKE FLIGHT「展翼」区分,2026-12-03
 0704,SLO,Dolores Malephaise,Fighter·称号,Mother of Monsters,群魔之母[待核],拟译,Mother of Monsters；模式指南记其为来世第5领域主，驱使怪物与立像,2026-12-03
+0704,SLO,Dolores Malephaise,Unique Ability,Unfurl the Wings,解缚之翼[待核],拟译,模式指南D第5领域「玛勒菲斯之翼束缚了来世的时间和空间」；翼即枷锁，故取「解缚」；与安雅TAKE FLIGHT「展翼」区分,2026-12-03
 0705,SLO,Eliza,Status Effect,Heart of Wonder,奇景之心[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0705,SLO,Eliza,Status Effect,Spirit of Wonder,奇景之灵[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0706,SLO,Evil Hikaru,Fighter·机制,Evil Elements,邪恶元素[待核],拟译,对照表有 Evil Element(s)=邪恶元素；复数沿用,2026-12-03
 0706,SLO,Evil Hikaru,Noncard Component,Evil Earth,邪恶土[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0706,SLO,Evil Hikaru,Fighter·机制,Evil Elements,邪恶元素[待核],拟译,对照表有 Evil Element(s)=邪恶元素；复数沿用,2026-12-03
 0706,SLO,Evil Hikaru,Noncard Component,Evil Fire,邪恶火[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0706,SLO,Evil Hikaru,Noncard Component,Evil Water,邪恶水[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0706,SLO,Evil Hikaru,Noncard Component,Evil Wind,邪恶风[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0707,SLO,Himel Nine,Fighter·称号,The Most Powerful of All Robots,史上最强机器人[待核],拟译,The Most Powerful of All Robots 按字面,2026-12-03
 0708,SLO,Jin,Unique Ability,Tactical Warfare,战术战[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0710,SLO,Merjoram Alexian,Fighter·机制,Tactics,战术[待核],拟译,四系列机制词推广；对照表无条目,2026-12-03
-0710,SLO,Merjoram Alexian,Tactics Card,Press the Attack,乘胜追击[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0710,SLO,Merjoram Alexian,Unique Ability,Battlefield Tactics,战场战术[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0711,SLO,Oriax Two,Deity Card,Ka'Shn,凯申[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0710,SLO,Merjoram Alexian,Tactics Card,Press the Attack,乘胜追击[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0710,SLO,Merjoram Alexian,Fighter·机制,Tactics,战术[待核],拟译,四系列机制词推广；对照表无条目,2026-12-03
 0711,SLO,Oriax Two,Unique Ability,Godlike Power,神威[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0711,SLO,Oriax Two,Deity Card,Ka'Shn,凯申[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0712,SLO,Raritti Sikhar,Fate Card,Darkhunter Vmenne,暗猎者伊门[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0712,SLO,Raritti Sikhar,Fate Card,"Florian, Keeper of the Grove",林地守护者弗洛兰[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0712,SLO,Raritti Sikhar,Fate Card,Gale Summoner Hailey,疾风召唤师海莉[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,Raritti Sikhar,Fate Card,Timebot Crushtron,时械碾碎者[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,Raritti Sikhar,Finisher,Thousand Misfortunes,千重厄运[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0712,SLO,Raritti Sikhar,Unique Ability,Heart of the Cards,牌之心[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Finisher,Thousand Misfortunes,千重厄运[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Fate Card,Timebot Crushtron,时械碾碎者[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0713,SLO,Rheye Cal,Unique Ability,Sacred Seal,圣印[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0714,SLO,Takeshi Kamikaze,Unique Ability,ARMED TO THE TEETH,武装到牙齿[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0714,SLO,Takeshi Kamikaze,Fighter·全名,Takeshi Kamikaze,神风武[待核],待核,参照0105空山光日式姓前名后；Kamikaze无现成中译源，取「神风」带二战联想,2026-12-03
-0715,SLO,Victor,Finisher,Stroke of Midnight,午夜钟声[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0715,SLO,Victor,Unique Ability,Inner Fears,内心恐惧[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0715,SLO,Victor,Finisher,Stroke of Midnight,午夜钟声[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03

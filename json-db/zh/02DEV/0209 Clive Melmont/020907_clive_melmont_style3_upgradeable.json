@@ -1,6 +1,7 @@
 {
  "id": "020907",
  "name": "Upgradeable",
+ "name_zh": "可升级",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "+4 Power",
-   "text": "<gy-b>Reveal, 3+ <i>Modules</i> active:</gy-b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>."
+   "text": "<gy-b>展示，3+ <i>模块</i>生效：</gy-b><i-sb>+4 威力</i-sb>与<i-sb>-4 速度</i-sb>。"
   },
   {
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "-4 Priority",
-   "text": "<gy-b>Reveal, 3+ <i>Modules</i> active:</gy-b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>."
+   "text": "<gy-b>展示，3+ <i>模块</i>生效：</gy-b><i-sb>+4 威力</i-sb>与<i-sb>-4 速度</i-sb>。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
+   "text": "<bl-b>前置：</bl-b>前进或后退 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -1,6 +1,7 @@
 {
  "id": "021883",
  "name": "Innervating Runes",
+ "name_zh": "兴奋符文",
  "category": "Status Effect",
  "origin_crest": "",
  "produced_by": "021811",
@@ -12,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, you have +2 Power.",
-   "text": "(Next beat, you have +2 Power.)"
+   "text": "(下回合， 你拥有 +2 威力.)"
   }
  ],
  "target": "self",

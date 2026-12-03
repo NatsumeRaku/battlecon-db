@@ -1,6 +1,7 @@
 {
  "id": "022081",
  "name": "Illimitable Speed",
+ "name_zh": "无限之速",
  "category": "Status Effect",
  "origin_crest": "<green-tri-down>",
  "produced_by": "022008",
@@ -12,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, +2 Priority.",
-   "text": "(Next beat, +2 Priority.)"
+   "text": "（下回合，+2 速度。）"
   }
  ],
  "target": "self",

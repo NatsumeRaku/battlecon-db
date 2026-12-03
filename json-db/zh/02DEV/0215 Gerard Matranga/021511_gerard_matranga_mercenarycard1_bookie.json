@@ -1,18 +1,19 @@
 {
  "id": "021511",
  "name": "Bookie",
+ "name_zh": "庄家",
  "category": "Mercenary Card",
  "crest": "",
  "stats": {
   "gold_cost": 2
  },
- "flavor": "\"Who's ready to make some money?! Come place your bets against the Mercenary King!\"",
+ "flavor": "「谁准备好赚钱了？！快来向佣兵之王下注吧！」",
  "effects": [
   {
    "timing": "End",
    "condition": "[blank]",
    "effect": "Regain 1 Gold",
-   "text": "<g-b>End, hit the Opponent:</g-b> Regain 1 <i><i-sb>Gold</i-sb></i>."
+   "text": "<g-b>结束， 命中 对手：</g-b> 回收 1 <i><i-sb>金币</i-sb></i>。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "021505",
  "name": "Initiation",
+ "name_zh": "启动",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Advance 1",
-   "text": "<bl-b>Before, Optional:</bl-b> Advance 1.",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Gold",
-   "text": "<r-b>Hit:</r-b> Regain 2 <i><i-sb>Gold</i-sb></i>."
+   "text": "<r-b>命中：</r-b>回收<i><i-sb>2 金币</i-sb></i>。"
   }
  ],
  "source": "Official Card"

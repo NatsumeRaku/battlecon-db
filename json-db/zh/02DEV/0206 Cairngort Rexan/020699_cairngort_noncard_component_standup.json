@@ -1,6 +1,7 @@
 {
  "id": "020699",
  "name": "Cairngort",
+ "name_zh": "凯恩戈特",
  "category": "Noncard Component",
  "kind": "Standup",
  "shape": "Arch",

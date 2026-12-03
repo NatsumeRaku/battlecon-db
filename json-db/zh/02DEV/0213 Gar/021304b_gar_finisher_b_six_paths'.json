@@ -1,6 +1,7 @@
 {
  "id": "021304b",
  "name": "Six Paths' Backstep",
+ "name_zh": "六道·返身",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "7<initiative>",
   "guard": 0
  },
- "flavor": "\"Sometimes, one step back is two steps forward.\"",
+ "flavor": "「有时候，后退一步就是前进两步。」",
  "effects": [
   {
    "timing": "After",
    "condition": "",
    "effect": "Retreat as far as possible",
-   "text": "<bl-b>After:</bl-b> Retreat as far as possible."
+   "text": "<bl-b>后置：</bl-b>尽可能后退。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Pick up all cards in your Discard Piles",
-   "text": "<g-b>End:</g-b> Pick up all cards in your Discard Piles."
+   "text": "<g-b>结束：</g-b>拿起你的弃牌堆中的所有卡牌。"
   }
  ],
  "linked": {

@@ -1,6 +1,7 @@
 {
  "id": "021280",
  "name": "Dispelling Error",
+ "name_zh": "正在消错中",
  "category": "Status Effect",
  "origin_crest": "<star8-alpha>",
  "produced_by": "021209",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.",
-   "text": "(Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.)"
+   "text": "（下回合，防止对手所有开始、前置、命中、伤害与后置触发。）"
   }
  ],
  "target": "opponent",

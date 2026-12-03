@@ -1,6 +1,7 @@
 {
  "id": "023205",
  "name": "Overcharged",
+ "name_zh": "过载",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "",
    "effect": "Choose an active Artifact and perform its Overcharge trigger",
-   "text": "<g-b>Start:</g-b> Choose an active <i-sb>Artifact</i-sb> and perform its Overcharge trigger."
+   "text": "<g-b>开始：</g-b>选择 1 生效<i-sb>神器</i-sb>执行它的过载触发。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Trash the Overcharged Artifact",
-   "text": "<g-b>End:</g-b> Trash the Overcharged <i-sb>Artifact</i-sb>."
+   "text": "<g-b>结束：</g-b>移除过载<i-sb>神器</i-sb>。"
   }
  ],
  "source": "Official Card"

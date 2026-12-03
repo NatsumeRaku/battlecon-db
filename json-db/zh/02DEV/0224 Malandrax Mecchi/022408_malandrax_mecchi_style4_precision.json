@@ -1,6 +1,7 @@
 {
  "id": "022408",
  "name": "Precision",
+ "name_zh": "精确",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,20 +15,20 @@
    "timing": "Whenever",
    "condition": "the Opponent ends an Advance or Retreat",
    "effect": "Push or Pull 0-1",
-   "text": "<p-b>Whenever</p-b> the Opponent ends an Advance or Retreat, Push or Pull 0-1.",
+   "text": "<p-b>每当</p-b>对手完成一次前进或后退时，推动或拉动 0-1。",
    "background": "Gray Bar"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Opponents cannot Advance past you",
-   "text": "<b>Opponents cannot Advance past you.</b>"
+   "text": "<b>对手不能前进越过你。</b>"
   },
   {
    "timing": "After",
    "condition": "Opponent stunned",
    "effect": "Chip 2",
-   "text": "<bl-b>After, Opponent stunned:</bl-b> Chip 2."
+   "text": "<bl-b>后置，对手被眩晕：</bl-b>削命 2。"
   }
  ],
  "source": "Official Card"

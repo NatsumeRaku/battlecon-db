@@ -1,6 +1,7 @@
 {
  "id": "021710",
  "name": "Plane Step",
+ "name_zh": "位面步",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "After",
    "condition": "[blank]",
    "effect": "Teleport to any space within Range",
-   "text": "<bl-b>After, Optional:</bl-b> Teleport to any space within Range.",
+   "text": "<bl-b>后置，可选：</bl-b>瞬移至距离内的任意格。",
    "optional": true
   }
  ],

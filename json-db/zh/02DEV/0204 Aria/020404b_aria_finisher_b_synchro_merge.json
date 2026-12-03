@@ -1,6 +1,7 @@
 {
  "id": "020404b",
  "name": "Synchro Merge",
+ "name_zh": "同步融合",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": 6,
   "guard": 0
  },
- "flavor": "\"Upgrade complete!\"",
+ "flavor": "「升级完成！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 3",
-   "text": "<b>Armor 3</b>"
+   "text": "<b>护甲 3</b>"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Trash any number of Droids in the Arena or from your Supply for +1 Power and +1 Guard each for the rest of the duel",
-   "text": "<g-b>Start:</g-b> Trash any number of <i-sb>Droids</i-sb> in the Arena or from your Supply for <i-sb>+1 Power</i-sb> and <i-sb>+1 Guard</i-sb> each for the rest of the duel."
+   "text": "<g-b>开始：</g-b> 移除 任意数量的 <i-sb>无人机</i-sb> 在竞技场中 或 从你的供应区 为 <i-sb>+1 威力</i-sb>与<i-sb>+1 韧性</i-sb> 每 本场对决剩余时间内."
   }
  ],
  "linked": {

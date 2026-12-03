@@ -1,6 +1,7 @@
 {
  "id": "021213",
  "name": "Dispersal",
+ "name_zh": "吸收",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "If you would move, regain 1 Energy instead. (Regain 1 Energy per movement effect, not per space moved.)",
-   "text": "<b>If you would move, regain 1 <i-sb>Energy</i-sb> instead.</b> <i>(Regain 1 <i-sb>Energy</i-sb> per movement effect, not per space moved.)</i>"
+   "text": "<b>若你将要移动，改为回收<i-sb>1 能量</i-sb>。</b><i>（每个移动效果回收<i-sb>1 能量</i-sb>，而非每移动 1 格回收。）</i>"
   }
  ],
  "source": "Official Card"

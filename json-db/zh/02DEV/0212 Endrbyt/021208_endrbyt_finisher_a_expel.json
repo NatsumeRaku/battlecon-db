@@ -1,6 +1,7 @@
 {
  "id": "021208",
  "name": "Expel",
+ "name_zh": "排除",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "5<initiative>*",
   "guard": 0
  },
- "flavor": "\"Well excu~se me!\"",
+ "flavor": "「哦，不好意思啊！」",
  "effects": [
   {
    "timing": "Start",
    "condition": "",
    "effect": "Spend all Energy for +2 Power each",
-   "text": "<g-b>Start:</g-b> Spend all <i-sb>Energy</i-sb> for <i-sb>+2 Power</i-sb> each."
+   "text": "<g-b>开始：</g-b>支付所有<i-sb>能量</i-sb>，每支付 1 就<i-sb>+2 威力</i-sb>。"
   }
  ],
  "linked": {

@@ -1,6 +1,7 @@
 {
  "id": "020504b",
  "name": "Soul Gate",
+ "name_zh": "灵魂之门",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "3<initiative>",
   "guard": 0
  },
- "flavor": "The Well of Souls calls for you!",
+ "flavor": "灵魂之井在呼唤你！",
  "effects": [
   {
    "timing": "Reveal",
    "condition": "4+ Masks depleted",
    "effect": "+3 Priority",
-   "text": "<gy-b>Reveal, 4+ Masks depleted:</gy-b> <i-sb>+3 Priority</i-sb>."
+   "text": "<gy-b>展示，4+ 假面被消耗：</gy-b><i-sb>+3 速度</i-sb>。"
   },
   {
    "timing": "Reveal",
    "condition": "all Masks depleted",
    "effect": "The Opponent cannot Retreat",
-   "text": "<gy-b>Reveal, all Masks depleted:</gy-b> The Opponent cannot Retreat."
+   "text": "<gy-b>展示，所有假面被消耗：</gy-b>对手不能后退。"
   }
  ],
  "linked": {

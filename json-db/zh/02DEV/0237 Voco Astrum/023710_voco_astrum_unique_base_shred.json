@@ -1,6 +1,7 @@
 {
  "id": "023710",
  "name": "Shred",
+ "name_zh": "速弹",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "5+ Zombies in the arena",
    "effect": "+2 Power",
-   "text": "<g-b>Start, 5+ <i-sb>Zombies</i-sb> in the arena:</g-b> <i-sb>+2 Power</i-sb>."
+   "text": "<g-b>开始，<i-sb>5+ 丧尸</i-sb>在战场中：</g-b><i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Place 3 Zombies in 3 different spaces",
-   "text": "<g-b>End:</g-b> Place 3 <i-sb>Zombies</i-sb> in 3 different spaces."
+   "text": "<g-b>结束：</g-b>将 <i-sb>3 丧尸</i-sb>放置到 3 个不同格。"
   }
  ],
  "source": "Official Card"

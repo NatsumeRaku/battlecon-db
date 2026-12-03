@@ -1,6 +1,7 @@
 {
  "id": "022405",
  "name": "Calculated",
+ "name_zh": "预算",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Damage",
    "condition": "",
    "effect": "Chip 3 if the damage dealt equals your Range to the Opponent",
-   "text": "<r-b>Damage:</r-b> Chip 3 if the damage dealt equals your Range to the Opponent."
+   "text": "<r-b>伤害：</r-b>若造成的伤害等于你与对手的距离，则削命 3。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
   }
  ],
  "source": "Official Card"

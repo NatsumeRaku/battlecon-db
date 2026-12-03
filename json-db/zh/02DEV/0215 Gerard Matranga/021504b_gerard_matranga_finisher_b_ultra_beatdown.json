@@ -1,6 +1,7 @@
 {
  "id": "021504b",
  "name": "Ultra Beatdown",
+ "name_zh": "杀一儆百",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "4<initiative>",
   "guard": 4
  },
- "flavor": "\"What am I paying you for anyway? Get rid of this loser!\"",
+ "flavor": "「我到底付你钱是干嘛的？把这个废物赶走！」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate up to 4 Mercenaries for +2 Power each",
-   "text": "<r-b>Hit:</r-b> Deactivate up to 4 <i>Mercenaries</i> for <i-sb>+2 Power</i-sb> each."
+   "text": "<r-b>命中：</r-b> 停用 向上 4 <i>佣兵</i>来<i-sb>+2 威力</i-sb> 每."
   }
  ],
  "linked": {

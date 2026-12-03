@@ -1,6 +1,7 @@
 {
  "id": "022404b",
  "name": "Deathtrap",
+ "name_zh": "死亡陷阱",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,20 +10,20 @@
   "priority": "0<initiative>",
   "guard": 0
  },
- "flavor": "\"Let's see what's behind door number 2...\"",
+ "flavor": "「让我们看看 2 号门后面是什么……」",
  "effects": [
   {
    "timing": "Whenever",
    "condition": "you Spring a Trap",
    "effect": "Inflict 6 damage and avoid attacks",
-   "text": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, inflict 6 damage and avoid attacks.",
+   "text": "<p-b>每当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，造成 6 伤害并回避攻击。",
    "background": "Gray Bar"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space",
-   "text": "<g-b>End:</g-b> Teleport to any space."
+   "text": "<g-b>结束：</g-b>瞬移至任意一格。"
   }
  ],
  "linked": {

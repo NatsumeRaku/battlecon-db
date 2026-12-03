@@ -1,6 +1,7 @@
 {
  "id": "020309",
  "name": "Mirrored",
+ "name_zh": "镜影",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 2",
-   "text": "<b>Avoid attacks at Range 2.</b>"
+   "text": "<b>回避距离 2 的攻击。</b>"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Next beat, as a Limited Ante, you may Teleport to the nearest space behind the Opponent",
-   "text": "<g-b>End:</g-b> Next beat, as a Limited Ante, you may Teleport to the nearest space behind the Opponent."
+   "text": "<g-b>结束：</g-b>下回合，作为限定投注，你可以瞬移至对手身后的最近一格。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "020497",
  "name": "Magnetron",
+ "name_zh": "磁控管",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

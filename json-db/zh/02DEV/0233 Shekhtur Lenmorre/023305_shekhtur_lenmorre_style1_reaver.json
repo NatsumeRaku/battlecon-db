@@ -1,6 +1,7 @@
 {
  "id": "023305",
  "name": "Reaver",
+ "name_zh": "掠袭",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",
-   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible."
+   "text": "<r-b>伤害：</r-b>每造成 1 伤害推动 1;若无法做到,则尽可能推动。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Advance 1–2",
-   "text": "<o-b>End:</o-b> Advance 1–2."
+   "text": "<o-b>结束：</o-b>前进 1–2。"
   }
  ],
  "source": "Official Card"

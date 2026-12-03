@@ -1,6 +1,7 @@
 {
  "id": "021217",
  "name": "Fortified",
+ "name_zh": "加固",
  "category": "Style",
  "crest": "<green-club>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
-   "text": "<b>Armor 1</b>"
+   "text": "<b>护甲 1</b>"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Spend 4 Energy for Armor 2",
-   "text": "<g-b>Start, Optional:</g-b> Spend 4 <i-sb>Energy</i-sb> for <b>Armor 2</b>.",
+   "text": "<g-b>可选，开始：</g-b>支付<i-sb>4 能量</i-sb>以获得<b>护甲 2</b>。",
    "optional": true
   }
  ],

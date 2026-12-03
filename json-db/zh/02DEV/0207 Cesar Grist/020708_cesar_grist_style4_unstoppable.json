@@ -1,6 +1,7 @@
 {
  "id": "020708",
  "name": "Unstoppable",
+ "name_zh": "无阻",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
-   "text": "<b>Armor 1</b>"
+   "text": "<b>护甲 1</b>。"
   },
   {
    "timing": "Before",
    "condition": "the Opponent moved",
    "effect": "Close 2",
-   "text": "<bl-b>Before, the Opponent moved:</bl-b> Close 2."
+   "text": "<bl-b>前置，对手移动过：</bl-b>逼近 2。"
   }
  ],
  "source": "Official Card"

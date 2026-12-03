@@ -1,6 +1,7 @@
 {
  "id": "023204",
  "name": "Upstad Beam",
+ "name_zh": "犹斯塔光束",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "3<initiative>",
   "guard": "<stun-shield>"
  },
- "flavor": "\"Let's see how you stand up against my latest invention!\"",
+ "flavor": "「来看看你如何抵挡我的最新发明！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Artifacts do not apply to this attack",
-   "text": "<b>Stun Immunity</b>, <i-sb>Artifacts</i-sb> do not apply to this attack."
+   "text": "<b>眩晕免疫</b>;<i-sb>神器</i-sb>不应用于本攻击。"
   },
   {
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Retreat 1-2",
-   "text": "<g-b>Start, Optional:</g-b> Retreat 1-2.",
+   "text": "<g-b>可选，开始：</g-b>后退 1-2。",
    "optional": true
   }
  ],

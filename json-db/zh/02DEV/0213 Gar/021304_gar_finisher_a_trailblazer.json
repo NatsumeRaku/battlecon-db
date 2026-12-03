@@ -1,6 +1,7 @@
 {
  "id": "021304",
  "name": "Trailblazer",
+ "name_zh": "开道",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "4<initiative>",
   "guard": 5
  },
- "flavor": "\"Time to step it up!\"",
+ "flavor": "「是时候加把劲了！」",
  "effects": [
   {
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2",
-   "text": "<g-b>Start:</g-b> Retreat 1-2."
+   "text": "<g-b>开始：</g-b>后退 1-2。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
   }
  ],
  "linked": {

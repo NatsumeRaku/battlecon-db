@@ -1,6 +1,7 @@
 {
  "id": "023206",
  "name": "Explosive",
+ "name_zh": "引爆",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Pull 1",
-   "text": "<g-b>Start:</g-b> Pull 1."
+   "text": "<g-b>可选，开始：</g-b>拉动 1。"
   },
   {
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Deactivate an Artifact for +2 Power",
-   "text": "<r-b>Hit:</r-b> Deactivate an <i-sb>Artifact</i-sb> for <i-sb>+2 Power</i-sb>."
+   "text": "<r-b>可选，命中：</r-b>停用 <i-sb>1 神器</i-sb>,<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card"

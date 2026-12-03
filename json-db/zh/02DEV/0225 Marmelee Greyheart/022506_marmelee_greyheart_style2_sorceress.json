@@ -1,6 +1,7 @@
 {
  "id": "022506",
  "name": "Sorceress",
+ "name_zh": "巫术",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,21 +15,21 @@
    "timing": "Before",
    "condition": "",
    "effect": "Spend a Concentration for +0~2 Range",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend a <i-sb>Concentration</i-sb> for <i-sb>+0~2 Range</i-sb>.",
+   "text": "<bl-b>可选，前置：</bl-b>支付 <i-sb>1 专注</i-sb>，<i-sb>+0~2 距离</i-sb>。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Spend a Concentration for Ignore Armor",
-   "text": "<r-b>Hit, Optional:</r-b> Spend a <i-sb>Concentration</i-sb> for Ignore Armor.",
+   "text": "<r-b>命中，可选：</r-b>支付<i-sb>专注</i-sb> 为 无视 护甲.",
    "optional": true
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Spend a Concentration to Advance or Retreat 1",
-   "text": "<o-b>End, Optional:</o-b> Spend a <i-sb>Concentration</i-sb> to Advance or Retreat 1.",
+   "text": "<o-b>可选，结束：</o-b>支付 <i-sb>1 专注</i-sb>，前进或后退 1。",
    "optional": true
   }
  ],

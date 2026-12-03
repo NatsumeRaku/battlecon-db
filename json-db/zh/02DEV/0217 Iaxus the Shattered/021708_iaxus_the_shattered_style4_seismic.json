@@ -1,6 +1,7 @@
 {
  "id": "021708",
  "name": "Seismic",
+ "name_zh": "地鸣",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot advance",
-   "text": "The Opponent cannot advance."
+   "text": "对手无法前进。"
   }
  ],
  "source": "Official Card"

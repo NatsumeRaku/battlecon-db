@@ -1,6 +1,7 @@
 {
  "id": "021305",
  "name": "Grasping Darkness",
+ "name_zh": "驭暗",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>."
+   "text": "<b>眩晕免疫</b>"
   },
   {
    "timing": "End",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1-2",
-   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1-2.",
+   "text": "<g-b>可选，结束：</g-b>可选:前进或后退 1-2。",
    "optional": true
   }
  ],

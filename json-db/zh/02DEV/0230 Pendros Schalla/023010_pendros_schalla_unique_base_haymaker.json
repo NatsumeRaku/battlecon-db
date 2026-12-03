@@ -1,6 +1,7 @@
 {
  "id": "023010",
  "name": "Haymaker",
+ "name_zh": "重拳",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -15,13 +16,13 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<bl-b>Before:</bl-b> Advance 1."
+   "text": "<bl-b>前置：</bl-b>前进 1。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
   }
  ],
  "source": "Official Card"

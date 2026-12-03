@@ -1,6 +1,7 @@
 {
  "id": "020698",
  "name": "Curse",
+ "name_zh": "诅咒",
  "category": "Noncard Component",
  "kind": "Token",
  "shape": "Round",

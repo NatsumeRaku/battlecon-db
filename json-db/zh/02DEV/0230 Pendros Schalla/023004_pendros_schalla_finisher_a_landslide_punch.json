@@ -1,6 +1,7 @@
 {
  "id": "023004",
  "name": "Landslide Punch",
+ "name_zh": "山崩拳",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "7<initiative>",
   "guard": 0
  },
- "flavor": "\"Ready to eat dirt!?\"",
+ "flavor": "「准备好吃土了吗！？」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Close 6. Push as far as possible",
-   "text": "<r-b>Hit:</r-b> Close 6. Push as far as possible."
+   "text": "<r-b>命中：</r-b>逼近 6。尽可能远地推动。"
   }
  ],
  "linked": {

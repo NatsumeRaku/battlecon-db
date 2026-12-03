@@ -1,6 +1,7 @@
 {
  "id": "022104",
  "name": "Lunar Cross",
+ "name_zh": "圆月十字",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "5<initiative>",
   "guard": 0
  },
- "flavor": "\"There's no escape now…\"",
+ "flavor": "「现在你无处可逃了……」",
  "effects": [
   {
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*",
-   "text": "<bl-b>Before:</bl-b> Teleport to <i-sb>Jager</i-sb>. Place <i-sb>Jager</i-sb> in the space you left. If you moved past the Opponent, your Range becomes 1~6*."
+   "text": "<bl-b>前置：</bl-b>瞬移至<i-sb>雅格</i-sb>. 放置 <i-sb>雅格</i-sb> 在 格 你 . 若 你 越过 对手， 你的 距离 变为 1~6*."
   }
  ],
  "linked": {

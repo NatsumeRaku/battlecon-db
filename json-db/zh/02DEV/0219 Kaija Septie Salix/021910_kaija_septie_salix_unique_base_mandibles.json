@@ -1,6 +1,7 @@
 {
  "id": "021910",
  "name": "Mandibles",
+ "name_zh": "大颚",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<bl-b>Before:</bl-b> Advance 1."
+   "text": "<bl-b>前置：</bl-b>前进 1。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1",
-   "text": "<r-b>Hit:</r-b> Pull 1."
+   "text": "<r-b>命中：</r-b>拉动 1。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<bl-b>After:</bl-b> Advance 1."
+   "text": "<bl-b>后置：</bl-b>前进 1。"
   }
  ],
  "source": "Official Card"

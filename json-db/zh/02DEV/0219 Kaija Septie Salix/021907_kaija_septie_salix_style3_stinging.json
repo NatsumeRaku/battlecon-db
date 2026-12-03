@@ -1,6 +1,7 @@
 {
  "id": "021907",
  "name": "Stinging",
+ "name_zh": "叮刺",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 1",
    "effect": "Ignore Armor",
-   "text": "<gy-b>Reveal, 1+ <i-sb>Insects</i-sb> in Discard Pile 1:</gy-b> Ignore Armor."
+   "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 1：</gy-b>无视护甲。"
   },
   {
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 2",
    "effect": "Ignore Guard",
-   "text": "<gy-b>Reveal, 1+ <i-sb>Insects</i-sb> in Discard Pile 2:</gy-b> Ignore Guard."
+   "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 2：</gy-b>无视韧性。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete an Insect",
-   "text": "<r-b>Hit:</r-b> Deplete an <i-sb>Insect</i-sb>."
+   "text": "<r-b>命中：</r-b>消耗 <i-sb>1 飞虫</i-sb>。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "021998",
  "name": "Insect",
+ "name_zh": "飞虫",
  "category": "Noncard Component",
  "kind": "Counter",
  "shape": "Pentagon",

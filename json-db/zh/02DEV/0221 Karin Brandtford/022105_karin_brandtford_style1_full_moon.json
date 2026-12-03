@@ -1,6 +1,7 @@
 {
  "id": "022105",
  "name": "Full Moon",
+ "name_zh": "满月",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,20 +15,20 @@
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Armor 2 if Jager is between Karin and the Opponent",
-   "text": "When you are hit, <b>Armor 2</b> if <i-sb>Jager</i-sb> is between Karin and the Opponent."
+   "text": "当你被命中时，<b>护甲 2</b> 若 <i-sb>雅格</i-sb> 之间 与 对手."
   },
   {
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Teleport to Jager. If you did, place Jager in the space you left",
-   "text": "<g-b>Start, Optional:</g-b> Teleport to <i-sb>Jager</i-sb>. If you did, place <i-sb>Jager</i-sb> in the space you left.",
+   "text": "<g-b>可选，开始：</g-b>瞬移至<i-sb>雅格</i-sb>处。若你如此做，将<i-sb>雅格</i-sb> 在 格 你 .",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power if Jager is behind the Opponent",
-   "text": "<r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> if <i-sb>Jager</i-sb> is behind the Opponent."
+   "text": "<r-b>命中：</r-b> <i-sb>+2 威力</i-sb> 若 <i-sb>雅格</i-sb> 对手身后."
   }
  ],
  "source": "Official Card"

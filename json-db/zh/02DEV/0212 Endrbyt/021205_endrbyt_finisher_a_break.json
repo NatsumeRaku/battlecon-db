@@ -1,6 +1,7 @@
 {
  "id": "021205",
  "name": "Break",
+ "name_zh": "击破",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "6<initiative>*",
   "guard": 0
  },
- "flavor": "\"I need you to just... yeah, could you step a little bit that way... great, thanks.\"",
+ "flavor": "「我需要你……就……往那边走一点点……很好，谢谢。」",
  "effects": [
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<b>Ignore Guard</b>."
+   "text": "<b>无视韧性</b>。"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Spend any amount of Energy for -1 Range each",
-   "text": "<g-b>Start:</g-b> Spend any amount of <i-sb>Energy</i-sb> for <i-sb>-1 Range</i-sb> each."
+   "text": "<g-b>开始：</g-b>支付任意数量的<i-sb>能量</i-sb>，每支付 1 就<i-sb>-1 距离</i-sb>。"
   }
  ],
  "linked": {

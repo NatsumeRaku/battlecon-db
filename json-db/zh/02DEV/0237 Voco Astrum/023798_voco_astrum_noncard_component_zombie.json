@@ -1,6 +1,7 @@
 {
  "id": "023798",
  "name": "Zombie",
+ "name_zh": "丧尸",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

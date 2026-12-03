@@ -1,19 +1,20 @@
 {
  "id": "021301b",
  "name": "The Six Paths",
+ "name_zh": "六道",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "Add your 7 Unique Bases to your hand. You do not have Standard Bases",
-   "text": "<b>Setup:</b> Add your 7 Unique Bases to your hand. You do not have Standard Bases."
+   "text": "<b>初始设置：</b>将你的 7 张独有招式加入手牌。你没有普通招式。"
   },
   {
    "timing": "Whenever",
    "condition": "an opponent's effect would check if your Base has the same name as theirs",
    "effect": "Compare color instead. This effect does not apply to your Path unique base",
-   "text": "<p-b>Whenever an opponent's effect would check if your Base has the same name as theirs,</p-b> compare color instead. This effect does not apply to your Path unique base.",
+   "text": "<p-b>每当对手的效果要检查你的招式是否与其同名时，</p-b>改为比较颜色。此效果不适用于你的「道」独有招式。",
    "background": "Gray Bar"
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "022904",
  "name": "Extreme Prejudice",
+ "name_zh": "即刻处决",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "9<initiative>",
   "guard": 0
  },
- "flavor": "“You're already dead.”",
+ "flavor": "「你已经死了。」",
  "effects": [
   {
    "timing": "Before",
    "condition": "Locked On",
    "effect": "Your Range becomes 1~6*",
-   "text": "<bl-b>Before, <i-sb>Locked On</i-sb>:</bl-b> Your Range becomes 1~6*."
+   "text": "<bl-b>前置，<i-sb>锁定目标</i-sb>：</bl-b>你的距离变为 1~6*。"
   }
  ],
  "linked": {

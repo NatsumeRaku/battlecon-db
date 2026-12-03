@@ -1,6 +1,7 @@
 {
  "id": "020910",
  "name": "Wrench",
+ "name_zh": "撤销",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Before",
    "condition": "",
    "effect": "+3 active Modules: +2 Power",
-   "text": "<bl-b>Before:</bl-b> +3 active Modules: <i-sb>+2 Power</i-sb>."
+   "text": "<bl-b>前置：</bl-b>+3 生效模块：<i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "+2 active Modules: +2 Power",
-   "text": "<bl-b>Before:</bl-b> +2 active Modules: <i-sb>+2 Power</i-sb>."
+   "text": "<bl-b>前置：</bl-b><i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate up to 2 Modules",
-   "text": "<r-b>Hit:</r-b> Deactivate up to 2 Modules."
+   "text": "<r-b>命中：</r-b>停用最多 2 模块。"
   }
  ],
  "source": "Official Card"

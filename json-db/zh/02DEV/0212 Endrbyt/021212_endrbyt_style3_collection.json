@@ -1,6 +1,7 @@
 {
  "id": "021212",
  "name": "Collection",
+ "name_zh": "收藏",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "you were hit",
    "effect": "+2 Power",
-   "text": "<bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>."
+   "text": "<bl-b>前置，你被命中：</bl-b><i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1.",
+   "text": "<bl-b>可选，后置：</bl-b>前进或后退 1。",
    "optional": true
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "022409",
  "name": "Ingenious",
+ "name_zh": "绝妙",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,21 +15,21 @@
    "timing": "Whenever",
    "condition": "you Spring a Trap",
    "effect": "+1 Power",
-   "text": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, <i-sb>+1 Power</i-sb> and <b>Armor 2</b>.",
+   "text": "<p-b>每当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，<i-sb>+1 威力</i-sb>与<b>护甲 2</b>。",
    "background": "Gray Bar"
   },
   {
    "timing": "Whenever",
    "condition": "you Spring a Trap",
    "effect": "Armor 2",
-   "text": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, <i-sb>+1 Power</i-sb> and <b>Armor 2</b>.",
+   "text": "<p-b>每当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，<i-sb>+1 威力</i-sb>与<b>护甲 2</b>。",
    "background": "Gray Bar"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
   }
  ],
  "source": "Official Card"

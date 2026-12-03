@@ -1,6 +1,7 @@
 {
  "id": "021906",
  "name": "Biting",
+ "name_zh": "撕咬",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per discard pile containing depleted Insects",
-   "text": "<gy-b>Reveal:</gy-b> <b>Armor 1</b> per discard pile containing depleted <i-sb>Insects</i-sb>."
+   "text": "<gy-b>展示：</gy-b> <b>护甲 1</b> 每 弃牌堆 消耗 <i-sb>飞虫</i-sb>。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Pull 1-2",
-   "text": "<r-b>Damage:</r-b> Pull 1-2."
+   "text": "<r-b>伤害：</r-b>拉动 1-2。"
   }
  ],
  "source": "Official Card"

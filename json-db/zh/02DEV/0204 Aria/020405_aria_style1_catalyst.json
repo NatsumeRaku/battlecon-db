@@ -1,6 +1,7 @@
 {
  "id": "020405",
  "name": "Catalyst",
+ "name_zh": "催化",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "When",
    "condition": "you are hit, if the Dampening Droid is between you and the Opponent",
    "effect": "Armor 3",
-   "text": "<p-b>When you are hit, if the <i-sb>Dampening Droid</i-sb> is between you and the Opponent,</p-b> <b>Armor 3</b>.",
+   "text": "<p-b>当 你被命中时， 若 <i-sb>无人机</i-sb> 之间 你 与 对手，</p-b> <b>护甲 3</b>。",
    "background": "Gray Bar"
   },
   {
    "timing": "Reveal",
    "condition": "you are on Magnetron Droid",
    "effect": "+4 Priority",
-   "text": "<gy-b>Reveal, you are on <i-sb>Magnetron Droid</i-sb>:</gy-b> <i-sb>+4 Priority</i-sb>."
+   "text": "<gy-b>展示， 你 在 <i-sb>无人机</i-sb>：</gy-b> <i-sb>+4 速度</i-sb>。"
   }
  ],
  "source": "Official Card"

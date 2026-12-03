@@ -1,6 +1,7 @@
 {
  "id": "020607",
  "name": "Unyielding",
+ "name_zh": "不屈",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Reveal",
    "condition": "3 Curses held:",
    "effect": "Avoid attacks",
-   "text": "<g-b>Reveal, 3 Curses held:</g-b> Avoid attacks."
+   "text": "<g-b>展示，持有 3 个诅咒：</g-b>回避攻击。"
   },
   {
    "timing": "Before",
    "condition": "1+ Curses anted:",
    "effect": "+0~5 Range",
-   "text": "<bl-b>Before, <i-sb>1+ Curses</i-sb> anted:</bl-b> <i-sb>+0~5 Range</i-sb> and <i-sb>+2 Power</i-sb>."
+   "text": "<bl-b>前置，已投注<i-sb>1+ 诅咒</i-sb>：</bl-b><i-sb>+0~5 距离</i-sb>与<i-sb>+2 威力</i-sb>。"
   },
   {
    "timing": "Before",
    "condition": "1+ Curses anted:",
    "effect": "+2 Power",
-   "text": "<bl-b>Before, <i-sb>1+ Curses</i-sb> anted:</bl-b> <i-sb>+0~5 Range</i-sb> and <i-sb>+2 Power</i-sb>."
+   "text": "<bl-b>前置，已投注<i-sb>1+ 诅咒</i-sb>：</bl-b><i-sb>+0~5 距离</i-sb>与<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card"

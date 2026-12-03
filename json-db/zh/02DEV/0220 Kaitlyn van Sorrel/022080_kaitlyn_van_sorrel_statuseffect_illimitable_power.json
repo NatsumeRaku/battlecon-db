@@ -1,6 +1,7 @@
 {
  "id": "022080",
  "name": "Illimitable Power",
+ "name_zh": "无限之力",
  "category": "Status Effect",
  "origin_crest": "<green-tri-down>",
  "produced_by": "022008",
@@ -12,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, +2 Power.",
-   "text": "(Next beat, +2 Power.)"
+   "text": "（下回合，+2 威力。）"
   }
  ],
  "target": "self",

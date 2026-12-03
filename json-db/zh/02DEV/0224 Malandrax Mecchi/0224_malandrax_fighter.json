@@ -1,11 +1,13 @@
 {
  "id": "0224",
  "name": "Malandrax",
+ "name_zh": "马兰德克斯",
  "category": "Fighter",
  "source": "Official Card",
  "unique_ability": "Perfect Planning",
  "special_mechanic": "Trap/Spring",
  "full_name": "Malandrax Mecchi",
+ "full_name_zh": "Malandrax",
  "component_list": [
   "022401b",
   "022404",

@@ -1,19 +1,20 @@
 {
  "id": "020301b",
  "name": "Subtle Influence",
+ "name_zh": "潜移默化",
  "category": "Unique Ability",
  "effects": [
   {
    "timing": "Setup",
    "condition": "",
    "effect": "All Influences",
-   "text": "<b>Setup:</b> You have all Influences."
+   "text": "<b>初始设置：</b>你拥有所有影响。"
   },
   {
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · Fear: Prevent Start triggers. Hesitation: Prevent Before and After triggers. Mercy: Prevent Hit and Damage triggers. · Determination: Stun Immunity",
-   "text": "<o-b>Limited Ante:</o-b> Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · <i-sb>Fear</i-sb>: Prevent Start triggers. <i-sb>Hesitation</i-sb>: Prevent Before and After triggers. <i-sb>Mercy</i-sb>: Prevent Hit and Damage triggers. · <i-sb>Determination</i-sb>: <b>Stun Immunity</b>",
+   "text": "<o-b>限定投注：</o-b>使用 1 影响。它同时影响你与对手的风格和招式。使用过的影响本回合不能回收。· <i-sb>恐惧</i-sb>：防止开始触发。<i-sb>犹豫</i-sb>：防止前置与后置触发。<i-sb>仁慈</i-sb>：防止命中与伤害触发。· <i-sb>决心</i-sb>：<b>眩晕免疫</b>",
    "background": "Orange Bar"
   }
  ],

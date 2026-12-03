@@ -1,6 +1,7 @@
 {
  "id": "023009",
  "name": "Polymorphed",
+ "name_zh": "变形",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "This Style's Maximum Range, Power, Priority, and Guard each copy the matching stat on the Opponent's Style, if it is higher",
-   "text": "<gy-b>Reveal:</gy-b> This Style's Maximum Range, Power, Priority, and Guard each copy the matching stat on the Opponent's Style, if it is higher."
+   "text": "<gy-b>展示：</gy-b>本风格的最大距离、威力、速度与韧性各自复制对手风格中对应的数值（若该数值更高）。"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<g-b>Start:</g-b> Advance or Retreat 1."
+   "text": "<g-b>开始：</g-b>前进或后退 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

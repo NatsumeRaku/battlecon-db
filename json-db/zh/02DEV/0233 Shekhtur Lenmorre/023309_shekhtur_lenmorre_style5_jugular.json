@@ -1,6 +1,7 @@
 {
  "id": "023309",
  "name": "Jugular",
+ "name_zh": "刺喉",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Regain a Malice",
-   "text": "<o-b>End:</o-b> Regain a <i-sb>Malice</i-sb>."
+   "text": "<o-b>结束：</o-b>回收 <i-sb>1 恶意</i-sb>。"
   }
  ],
  "source": "Official Card"

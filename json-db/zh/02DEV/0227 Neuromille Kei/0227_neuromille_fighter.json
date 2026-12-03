@@ -1,8 +1,9 @@
 {
  "id": "0227",
  "name": "Neuromille",
+ "name_zh": "神经算脑",
  "category": "Fighter",
- "flavor": "[blank]",
+ "flavor": "[空白]",
  "source": "Official Card",
  "unique_ability": "Gelatinous Form",
  "mechanic_summary": "[blank]",

@@ -1,6 +1,7 @@
 {
  "id": "021808",
  "name": "Slayer's",
+ "name_zh": "杀手的",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Pick up a Base from your Stockpile",
-   "text": "<r-b>Hit:</r-b> Pick up a Base from your <i-sb>Stockpile</i-sb>."
+   "text": "<r-b>命中：</r-b> 拿起 1 个 招式 从 你的 <i-sb>储备区</i-sb>。"
   }
  ],
  "source": "Official Card"

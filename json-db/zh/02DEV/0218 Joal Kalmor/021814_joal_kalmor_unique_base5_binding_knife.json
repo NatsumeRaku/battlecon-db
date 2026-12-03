@@ -1,6 +1,7 @@
 {
  "id": "021814",
  "name": "Binding Knife",
+ "name_zh": "魔缚匕",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<bl-b>Before:</bl-b> Advance 1.",
+   "text": "<bl-b>前置：</bl-b>前进 1。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2. Next beat, the Opponent cannot advance",
-   "text": "<r-b>Hit:</r-b> <b>Armor 2</b>. Next beat, the Opponent cannot advance."
+   "text": "<r-b>命中：</r-b><b>护甲 2</b>。在下个回合中，对手不能前进。"
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "022306",
  "name": "Fathomless",
+ "name_zh": "莫测",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,31 +15,31 @@
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "+2 Power",
-   "text": "<g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>."
+   "text": "<g-b>开始，△ ≥ 3：</g-b><i-sb>+2 威力</i-sb>，<i-sb>+2 韧性</i-sb>。"
   },
   {
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "+2 Guard",
-   "text": "<g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>."
+   "text": "<g-b>开始，△ ≥ 3：</g-b><i-sb>+2 威力</i-sb>，<i-sb>+2 韧性</i-sb>。"
   },
   {
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "+2 Power",
-   "text": "<g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
+   "text": "<g-b>开始，△ ≥ 5：</g-b><i-sb>+2 威力</i-sb>与<b>眩晕免疫</b>。"
   },
   {
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "Stun Immunity",
-   "text": "<g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
+   "text": "<g-b>开始，△ ≥ 5：</g-b><i-sb>+2 威力</i-sb>与<b>眩晕免疫</b>。"
   },
   {
    "timing": "Start",
    "condition": "Δ ≥ 7",
    "effect": "Become Active Player and Teleport to any space",
-   "text": "<g-b>Start, Δ ≥ 7:</g-b> Become Active Player and Teleport to any space."
+   "text": "<g-b>开始，△ ≥ 7：</g-b>成为先手玩家并瞬移至任意一格。"
   }
  ],
  "source": "Official Card"

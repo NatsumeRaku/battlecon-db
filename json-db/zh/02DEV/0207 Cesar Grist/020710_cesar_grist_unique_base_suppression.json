@@ -1,6 +1,7 @@
 {
  "id": "020710",
  "name": "Suppression",
+ "name_zh": "压制",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot Advance past you",
-   "text": "The Opponent cannot Advance past you."
+   "text": "对手不能前进越过你。"
   },
   {
    "timing": "End",
    "condition": "you were hit:",
    "effect": "Advance or Retreat 1-2",
-   "text": "<g-b>End:</g-b> Advance or Retreat 1-2.",
+   "text": "<g-b>可选，结束，你被命中：</g-b>前进或后退 1-2。",
    "optional": true
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "021308",
  "name": "Clear Sky",
+ "name_zh": "净空",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2. If you Pulled the Opponent past you, Armor 3",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1-2. If you Pulled the Opponent past you, <b>Armor 3</b>."
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。若你拉动对手越过你,获得<b>护甲 3</b>。"
   }
  ],
  "source": "Official Card"

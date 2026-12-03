@@ -1,6 +1,7 @@
 {
  "id": "021209b",
  "name": "Lockdown Mode",
+ "name_zh": "封锁模式",
  "category": "Form",
  "crest": "",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "N/A",
   "guard": "N/A"
  },
- "flavor": "\"Consistency is my middle name!\"",
+ "flavor": "「一贯性是我的中间名！」",
  "effects": [
   {
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 5 Energy for +2 Power and Stun Immunity",
-   "text": "<o-b>Ante:</o-b> Spend <i-sb>5 Energy</i-sb> for <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
+   "text": "<o-b>投注：</o-b>支付<i-sb>5 能量</i-sb>以获得<i-sb>+2 威力</i-sb>与<b>眩晕免疫</b>。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Regain 1 Energy per damage dealt",
-   "text": "<r-b>Damage:</r-b> Regain <i-sb>1 Energy</i-sb> per damage dealt."
+   "text": "<r-b>伤害：</r-b>每造成 1 伤害就回收<i-sb>1 能量</i-sb>。"
   }
  ],
  "linked": {

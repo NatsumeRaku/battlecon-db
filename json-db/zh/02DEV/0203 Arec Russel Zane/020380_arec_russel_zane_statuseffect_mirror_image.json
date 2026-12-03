@@ -1,6 +1,7 @@
 {
  "id": "020380",
  "name": "Mirror Image",
+ "name_zh": "镜中影像",
  "category": "Status Effect",
  "origin_crest": "<blue-circle>",
  "produced_by": "020309",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Limited Ante: Teleport to the nearest space behind the Opponent.",
-   "text": "(Limited Ante: Teleport to the nearest space behind the Opponent.)"
+   "text": "（限定投注：瞬移至对手身后的最近一格。）"
   }
  ],
  "target": "self",

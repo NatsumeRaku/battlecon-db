@@ -1,6 +1,7 @@
 {
  "id": "022910",
  "name": "Shooter",
+ "name_zh": "开枪",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Opponent stunned: Chip 2",
-   "text": "<bl-b>After:</bl-b> Opponent stunned: Chip 2."
+   "text": "<bl-b>后置：</bl-b> 对手 被眩晕： 削命 2."
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "022907",
  "name": "Snapback",
+ "name_zh": "回跃",
  "category": "Style",
  "crest": "<yellow-hexagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Start",
    "condition": "<i-sb>Locked On</i-sb>",
    "effect": "The opponent cannot Advance or Retreat",
-   "text": "<g-b>Start, <i-sb>Locked On</i-sb>:</g-b> The opponent cannot Advance or Retreat."
+   "text": "<g-b>开始，<i-sb>锁定目标</i-sb>：</g-b>对手不能移动。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1–2",
-   "text": "<bl-b>After:</bl-b> Retreat 1–2."
+   "text": "<bl-b>后置：</bl-b>后退 1–2。"
   }
  ],
  "source": "Official Card (TTS Mod)"

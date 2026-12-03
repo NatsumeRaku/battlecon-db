@@ -1,6 +1,7 @@
 {
  "id": "020606",
  "name": "Vanglorious",
+ "name_zh": "自负",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Whenever",
    "condition": "When you are hit by the Opponent at Range 1:",
    "effect": "Armor 2",
-   "text": "<p-b>When you are hit by the Opponent at Range 1:</p-b> <b>Armor 2</b>."
+   "text": "<p-b>当 你被对手命中 距离 1：</p-b> <b>护甲 2</b>。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",
-   "text": "<bl-b>Before, Optional:</bl-b> Pull 1.",
+   "text": "<bl-b>可选，前置：</bl-b>拉动 1。",
    "optional": true
   }
  ],

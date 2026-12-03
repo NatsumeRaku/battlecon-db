@@ -1,6 +1,7 @@
 {
  "id": "022598",
  "name": "Concentration",
+ "name_zh": "专注",
  "category": "Noncard Component",
  "kind": "Counter",
  "shape": "Pentagon",

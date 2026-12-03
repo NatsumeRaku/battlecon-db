@@ -1,6 +1,7 @@
 {
  "id": "021597",
  "name": "3 Gold",
+ "name_zh": "3 金币",
  "category": "Noncard Component",
  "kind": "Counter",
  "shape": "Pentagon",

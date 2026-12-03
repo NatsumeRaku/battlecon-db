@@ -1,6 +1,7 @@
 {
  "id": "022810",
  "name": "Stellar",
+ "name_zh": "恒星",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "5+ <i-sb>Chaos</i-sb>",
    "effect": "Teleport to any space",
-   "text": "<bl-b>Before, 5+ <i-sb>Chaos</i-sb>:</bl-b> Teleport to any space."
+   "text": "<bl-b>前置，5+<i-sb>混沌</i-sb>：</bl-b>瞬移至任意格。"
   },
   {
    "timing": "Hit",
    "condition": "2+ <i-sb>Chaos</i-sb>",
    "effect": "Push or Pull 1–6",
-   "text": "<r-b>Hit, Optional, 2+ <i-sb>Chaos</i-sb>:</r-b> Push or Pull 1–6.",
+   "text": "<r-b>可选，命中，可选;2+<i-sb>混沌</i-sb>：</r-b>推动或拉动 1–6。",
    "optional": true
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "023005",
  "name": "Tectonic",
+ "name_zh": "地构",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Avoid the attack",
-   "text": "Whenever you would be hit by an opponent on a face-up <i>Environment</i>, avoid the attack."
+   "text": "每当正面朝上的<i>环境</i>上的对手将要命中你时，回避该攻击。"
   },
   {
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Advance 1-2",
-   "text": "<bl-b>Before, Optional:</bl-b> Advance 1-2.",
+   "text": "<bl-b>可选，前置：</bl-b>前进 1-2。",
    "optional": true
   }
  ],

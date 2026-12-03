@@ -1,6 +1,7 @@
 {
  "id": "022904b",
  "name": "Double Barrel",
+ "name_zh": "双重霰射",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "4<initiative>",
   "guard": 0
  },
- "flavor": "“Activating T.O. Visor Mod, forward offset at 0.1 seconds.”",
+ "flavor": "「启动 T.O. 目镜模组，前置偏移 0.1 秒。」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible",
-   "text": "<r-b>Hit:</r-b> Push as far as possible."
+   "text": "<r-b>命中：</r-b>尽可能推动。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, you may specify two consecutive numbers for your Target Lock",
-   "text": "<bl-b>After:</bl-b> For the rest of the duel, you may specify two consecutive numbers for your <i-sb>Target Lock</i-sb>."
+   "text": "<bl-b>后置：</bl-b>在本次对决的剩余时间内,你可以指定两个连续的数字作为你的<i-sb>瞄准目标</i-sb>。"
   }
  ],
  "linked": {

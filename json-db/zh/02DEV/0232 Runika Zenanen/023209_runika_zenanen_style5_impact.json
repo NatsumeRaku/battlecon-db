@@ -1,6 +1,7 @@
 {
  "id": "023209",
  "name": "Impact",
+ "name_zh": "冲击",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
-   "text": "<bl-b>Before:</bl-b> Advance 1."
+   "text": "<bl-b>前置：</bl-b>前进 1。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",
-   "text": "<r-b>Hit:</r-b> Push 1-2."
+   "text": "<r-b>命中：</r-b>推动 1-2。"
   }
  ],
  "source": "Official Card"

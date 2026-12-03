@@ -1,6 +1,7 @@
 {
  "id": "022104b",
  "name": "Red Moon Rage",
+ "name_zh": "血月狂怒",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "12<initiative>",
   "guard": 0
  },
- "flavor": "\"It's time.\"",
+ "flavor": "「时候到了。」",
  "effects": [
   {
    "timing": "Before",
    "condition": "Jager in nearest space behind the Opponent",
    "effect": "+10 Power",
-   "text": "<bl-b>Before,</bl-b> <i-sb>Jager</i-sb> in nearest space behind the Opponent: <b>+10 Power</b>."
+   "text": "<bl-b>前置，</bl-b> <i-sb>雅格</i-sb> 在 最近 格 对手身后： <b>+10 威力</b>。"
   }
  ],
  "linked": {

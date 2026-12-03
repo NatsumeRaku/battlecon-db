@@ -1,6 +1,7 @@
 {
  "id": "022404",
  "name": "Plots Within Plots",
+ "name_zh": "计中之计",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,20 +10,20 @@
   "priority": "2<initiative>",
   "guard": 0
  },
- "flavor": "\"You're just playing into my hands!\"",
+ "flavor": "「你这是在正中我下怀！」",
  "effects": [
   {
    "timing": "Whenever",
    "condition": "you Spring a Trap",
    "effect": "Chip 3 and avoid attacks",
-   "text": "<p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, Chip 3 and avoid attacks.",
+   "text": "<p-b>每当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，削命 3 并回避攻击。",
    "background": "Gray Bar"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "You may set one additional Trap",
-   "text": "<bl-b>After:</bl-b> For the rest of the duel, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>."
+   "text": "<bl-b>后置：</bl-b>本场对决剩余时间内，当你设置 1 张<i-sb>陷阱</i-sb>时，你可以额外设置 1 张<i-sb>陷阱</i-sb>。"
   }
  ],
  "linked": {

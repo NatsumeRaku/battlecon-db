@@ -1,6 +1,7 @@
 {
  "id": "020506",
  "name": "Heartless",
+ "name_zh": "无心",
  "category": "Style",
  "crest": "<orange-pentagon>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Hit",
    "condition": "Range 3",
    "effect": "+2 Power",
-   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb>, <b>Ignore Armor</b>."
+   "text": "<r-b>命中，距离 3：</r-b><i-sb>+2 威力</i-sb>，<b>无视护甲</b>。"
   },
   {
    "timing": "Hit",
    "condition": "Range 3",
    "effect": "Ignore Armor",
-   "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb>, <b>Ignore Armor</b>."
+   "text": "<r-b>命中，距离 3：</r-b><i-sb>+2 威力</i-sb>，<b>无视护甲</b>。"
   },
   {
    "timing": "Damage",
    "condition": "",
    "effect": "Armor 4",
-   "text": "<r-b>Damage:</r-b> <b>Armor 4</b>."
+   "text": "<r-b>伤害：</r-b><b>护甲 4</b>。"
   }
  ],
  "source": "Official Card"

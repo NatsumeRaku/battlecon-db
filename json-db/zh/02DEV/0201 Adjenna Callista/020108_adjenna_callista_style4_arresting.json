@@ -1,6 +1,7 @@
 {
  "id": "020108",
  "name": "Arresting",
+ "name_zh": "夺目",
  "category": "Style",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Reveal",
    "condition": "2+ Petrify held",
    "effect": "Armor 2",
-   "text": "<gy-b>Reveal, 2+ <i-sb>Petrify</i-sb> held:</gy-b> <b>Armor 2</b>."
+   "text": "<gy-b>展示，2+<i-sb>晶化</i-sb>：</gy-b><b>护甲 2</b>"
   },
   {
    "timing": "Reveal",
    "condition": "4+ Petrify held",
    "effect": "Cannot be Pushed or Pulled",
-   "text": "<gy-b>Reveal, 4+ <i-sb>Petrify</i-sb> held:</gy-b> You cannot be Pushed or Pulled."
+   "text": "<gy-b>展示，4+<i-sb>晶化</i-sb>：</gy-b>你不能被推动或拉动。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",
-   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
   }
  ],
  "source": "Official Card"

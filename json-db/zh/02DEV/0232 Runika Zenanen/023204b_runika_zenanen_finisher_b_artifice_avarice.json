@@ -1,6 +1,7 @@
 {
  "id": "023204b",
  "name": "Artifice Avarice",
+ "name_zh": "炼器之强欲",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "3<initiative>",
   "guard": 0
  },
- "flavor": "\"Don't worry about a thing— I always bring a backup.\"",
+ "flavor": "「别担心——我总会带上备用方案。」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Your Artifacts cannot be deactivated",
-   "text": "Your <i-sb>Artifacts</i-sb> cannot be deactivated."
+   "text": "<i-sb>神器</i-sb>不能被停用。"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Activate 3 Artifacts. Perform the Overcharge trigger on one of these",
-   "text": "<g-b>Start:</g-b> Activate 3 <i-sb>Artifacts</i-sb>. Perform the Overcharge trigger on one of these."
+   "text": "<g-b>开始：</g-b>激活 <i-sb>3 神器</i-sb>,执行其中 1 个的过载触发。"
   }
  ],
  "linked": {

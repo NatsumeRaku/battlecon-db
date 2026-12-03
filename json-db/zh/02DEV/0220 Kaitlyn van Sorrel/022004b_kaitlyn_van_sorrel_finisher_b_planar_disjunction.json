@@ -1,6 +1,7 @@
 {
  "id": "022004b",
  "name": "Planar Disjunction",
+ "name_zh": "二维析取",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "3<initiative>",
   "guard": 2
  },
- "flavor": "\"Consider your next move very carefully...\"",
+ "flavor": "「请极其慎重地考虑你的下一步……」",
  "effects": [
   {
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Chip 5",
-   "text": "<p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>."
+   "text": "<p-b>每当</p-b>1 个<i-sb>虫洞</i-sb>被撤回时，<b>削命 5</b>与<b>护甲 3</b>。"
   },
   {
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Armor 3",
-   "text": "<p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>."
+   "text": "<p-b>每当</p-b>1 个<i-sb>虫洞</i-sb>被撤回时，<b>削命 5</b>与<b>护甲 3</b>。"
   }
  ],
  "linked": {

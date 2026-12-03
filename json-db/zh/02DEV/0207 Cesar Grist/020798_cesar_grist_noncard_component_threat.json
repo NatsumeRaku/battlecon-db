@@ -1,6 +1,7 @@
 {
  "id": "020798",
  "name": "Threat",
+ "name_zh": "威胁",
  "category": "Noncard Component",
  "kind": "Counter",
  "shape": "Pentagon",

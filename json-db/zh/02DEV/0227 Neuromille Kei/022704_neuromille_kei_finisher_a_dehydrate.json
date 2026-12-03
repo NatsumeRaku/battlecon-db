@@ -1,6 +1,7 @@
 {
  "id": "022704",
  "name": "Dehydrate",
+ "name_zh": "脱水",
  "category": "Finisher",
  "crest": "<star8-alpha>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "6<initiative>",
   "guard": 3
  },
- "flavor": "\"I must say I do prefer a more sophisticated fluid, but I'm not going to be choosy or anything...\"",
+ "flavor": "「我得说，我确实更偏爱精致些的液体，不过我可不是会挑三拣四的人……」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Withdraw all Gel for +1 Power each",
-   "text": "<r-b>Hit:</r-b> Withdraw all <i-sb>Gel</i-sb> for <i-sb>+1 Power</i-sb> each."
+   "text": "<r-b>命中：</r-b>撤回所有<i-sb>凝胶</i-sb>来<i-sb>+1 威力</i-sb> 每."
   }
  ],
  "linked": {

@@ -1,6 +1,7 @@
 {
  "id": "020104b",
  "name": "Gaze of the Basilisk",
+ "name_zh": "蛇怪凝视",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,25 +10,25 @@
   "priority": "6<initiative>",
   "guard": "<stun-shield>"
  },
- "flavor": "\"Come closer... look into my eyes...\"",
+ "flavor": "「靠近些……看着我的眼睛……」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
-   "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Petrify",
-   "text": "<r-b>Hit:</r-b> Regain a <i><i-sb>Petrify</i-sb></i>."
+   "text": "<r-b>命中：</r-b>回收<i><i-sb>晶化</i-sb></i>。"
   }
  ],
  "linked": {

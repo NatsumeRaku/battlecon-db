@@ -1,6 +1,7 @@
 {
  "id": "022811",
  "name": "Metamagical",
+ "name_zh": "超魔",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "X is your Chaos",
-   "text": "X is your <i-sb>Chaos</i-sb>."
+   "text": "X 是你的<i-sb>混沌</i-sb>。"
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Regain 2 Magic",
-   "text": "<bl-b>After:</bl-b> Regain 2 <i-sb>Magic</i-sb>."
+   "text": "<bl-b>后置：</bl-b>回收 <i-sb>2 魔力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

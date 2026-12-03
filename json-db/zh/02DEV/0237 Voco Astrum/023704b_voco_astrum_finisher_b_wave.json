@@ -1,6 +1,7 @@
 {
  "id": "023704b",
  "name": "The Wave",
+ "name_zh": "尸浪",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,13 +10,13 @@
   "priority": "5<initiative>",
   "guard": 0
  },
- "flavor": "“All together now, let's make this happen!”",
+ "flavor": "「大家一起来，让我们把它搞定！」",
  "effects": [
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-4. +2 Power each time the opponent leaves a space containing a Zombie",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1-4. <i-sb>+2 Power</i-sb> each time the opponent leaves a space containing a <i-sb>Zombie</i-sb>."
+   "text": "<r-b>命中：</r-b>推动或拉动 1-4。对手每离开 1 个包含<i-sb>丧尸</i-sb>的格，你就 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "linked": {

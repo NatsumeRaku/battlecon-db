@@ -1,6 +1,7 @@
 {
  "id": "021309",
  "name": "Freezing Blizzard",
+ "name_zh": "冻雪",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Advance or Retreat 1. If you Advanced past the Opponent, the Opponent cannot Advance or Retreat",
-   "text": "<g-b>Start:</g-b> Advance or Retreat 1. If you Advanced past the Opponent, the Opponent cannot Advance or Retreat."
+   "text": "<g-b>开始：</g-b>前进或后退 1。若你前进越过对手,对手不能前进或后退。"
   }
  ],
  "source": "Official Card"

@@ -1,8 +1,9 @@
 {
  "id": "0201",
  "name": "Adjenna",
+ "name_zh": "阿德婕娜",
  "category": "Fighter",
- "flavor": "\"Join my collection, mortal...\"",
+ "flavor": "「加入我的收藏吧，凡人……」",
  "source": "Official Card",
  "unique_ability": "Crystal Gaze",
  "mechanic_summary": "",

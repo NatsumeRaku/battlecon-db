@@ -1,6 +1,7 @@
 {
  "id": "022309",
  "name": "Reverie",
+ "name_zh": "空想",
  "category": "Style",
  "crest": "<blue-circle>",
  "stats": {
@@ -14,19 +15,19 @@
    "timing": "Start",
    "condition": "Δ = 0",
    "effect": "The Opponent cannot Advance past you",
-   "text": "<g-b>Start, Δ = 0:</g-b> The Opponent cannot Advance past you."
+   "text": "<g-b>开始，Δ=0：</g-b>对手不能前进越过你。"
   },
   {
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Suffer Chip 3",
-   "text": "<g-b>Start, Δ ≥ 3:</g-b> Suffer <i-sb>Chip 3</i-sb>."
+   "text": "<g-b>开始，Δ≥3：</g-b>承受<i-sb>削命 3</i-sb>。"
   },
   {
    "timing": "Before",
    "condition": "Δ ≤ 1",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>Before, Optional, Δ ≤ 1:</bl-b> Advance or Retreat 1.",
+   "text": "<bl-b>可选，前置，Δ≤1：</bl-b>前进或后退 1。",
    "optional": true
   }
  ],

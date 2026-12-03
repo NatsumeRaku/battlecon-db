@@ -1,6 +1,7 @@
 {
  "id": "022098",
  "name": "Wormhole",
+ "name_zh": "虫洞",
  "category": "Noncard Component",
  "kind": "Marker",
  "shape": "Square",

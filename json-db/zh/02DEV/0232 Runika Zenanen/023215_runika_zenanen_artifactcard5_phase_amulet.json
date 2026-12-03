@@ -1,18 +1,19 @@
 {
  "id": "023215",
  "name": "Phase Amulet",
+ "name_zh": "相位护符",
  "category": "Artifact Card",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0~1"
  },
- "flavor": "“Victory is within my reach!”",
+ "flavor": "「胜利已在掌握之中！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "+0~2 Range, Ignore Guard",
-   "text": "<i-sb>RANGE +0~1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+0~2 Range</i-sb>, <i-sb>Ignore Guard</i-sb>."
+   "text": "<i-sb>距离 +0~1</i-sb>\n<i-sb>◆过载：</i-sb><i-sb>+0~2 距离</i-sb>，<i-sb>无视韧性</i-sb>。"
   }
  ],
  "source": "Official Card"

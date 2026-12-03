@@ -1,6 +1,7 @@
 {
  "id": "023310",
  "name": "Brand",
+ "name_zh": "烙印",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<g-b>Start:</g-b> Optional: Ignore Guard.",
+   "text": "<g-b>开始：</g-b> 可选： 无视 韧性.",
    "optional": true
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "The Opponent: Spend 2 or 4 Malice. For every 2 Malice spent, regain 1 life and Chip 1",
-   "text": "<bl-b>After:</bl-b> the Opponent: Spend 2 or <i-sb>4 Malice</i-sb>. For every <i-sb>2 Malice</i-sb> spent, regain 1 life and Chip 1."
+   "text": "<bl-b>后置：</bl-b> 对手： 支付 2 或 <i-sb>4</i-sb>. 为 <i-sb>2</i-sb> ， 回收 1 生命 与 削命 1."
   }
  ],
  "source": "Official Card"

@@ -1,6 +1,7 @@
 {
  "id": "023705",
  "name": "Abyssal",
+ "name_zh": "深渊",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "After",
    "condition": "",
    "effect": "Place a Zombie in your space. Place a Zombie in any space behind you",
-   "text": "<bl-b>After:</bl-b> Place a <i-sb>Zombie</i-sb> in your space. Place a <i-sb>Zombie</i-sb> in any space behind you."
+   "text": "<bl-b>后置：</bl-b>将 <i-sb>1 丧尸</i-sb>放置到你的所在格。将 <i-sb>1 丧尸</i-sb>放置到你身后的任意格。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "Push 1",
-   "text": "<g-b>End:</g-b> Push 1."
+   "text": "<g-b>结束：</g-b>推动 1。"
   }
  ],
  "source": "Official Card"

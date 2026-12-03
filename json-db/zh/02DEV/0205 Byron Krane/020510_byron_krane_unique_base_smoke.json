@@ -1,6 +1,7 @@
 {
  "id": "020510",
  "name": "Smoke",
+ "name_zh": "烟幕",
  "category": "Unique Base",
  "crest": "<gray-moon>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "",
    "condition": "",
    "effect": "This attack's Range is 1~5 and is not modified by any other effect or your Style",
-   "text": "This attack's Range is 1~5 and is not modified by any other effect or your Style."
+   "text": "距离恒 1~5 且不受风格修正。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1.",
+   "text": "<r-b>可选，命中：</r-b>推动 1 或拉动 1。",
    "optional": true
   }
  ],

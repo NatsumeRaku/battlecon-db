@@ -1,10 +1,11 @@
 {
  "id": "020711b",
  "name": "In Danger",
+ "name_zh": "垂危",
  "category": "Form",
  "crest": "",
  "stats": {},
- "flavor": "“So you're more than just talk, eh?”",
+ "flavor": "“所以你不仅是说说而已，哼？”",
  "effects": [],
  "linked": {
   "side": "back",

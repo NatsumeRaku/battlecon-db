@@ -1,6 +1,7 @@
 {
  "id": "022605",
  "name": "Sacred",
+ "name_zh": "圣洁",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 3+",
-   "text": "Avoid attacks at Range 3+."
+   "text": "回避距离 3+的攻击。"
   }
  ],
  "source": "Official Card"

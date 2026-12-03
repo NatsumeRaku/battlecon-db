@@ -1,6 +1,7 @@
 {
  "id": "022205",
  "name": "Guardian",
+ "name_zh": "守卫",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,13 +15,13 @@
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "+2 Guard",
-   "text": "<gy-b>Reveal, 1+ active Familiars:</gy-b> <i-sb>+2 Guard</i-sb>."
+   "text": "<gy-b>展示， 1+ 生效 使魔：</gy-b> <i-sb>+2 韧性</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
    "effect": "+2 Blood",
-   "text": "<g-b>End:</g-b> <i-sb>+2 Blood</i-sb>."
+   "text": "<g-b>结束：</g-b> <i-sb>+2</i-sb>。"
   }
  ],
  "source": "Official Card"

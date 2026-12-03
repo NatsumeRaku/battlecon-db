@@ -1,6 +1,7 @@
 {
  "id": "021805",
  "name": "Dual Wield",
+ "name_zh": "双持",
  "category": "Style",
  "crest": "<red-diamond>",
  "stats": {
@@ -14,7 +15,7 @@
    "timing": "Before",
    "condition": "Range not N/A",
    "effect": "Swap your Base with a Base from your Stockpile. Continue resolving this attack using the new Base",
-   "text": "<bl-b>Before, Range not N/A:</bl-b> Swap your Base with a Base from your <i-sb>Stockpile</i-sb>. Continue resolving this attack using the new Base."
+   "text": "<bl-b>之前， 距离 不 N/1 个：</bl-b> 你的 招式 与 1 个 招式 从 你的 <i-sb>储备区</i-sb>. 本 攻击 招式."
   }
  ],
  "source": "Official Card"

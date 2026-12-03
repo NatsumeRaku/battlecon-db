@@ -1,6 +1,7 @@
 {
  "id": "022504b",
  "name": "Astral Cannon",
+ "name_zh": "星界爆轰",
  "category": "Finisher",
  "crest": "<star8-beta>",
  "stats": {
@@ -9,19 +10,19 @@
   "priority": "4<initiative>",
   "guard": "<stun-shield>"
  },
- "flavor": "\"I won't let you get away with this!\"",
+ "flavor": "「我不会让你就这么逃掉！」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>."
+   "text": "<b>眩晕免疫</b>"
   },
   {
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Spend all Concentration for +2 Power each",
-   "text": "<g-b>Start, Optional:</g-b> Spend all <i-sb>Concentration</i-sb> for <i-sb>+2 Power</i-sb> each.",
+   "text": "<g-b>可选，开始：</g-b>支付所有<i-sb>专注</i-sb>来<i-sb>+2 威力</i-sb> 每.",
    "optional": true
   }
  ],

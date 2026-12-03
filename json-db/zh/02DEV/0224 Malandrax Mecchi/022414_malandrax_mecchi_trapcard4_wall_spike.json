@@ -1,21 +1,22 @@
 {
  "id": "022414",
  "name": "Wall Spike Trap",
+ "name_zh": "墙针陷阱",
  "category": "Trap Card",
  "stats": {},
- "flavor": "\"Perhaps now you see my point...\"",
+ "flavor": "「也许现在你明白我的意思了……」",
  "effects": [
   {
    "timing": "",
    "condition": "",
    "effect": "The Opponent enters a space at the edge of the arena",
-   "text": "<p-b>Trigger:</p-b> The Opponent enters a space at the edge of the arena."
+   "text": "<p-b>触发：</p-b>对手进入竞技场边缘的一格。"
   },
   {
    "timing": "",
    "condition": "",
    "effect": "Chip 2",
-   "text": "<b>Spring:</b> Chip 2."
+   "text": "<b>触发效果：</b>削命 2。"
   }
  ],
  "source": "Official Card (TTS Mod)"

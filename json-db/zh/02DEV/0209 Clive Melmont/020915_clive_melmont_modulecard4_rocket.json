@@ -1,6 +1,7 @@
 {
  "id": "020915",
  "name": "Rocket",
+ "name_zh": "火箭",
  "category": "Module Card",
  "crest": "<green-tri-down>",
  "stats": {
@@ -14,14 +15,14 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Retreat 1",
-   "text": "<g-b>Start, Optional:</g-b> Retreat 1.",
+   "text": "<g-b>可选，开始：</g-b>后退 1。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

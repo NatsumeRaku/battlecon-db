@@ -1,6 +1,7 @@
 {
  "id": "021880",
  "name": "Arcane Binding",
+ "name_zh": "奥术魔缚",
  "category": "Status Effect",
  "origin_crest": "",
  "produced_by": "021814",
@@ -10,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent cannot Advance.",
-   "text": "(Next beat, the Opponent cannot Advance.)"
+   "text": "(下回合， 对手不能 前进.)"
   }
  ],
  "target": "opponent",
