@@ -14,14 +14,17 @@
   python note.py where 020105             # 按 id 反查 json 文件位置
   python note.py audit                    # 检查 json 内是否混入备注字段
 """
-import os
-import re
 import sys
 import json
+from pathlib import Path
 
-BASE = r"D:\Arkham Horror PSD\BattleConDB"
-DB = os.path.join(BASE, "battlecon-diy-zh", "json-db")
-NOTE = os.path.join(BASE, "battlecon-diy-zh", "convention", "id_note.json")
+if __package__:
+    from .check_db import load_records, note_paths
+else:
+    from check_db import load_records, note_paths
+
+BASE = Path(__file__).resolve().parent.parent
+NOTE = BASE / "convention" / "id_note.json"
 META = ("_说明", "_用法", "_维护")
 
 
@@ -79,18 +82,12 @@ def cmd_find(d, args):
 def index_id():
     """建立 {id: [相对路径]} 索引"""
     m = {}
-    for t in ("en", "zh"):
-        for r, ds, fs in os.walk(os.path.join(DB, t)):
-            for f in fs:
-                if not f.endswith(".json"):
-                    continue
-                p = os.path.join(r, f)
-                try:
-                    x = json.load(open(p, encoding="utf-8"))
-                except Exception:
-                    continue
-                if isinstance(x, dict) and x.get("id"):
-                    m.setdefault(str(x["id"]), []).append(os.path.relpath(p, DB))
+    records, _, errors = load_records(BASE)
+    for error in errors:
+        print("读入错误 %s : %s" % (error["path"], error["detail"]), file=sys.stderr)
+    for tree, path, x in records:
+        if x.get("id"):
+            m.setdefault(str(x["id"]), []).append(Path(path).relative_to("json-db").as_posix())
     return m
 
 
@@ -108,28 +105,24 @@ def cmd_where(d, args):
         print("备注:", d[k])
 
 
-AUDIT_KW = ("note", "remark", "memo", "备注", "注释", "说明", "comment")
-
-
 def cmd_audit(d, args):
-    bad = 0
-    for t in ("en", "zh"):
-        for r, ds, fs in os.walk(os.path.join(DB, t)):
-            for f in fs:
-                if not f.endswith(".json"):
-                    continue
-                p = os.path.join(r, f)
-                try:
-                    x = json.load(open(p, encoding="utf-8"))
-                except Exception:
-                    continue
-                if not isinstance(x, dict):
-                    continue
-                for k in x:
-                    if any(w in k.lower() for w in AUDIT_KW):
-                        bad += 1
-                        print("  违规字段 %s : %s" % (k, os.path.relpath(p, DB)))
+    records, _, errors = load_records(BASE)
+    for error in errors:
+        print("  读入错误 %s : %s" % (error["path"], error["detail"]))
+    bad = legacy = 0
+    for tree, path, x in records:
+        for field in note_paths(x):
+            if tree == "zh-diy":
+                legacy += 1
+                print("  DIY 遗留备注 %s : %s" % (field, path))
+            else:
+                bad += 1
+                print("  违规字段 %s : %s" % (field, path))
     print("备注类字段检查完成，违规 %d 处" % bad)
+    print("DIY 遗留备注 %d 处，单列待核，不套用官方模型。" % legacy)
+    if errors:
+        print("另有 %d 处读入错误，检查未完整通过。" % len(errors))
+    return 1 if bad or errors else 0
 
 
 CMDS = {"get": cmd_get, "set": cmd_set, "del": cmd_del, "list": cmd_list,
@@ -140,9 +133,19 @@ def main():
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS:
         print(__doc__)
         return
-    d = load()
-    CMDS[sys.argv[1]](d, sys.argv[2:])
+    cmd, args = sys.argv[1], sys.argv[2:]
+    expected = {"get": 1, "del": 1, "where": 1, "find": 1, "set": 2}
+    if cmd in expected and len(args) < expected[cmd]:
+        print("参数不足，请参见脚本开头的用法。", file=sys.stderr)
+        return 2
+    # audit 不依赖备注台账能否读入，也不会改动它。
+    try:
+        d = None if cmd == "audit" else load()
+        return CMDS[cmd](d, args) or 0
+    except (OSError, ValueError) as exc:
+        print("读取或写入失败：%s" % exc, file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
