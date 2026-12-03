@@ -1,0 +1,33 @@
+{
+ "id": "021812",
+ "name": "Ironstar",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 0,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "The Opponent cannot Advance past you",
+   "text": "The Opponent cannot Advance past you."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Next beat, you have Armor 2",
+   "text": "<r-b>Hit:</r-b> Next beat, you have <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card"
+}

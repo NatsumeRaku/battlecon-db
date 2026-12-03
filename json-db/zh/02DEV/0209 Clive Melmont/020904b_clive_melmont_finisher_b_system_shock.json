@@ -1,0 +1,32 @@
+{
+ "id": "020904b",
+ "name": "System Shock",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Ummm... maybe it's time for Plan B...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>"
+  },
+  {
+   "timing": "Start",
+   "condition": "no Modules in play",
+   "effect": "+5 Power",
+   "text": "<g-b>Start, no Modules in play:</g-b> <i-sb>+5 Power</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "020904"
+ },
+ "source": "Official Card"
+}

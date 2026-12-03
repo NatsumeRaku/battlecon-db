@@ -1,13 +1,16 @@
 {
  "id": "030681",
- "name": "[blank]",
- "name_zh": "[blank]",
+ "name": "2 Charge",
+ "name_zh": "2 充能",
  "category": "Status Effect",
  "origin_crest": "",
- "produced_by": "",
- "stats": {},
+ "produced_by": "030601b",
+ "stats": {
+  "power": "-1",
+  "priority": "-1"
+ },
  "effects": [],
- "target": "[blank]",
- "duration": "[blank]",
+ "target": "self",
+ "duration": "next_beat",
  "source": "Official Card (TTS Mod)"
 }

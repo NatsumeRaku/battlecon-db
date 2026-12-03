@@ -1,0 +1,32 @@
+{
+ "id": "020904",
+ "name": "System Reset",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "2<initiative>",
+  "guard": 2
+ },
+ "flavor": "\"Don't worry, I can fix that!\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Armor 2</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Return all trashed Modules to play. Deactivate all Modules. Activate 2 Modules",
+   "text": "<bl-b>After:</bl-b> Return all trashed Modules to play. Deactivate all Modules. Activate 2 Modules."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "020904b"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "022007",
+ "name": "Mobius",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+2~3",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Withdraw a Wormhole adjacent to the Opponent for +1 Power and Push or Pull 2",
+   "text": "<r-b>Hit, Optional:</r-b> Withdraw a <i-sb>Wormhole</i-sb> adjacent to the Opponent for <i-sb>+1 Power</i-sb> and Push or Pull 2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

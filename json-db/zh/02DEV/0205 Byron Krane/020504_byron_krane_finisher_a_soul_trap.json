@@ -1,0 +1,32 @@
+{
+ "id": "020504",
+ "name": "Soul Trap",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 7,
+  "priority": "2<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "I'll add yours to my collection...",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain a Mask",
+   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Mask</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "020504b"
+ },
+ "source": "Official Card"
+}

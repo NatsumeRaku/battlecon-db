@@ -1,0 +1,34 @@
+{
+ "id": "020601b",
+ "name": "Cairngort's Curse",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Curses are depleted",
+   "text": "<b>Setup:</b> All <i-sb>Curses</i-sb> are depleted."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "[Opponent] Ante: Use a Curse to give Rexan +1 Priority and Armor 1",
+   "text": "[Opponent] Ante: Use a <i-sb>Curse</i-sb> to give Rexan <i-sb>+1 Priority</i-sb> and <b>Armor 1</b>."
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "If no Curses were anted, regain a Curse. If you could not (due to having all Curses already), Chip 2",
+   "text": "<p-b>When you are hit,</p-b> if no <i-sb>Curses</i-sb> were anted, regain a <i-sb>Curse</i-sb>. If you could not (due to having all <i-sb>Curses</i-sb> already), <b>Chip 2</b>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "you were not hit and you did not hit any Opponent",
+   "effect": "Regain all anted Curses",
+   "text": "<gy-b>Recycle, you were not hit and you did not hit any Opponent:</gy-b> Regain all anted <i-sb>Curses</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Rexan has 3 Curse Tokens. He regains these as he is hit, and opponents must ante them and suffer their ill effects, or risk empowering Rexan's attacks."
+}

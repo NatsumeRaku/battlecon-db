@@ -1,0 +1,32 @@
+{
+ "id": "021206b",
+ "name": "Analysis Mode",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"I'll need to confiscate those relics for 'science'.\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 2 Energy to add an Endrbyt Style from outside the game to your hand",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>2 Energy</i-sb> to add an Endrbyt Style from outside the game to your hand."
+  },
+  {
+   "timing": "When",
+   "condition": "you take damage",
+   "effect": "Regain 1 Energy per damage taken",
+   "text": "<p-b>When</p-b> you take damage, regain <i-sb>1 Energy</i-sb> per damage taken."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021206"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "021806",
+ "name": "Cutthroat",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1. If you moved past the Opponent, Ignore Guard",
+   "text": "<g-b>Start:</g-b> Advance 1. If you moved past the Opponent, <b>Ignore Guard</b>."
+  }
+ ],
+ "source": "Official Card"
+}

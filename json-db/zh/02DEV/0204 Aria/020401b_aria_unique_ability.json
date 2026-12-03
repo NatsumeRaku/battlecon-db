@@ -1,0 +1,34 @@
+{
+ "id": "020401b",
+ "name": "Support Droids",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place a Droid Marker in your space. The remaining Droids are in your supply",
+   "text": "<b>Setup:</b> Place a Droid Marker in your space. The remaining Droids are in your supply."
+  },
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "If the Opponent is on or adjacent to the Dampener, Armor 1",
+   "text": "<p-b>When you are hit,</p-b> if the Opponent is on or adjacent to the <i-sb>Dampener</i-sb>, <b>Armor 1</b>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Opponent on or adjacent to Magnetron",
+   "effect": "+1 Priority",
+   "text": "<gy-b>Reveal, Opponent on or adjacent to <i-sb>Magnetron</i-sb>:</gy-b> <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Chip 1",
+   "text": "<r-b>Hit, Opponent on or adjacent to <i-sb>Turret</i-sb>:</r-b> <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "ARIA has 3 Droid Markers which assist her in combat in various ways. Multiple Droid Markers may occupy the same space, and their effects activate when the opponent is near them."
+}

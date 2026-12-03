@@ -1,0 +1,19 @@
+{
+ "id": "020380",
+ "name": "Mirror Image",
+ "category": "Status Effect",
+ "origin_crest": "<blue-circle>",
+ "produced_by": "020309",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Limited Ante: Teleport to the nearest space behind the Opponent.",
+   "text": "(Limited Ante: Teleport to the nearest space behind the Opponent.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "021709",
+ "name": "Exemplary",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Regain 1 Growth and perform your Plane's Rift trigger",
+   "text": "<bl-b>Before:</bl-b> Regain 1 <i><i-sb>Growth</i-sb></i> and perform your <i>Plane</i>'s <i>Rift</i> trigger."
+  }
+ ],
+ "source": "Official Card"
+}

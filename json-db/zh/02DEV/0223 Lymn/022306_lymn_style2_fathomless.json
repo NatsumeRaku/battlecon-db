@@ -1,0 +1,45 @@
+{
+ "id": "022306",
+ "name": "Fathomless",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 3",
+   "effect": "+2 Power",
+   "text": "<g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 3",
+   "effect": "+2 Guard",
+   "text": "<g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 5",
+   "effect": "+2 Power",
+   "text": "<g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 5",
+   "effect": "Stun Immunity",
+   "text": "<g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 7",
+   "effect": "Become Active Player and Teleport to any space",
+   "text": "<g-b>Start, Δ ≥ 7:</g-b> Become Active Player and Teleport to any space."
+  }
+ ],
+ "source": "Official Card"
+}

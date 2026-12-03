@@ -1,0 +1,20 @@
+{
+ "id": "011280",
+ "name": "Hamstrung",
+ "name_zh": "腿筋受损[待核]",
+ "category": "Status Effect",
+ "origin_crest": "<blue-circle>",
+ "produced_by": "011209",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, the Opponent cannot Advance or Retreat.",
+   "text": "（下回合，对手不能前进或后退。）"
+  }
+ ],
+ "target": "opponent",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

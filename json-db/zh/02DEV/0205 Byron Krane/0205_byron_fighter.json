@@ -1,0 +1,28 @@
+{
+ "id": "0205",
+ "name": "Byron",
+ "category": "Fighter",
+ "flavor": "\"I'll add yours to my collection...\"",
+ "source": "Official Card",
+ "unique_ability": "Soulbound Mask",
+ "mechanic_summary": "",
+ "special_mechanic": "Mask",
+ "full_name": "Byron Krane",
+ "title": "The Immortal Bound",
+ "fighting_styles": "Mage",
+ "level": "Intermediate",
+ "component_list": [
+  "020501b",
+  "020504",
+  "020504b",
+  "020505",
+  "020506",
+  "020507",
+  "020508",
+  "020509",
+  "020510",
+  "020580",
+  "020598",
+  "020599"
+ ]
+}

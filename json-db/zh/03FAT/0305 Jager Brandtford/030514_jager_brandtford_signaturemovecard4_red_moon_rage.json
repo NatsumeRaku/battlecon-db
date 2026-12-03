@@ -1,0 +1,16 @@
+{
+ "id": "030514",
+ "name": "Red Moon Rage",
+ "name_zh": "血月狂怒",
+ "category": "Signature Move Card",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 8,
+  "priority": 3,
+  "guard": 5
+ },
+ "flavor": "「你害怕吗？」",
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

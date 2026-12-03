@@ -1,0 +1,33 @@
+{
+ "id": "021412",
+ "name": "Duplicated",
+ "category": "Clone Card",
+ "crest": "",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "Clone is stunned",
+   "effect": "Gaspar becomes stunned and suffers Chip 2",
+   "text": "<p-b>When</p-b> <i-sb>Clone</i-sb> is stunned, Gaspar becomes stunned and suffers <i-sb>Chip 2</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Vulnerable (any damage taken by Clone will stun it, unless it has Stun Immunity)",
+   "text": "<b>Vulnerable</b> (any damage taken by <i-sb>Clone</i-sb> will stun it, unless it has <b>Stun Immunity</b>)"
+  },
+  {
+   "timing": "Before",
+   "condition": "Gaspar stunned",
+   "effect": "Your range becomes N/A",
+   "text": "<bl-b>Before, Gaspar stunned:</bl-b> Your range becomes N/A."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

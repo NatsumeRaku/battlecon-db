@@ -1,0 +1,33 @@
+{
+ "id": "0203",
+ "name": "Arec",
+ "category": "Fighter",
+ "flavor": "\"You're about to be out-voted!\"",
+ "source": "Official Card",
+ "unique_ability": "Subtle Influence",
+ "mechanic_summary": "",
+ "special_mechanic": "Influence/Fear/Hesitation/Mercy/Determination",
+ "full_name": "Arec Russel Zane",
+ "title": "Prodigal Sorcerer",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "020301b",
+  "020304",
+  "020304b",
+  "020305",
+  "020306",
+  "020307",
+  "020308",
+  "020309",
+  "020310",
+  "020380",
+  "020381",
+  "020382",
+  "020395",
+  "020396",
+  "020397",
+  "020398",
+  "020399"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "023304",
+ "name": "Coffin Nails",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": "3<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "Ignore Guard."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "For the rest of the duel, Ignore Guard and Ignore Armor",
+   "text": "<r-b>Damage:</r-b> For the rest of the duel, Ignore Guard and Ignore Armor."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "023304b"
+ },
+ "source": "Official Card"
+}

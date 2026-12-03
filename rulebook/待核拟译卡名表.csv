@@ -2,14 +2,17 @@
 0101,WAR,Cadenza,Fighter·称号,Clockwork Knight,发条骑士[待核],拟译,英文源 en 树「Clockwork Knight」；中文无官方中译，自拟,2026-12-02
 010105,WAR,Cadenza,Finisher α,Rocket Press,火箭冲压,待核,中英译名对照表行962「行200定案回填」，非实卡直证,2026-12-02
 010105b,WAR,Cadenza,Finisher β,Feedback Field,反馈力场,待核,中英译名对照表行1303 标「卡背实读拟译[待核]」,2026-12-02
+010180,WAR,Cadenza,Status Effect,Battery Charged,蓄能已满[待核],拟译,英文源 en 树「Battery Charged」；无官方中译，自拟,2026-12-03
 0102,WAR,Cherri Seneca,Fighter·称号,Dreamwalker,梦行者[待核],拟译,英文源 en 树「Dreamwalker」；中文无官方中译，自拟,2026-12-02
 010201b,WAR,Cherri Seneca,Unique Ability,Nightmarish Visions,梦魇幻景[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
+010280,WAR,Cherri Seneca,Status Effect,Watched,被监视[待核],拟译,英文源 en 树「Watched」；无官方中译，自拟,2026-12-03
 0103,WAR,Demitras Denigrande,Fighter·称号,Vault Knight,拱顶骑士[待核],拟译,英文源 en 树「Vault Knight」；中文无官方中译，自拟,2026-12-02
 010305,WAR,Demitras Denigrande,Finisher α,Accelerando,渐快[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 0104,WAR,Hepzibah Culotre,Fighter·称号,Vivimancer,血肉法师[待核],拟译,英文源 en 树「Vivimancer」；中文无官方中译，自拟,2026-12-02
 010401b,WAR,Hepzibah Culotre,Unique Ability,Dark Pact,暗契约[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 010405,WAR,Hepzibah Culotre,Finisher α,Seal the Pact,封印契约[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 010405b,WAR,Hepzibah Culotre,Finisher β,Altazzar,阿尔塔扎尔[待核],待核,同一卡组 β 面；WAR 批量汉化，无官方源，待实卡核对,2026-12-02
+010480,WAR,Hepzibah Culotre,Status Effect,Pact Sealed,契约已封印[待核],拟译,英文源 en 树「Pact Sealed」；无官方中译，自拟,2026-12-03
 0105,WAR,Hikaru Sorayama,Fighter·称号,Geomancer,风水师[待核],拟译,英文源 en 树「Geomancer」；中文无官方中译，自拟,2026-12-02
 010501b,WAR,Hikaru Sorayama,Unique Ability,Geomantic Assault,地占袭击[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 010505,WAR,Hikaru Sorayama,Finisher α,Four Winds,四风[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
@@ -20,8 +23,10 @@
 0106,WAR,Kallistar Flarechild,Fighter·称号,Fire Elemental,火元素[待核],拟译,英文源 en 树「Fire Elemental」；中文无官方中译，自拟,2026-12-02
 010601b,WAR,Kallistar Flarechild,Unique Ability,Form of Disaster,灾厄形态[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 010605,WAR,Kallistar Flarechild,Finisher α,Chain of Destruction,毁灭连锁[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
+010680,WAR,Kallistar Flarechild,Status Effect,Vulcanized,火山化[待核],拟译,英文源 en 树「Vulcanized」；无官方中译，自拟,2026-12-03
 0107,WAR,Kehrolyn Ross,Fighter·称号,Shapeshifter,变形者[待核],拟译,英文源 en 树「Shapeshifter」；中文无官方中译，自拟,2026-12-02
 010705,WAR,Kehrolyn Ross,Finisher α,The August Strain,奥古斯特血系[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
+010780,WAR,Kehrolyn Ross,Status Effect,August Legacy,奥古斯特传承[待核],拟译,英文源 en 树「August Legacy」；无官方中译，自拟,2026-12-03
 0108,WAR,Khadath Ahemusei,Fighter·称号,Dimensional Ranger,次元游侠[待核],拟译,英文源 en 树「Dimensional Ranger」；中文无官方中译，自拟,2026-12-02
 010801b,WAR,Khadath Ahemusei,Unique Ability,Gate Trap,门径陷阱[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 010805,WAR,Khadath Ahemusei,Finisher α,Planar Crossing,位面穿越[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
@@ -38,6 +43,9 @@
 0112,WAR,Regicide Heketch,Fighter·称号,Imperial Assassin,帝王刺客[待核],拟译,英文源 en 树「Imperial Assassin」；中文无官方中译，自拟,2026-12-02
 011201b,WAR,Regicide Heketch,Unique Ability,Shadowstep,影步[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 011205,WAR,Regicide Heketch,Finisher α,Living Nightmare,活夜魇[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
+011209,WAR,Regicide Heketch,Style,Assassin,刺客,拟译,英文源 en 树「Assassin」；与称号「帝王刺客[待核]」统一,2026-12-03
+011280,WAR,Regicide Heketch,Status Effect,Hamstrung,腿筋受损[待核],拟译,英文源 en 树「Hamstrung」；无官方中译，自拟,2026-12-03
+011281,WAR,Regicide Heketch,Status Effect,Nightmarish,梦魇缠身[待核],拟译,英文源 en 树「Nightmarish」；无官方中译，自拟,2026-12-03
 011298,WAR,Regicide Heketch,Noncard Component,Shadowstep,影步[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 0113,WAR,Rukyuk Amberdeen,Fighter·称号,Wandering Sharpshooter,流浪神射手[待核],拟译,英文源 en 树「Wandering Sharpshooter」；中文无官方中译，自拟,2026-12-02
 011301b,WAR,Rukyuk Amberdeen,Unique Ability,Custom Ammunition,定制弹药[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
@@ -52,12 +60,15 @@
 011405,WAR,Sagas Seities,Finisher α,Soul Mirror,灵魂镜,拟译,双树/裁决/赤鸮均无该卡名，自拟,2026-12-02
 011405b,WAR,Sagas Seities,Finisher β,Erasure,抹除,拟译,双树/裁决/赤鸮均无该卡名，自拟,2026-12-02
 011410,WAR,Sagas Seities,Style 5,Shadow,暗影,拟译,双树/裁决/赤鸮均无该卡名，自拟,2026-12-02
+011480,WAR,Sagas Seities,Status Effect,Shattered,破碎[待核],拟译,英文源 en 树「Shattered」；无官方中译，自拟,2026-12-03
 0115,WAR,Seth Cremmul,Fighter·称号,Oracle,先知[待核],拟译,英文源 en 树「Oracle」；中文无官方中译，自拟,2026-12-02
 011505,WAR,Seth Cremmul,Finisher α,Fortune Buster,破运者[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
+011580,WAR,Seth Cremmul,Status Effect,Clarity,洞悉[待核],拟译,英文源 en 树「Clarity」；无官方中译，自拟,2026-12-03
 0116,WAR,Tatsumi Nuoc Juto,Fighter·称号,Water Mystic & Familiar,水之秘术师与使魔[待核],拟译,英文源 en 树「Water Mystic & Familiar」；中文无官方中译，自拟,2026-12-02
 011605,WAR,Tatsumi Nuoc Juto,Finisher α,Guardian Xandjinn,守护者赞金[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 0117,WAR,Vanaah Kalmor,Fighter·称号,Desert Paladin,荒漠圣骑[待核],拟译,英文源 en 树「Desert Paladin」；中文无官方中译，自拟,2026-12-02
 011705,WAR,Vanaah Kalmor,Finisher α,Death Walks,死亡行走[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
+011780,WAR,Vanaah Kalmor,Status Effect,Death Stalking,死亡追猎[待核],拟译,英文源 en 树「Death Stalking」；参照「死亡行走[待核]」,2026-12-03
 0118,WAR,Zaamassal Kett,Fighter·称号,Corrupted Planestalker,堕落位面追猎者[待核],拟译,英文源 en 树「Corrupted Planestalker」；中文无官方中译，自拟,2026-12-02
 011805,WAR,Zaamassal Kett,Finisher α,Plane Diver,位面潜行者[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 0211,DEV,Eligor Larington,Fighter·角色名,Eligor,埃力格,待核,同上；赤鸮全名埃力格·拉灵顿,2026-12-02
@@ -68,12 +79,15 @@
 021111,DEV,Eligor Larington,Unique Base,Aegis,庇护,待核,双树官方对照「庇护」 vs 对照表行1069 拟译「神盾」，两源冲突,2026-12-02
 021198,DEV,Eligor Larington,Noncard Component,Vengeance,[blank],缺名,仅赤鸮「复仇」（3.5级）；effects.text 内暂用「报仇」（自拟）,2026-12-02
 021199,DEV,Eligor Larington,Noncard Component,Eligor,埃力格,待核,赤鸮全名「埃力格·拉灵顿」，现取简称，无实卡核对,2026-12-02
+0301,FAT,Alumis,Fighter·称号,Shadow Puppeteer,影偶师,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030101b,FAT,Alumis,Unique Ability,Shadow Manipulation,暗影操控,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030104,FAT,Alumis,Finisher α,Aphotic Terror,无光恐惧,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030104b,FAT,Alumis,Finisher β,Umbral Vice,晦影之钳,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+0302,FAT,Baenvier Marlgrove,Fighter·称号,Knight Commander,骑士指挥官,拟译,FAT 批量汉化；自拟,2026-12-03
 030204,FAT,Baenvier Marlgrove,Finisher α,Spellbreak,断咒,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030204b,FAT,Baenvier Marlgrove,Finisher β,Felfire,邪焰,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030205,FAT,Baenvier Marlgrove,Style 1,Curse,诅咒,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+0303,FAT,Baron Eustace Kherdoza,Fighter·称号,The Frozen Baron,冰封男爵,拟译,FAT 批量汉化；自拟,2026-12-03
 030301b,FAT,Baron Eustace Kherdoza,Unique Ability,Shendrassa's Embrace,申德拉萨之拥,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030304,FAT,Baron Eustace Kherdoza,Finisher α,Bone Breaker,碎骨者,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030304b,FAT,Baron Eustace Kherdoza,Finisher β,Rime Blitzer,白霜突袭,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
@@ -85,17 +99,29 @@
 030411,FAT,Irilandra Dayamorella,Form,Magical Form,魔法形态,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030412,FAT,Irilandra Dayamorella,Form,Knight Form,骑士形态,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030413,FAT,Irilandra Dayamorella,Form,Cosmic Form,宇宙形态,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+030480,FAT,Irilandra Dayamorella,Status Effect,Limit Exceeded,超越极限[待核],拟译,英文源 en 树「Limit Exceeded」；参照终结技「超越极限」,2026-12-03
 030504,FAT,Jager Brandtford,Finisher α,Blood Hunt,血猎,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030504b,FAT,Jager Brandtford,Finisher β,Sign of the Wolf,狼之印记,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030511,FAT,Jager Brandtford,Signature Move,Mist Step Massacre,雾步屠杀,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+030512,FAT,Jager Brandtford,Signature Move,Wolf's Fang Fugue,狼牙赋格[待核],拟译,英文源 en 树「Wolf's Fang Fugue」；无官方中译，自拟,2026-12-03
 030513,FAT,Jager Brandtford,Signature Move,Crescent Moon Claw,新月之爪,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+030514,FAT,Jager Brandtford,Signature Move,Red Moon Rage,血月狂怒,拟译,赤鸮用词库对照_已覆盖.csv「Red Moon Rage」→「血月狂怒」,2026-12-03
+030580,FAT,Jager Brandtford,Status Effect,Refinement,精炼[待核],拟译,英文源 en 树「Refinement」；无官方中译，自拟,2026-12-03
+030581,FAT,Jager Brandtford,Status Effect,Hounded,被追猎[待核],拟译,英文源 en 树「Hounded」；参照风格「追猎」,2026-12-03
 0306,FAT,Larimore Burman,Fighter·角色名,Larimore,拉里莫尔,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 0306,FAT,Larimore Burman,Fighter·全名,Larimore Burman,拉里莫尔·伯尔曼,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+0306,FAT,Larimore Burman,Fighter·称号,Warmage,战斗法师,拟译,FAT 批量汉化；自拟,2026-12-03
 030604,FAT,Larimore Burman,Finisher α,Dragon's Descent,巨龙降临,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030604b,FAT,Larimore Burman,Finisher β,Dragonflare,龙焰,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+030680,FAT,Larimore Burman,Status Effect,1 Charge,1 充能,拟译,英文源 en 树「1 Charge」；Charge 依专属机制「火力/充能」,2026-12-03
+030681,FAT,Larimore Burman,Status Effect,2 Charge,2 充能,拟译,英文源 en 树「2 Charge」；Charge 依专属机制「火力/充能」,2026-12-03
+030682,FAT,Larimore Burman,Status Effect,3 Charge,3 充能,拟译,英文源 en 树「3 Charge」；Charge 依专属机制「火力/充能」,2026-12-03
 0307,FAT,Sarafina Vanedran,Fighter·角色名,Sarafina,萨拉菲娜,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+0307,FAT,Sarafina Vanedran,Fighter·称号,Magister,大魔导师,拟译,FAT 批量汉化；自拟,2026-12-03
 030701b,FAT,Sarafina Vanedran,Unique Ability,Holoprojection,全息投射,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030704b,FAT,Sarafina Vanedran,Finisher β,Fulminating Vortex,爆裂漩涡,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+030780,FAT,Sarafina Vanedran,Status Effect,Ritherwyte Infused,瑞泽怀特注入[待核],拟译,英文源 en 树「Ritherwyte Infused」；参照「瑞泽怀特注射」,2026-12-03
+0308,FAT,Thessala Three,Fighter·称号,Special Operative,特种特工,拟译,FAT 批量汉化；自拟,2026-12-03
 030801b,FAT,Thessala Three,Unique Ability,Continuous Evolution,持续进化,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030804,FAT,Thessala Three,Finisher α,Deadlock,僵局,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030804b,FAT,Thessala Three,Finisher β,Slaughterhouse,屠宰场,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
@@ -103,6 +129,7 @@
 030812,FAT,Thessala Three,Trait,Plating,镀层,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030813,FAT,Thessala Three,Trait,Readying,蓄势,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030814,FAT,Thessala Three,Trait,Morphing,变形,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+0309,FAT,Welsie Acktern,Fighter·称号,Time Traveler,时间旅行者,拟译,FAT 批量汉化；自拟,2026-12-03
 030901b,FAT,Welsie Acktern,Unique Ability,Time Loop,时间循环,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030904,FAT,Welsie Acktern,Finisher α,Grand Tapestry,宏伟织锦,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030904b,FAT,Welsie Acktern,Finisher β,Time After Time,一次又一次,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
@@ -110,37 +137,41 @@
 030912,FAT,Welsie Acktern,Decision,Present,现在,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 030913,FAT,Welsie Acktern,Decision,Past,过去,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 0310,FAT,Xenitia Zook,Fighter·角色名,Xenitia,泽妮提娅,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
+0310,FAT,Xenitia Zook,Fighter·称号,Blood Mage,血法师,拟译,FAT 批量汉化；自拟,2026-12-03
 031001b,FAT,Xenitia Zook,Unique Ability,Life Tap,生命汲取,拟译,Indines Wiki 背景 vivimancer「draw out life force…as a weapon」；Draw＝投注的生命量；机制值拟「血注」；双树/裁决/赤鸮均无该卡名,2026-12-03
 031004,FAT,Xenitia Zook,Finisher α,Exsanguinate,放血,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
 031004b,FAT,Xenitia Zook,Finisher β,Phlebotomy,抽血术,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
-0410,TRI,Wardlaw O'Brien,Fighter·机制,Arena Edge,场地边缘[待核],拟译,四系列机制词推广；对照表无条目，按卡文/背景推译,2026-12-03
-0506,WAN,Kai Omekai,Fighter·机制,Functions,功能牌[待核],拟译,同上；嵌板/开关等功能牌总称,2026-12-03
-0601,DEX,Borneo,Fighter·机制,Borrowed Bases,借用招式[待核],拟译,同上；借用他人招式机制,2026-12-03
-0602,DEX,Juto,Fighter·机制,Borrowed Bases,借用招式[待核],拟译,同上,2026-12-03
-0701,SLO,Anath Adrasteia,Fighter·机制,Aspects,面相[待核],拟译,同上；已有「死亡面相」形态牌,2026-12-03
-0702,SLO,Andrus Dochartaigh,Fighter·机制,Rimehazard,霜险[待核],拟译,同上,2026-12-03
-0702,SLO,Andrus Dochartaigh,Fighter·机制,Demonclaw,魔爪[待核],拟译,同上,2026-12-03
-0706,SLO,Evil Hikaru,Fighter·机制,Evil Elements,邪恶元素[待核],拟译,对照表有 Evil Element(s)=邪恶元素；复数沿用,2026-12-03
-0710,SLO,Merjoram Alexian,Fighter·机制,Tactics,战术[待核],拟译,四系列机制词推广；对照表无条目,2026-12-03
+0401,TRI,Amon Elcela,Fighter·称号,Containment Specialist,遏制专家[待核],拟译,Containment=遏制（对照表行882）；Specialist 按字面,2026-12-03
 040104b,TRI,Amon Elcela,Finisher·卡名,LOCKDOWN,封锁,拟译,对照表有 Lockdown Mode=封锁模式；卡名短化,2026-12-03
+0402,TRI,Burgundy XIII,Fighter·称号,The Color Out of Space,星之彩[待核],拟译,指洛夫克拉夫特《The Colour Out of Space》中译名《星之彩》，与角色色彩本源相合,2026-12-03
 040204b,TRI,Burgundy XIII,Finisher·卡名,THE FLYING CIRCUS,飞行马戏团,拟译,对照表无条目，按字面拟译,2026-12-03
+0403,TRI,Cindra Flama,Fighter·称号,Risen from the Ashes,灰烬重生[待核],拟译,Risen from the Ashes 焚身重生意象；角色为火凤,2026-12-03
+0404,TRI,Dareios Kuel,Fighter·称号,Wandering Brewmaster,流浪酿酒大师[待核],拟译,Brewmaster=酿酒大师（含大师级），角色为游历调配异域香料的巧匠,2026-12-03
 040404,TRI,Dareios Kuel,Finisher·卡名,Drunken Master,醉拳大师,拟译,对照表无条目，醉酒主题,2026-12-03
 040404b,TRI,Dareios Kuel,Finisher·卡名,Extraordinaire Ether,超凡醚酒,拟译,对照表无条目，按饮料主题拟译,2026-12-03
 040414,TRI,Dareios Kuel,Drink·卡名,Emeraldaber,翡翠狂饮,拟译,对照表无条目， Emerald+aber 造词,2026-12-03
+0405,TRI,Dravil Coldwater,Fighter·称号,Chronicler from the North,北方编年史家[待核],拟译,chronicler=编年史家（赤鸮用词库）,2026-12-03
 040509,TRI,Dravil Coldwater,Style·卡名,Torrential,激流,拟译,对照表仅记为风格名无中译；按词意拟译,2026-12-03
+0406,TRI,Hayden Morgan,Fighter·称号,Latent Psionic,潜伏灵能者[待核],拟译,Latent=潜伏（对照表行906）；Psionic=灵能者,2026-12-03
+040604b,TRI,Hayden Morgan,Finisher·卡名,TOTAL CONTROL,完全控制,拟译,对照表无条目，按字面拟译,2026-12-03
+0407,TRI,Lucida Malephaise,Fighter·称号,The Devourer,吞噬者[待核],拟译,Devourer 与角色吞噬机制（Jaws of Malephaise）一致,2026-12-03
 040704b,TRI,Lucida Malephaise,Finisher·卡名,Embalming Extraction,防腐萃取,拟译,对照表无条目，按字面拟译,2026-12-03
+0408,TRI,Trias Blackwind,Fighter·称号,The One and Only,举世无双[待核],拟译,The One and Only 自矜语，取「举世无双」,2026-12-03
 040804,TRI,Trias Blackwind,Finisher·卡名,Jetstream,急流,拟译,对照表无条目，按字面拟译,2026-12-03
 040804b,TRI,Trias Blackwind,Finisher·卡名,THE BLACK WIND,黑风,拟译,对照表无条目；角色姓 Blackwind=黑风,2026-12-03
 040904b,TRI,Uleyle Kimbhe,Finisher·卡名,ARCHMAGE'S AMBITION,大法师的野心,拟译,对照表无条目；ARCHMAGE=大法师,2026-12-03
+0410,TRI,Wardlaw O'Brien,Fighter·机制,Arena Edge,场地边缘[待核],拟译,四系列机制词推广；对照表无条目，按卡文/背景推译,2026-12-03
+0410,TRI,Wardlaw O'Brien,Fighter·称号,Self-Styled Villain,自封恶棍[待核],拟译,Self-Styled=自封；Villain 取「恶棍」（角色为滑稽自封反派）；参照规则书英文背景,2026-12-03
 041001b,TRI,Wardlaw O'Brien,UA·卡名,Beatdown,痛殴,拟译,对照表仅记为 UA 名无中译；按词意拟译,2026-12-03
 041004b,TRI,Wardlaw O'Brien,Finisher·卡名,DOUBLE MUSTACHE BUSTER,双髭粉碎击,拟译,对照表无条目，按字面拟译,2026-12-03
 041009,TRI,Wardlaw O'Brien,Style·卡名,Dangerous,危险,拟译,对照表仅记为风格名无中译；按词意拟译,2026-12-03
-040604b,TRI,Hayden Morgan,Finisher·卡名,TOTAL CONTROL,完全控制,拟译,对照表无条目，按字面拟译,2026-12-03
+0501,WAN,Anya Southwind,Fighter·称号,Defender of Justice,正义守护者[待核],拟译,Defender of Justice 按字面,2026-12-03
 050101b,WAN,Anya Southwind,UA·卡名,TAKE FLIGHT,展翼,拟译,对照表无条目；Wings=展翼沿用,2026-12-03
 050104b,WAN,Anya Southwind,Finisher·卡名,THEME SONG,主题曲,拟译,对照表无条目，按字面拟译,2026-12-03
 050106,WAN,Anya Southwind,Style·卡名,Justice,正义,拟译,主题词，按字面拟译,2026-12-03
 050107,WAN,Anya Southwind,Style·卡名,Liftoff,起飞,拟译,按字面拟译,2026-12-03
 050180,WAN,Anya Southwind,Status·卡名,Hero Theme,英雄主题,拟译,按字面拟译,2026-12-03
+0502,WAN,Cionaodh O'Ciaominh,Fighter·称号,Phantom Thief,幻影神偷[待核],拟译,phantom thief=幻影神偷（赤鸮用词库）,2026-12-03
 050201b,WAN,Cionaodh,UA·卡名,RIDE OF A LIFETIME,一生座驾,拟译,摩托主题，按字面拟译,2026-12-03
 050204,WAN,Cionaodh,Finisher·卡名,Stealth Takedown,潜行突袭,拟译,按字面拟译,2026-12-03
 050204b,WAN,Cionaodh,Finisher·卡名,THE GETAWAY,逃之夭夭,拟译,按字面拟译,2026-12-03
@@ -149,18 +180,23 @@
 050207,WAN,Cionaodh,Style·卡名,Experienced,老练,拟译,按字面拟译,2026-12-03
 050280,WAN,Cionaodh,Status·卡名,Daring Gamble,冒险赌博,拟译,按字面拟译,2026-12-03
 050281,WAN,Cionaodh,Status·卡名,Got Away With It,成功脱身,拟译,按字面拟译,2026-12-03
+0503,WAN,Dajiin Nidala,Fighter·称号,Unbound Genie,不羁灵仆[待核],拟译,genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神,2026-12-03
 050301b,WAN,Dajiin Nidala,UA·卡名,WISHFUL THINKING,痴心妄想,拟译,按字面拟译,2026-12-03
 050306,WAN,Dajiin Nidala,Style·卡名,Overpowering,压倒,拟译,按字面拟译,2026-12-03
 050308,WAN,Dajiin Nidala,Style·卡名,Wishful,如愿,拟译,按字面拟译,2026-12-03
+0504,WAN,Feylana Chorgitz,Fighter·称号,Regulamancer,律法师[待核],拟译,regulamancer=律法师（赤鸮用词库，regular+mancer）,2026-12-03
 050401b,WAN,Feylana Chorgitz,UA·卡名,REGULATION LIMITER,规则限制器,拟译,对照表 Geas Pile=缚约区、Conviction=信念；按字面拟译,2026-12-03
 050404,WAN,Feylana Chorgitz,Finisher·卡名,Appeal,上诉,拟译,律师主题，按字面拟译,2026-12-03
 050404b,WAN,Feylana Chorgitz,Finisher·卡名,CASE CLOSED,结案,拟译,律师主题，按字面拟译,2026-12-03
 050408,WAN,Feylana Chorgitz,Style·卡名,Serious,严肃,拟译,按字面拟译,2026-12-03
+0505,WAN,John Strong Stevenson,Fighter·称号,"Adventurer, Explorer, Scholar",冒险家、探险家、学者[待核],拟译,三项并列，英文逗号改顿号照录,2026-12-03
 050501b,WAN,John Strong Stevenson,UA·卡名,MARRIJANI CURSE,马里亚尼诅咒,拟译,音译+意译,2026-12-03
 050505,WAN,John,Style·卡名,Hammering,锤击,拟译,按字面拟译,2026-12-03
 050508,WAN,John,Style·卡名,Solid,坚实,拟译,按字面拟译,2026-12-03
 050580,WAN,John,Status·卡名,Basalt Skin,玄武岩之肤,拟译,按字面拟译,2026-12-03
 050581,WAN,John,Status·卡名,Sandstone Skin,砂岩之肤,拟译,按字面拟译,2026-12-03
+0506,WAN,Kai Omekai,Fighter·机制,Functions,功能牌[待核],拟译,同上；嵌板/开关等功能牌总称,2026-12-03
+0506,WAN,Kai Omekai,Fighter·称号,Puzzle Box Maker,谜盒匠人[待核],拟译,与 UA「谜盒」（PUZZLING BOX）同源,2026-12-03
 050601b,WAN,Kai Omekai,UA·卡名,PUZZLING BOX,谜盒,拟译,按字面拟译,2026-12-03
 050604,WAN,Kai Omekai,Finisher·卡名,Collapsible Box,折叠盒,拟译,按字面拟译,2026-12-03
 050604b,WAN,Kai Omekai,Finisher·卡名,FINAL SACRIFICE,最终献祭,拟译,按字面拟译,2026-12-03
@@ -175,6 +211,7 @@
 050707,WAN,Kora Sev Traxae,Style·卡名,Splintering,碎裂,拟译,按字面拟译,2026-12-03
 050709,WAN,Kora Sev Traxae,Style·卡名,Sandstorm,沙暴,拟译,按字面拟译,2026-12-03
 050710,WAN,Kora Sev Traxae,Unique Base·卡名,Tares,荆棘,拟译,对照表 Thorn(s)=毒刺；Tares 另词取荆棘,2026-12-03
+0508,WAN,Rin,Fighter·全名,Rin Coldwater,凛·寒水,拟译,赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一,2026-12-03
 050801b,WAN,Rin,UA·卡名,FROSTBITE,冻伤,拟译,对照表已有 Frostbite=冻伤,2026-12-03
 050804b,WAN,Rin,Finisher·卡名,BLUE DRAGON'S FROZEN CLAW,青龙冰爪,拟译,按字面拟译,2026-12-03
 050805,WAN,Rin,Style·卡名,Stealthiest,最隐秘,拟译,按字面拟译,2026-12-03
@@ -198,54 +235,39 @@
 051007,WAN,Wendy Thrystle,Style·卡名,Targeted,瞄准,拟译,按字面拟译,2026-12-03
 051008,WAN,Wendy Thrystle,Style·卡名,Suppressing,压制,拟译,按字面拟译,2026-12-03
 051009,WAN,Wendy Thrystle,Style·卡名,Sprinting,疾跑,拟译,按字面拟译,2026-12-03
-0702,SLO,SLO,Unique Ability,Twin Blades,双刃[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0704,SLO,SLO,Status Effect,Funerary Dirge,葬礼挽歌[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0704,SLO,SLO,Unique Ability,Unfurl the Wings,解缚之翼[待核],拟译,模式指南D第5领域「玛勒菲斯之翼束缚了来世的时间和空间」；翼即枷锁，故取「解缚」；与安雅TAKE FLIGHT「展翼」区分,2026-12-03
-0705,SLO,SLO,Status Effect,Heart of Wonder,奇景之心[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0705,SLO,SLO,Status Effect,Spirit of Wonder,奇景之灵[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0706,SLO,SLO,Noncard Component,Evil Earth,邪恶土[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0706,SLO,SLO,Noncard Component,Evil Fire,邪恶火[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0706,SLO,SLO,Noncard Component,Evil Water,邪恶水[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0706,SLO,SLO,Noncard Component,Evil Wind,邪恶风[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0708,SLO,SLO,Unique Ability,Tactical Warfare,战术战[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0710,SLO,SLO,Tactics Card,Press the Attack,乘胜追击[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0710,SLO,SLO,Unique Ability,Battlefield Tactics,战场战术[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0711,SLO,SLO,Deity Card,Ka'Shn,凯申[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0711,SLO,SLO,Unique Ability,Godlike Power,神威[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,SLO,Fate Card,Darkhunter Vmenne,暗猎者伊门[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,SLO,Fate Card,"Florian, Keeper of the Grove",林地守护者弗洛兰[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,SLO,Fate Card,Gale Summoner Hailey,疾风召唤师海莉[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,SLO,Fate Card,Timebot Crushtron,时械碾碎者[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,SLO,Finisher,Thousand Misfortunes,千重厄运[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0712,SLO,SLO,Unique Ability,Heart of the Cards,牌之心[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0713,SLO,SLO,Unique Ability,Sacred Seal,圣印[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0714,SLO,SLO,Unique Ability,ARMED TO THE TEETH,武装到牙齿[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0715,SLO,SLO,Finisher,Stroke of Midnight,午夜钟声[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0715,SLO,SLO,Unique Ability,Inner Fears,内心恐惧[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
-0301,FAT,Alumis,Fighter·称号,Shadow Puppeteer,影偶师,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
-0302,FAT,Baenvier Marlgrove,Fighter·称号,Knight Commander,骑士指挥官,拟译,FAT 批量汉化；自拟,2026-12-03
-0303,FAT,Baron Eustace Kherdoza,Fighter·称号,The Frozen Baron,冰封男爵,拟译,FAT 批量汉化；自拟,2026-12-03
-0306,FAT,Larimore Burman,Fighter·称号,Warmage,战斗法师,拟译,FAT 批量汉化；自拟,2026-12-03
-0307,FAT,Sarafina Vanedran,Fighter·称号,Magister,大魔导师,拟译,FAT 批量汉化；自拟,2026-12-03
-0308,FAT,Thessala Three,Fighter·称号,Special Operative,特种特工,拟译,FAT 批量汉化；自拟,2026-12-03
-0309,FAT,Welsie Acktern,Fighter·称号,Time Traveler,时间旅行者,拟译,FAT 批量汉化；自拟,2026-12-03
-0310,FAT,Xenitia Zook,Fighter·称号,Blood Mage,血法师,拟译,FAT 批量汉化；自拟,2026-12-03
-0401,TRI,Amon Elcela,Fighter·称号,Containment Specialist,遏制专家[待核],拟译,Containment=遏制（对照表行882）；Specialist 按字面,2026-12-03
-0402,TRI,Burgundy XIII,Fighter·称号,The Color Out of Space,星之彩[待核],拟译,指洛夫克拉夫特《The Colour Out of Space》中译名《星之彩》，与角色色彩本源相合,2026-12-03
-0403,TRI,Cindra Flama,Fighter·称号,Risen from the Ashes,灰烬重生[待核],拟译,Risen from the Ashes 焚身重生意象；角色为火凤,2026-12-03
-0404,TRI,Dareios Kuel,Fighter·称号,Wandering Brewmaster,流浪酿酒大师[待核],拟译,Brewmaster=酿酒大师（含大师级），角色为游历调配异域香料的巧匠,2026-12-03
-0405,TRI,Dravil Coldwater,Fighter·称号,Chronicler from the North,北方编年史家[待核],拟译,chronicler=编年史家（赤鸮用词库）,2026-12-03
-0406,TRI,Hayden Morgan,Fighter·称号,Latent Psionic,潜伏灵能者[待核],拟译,Latent=潜伏（对照表行906）；Psionic=灵能者,2026-12-03
-0407,TRI,Lucida Malephaise,Fighter·称号,The Devourer,吞噬者[待核],拟译,Devourer 与角色吞噬机制（Jaws of Malephaise）一致,2026-12-03
-0408,TRI,Trias Blackwind,Fighter·称号,The One and Only,举世无双[待核],拟译,The One and Only 自矜语，取「举世无双」,2026-12-03
-0410,TRI,Wardlaw O'Brien,Fighter·称号,Self-Styled Villain,自封恶棍[待核],拟译,Self-Styled=自封；Villain 取「恶棍」（角色为滑稽自封反派）；参照规则书英文背景,2026-12-03
-0501,WAN,Anya Southwind,Fighter·称号,Defender of Justice,正义守护者[待核],拟译,Defender of Justice 按字面,2026-12-03
-0502,WAN,Cionaodh O'Ciaominh,Fighter·称号,Phantom Thief,幻影神偷[待核],拟译,phantom thief=幻影神偷（赤鸮用词库）,2026-12-03
-0503,WAN,Dajiin Nidala,Fighter·称号,Unbound Genie,不羁灵仆[待核],拟译,genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神,2026-12-03
-0504,WAN,Feylana Chorgitz,Fighter·称号,Regulamancer,律法师[待核],拟译,regulamancer=律法师（赤鸮用词库，regular+mancer）,2026-12-03
-0505,WAN,John Strong Stevenson,Fighter·称号,"Adventurer, Explorer, Scholar",冒险家、探险家、学者[待核],拟译,三项并列，英文逗号改顿号照录,2026-12-03
-0506,WAN,Kai Omekai,Fighter·称号,Puzzle Box Maker,谜盒匠人[待核],拟译,与 UA「谜盒」（PUZZLING BOX）同源,2026-12-03
+0601,DEX,Borneo,Fighter·机制,Borrowed Bases,借用招式[待核],拟译,同上；借用他人招式机制,2026-12-03
 0601,DEX,Borneo,Fighter·称号,Team Mascot,队伍吉祥物[待核],拟译,Team Mascot 按字面,2026-12-03
+0602,DEX,Juto,Fighter·机制,Borrowed Bases,借用招式[待核],拟译,同上,2026-12-03
 0602,DEX,Juto,Fighter·称号,Team Mascot,队伍吉祥物[待核],拟译,Team Mascot 按字面,2026-12-03
+0701,SLO,Anath Adrasteia,Fighter·机制,Aspects,面相[待核],拟译,同上；已有「死亡面相」形态牌,2026-12-03
+0702,SLO,Andrus Dochartaigh,Fighter·机制,Rimehazard,霜险[待核],拟译,同上,2026-12-03
+0702,SLO,Andrus Dochartaigh,Fighter·机制,Demonclaw,魔爪[待核],拟译,同上,2026-12-03
+0702,SLO,Andrus Dochartaigh,Unique Ability,Twin Blades,双刃[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0704,SLO,Dolores Malephaise,Status Effect,Funerary Dirge,葬礼挽歌[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0704,SLO,Dolores Malephaise,Unique Ability,Unfurl the Wings,解缚之翼[待核],拟译,模式指南D第5领域「玛勒菲斯之翼束缚了来世的时间和空间」；翼即枷锁，故取「解缚」；与安雅TAKE FLIGHT「展翼」区分,2026-12-03
 0704,SLO,Dolores Malephaise,Fighter·称号,Mother of Monsters,群魔之母[待核],拟译,Mother of Monsters；模式指南记其为来世第5领域主，驱使怪物与立像,2026-12-03
+0705,SLO,Eliza,Status Effect,Heart of Wonder,奇景之心[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0705,SLO,Eliza,Status Effect,Spirit of Wonder,奇景之灵[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0706,SLO,Evil Hikaru,Fighter·机制,Evil Elements,邪恶元素[待核],拟译,对照表有 Evil Element(s)=邪恶元素；复数沿用,2026-12-03
+0706,SLO,Evil Hikaru,Noncard Component,Evil Earth,邪恶土[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0706,SLO,Evil Hikaru,Noncard Component,Evil Fire,邪恶火[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0706,SLO,Evil Hikaru,Noncard Component,Evil Water,邪恶水[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0706,SLO,Evil Hikaru,Noncard Component,Evil Wind,邪恶风[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0707,SLO,Himel Nine,Fighter·称号,The Most Powerful of All Robots,史上最强机器人[待核],拟译,The Most Powerful of All Robots 按字面,2026-12-03
+0708,SLO,Jin,Unique Ability,Tactical Warfare,战术战[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0710,SLO,Merjoram Alexian,Fighter·机制,Tactics,战术[待核],拟译,四系列机制词推广；对照表无条目,2026-12-03
+0710,SLO,Merjoram Alexian,Tactics Card,Press the Attack,乘胜追击[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0710,SLO,Merjoram Alexian,Unique Ability,Battlefield Tactics,战场战术[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0711,SLO,Oriax Two,Deity Card,Ka'Shn,凯申[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0711,SLO,Oriax Two,Unique Ability,Godlike Power,神威[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Fate Card,Darkhunter Vmenne,暗猎者伊门[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Fate Card,"Florian, Keeper of the Grove",林地守护者弗洛兰[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Fate Card,Gale Summoner Hailey,疾风召唤师海莉[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Fate Card,Timebot Crushtron,时械碾碎者[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Finisher,Thousand Misfortunes,千重厄运[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0712,SLO,Raritti Sikhar,Unique Ability,Heart of the Cards,牌之心[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0713,SLO,Rheye Cal,Unique Ability,Sacred Seal,圣印[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0714,SLO,Takeshi Kamikaze,Unique Ability,ARMED TO THE TEETH,武装到牙齿[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0714,SLO,Takeshi Kamikaze,Fighter·全名,Takeshi Kamikaze,神风武[待核],待核,参照0105空山光日式姓前名后；Kamikaze无现成中译源，取「神风」带二战联想,2026-12-03
+0715,SLO,Victor,Finisher,Stroke of Midnight,午夜钟声[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+0715,SLO,Victor,Unique Ability,Inner Fears,内心恐惧[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03

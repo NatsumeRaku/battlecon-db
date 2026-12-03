@@ -1,0 +1,22 @@
+{
+ "id": "020917",
+ "name": "Afterburner",
+ "category": "Module Card",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"This seems like a great idea!\"",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>After:</bl-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card"
+}

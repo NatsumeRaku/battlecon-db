@@ -1,0 +1,26 @@
+{
+ "id": "022604b",
+ "name": "The Fourth Seal",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 0,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "flavor": "“…and thus was heaven torn asunder.”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "no Seals held",
+   "effect": "+7 Power",
+   "text": "<bl-b>Before, no <i-sb>Seals</i-sb> held:</bl-b> <i-sb>+7 Power</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022604"
+ },
+ "source": "Official Card"
+}

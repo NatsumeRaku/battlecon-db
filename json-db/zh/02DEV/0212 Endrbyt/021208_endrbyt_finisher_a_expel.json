@@ -1,0 +1,26 @@
+{
+ "id": "021208",
+ "name": "Expel",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "3~6",
+  "power": 0,
+  "priority": "5<initiative>*",
+  "guard": 0
+ },
+ "flavor": "\"Well excu~se me!\"",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend all Energy for +2 Power each",
+   "text": "<g-b>Start:</g-b> Spend all <i-sb>Energy</i-sb> for <i-sb>+2 Power</i-sb> each."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021208b"
+ },
+ "source": "Official Card"
+}

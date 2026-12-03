@@ -1,0 +1,12 @@
+{
+ "id": "023098",
+ "name": "Geyser",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": [
+  "<i-sb>+6 Priority</i-sb>."
+ ],
+ "source": "Official Card (TTS Mod)"
+}

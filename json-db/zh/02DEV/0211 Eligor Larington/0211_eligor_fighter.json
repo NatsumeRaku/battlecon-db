@@ -8,13 +8,13 @@
  "unique_ability": "[blank]",
  "unique_ability_zh": "[blank]",
  "mechanic_summary": "",
- "special_mechanic": "",
+ "special_mechanic": "Vengeance",
  "full_name": "Eligor Larington",
  "full_name_zh": "埃力格·拉灵顿",
  "title": "Successor to Saint Kelbran",
  "title_zh": "圣凯尔布兰的继任者",
- "fighting_styles": "强攻型",
- "level": "初级",
+ "fighting_styles": "Slugger",
+ "level": "Novice",
  "component_list": [
   "021101b",
   "021104",
@@ -25,6 +25,7 @@
   "021108",
   "021109",
   "021110",
+  "021180",
   "021198",
   "021199"
  ]

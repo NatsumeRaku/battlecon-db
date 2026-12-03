@@ -1,0 +1,32 @@
+{
+ "id": "021504",
+ "name": "Winfall",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Time to cash out!\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 Gold. +1 Power per Gold you have",
+   "text": "<r-b>Hit:</r-b> Regain 2 <i><i-sb>Gold</i-sb></i>. <i-sb>+1 Power</i-sb> per <i><i-sb>Gold</i-sb></i> you have."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021504b"
+ },
+ "source": "Official Card"
+}

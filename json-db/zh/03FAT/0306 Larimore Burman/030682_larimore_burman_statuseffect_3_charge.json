@@ -1,13 +1,23 @@
 {
  "id": "030682",
- "name": "[blank]",
- "name_zh": "[blank]",
+ "name": "3 Charge",
+ "name_zh": "3 充能",
  "category": "Status Effect",
  "origin_crest": "",
- "produced_by": "",
- "stats": {},
- "effects": [],
- "target": "[blank]",
- "duration": "[blank]",
+ "produced_by": "030601b",
+ "stats": {
+  "power": "-2",
+  "priority": "-4"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You cannot Advance, Retreat, Push, or Pull.",
+   "text": "（你不能前进、后退、推动或拉动。）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
  "source": "Official Card (TTS Mod)"
 }

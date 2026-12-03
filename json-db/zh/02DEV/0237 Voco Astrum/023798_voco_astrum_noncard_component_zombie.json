@@ -1,0 +1,10 @@
+{
+ "id": "023798",
+ "name": "Zombie",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 6,
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

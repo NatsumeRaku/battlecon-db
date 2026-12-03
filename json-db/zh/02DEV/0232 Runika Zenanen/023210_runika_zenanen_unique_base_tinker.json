@@ -1,0 +1,21 @@
+{
+ "id": "023210",
+ "name": "Tinker",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Activate an Artifact. The Opponent cannot choose that Artifact to deactivate",
+   "text": "<bl-b>Before:</bl-b> Activate an Artifact. The Opponent cannot choose that Artifact to deactivate."
+  }
+ ],
+ "source": "Official Card"
+}

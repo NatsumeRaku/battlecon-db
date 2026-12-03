@@ -1,0 +1,25 @@
+{
+ "id": "0226",
+ "name": "Mikhail",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Sealed Power",
+ "mechanic_summary": "",
+ "special_mechanic": "Seal",
+ "full_name": "Mikhail Isen",
+ "title": "Hand of Divinity",
+ "fighting_styles": "Slugger",
+ "level": "Novice",
+ "component_list": [
+  "022601b",
+  "022604",
+  "022604b",
+  "022605",
+  "022606",
+  "022607",
+  "022608",
+  "022610",
+  "022698",
+  "022699"
+ ]
+}

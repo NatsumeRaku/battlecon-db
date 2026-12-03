@@ -114,7 +114,7 @@
 | `0505` | John Strong Stevenson | 约翰 | JOHN |
 | `0506` | Kai Omekai | 凯 | KAI |
 | `0507` | Kora Sev Traxae | 科拉 | KORA |
-| `0508` | Rin | 凛 | RIN |
+| `0508` | Rin | 凛·寒水 | RIN |
 | `0509` | Ser Vekyl Vordos | 维凯尔 | VEKYL |
 | `0510` | Wendy Thrystle | 温蒂 | WENDY |
 
@@ -152,7 +152,7 @@
 | `0711` | Oriax Two | 奥瑞亚克斯二世 | ORIAX |
 | `0712` | Raritti Sikhar | 拉丽蒂·西卡尔 | RARITTI |
 | `0713` | Rheye Cal | 瑞伊·卡尔 | RHEYE |
-| `0714` | Takeshi Kamikaze | 武 | TAKESHI |
+| `0714` | Takeshi Kamikaze | 神风武[待核] | TAKESHI |
 | `0715` | Victor | 维克托 | VICTOR |
 
 > 注：`0707 Himel Nine` 已建目录（原记录误作待考）。

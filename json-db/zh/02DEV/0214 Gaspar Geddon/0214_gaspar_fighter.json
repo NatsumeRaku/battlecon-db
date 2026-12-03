@@ -1,0 +1,26 @@
+{
+ "id": "0214",
+ "name": "Gaspar",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Realities Lost",
+ "mechanic_summary": "",
+ "special_mechanic": "Duplicated/Clone",
+ "full_name": "Gaspar Geddon",
+ "title": "",
+ "fighting_styles": "Disruptor",
+ "level": "Advanced",
+ "component_list": [
+  "021401b",
+  "021405",
+  "021406",
+  "021407",
+  "021408",
+  "021409",
+  "021410",
+  "021411",
+  "021412",
+  "021498",
+  "021499"
+ ]
+}

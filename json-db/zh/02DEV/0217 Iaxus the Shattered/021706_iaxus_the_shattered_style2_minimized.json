@@ -1,0 +1,27 @@
+{
+ "id": "021706",
+ "name": "Minimized",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "[blank]",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b> and <b>Armor 2</b>."
+  },
+  {
+   "timing": "When",
+   "condition": "[blank]",
+   "effect": "Armor 2",
+   "text": "<b>Stun Immunity</b> and <b>Armor 2</b>."
+  }
+ ],
+ "source": "Official Card"
+}

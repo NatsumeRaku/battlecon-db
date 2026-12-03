@@ -1,0 +1,29 @@
+{
+ "id": "021224",
+ "name": "Buster",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "3~5",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>Before:</bl-b> Retreat 1."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card"
+}

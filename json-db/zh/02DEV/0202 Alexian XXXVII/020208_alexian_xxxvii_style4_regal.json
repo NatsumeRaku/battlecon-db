@@ -1,0 +1,27 @@
+{
+ "id": "020208",
+ "name": "Regal",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Range 1",
+   "effect": "The Opponent cannot Retreat",
+   "text": "<gy-b>Reveal, Range 1:</gy-b> The Opponent cannot Retreat."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Negate Power and Priority bonuses from Chivalry",
+   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

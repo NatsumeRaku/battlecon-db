@@ -1,0 +1,29 @@
+{
+ "id": "0237",
+ "name": "Voco",
+ "category": "Fighter",
+ "flavor": "[blank]",
+ "source": "Official Card",
+ "unique_ability": "Everyone Together Now!",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "Zombie/Chorus/Playing Solo",
+ "full_name": "Voco Astrum",
+ "title": "Evil Overlord?",
+ "fighting_styles": "Tactician",
+ "level": "Intermediate",
+ "component_list": [
+  "023701b",
+  "023704",
+  "023704b",
+  "023705",
+  "023706",
+  "023707",
+  "023708",
+  "023709",
+  "023710",
+  "023711",
+  "023711b",
+  "023798",
+  "023799"
+ ]
+}

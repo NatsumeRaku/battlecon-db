@@ -1,0 +1,28 @@
+{
+ "id": "021809",
+ "name": "Relentless",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "you would take more than 5 damage",
+   "effect": "Take 5 damage instead",
+   "text": "<p-b>Whenever</p-b> you would take more than 5 damage, take 5 damage instead.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Before",
+   "condition": "5+ damage taken",
+   "effect": "+3 Power",
+   "text": "<bl-b>Before, 5+ damage taken:</bl-b> <i-sb>+3 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

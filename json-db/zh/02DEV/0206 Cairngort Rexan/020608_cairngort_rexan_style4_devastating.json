@@ -1,0 +1,27 @@
+{
+ "id": "020608",
+ "name": "Devastating",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 6",
+   "text": "<g-b>Start:</g-b> Close 6."
+  },
+  {
+   "timing": "End",
+   "condition": "5+ damage taken:",
+   "effect": "Regain a Curse",
+   "text": "<g-b>End, 5+ damage taken:</g-b> Regain a <i-sb>Curse</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

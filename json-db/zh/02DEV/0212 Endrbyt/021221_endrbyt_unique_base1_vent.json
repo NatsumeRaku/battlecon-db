@@ -1,0 +1,34 @@
+{
+ "id": "021221",
+ "name": "Vent",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": "X",
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is your Energy",
+   "text": "X is your <i-sb>Energy</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>After:</bl-b> Optional: Retreat 1.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Deplete all Energy",
+   "text": "<g-b>End:</g-b> Deplete all <i-sb>Energy</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

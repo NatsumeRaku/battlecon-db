@@ -1,0 +1,39 @@
+{
+ "id": "022308",
+ "name": "Chimeric",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 2",
+   "effect": "+1 Power",
+   "text": "<g-b>Start, Δ ≥ 2:</g-b> <i-sb>+1 Power</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 4",
+   "effect": "+2 Power",
+   "text": "<g-b>Start, Δ ≥ 4:</g-b> <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 6",
+   "effect": "+3 Power",
+   "text": "<g-b>Start, Δ ≥ 6:</g-b> <i-sb>+3 Power</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  }
+ ],
+ "source": "Official Card"
+}

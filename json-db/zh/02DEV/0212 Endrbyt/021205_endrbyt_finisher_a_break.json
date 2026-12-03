@@ -1,0 +1,32 @@
+{
+ "id": "021205",
+ "name": "Break",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "6",
+  "power": 7,
+  "priority": "6<initiative>*",
+  "guard": 0
+ },
+ "flavor": "\"I need you to just... yeah, could you step a little bit that way... great, thanks.\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend any amount of Energy for -1 Range each",
+   "text": "<g-b>Start:</g-b> Spend any amount of <i-sb>Energy</i-sb> for <i-sb>-1 Range</i-sb> each."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021205b"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "023096",
+ "name": "Spring Breeze",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": [
+  "Regain 3 Life"
+ ],
+ "source": "Official Card (TTS Mod)"
+}

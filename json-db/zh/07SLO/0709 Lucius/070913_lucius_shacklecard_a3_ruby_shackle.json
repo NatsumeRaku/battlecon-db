@@ -14,7 +14,7 @@
    {
     "timing": "Bind",
     "condition": "",
-    "text": "<i-sb>Bind:</i-sb> +3 Power."
+    "text": "<i-sb>束缚：</i-sb><i-sb>+3 威力</i-sb>。"
    }
   ],
   "inactive": []

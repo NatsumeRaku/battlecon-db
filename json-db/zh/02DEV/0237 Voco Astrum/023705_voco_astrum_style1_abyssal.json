@@ -1,0 +1,27 @@
+{
+ "id": "023705",
+ "name": "Abyssal",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Place a Zombie in your space. Place a Zombie in any space behind you",
+   "text": "<bl-b>After:</bl-b> Place a <i-sb>Zombie</i-sb> in your space. Place a <i-sb>Zombie</i-sb> in any space behind you."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Push 1",
+   "text": "<g-b>End:</g-b> Push 1."
+  }
+ ],
+ "source": "Official Card"
+}

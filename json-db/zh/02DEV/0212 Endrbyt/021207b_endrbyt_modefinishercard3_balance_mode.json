@@ -1,0 +1,32 @@
+{
+ "id": "021207b",
+ "name": "Balance Mode",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"Hey bad guys, watch this!\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 4 Energy for +1 Power, +1 Priority, and +1 Guard",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>4 Energy</i-sb> for <i-sb>+1 Power</i-sb>, <i-sb>+1 Priority</i-sb>, and <i-sb>+1 Guard</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 2 Energy",
+   "text": "<g-b>End:</g-b> Regain <i-sb>2 Energy</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021207"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "020804",
+ "name": "Vital Silver Infusion",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"It's only a half-life, but I'll take what I can get!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, Ignore Guard",
+   "text": "<b>Stun Immunity</b>, Ignore Guard"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have Armor 3",
+   "text": "<bl-b>After:</bl-b> Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have <b>Armor 3</b>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "020804b"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "020808",
+ "name": "Diffusion",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-2. Chip 2 if the Opponent is on an edge of the arena",
+   "text": "<r-b>Hit:</r-b> Push 1-2. <b>Chip 2</b> if the Opponent is on an edge of the arena."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Deactivate a Stim",
+   "text": "<r-b>Damage:</r-b> Deactivate a <i-sb>Stim</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Close as far as possible",
+   "text": "<g-b>End:</g-b> Close as far as possible."
+  }
+ ],
+ "source": "Official Card"
+}

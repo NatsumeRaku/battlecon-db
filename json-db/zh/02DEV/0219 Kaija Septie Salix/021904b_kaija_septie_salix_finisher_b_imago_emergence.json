@@ -1,0 +1,32 @@
+{
+ "id": "021904b",
+ "name": "Imago Emergence",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 2,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Even in death, there is new life.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard.</b>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Deplete all Insects. Place half the Insects depleted this way (round up) in your Discard 1",
+   "text": "<r-b>Hit:</r-b> Deplete all <i-sb>Insects</i-sb>. Place half the <i-sb>Insects</i-sb> depleted this way (<i>round up</i>) in your Discard 1."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021904"
+ },
+ "source": "Official Card"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "0206",
+ "name": "Cairngort",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Cairngort's Curse",
+ "mechanic_summary": "",
+ "special_mechanic": "Curse",
+ "full_name": "Cairngort Rexan",
+ "title": "Overlord of Gesselheim",
+ "fighting_styles": "Slugger",
+ "level": "Novice",
+ "component_list": [
+  "020601b",
+  "020604",
+  "020604b",
+  "020606",
+  "020607",
+  "020608",
+  "020609",
+  "020610",
+  "020680",
+  "020698",
+  "020699"
+ ]
+}

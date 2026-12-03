@@ -1,0 +1,26 @@
+{
+ "id": "022904",
+ "name": "Extreme Prejudice",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 10,
+  "priority": "9<initiative>",
+  "guard": 0
+ },
+ "flavor": "“You're already dead.”",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Locked On",
+   "effect": "Your Range becomes 1~6*",
+   "text": "<bl-b>Before, <i-sb>Locked On</i-sb>:</bl-b> Your Range becomes 1~6*."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "022904b"
+ },
+ "source": "Official Card"
+}

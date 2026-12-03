@@ -1,0 +1,19 @@
+{
+ "id": "020680",
+ "name": "Eclipsed",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "020604b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.",
+   "text": "(For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.)"
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

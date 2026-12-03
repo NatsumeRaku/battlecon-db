@@ -1,0 +1,21 @@
+{
+ "id": "022081",
+ "name": "Illimitable Speed",
+ "category": "Status Effect",
+ "origin_crest": "<green-tri-down>",
+ "produced_by": "022008",
+ "stats": {
+  "priority": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, +2 Priority.",
+   "text": "(Next beat, +2 Priority.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

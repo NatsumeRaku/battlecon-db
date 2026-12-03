@@ -1,0 +1,28 @@
+{
+ "id": "021222",
+ "name": "Slice",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1",
+  "power": 4,
+  "priority": 1,
+  "guard": 0
+ },
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<g-b>Start:</g-b> Retreat 1-2."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Teleport to any space behind the Opponent",
+   "text": "<bl-b>Before:</bl-b> Teleport to any space behind the Opponent."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "020810",
+ "name": "Frenzy",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<g-b>Start:</g-b> Advance 1."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+2 Power",
+   "text": "+2 active Stims: <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+2 active Stims: +2 Power",
+   "text": "<bl-b>Before:</bl-b> +2 active Stims: <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Deactivate any number of Stims",
+   "text": "<bl-b>After:</bl-b> Deactivate any number of Stims."
+  }
+ ],
+ "source": "Official Card"
+}

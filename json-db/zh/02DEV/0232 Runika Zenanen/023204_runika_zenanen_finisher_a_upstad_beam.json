@@ -1,0 +1,33 @@
+{
+ "id": "023204",
+ "name": "Upstad Beam",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "4~5",
+  "power": 7,
+  "priority": "3<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"Let's see how you stand up against my latest invention!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity, Artifacts do not apply to this attack",
+   "text": "<b>Stun Immunity</b>, <i-sb>Artifacts</i-sb> do not apply to this attack."
+  },
+  {
+   "timing": "Start",
+   "condition": "[blank]",
+   "effect": "Retreat 1-2",
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1-2.",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "023204b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

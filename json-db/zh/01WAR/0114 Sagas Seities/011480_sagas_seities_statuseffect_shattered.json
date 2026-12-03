@@ -1,0 +1,20 @@
+{
+ "id": "011480",
+ "name": "Shattered",
+ "name_zh": "破碎[待核]",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "011407",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, Ignore Guard.",
+   "text": "（下回合，无视韧性。）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

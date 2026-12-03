@@ -1,0 +1,22 @@
+{
+ "id": "022607",
+ "name": "Immutable",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend a Seal for Armor 3",
+   "text": "<g-b>Start, Optional:</g-b> Spend a <i-sb>Seal</i-sb> for <b>Armor 3</b>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card"
+}

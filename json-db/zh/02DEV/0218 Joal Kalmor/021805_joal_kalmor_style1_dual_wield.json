@@ -1,0 +1,21 @@
+{
+ "id": "021805",
+ "name": "Dual Wield",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Range not N/A",
+   "effect": "Swap your Base with a Base from your Stockpile. Continue resolving this attack using the new Base",
+   "text": "<bl-b>Before, Range not N/A:</bl-b> Swap your Base with a Base from your <i-sb>Stockpile</i-sb>. Continue resolving this attack using the new Base."
+  }
+ ],
+ "source": "Official Card"
+}

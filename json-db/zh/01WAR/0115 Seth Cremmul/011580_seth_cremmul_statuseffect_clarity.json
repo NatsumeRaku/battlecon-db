@@ -1,0 +1,20 @@
+{
+ "id": "011580",
+ "name": "Clarity",
+ "name_zh": "洞悉[待核]",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "011504",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat.",
+   "text": "（本场对决剩余时间内，对手必须在你于本回合选择并设置攻击之前，正面朝上设置其风格。）"
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

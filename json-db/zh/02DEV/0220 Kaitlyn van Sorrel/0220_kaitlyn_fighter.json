@@ -1,0 +1,29 @@
+{
+ "id": "0220",
+ "name": "Kaitlyn",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Spatial Manipulation",
+ "mechanic_summary": "",
+ "special_mechanic": "Wormhole",
+ "full_name": "Kaitlyn van Sorrel",
+ "title": "Grand Marshal of the Planestalkers",
+ "fighting_styles": "Disruptor",
+ "level": "Advanced",
+ "component_list": [
+  "022001b",
+  "022004",
+  "022004b",
+  "022005",
+  "022006",
+  "022007",
+  "022008",
+  "022009",
+  "022010",
+  "022080",
+  "022081",
+  "022082",
+  "022098",
+  "022099"
+ ]
+}

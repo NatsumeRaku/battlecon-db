@@ -1,0 +1,27 @@
+{
+ "id": "0201",
+ "name": "Adjenna",
+ "category": "Fighter",
+ "flavor": "\"Join my collection, mortal...\"",
+ "source": "Official Card",
+ "unique_ability": "Crystal Gaze",
+ "mechanic_summary": "",
+ "special_mechanic": "Petrify",
+ "full_name": "Adjenna Callista",
+ "title": "Queen of the Dragons",
+ "fighting_styles": "Mage",
+ "level": "Intermediate",
+ "component_list": [
+  "020101b",
+  "020104",
+  "020104b",
+  "020105",
+  "020106",
+  "020107",
+  "020108",
+  "020109",
+  "020110",
+  "020198",
+  "020199"
+ ]
+}

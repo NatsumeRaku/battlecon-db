@@ -1,0 +1,33 @@
+{
+ "id": "022307",
+ "name": "Maddening",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Your Power becomes Δ. The Opponent's Power becomes Δ",
+   "text": "<g-b>Start:</g-b> Your Power becomes Δ. The Opponent's Power becomes Δ."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 3",
+   "effect": "Armor 2",
+   "text": "<g-b>Start, Δ ≥ 3:</g-b> <b>Armor 2</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "Δ ≥ 5",
+   "effect": "Armor 3",
+   "text": "<g-b>Start, Δ ≥ 5:</g-b> <b>Armor 3</b>."
+  }
+ ],
+ "source": "Official Card"
+}

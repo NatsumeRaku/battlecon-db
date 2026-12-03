@@ -1,0 +1,21 @@
+{
+ "id": "021306",
+ "name": "Driving Rain",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2 spaces. If you Advanced past the Opponent, the Opponent must choose and discard a Base",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2 spaces. If you Advanced past the Opponent, the Opponent must choose and discard a Base."
+  }
+ ],
+ "source": "Official Card"
+}

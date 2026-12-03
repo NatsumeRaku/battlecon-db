@@ -1,0 +1,32 @@
+{
+ "id": "021209b",
+ "name": "Lockdown Mode",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"Consistency is my middle name!\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 5 Energy for +2 Power and Stun Immunity",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>5 Energy</i-sb> for <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain 1 Energy per damage dealt",
+   "text": "<r-b>Damage:</r-b> Regain <i-sb>1 Energy</i-sb> per damage dealt."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021209"
+ },
+ "source": "Official Card"
+}

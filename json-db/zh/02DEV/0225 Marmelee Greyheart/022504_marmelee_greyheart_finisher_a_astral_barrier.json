@@ -1,0 +1,32 @@
+{
+ "id": "022504",
+ "name": "Astral Barrier",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": "7<initiative>",
+  "guard": 3
+ },
+ "flavor": "\"Focus, Marmelee, focus!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2, Ignore Guard",
+   "text": "<b>Armor 2</b>, <b>Ignore Guard</b>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain all Concentration",
+   "text": "<bl-b>After:</bl-b> Regain all <i-sb>Concentration</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "022504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "022005",
+ "name": "Telepresent",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+1~3",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Check range from that Wormhole's space, then withdraw that Wormhole",
+   "text": "<bl-b>Before, Optional:</bl-b> Check range from that <i-sb>Wormhole</i-sb>'s space, then withdraw that <i-sb>Wormhole</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+1 Power per Wormhole withdrawn",
+   "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per <i-sb>Wormhole</i-sb> withdrawn."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "021884",
+ "name": "Ironstar Bulwark",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "021812",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, you have Armor 2.",
+   "text": "(Next beat, you have Armor 2.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

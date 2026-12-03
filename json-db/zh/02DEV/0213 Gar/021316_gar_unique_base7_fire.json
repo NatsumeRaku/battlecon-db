@@ -1,0 +1,14 @@
+{
+ "id": "021316",
+ "name": "Fire",
+ "category": "Unique Base",
+ "crest": "",
+ "stats": {
+  "range": "1~4",
+  "power": 4,
+  "priority": 0,
+  "guard": 3
+ },
+ "effects": [],
+ "source": "Official Card"
+}
