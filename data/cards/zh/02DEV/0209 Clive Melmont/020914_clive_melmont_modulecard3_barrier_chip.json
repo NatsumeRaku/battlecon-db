@@ -1,0 +1,15 @@
+{
+ "id": "020914",
+ "name": "Barrier Chip",
+ "category": "Module Card",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "+1"
+ },
+ "flavor": "\"I won't let anything get to me!\"",
+ "effects": [],
+ "source": "Official Card"
+}

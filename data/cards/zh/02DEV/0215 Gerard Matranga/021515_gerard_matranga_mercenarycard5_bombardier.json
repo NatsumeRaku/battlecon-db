@@ -1,0 +1,19 @@
+{
+ "id": "021515",
+ "name": "Bombardier",
+ "category": "Mercenary Card",
+ "crest": "",
+ "stats": {
+  "gold_cost": 3
+ },
+ "flavor": "\"I hear you're looking to make a bit of a bang...\"",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "[blank]",
+   "effect": "Chip 1",
+   "text": "<bl-b>After, Range 5~6:</bl-b> <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card"
+}

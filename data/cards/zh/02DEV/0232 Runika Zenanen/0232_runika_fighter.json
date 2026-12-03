@@ -1,0 +1,30 @@
+{
+ "id": "0232",
+ "name": "Runika",
+ "category": "Fighter",
+ "source": "Official Card",
+ "unique_ability": "Artifice",
+ "mechanic_summary": "",
+ "special_mechanic": "Artifact/Overcharge",
+ "full_name": "Runika Zenanen",
+ "title": "Artificer Extraordinaire",
+ "fighting_styles": "Tinkerer",
+ "level": "Advanced",
+ "component_list": [
+  "023201b",
+  "023204",
+  "023204b",
+  "023205",
+  "023206",
+  "023207",
+  "023208",
+  "023209",
+  "023210",
+  "023211",
+  "023212",
+  "023213",
+  "023214",
+  "023215",
+  "023299"
+ ]
+}

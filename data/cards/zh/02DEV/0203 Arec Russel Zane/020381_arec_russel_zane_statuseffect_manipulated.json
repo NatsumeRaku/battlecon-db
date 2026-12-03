@@ -1,0 +1,19 @@
+{
+ "id": "020381",
+ "name": "Manipulated",
+ "category": "Status Effect",
+ "origin_crest": "<red-diamond>",
+ "produced_by": "020305",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, you have \"Reveal: If the named Base is not part of the Opponent's attack, Chip 2.\"",
+   "text": "(Next beat, you have \"Reveal: If the named Base is not part of the Opponent's attack, Chip 2.\")"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

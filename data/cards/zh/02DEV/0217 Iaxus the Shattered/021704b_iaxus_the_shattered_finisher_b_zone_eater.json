@@ -1,0 +1,27 @@
+{
+ "id": "021704b",
+ "name": "Zone Eater",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 2,
+  "priority": "5<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"The very land rises against you!\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Spend any amount of Growth. Regain 1 life and gain +1 Power per Growth spent",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Growth</i-sb>. Regain 1 life and gain <i-sb>+1 Power</i-sb> per <i-sb>Growth</i-sb> spent.",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021704"
+ },
+ "source": "Official Card"
+}

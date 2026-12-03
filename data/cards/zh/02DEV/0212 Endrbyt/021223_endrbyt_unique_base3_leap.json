@@ -1,0 +1,27 @@
+{
+ "id": "021223",
+ "name": "Leap",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "3~5*",
+  "power": 3,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore your Style's printed Range",
+   "text": "Ignore your Style's printed Range."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance 3. Push or Pull 1-2",
+   "text": "<r-b>Hit:</r-b> Advance 3. Push or Pull 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "022107",
+ "name": "Howling",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "-1~0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity. Check range from Jager",
+   "text": "<b>Stun Immunity</b>. Check range from <i-sb>Jager</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "[blank]",
+   "effect": "+2 Power",
+   "text": "<r-b>Hit, Opponent on Jager:</r-b> <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

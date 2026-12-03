@@ -1,0 +1,27 @@
+{
+ "id": "022209",
+ "name": "Binding",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "[blank]",
+   "effect": "+2 Power",
+   "text": "<bl-b>Before, Opponent moved:</bl-b> <i-sb>+2 Power</i-sb> and regain 1 life."
+  },
+  {
+   "timing": "Before",
+   "condition": "[blank]",
+   "effect": "Regain 1 life",
+   "text": "<bl-b>Before, Opponent moved:</bl-b> <i-sb>+2 Power</i-sb> and regain 1 life."
+  }
+ ],
+ "source": "Official Card"
+}

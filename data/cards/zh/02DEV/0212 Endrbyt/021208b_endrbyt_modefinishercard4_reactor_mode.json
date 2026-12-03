@@ -1,0 +1,32 @@
+{
+ "id": "021208b",
+ "name": "Reactor Mode",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"This couldn't possibly go wrong...\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 3 Energy to gain 1 Force",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>3 Energy</i-sb> to gain 1 Force."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 3 Energy",
+   "text": "<g-b>End:</g-b> Regain <i-sb>3 Energy</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021208"
+ },
+ "source": "Official Card"
+}

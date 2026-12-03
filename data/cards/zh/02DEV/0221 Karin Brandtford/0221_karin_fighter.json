@@ -1,0 +1,29 @@
+{
+ "id": "0221",
+ "name": "Karin",
+ "category": "Fighter",
+ "crest": "",
+ "stats": {},
+ "effects": [],
+ "source": "Official Card",
+ "unique_ability": "Hunting Pack",
+ "mechanic_summary": "",
+ "special_mechanic": "Jager",
+ "full_name": "Karin Brandtford",
+ "title": "Werewolf & Twin",
+ "fighting_styles": "",
+ "level": "",
+ "component_list": [
+  "022101b",
+  "022104",
+  "022104b",
+  "022105",
+  "022106",
+  "022107",
+  "022108",
+  "022109",
+  "022110",
+  "022198",
+  "022199"
+ ]
+}

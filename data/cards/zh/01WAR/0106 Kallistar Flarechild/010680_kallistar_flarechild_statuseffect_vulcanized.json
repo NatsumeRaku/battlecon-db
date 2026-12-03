@@ -1,0 +1,15 @@
+{
+ "id": "010680",
+ "name": "Vulcanized",
+ "name_zh": "火山化[待核]",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "010607",
+ "stats": {
+  "power": "+1"
+ },
+ "effects": [],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,21 +1,5 @@
 {
   "schema_version": 1,
-  "description": "当前 010611 身份冲突的三项待核差异。仅精确匹配 code、path、detail；人工确认后更新，不由验证命令自动重建。",
-  "known_errors": [
-    {
-      "code": "shared_field_difference",
-      "path": "data/cards/zh/01WAR/0106 Kallistar Flarechild/010611_kallistar_flarechild_elementalform_b_elemental.json",
-      "detail": "id=010611 name: en='Human'; zh='Elemental'; 对照 data/cards/en/01WAR/0106 Kallistar Flarechild/010611_kallistar_flarechild_humanform_a_human.json"
-    },
-    {
-      "code": "shared_field_difference",
-      "path": "data/cards/zh/01WAR/0106 Kallistar Flarechild/010611_kallistar_flarechild_elementalform_b_elemental.json",
-      "detail": "id=010611 stats: en={}; zh={'power': '+2', 'priority': '+2'}; 对照 data/cards/en/01WAR/0106 Kallistar Flarechild/010611_kallistar_flarechild_humanform_a_human.json"
-    },
-    {
-      "code": "shared_field_difference",
-      "path": "data/cards/zh/01WAR/0106 Kallistar Flarechild/010611_kallistar_flarechild_elementalform_b_elemental.json",
-      "detail": "id=010611 linked: en={'side': 'face', 'id': '010611b'}; zh={'side': 'back', 'id': '010612'}; 对照 data/cards/en/01WAR/0106 Kallistar Flarechild/010611_kallistar_flarechild_humanform_a_human.json"
-    }
-  ]
+  "description": "当前无放行项。010611 的名称、数值和双面关联三项冲突已随映射导入 ec7f1f7d736559c1a808d0068bcf623f186b8632 的卡牌数据解决，经审计确认后人工移除。新增错误仍按完整 code、path、detail 检查；验证命令不自动更新基线。",
+  "known_errors": []
 }

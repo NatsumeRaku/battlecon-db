@@ -1,0 +1,19 @@
+{
+ "id": "020780",
+ "name": "Inevitability",
+ "category": "Status Effect",
+ "origin_crest": "<blue-circle>",
+ "produced_by": "020709",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "(Armor 2)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

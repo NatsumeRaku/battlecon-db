@@ -1,13 +1,20 @@
 {
  "id": "030580",
- "name": "[blank]",
- "name_zh": "[blank]",
+ "name": "Refinement",
+ "name_zh": "精炼[待核]",
  "category": "Status Effect",
- "origin_crest": "",
- "produced_by": "",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "030507",
  "stats": {},
- "effects": [],
- "target": "[blank]",
- "duration": "[blank]",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, gain \"Reveal, Signature Move anted: +1 Power and +1 Priority.\"",
+   "text": "（下个回合，获得「展示，已投注招牌招式：+1 威力和 +1 速度。」）"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
  "source": "Official Card (TTS Mod)"
 }

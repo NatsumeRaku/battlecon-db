@@ -14,7 +14,7 @@
    {
     "timing": "Bind",
     "condition": "",
-    "text": "<i-sb>Bind:</i-sb> Advance or Retreat 1."
+    "text": "<i-sb>束缚：</i-sb>前进或后退<i-sb>1</i-sb>。"
    }
   ],
   "inactive": []

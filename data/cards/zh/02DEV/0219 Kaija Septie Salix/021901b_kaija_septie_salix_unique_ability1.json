@@ -1,0 +1,28 @@
+{
+ "id": "021901b",
+ "name": "Infestation",
+ "category": "Unique Ability",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "All Insects",
+   "text": "<b>Setup:</b> You have all <i-sb>Insects</i-sb>."
+  },
+  {
+   "timing": "Whenever",
+   "condition": "the Opponent Advances or is Pulled past you",
+   "effect": "Deplete an Insect",
+   "text": "<p-b>Whenever the Opponent Advances or is Pulled past you,</p-b> deplete an <i-sb>Insect</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "Regain all Insects in your Discard Pile 2. Chip 1 per Insect regained this way. Move all Insects in Discard 1 into Discard Pile 2. Place all Insects depleted this beat into Discard Pile 1",
+   "text": "<gy-b>Recycle:</gy-b> Regain all <i-sb>Insects</i-sb> in your Discard Pile 2. <b>Chip 1</b> per <i-sb>Insect</i-sb> regained this way. Move all <i-sb>Insects</i-sb> in Discard 1 into Discard Pile 2. Place all <i-sb>Insects</i-sb> depleted this beat into Discard Pile 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discards and then return. Kajid's attacks become stronger while Insects remain depleted."
+}

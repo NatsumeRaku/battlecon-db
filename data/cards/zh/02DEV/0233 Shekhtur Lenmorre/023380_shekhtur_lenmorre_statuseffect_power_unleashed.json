@@ -1,0 +1,21 @@
+{
+ "id": "023380",
+ "name": "Power Unleashed",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "023307",
+ "stats": {
+  "power": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+1 Power next beat.",
+   "text": "(+1 Power next beat.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

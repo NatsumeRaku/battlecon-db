@@ -1,0 +1,27 @@
+{
+ "id": "022811",
+ "name": "Metamagical",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~X",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is your Chaos",
+   "text": "X is your <i-sb>Chaos</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 2 Magic",
+   "text": "<bl-b>After:</bl-b> Regain 2 <i-sb>Magic</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

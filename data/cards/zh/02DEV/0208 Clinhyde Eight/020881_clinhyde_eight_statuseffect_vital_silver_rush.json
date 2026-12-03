@@ -1,0 +1,19 @@
+{
+ "id": "020881",
+ "name": "Vital Silver Rush",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "020804",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 3 for the rest of the duel.",
+   "text": "(Armor 3 for the rest of the duel.)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

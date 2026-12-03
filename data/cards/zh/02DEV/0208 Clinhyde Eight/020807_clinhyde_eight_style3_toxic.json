@@ -1,0 +1,27 @@
+{
+ "id": "020807",
+ "name": "Toxic",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Double the stats on active Stims (not their Rush effects)",
+   "text": "<gy-b>Reveal:</gy-b> Double the stats on active <i-sb>Stims</i-sb> (not their Rush effects)."
+  },
+  {
+   "timing": "Start",
+   "condition": "2+ active Stims",
+   "effect": "Close 3",
+   "text": "<g-b>Start, 2+ active <i-sb>Stims</i-sb>:</g-b> Close 3."
+  }
+ ],
+ "source": "Official Card"
+}

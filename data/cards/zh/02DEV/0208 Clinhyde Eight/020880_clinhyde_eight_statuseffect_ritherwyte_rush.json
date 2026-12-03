@@ -1,0 +1,21 @@
+{
+ "id": "020880",
+ "name": "Ritherwyte Rush",
+ "category": "Status Effect",
+ "origin_crest": "",
+ "produced_by": "020804b",
+ "stats": {
+  "range": "+0~2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+0~2 Range for the rest of the duel.",
+   "text": "(+0~2 Range for the rest of the duel.)"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

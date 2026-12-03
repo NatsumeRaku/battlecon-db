@@ -1,0 +1,27 @@
+{
+ "id": "022610",
+ "name": "Scroll",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>Armor 1</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "no damage taken:",
+   "effect": "Regain a Seal",
+   "text": "<g-b>End, no damage taken:</g-b> Regain a <i-sb>Seal</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

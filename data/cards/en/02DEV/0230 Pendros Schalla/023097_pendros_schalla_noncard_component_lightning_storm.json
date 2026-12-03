@@ -1,0 +1,12 @@
+{
+ "id": "023097",
+ "name": "Lightning Storm",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": [
+  "Chip 3"
+ ],
+ "source": "Official Card (TTS Mod)"
+}

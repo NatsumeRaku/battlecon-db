@@ -1,0 +1,19 @@
+{
+ "id": "020382",
+ "name": "Dominated Mind",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "020304",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, you choose the Opponent's attack pair and control all decisions for them.",
+   "text": "(Next beat, you choose the Opponent's attack pair and control all decisions for them.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "022704",
+ "name": "Dehydrate",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": "6<initiative>",
+  "guard": 3
+ },
+ "flavor": "\"I must say I do prefer a more sophisticated fluid, but I'm not going to be choosy or anything...\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Withdraw all Gel for +1 Power each",
+   "text": "<r-b>Hit:</r-b> Withdraw all <i-sb>Gel</i-sb> for <i-sb>+1 Power</i-sb> each."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "022704b"
+ },
+ "source": "Official Card"
+}

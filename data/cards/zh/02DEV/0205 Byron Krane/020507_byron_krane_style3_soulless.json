@@ -1,0 +1,39 @@
+{
+ "id": "020507",
+ "name": "Soulless",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-4",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity. Prevent all incoming damage",
+   "text": "<b>Stun Immunity</b>. Prevent all incoming damage."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Range 1",
+   "effect": "+2 Power",
+   "text": "<gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Range 1",
+   "effect": "Chip 2",
+   "text": "<gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Deplete a Mask. You are eliminated if you could not",
+   "text": "<g-b>End:</g-b> Deplete a <i-sb>Mask</i-sb>. You are eliminated if you could not."
+  }
+ ],
+ "source": "Official Card"
+}

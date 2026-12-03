@@ -1,0 +1,32 @@
+{
+ "id": "023204b",
+ "name": "Artifice Avarice",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 3,
+  "priority": "3<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Don't worry about a thing— I always bring a backup.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Your Artifacts cannot be deactivated",
+   "text": "Your <i-sb>Artifacts</i-sb> cannot be deactivated."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Activate 3 Artifacts. Perform the Overcharge trigger on one of these",
+   "text": "<g-b>Start:</g-b> Activate 3 <i-sb>Artifacts</i-sb>. Perform the Overcharge trigger on one of these."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "023204"
+ },
+ "source": "Official Card (TTS Mod)"
+}

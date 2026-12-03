@@ -1,0 +1,25 @@
+{
+ "id": "021512",
+ "name": "Lackey",
+ "category": "Mercenary Card",
+ "crest": "",
+ "stats": {
+  "gold_cost": 7
+ },
+ "flavor": "\"Um... Mr. Gerard... are you sure that's a good ideaaaaa—\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 5",
+   "text": "<b>Armor 5</b>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Trash this card",
+   "text": "<g-b>End:</g-b> Trash this card."
+  }
+ ],
+ "source": "Official Card"
+}

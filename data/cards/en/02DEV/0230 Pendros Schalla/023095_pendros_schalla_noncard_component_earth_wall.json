@@ -1,0 +1,12 @@
+{
+ "id": "023095",
+ "name": "Earth Wall",
+ "category": "Noncard Component",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": [
+  "Stun Immunity"
+ ],
+ "source": "Official Card (TTS Mod)"
+}

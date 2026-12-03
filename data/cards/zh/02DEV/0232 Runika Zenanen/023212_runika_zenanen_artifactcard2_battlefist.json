@@ -1,0 +1,25 @@
+{
+ "id": "023212",
+ "name": "Battlefist",
+ "category": "Artifact Card",
+ "crest": "<red-diamond>",
+ "stats": {
+  "power": "+1"
+ },
+ "flavor": "“It packs a lot of punch!”",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "+2 Power",
+   "text": "<i-sb>POWER +1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<i-sb>POWER +1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

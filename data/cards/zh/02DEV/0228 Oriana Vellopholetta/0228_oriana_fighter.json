@@ -1,0 +1,26 @@
+{
+ "id": "0228",
+ "name": "Oriana",
+ "category": "Fighter",
+ "source": "Pending Verification",
+ "unique_ability": "Chaos Magic",
+ "mechanic_summary": "[blank]",
+ "special_mechanic": "Magic/Chaos",
+ "full_name": "Oriana Vellopholetta",
+ "title": "Astral Conqueror",
+ "fighting_styles": "Mage",
+ "level": "Novice",
+ "component_list": [
+  "022801b",
+  "022806",
+  "022806b",
+  "022808",
+  "022809",
+  "022810",
+  "022811",
+  "022812",
+  "022897",
+  "022898",
+  "022899"
+ ]
+}

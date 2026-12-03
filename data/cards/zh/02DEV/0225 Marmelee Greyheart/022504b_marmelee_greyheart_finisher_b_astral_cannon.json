@@ -1,0 +1,33 @@
+{
+ "id": "022504b",
+ "name": "Astral Cannon",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 2,
+  "priority": "4<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "flavor": "\"I won't let you get away with this!\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>."
+  },
+  {
+   "timing": "Start",
+   "condition": "[blank]",
+   "effect": "Spend all Concentration for +2 Power each",
+   "text": "<g-b>Start, Optional:</g-b> Spend all <i-sb>Concentration</i-sb> for <i-sb>+2 Power</i-sb> each.",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "022504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "020711b",
+ "name": "In Danger",
+ "category": "Form",
+ "crest": "",
+ "stats": {},
+ "flavor": "“So you're more than just talk, eh?”",
+ "effects": [],
+ "linked": {
+  "side": "back",
+  "id": "020711"
+ },
+ "source": "Official Card (TTS Mod)"
+}

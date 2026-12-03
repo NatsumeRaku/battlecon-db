@@ -1,0 +1,21 @@
+{
+ "id": "022605",
+ "name": "Sacred",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Avoid attacks at Range 3+",
+   "text": "Avoid attacks at Range 3+."
+  }
+ ],
+ "source": "Official Card"
+}

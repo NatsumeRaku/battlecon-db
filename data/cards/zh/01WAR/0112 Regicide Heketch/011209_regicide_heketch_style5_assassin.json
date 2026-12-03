@@ -1,0 +1,30 @@
+{
+ "id": "011209",
+ "name": "Assassin",
+ "name_zh": "刺客",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Retreat 1-5",
+   "text": "<r-b>命中，可选：</r-b>后退 1-5。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "Spend Shadowstep. If you did, next beat, the Opponent cannot Advance or Retreat",
+   "text": "<r-b>命中，距离 1，可选：</r-b>支付<i-sb>影步</i-sb>。若如此，下回合对手不能前进或后退。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

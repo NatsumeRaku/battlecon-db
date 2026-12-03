@@ -1,0 +1,29 @@
+{
+ "id": "020308",
+ "name": "Perceptional",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Use an Influence (even if you anted another Influence this beat). The used Influence cannot be regained this beat",
+   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Influence</i-sb> <i>(even if you anted another <i-sb>Influence</i-sb> this beat)</i>. The used <i-sb>Influence</i-sb> cannot be regained this beat.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<r-b>Hit, Optional:</r-b> Pull 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card"
+}

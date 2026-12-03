@@ -1,0 +1,33 @@
+{
+ "id": "023207",
+ "name": "Channeled",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You choose which Artifact to deactivate instead of the opponent",
+   "text": "When you are hit, you choose which <i-sb>Artifact</i-sb> to deactivate instead of the opponent."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Activate an Artifact",
+   "text": "<g-b>Start:</g-b> Activate an <i-sb>Artifact</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Deactivate an Artifact",
+   "text": "<g-b>End:</g-b> Deactivate an <i-sb>Artifact</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

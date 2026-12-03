@@ -1,0 +1,23 @@
+{
+ "id": "030512",
+ "name": "Wolf's Fang Fugue",
+ "name_zh": "狼牙赋格[待核]",
+ "category": "Signature Move Card",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 5,
+  "priority": 4,
+  "guard": 0
+ },
+ "flavor": "「一次漂亮的斩击，理应再来一次。」",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<r-b>命中：</r-b>前进或后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

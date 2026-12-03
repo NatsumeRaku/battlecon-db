@@ -1,13 +1,22 @@
 {
  "id": "030780",
- "name": "[blank]",
- "name_zh": "[blank]",
+ "name": "Ritherwyte Infused",
+ "name_zh": "瑞泽怀特注入[待核]",
  "category": "Status Effect",
- "origin_crest": "",
- "produced_by": "",
- "stats": {},
- "effects": [],
- "target": "[blank]",
- "duration": "[blank]",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "030704",
+ "stats": {
+  "range": "+0~2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, +0~2 Range and gain \"End: Suffer Chip 1\".",
+   "text": "（本场对决余下的时间里，+0~2 距离并获得「结束：承受削命 1」。）"
+  }
+ ],
+ "target": "self",
+ "duration": "duel",
  "source": "Official Card (TTS Mod)"
 }

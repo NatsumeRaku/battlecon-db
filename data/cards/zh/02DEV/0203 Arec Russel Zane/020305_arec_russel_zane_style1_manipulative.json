@@ -1,0 +1,27 @@
+{
+ "id": "020305",
+ "name": "Manipulative",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Name a Base in the Opponent's hand. Next beat, you have \"Reveal: If the named Base is not part of the Opponent's attack, Chip 2.\"",
+   "text": "<r-b>Hit:</r-b> Name a <i-sb>Base</i-sb> in the Opponent's hand. Next beat, you have \"<gy-b>Reveal: If the named <i-sb>Base</i-sb> is not part of the Opponent's attack,</gy-b> <b>Chip 2</b>.\""
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain an Influence",
+   "text": "<r-b>Damage:</r-b> Regain an <i-sb>Influence</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

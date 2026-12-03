@@ -1,0 +1,22 @@
+{
+ "id": "020911",
+ "name": "Extending Arms",
+ "category": "Module Card",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"If you can imagine it, you can reach it!\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1",
+   "text": "<bl-b>Before:</bl-b> Pull 1."
+  }
+ ],
+ "source": "Official Card"
+}

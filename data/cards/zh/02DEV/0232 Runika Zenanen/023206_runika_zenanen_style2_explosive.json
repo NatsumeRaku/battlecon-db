@@ -1,0 +1,27 @@
+{
+ "id": "023206",
+ "name": "Explosive",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "[blank]",
+   "effect": "Pull 1",
+   "text": "<g-b>Start:</g-b> Pull 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "[blank]",
+   "effect": "Deactivate an Artifact for +2 Power",
+   "text": "<r-b>Hit:</r-b> Deactivate an <i-sb>Artifact</i-sb> for <i-sb>+2 Power</i-sb>."
+  }
+ ],
+ "source": "Official Card"
+}

@@ -9,7 +9,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "6 Ammo",
-   "text": "<b>初始设置：</b>你拥有 6 弹药。"
+   "text": "<b>初始设置：</b>你拥有<i-sb>6 弹药</i-sb>。"
   },
   {
    "timing": "Ante (Limited)",

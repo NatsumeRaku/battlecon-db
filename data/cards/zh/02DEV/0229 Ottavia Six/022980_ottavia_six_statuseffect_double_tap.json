@@ -1,0 +1,19 @@
+{
+ "id": "022980",
+ "name": "Double Tap",
+ "category": "Status Effect",
+ "origin_crest": "<star8-beta>",
+ "produced_by": "022904b",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You may specify two consecutive numbers for your Target Lock.",
+   "text": "(You may specify two consecutive numbers for your Target Lock.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "022808",
+ "name": "Unstable",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "For every 2 Chaos (round down), the opponent must choose a different effect for you to perform from this list: Regain 4 Magic. Push or Pull 0–6. +2 Power and Ignore Armor. Chip 3. Ignore Guard. The Opponent must discard two Bases of your choice",
+   "text": "<r-b>Hit:</r-b> For every 2 <i-sb>Chaos</i-sb> <i>(round down)</i>, the opponent must choose a different effect for you to perform from this list: Regain 4 <i-sb>Magic</i-sb>. Push or Pull 0–6. <i-sb>+2 Power</i-sb> and <b>Ignore Armor</b>. <b>Chip 3</b>. <b>Ignore Guard</b>. The Opponent must discard two Bases of your choice."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

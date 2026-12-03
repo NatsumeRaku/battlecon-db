@@ -14,7 +14,7 @@
    {
     "timing": "Bind",
     "condition": "",
-    "text": "<i-sb>Bind:</i-sb> Armor 3."
+    "text": "<i-sb>束缚：</i-sb><b>护甲 3</b>。"
    }
   ],
   "inactive": []

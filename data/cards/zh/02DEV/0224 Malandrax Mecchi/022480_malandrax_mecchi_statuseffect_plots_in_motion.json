@@ -1,0 +1,19 @@
+{
+ "id": "022480",
+ "name": "Plots in Motion",
+ "category": "Status Effect",
+ "origin_crest": "<yellow-hexagon>",
+ "produced_by": "022407",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, when you set a Trap, you may set one additional Trap.",
+   "text": "(Next beat, when you set a Trap, you may set one additional Trap.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

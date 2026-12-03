@@ -1,0 +1,21 @@
+{
+ "id": "022080",
+ "name": "Illimitable Power",
+ "category": "Status Effect",
+ "origin_crest": "<green-tri-down>",
+ "produced_by": "022008",
+ "stats": {
+  "power": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, +2 Power.",
+   "text": "(Next beat, +2 Power.)"
+  }
+ ],
+ "target": "self",
+ "duration": "next_beat",
+ "source": "Official Card (TTS Mod)"
+}

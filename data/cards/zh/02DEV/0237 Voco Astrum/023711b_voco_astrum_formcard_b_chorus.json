@@ -1,0 +1,37 @@
+{
+ "id": "023711b",
+ "name": "The Chorus",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Your Range becomes a space containing a Zombie",
+   "text": "<bl-b>Before:</bl-b> Your Range becomes a space containing a <i-sb>Zombie</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Withdraw all Zombies",
+   "text": "<r-b>Hit:</r-b> Withdraw all <i-sb>Zombies</i-sb>."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Activate Playing Solo",
+   "text": "<g-b>End:</g-b> Activate <i-sb>Playing Solo</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "023711"
+ },
+ "source": "Official Card"
+}

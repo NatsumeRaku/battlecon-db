@@ -1,0 +1,21 @@
+{
+ "id": "022082",
+ "name": "Undefined",
+ "category": "Status Effect",
+ "origin_crest": "<star8-alpha>",
+ "produced_by": "022004",
+ "stats": {
+  "range": "+2"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "For the rest of the duel, the Opponent has +2 Range.",
+   "text": "For the rest of the duel, the Opponent has +2 Range."
+  }
+ ],
+ "target": "opponent",
+ "duration": "duel",
+ "source": "Official Card (TTS Mod)"
+}

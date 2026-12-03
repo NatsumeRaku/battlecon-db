@@ -1,0 +1,29 @@
+{
+ "id": "020407",
+ "name": "Photovoltaic",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Withdraw any number of Droids for +1 Power each",
+   "text": "<r-b>Hit, Optional:</r-b> Withdraw any number of <i-sb>Droids</i-sb> for <i-sb>+1 Power</i-sb> each.",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Place a Droid in your space",
+   "text": "<g-b>End, Optional:</g-b> Place a <i-sb>Droid</i-sb> in your space.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card"
+}

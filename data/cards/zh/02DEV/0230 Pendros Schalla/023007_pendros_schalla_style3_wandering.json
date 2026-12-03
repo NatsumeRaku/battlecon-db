@@ -1,0 +1,27 @@
+{
+ "id": "023007",
+ "name": "Wandering",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1-2",
+   "text": "<r-b>Hit:</r-b> Pull 1-2."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Place an Environment face-down in an unoccupied space",
+   "text": "<r-b>Damage:</r-b> Place an <i>Environment</i> face-down in an unoccupied space."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

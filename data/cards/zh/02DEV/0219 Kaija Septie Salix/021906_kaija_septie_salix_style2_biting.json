@@ -1,0 +1,27 @@
+{
+ "id": "021906",
+ "name": "Biting",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Armor 1 per discard pile containing depleted Insects",
+   "text": "<gy-b>Reveal:</gy-b> <b>Armor 1</b> per discard pile containing depleted <i-sb>Insects</i-sb>."
+  },
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Pull 1-2",
+   "text": "<r-b>Damage:</r-b> Pull 1-2."
+  }
+ ],
+ "source": "Official Card"
+}

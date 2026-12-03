@@ -1,0 +1,14 @@
+{
+ "id": "021313",
+ "name": "Step",
+ "category": "Unique Base",
+ "crest": "",
+ "stats": {
+  "range": "1",
+  "power": 2,
+  "priority": 8,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card"
+}
