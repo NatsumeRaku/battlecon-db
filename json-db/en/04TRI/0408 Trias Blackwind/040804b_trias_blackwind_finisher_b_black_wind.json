@@ -21,13 +21,15 @@
    "timing": "After",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1-2",
-   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2."
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2.",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "[blank]",
    "effect": "Push or Pull 1-2",
-   "text": "<bl-b>After, Optional:</bl-b> Push or Pull 1-2."
+   "text": "<bl-b>After, Optional:</bl-b> Push or Pull 1-2.",
+   "optional": true
   }
  ],
  "linked": {

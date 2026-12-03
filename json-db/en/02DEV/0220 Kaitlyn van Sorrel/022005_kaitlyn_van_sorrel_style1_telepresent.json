@@ -14,7 +14,8 @@
    "timing": "Before",
    "condition": "Optional",
    "effect": "Check range from that Wormhole's space, then withdraw that Wormhole",
-   "text": "<bl-b>Before, Optional:</bl-b> Check range from that <i-sb>Wormhole</i-sb>'s space, then withdraw that <i-sb>Wormhole</i-sb>."
+   "text": "<bl-b>Before, Optional:</bl-b> Check range from that <i-sb>Wormhole</i-sb>'s space, then withdraw that <i-sb>Wormhole</i-sb>.",
+   "optional": true
   },
   {
    "timing": "Hit",

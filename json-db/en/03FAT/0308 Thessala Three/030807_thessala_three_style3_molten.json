@@ -14,7 +14,8 @@
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Deplete any 3 Trackers for +2 Power. (From any combination of Traits.)",
-   "text": "<bl-b>Before, you were hit, Optional:</bl-b> Deplete any <i-sb>3 Trackers</i-sb> for <i-sb>+2 Power</i-sb>. (From any combination of <b>Traits</b>.)"
+   "text": "<bl-b>Before, you were hit, Optional:</bl-b> Deplete any <i-sb>3 Trackers</i-sb> for <i-sb>+2 Power</i-sb>. (From any combination of <b>Traits</b>.)",
+   "optional": true
   },
   {
    "timing": "End",

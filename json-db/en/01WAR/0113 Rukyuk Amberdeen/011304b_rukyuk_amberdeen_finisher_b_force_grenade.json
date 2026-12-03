@@ -21,13 +21,15 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Push 1-6",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1-6."
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-6.",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "Optional",
    "effect": "Retreat 1-5",
-   "text": "<bl-b>After, Optional:</bl-b> Retreat 1-5."
+   "text": "<bl-b>After, Optional:</bl-b> Retreat 1-5.",
+   "optional": true
   }
  ],
  "linked": {

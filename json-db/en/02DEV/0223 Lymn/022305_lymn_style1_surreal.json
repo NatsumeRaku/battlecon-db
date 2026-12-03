@@ -14,7 +14,8 @@
    "timing": "After",
    "condition": "Optional",
    "effect": "Advance or Retreat 0-Δ",
-   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 0-Δ."
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 0-Δ.",
+   "optional": true
   }
  ],
  "source": "Official Card"

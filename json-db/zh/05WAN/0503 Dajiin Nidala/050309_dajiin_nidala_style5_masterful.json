@@ -21,7 +21,8 @@
    "timing": "End",
    "condition": "Optional",
    "effect": "Advance or Retreat 1-2",
-   "text": "<g-b>结束，可选：</g-b>前进或后退 1-2。"
+   "text": "<g-b>结束，可选：</g-b>前进或后退 1-2。",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

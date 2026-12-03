@@ -15,7 +15,8 @@
    "timing": "Before",
    "condition": "Optional",
    "effect": "Spend 5 Firepower for +12 Power",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend <i-sb>5 Firepower</i-sb> for <i-sb>+12 Power</i-sb>."
+   "text": "<bl-b>Before, Optional:</bl-b> Spend <i-sb>5 Firepower</i-sb> for <i-sb>+12 Power</i-sb>.",
+   "optional": true
   }
  ],
  "linked": {

@@ -20,7 +20,8 @@
    "timing": "End",
    "condition": "Optional",
    "effect": "Advance or Retreat 1-2",
-   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1-2."
+   "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1-2.",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

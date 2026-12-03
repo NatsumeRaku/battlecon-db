@@ -21,7 +21,8 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Retreat 1-2",
-   "text": "<g-b>Start, Optional:</g-b> Retreat 1-2."
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1-2.",
+   "optional": true
   }
  ],
  "linked": {

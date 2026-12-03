@@ -14,7 +14,8 @@
    "timing": "Before",
    "condition": "Optional",
    "effect": "Spend any amount of Vengeance for Pull 1 each",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Vengeance</i-sb> for Pull 1 each."
+   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Vengeance</i-sb> for Pull 1 each.",
+   "optional": true
   }
  ],
  "source": "Official Card"

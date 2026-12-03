@@ -6,6 +6,8 @@
  "kind": "Token",
  "shape": "Round",
  "count": 1,
- "effects": "<i-sb>-1~+1 Range</i-sb>.",
+ "effects": [
+  "<i-sb>-1~+1 Range</i-sb>."
+ ],
  "source": "Official Card (TTS Mod)"
 }

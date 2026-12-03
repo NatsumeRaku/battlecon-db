@@ -14,19 +14,22 @@
    "timing": "Start",
    "condition": "Optional, Flying",
    "effect": "Advance or Retreat 1",
-   "text": "<g-b>Start, Optional, Flying:</g-b> Advance or Retreat 1."
+   "text": "<g-b>Start, Optional, Flying:</g-b> Advance or Retreat 1.",
+   "optional": true
   },
   {
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Push 1. Become Grounded. If you did, +2 Power",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1. Become <i-sb>Grounded</i-sb>. If you did, <i-sb>+2 Power</i-sb>."
+   "text": "<r-b>Hit, Optional:</r-b> Push 1. Become <i-sb>Grounded</i-sb>. If you did, <i-sb>+2 Power</i-sb>.",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "Optional Flying",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>After, Optional Flying:</bl-b> Advance or Retreat 1."
+   "text": "<bl-b>After, Optional Flying:</bl-b> Advance or Retreat 1.",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

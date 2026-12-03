@@ -14,13 +14,15 @@
    "timing": "Hit",
    "condition": "Optional:",
    "effect": "Spend 1-5 Concentration for +1 Power each",
-   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for +1 <i-sb>Power</i-sb> each."
+   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for +1 <i-sb>Power</i-sb> each.",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "Optional:",
    "effect": "Spend 2 Concentration to Teleport to any space",
-   "text": "<bl-b>After, Optional:</bl-b> Spend 2 <i-sb>Concentration</i-sb> to Teleport to any space."
+   "text": "<bl-b>After, Optional:</bl-b> Spend 2 <i-sb>Concentration</i-sb> to Teleport to any space.",
+   "optional": true
   }
  ],
  "source": "Official Card"

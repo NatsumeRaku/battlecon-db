@@ -14,7 +14,8 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Trash 2 Force for +1 Power",
-   "text": "<r-b>Hit, Optional:</r-b> Trash <i-sb>2 Force</i-sb> for <i-sb>+1 Power</i-sb>."
+   "text": "<r-b>Hit, Optional:</r-b> Trash <i-sb>2 Force</i-sb> for <i-sb>+1 Power</i-sb>.",
+   "optional": true
   },
   {
    "timing": "End",

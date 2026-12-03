@@ -26,9 +26,10 @@
   },
   {
    "timing": "Start",
-   "condition": "3 4 Time anted, Optional",
+   "condition": "3-4 Time anted",
    "effect": "Advance 1-2",
-   "text": "<g-b>开始，投注 3-4 时间，可选：</g-b>前进 1-2。"
+   "text": "<g-b>开始，投注 3-4 时间，可选：</g-b>前进 1-2。",
+   "optional": true
   },
   {
    "timing": "Start",

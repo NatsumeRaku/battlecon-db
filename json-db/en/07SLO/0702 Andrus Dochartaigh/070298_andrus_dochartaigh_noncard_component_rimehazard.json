@@ -5,6 +5,8 @@
  "kind": "Token",
  "shape": "Round",
  "count": 1,
- "effects": "<i-sb>+0~1 Range</i-sb>, \"Hit: <b>Armor 2</b>.\"",
+ "effects": [
+  "<i-sb>+0~1 Range</i-sb>, \"Hit: <b>Armor 2</b>.\""
+ ],
  "source": "Official Card (TTS Mod)"
 }

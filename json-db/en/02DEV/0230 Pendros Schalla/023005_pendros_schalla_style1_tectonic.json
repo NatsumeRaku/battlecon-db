@@ -20,7 +20,8 @@
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Advance 1-2",
-   "text": "<bl-b>Before, Optional:</bl-b> Advance 1-2."
+   "text": "<bl-b>Before, Optional:</bl-b> Advance 1-2.",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

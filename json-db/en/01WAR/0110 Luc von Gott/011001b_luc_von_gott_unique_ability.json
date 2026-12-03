@@ -25,9 +25,10 @@
   },
   {
    "timing": "Start",
-   "condition": "3 4 Time anted, Optional",
+   "condition": "3-4 Time anted",
    "effect": "Advance 1-2",
-   "text": "<g-b>Start, 3-4 Time anted, Optional:</g-b> Advance 1-2."
+   "text": "<g-b>Start, 3-4 Time anted, Optional:</g-b> Advance 1-2.",
+   "optional": true
   },
   {
    "timing": "Start",

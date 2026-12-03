@@ -14,13 +14,15 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Spend 5 Energy. If you did, the Opponent cannot Advance or Retreat next beat",
-   "text": "<r-b>Hit, Optional:</r-b> Spend 5 <i-sb>Energy</i-sb>. If you did, the Opponent cannot Advance or Retreat next beat."
+   "text": "<r-b>Hit, Optional:</r-b> Spend 5 <i-sb>Energy</i-sb>. If you did, the Opponent cannot Advance or Retreat next beat.",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "Optional",
    "effect": "Spend 1 Energy to Advance or Retreat 1",
-   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Advance or Retreat 1."
+   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Advance or Retreat 1.",
+   "optional": true
   }
  ],
  "source": "Official Card"

@@ -15,7 +15,8 @@
    "timing": "Start",
    "condition": "Optional",
    "effect": "Trash an inactive Deity to stun the Opponent",
-   "text": "<g-b>Start, Optional:</g-b> Trash an inactive <i-sb>Deity</i-sb> to stun the Opponent."
+   "text": "<g-b>Start, Optional:</g-b> Trash an inactive <i-sb>Deity</i-sb> to stun the Opponent.",
+   "optional": true
   },
   {
    "timing": "End",

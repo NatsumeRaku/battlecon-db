@@ -14,13 +14,15 @@
    "timing": "Start",
    "condition": "Optional",
    "effect": "Spend 2 Energy to Close 2",
-   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> to Close 2."
+   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> to Close 2.",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "Optional",
    "effect": "Spend 1 Energy to Retreat 1-2",
-   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Retreat 1-2."
+   "text": "<bl-b>After, Optional:</bl-b> Spend 1 <i-sb>Energy</i-sb> to Retreat 1-2.",
+   "optional": true
   }
  ],
  "source": "Official Card"

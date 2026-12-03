@@ -20,7 +20,8 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Retreat 1-2",
-   "text": "<r-b>Hit, Optional:</r-b> Retreat 1-2."
+   "text": "<r-b>Hit, Optional:</r-b> Retreat 1-2.",
+   "optional": true
   },
   {
    "timing": "Hit",

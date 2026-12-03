@@ -14,7 +14,8 @@
    "timing": "End",
    "condition": "",
    "effect": "Reverse the direction of the Motorcycle",
-   "text": "<g-b>End, Optional:</g-b> Reverse the direction of the <i-sb>Motorcycle</i-sb>."
+   "text": "<g-b>End, Optional:</g-b> Reverse the direction of the <i-sb>Motorcycle</i-sb>.",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

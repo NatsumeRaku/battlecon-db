@@ -22,13 +22,15 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Push 1-6",
-   "text": "<r-b>命中，可选：</r-b>推动 1-6。"
+   "text": "<r-b>命中，可选：</r-b>推动 1-6。",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "Optional",
    "effect": "Retreat 1-5",
-   "text": "<bl-b>后置，可选：</bl-b>后退 1-5。"
+   "text": "<bl-b>后置，可选：</bl-b>后退 1-5。",
+   "optional": true
   }
  ],
  "linked": {

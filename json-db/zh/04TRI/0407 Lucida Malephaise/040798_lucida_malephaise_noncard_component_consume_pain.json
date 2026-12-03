@@ -6,6 +6,8 @@
  "kind": "Token",
  "shape": "Round",
  "count": 1,
- "effects": "After: Regain 2 Life.",
+ "effects": [
+  "After: Regain 2 Life."
+ ],
  "source": "Official Card (TTS Mod)"
 }

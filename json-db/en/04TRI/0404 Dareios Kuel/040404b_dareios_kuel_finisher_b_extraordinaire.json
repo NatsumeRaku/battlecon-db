@@ -21,7 +21,8 @@
    "timing": "End",
    "condition": "",
    "effect": "Recover 1-2 Drinks (return them from out of play)",
-   "text": "<g-b>End, Optional:</g-b> Recover 1-2 <i-sb>Drinks</i-sb> (return them from out of play)."
+   "text": "<g-b>End, Optional:</g-b> Recover 1-2 <i-sb>Drinks</i-sb> (return them from out of play).",
+   "optional": true
   }
  ],
  "linked": {

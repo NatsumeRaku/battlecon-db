@@ -14,13 +14,15 @@
    "timing": "Start",
    "condition": "Optional",
    "effect": "Spend 2 Energy for +0~2 Range",
-   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> for <i-sb>+0~2 Range</i-sb>."
+   "text": "<g-b>Start, Optional:</g-b> Spend 2 <i-sb>Energy</i-sb> for <i-sb>+0~2 Range</i-sb>.",
+   "optional": true
   },
   {
    "timing": "Before",
    "condition": "Optional",
    "effect": "Spend 2 Energy for +2 Power",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend 2 <i-sb>Energy</i-sb> for <i-sb>+2 Power</i-sb>."
+   "text": "<bl-b>Before, Optional:</bl-b> Spend 2 <i-sb>Energy</i-sb> for <i-sb>+2 Power</i-sb>.",
+   "optional": true
   }
  ],
  "source": "Official Card"

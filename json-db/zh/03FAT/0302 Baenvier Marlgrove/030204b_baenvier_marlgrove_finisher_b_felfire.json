@@ -22,7 +22,8 @@
    "timing": "Before",
    "condition": "Optional",
    "effect": "Advance 1-3",
-   "text": "<bl-b>前置，可选：</bl-b>前进 1-3。"
+   "text": "<bl-b>前置，可选：</bl-b>前进 1-3。",
+   "optional": true
   },
   {
    "timing": "After",

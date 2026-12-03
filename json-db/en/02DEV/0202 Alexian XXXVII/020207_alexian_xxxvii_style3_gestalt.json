@@ -26,7 +26,8 @@
    "timing": "Start",
    "condition": "Optional",
    "effect": "Advance 1",
-   "text": "<g-b>Start, Optional:</g-b> Advance 1."
+   "text": "<g-b>Start, Optional:</g-b> Advance 1.",
+   "optional": true
   }
  ],
  "source": "Official Card"

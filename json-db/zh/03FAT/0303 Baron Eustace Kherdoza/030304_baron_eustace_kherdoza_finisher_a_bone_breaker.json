@@ -22,13 +22,15 @@
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-5",
-   "text": "<g-b>开始，可选：</g-b>前进 1-5。"
+   "text": "<g-b>开始，可选：</g-b>前进 1-5。",
+   "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-5",
-   "text": "<r-b>命中，可选：</r-b>推动 1-5。"
+   "text": "<r-b>命中，可选：</r-b>推动 1-5。",
+   "optional": true
   }
  ],
  "linked": {

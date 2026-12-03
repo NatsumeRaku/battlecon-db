@@ -5,6 +5,8 @@
  "kind": "Token",
  "shape": "Round",
  "count": 1,
- "effects": "Prevent Hit and Damage.",
+ "effects": [
+  "Prevent Hit and Damage."
+ ],
  "source": "Official Card (TTS Mod)"
 }

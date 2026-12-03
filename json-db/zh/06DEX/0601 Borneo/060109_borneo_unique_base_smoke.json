@@ -21,7 +21,8 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>命中，可选：</r-b>推动或拉动 1。"
+   "text": "<r-b>命中，可选：</r-b>推动或拉动 1。",
+   "optional": true
   }
  ],
  "source": "Official Card (Scan)"

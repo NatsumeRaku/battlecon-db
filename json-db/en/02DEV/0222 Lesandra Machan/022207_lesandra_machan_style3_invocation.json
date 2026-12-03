@@ -14,7 +14,8 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Deactivate a Familiar for Armor 2",
-   "text": "<g-b>Start, Optional:</g-b> Deactivate a <i>Familiar</i> for <b>Armor 2</b>."
+   "text": "<g-b>Start, Optional:</g-b> Deactivate a <i>Familiar</i> for <b>Armor 2</b>.",
+   "optional": true
   },
   {
    "timing": "Before",

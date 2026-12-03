@@ -21,7 +21,8 @@
    "timing": "After",
    "condition": "Optional",
    "effect": "Shift a Target 1-6",
-   "text": "<bl-b>后置，可选：</bl-b>将 1 个<i-sb>目标</i-sb>转移 1-6。"
+   "text": "<bl-b>后置，可选：</bl-b>将 1 个<i-sb>目标</i-sb>转移 1-6。",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

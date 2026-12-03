@@ -26,7 +26,8 @@
    "timing": "After",
    "condition": "Optional",
    "effect": "Place a Gel in your space to Retreat 1",
-   "text": "<bl-b>After, Optional:</bl-b> Place a <i-sb>Gel</i-sb> in your space to Retreat 1."
+   "text": "<bl-b>After, Optional:</bl-b> Place a <i-sb>Gel</i-sb> in your space to Retreat 1.",
+   "optional": true
   }
  ],
  "source": "Official Card"

@@ -20,7 +20,8 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit, Optional:</r-b> Push or Pull 1."
+   "text": "<r-b>Hit, Optional:</r-b> Push or Pull 1.",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

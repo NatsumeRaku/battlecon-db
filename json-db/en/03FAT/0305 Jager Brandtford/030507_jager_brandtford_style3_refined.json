@@ -14,7 +14,8 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Advance or Retreat 1-2",
-   "text": "<r-b>Hit, Optional:</r-b> Advance or Retreat 1-2."
+   "text": "<r-b>Hit, Optional:</r-b> Advance or Retreat 1-2.",
+   "optional": true
   },
   {
    "timing": "After",

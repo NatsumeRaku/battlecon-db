@@ -19,7 +19,8 @@
    "timing": "Before",
    "condition": "Optional",
    "effect": "Place an Environment in a space without another Environment",
-   "text": "<bl-b>Before, Optional:</bl-b> Place an Environment in a space without another Environment."
+   "text": "<bl-b>Before, Optional:</bl-b> Place an Environment in a space without another Environment.",
+   "optional": true
   }
  ],
  "source": "Pending Verification",

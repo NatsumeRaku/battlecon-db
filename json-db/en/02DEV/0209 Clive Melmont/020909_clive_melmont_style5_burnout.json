@@ -20,7 +20,8 @@
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Trash an active Module for +2 Power",
-   "text": "<r-b>Hit, Optional:</r-b> Trash an active <i>Module</i> for <i-sb>+2 Power</i-sb>."
+   "text": "<r-b>Hit, Optional:</r-b> Trash an active <i>Module</i> for <i-sb>+2 Power</i-sb>.",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

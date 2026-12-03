@@ -26,7 +26,8 @@
    "timing": "After",
    "condition": "Optional",
    "effect": "Shift a Droid 1",
-   "text": "<bl-b>After, Optional:</bl-b> Shift a <i-sb>Droid</i-sb> 1."
+   "text": "<bl-b>After, Optional:</bl-b> Shift a <i-sb>Droid</i-sb> 1.",
+   "optional": true
   }
  ],
  "source": "Official Card"

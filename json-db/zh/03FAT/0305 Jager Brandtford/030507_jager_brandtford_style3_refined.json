@@ -15,7 +15,8 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Advance or Retreat 1-2",
-   "text": "<r-b>命中，可选：</r-b>前进或后退 1-2。"
+   "text": "<r-b>命中，可选：</r-b>前进或后退 1-2。",
+   "optional": true
   },
   {
    "timing": "After",

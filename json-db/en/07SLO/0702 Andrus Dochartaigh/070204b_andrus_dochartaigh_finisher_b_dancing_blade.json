@@ -15,13 +15,15 @@
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Advance or Retreat 1",
-   "text": "<r-b>Hit, Optional:</r-b> Advance or Retreat 1."
+   "text": "<r-b>Hit, Optional:</r-b> Advance or Retreat 1.",
+   "optional": true
   },
   {
    "timing": "Hit",
    "condition": "Optional",
    "effect": "Spend a Blade for +3 Power",
-   "text": "<r-b>Hit, Optional:</r-b> Spend a <i-sb>Blade</i-sb> for <i-sb>+3 Power</i-sb>."
+   "text": "<r-b>Hit, Optional:</r-b> Spend a <i-sb>Blade</i-sb> for <i-sb>+3 Power</i-sb>.",
+   "optional": true
   }
  ],
  "linked": {

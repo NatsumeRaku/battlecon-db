@@ -14,7 +14,8 @@
    "timing": "After",
    "condition": "[blank]",
    "effect": "Push or Pull 2",
-   "text": "<bl-b>After, Optional:</bl-b> Push or Pull 2."
+   "text": "<bl-b>After, Optional:</bl-b> Push or Pull 2.",
+   "optional": true
   }
  ],
  "source": "Official Card"

@@ -14,7 +14,8 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1~6. If you moved past the Opponent, your Range becomes 1~6*",
-   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1~6. If you moved past the Opponent, your Range becomes <i-sb>1~6*</i-sb>."
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1~6. If you moved past the Opponent, your Range becomes <i-sb>1~6*</i-sb>.",
+   "optional": true
   }
  ],
  "source": "Official Card (Scan)"

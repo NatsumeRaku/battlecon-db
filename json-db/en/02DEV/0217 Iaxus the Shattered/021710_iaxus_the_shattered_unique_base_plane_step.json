@@ -14,7 +14,8 @@
    "timing": "After",
    "condition": "[blank]",
    "effect": "Teleport to any space within Range",
-   "text": "<bl-b>After, Optional:</bl-b> Teleport to any space within Range."
+   "text": "<bl-b>After, Optional:</bl-b> Teleport to any space within Range.",
+   "optional": true
   }
  ],
  "source": "Official Card"

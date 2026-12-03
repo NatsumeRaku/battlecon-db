@@ -26,7 +26,8 @@
    "timing": "After",
    "condition": "Optional",
    "effect": "Advance or Retreat 1-2",
-   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2."
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2.",
+   "optional": true
   }
  ],
  "source": "Official Card"

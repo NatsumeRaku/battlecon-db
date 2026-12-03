@@ -14,13 +14,15 @@
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-2",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1-2."
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
+   "optional": true
   },
   {
    "timing": "After",
    "condition": "[blank]",
    "effect": "Advance 1-2. Regain 1 life if you entered an Environment's space",
-   "text": "<bl-b>After, Optional:</bl-b> Advance 1-2. Regain 1 life if you entered an <i>Environment</i>'s space."
+   "text": "<bl-b>After, Optional:</bl-b> Advance 1-2. Regain 1 life if you entered an <i>Environment</i>'s space.",
+   "optional": true
   }
  ],
  "source": "Official Card (TTS Mod)"

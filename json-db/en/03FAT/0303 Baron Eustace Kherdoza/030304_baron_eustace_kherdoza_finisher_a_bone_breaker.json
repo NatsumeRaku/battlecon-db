@@ -21,13 +21,15 @@
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-5",
-   "text": "<g-b>Start, Optional:</g-b> Advance 1-5."
+   "text": "<g-b>Start, Optional:</g-b> Advance 1-5.",
+   "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-5",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1-5."
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-5.",
+   "optional": true
   }
  ],
  "linked": {

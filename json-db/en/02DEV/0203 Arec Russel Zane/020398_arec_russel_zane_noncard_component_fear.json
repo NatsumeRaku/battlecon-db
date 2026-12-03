@@ -5,6 +5,8 @@
  "kind": "Token",
  "shape": "Round",
  "count": 1,
- "effects": "Prevent Start.",
+ "effects": [
+  "Prevent Start."
+ ],
  "source": "Official Card (TTS Mod)"
 }

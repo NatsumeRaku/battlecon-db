@@ -21,7 +21,8 @@
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-6",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1-6."
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-6.",
+   "optional": true
   }
  ],
  "linked": {

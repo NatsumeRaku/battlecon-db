@@ -26,7 +26,8 @@
    "timing": "Before",
    "condition": "Optional, Δ ≤ 1",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>Before, Optional, Δ ≤ 1:</bl-b> Advance or Retreat 1."
+   "text": "<bl-b>Before, Optional, Δ ≤ 1:</bl-b> Advance or Retreat 1.",
+   "optional": true
   }
  ],
  "source": "Official Card"

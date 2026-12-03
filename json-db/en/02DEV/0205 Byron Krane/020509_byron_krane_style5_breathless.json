@@ -14,7 +14,8 @@
    "timing": "Start",
    "condition": "Optional",
    "effect": "Teleport to any space behind the Opponent",
-   "text": "<g-b>Start, Optional:</g-b> Teleport to any space behind the Opponent."
+   "text": "<g-b>Start, Optional:</g-b> Teleport to any space behind the Opponent.",
+   "optional": true
   },
   {
    "timing": "Hit",

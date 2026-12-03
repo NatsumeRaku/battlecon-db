@@ -1,0 +1,29 @@
+{
+ "id": "011209",
+ "name": "Assassin",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Retreat 1-5",
+   "text": "<r-b>Hit, Optional:</r-b> Retreat 1-5.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "Range 1",
+   "effect": "Spend Shadowstep. If you did, next beat, the Opponent cannot Advance or Retreat",
+   "text": "<r-b>Hit, Range 1, Optional:</r-b> Spend <i-sb>Shadowstep</i-sb>. If you did, next beat, the Opponent cannot Advance or Retreat.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

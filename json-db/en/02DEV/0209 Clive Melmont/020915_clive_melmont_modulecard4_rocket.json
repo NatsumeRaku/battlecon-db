@@ -14,7 +14,8 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Retreat 1",
-   "text": "<g-b>Start, Optional:</g-b> Retreat 1."
+   "text": "<g-b>Start, Optional:</g-b> Retreat 1.",
+   "optional": true
   },
   {
    "timing": "Hit",

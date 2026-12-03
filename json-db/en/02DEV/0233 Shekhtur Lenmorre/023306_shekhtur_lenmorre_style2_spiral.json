@@ -14,7 +14,8 @@
    "timing": "Before",
    "condition": "Optional:",
    "effect": "Close 3. -2 Power if you moved 2 or more spaces this way",
-   "text": "<bl-b>Before, Optional:</bl-b> Close 3. -2 <i-sb>Power</i-sb> if you moved 2 or more spaces this way."
+   "text": "<bl-b>Before, Optional:</bl-b> Close 3. -2 <i-sb>Power</i-sb> if you moved 2 or more spaces this way.",
+   "optional": true
   }
  ],
  "source": "Official Card"

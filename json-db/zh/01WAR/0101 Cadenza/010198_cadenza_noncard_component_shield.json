@@ -6,6 +6,9 @@
  "kind": "Token",
  "shape": "Round",
  "count": 3,
- "effects": "Use a Shield (to gain Stun Immunity). Whenever you are hit, you may spend a Shield for +99 Guard.",
+ "effects": [
+  "Use a Shield (to gain Stun Immunity).",
+  "Whenever you are hit, you may spend a Shield for +99 Guard."
+ ],
  "source": "Official Card (TTS Mod)"
 }
