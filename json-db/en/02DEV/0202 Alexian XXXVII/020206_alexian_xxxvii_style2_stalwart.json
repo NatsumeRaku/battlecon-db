@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Advance 1-3. +2 Power if you moved 2 or more spaces this way and did not move past the Opponent",
    "text": "<bl-b>Before, Optional:</bl-b> Advance 1-3. <i-sb>+2 Power</i-sb> if you moved 2 or more spaces this way and did not move past the Opponent.",
    "optional": true

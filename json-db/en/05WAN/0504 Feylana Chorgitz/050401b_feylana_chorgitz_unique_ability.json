@@ -30,7 +30,7 @@
   },
   {
    "timing": "End",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend 2 life to pick up all cards in the Geas Pile. Return any opponents' cards in your hand to their owners",
    "text": "<g-b>End, Optional:</g-b> Spend 2 life to pick up all cards in the <i-sb>Geas Pile</i-sb>. Return any opponents' cards in your hand to their owners.",
    "optional": true

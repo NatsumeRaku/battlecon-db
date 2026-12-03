@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Advance or Retreat 1-2",
    "text": "<r-b>Hit, Optional:</r-b> Advance or Retreat 1-2.",
    "optional": true

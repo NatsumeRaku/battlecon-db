@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend 3 Energy to Pull 3",
    "text": "<bl-b>Before, Optional:</bl-b> Spend 3 <i-sb>Energy</i-sb> to Pull 3.",
    "optional": true

@@ -14,7 +14,7 @@
  "effects": [
   {
    "timing": "Start",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Trash an inactive Deity to stun the Opponent",
    "text": "<g-b>开始，可选：</g-b>移除 1 张未激活 <i-sb>神祇</i-sb>，使对手眩晕。",
    "optional": true

@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Check range from that Wormhole's space, then withdraw that Wormhole",
    "text": "<bl-b>Before, Optional:</bl-b> Check range from that <i-sb>Wormhole</i-sb>'s space, then withdraw that <i-sb>Wormhole</i-sb>.",
    "optional": true

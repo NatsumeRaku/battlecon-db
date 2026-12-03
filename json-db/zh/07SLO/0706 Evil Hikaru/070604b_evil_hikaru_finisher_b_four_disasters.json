@@ -14,7 +14,7 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>前置，可选：</bl-b>前进 1。",
    "optional": true

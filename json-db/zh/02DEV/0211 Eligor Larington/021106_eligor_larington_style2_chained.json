@@ -13,7 +13,7 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend any amount of Vengeance for Pull 1 each",
    "text": "<bl-b>前置，可选：</bl-b>支付任意数量的 <i-sb>报仇</i-sb>，每次拉动 1。",
    "optional": true

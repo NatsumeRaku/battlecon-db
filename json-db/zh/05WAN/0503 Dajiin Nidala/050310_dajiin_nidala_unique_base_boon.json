@@ -13,9 +13,10 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional, Powerless:",
+   "condition": "Powerless:",
    "effect": "Push 1",
-   "text": "<bl-b>前置：</bl-b>推动 1。"
+   "text": "<bl-b>前置：</bl-b>推动 1。",
+   "optional": true
   },
   {
    "timing": "Hit",

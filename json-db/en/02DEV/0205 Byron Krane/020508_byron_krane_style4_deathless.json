@@ -19,7 +19,7 @@
   },
   {
    "timing": "Hit",
-   "condition": "Optional, Range 4",
+   "condition": "Range 4",
    "effect": "Push or Pull the opponent 1-3",
    "text": "<r-b>Hit, Optional, Range 4:</r-b> Push or Pull the opponent 1-3.",
    "optional": true

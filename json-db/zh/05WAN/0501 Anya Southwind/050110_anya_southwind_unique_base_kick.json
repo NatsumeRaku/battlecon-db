@@ -13,21 +13,21 @@
  "effects": [
   {
    "timing": "Start",
-   "condition": "Optional, Flying",
+   "condition": "Flying",
    "effect": "Advance or Retreat 1",
    "text": "<g-b>开始，可选，飞行：</g-b>前进或后退1。",
    "optional": true
   },
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Push 1. Become Grounded. If you did, +2 Power",
    "text": "<r-b>命中，可选：</r-b>推动1。变为<i-sb>地面</i-sb>。若如此，<i-sb>+2 威力</i-sb>。",
    "optional": true
   },
   {
    "timing": "After",
-   "condition": "Optional Flying",
+   "condition": "Flying",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>后置，可选，飞行：</bl-b>前进或后退1。",
    "optional": true

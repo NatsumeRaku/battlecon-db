@@ -14,7 +14,7 @@
  "effects": [
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Perform 1-2 Hit, Damage, or After Triggers from among Styles and Bases in your Discard Piles",
    "text": "<r-b>命中，可选：</r-b>从你弃牌堆中的风格与招式当中，执行 <i-sb>1-2</i-sb> 个<b>命中</b>、<b>伤害</b>或<b>后置</b>触发。",
    "optional": true

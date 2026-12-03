@@ -12,14 +12,14 @@
  "effects": [
   {
    "timing": "Start",
-   "condition": "Optional:",
+   "condition": "",
    "effect": "Spend 3 Concentration for Stun Immunity",
    "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> for <b>Stun Immunity</b>.",
    "optional": true
   },
   {
    "timing": "Hit",
-   "condition": "Optional:",
+   "condition": "",
    "effect": "Push 1-2",
    "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
    "optional": true

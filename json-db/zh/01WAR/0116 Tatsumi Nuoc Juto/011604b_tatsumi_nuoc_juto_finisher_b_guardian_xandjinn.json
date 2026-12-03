@@ -20,9 +20,10 @@
   },
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Shift Juto 1-6",
-   "text": "转移<i-sb>朱托</i-sb> 1-6。"
+   "text": "转移<i-sb>朱托</i-sb> 1-6。",
+   "optional": true
   }
  ],
  "linked": {

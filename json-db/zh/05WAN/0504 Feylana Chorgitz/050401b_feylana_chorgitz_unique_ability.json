@@ -31,7 +31,7 @@
   },
   {
    "timing": "End",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend 2 life to pick up all cards in the Geas Pile. Return any opponents' cards in your hand to their owners",
    "text": "<g-b>结束，可选：</g-b>支付 2 生命以拿起<i-sb>缚约区</i-sb>中的所有牌。将你手中属于对手的牌归还其主人。",
    "optional": true

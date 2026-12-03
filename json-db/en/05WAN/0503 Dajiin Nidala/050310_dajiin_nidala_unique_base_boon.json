@@ -12,9 +12,10 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional, Powerless:",
+   "condition": "Powerless:",
    "effect": "Push 1",
-   "text": "<bl-b>Before:</bl-b> Push 1."
+   "text": "<bl-b>Before:</bl-b> Push 1.",
+   "optional": true
   },
   {
    "timing": "Hit",

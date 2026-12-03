@@ -17,7 +17,7 @@
   },
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Place an Environment in a space without another Environment",
    "text": "<bl-b>Before, Optional:</bl-b> Place an Environment in a space without another Environment.",
    "optional": true

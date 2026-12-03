@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Start",
-   "condition": "Optional:",
+   "condition": "",
    "effect": "Spend 1-5 Concentration for Armor 1 each",
    "text": "<g-b>Start, Optional:</g-b> Spend 1-5 <i-sb>Concentration</i-sb> for <b>Armor 1</b> each.",
    "optional": true

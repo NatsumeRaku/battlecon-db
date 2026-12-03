@@ -18,7 +18,7 @@
   },
   {
    "timing": "Start",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend 4 Energy for Armor 2",
    "text": "<g-b>Start, Optional:</g-b> Spend 4 <i-sb>Energy</i-sb> for <b>Armor 2</b>.",
    "optional": true

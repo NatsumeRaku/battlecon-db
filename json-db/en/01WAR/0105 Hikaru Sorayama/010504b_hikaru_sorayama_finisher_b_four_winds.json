@@ -19,9 +19,10 @@
   },
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Advance 1",
-   "text": "Advance 1."
+   "text": "Advance 1.",
+   "optional": true
   },
   {
    "timing": "Hit",

@@ -13,7 +13,7 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>Before, Optional:</bl-b> Advance 1.",
    "optional": true

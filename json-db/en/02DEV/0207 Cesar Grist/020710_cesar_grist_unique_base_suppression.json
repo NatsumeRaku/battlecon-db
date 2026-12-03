@@ -18,9 +18,10 @@
   },
   {
    "timing": "End",
-   "condition": "Optional, you were hit:",
+   "condition": "you were hit:",
    "effect": "Advance or Retreat 1-2",
-   "text": "<g-b>End:</g-b> Advance or Retreat 1-2."
+   "text": "<g-b>End:</g-b> Advance or Retreat 1-2.",
+   "optional": true
   }
  ],
  "source": "Official Card"

@@ -14,14 +14,14 @@
  "effects": [
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<r-b>命中，可选：</r-b>前进或后退 1。",
    "optional": true
   },
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend a Blade for +3 Power",
    "text": "<r-b>命中，可选：</r-b>支付 1 把 <i-sb>刀刃</i-sb>，获得 <i-sb>+3 威力</i-sb>。",
    "optional": true

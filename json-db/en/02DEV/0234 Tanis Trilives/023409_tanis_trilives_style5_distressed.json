@@ -18,7 +18,7 @@
   },
   {
    "timing": "End",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Shift a Puppet 1-6",
    "text": "<g-b>End, Optional:</g-b> Shift a <i-sb>Puppet</i-sb> 1-6.",
    "optional": true

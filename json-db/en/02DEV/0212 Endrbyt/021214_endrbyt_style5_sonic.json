@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend 1 Energy. If you did, the Opponent must choose and discard a Base",
    "text": "<r-b>Hit, Optional:</r-b> Spend 1 <i-sb>Energy</i-sb>. If you did, the Opponent must choose and discard a <i-sb>Base</i-sb>.",
    "optional": true

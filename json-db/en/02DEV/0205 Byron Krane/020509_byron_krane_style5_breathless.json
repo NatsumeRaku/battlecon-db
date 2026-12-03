@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Start",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Teleport to any space behind the Opponent",
    "text": "<g-b>Start, Optional:</g-b> Teleport to any space behind the Opponent.",
    "optional": true

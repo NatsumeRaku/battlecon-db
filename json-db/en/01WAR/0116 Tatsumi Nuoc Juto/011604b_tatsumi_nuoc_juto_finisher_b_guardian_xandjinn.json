@@ -19,9 +19,10 @@
   },
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Shift Juto 1-6",
-   "text": "Shift <i-sb>Juto</i-sb> 1-6."
+   "text": "Shift <i-sb>Juto</i-sb> 1-6.",
+   "optional": true
   }
  ],
  "linked": {

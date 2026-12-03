@@ -19,8 +19,9 @@
   {
    "timing": "After",
    "condition": "",
-   "effect": "Optional: Retreat 1",
-   "text": "<bl-b>After:</bl-b> Optional: Retreat 1."
+   "effect": "Retreat 1",
+   "text": "<bl-b>After:</bl-b> Optional: Retreat 1.",
+   "optional": true
   },
   {
    "timing": "End",

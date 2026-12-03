@@ -13,8 +13,9 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "Optional: Ignore Guard",
-   "text": "<g-b>Start:</g-b> Optional: Ignore Guard."
+   "effect": "Ignore Guard",
+   "text": "<g-b>Start:</g-b> Optional: Ignore Guard.",
+   "optional": true
   },
   {
    "timing": "After",

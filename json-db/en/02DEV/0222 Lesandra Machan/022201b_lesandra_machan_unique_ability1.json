@@ -17,7 +17,7 @@
   },
   {
    "timing": "End",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood",
    "text": "<g-b>End, Optional:</g-b> Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood.",
    "optional": true

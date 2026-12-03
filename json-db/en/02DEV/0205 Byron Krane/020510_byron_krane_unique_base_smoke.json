@@ -18,9 +18,10 @@
   },
   {
    "timing": "Hit",
-   "condition": "Optional:",
+   "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>Hit:</r-b> Push or Pull 1."
+   "text": "<r-b>Hit:</r-b> Push or Pull 1.",
+   "optional": true
   }
  ],
  "source": "Official Card"

@@ -18,7 +18,7 @@
   },
   {
    "timing": "Damage",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Push or Pull 1–2",
    "text": "<r-b>Damage, Optional:</r-b> Push or Pull 1–2.",
    "optional": true

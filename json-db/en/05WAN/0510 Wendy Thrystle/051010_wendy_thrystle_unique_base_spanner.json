@@ -18,7 +18,7 @@
   },
   {
    "timing": "After",
-   "condition": "Optional",
+   "condition": "",
    "effect": "Shift a Target 1-6",
    "text": "<bl-b>After, Optional:</bl-b> Shift a <i-sb>Target</i-sb> 1-6.",
    "optional": true

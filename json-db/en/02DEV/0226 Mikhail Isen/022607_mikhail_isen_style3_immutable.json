@@ -12,7 +12,7 @@
  "effects": [
   {
    "timing": "Start",
-   "condition": "Optional:",
+   "condition": "",
    "effect": "Spend a Seal for Armor 3",
    "text": "<g-b>Start, Optional:</g-b> Spend a <i-sb>Seal</i-sb> for <b>Armor 3</b>.",
    "optional": true
