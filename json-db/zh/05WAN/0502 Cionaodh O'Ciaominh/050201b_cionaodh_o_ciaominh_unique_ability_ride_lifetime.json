@@ -18,7 +18,7 @@
    "timing": "Whenever",
    "condition": "the Motorcycle leaves your space",
    "effect": "Advance or Retreat 0-1 in the same direction it moved",
-   "text": "<p-b>每当摩托离开你所在格时，</p-b>沿其移动方向前进或后退 0-1。",
+   "text": "<p-b>每当</p-b>摩托离开你所在格时，沿其移动方向前进或后退 0-1。",
    "background": "Gray Bar"
   },
   {

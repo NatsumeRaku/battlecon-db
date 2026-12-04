@@ -12,14 +12,14 @@
    "timing": "When",
    "condition": "you Advance or Retreat or the Opponent Advances past you",
    "effect": "Become Exposed",
-   "text": "<p-b>When you Advance or Retreat or the Opponent Advances past you,</p-b> become <i-sb>Exposed</i-sb>.",
+   "text": "<p-b>When</p-b> you Advance or Retreat or the Opponent Advances past you, become <i-sb>Exposed</i-sb>.",
    "background": "Gray Bar"
   },
   {
    "timing": "When",
    "condition": "you would take more than 1 damage",
    "effect": "Take 1 damage instead",
-   "text": "<p-b>When you would take more than 1 damage,</p-b> take 1 damage instead.",
+   "text": "<p-b>When</p-b> you would take more than 1 damage, take 1 damage instead.",
    "background": "Gray Bar"
   }
  ],

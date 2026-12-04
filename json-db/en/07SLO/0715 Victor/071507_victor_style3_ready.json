@@ -16,7 +16,7 @@
    "timing": "Whenever",
    "condition": "The Opponent Advances",
    "effect": "+3 Guard",
-   "text": "<p-b>When the Opponent Advances,</p-b> <i-sb>+3 Guard</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent Advances, <i-sb>+3 Guard</i-sb>."
   },
   {
    "timing": "Before",

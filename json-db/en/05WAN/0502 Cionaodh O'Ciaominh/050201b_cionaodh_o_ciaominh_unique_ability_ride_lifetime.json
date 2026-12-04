@@ -15,7 +15,7 @@
    "timing": "Whenever",
    "condition": "the Motorcycle leaves your space",
    "effect": "Advance or Retreat 0-1 in the same direction it moved",
-   "text": "<p-b>Whenever the Motorcycle leaves your space,</p-b> Advance or Retreat 0-1 in the same direction it moved.",
+   "text": "<p-b>Whenever</p-b> the Motorcycle leaves your space, Advance or Retreat 0-1 in the same direction it moved.",
    "background": "Gray Bar"
   },
   {

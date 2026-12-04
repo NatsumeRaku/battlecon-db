@@ -19,7 +19,7 @@
    "timing": "Whenever",
    "condition": "you inflict Chip",
    "effect": "+1 Power this Beat and next Beat",
-   "text": "<p-b>每当你造成削命，</p-b>本回合和下回合<i-sb>+1 威力</i-sb>。"
+   "text": "<p-b>每当</p-b>你造成削命，本回合和下回合<i-sb>+1 威力</i-sb>。"
   },
   {
    "timing": "Hit",

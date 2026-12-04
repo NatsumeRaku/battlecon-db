@@ -23,7 +23,7 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Deplete a Crescendo",
-   "text": "<p-b>When you are hit,</p-b> deplete a <i-sb>Crescendo</i-sb>.",
+   "text": "<p-b>When</p-b> you are hit, deplete a <i-sb>Crescendo</i-sb>.",
    "background": "Gray Bar"
   },
   {

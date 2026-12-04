@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Become Tranquil",
-   "text": "<p-b>当你被眩晕时，</p-b>变为平静。",
+   "text": "<p-b>当</p-b>你被眩晕时，变为平静。",
    "background": "Gray Bar"
   }
  ],

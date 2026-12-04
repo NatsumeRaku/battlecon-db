@@ -16,7 +16,7 @@
    "timing": "Whenever",
    "condition": "you would take more than 1 damage",
    "effect": "Take 1 damage instead",
-   "text": "<p-b>Whenever you would take more than 1 damage,</p-b> take 1 damage instead.",
+   "text": "<p-b>Whenever</p-b> you would take more than 1 damage, take 1 damage instead.",
    "background": "Gray Bar"
   },
   {

@@ -16,7 +16,7 @@
    "timing": "Whenever",
    "condition": "You are hit",
    "effect": "+3 Power",
-   "text": "<p-b>When you are hit,</p-b> <i-sb>+3 Power</i-sb>."
+   "text": "<p-b>When</p-b> you are hit, <i-sb>+3 Power</i-sb>."
   },
   {
    "timing": "",

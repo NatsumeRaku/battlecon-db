@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "the opponent enters a space adjacent to you",
    "effect": "Regain a Thorn",
-   "text": "<p-b>When the opponent enters a space adjacent to you,</p-b> regain a <i-sb>Thorn</i-sb>.",
+   "text": "<p-b>When</p-b> the opponent enters a space adjacent to you, regain a <i-sb>Thorn</i-sb>.",
    "background": "Gray Bar"
   },
   {

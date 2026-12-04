@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "the Opponent moves",
    "effect": "Chip 1 per held Petrify",
-   "text": "<p-b>When the Opponent moves,</p-b> <b>Chip 1</b> per held <i-sb>Petrify</i-sb>.",
+   "text": "<p-b>When</p-b> the Opponent moves, <b>Chip 1</b> per held <i-sb>Petrify</i-sb>.",
    "background": "Gray Bar"
   },
   {

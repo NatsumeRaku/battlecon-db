@@ -23,7 +23,7 @@
    "timing": "Whenever",
    "condition": "you are hit",
    "effect": "Spend Shield for +99 Guard",
-   "text": "<p-b>Whenever you are hit,</p-b> you may spend a <i-sb>Shield</i-sb> for <i-sb>+99 Guard</i-sb>.",
+   "text": "<p-b>Whenever</p-b> you are hit, you may spend a <i-sb>Shield</i-sb> for <i-sb>+99 Guard</i-sb>.",
    "background": "Gray Bar"
   }
  ],

@@ -19,7 +19,7 @@
    "timing": "Whenever",
    "condition": "You are hit, if the Opponent's Power is <draw> or less",
    "effect": "Are stunned",
-   "text": "<p-b>当你被命中时，</p-b>若对手的威力为 <draw> 或更低，你被眩晕。"
+   "text": "<p-b>当</p-b>你被命中时，若对手的威力为 <draw> 或更低，你被眩晕。"
   },
   {
    "timing": "",

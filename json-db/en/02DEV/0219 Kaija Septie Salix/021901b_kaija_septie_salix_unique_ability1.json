@@ -15,7 +15,7 @@
    "timing": "Whenever",
    "condition": "the Opponent Advances or is Pulled past you",
    "effect": "Deplete an Insect",
-   "text": "<p-b>Whenever the Opponent Advances or is Pulled past you,</p-b> deplete an <i-sb>Insect</i-sb>.",
+   "text": "<p-b>Whenever</p-b> the Opponent Advances or is Pulled past you, deplete an <i-sb>Insect</i-sb>.",
    "background": "Gray Bar"
   },
   {

@@ -15,7 +15,7 @@
    "timing": "Whenever",
    "condition": "the Opponent leaves a space",
    "effect": "If they are not on or adjacent to the Shadow, shift the Shadow towards the Opponent until it is adjacent to them",
-   "text": "<p-b>Whenever the Opponent leaves a space,</p-b> if they are not on or adjacent to the <i-sb>Shadow</i-sb>, shift the <i-sb>Shadow</i-sb> towards the Opponent until it is adjacent to them.",
+   "text": "<p-b>Whenever</p-b> the Opponent leaves a space, if they are not on or adjacent to the <i-sb>Shadow</i-sb>, shift the <i-sb>Shadow</i-sb> towards the Opponent until it is adjacent to them.",
    "background": "Gray Bar"
   }
  ],

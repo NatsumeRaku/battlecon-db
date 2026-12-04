@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "the opponent enters a space adjacent to you",
    "effect": "Regain a Thorn",
-   "text": "<p-b>当对手进入与你相邻的 1 格时，</p-b>回收 1 个<i-sb>毒刺</i-sb>。",
+   "text": "<p-b>当</p-b>对手进入与你相邻的 1 格时，回收 1 个<i-sb>毒刺</i-sb>。",
    "background": "Gray Bar"
   },
   {

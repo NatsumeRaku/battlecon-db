@@ -25,7 +25,7 @@
    "timing": "When",
    "condition": "you prevent damage using Armor",
    "effect": "Withdraw Juto",
-   "text": "<p-b>当你使用护甲防止伤害时，</p-b>收回<i-sb>朱托</i-sb>。",
+   "text": "<p-b>当</p-b>你使用护甲防止伤害时，收回<i-sb>朱托</i-sb>。",
    "background": "Gray Bar"
   },
   {

@@ -18,7 +18,7 @@
    "timing": "Whenever",
    "condition": "the Opponent leaves a space",
    "effect": "If they are not on or adjacent to the Shadow, shift the Shadow towards the Opponent until it is adjacent to them",
-   "text": "<p-b>每当对手离开一格，</p-b>若其不在<i-sb>暗影</i-sb>所在格或与之相邻，将<i-sb>暗影</i-sb>朝对手移动，直至与对手相邻。",
+   "text": "<p-b>每当</p-b>对手离开一格，若其不在<i-sb>暗影</i-sb>所在格或与之相邻，将<i-sb>暗影</i-sb>朝对手移动，直至与对手相邻。",
    "background": "Gray Bar"
   }
  ],

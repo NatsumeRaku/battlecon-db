@@ -18,7 +18,7 @@
    "timing": "Whenever",
    "condition": "an opponent's effect would check if your Base has the same name as theirs",
    "effect": "Compare color instead. This effect does not apply to your Path unique base",
-   "text": "<p-b>每当对手的效果要检查你的招式是否与其同名时，</p-b>改为比较颜色。此效果不适用于你的「道」独有招式。",
+   "text": "<p-b>每当</p-b>对手的效果要检查你的招式是否与其同名时，改为比较颜色。此效果不适用于你的「道」独有招式。",
    "background": "Gray Bar"
   }
  ],

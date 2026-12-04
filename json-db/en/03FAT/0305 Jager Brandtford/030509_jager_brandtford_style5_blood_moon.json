@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "the Opponent Advances past you",
    "effect": "Your Range becomes N/A",
-   "text": "<p-b>When the Opponent Advances past you,</p-b> your Range becomes <i-sb>N/A</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent Advances past you, your Range becomes <i-sb>N/A</i-sb>."
   },
   {
    "timing": "",

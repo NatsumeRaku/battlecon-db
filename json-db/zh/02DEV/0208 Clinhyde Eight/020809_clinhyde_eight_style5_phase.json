@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "the Opponent moves",
    "effect": "Avoid attacks",
-   "text": "<p-b>每当，当对手移动时：</p-b>回避攻击。",
+   "text": "<p-b>每当</p-b>，当对手移动时：回避攻击。",
    "background": "Gray Bar"
   },
   {

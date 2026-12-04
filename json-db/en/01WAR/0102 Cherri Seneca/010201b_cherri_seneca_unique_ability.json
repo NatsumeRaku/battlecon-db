@@ -22,7 +22,7 @@
    "timing": "Whenever",
    "condition": "you Clash or extend a Clash",
    "effect": "Chip 1",
-   "text": "<p-b>Whenever you Clash or extend a Clash,</p-b> <b>Chip 1</b>.",
+   "text": "<p-b>Whenever</p-b> you Clash or extend a Clash, <b>Chip 1</b>.",
    "background": "Gray Bar"
   },
   {

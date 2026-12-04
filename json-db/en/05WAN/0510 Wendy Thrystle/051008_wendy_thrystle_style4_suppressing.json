@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "the opponent enters a Target's space",
    "effect": "Chip 2",
-   "text": "<p-b>When the opponent enters a <i-sb>Target</i-sb>'s space,</p-b> <b>Chip 2</b>.",
+   "text": "<p-b>When</p-b> the opponent enters a <i-sb>Target</i-sb>'s space, <b>Chip 2</b>.",
    "background": "Gray Bar"
   },
   {

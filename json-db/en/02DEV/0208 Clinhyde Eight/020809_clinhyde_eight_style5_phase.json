@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "the Opponent moves",
    "effect": "Avoid attacks",
-   "text": "<p-b>When the Opponent moves,</p-b> avoid attacks.",
+   "text": "<p-b>When</p-b> the Opponent moves, avoid attacks.",
    "background": "Gray Bar"
   },
   {

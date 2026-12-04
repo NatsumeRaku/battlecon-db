@@ -22,7 +22,7 @@
    "timing": "When",
    "condition": "you prevent damage using Armor",
    "effect": "Withdraw Juto",
-   "text": "<p-b>When you prevent damage using Armor,</p-b> withdraw <i-sb>Juto</i-sb>.",
+   "text": "<p-b>When</p-b> you prevent damage using Armor, withdraw <i-sb>Juto</i-sb>.",
    "background": "Gray Bar"
   },
   {

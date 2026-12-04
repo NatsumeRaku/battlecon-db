@@ -22,7 +22,7 @@
    "timing": "Whenever",
    "condition": "the opponent fulfills the Trigger condition on a set Trap Card",
    "effect": "Reveal it and perform its Spring effect, then pick it up",
-   "text": "<p-b>Whenever the opponent fulfills the Trigger condition on a set Trap Card,</p-b> reveal it and perform its Spring effect, then pick it up.",
+   "text": "<p-b>Whenever</p-b> the opponent fulfills the Trigger condition on a set Trap Card, reveal it and perform its Spring effect, then pick it up.",
    "background": "Gray Bar"
   },
   {

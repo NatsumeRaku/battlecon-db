@@ -19,7 +19,7 @@
    "timing": "Whenever",
    "condition": "The Opponent Advances",
    "effect": "+3 Guard",
-   "text": "<p-b>当对手前进时，</p-b><i-sb>+3 韧性</i-sb>。"
+   "text": "<p-b>当</p-b>对手前进时，<i-sb>+3 韧性</i-sb>。"
   },
   {
    "timing": "Before",

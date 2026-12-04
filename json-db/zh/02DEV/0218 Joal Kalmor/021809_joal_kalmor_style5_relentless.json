@@ -19,7 +19,7 @@
    "timing": "Whenever",
    "condition": "you would take more than 5 damage",
    "effect": "Take 5 damage instead",
-   "text": "<p-b>每当：</p-b>若你将要受到多于 5 伤害，则改为受到 5 伤害。",
+   "text": "<p-b>每当</p-b>：若你将要受到多于 5 伤害，则改为受到 5 伤害。",
    "background": "Gray Bar"
   },
   {

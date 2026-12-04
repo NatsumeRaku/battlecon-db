@@ -15,7 +15,7 @@
    "timing": "Whenever",
    "condition": "a Target enters the Opponent's space",
    "effect": "The Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, Chip 1",
-   "text": "<p-b>Whenever a Target enters the Opponent's space,</p-b> the Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, <b>Chip 1</b>.",
+   "text": "<p-b>Whenever</p-b> a Target enters the Opponent's space, the Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, <b>Chip 1</b>.",
    "background": "Gray Bar"
   },
   {

@@ -16,13 +16,13 @@
    "timing": "Whenever",
    "condition": "The Opponent Advances or Retreats",
    "effect": "-2 Power",
-   "text": "<p-b>When the Opponent Advances or Retreats,</p-b> <i-sb>-2 Power</i-sb> and <i-sb>+0~1 Range</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent Advances or Retreats, <i-sb>-2 Power</i-sb> and <i-sb>+0~1 Range</i-sb>."
   },
   {
    "timing": "Whenever",
    "condition": "The Opponent Advances or Retreats",
    "effect": "+0~1 Range",
-   "text": "<p-b>When the Opponent Advances or Retreats,</p-b> <i-sb>-2 Power</i-sb> and <i-sb>+0~1 Range</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent Advances or Retreats, <i-sb>-2 Power</i-sb> and <i-sb>+0~1 Range</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

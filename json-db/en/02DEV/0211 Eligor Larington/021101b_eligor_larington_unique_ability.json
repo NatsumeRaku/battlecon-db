@@ -22,7 +22,7 @@
    "timing": "Whenever",
    "condition": "you take damage",
    "effect": "Regain 1 Vengeance per damage taken",
-   "text": "<p-b>Whenever you take damage,</p-b> regain <i-sb>1 Vengeance</i-sb> per damage taken.",
+   "text": "<p-b>Whenever</p-b> you take damage, regain <i-sb>1 Vengeance</i-sb> per damage taken.",
    "background": "Gray Bar"
   }
  ],

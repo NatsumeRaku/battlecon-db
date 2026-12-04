@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain a Frost",
-   "text": "<p-b>When you are hit,</p-b> Regain a <i-sb>Frost</i-sb>.",
+   "text": "<p-b>When</p-b> you are hit, Regain a <i-sb>Frost</i-sb>.",
    "background": "Gray Bar"
   },
   {

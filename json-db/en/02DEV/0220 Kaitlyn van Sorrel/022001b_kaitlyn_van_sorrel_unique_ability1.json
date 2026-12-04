@@ -21,7 +21,7 @@
    "timing": "Whenever",
    "condition": "the Opponent enters a Wormhole's space",
    "effect": "Withdraw the Wormhole and Armor 1",
-   "text": "<p-b>Whenever the Opponent enters a Wormhole's space,</p-b> withdraw the <i-sb>Wormhole</i-sb> and <b>Armor 1</b>.",
+   "text": "<p-b>Whenever</p-b> the Opponent enters a Wormhole's space, withdraw the <i-sb>Wormhole</i-sb> and <b>Armor 1</b>.",
    "background": "Gray Bar"
   },
   {

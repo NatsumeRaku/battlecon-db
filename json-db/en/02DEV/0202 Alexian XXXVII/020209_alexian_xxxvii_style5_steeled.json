@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Gain Armor 1 for each space between you and the Opponent",
-   "text": "<p-b>When you are hit,</p-b> gain <b>Armor 1</b> for each space between you and the Opponent.",
+   "text": "<p-b>When</p-b> you are hit, gain <b>Armor 1</b> for each space between you and the Opponent.",
    "background": "Gray Bar"
   },
   {

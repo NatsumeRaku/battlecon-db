@@ -15,7 +15,7 @@
    "timing": "When",
    "condition": "you take damage",
    "effect": "Deplete a Mask",
-   "text": "<p-b>When you take damage,</p-b> deplete a <i-sb>Mask</i-sb>.",
+   "text": "<p-b>When</p-b> you take damage, deplete a <i-sb>Mask</i-sb>.",
    "background": "Gray Bar"
   },
   {

@@ -19,7 +19,7 @@
    "timing": "Whenever",
    "condition": "The Opponent Advances",
    "effect": "Spend 2 Firepower to Chip 2",
-   "text": "<p-b>当对手前进时，</p-b>你可以支付 <i-sb>2 火力</i-sb>来 <b>削命 2</b>。"
+   "text": "<p-b>当</p-b>对手前进时，你可以支付 <i-sb>2 火力</i-sb>来 <b>削命 2</b>。"
   },
   {
    "timing": "Reveal",

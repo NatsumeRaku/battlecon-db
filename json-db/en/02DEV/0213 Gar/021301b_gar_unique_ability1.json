@@ -15,7 +15,7 @@
    "timing": "Whenever",
    "condition": "an opponent's effect would check if your Base has the same name as theirs",
    "effect": "Compare color instead. This effect does not apply to your Path unique base",
-   "text": "<p-b>Whenever an opponent's effect would check if your Base has the same name as theirs,</p-b> compare color instead. This effect does not apply to your Path unique base.",
+   "text": "<p-b>Whenever</p-b> an opponent's effect would check if your Base has the same name as theirs, compare color instead. This effect does not apply to your Path unique base.",
    "background": "Gray Bar"
   }
  ],

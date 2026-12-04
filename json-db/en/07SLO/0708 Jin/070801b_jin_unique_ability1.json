@@ -15,7 +15,7 @@
    "timing": "When",
    "condition": "you are hit by an Opponent",
    "effect": "Withdraw each Scouter between you and that Opponent. Armor 2 per Scouter withdrawn this way",
-   "text": "<p-b>When you are hit by an Opponent,</p-b> withdraw each <i-sb>Scouter</i-sb> between you and that Opponent. <b>Armor 2</b> per <i-sb>Scouter</i-sb> withdrawn this way.",
+   "text": "<p-b>When</p-b> you are hit by an Opponent, withdraw each <i-sb>Scouter</i-sb> between you and that Opponent. <b>Armor 2</b> per <i-sb>Scouter</i-sb> withdrawn this way.",
    "background": "Gray Bar"
   }
  ],

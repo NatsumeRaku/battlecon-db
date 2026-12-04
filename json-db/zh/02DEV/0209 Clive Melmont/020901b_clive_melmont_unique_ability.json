@@ -25,7 +25,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Modules",
-   "text": "<p-b>当你被眩晕时，</p-b>移除所有生效的模块。",
+   "text": "<p-b>当</p-b>你被眩晕时，移除所有生效的模块。",
    "background": "Gray Bar"
   }
  ],

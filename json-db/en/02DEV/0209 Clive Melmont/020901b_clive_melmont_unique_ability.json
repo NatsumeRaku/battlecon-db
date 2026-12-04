@@ -22,7 +22,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Modules",
-   "text": "<p-b>When you are stunned,</p-b> trash all active Modules.",
+   "text": "<p-b>When</p-b> you are stunned, trash all active Modules.",
    "background": "Gray Bar"
   }
  ],

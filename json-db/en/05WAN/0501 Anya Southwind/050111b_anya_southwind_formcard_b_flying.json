@@ -12,7 +12,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Become Grounded",
-   "text": "<p-b>When you are stunned,</p-b> become <i-sb>Grounded</i-sb>.",
+   "text": "<p-b>When</p-b> you are stunned, become <i-sb>Grounded</i-sb>.",
    "background": "Gray Bar"
   },
   {

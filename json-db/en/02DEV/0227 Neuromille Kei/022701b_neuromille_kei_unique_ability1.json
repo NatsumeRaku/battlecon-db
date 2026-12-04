@@ -28,7 +28,7 @@
    "timing": "Whenever",
    "condition": "you enter a space with Gel",
    "effect": "Withdraw 1 Gel from that space",
-   "text": "<p-b>Whenever you enter a space with Gel,</p-b> withdraw <i-sb>1 Gel</i-sb> from that space.",
+   "text": "<p-b>Whenever</p-b> you enter a space with Gel, withdraw <i-sb>1 Gel</i-sb> from that space.",
    "background": "Gray Bar"
   }
  ],

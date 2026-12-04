@@ -15,7 +15,7 @@
    "timing": "Whenever",
    "condition": "any fighter hits (after other Hit triggers)",
    "effect": "If that fighter is on the Staff they gain +2 Power",
-   "text": "<p-b>Whenever any fighter hits (after other Hit triggers),</p-b> if that fighter is on the Staff they gain <i-sb>+2 Power</i-sb>.",
+   "text": "<p-b>Whenever</p-b> any fighter hits (after other Hit triggers), if that fighter is on the Staff they gain <i-sb>+2 Power</i-sb>.",
    "background": "Gray Bar"
   }
  ],

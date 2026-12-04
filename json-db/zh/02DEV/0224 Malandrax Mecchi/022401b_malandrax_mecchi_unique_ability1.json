@@ -25,7 +25,7 @@
    "timing": "Whenever",
    "condition": "the opponent fulfills the Trigger condition on a set Trap Card",
    "effect": "Reveal it and perform its Spring effect, then pick it up",
-   "text": "<p-b>每当对手满足某个已设置陷阱牌上的触发条件时，</p-b>将其翻开并执行其触发效果，然后拿起它。",
+   "text": "<p-b>每当</p-b>对手满足某个已设置陷阱牌上的触发条件时，将其翻开并执行其触发效果，然后拿起它。",
    "background": "Gray Bar"
   },
   {

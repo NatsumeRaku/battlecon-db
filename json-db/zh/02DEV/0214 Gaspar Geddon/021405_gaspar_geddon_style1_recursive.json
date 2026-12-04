@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "Clone hits the Opponent",
    "effect": "Push or Pull 1–2",
-   "text": "<p-b>当你受到伤害时，</p-b> <i-sb>克隆</i-sb> 对手， 推动 或 拉动 1–2."
+   "text": "<p-b>当</p-b>你受到伤害时， <i-sb>克隆</i-sb> 对手， 推动 或 拉动 1–2."
   },
   {
    "timing": "Hit",

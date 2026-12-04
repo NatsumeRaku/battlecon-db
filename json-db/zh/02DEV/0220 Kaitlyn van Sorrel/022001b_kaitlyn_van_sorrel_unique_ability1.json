@@ -24,7 +24,7 @@
    "timing": "Whenever",
    "condition": "the Opponent enters a Wormhole's space",
    "effect": "Withdraw the Wormhole and Armor 1",
-   "text": "<p-b>每当对手进入某个虫洞所在格时，</p-b>撤回该<i-sb>虫洞</i-sb>并获得<b>护甲 1</b>。",
+   "text": "<p-b>每当</p-b>对手进入某个虫洞所在格时，撤回该<i-sb>虫洞</i-sb>并获得<b>护甲 1</b>。",
    "background": "Gray Bar"
   },
   {

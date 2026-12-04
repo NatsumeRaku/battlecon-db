@@ -16,14 +16,14 @@
    "timing": "When",
    "condition": "you Advance or Retreat or the Opponent Advances past you",
    "effect": "Become Exposed",
-   "text": "<p-b>当你前进或后退，或对手前进越过你时，</p-b>变为<i-sb>暴露</i-sb>。",
+   "text": "<p-b>当</p-b>你前进或后退，或对手前进越过你时，变为<i-sb>暴露</i-sb>。",
    "background": "Gray Bar"
   },
   {
    "timing": "When",
    "condition": "you would take more than 1 damage",
    "effect": "Take 1 damage instead",
-   "text": "<p-b>当你将受到超过 1 点伤害时，</p-b>改为受到 1 点伤害。",
+   "text": "<p-b>当</p-b>你将受到超过 1 点伤害时，改为受到 1 点伤害。",
    "background": "Gray Bar"
   }
  ],

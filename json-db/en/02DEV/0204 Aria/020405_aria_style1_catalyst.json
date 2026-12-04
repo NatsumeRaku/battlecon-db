@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "you are hit, if the Dampening Droid is between you and the Opponent",
    "effect": "Armor 3",
-   "text": "<p-b>When you are hit, if the <i-sb>Dampening Droid</i-sb> is between you and the Opponent,</p-b> <b>Armor 3</b>.",
+   "text": "<p-b>When</p-b> you are hit, if the <i-sb>Dampening Droid</i-sb> is between you and the Opponent, <b>Armor 3</b>.",
    "background": "Gray Bar"
   },
   {

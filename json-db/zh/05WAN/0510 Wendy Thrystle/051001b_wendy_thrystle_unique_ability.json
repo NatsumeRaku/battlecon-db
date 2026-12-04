@@ -18,7 +18,7 @@
    "timing": "Whenever",
    "condition": "a Target enters the Opponent's space",
    "effect": "The Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, Chip 1",
-   "text": "<p-b>每当目标进入对手所在格时，</p-b>对手可沿目标移动的方向前进或后退 1（远离目标原先所在格）。此后，若对手位于目标上，<b>削命 1</b>。",
+   "text": "<p-b>每当</p-b>目标进入对手所在格时，对手可沿目标移动的方向前进或后退 1（远离目标原先所在格）。此后，若对手位于目标上，<b>削命 1</b>。",
    "background": "Gray Bar"
   },
   {

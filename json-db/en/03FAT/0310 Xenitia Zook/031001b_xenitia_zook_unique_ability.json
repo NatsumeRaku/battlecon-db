@@ -29,7 +29,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Must spend any combination of life and/or Force equal to your Draw (you may be forced to spend your last life in this way)",
-   "text": "<p-b>When you are stunned,</p-b> you must spend any combination of life and/or Force equal to your Draw (you may be forced to spend your last life in this way).",
+   "text": "<p-b>When</p-b> you are stunned, you must spend any combination of life and/or Force equal to your Draw (you may be forced to spend your last life in this way).",
    "background": "Gray Bar"
   }
  ],

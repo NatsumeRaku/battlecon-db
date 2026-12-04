@@ -9,7 +9,7 @@
    "timing": "When",
    "condition": "Active Player is determined",
    "effect": "Your △ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero)",
-   "text": "<p-b>When Active Player is determined,</p-b> your △ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero).",
+   "text": "<p-b>When</p-b> Active Player is determined, your △ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero).",
    "background": "Gray Bar"
   },
   {

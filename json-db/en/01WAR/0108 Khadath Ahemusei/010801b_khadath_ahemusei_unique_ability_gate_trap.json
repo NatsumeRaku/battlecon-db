@@ -16,7 +16,7 @@
    "timing": "Whenever",
    "condition": "the Opponent enters the Gate's space",
    "effect": "Stop the Opponent's movement",
-   "text": "<p-b>Whenever the Opponent enters the Gate's space,</p-b> stop the Opponent's movement.",
+   "text": "<p-b>Whenever</p-b> the Opponent enters the Gate's space, stop the Opponent's movement.",
    "background": "Gray Bar"
   },
   {

@@ -21,7 +21,7 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain 1 Growth and perform your active Plane's Rift trigger",
-   "text": "<p-b>When you are hit,</p-b> regain <i-sb>1 Growth</i-sb> and perform your active Plane's Rift trigger.",
+   "text": "<p-b>When</p-b> you are hit, regain <i-sb>1 Growth</i-sb> and perform your active Plane's Rift trigger.",
    "background": "Gray Bar"
   },
   {

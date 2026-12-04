@@ -18,7 +18,7 @@
    "timing": "When",
    "condition": "you take damage",
    "effect": "Deplete a Mask",
-   "text": "<p-b>当你受到伤害时，</p-b>消耗 1 个<i-sb>假面</i-sb>。",
+   "text": "<p-b>当</p-b>你受到伤害时，消耗 1 个<i-sb>假面</i-sb>。",
    "background": "Gray Bar"
   },
   {

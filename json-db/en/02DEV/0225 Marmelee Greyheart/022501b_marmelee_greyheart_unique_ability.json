@@ -15,7 +15,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Deplete 3 Concentration (or as much as possible, if you have less than 3)",
-   "text": "<p-b>When you are stunned,</p-b> deplete <i-sb>3 Concentration</i-sb> (or as much as possible, if you have less than 3).",
+   "text": "<p-b>When</p-b> you are stunned, deplete <i-sb>3 Concentration</i-sb> (or as much as possible, if you have less than 3).",
    "background": "Gray Bar"
   },
   {

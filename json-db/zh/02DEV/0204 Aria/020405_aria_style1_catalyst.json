@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "you are hit, if the Dampening Droid is between you and the Opponent",
    "effect": "Armor 3",
-   "text": "<p-b>当 你被命中时， 若 <i-sb>无人机</i-sb> 之间 你 与 对手，</p-b> <b>护甲 3</b>。",
+   "text": "<p-b>当</p-b> 你被命中时， 若 <i-sb>无人机</i-sb> 之间 你 与 对手， <b>护甲 3</b>。",
    "background": "Gray Bar"
   },
   {

@@ -19,7 +19,7 @@
    "timing": "Whenever",
    "condition": "You are hit",
    "effect": "+3 Power",
-   "text": "<p-b>当你被命中时，</p-b><i-sb>+3 威力</i-sb>。"
+   "text": "<p-b>当</p-b>你被命中时，<i-sb>+3 威力</i-sb>。"
   },
   {
    "timing": "",

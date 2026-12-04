@@ -16,7 +16,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Become Tranquil",
-   "text": "<p-b>When you are stunned,</p-b> become Tranquil.",
+   "text": "<p-b>When</p-b> you are stunned, become Tranquil.",
    "background": "Gray Bar"
   }
  ],

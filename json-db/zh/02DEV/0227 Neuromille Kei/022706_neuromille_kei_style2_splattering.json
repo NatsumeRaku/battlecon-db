@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Place up to 2 Gel into different spaces behind you for Armor 1 each",
-   "text": "<p-b>当你受到伤害时，</p-b> 你被命中时， 放置 向上 2 <i-sb>凝胶</i-sb> 进入 格 身后 你 为 <b>护甲 1</b> 每.",
+   "text": "<p-b>当</p-b>你受到伤害时， 你被命中时， 放置 向上 2 <i-sb>凝胶</i-sb> 进入 格 身后 你 为 <b>护甲 1</b> 每.",
    "background": "Gray Bar"
   }
  ],
