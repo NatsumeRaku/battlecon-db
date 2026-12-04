@@ -13,9 +13,10 @@
     "paths": {
       "@battlecon/engine": ["./packages/engine/src/index.ts"],
       "@battlecon/content": ["./packages/content/src/index.ts"],
-      "@battlecon/rulesets": ["./packages/rulesets/src/index.ts"]
+      "@battlecon/rulesets": ["./packages/rulesets/src/index.ts"],
+      "@battlecon/protocol": ["./packages/protocol/src/index.ts"]
     }
   },
-  "include": ["packages/**/*.ts", "vitest.config.ts"],
+  "include": ["packages/**/*.ts", "apps/server/**/*.ts", "vitest.config.ts"],
   "exclude": ["node_modules", "**/dist"]
 }
