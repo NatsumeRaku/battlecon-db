@@ -1,5 +1,13 @@
 # 资料导航
 
+## 规则核心与工程
+
+- [对战软件架构](design/BattleCON_对战软件架构.md)：TypeScript 规则核心、内容绑定、选择协议、玩家视图及浏览器联机路线。
+- [首批角色与规则覆盖](design/首批角色与规则覆盖.md)：Cadenza、Hikaru、基础招式、变招及终结技的实现与验收边界。
+- [统一验证](validation.md)：Python 维护工具、TypeScript 类型检查和 Vitest 场景测试。
+
+当前核心通过测试牌隔离验证 v4.2 双人流程，并接入首批 Cadenza、Hikaru 角色包。资料已导入、效果已实现和完整角色已验收分别记录。
+
 ## 数据与维护
 
 - [数据定义](data/数据定义.md)：当前录入格式、字段含义与空缺语义。
@@ -22,7 +30,7 @@
 
 ## 设计、展示与出处
 
-- [设计资料索引](design/README.md)：原创卡牌、背景和研究材料。
+- [设计资料索引](design/README.md)：软件架构、原创卡牌、背景和研究材料。
 - 语言和展示资料见 `docs/data/`：术语、句对、符号、字体及色值分别用于校对和显示，不承担裁定逻辑。
 - `data/provenance/evidence/` 保存核验记录与历史补录，`pending/` 保存待核线索，`translations/` 保存候选译文，`indexes/` 保存来源地址索引。
 - `assets/images/` 保存原始卡图与样张，`assets/fonts/` 保存字体及随附说明。

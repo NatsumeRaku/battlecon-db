@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """统一只读验证入口，使用 Python 3.9+ 标准库。
 
-默认运行工具回归测试、卡库审计、登记比对、目录投影及当前 Markdown 链接检查。
+默认运行工具回归测试、TypeScript 类型与规则场景检查、卡库审计、登记比对、目录投影及当前 Markdown 链接检查。
 仓库资料只读；部分回归测试在临时目录中构造夹具。
 仅精确放行人工记录的已知差异；--strict 对任何卡库错误返回失败。
-此工具的 Python 版本要求不代表未来对战引擎的技术栈选择。
+资料检查使用 Python 标准库，规则核心检查使用项目锁定的 Node.js 开发依赖。
 """
 import argparse
 from collections import Counter
@@ -12,6 +12,7 @@ import importlib
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 from urllib.parse import unquote, urlsplit
@@ -157,6 +158,21 @@ def run_command(argv, root):
         return {"passed": False, "returncode": 1, "stdout": "", "stderr": str(exc)}
 
 
+def run_engine_checks(root):
+    """使用已安装的本地依赖；验证时不安装软件，也不调用统一入口自身。"""
+    root = Path(root)
+    missing = []
+    for name in ("typescript", "vitest"):
+        if not (root / "node_modules" / name / "package.json").is_file():
+            missing.append(name)
+    if not shutil.which("node") or not shutil.which("npm") or missing:
+        return {
+            "passed": False, "returncode": 1, "stdout": "",
+            "stderr": "规则核心检查缺少 Node.js/npm 或本地开发依赖。请安装项目要求的 Node.js，并在仓库根目录执行 npm ci。",
+        }
+    return run_command(["npm", "run", "check:engine"], root)
+
+
 def check_projection(root):
     module_name = f"{__package__}.catalog" if __package__ else "catalog"
     try:
@@ -176,6 +192,7 @@ def run_validation(root=ROOT, strict=False, run_tests=True):
     tests = (run_command([sys.executable, "-B", "-m", "unittest", "discover", "-s",
                           str(root / "tests"), "-v"], root)
              if run_tests else {"passed": True, "skipped": True})
+    engine = run_engine_checks(root) if run_tests else {"passed": True, "skipped": True}
     database = check_db.check_database(root)
     baseline_errors = []
     try:
@@ -187,9 +204,9 @@ def run_validation(root=ROOT, strict=False, run_tests=True):
     verification = run_command([sys.executable, "-B", str(root / "scripts/verify_dir.py"), "check"], root)
     projection = check_projection(root)
     links = check_document_links(root)
-    passed = (tests["passed"] and not baseline_errors and comparison["passed"]
+    passed = (tests["passed"] and engine["passed"] and not baseline_errors and comparison["passed"]
               and verification["passed"] and not projection["errors"] and not links["errors"])
-    return {"passed": bool(passed), "strict": strict, "tests": tests, "database": database,
+    return {"passed": bool(passed), "strict": strict, "tests": tests, "engine": engine, "database": database,
             "baseline": comparison, "baseline_errors": baseline_errors,
             "verification": verification, "catalog": projection, "documents": links}
 
@@ -204,6 +221,10 @@ def print_report(report):
     print("单元测试：" + ("通过" if report["tests"]["passed"] else "失败"))
     if not report["tests"]["passed"]:
         print(report["tests"].get("stdout", "") + report["tests"].get("stderr", ""))
+    print("规则核心类型与场景测试：" + ("通过" if report["engine"]["passed"] else "失败"))
+    print(report["engine"].get("stdout", "").strip())
+    if report["engine"].get("stderr"):
+        print(report["engine"]["stderr"].strip())
     database, baseline = report["database"], report["baseline"]
     print("卡库文件：" + " / ".join(f"{tree} {count}" for tree, count in database["files"].items()))
     print(f"卡库已知待核：{len(baseline['known'])}；新增错误：{len(baseline['unexpected'])}；覆盖待核：{len(database['coverage'])}")

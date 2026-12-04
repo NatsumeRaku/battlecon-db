@@ -4,3 +4,6 @@ __pycache__/
 output/
 backup/
 /assets/skill/
+node_modules/
+dist/
+coverage/
