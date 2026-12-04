@@ -173,6 +173,10 @@ main.collapsed #listwrap{display:none!important;}
 .cat-fin .card-crest{position:absolute;left:0;top:50%;transform:translateY(-50%)}
 .cat-fin .card-crest.crest-mirror{position:absolute;left:auto;right:0;top:50%;margin-left:0;transform:translateY(-50%) scaleX(-1)}
 .has-stats .card-box{margin-top:16px}
+.cat-se .card-idrow{justify-content:center;text-align:center}
+.se-crest{display:flex;justify-content:center;align-items:center;height:50px;margin-top:2px;position:relative;z-index:1}
+.se-crest .card-crest{font-size:46px;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.cat-se .card-box{margin-top:8px}
 .su-label{font-size:18px;font-weight:700;color:var(--fg);letter-spacing:1px;}
 </style>
 </head>
@@ -421,14 +425,14 @@ function cardHtml(r){
       +(meta?'<div class="card-fbmeta">'+esc(meta)+'</div>':'')
       +'</div>';
   } else {
-    idrow='<div class="card-idrow">'+crestHtml+nameSpan+crestMirrorHtml+'</div>';
+    idrow='<div class="card-idrow">'+(isSE?'':crestHtml)+nameSpan+crestMirrorHtml+'</div>';
   }
   let mid='';
   if(isSE){
     const pb=j.produced_by; const pbt=(pb&&byId[pb])?byId[pb][0].j:null;
     const seCr=j.origin_crest||(pbt&&pbt.crest)||'';
     const skey=seCr?crestKey(seCr):''; const sc=skey&&CREST[skey];
-    if(sc) mid='<div class="card-crest-mid" style="color:'+sc.c+'">'+sc.i+'</div>';
+    if(sc) mid='<div class="se-crest"><span class="card-crest" style="color:'+sc.c+'">'+sc.i+'</span></div>';
   }
   const upCls='card-up'+(isUB?' flip':'');
   const boxCls='card-box'+(isUA?' left':'');
@@ -436,7 +440,7 @@ function cardHtml(r){
   return '<div class="'+rootCls+(statHtml?' has-stats':'')+'">'
     +'<div class="card-outid">ID '+esc(j.id||'')+'</div>'
     +'<div class="card">'
-    +'<div class="'+upCls+'">'+mid+idrow
+    +'<div class="'+upCls+'">'+idrow+(isSE?mid:'')
       +(statHtml?'<div class="card-stats">'+statHtml+'</div>':'')
     +'</div>'
     +'<div class="'+boxCls+'">'+box+'</div>'
