@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BattleCON 修正审核</title>
+<style>
+:root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--hit:#ffd166;--tag:#1f2733}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc)}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
+h1{font-size:15px;margin:0;font-weight:600}
+h1 a{color:inherit;text-decoration:none}
+.spacer{flex:1}
+button,input{font:inherit}
+button{background:var(--tag);border:1px solid var(--line);color:var(--dim);border-radius:6px;padding:5px 10px;cursor:pointer;font-size:12px}
+button:hover{border-color:var(--acc);color:var(--acc)}
+button.on{color:#fff;border-color:var(--acc);background:#243449}
+input{background:#0b0e13;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:6px 9px;font-size:13px;outline:none}
+input:focus{border-color:var(--acc)}
+main{max-width:1200px;margin:0 auto;padding:16px 14px 60px}
+.note{color:var(--dim);font-size:12px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--hit);border-radius:6px;padding:8px 10px;margin-bottom:14px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.filters .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
+#meta{color:var(--dim);font-size:12px;margin-bottom:10px}
+.item{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:10px 12px;margin-bottom:10px}
+.it-hd{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px}
+.badge{border-radius:10px;padding:1px 8px;font-size:11px;border:1px solid var(--line);color:var(--dim)}
+.badge.direct{color:#6ed18a;border-color:#3bbd57}
+.badge.translation{color:#c58bff;border-color:#7a4fb5}
+.badge.provenance{color:#6ea8fe;border-color:#3d6fb5}
+.badge.other{color:#ffd166;border-color:#b59035}
+.mono{font-family:Consolas,monospace;color:var(--dim)}
+.key{font-family:Consolas,monospace;color:#c9d4e3;font-size:12px}
+.state{font-size:11px;border:1px solid var(--line);border-radius:10px;padding:1px 7px;color:var(--dim)}
+.state.open{color:#6ed18a;border-color:#3bbd57}
+.state.closed{color:var(--dim)}
+.it-meta{color:var(--dim);font-size:12px;margin-top:7px;word-break:break-word}
+.it-meta b{font-weight:600;color:#c9d4e3}
+.diff{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin-top:8px}
+.diff>div{flex:1 1 260px;min-width:0;background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:7px 9px;white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.5}
+.diff .old{color:#ff9a9a}
+.diff .new{color:#8fe0a8}
+.diff .arw{align-self:center;color:var(--dim);flex:0 0 auto}
+details{margin-top:8px;font-size:12px;color:var(--dim)}
+summary{cursor:pointer}
+pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:8px;overflow:auto;font-size:12px;white-space:pre-wrap;word-break:break-word}
+.gate{max-width:420px;margin:14vh auto;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.gate h2{margin:0 0 6px;font-size:17px}
+.gate p{color:var(--dim);font-size:12px;margin:0 0 14px}
+.gate input{width:100%}
+.gate button{margin-top:10px;width:100%}
+.err{color:#ff9a9a;font-size:12px;margin-top:8px;min-height:18px}
+.empty{color:var(--dim);padding:24px;text-align:center}
+</style>
+</head>
+<body>
+<div id="gate" class="gate">
+  <h2>修正审核 · 输入口令</h2>
+  <p>口令仅防误入。提交内容来自公开 GitHub Issues，源码公开，不构成真正鉴权。</p>
+  <input id="pw" type="password" placeholder="口令" autocomplete="current-password">
+  <button id="unlock">进入</button>
+  <div id="gateErr" class="err"></div>
+</div>
+<div id="app" hidden>
+  <header>
+    <h1><a href="index.html">总览</a> / 修正审核</h1>
+    <a href="browse.html" class="mono">卡库查询</a>
+    <span class="spacer"></span>
+    <button id="refresh">刷新</button>
+  </header>
+  <main>
+    <div class="note">只读页。采纳 / 驳回请到对应 Issue 留言并关闭；会话按 Issue 回写 json-db + 台账 + commit。</div>
+    <div class="filters">
+      <button data-kind="all" class="on">全部</button>
+      <button data-kind="direct">直接修正</button>
+      <button data-kind="汉化">汉化建议</button>
+      <button data-kind="录入溯源">录入溯源</button>
+      <button data-kind="其他">其他</button>
+      <span class="sep"></span>
+      <button data-state="all" class="on">不限状态</button>
+      <button data-state="open">待处理</button>
+      <button data-state="closed">已关闭</button>
+      <span class="sep"></span>
+      <input id="q" placeholder="搜索 id / 键 / 文本 / 提交人">
+    </div>
+    <div id="meta">加载中…</div>
+    <div id="list"></div>
+  </main>
+</div>
+<script>
+const PASS_HASH = '7341002f3ce5ac2f4d93eba46281d7b5723f92403775b91be87ede9c99d3bb56';
+const API = 'https://api.github.com/repos/NatsumeRaku/battlecon-diy-zh/issues';
+const CACHE_KEY = 'bc_review_cache_v1';
+const OK_KEY = 'bc_review_ok_v1';
+const CACHE_MS = 5 * 60 * 1000;
+const $ = s => document.querySelector(s);
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+async function sha256(s) {
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+  return Array.from(new Uint8Array(b)).map(x => x.toString(16).padStart(2, '0')).join('');
+}
+$('#unlock').addEventListener('click', async () => {
+  try {
+    if (await sha256($('#pw').value) !== PASS_HASH) { $('#gateErr').textContent = '口令不对'; return; }
+    sessionStorage.setItem(OK_KEY, '1');
+    $('#gate').hidden = true; $('#app').hidden = false;
+    load(false);
+  } catch (e) { $('#gateErr').textContent = '需要 HTTPS 或 localhost 才能校验口令'; }
+});
+$('#pw').addEventListener('keydown', e => { if (e.key === 'Enter') $('#unlock').click(); });
+if (sessionStorage.getItem(OK_KEY) === '1') { $('#gate').hidden = true; $('#app').hidden = false; load(false); }
+
+let items = [];
+const flt = {kind: 'all', state: 'all', q: ''};
+function parseIssue(x) {
+  let p = null;
+  const m = String(x.body || '').match(/```(?:yaml|json)?\s*([\s\S]*?)```/i);
+  if (m) { try { p = JSON.parse(m[1]); } catch (e) { p = null; } }
+  const labels = (x.labels || []).map(l => l.name);
+  const mode = (p && p.mode) || (labels.indexOf('direct-fix') >= 0 ? 'direct' : 'suggestion');
+  const cat = (p && p.category) || ((labels.find(l => /^suggestion:/.test(l)) || '').split(':')[1] || '');
+  const type = mode === 'direct' ? '直接修正' : '建议·' + cat;
+  const cls = mode === 'direct' ? 'direct' : ({'汉化':'translation','录入溯源':'provenance','其他':'other'}[cat] || 'other');
+  const user = (p && p.user && p.user.charAt(0) !== '<') ? p.user : ((x.user && x.user.login) || '');
+  return {
+    num: x.number, url: x.html_url, title: x.title, state: x.state,
+    id: (p && p.id) || '', tree: (p && p.tree) || 'zh', key: (p && p.key) || '',
+    mode, cat, type, cls, user,
+    time: (p && p.created_at) || x.created_at,
+    source: (p && p.source) || '', reason: (p && p.reason) || '',
+    selOld: (p && p.selected_old) || '', selNew: (p && p.selected_new) || '',
+    old: (p && p.old_value) || '', neu: (p && p.new_value) || '',
+    status: (p && p.status) || '', raw: (p ? '' : String(x.body || ''))
+  };
+}
+async function fetchIssues() {
+  let all = [], page = 1;
+  while (page <= 5) {
+    const res = await fetch(API + '?state=all&per_page=100&page=' + page + '&sort=created&direction=desc', {headers: {'Accept': 'application/vnd.github+json'}});
+    if (!res.ok) throw new Error('GitHub API ' + res.status + (res.status === 403 ? '（匿名限流 60 次/小时）' : ''));
+    const arr = await res.json();
+    all = all.concat(arr);
+    if (arr.length < 100) break;
+    page++;
+  }
+  return all.filter(x => !x.pull_request)
+    .filter(x => (x.labels || []).some(l => /^(direct-fix|suggestion:)/.test(l.name)))
+    .map(parseIssue);
+}
+async function load(force) {
+  $('#meta').textContent = '加载中…';
+  try {
+    let cached = null;
+    try { cached = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
+    if (!force && cached && Date.now() - cached.ts < CACHE_MS) {
+      items = cached.items;
+      $('#meta').textContent = '缓存（' + new Date(cached.ts).toLocaleTimeString() + '）· ' + items.length + ' 条 · 点刷新拉取最新';
+      render(); return;
+    }
+    items = await fetchIssues();
+    localStorage.setItem(CACHE_KEY, JSON.stringify({ts: Date.now(), items}));
+    $('#meta').textContent = 'GitHub Issues · ' + items.length + ' 条 · ' + new Date().toLocaleTimeString();
+    render();
+  } catch (e) { $('#meta').textContent = '加载失败：' + e.message; }
+}
+function render() {
+  const q = flt.q.trim().toLowerCase();
+  const rows = items.filter(x => {
+    if (flt.kind === 'direct' && x.mode !== 'direct') return false;
+    if (flt.kind !== 'all' && flt.kind !== 'direct' && (x.mode !== 'suggestion' || x.cat !== flt.kind)) return false;
+    if (flt.state !== 'all' && x.state !== flt.state) return false;
+    if (q) {
+      const hay = [x.id, x.key, x.user, x.title, x.source, x.reason, x.selOld, x.selNew].join(' ').toLowerCase();
+      if (hay.indexOf(q) < 0) return false;
+    }
+    return true;
+  });
+  $('#list').innerHTML = rows.length ? rows.map(x =>
+    '<div class="item">'
+    + '<div class="it-hd"><a href="' + esc(x.url) + '" target="_blank" rel="noopener">#' + esc(x.num) + '</a>'
+    + '<span class="badge ' + x.cls + '">' + esc(x.type) + '</span>'
+    + '<span class="mono">' + esc(x.id) + '</span><span class="key">' + esc(x.key) + '</span>'
+    + '<span class="state ' + esc(x.state) + '">' + (x.state === 'open' ? '待处理' : '已关闭') + '</span>'
+    + (x.status ? '<span class="mono">记录状态: ' + esc(x.status) + '</span>' : '') + '</div>'
+    + '<div class="it-meta"><b>' + esc(x.user || '未知用户') + '</b> · ' + esc(new Date(x.time).toLocaleString()) + ' · ' + esc(x.tree)
+    + (x.source ? ' · 来源：<b>' + esc(x.source) + '</b>' : '') + '</div>'
+    + (x.selOld || x.selNew ? '<div class="diff"><div class="old">' + esc(x.selOld) + '</div><div class="arw">→</div><div class="new">' + esc(x.selNew) + '</div></div>' : '')
+    + (x.reason ? '<div class="it-meta">理由：' + esc(x.reason) + '</div>' : '')
+    + (x.raw ? '<div class="it-meta">' + esc(x.raw) + '</div>' : '')
+    + '<details><summary>全文 old → new</summary><pre>旧：' + esc(x.old) + '\n\n新：' + esc(x.neu) + '</pre></details>'
+    + '</div>').join('') : '<div class="empty">无匹配条目</div>';
+}
+document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => {
+  flt.kind = b.getAttribute('data-kind');
+  document.querySelectorAll('[data-kind]').forEach(x => x.classList.toggle('on', x === b));
+  render();
+});
+document.querySelectorAll('[data-state]').forEach(b => b.onclick = () => {
+  flt.state = b.getAttribute('data-state');
+  document.querySelectorAll('[data-state]').forEach(x => x.classList.toggle('on', x === b));
+  render();
+});
+$('#q').addEventListener('input', e => { flt.q = e.target.value; render(); });
+$('#refresh').addEventListener('click', () => load(true));
+</script>
+</body>
+</html>
