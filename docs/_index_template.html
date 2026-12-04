@@ -156,6 +156,26 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .card-box.left .eff .tx{font-family:'BC Times','Times New Roman',serif;font-size:19.32px}
 .lang-zh .card-box.left .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
 .comp-line{width:100%;text-align:left;font-size:12.5px;line-height:1.5;white-space:normal}
+/* 斗士卡（4 位 id）：卡面文字 ×1.2；名字/标题再 ×1.2（合计 ×1.44） */
+.is-fighter .card-fbmeta{font-size:13.2px}
+.is-fighter .card-fbtitle{font-size:14.4px}
+.is-fighter .comp-line{font-size:15px}
+.is-fighter .card-box .flavor{font-size:14.4px}
+.is-fighter .card-box .eff .tx{font-size:20.16px}
+.is-fighter .card-box .eff .tm{font-size:13.8px}
+.is-fighter .card-foot{font-size:12.6px}
+.is-fighter .st .lab{font-size:10.8px}
+.is-fighter.lang-zh .st .lab{font-size:16.8px}
+.is-fighter .st .val{font-size:16.8px}
+.is-fighter .card-name{font-size:28.314px}
+.is-fighter.lang-zh .card-name{font-size:33.264px}
+.is-fighter .card-name .en{font-size:18.48px}
+.is-fighter.lang-zh .card-name .en{font-size:22.176px}
+.is-fighter .fc-name{font-size:25.92px}
+.is-fighter .fc-title{font-size:17.28px}
+/* 英文斗士卡：名字/标题在 ×1.44 下换行时回退到 ×1.2 */
+.is-fighter.lang-en.en-name-12 .fc-name{font-size:21.6px}
+.is-fighter.lang-en.en-name-12 .fc-title{font-size:14.4px}
 
 .card{display:flex;flex-direction:column;min-height:600px;}
 .card-box{flex:1 1 auto;}
@@ -742,6 +762,21 @@ function applyWrap(root, zh) {
     }
   }
 }
+/* 英文斗士卡：名字/标题放大后若不能单行显示，整组回退到 ×1.2 */
+function fitFighterNameEn(root) {
+  if (!root) return;
+  root.querySelectorAll('.card-wrap.is-fighter.lang-en').forEach(c => {
+    c.classList.remove('en-name-12');
+    const wrapped = ['.fc-name', '.fc-title'].some(q => {
+      const e = c.querySelector(q);
+      if (!e || !e.textContent.trim()) return false;
+      const cs = getComputedStyle(e);
+      const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.5;
+      return e.getBoundingClientRect().height > lh * 1.15;
+    });
+    if (wrapped) c.classList.add('en-name-12');
+  });
+}
 /* 卡框固定 4:5；文字过长时按比例缩小卡框内字号，保证不撑破卡框 */
 function fitCardText(root) {
   if (!root) return;
@@ -798,6 +833,8 @@ function detail(r) {
     + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
   markEditable($('#detail'), r);
   applyWrap($('#detail'), r.t !== 'en');
+  fitFighterNameEn($('#detail'));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitFighterNameEn($('#detail')));
   fitCardText($('#detail'));
   $('#detail').scrollTop = 0;
   const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
