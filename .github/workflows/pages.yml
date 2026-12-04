@@ -7,6 +7,7 @@ on:
     paths:
       - 'json-db/**'
       - '_build_index.py'
+      - 'docs/_index_template.html'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
