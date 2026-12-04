@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BattleCON 斗士总览</title>
+<style>
+@font-face{font-family:'BC Angry';src:url('fonts/angryblue.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Charlemagne';src:url('fonts/charlemagne-bold.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate';src:url('fonts/copperplate.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate Light';src:url('fonts/copperplate-light.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Times';src:url('fonts/times.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Pangmen';src:url('fonts/pangmen.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC SimHei';src:url('fonts/simhei.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC STLiti';src:url('fonts/stliti.woff2') format('woff2');font-display:swap}
+:root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--tag:#1f2733}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:17px;font-weight:600;letter-spacing:.5px}
+.tabs{display:flex;gap:4px}
+.tabs button{background:var(--tag);border:1px solid var(--line);color:var(--dim);border-radius:6px;padding:4px 12px;cursor:pointer;font-size:13px}
+.tabs button.on{color:#fff;border-color:var(--acc);background:#243449}
+.browse{margin-left:auto;color:var(--acc);text-decoration:none;font-size:13px}
+.browse:hover{text-decoration:underline}
+main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
+.series{border:1px solid var(--line);border-radius:10px;background:rgba(22,26,33,.55);margin-bottom:18px;overflow:hidden}
+.series>h2{margin:0;padding:10px 14px;font-size:15px;font-weight:700;background:var(--tag);border-bottom:1px solid var(--line);letter-spacing:.04em}
+.group{padding:12px 14px}
+.group+.group{border-top:1px dashed var(--line)}
+.group>h3{margin:0 0 10px;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:.1em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:9px}
+.tile{display:flex;align-items:stretch;gap:8px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;min-height:86px}
+.info{display:flex;flex-direction:column;justify-content:center;min-width:0;flex:1 1 auto}
+.hid{font-size:10px;color:var(--dim);letter-spacing:.06em;line-height:1.2}
+.hname{font-size:18px;font-weight:700;line-height:1.25;word-break:break-word}
+.htitle{font-size:13px;color:#c9d4e3;line-height:1.25;margin-top:2px;word-break:break-word}
+.mech{flex:0 1 42%;max-width:42%;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-size:13px;line-height:1.35;color:#e6e9ef;word-break:break-word}
+.lang-en .hname{font-family:'BC Copperplate',sans-serif}
+.lang-en .htitle{font-family:'BC Copperplate Light',sans-serif}
+.lang-en .mech{font-family:'BC Times','Times New Roman',serif}
+.lang-zh .hname{font-family:'BC SimHei',sans-serif;font-weight:700;font-style:italic}
+.lang-zh .htitle{font-family:'BC Pangmen',sans-serif}
+.lang-zh .mech{font-family:'BC SourceSerifCN','Songti SC',serif}
+.empty{color:var(--dim);padding:24px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>BattleCON 斗士总览</h1>
+  <div class="tabs"><button data-lang="zh" class="on">中文</button><button data-lang="en">EN</button></div>
+  <a class="browse" href="browse.html">卡库查询 →</a>
+</header>
+<main id="home"></main>
+<script>
+const RECORDS = __DATA__;
+const CORE = new Set(['Fighter','Style','Finisher','Unique Base','Unique Ability','Status Effect','Noncard Component','Form']);
+const KIND_ZH = {Token:'指示物', Marker:'标记', Counter:'计数物', Standup:'立像'};
+const CAT_ZH = {
+  'Fate Card':'命运牌','Module Card':'模块牌','Mercenary Card':'佣兵牌','Weapon Card':'武器牌',
+  'Embellishment Card':'装饰牌','Wish Card':'愿望牌','Deity Card':'神祇牌','Plane Card':'位面牌',
+  'Familiar Card':'使魔牌','Artifact Card':'神器牌','Draw Card':'血注卡','Drink Card':'饮品牌',
+  'Function Card':'嵌板','Stim Card':'刺激剂卡','Trap Card':'陷阱牌','Signature Move Card':'签名招式',
+  'Trait Card':'特性牌','Clone Card':'克隆牌','Decision Card':'抉择牌','Aspect Card':'面相牌',
+  'Genre Card':'题材牌','Shackle Card':'枷锁牌','Tactics Card':'战术牌','Suggestion Card':'建议牌',
+  'Transgression Card':'违例牌','Active/Reactive Cards':'回合顺序卡','Reference card':'参考牌'
+};
+const BOSSES = new Set(['0210','0216','0235','0236']);
+const $ = function(s){ return document.querySelector(s); };
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+function mech(f, byId, zh){
+  const comps = (f.component_list||[]).map(function(id){return byId.get(id);}).filter(Boolean);
+  const nc = comps.filter(function(c){return c.category==='Noncard Component' && (c.kind==='Token'||c.kind==='Marker'||c.kind==='Counter');});
+  if(nc.length===1){ const c=nc[0]; return zh ? (c.name_zh||c.name||'') : (c.name||''); }
+  if(nc.length>1){
+    const kinds = [];
+    nc.forEach(function(c){ if(kinds.indexOf(c.kind)<0) kinds.push(c.kind); });
+    return kinds.map(function(k){ return zh ? (KIND_ZH[k]||k) : k; }).join(' / ');
+  }
+  for(let i=0;i<comps.length;i++){
+    const c=comps[i];
+    if(!CORE.has(c.category)) return zh ? (CAT_ZH[c.category]||c.category) : c.category;
+  }
+  for(let i=0;i<comps.length;i++){
+    const c=comps[i];
+    if(c.category==='Form') return zh ? (c.name_zh||c.name||'') : (c.name||'');
+  }
+  return '';
+}
+function tile(f, byId, zh){
+  const id = f.id||'';
+  const name = zh ? (f.name_zh||f.name||'') : (f.name||'');
+  const title = zh ? (f.title_zh||f.title||'') : (f.title||'');
+  const m = mech(f, byId, zh);
+  return '<div class="tile"><div class="info">'
+    +'<div class="hid">ID '+esc(id)+'</div>'
+    +'<div class="hname">'+esc(name)+'</div>'
+    +(title?'<div class="htitle">'+esc(title)+'</div>':'')
+    +'</div>'+(m?'<div class="mech">'+esc(m)+'</div>':'')+'</div>';
+}
+function groupHtml(title, fighters, byId, zh){
+  if(!fighters.length) return '';
+  let h='<div class="group">'+(title?'<h3>'+esc(title)+'</h3>':'')+'<div class="grid">';
+  fighters.forEach(function(f){ h+=tile(f,byId,zh); });
+  return h+'</div></div>';
+}
+function render(lang){
+  const zh = lang==='zh';
+  const rows = RECORDS.filter(function(r){return r.t===lang;});
+  const byId = new Map(rows.map(function(r){return [r.j.id, r.j];}));
+  const fighters = rows.filter(function(r){return r.j.category==='Fighter';}).map(function(r){return r.j;})
+    .sort(function(a,b){return String(a.id).localeCompare(String(b.id));});
+  const seriesMap = new Map();
+  fighters.forEach(function(f){
+    const key=String(f.id||'').slice(0,2);
+    if(!seriesMap.has(key)) seriesMap.set(key,[]);
+    seriesMap.get(key).push(f);
+  });
+  let out='';
+  Array.from(seriesMap.keys()).sort().forEach(function(key){
+    const fs=seriesMap.get(key); const first=fs[0];
+    const label = zh ? (first.series_full_zh||first.series_zh||first.series||key) : (first.series_full||first.series||key);
+    const bosses = fs.filter(function(f){return BOSSES.has(f.id);});
+    const normal = fs.filter(function(f){return !BOSSES.has(f.id);});
+    out += '<section class="series"><h2>'+esc(label)+'</h2>'
+      + groupHtml('', normal, byId, zh)
+      + groupHtml(zh?'首领':'Boss', bosses, byId, zh)
+      + '</section>';
+  });
+  const root=$('#home');
+  root.className=zh?'lang-zh':'lang-en';
+  root.innerHTML=out||'<div class="empty">无数据</div>';
+  document.querySelectorAll('.tabs button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang===lang); });
+  try{ localStorage.setItem('bc-home-lang', lang); }catch(e){}
+}
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.addEventListener('click', function(){ render(b.dataset.lang); });
+});
+let initial='zh';
+try{ initial=localStorage.getItem('bc-home-lang')||'zh'; }catch(e){}
+render(initial==='en'?'en':'zh');
+</script>
+</body>
+</html>

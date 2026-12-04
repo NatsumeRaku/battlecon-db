@@ -1,4 +1,4 @@
-# 生成 docs/index.html（单文件查询器，数据内嵌）+ docs/battlecon.db（SQLite 索引）
+# 生成 docs/index.html（斗士主页）+ docs/browse.html（单文件查询器）+ docs/battlecon.db（SQLite 索引）
 # 用法: python _build_index.py
 import json, os, glob, sqlite3, sys, re
 
@@ -84,6 +84,7 @@ def build_db(recs):
 
 
 TEMPLATE = os.path.join(OUT, '_index_template.html')
+HOME_TEMPLATE = os.path.join(OUT, '_home_template.html')
 
 
 
@@ -94,11 +95,16 @@ def main():
     db = build_db(recs)
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
-    html = tpl.replace('__DATA__', data)
-    out = os.path.join(OUT, 'index.html')
-    open(out, 'w', encoding='utf-8', newline='\n').write(html)
+    browse = tpl.replace('__DATA__', data)
+    browse_out = os.path.join(OUT, 'browse.html')
+    open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
+    home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
+    home = home_tpl.replace('__DATA__', data)
+    home_out = os.path.join(OUT, 'index.html')
+    open(home_out, 'w', encoding='utf-8', newline='\n').write(home)
     print('records', len(recs))
-    print('html', out, round(os.path.getsize(out) / 1048576, 2), 'MB')
+    print('home', home_out, round(os.path.getsize(home_out) / 1048576, 2), 'MB')
+    print('browse', browse_out, round(os.path.getsize(browse_out) / 1048576, 2), 'MB')
     print('db  ', db, round(os.path.getsize(db) / 1048576, 2), 'MB')
 
 
