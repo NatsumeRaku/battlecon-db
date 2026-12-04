@@ -1,0 +1,7 @@
+{
+  "description": "网页 direct-fix Issue 处理白名单。仅这些 GitHub 登录名提交的 direct-fix 可由会话回写 json-db 与台账；建议类不受此限制。",
+  "users": [
+    "NatsumeRaku"
+  ],
+  "updated": "2026-12-05"
+}

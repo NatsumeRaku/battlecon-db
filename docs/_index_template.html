@@ -193,12 +193,34 @@ main.collapsed #listwrap{display:none!important;}
 .se-crest .card-crest{font-size:46px;text-shadow:0 2px 6px rgba(0,0,0,.6)}
 .cat-se .card-box{margin-top:8px}
 .su-label{font-size:18px;font-weight:700;color:var(--fg);letter-spacing:1px;}
+
+/* ===== 编辑模式：zh 中文层句级修正 / Issue 提交 ===== */
+#editTog.on{color:var(--acc);border-color:var(--acc)}
+body.edit-mode .ed-seg{cursor:text;border-bottom:1px dashed transparent;border-radius:2px}
+body.edit-mode .ed-seg:hover{background:rgba(110,168,254,.14);border-bottom-color:var(--acc);border-bottom-style:solid}
+body.edit-mode .ed-seg .sym{user-select:none}
+.ed-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;width:min(680px,94vw);
+  background:#111722;border:1px solid var(--acc);border-radius:10px;padding:10px 12px;
+  box-shadow:0 12px 40px rgba(0,0,0,.6);font-size:13px}
+.ed-bar[hidden]{display:none}
+.ed-bar .ed-hd{display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--dim);font-size:12px;margin-bottom:6px}
+.ed-bar textarea{width:100%;min-height:64px;background:#0b0e13;border:1px solid var(--line);color:var(--fg);
+  border-radius:6px;padding:7px 9px;font:13px/1.5 Consolas,"Microsoft YaHei",monospace;resize:vertical}
+.ed-bar .ed-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px;align-items:center}
+.ed-bar button{background:var(--panel);border:1px solid var(--line);color:var(--fg);border-radius:6px;
+  padding:5px 9px;cursor:pointer;font-size:12px}
+.ed-bar button:hover{border-color:var(--acc);color:var(--acc)}
+.ed-bar button.direct{border-color:#3bbd57;color:#6ed18a}
+.ed-bar input{background:#0b0e13;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:5px 8px;font-size:12px}
+.ed-bar input.src{flex:1;min-width:180px}
+.ed-bar .ed-note{color:var(--dim);font-size:11px;margin-top:5px}
 </style>
 </head>
 <body>
 <header>
   <button id="ltog" class="ltog" title="展开 / 收起列表">&#171;</button>
   <button id="fltTog" class="flt-tog" title="toggle filters">&#8801;</button>
+  <button id="editTog" class="ltog" title="编辑模式（仅 zh 中文层）">&#9998;</button>
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
   <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
   <select id="tree"><option value="">全部树</option><option value="en">en</option><option value="zh" selected>zh</option><option value="zh-diy">zh-diy</option></select>
@@ -218,6 +240,12 @@ const RECORDS = __DATA__;
 const byId = {};
 for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).push(r); }
 const $ = s => document.querySelector(s);
+/* ===== 编辑模式：仅 zh 中文层，补丁经 GitHub Issue 提交 ===== */
+let EDIT = localStorage.getItem('bcedit') === '1';
+const EDIT_KEYS = ['name_zh', 'full_name_zh', 'title', 'title_zh', 'flavor', 'special_mechanic_zh'];
+const isEditKey = k => EDIT_KEYS.indexOf(k) >= 0 || /^effects(\.|$)/.test(String(k));
+function getPath(o, p) { let x = o; for (const k of String(p).split('.')) { if (x == null) return undefined; x = x[k]; } return x; }
+function setPath(o, p, v) { const a = String(p).split('.'); let x = o; for (let i = 0; i < a.length - 1; i++) { if (x[a[i]] == null) return; x = x[a[i]]; } x[a[a.length - 1]] = v; }
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const hl = (s, terms) => {
   let h = esc(s);
@@ -275,6 +303,150 @@ function rt(s, terms) {
   for (let k = open.length - 1; k >= 0; k--) out += '</span>';
   return out;
 }
+/* ===== 句级切分与编辑条 =====
+   切分点：冒号/逗号/分号/句号/问号/感叹号/<br>；一对全半角括号整体不切。
+   每段记录原串绝对偏移与「可见字符→源偏移」映射，选区只映射回该段。 */
+const BREAK_RE = /[：:，,；;。.！!？?]/;
+function parenEnd(s, i) {
+  const open = s[i], close = open === '（' ? '）' : ')';
+  let depth = 0;
+  for (let p = i; p < s.length; p++) {
+    if (s[p] === '<') { const q = s.indexOf('>', p); if (q > p) { p = q; continue; } }
+    const c = s[p];
+    if (c === open) depth++;
+    else if (c === close) { depth--; if (!depth) return p; }
+  }
+  return -1;
+}
+function rtEdit(s, key, terms) {
+  s = String(s == null ? '' : s);
+  const re = /<(\/?)([a-z0-9-]+)>/g;
+  const segs = [];
+  let body = '', map = [0], vis = 0, start = 0, open = [], i = 0, m;
+  const finish = next => {
+    if (!vis) { body = ''; map = [0]; start = next; return; }
+    for (let k = open.length - 1; k >= 0; k--) body += '</span>';
+    const rel = map[map.length - 1], end = start + rel;
+    const attrs = ' data-key="' + esc(key) + '" data-start="' + start + '" data-end="' + end
+      + '" data-src="' + encodeURIComponent(s.slice(start, end)) + '" data-map="' + encodeURIComponent(JSON.stringify(map)) + '"';
+    segs.push('<span class="ed-seg"' + attrs + '>' + body + '</span>');
+    body = ''; for (const n of open) body += '<span class="' + RT[n] + '">';
+    map = [0]; vis = 0; start = next;
+  };
+  const put = (ch, p) => { body += (terms && terms.length) ? hl(ch, terms) : esc(ch); vis++; map.push(p + 1 - start); };
+  const text = (from, to) => {
+    for (let p = from; p < to; p++) {
+      const c = s[p];
+      if (BREAK_RE.test(c)) { put(c, p); finish(p + 1); }
+      else if (c === '（' || c === '(') {
+        const pe = parenEnd(s, p);
+        if (pe > p) { for (let q = p; q <= pe; q++) put(s[q], q); p = pe; }
+        else put(c, p);
+      } else put(c, p);
+    }
+  };
+  while ((m = re.exec(s))) {
+    text(i, m.index);
+    const n = m[2];
+    if (m[1] === '/') {
+      if (RT[n]) { body += '</span>'; const k = open.lastIndexOf(n); if (k >= 0) open.splice(k, 1); }
+      else body += esc(m[0]);
+    } else if (RT[n]) { body += '<span class="' + RT[n] + '">'; open.push(n); }
+    else if (n === 'br') finish(re.lastIndex);
+    else if (SYM[n]) body += '<span class="sym">' + SYM[n] + '</span>';
+    else body += esc(m[0]);
+    i = re.lastIndex;
+  }
+  text(i, s.length); finish(s.length);
+  return segs.join('');
+}
+function markEditable(root, r) {
+  if (!EDIT || !r || r.t !== 'zh' || !root) return;
+  root.querySelectorAll('[data-edit-key]').forEach(el => {
+    const k = el.getAttribute('data-edit-key');
+    if (!isEditKey(k)) return;
+    const v = getPath(r.j, k);
+    if (typeof v !== 'string' || !v) return;
+    el.innerHTML = rtEdit(v, k, []);
+  });
+}
+function visibleOffset(seg, node, off) {
+  let total = 0;
+  const w = document.createTreeWalker(seg, NodeFilter.SHOW_TEXT);
+  while (w.nextNode()) {
+    const n = w.currentNode;
+    if (n === node) return total + off;
+    total += n.nodeValue.length;
+  }
+  return Math.max(0, total - 1);
+}
+let edState = null;
+function hideEdBar() { const b = $('#edBar'); if (b) b.hidden = true; edState = null; }
+function showEdBar(seg, a, b) {
+  const r = hits[sel]; if (!r) return;
+  const key = seg.getAttribute('data-key');
+  const map = JSON.parse(decodeURIComponent(seg.getAttribute('data-map')));
+  const from = map[a], to = map[b];
+  if (from == null || to == null) return;
+  const segStart = +seg.getAttribute('data-start'), absStart = segStart + from, absEnd = segStart + to;
+  const fieldOld = String(getPath(r.j, key) || '');
+  edState = {key, absStart, absEnd, oldSel: fieldOld.slice(absStart, absEnd), fieldOld};
+  let bar = $('#edBar');
+  if (!bar) { bar = document.createElement('div'); bar.id = 'edBar'; bar.className = 'ed-bar'; bar.hidden = true; document.body.appendChild(bar); }
+  bar.innerHTML = '<div class="ed-hd"><span>编辑 · ' + esc(key) + ' · ' + esc(r.j.id) + ' · ' + esc(edState.oldSel.slice(0, 40)) + '</span><button id="edClose">关闭</button></div>'
+    + '<textarea spellcheck="false">' + esc(edState.oldSel) + '</textarea>'
+    + '<div class="ed-row">标签：<button data-tag="g-b">&lt;g-b&gt;</button><button data-tag="p-b">&lt;p-b&gt;</button>'
+    + '<button data-tag="bl-b">&lt;bl-b&gt;</button><button data-tag="r-b">&lt;r-b&gt;</button>'
+    + '<button data-tag="i-sb">&lt;i-sb&gt;</button><button data-tag="b">&lt;b&gt;</button><button data-tag="i">&lt;i&gt;</button></div>'
+    + '<div class="ed-row"><input class="src" placeholder="source：官方规则书页码 / 实卡 / 用户口述（直接修正必填）">'
+    + '<input class="reason" placeholder="理由 / 说明（建议可填）"></div>'
+    + '<div class="ed-row"><button class="direct" data-mode="direct">直接修正</button>'
+    + '<button data-mode="suggestion" data-cat="汉化">建议·汉化</button>'
+    + '<button data-mode="suggestion" data-cat="录入溯源">建议·录入溯源</button>'
+    + '<button data-mode="suggestion" data-cat="其他">建议·其他</button></div>'
+    + '<div class="ed-note">提交由 GitHub 登录身份确认；直接修正仅白名单账号会被回写。选区不跨段。</div>';
+  bar.hidden = false;
+  const ta = bar.querySelector('textarea'); ta.focus(); ta.setSelectionRange(0, ta.value.length);
+  $('#edClose').onclick = hideEdBar;
+  bar.querySelectorAll('[data-tag]').forEach(btn => btn.onclick = () => {
+    const tag = btn.getAttribute('data-tag'), s = ta.value.trim();
+    if (tag === 'p-b' && !/^(当|每当|When|Whenever)$/.test(s)) { alert('<p-b> 只能包 当/每当/When/Whenever'); return; }
+    ta.value = '<' + tag + '>' + s + '</' + tag + '>'; ta.focus();
+  });
+  bar.querySelectorAll('[data-mode]').forEach(btn => btn.onclick = () => submitPatch(btn.getAttribute('data-mode'), btn.getAttribute('data-cat')));
+}
+function submitPatch(mode, category) {
+  if (!edState) return;
+  const bar = $('#edBar'), ta = bar.querySelector('textarea');
+  const src = bar.querySelector('.src').value.trim(), reason = bar.querySelector('.reason').value.trim();
+  const newSel = ta.value;
+  for (const t of ['gy-b', 'p-b', 'bl-b', 'r-b', 'o-b', 'g-b', 'b', 'i', 'sb', 'i-sb', 'b-i', 's', 'simsun', 'song', 'gray-bg']) {
+    const o = (newSel.match(new RegExp('<' + t + '>', 'g')) || []).length;
+    const c = (newSel.match(new RegExp('</' + t + '>', 'g')) || []).length;
+    if (o !== c) { alert('标签 ' + t + ' 未闭合'); return; }
+  }
+  if (/[▲🛡👥▶◀]/.test(newSel)) { alert('禁止图形字符，请用存储层标签'); return; }
+  if (mode === 'direct' && !src) { alert('直接修正必须填 source'); return; }
+  const r = hits[sel], fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
+  const patch = {
+    id: r.j.id, tree: 'zh', key: edState.key, mode: mode,
+    category: mode === 'direct' ? '' : category,
+    user: '<提交时由 GitHub 登录身份确认>', created_at: new Date().toISOString(),
+    old_value: edState.fieldOld, new_value: fieldNew,
+    selected_old: edState.oldSel, selected_new: newSel,
+    source: src, reason: reason, status: 'pending', issue: '待 GitHub 生成后回填'
+  };
+  const title = '[' + (mode === 'direct' ? '直接修正' : '建议·' + category) + '] ' + r.j.id + ' ' + edState.key;
+  const body = '```yaml\n' + JSON.stringify(patch, null, 2) + '\n```\n\n'
+    + '说明：直接修正仅白名单账号会被回写；建议由会话读取后决定是否落库。采纳后请回填 commit 与台账行。\n';
+  const labels = mode === 'direct' ? 'direct-fix' : 'suggestion:' + category;
+  const url = 'https://github.com/NatsumeRaku/battlecon-diy-zh/issues/new?'
+    + new URLSearchParams({title, body, labels}).toString();
+  window.open(url, '_blank');
+  setPath(r.j, edState.key, fieldNew);
+  hideEdBar(); detail(r);
+}
+
 const tz = v => {
   if (!v) return '';
   if (v === 'Ante (Limited)') return '限定投注';
@@ -334,16 +506,18 @@ function render() {
   }
 }
 
-function effBlock(j, terms) {
+function effBlock(j, terms, opt) {
   const e = j.effects; const out = [];
+  const ed = !!(opt && opt.edit), prefix = (opt && opt.prefix) || 'effects';
+  const edAttr = p => (ed && isEditKey(p) ? ' data-edit-key="' + esc(p) + '"' : '');
   // 同一句被判成多条（effect 拆分自同一 text）时只渲染一次，避免详情里重复两遍
   const seen = Object.create(null);
   const key = o => typeof o === 'string' ? o : [o.timing || '', o.condition || '', o.text || o.effect || ''].join('\u0001');
-  const mk = (o) => {
+  const mk = (o, path) => {
     const k = key(o);
     if (seen[k]) return;
     seen[k] = 1;
-    if (typeof o === 'string') { out.push('<div class="eff"><div class="tx">' + rt(o, terms) + '</div></div>'); return; }
+    if (typeof o === 'string') { out.push('<div class="eff"><div class="tx"' + edAttr(path) + '>' + rt(o, terms) + '</div></div>'); return; }
     if (!o || typeof o !== 'object') return;
     const tm = [tz(o.timing), o.condition].filter(Boolean).join('，');
     const bg = BGC[o.background] || '';
@@ -358,10 +532,15 @@ function effBlock(j, terms) {
       || (stem && low.indexOf(stem.toLowerCase()) >= 0 && low.indexOf(stem.toLowerCase()) < 16);
     const showTm = tm && !hasHead;
     out.push('<div class="eff' + (bg ? ' ' + bg : '') + '">' + (showTm ? '<div class="' + tmCls(o.timing) + '">' + esc(tz(o.timing)) + (o.condition ? '，' + rt(o.condition, terms) : '') + '</div>' : '')
-      + '<div class="tx">' + rt(o.text || o.effect || '', terms) + '</div></div>');
+      + '<div class="tx"' + edAttr(path) + '>' + rt(o.text || o.effect || '', terms) + '</div></div>');
   };
-  if (Array.isArray(e)) e.forEach(mk);
-  else if (e && typeof e === 'object') for (const k in e) { out.push('<div class="' + tmCls(k) + '">' + esc(tz(k)) + '</div>'); const v = e[k]; Array.isArray(v) ? v.forEach(mk) : mk(v); }
+  if (Array.isArray(e)) e.forEach((o, i) => mk(o, prefix + '.' + i + (typeof o === 'string' ? '' : '.text')));
+  else if (e && typeof e === 'object') for (const k in e) {
+    out.push('<div class="' + tmCls(k) + '">' + esc(tz(k)) + '</div>');
+    const v = e[k];
+    Array.isArray(v) ? v.forEach((o, i) => mk(o, prefix + '.' + k + '.' + i + (typeof o === 'string' ? '' : '.text')))
+      : mk(v, prefix + '.' + k + (typeof v === 'string' ? '' : '.text'));
+  }
   return out.join('');
 }
 
@@ -400,6 +579,7 @@ function fighterName(r){
 const STAT_ORD=[['range',['RANGE','距离'],'sc-blue'],['power',['POWER','威力'],'sc-red'],['priority',['PRIORITY','速度'],'sc-gold'],['guard',['GUARD','韧性'],'sc-green']];
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
+  const ed=EDIT&&zh;
   const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
   const enName=(zh&&j.name_zh&&j.name)?j.name:'';
   const title=(zh&&j.title_zh)?j.title_zh:j.title;
@@ -427,10 +607,10 @@ function cardHtml(r){
   let box;
   if(isSU){ box='<div class="su-label">'+(zh?'\u7acb\u50cf':'Stand Up')+'</div>'; }
   else if(isFB){ box=(compListHtml(r,terms)||'<div class="flavor">\u2014</div>')
-    +'<div class="fighter-center"><div class="fc-name">'+rt(name,terms)+'</div>'
-    +(title?'<div class="fc-title">'+rt(title,terms)+'</div>':'')+'</div>'; }
-  else { box=effBlock(j,terms); if(!box) box=j.flavor?('<div class="flavor">'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
-  const nameSpan='<span class="card-name">'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
+    +'<div class="fighter-center"><div class="fc-name"'+(ed&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+'</div>'
+    +(title?'<div class="fc-title"'+(ed?(j.title_zh?' data-edit-key="title_zh"':(j.title?' data-edit-key="title"':'')):'')+'>'+rt(title,terms)+'</div>':'')+'</div>'; }
+  else { box=effBlock(j,terms,{edit:ed,prefix:'effects'}); if(!box) box=j.flavor?('<div class="flavor"'+(ed?' data-edit-key="flavor"':'')+'>'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
+  const nameSpan='<span class="card-name"'+(ed&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
   let idrow;
   if(isFB){
     const styles=j.fighting_styles||'';
@@ -610,11 +790,12 @@ function detail(r) {
     + '<div style="margin-bottom:10px">' + ['series', 'category', 'level'].map(k => j[k] ? '<span class="pill">' + esc(j[k]) + '</span>' : '').join('') + '</div>'
     + (kv.length ? '<table class="kv">' + kv.map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
     + (j.stats && Object.keys(j.stats).length ? '<table class="kv">' + Object.entries(j.stats).map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
-    + effBlock(j, terms)
+    + effBlock(j, terms, {edit: EDIT && r.t === 'zh', prefix: 'effects'})
     + peers.map(p => '<div class="cmp"><b>' + esc(p.t) + '</b> ' + esc(p.j.name_zh || p.j.name || '') + ' <span style="opacity:.6">' + esc(p.p) + '</span>'
         + (p.j.flavor ? '<div style="margin-top:4px">' + rt(p.j.flavor, terms) + '</div>' : '')
         + '<div style="margin-top:4px">' + effBlock(p.j, terms) + '</div></div>').join('')
     + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
+  markEditable($('#detail'), r);
   applyWrap($('#detail'), r.t !== 'en');
   fitCardText($('#detail'));
   $('#detail').scrollTop = 0;
@@ -654,11 +835,21 @@ $('#ltog').addEventListener('click', () => {
   const m = $('#main'); m.classList.toggle('collapsed');
   $('#ltog').innerHTML = m.classList.contains('collapsed') ? '&#187;' : '&#171;';
 });
+$('#editTog').addEventListener('click', () => {
+  EDIT = !EDIT; localStorage.setItem('bcedit', EDIT ? '1' : '0');
+  document.body.classList.toggle('edit-mode', EDIT);
+  $('#editTog').classList.toggle('on', EDIT);
+  $('#editTog').innerHTML = EDIT ? '&#10003;' : '&#9998;';
+  if (!EDIT) hideEdBar();
+  if (sel >= 0 && hits[sel]) detail(hits[sel]);
+});
 $('#q').addEventListener('input', () => { sel = -1; search(); });
-for (const k of ['tree', 'series', 'cat', 'lv']) $('#' + k).addEventListener('change', () => { sel = -1; search(); });
+for (const k of ['tree', 'series', 'cat', 'lv']) $('#' + k).addEventListener('change', () => {
+  hideEdBar(); sel = -1; search();
+});
 document.addEventListener('keydown', e => {
   if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); $('#q').select(); }
-  if (e.key === 'Escape') { $('#q').value = ''; sel = -1; search(); }
+  if (e.key === 'Escape') { hideEdBar(); $('#q').value = ''; sel = -1; search(); }
   if (document.activeElement === $('#q')) return;
   if (e.key === 'ArrowLeft') { e.preventDefault(); goCard(-1); }
   if (e.key === 'ArrowRight') { e.preventDefault(); goCard(1); }
@@ -669,6 +860,24 @@ $('#fltTog').addEventListener('click', () => {
   $('#fltTog').innerHTML = h.classList.contains('slim') ? '&#8801;' : '&#10005;';
 });
 (function(){ const m = $('#main'); if(m){ m.classList.add('collapsed'); const t=$('#ltog'); if(t) t.innerHTML='&#187;'; } })();
+
+document.addEventListener('mouseup', e => {
+  if (!EDIT || $('#tree').value !== 'zh') { hideEdBar(); return; }
+  if (e.target.closest && e.target.closest('#edBar')) return;
+  const seg = e.target.closest && e.target.closest('.ed-seg');
+  if (!seg) { hideEdBar(); return; }
+  const s = window.getSelection();
+  if (!s || s.isCollapsed) { showEdBar(seg, 0, seg.textContent.length); return; }
+  const aSeg = s.anchorNode && s.anchorNode.parentElement && s.anchorNode.parentElement.closest('.ed-seg');
+  const fSeg = s.focusNode && s.focusNode.parentElement && s.focusNode.parentElement.closest('.ed-seg');
+  if (aSeg && fSeg && aSeg !== fSeg) { alert('选区不能跨多个切分段'); hideEdBar(); return; }
+  const a = visibleOffset(seg, s.anchorNode, s.anchorOffset);
+  const b = visibleOffset(seg, s.focusNode, s.focusOffset);
+  showEdBar(seg, Math.min(a, b), Math.max(a, b));
+});
+document.body.classList.toggle('edit-mode', EDIT);
+$('#editTog').classList.toggle('on', EDIT);
+$('#editTog').innerHTML = EDIT ? '&#10003;' : '&#9998;';
 
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitCardText($('#detail')));
 let _fitTimer = 0;
