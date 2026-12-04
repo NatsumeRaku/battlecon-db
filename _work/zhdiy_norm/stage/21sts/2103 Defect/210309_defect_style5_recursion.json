@@ -1,0 +1,22 @@
+{
+ "id": "210309",
+ "name": "Recursion",
+ "name_zh": "递归",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "you did not Hit",
+   "effect": "Take all Styles from the discard pile.",
+   "text": "拿起弃牌堆中的所有风格。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

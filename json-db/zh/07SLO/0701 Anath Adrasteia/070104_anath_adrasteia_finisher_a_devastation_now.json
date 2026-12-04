@@ -3,6 +3,10 @@
  "name": "Devastation Now",
  "name_zh": "即刻毁灭",
  "category": "Finisher",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "N/A",

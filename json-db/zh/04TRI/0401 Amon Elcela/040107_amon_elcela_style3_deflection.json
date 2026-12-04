@@ -3,6 +3,10 @@
  "name": "Deflection",
  "name_zh": "偏转",
  "category": "Style",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

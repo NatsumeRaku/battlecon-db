@@ -2,6 +2,8 @@
  "id": "040998",
  "name": "Staff Marker",
  "category": "Noncard Component",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 1,

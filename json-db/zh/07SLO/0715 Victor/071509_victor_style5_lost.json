@@ -3,6 +3,10 @@
  "name": "Lost",
  "name_zh": "迷失",
  "category": "Style",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0~6",

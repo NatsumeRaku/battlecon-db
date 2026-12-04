@@ -2,6 +2,8 @@
  "id": "023709",
  "name": "Thunderous",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+1~2",

@@ -1,0 +1,30 @@
+{
+ "id": "230404b",
+ "name": "Tiger Wolf Strike",
+ "name_zh": "伏虎击狼",
+ "category": "Finisher",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": "X",
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X,X=摔技数×2(至多 10);消耗全部摔技。",
+   "text": "威力+X，X=摔技数×2<i>(至多 10)</i>；消耗全部摔技。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "230404"
+ },
+ "source": "DIY"
+}

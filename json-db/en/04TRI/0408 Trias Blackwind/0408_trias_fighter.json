@@ -2,6 +2,8 @@
  "id": "0408",
  "name": "Trias",
  "category": "Fighter",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "",
  "stats": {},
  "effects": [],
@@ -23,6 +25,9 @@
   "040811",
   "040812",
   "040813",
+  "040814",
+  "040815",
+  "040816",
   "040899"
  ]
 }

@@ -3,6 +3,10 @@
  "name": "Fulminant",
  "name_zh": "怒燃",
  "category": "Style",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+1~2",

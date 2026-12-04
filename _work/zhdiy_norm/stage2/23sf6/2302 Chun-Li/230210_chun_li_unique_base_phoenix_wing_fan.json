@@ -1,0 +1,22 @@
+{
+ "id": "230210",
+ "name": "Phoenix Wing Fan",
+ "name_zh": "凤翼扇",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": 6,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "推动或拉动 1;行云时:+2 威力。",
+   "text": "推动或拉动 1；行云时：<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

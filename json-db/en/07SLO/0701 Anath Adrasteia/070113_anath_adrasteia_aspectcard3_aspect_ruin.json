@@ -2,6 +2,8 @@
  "id": "070113",
  "name": "Aspect of Ruin",
  "category": "Aspect Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {
   "range": "+0",

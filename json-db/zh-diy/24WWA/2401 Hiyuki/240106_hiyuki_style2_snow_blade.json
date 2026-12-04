@@ -1,0 +1,19 @@
+{
+ "id": "240106",
+ "name": "Snow Blade",
+ "name_zh": "雪刃",
+ "category": "Style",
+ "series": "WWA",
+ "series_zh": "鸣潮",
+ "series_full": "Wuthering Waves",
+ "series_full_zh": "鸣潮",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+3",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [],
+ "source": "DIY"
+}

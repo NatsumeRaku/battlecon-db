@@ -3,6 +3,10 @@
  "name": "Aspect of Ruin",
  "name_zh": "废墟面相",
  "category": "Aspect Card",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<gray-moon>",
  "stats": {
   "range": "+0",

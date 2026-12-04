@@ -1,8 +1,12 @@
 {
  "id": "023201b",
  "name": "Artifice",
- "name_zh": "炼器",
+ "name_zh": "高超炼器",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "effects": [
   {
    "timing": "Setup",

@@ -2,6 +2,8 @@
  "id": "021205",
  "name": "Break",
  "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "6",

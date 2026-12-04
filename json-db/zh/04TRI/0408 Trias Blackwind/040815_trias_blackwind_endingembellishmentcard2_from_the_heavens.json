@@ -1,0 +1,23 @@
+{
+ "id": "040815",
+ "name": "+ from the Heavens!",
+ "name_zh": "天降之+",
+ "category": "Embellishment Card",
+ "category_zh": "",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "crest": "",
+ "stats": {},
+ "flavor": "「一切如我所料！」",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "damage taken",
+   "effect": "Advance or Retreat 0-1 per damage taken this beat",
+   "text": "<g-b>结束，已受到伤害：</g-b>本回合每受到 1 点伤害就前进或后退 0-1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

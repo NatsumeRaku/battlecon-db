@@ -2,6 +2,8 @@
  "id": "022812",
  "name": "Meteor",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": 0,

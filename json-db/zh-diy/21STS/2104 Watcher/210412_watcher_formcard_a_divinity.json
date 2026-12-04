@@ -1,0 +1,36 @@
+{
+ "id": "210412",
+ "name": "Divinity",
+ "name_zh": "<i-sb>神格</i-sb>",
+ "category": "Form",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "+2X Power; X is your actual Power.",
+   "text": "+2X 威力，X 是你实际的威力。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Become Calm. If you did not Hit this beat: gain 1 Energy.",
+   "text": "变为<i-sb>平静</i-sb>。本回合未命中：获得 1 能量。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "210412b"
+ },
+ "source": "DIY"
+}

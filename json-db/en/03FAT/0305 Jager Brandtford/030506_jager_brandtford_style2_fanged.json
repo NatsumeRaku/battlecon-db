@@ -2,6 +2,8 @@
  "id": "030506",
  "name": "Fanged",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+1~2",

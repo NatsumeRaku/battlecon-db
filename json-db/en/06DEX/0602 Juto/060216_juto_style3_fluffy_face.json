@@ -2,6 +2,8 @@
  "id": "060216",
  "name": "Fluffy",
  "category": "Style",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

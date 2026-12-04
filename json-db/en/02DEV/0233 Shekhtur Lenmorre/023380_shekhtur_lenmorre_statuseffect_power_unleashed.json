@@ -2,6 +2,8 @@
  "id": "023380",
  "name": "Power Unleashed",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "023307",
  "stats": {

@@ -1,0 +1,23 @@
+{
+ "id": "070710",
+ "name": "Cannonade",
+ "category": "Unique Base",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "4~6",
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<g-b>Start:</g-b> Retreat 1-2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

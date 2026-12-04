@@ -2,6 +2,8 @@
  "id": "071201b",
  "name": "Heart of the Cards",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "effects": [
   {
    "timing": "Setup",

@@ -2,6 +2,8 @@
  "id": "021501b",
  "name": "Band of Brigands",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

@@ -1,8 +1,12 @@
 {
  "id": "020406",
  "name": "Dimensional",
- "name_zh": "次元",
+ "name_zh": "维度",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+2~4",

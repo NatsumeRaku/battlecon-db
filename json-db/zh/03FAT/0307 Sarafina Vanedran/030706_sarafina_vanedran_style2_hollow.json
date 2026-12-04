@@ -3,6 +3,10 @@
  "name": "Hollow",
  "name_zh": "虚像",
  "category": "Style",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+1~2",

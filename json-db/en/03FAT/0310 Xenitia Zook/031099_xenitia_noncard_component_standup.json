@@ -2,6 +2,8 @@
  "id": "031099",
  "name": "Xenitia",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

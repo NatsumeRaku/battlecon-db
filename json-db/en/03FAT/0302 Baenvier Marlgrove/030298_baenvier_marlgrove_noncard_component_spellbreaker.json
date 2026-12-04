@@ -2,6 +2,8 @@
  "id": "030298",
  "name": "Spellbreaker",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 3,

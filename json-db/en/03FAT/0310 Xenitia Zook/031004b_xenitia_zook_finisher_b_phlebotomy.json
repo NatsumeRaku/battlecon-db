@@ -2,6 +2,8 @@
  "id": "031004b",
  "name": "Phlebotomy",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "<draw>",

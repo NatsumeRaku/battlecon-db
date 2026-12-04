@@ -2,6 +2,8 @@
  "id": "051007",
  "name": "Targeted",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+1~3",

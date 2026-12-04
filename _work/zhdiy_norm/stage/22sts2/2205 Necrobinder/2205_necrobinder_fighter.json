@@ -1,0 +1,30 @@
+{
+ "id": "2205",
+ "name": "Necrobinder",
+ "name_zh": "亡灵契约师",
+ "category": "Fighter",
+ "source": "DIY-工坊v2",
+ "unique_ability": "Nether Pact",
+ "unique_ability_zh": "殁境契约",
+ "mechanic_summary": "<i-sb>灾厄</i-sb>计数物至多6:【结束】若你的<i-sb>灾厄</i-sb>数≥对手当前生命,对手直接判负;奥斯提(死灵巨手,官方实锤=她自己的左手):随从生命至多4开局4同格;替伤:每回合首次你受攻击伤害改为奥斯提生命-1(不触发你的受伤联动);生命归零休眠(贴弃牌堆最早风格,随其回手时重置生命回4);结束奥斯提朝对手转移1格(不可越过);削命不触发替伤",
+ "special_mechanic": "Nether Pact",
+ "special_mechanic_zh": "殁境契约",
+ "full_name": "The Necrobinder",
+ "full_name_zh": "亡灵契约师",
+ "title": "Death Form",
+ "title_zh": "死神形态",
+ "fighting_styles": "Disruptor",
+ "level": "Advanced",
+ "component_list": [
+  "220501b",
+  "220504",
+  "220504b",
+  "220505",
+  "220506",
+  "220507",
+  "220508",
+  "220509",
+  "220510",
+  "220598"
+ ]
+}

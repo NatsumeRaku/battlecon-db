@@ -2,6 +2,8 @@
  "id": "040604",
  "name": "Hemorrhage",
  "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~2",

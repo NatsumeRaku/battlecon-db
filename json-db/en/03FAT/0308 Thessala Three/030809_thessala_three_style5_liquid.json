@@ -2,6 +2,8 @@
  "id": "030809",
  "name": "Liquid",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0",

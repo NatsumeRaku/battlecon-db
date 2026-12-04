@@ -2,6 +2,8 @@
  "id": "0227",
  "name": "Neuromille",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "[blank]",
  "source": "Official Card",
  "unique_ability": "Gelatinous Form",

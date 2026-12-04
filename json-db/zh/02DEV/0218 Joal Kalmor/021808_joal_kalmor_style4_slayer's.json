@@ -3,6 +3,10 @@
  "name": "Slayer's",
  "name_zh": "杀手的",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

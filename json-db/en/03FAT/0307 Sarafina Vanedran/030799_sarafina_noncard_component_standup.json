@@ -2,6 +2,8 @@
  "id": "030799",
  "name": "Sarafina",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

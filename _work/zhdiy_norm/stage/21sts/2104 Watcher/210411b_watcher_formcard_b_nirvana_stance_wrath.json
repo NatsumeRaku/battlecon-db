@@ -1,0 +1,26 @@
+{
+ "id": "210411b",
+ "name": "Nirvana Stance: Wrath",
+ "name_zh": "<i-sb>无极姿态</i-sb>·<i-sb>愤怒</i-sb>",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "+X Power; X is your actual Power; damage you take is doubled.",
+   "text": "+X 威力,X 是你实际的威力;你受到的伤害翻倍。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "210411"
+ },
+ "source": "DIY-工坊v2"
+}

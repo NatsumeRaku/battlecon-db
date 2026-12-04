@@ -3,6 +3,10 @@
  "name": "Fluffy",
  "name_zh": "蓬松",
  "category": "Style",
+ "series": "DEX",
+ "series_zh": "扩展",
+ "series_full": "Devastation Expansion",
+ "series_full_zh": "因甸斯的毁灭扩展",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

@@ -3,6 +3,10 @@
  "name": "Ultimate Chaos",
  "name_zh": "终极混沌",
  "category": "Style",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

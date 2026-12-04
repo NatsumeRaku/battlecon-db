@@ -1,0 +1,26 @@
+{
+ "id": "230407",
+ "name": "Frozen Ground",
+ "name_zh": "冻土",
+ "category": "Style",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "本回合对手攻击你时,你可以取消之并拉动 1(每回合限 1 次)",
+   "text": "本回合对手攻击你时，你可以取消之并拉动 1<i>(每回合限 1 次)</i>"
+  }
+ ],
+ "source": "DIY"
+}

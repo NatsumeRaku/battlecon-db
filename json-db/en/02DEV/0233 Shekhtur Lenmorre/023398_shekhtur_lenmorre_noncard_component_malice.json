@@ -2,6 +2,8 @@
  "id": "023398",
  "name": "Malice",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 3,

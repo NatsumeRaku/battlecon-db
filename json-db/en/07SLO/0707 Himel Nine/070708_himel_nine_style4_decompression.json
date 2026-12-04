@@ -1,0 +1,35 @@
+{
+ "id": "070708",
+ "name": "Decompression",
+ "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-3",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You cannot be Pushed or Pulled",
+   "text": "You cannot be Pushed or Pulled."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You cannot avoid attacks",
+   "text": "You cannot avoid attacks."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 1 life and become Invincible",
+   "text": "<bl-b>After:</bl-b> Regain 1 life and become <i-sb>Invincible</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

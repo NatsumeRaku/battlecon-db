@@ -2,6 +2,8 @@
  "id": "070808",
  "name": "Ambitious",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

@@ -2,6 +2,8 @@
  "id": "070112",
  "name": "Aspect of Hate",
  "category": "Aspect Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {
   "range": "+0",

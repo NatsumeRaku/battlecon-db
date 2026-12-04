@@ -1,0 +1,17 @@
+{
+ "id": "050614",
+ "name": "Panel",
+ "name_zh": "面板",
+ "category": "Function Card",
+ "category_zh": "",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
+ "crest": "",
+ "stats": {
+  "guard": "+3"
+ },
+ "flavor": "「一次简单的拨动，却揭示了这样的可能性。」",
+ "source": "Official Card (TTS Mod)"
+}

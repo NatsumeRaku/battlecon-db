@@ -3,6 +3,10 @@
  "name": "Afterburner",
  "name_zh": "加力燃烧室",
  "category": "Module Card",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "",
  "stats": {
   "range": "N/A",

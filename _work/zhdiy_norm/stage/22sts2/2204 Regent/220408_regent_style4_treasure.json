@@ -1,0 +1,22 @@
+{
+ "id": "220408",
+ "name": "Treasure",
+ "name_zh": "宝匣",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "回收 1 辉星;若你有 2+辉星,改为回收 1 剑级。",
+   "text": "回收 1 辉星;若你有 2+辉星,改为回收 1 剑级。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

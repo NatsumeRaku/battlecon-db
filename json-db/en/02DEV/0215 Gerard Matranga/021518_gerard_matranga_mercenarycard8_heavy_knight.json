@@ -1,0 +1,21 @@
+{
+ "id": "021518",
+ "name": "Heavy Knight",
+ "category": "Mercenary Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "gold_cost": 2
+ },
+ "flavor": "\"Fight's not over. No running away, scrub.\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 3 Gold to prevent the Opponent from Advancing past you",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>3 Gold</i-sb> to prevent the Opponent from Advancing past you."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

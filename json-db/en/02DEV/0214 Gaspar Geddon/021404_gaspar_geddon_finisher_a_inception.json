@@ -1,0 +1,34 @@
+{
+ "id": "021404",
+ "name": "Inception",
+ "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"You were once one with us, you will be one with us again.\"",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Duplicated active",
+   "effect": "Clone copies this attack instead of performing its attack pair",
+   "text": "<gy-b>Reveal, Duplicated active:</gy-b> <i-sb>Clone</i-sb> copies this attack instead of performing its attack pair."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-2."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

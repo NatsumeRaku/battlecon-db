@@ -1,0 +1,41 @@
+{
+ "id": "230401b",
+ "name": "Red Cyclone",
+ "name_zh": "赤旋风",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "怪体:你的初始生命为 24。",
+   "text": "怪体：你的初始生命为 24。"
+  },
+  {
+   "timing": "Damage",
+   "condition": "at Range 1",
+   "effect": "对手削命 1。",
+   "text": "对手<b>削命 1</b>。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "后退 0-1。",
+   "text": "后退 0-1。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "摔技:螺旋打桩机与旋风绕颈命中后,对手被自动眩晕。",
+   "text": "摔技：螺旋打桩机与旋风绕颈命中后，对手被自动眩晕。"
+  },
+  {
+   "timing": "End",
+   "condition": "you Stunned the Opponent this beat",
+   "effect": "回收 1 摔技(至多 5,开局 0)",
+   "text": "回收 1 摔技<i>(至多 5，开局 0)</i>"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "怪体:初始生命24(全库最高);【伤害,距离1】对手削命1(怪力);【限定投注】后退0-1;摔技:螺旋打桩机与旋风绕颈命中后对手自动眩晕;摔技指示物至多5:结束若本回合眩晕过对手回收1摔技"
+}

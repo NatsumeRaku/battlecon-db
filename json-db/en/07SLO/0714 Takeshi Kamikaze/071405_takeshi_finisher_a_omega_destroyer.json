@@ -2,6 +2,8 @@
  "id": "071405",
  "name": "Omega Destroyer",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "3~5",

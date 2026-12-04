@@ -2,6 +2,8 @@
  "id": "022897",
  "name": "3 Magic",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 2,

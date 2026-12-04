@@ -2,6 +2,8 @@
  "id": "020598",
  "name": "Mask",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 5,

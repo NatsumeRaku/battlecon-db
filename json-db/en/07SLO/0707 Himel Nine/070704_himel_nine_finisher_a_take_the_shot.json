@@ -1,0 +1,24 @@
+{
+ "id": "070704",
+ "name": "Take the Shot",
+ "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 7,
+  "priority": "0<initiative>",
+  "guard": 6
+ },
+ "flavor": "\"YO 'TAVIA, A LITTLE HELP HERE? THX.\" \"Seriously? Can you not do anything yourself?\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "the Opponent did not move",
+   "effect": "Your Range becomes 1~6*",
+   "text": "<bl-b>Before, the Opponent did not move:</bl-b> Your Range becomes 1~6*."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -2,6 +2,8 @@
  "id": "023214",
  "name": "Shield Prism",
  "category": "Artifact Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "guard": "+3"

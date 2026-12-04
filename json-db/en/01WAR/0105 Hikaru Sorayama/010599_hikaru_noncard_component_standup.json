@@ -2,6 +2,8 @@
  "id": "010599",
  "name": "Hikaru",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

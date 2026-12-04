@@ -2,6 +2,8 @@
  "id": "050505",
  "name": "Hammering",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

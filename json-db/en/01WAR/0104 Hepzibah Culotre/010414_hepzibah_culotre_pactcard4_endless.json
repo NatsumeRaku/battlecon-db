@@ -2,6 +2,8 @@
  "id": "010414",
  "name": "Endless",
  "category": "Form",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "",
  "stats": {
   "priority": "+2"

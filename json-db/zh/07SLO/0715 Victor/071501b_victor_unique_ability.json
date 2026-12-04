@@ -3,6 +3,10 @@
  "name": "Inner Fears",
  "name_zh": "内心恐惧",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "effects": [
   {
    "timing": "Setup",

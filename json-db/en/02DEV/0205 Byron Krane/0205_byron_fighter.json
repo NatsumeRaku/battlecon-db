@@ -2,6 +2,8 @@
  "id": "0205",
  "name": "Byron",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "\"I'll add yours to my collection...\"",
  "source": "Official Card",
  "unique_ability": "Soulbound Mask",

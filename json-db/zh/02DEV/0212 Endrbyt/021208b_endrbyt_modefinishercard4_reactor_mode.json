@@ -3,6 +3,10 @@
  "name": "Reactor Mode",
  "name_zh": "反应炉模式",
  "category": "Form",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "",
  "stats": {
   "range": "N/A",

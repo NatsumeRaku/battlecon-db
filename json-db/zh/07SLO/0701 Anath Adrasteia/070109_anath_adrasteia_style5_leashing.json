@@ -1,0 +1,27 @@
+{
+ "id": "070109",
+ "name": "Leashing",
+ "name_zh": "缚链",
+ "category": "Style",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+1 Power if you pulled the Opponent past you",
+   "text": "<r-b>命中：</r-b>拉动 2。若你将对手拉至越过你，<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

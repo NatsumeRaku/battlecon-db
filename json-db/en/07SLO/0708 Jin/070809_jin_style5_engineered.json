@@ -2,6 +2,8 @@
  "id": "070809",
  "name": "Engineered",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<blue-circle>",
  "stats": {
   "range": "X",

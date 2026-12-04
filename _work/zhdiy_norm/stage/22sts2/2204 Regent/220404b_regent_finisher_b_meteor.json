@@ -1,0 +1,26 @@
+{
+ "id": "220404b",
+ "name": "Meteor",
+ "name_zh": "陨星",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~5",
+  "power": "X",
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X,X=辉星数×2(至多 10),然后辉星归零[星辰全倾泻]。",
+   "text": "威力+X,X=辉星数×2<i>(至多 10)</i>,然后辉星归零[星辰全倾泻]。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "220404"
+ },
+ "source": "DIY-工坊v2"
+}

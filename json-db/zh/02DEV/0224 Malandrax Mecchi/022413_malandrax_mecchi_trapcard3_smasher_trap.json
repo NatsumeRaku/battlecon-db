@@ -3,6 +3,10 @@
  "name": "Smasher Trap",
  "name_zh": "冲击陷阱",
  "category": "Trap Card",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "stats": {},
  "flavor": "「我保证这个一定打得很实在！」",
  "effects": [

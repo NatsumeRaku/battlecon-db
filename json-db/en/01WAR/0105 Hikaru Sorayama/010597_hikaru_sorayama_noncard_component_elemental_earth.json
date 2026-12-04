@@ -2,6 +2,8 @@
  "id": "010597",
  "name": "Elemental Earth",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 1,

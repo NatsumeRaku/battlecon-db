@@ -1,0 +1,32 @@
+{
+ "id": "230106",
+ "name": "Sand Blast",
+ "name_zh": "喷砂",
+ "category": "Style",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "对手下回合 -1 速度。",
+   "text": "对手下回合 <i-sb>-1 速度</i-sb>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "2+蓄力:距离再 +1。",
+   "text": "2+蓄力：距离再 +1。"
+  }
+ ],
+ "source": "DIY"
+}

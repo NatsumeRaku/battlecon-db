@@ -3,6 +3,10 @@
  "name": "BLAST MINING",
  "name_zh": "爆破采矿",
  "category": "Finisher",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "crest": "<star8-beta>",
  "stats": {
   "range": 3,

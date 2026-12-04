@@ -1,0 +1,22 @@
+{
+ "id": "220507",
+ "name": "Grasp",
+ "name_zh": "攫握",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "拉动 0-1;你获得 1 灾厄。",
+   "text": "拉动 0-1;你获得 <i-sb>1 灾厄</i-sb>。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

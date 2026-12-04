@@ -1,0 +1,23 @@
+{
+ "id": "031015",
+ "name": "Draw 5",
+ "name_zh": "血注 5",
+ "category": "Draw Card",
+ "category_zh": "",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "crest": "",
+ "stats": {},
+ "flavor": "「我敢吗？我的生命是否已沦为一件武器？」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 5",
+   "text": "<draw> = 5。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

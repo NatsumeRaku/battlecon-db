@@ -3,12 +3,15 @@
  "name": "Shield",
  "name_zh": "护盾",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
  "kind": "Token",
  "shape": "Round",
  "count": 3,
  "effects": [
-  "Use a Shield (to gain Stun Immunity).",
-  "Whenever you are hit, you may spend a Shield for +99 Guard."
+  "眩晕免疫"
  ],
  "source": "Official Card (TTS Mod)"
 }

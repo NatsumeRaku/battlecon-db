@@ -1,0 +1,26 @@
+{
+ "id": "230205",
+ "name": "Hundred Cracks",
+ "name_zh": "百裂",
+ "category": "Style",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "推动或拉动 0-1。",
+   "text": "推动或拉动 0-1。"
+  }
+ ],
+ "source": "DIY"
+}

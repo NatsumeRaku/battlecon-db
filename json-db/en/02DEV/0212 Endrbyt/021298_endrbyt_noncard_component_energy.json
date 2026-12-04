@@ -2,6 +2,8 @@
  "id": "021298",
  "name": "Energy",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 5,

@@ -2,6 +2,8 @@
  "id": "0508",
  "name": "Rin",
  "category": "Fighter",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "FROSTBITE",
  "special_mechanic": "Frost",

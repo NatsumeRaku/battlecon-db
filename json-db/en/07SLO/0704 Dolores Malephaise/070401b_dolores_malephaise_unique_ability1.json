@@ -2,6 +2,8 @@
  "id": "070401b",
  "name": "Unfurl the Wings",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "effects": [
   {
    "timing": "Setup",

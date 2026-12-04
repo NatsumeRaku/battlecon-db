@@ -2,6 +2,8 @@
  "id": "050280",
  "name": "Daring Gamble",
  "category": "Status Effect",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "origin_crest": "<green-tri-down>",
  "produced_by": "050208",
  "stats": {

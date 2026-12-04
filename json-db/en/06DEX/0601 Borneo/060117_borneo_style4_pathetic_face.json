@@ -2,6 +2,8 @@
  "id": "060117",
  "name": "Pathetic",
  "category": "Style",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0~2",

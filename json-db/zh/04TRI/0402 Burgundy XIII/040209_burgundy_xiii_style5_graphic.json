@@ -3,6 +3,10 @@
  "name": "Graphic",
  "name_zh": "如绘",
  "category": "Style",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<blue-circle>",
  "stats": {
   "range": "-1~0",

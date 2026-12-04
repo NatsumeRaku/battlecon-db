@@ -1,8 +1,12 @@
 {
  "id": "020107",
  "name": "Alluring",
- "name_zh": "魅惑",
+ "name_zh": "诱惑",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

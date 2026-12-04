@@ -3,6 +3,10 @@
  "name": "Mage Hunter",
  "name_zh": "猎法师",
  "category": "Finisher",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "X",

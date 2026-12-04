@@ -3,6 +3,10 @@
  "name": "Four Disasters",
  "name_zh": "四灾",
  "category": "Finisher",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<star8-beta>",
  "stats": {
   "range": 1,

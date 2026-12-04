@@ -2,6 +2,8 @@
  "id": "040316",
  "name": "Wings",
  "category": "Unique Base",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~4",

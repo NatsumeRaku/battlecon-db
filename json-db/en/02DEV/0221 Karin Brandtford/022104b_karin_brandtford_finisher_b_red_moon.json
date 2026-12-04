@@ -2,6 +2,8 @@
  "id": "022104b",
  "name": "Red Moon Rage",
  "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": 1,

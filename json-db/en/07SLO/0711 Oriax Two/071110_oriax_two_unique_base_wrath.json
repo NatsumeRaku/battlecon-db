@@ -2,6 +2,8 @@
  "id": "071110",
  "name": "Wrath",
  "category": "Unique Base",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

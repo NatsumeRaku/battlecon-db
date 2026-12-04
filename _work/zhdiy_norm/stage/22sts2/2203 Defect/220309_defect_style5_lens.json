@@ -1,0 +1,22 @@
+{
+ "id": "220309",
+ "name": "Lens",
+ "name_zh": "透镜",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "生成 1 玻璃球。",
+   "text": "生成 1 玻璃球。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

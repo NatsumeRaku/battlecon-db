@@ -2,6 +2,8 @@
  "id": "030606",
  "name": "Dire",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

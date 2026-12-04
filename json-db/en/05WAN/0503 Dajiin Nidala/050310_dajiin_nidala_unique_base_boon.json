@@ -2,6 +2,8 @@
  "id": "050310",
  "name": "Boon",
  "category": "Unique Base",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

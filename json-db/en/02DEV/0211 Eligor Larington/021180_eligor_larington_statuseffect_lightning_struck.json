@@ -2,6 +2,8 @@
  "id": "021180",
  "name": "Lightning Struck",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<star8-beta>",
  "produced_by": "021104b",
  "stats": {},

@@ -3,6 +3,10 @@
  "name": "DOUBLE MUSTACHE BUSTER",
  "name_zh": "双髭粉碎击",
  "category": "Finisher",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<star8-beta>",
  "stats": {
   "range": "N/A",

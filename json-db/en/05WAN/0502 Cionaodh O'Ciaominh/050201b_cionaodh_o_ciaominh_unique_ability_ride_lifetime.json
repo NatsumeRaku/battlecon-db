@@ -2,6 +2,8 @@
  "id": "050201b",
  "name": "RIDE OF A LIFETIME",
  "category": "Unique Ability",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "effects": [
   {
    "timing": "Setup",

@@ -1,0 +1,29 @@
+{
+ "id": "2103",
+ "name": "Defect",
+ "name_zh": "先古·故障机器人",
+ "category": "Fighter",
+ "source": "DIY-工坊v2",
+ "unique_ability": "Orb Slot",
+ "unique_ability_zh": "充能球槽",
+ "mechanic_summary": "3球槽+供给区(闪电×2/冰霜×2,消耗区不可回收);初始:全供给区,生成1闪电1冰霜;开始结算每球;生成=放球入槽(无法则先激发);激发=结算对应效果两次并消耗;限定投注激发1球;集中(至多3):闪电球效果获得削命X/冰霜球获得护甲X,X=集中数;闪电球=削命1,冰霜球=护甲2",
+ "special_mechanic": "Orb Slot",
+ "special_mechanic_zh": "充能球槽",
+ "full_name": "The Defect",
+ "full_name_zh": "先古·故障机器人",
+ "title": "Biased Cognition",
+ "title_zh": "偏差认知",
+ "fighting_styles": "Mage",
+ "level": "Intermediate",
+ "component_list": [
+  "210301b",
+  "210304",
+  "210304b",
+  "210305",
+  "210306",
+  "210307",
+  "210308",
+  "210309",
+  "210310"
+ ]
+}

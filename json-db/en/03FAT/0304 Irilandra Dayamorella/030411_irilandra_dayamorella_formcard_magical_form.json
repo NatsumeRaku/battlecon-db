@@ -2,6 +2,8 @@
  "id": "030411",
  "name": "Magical Form",
  "category": "Form",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "",
  "stats": {
   "Transform": {

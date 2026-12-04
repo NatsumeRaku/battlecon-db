@@ -1,0 +1,30 @@
+{
+ "id": "230204",
+ "name": "Palm Thunder",
+ "name_zh": "气功掌",
+ "category": "Finisher",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": "X",
+  "priority": 5,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X,X=流转数 +2(至多 8)",
+   "text": "威力+X，X=<i-sb>流转</i-sb>数 +2<i>(至多 8)</i>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "230204b"
+ },
+ "source": "DIY"
+}

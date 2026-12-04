@@ -1,0 +1,26 @@
+{
+ "id": "220605",
+ "name": "Rapid Fire",
+ "name_zh": "速射",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "you have only 1 Arrow",
+   "effect": "+3 威力[最后一箭]。",
+   "text": "<i-sb>+3 威力</i-sb>[最后一箭]。"
+  }
+ ],
+ "source": "DIY"
+}

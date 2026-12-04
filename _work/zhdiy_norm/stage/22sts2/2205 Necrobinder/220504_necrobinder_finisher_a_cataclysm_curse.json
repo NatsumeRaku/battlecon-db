@@ -1,0 +1,32 @@
+{
+ "id": "220504",
+ "name": "Cataclysm Curse",
+ "name_zh": "灾变之咒",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "2~4",
+  "power": "X",
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X,X=你灾厄数。",
+   "text": "威力+X,X=你<i-sb>灾厄</i-sb>数。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "移除你的全部灾厄",
+   "text": "移除你的全部<i-sb>灾厄</i-sb>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "220504b"
+ },
+ "source": "DIY-工坊v2"
+}

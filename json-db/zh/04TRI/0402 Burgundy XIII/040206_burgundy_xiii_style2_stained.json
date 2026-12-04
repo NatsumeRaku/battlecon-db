@@ -3,6 +3,10 @@
  "name": "Stained",
  "name_zh": "污渍",
  "category": "Style",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "-1~0",

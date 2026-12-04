@@ -2,6 +2,8 @@
  "id": "010508",
  "name": "Focused",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

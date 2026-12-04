@@ -2,6 +2,8 @@
  "id": "040112",
  "name": "Code Green",
  "category": "Form",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "",
  "stats": {
   "guard": "+3"

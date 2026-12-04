@@ -1,0 +1,26 @@
+{
+ "id": "230207",
+ "name": "Sky Rise",
+ "name_zh": "天升",
+ "category": "Style",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "流水时:+1 威力,+0速度。",
+   "text": "流水时：<i-sb>+1 威力</i-sb>，+0<initiative>速度。"
+  }
+ ],
+ "source": "DIY"
+}

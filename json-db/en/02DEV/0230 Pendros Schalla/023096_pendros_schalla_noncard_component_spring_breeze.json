@@ -2,6 +2,8 @@
  "id": "023096",
  "name": "Spring Breeze",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 1,

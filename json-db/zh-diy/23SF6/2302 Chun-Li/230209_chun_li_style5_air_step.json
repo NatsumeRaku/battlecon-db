@@ -1,0 +1,32 @@
+{
+ "id": "230209",
+ "name": "Air Step",
+ "name_zh": "空踏",
+ "category": "Style",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "本攻击可跨越对手计算距离。",
+   "text": "本攻击可跨越对手计算距离。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "后退 0-1。",
+   "text": "后退 0-1。"
+  }
+ ],
+ "source": "DIY"
+}

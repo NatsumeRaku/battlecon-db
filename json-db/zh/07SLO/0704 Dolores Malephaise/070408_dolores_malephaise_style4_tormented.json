@@ -3,6 +3,10 @@
  "name": "Tormented",
  "name_zh": "受难",
  "category": "Style",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

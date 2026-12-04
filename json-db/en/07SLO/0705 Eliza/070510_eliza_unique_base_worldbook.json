@@ -2,6 +2,8 @@
  "id": "070510",
  "name": "Worldbook",
  "category": "Unique Base",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {
   "range": "3~6*",

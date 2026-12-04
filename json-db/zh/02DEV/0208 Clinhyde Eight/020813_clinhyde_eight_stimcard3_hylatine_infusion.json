@@ -1,0 +1,31 @@
+{
+ "id": "020813",
+ "name": "Hylatine Infusion",
+ "name_zh": "海拉汀注射",
+ "category": "Stim Card",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "",
+ "stats": {
+  "guard": "+2"
+ },
+ "flavor": "「我还不能在这里倒下。」",
+ "effects": [
+  {
+   "timing": "Rush",
+   "condition": "",
+   "effect": "Armor 2 (in addition to the +2 Guard this active card already provides)",
+   "text": "<b>急涌：</b><b>护甲 2</b>（在这张生效卡牌已提供的 <i-sb>+2 韧性</i-sb> 基础上）。"
+  },
+  {
+   "timing": "Sustain",
+   "condition": "",
+   "effect": "You suffer Chip 1",
+   "text": "<b>维持：</b>受到 <b>削命 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

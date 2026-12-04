@@ -1,0 +1,34 @@
+{
+ "id": "050105",
+ "name": "Roundhouse",
+ "name_zh": "回旋踢[待核]",
+ "category": "Style",
+ "category_zh": "",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-2. If the opponent is on an edge of the arena, +2 Power",
+   "text": "<r-b>命中：</r-b>推动 1-2。若对手位于竞技场边缘，<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "Flying",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>结束，可选，飞行：</g-b>前进或后退 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -3,6 +3,10 @@
  "name": "Clumsy",
  "name_zh": "笨拙",
  "category": "Style",
+ "series": "DEX",
+ "series_zh": "扩展",
+ "series_full": "Devastation Expansion",
+ "series_full_zh": "因甸斯的毁灭扩展",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

@@ -2,6 +2,8 @@
  "id": "022801b",
  "name": "Chaos Magic",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

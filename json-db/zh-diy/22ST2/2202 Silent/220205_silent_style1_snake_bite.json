@@ -1,0 +1,33 @@
+{
+ "id": "220205",
+ "name": "Snake Bite",
+ "name_zh": "蛇咬",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "你获得 1 毒素。",
+   "text": "你获得 <i-sb>1 毒素</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "you did not Hit this beat",
+   "effect": "将本风格收回手中[每回合限 1]。",
+   "text": "将本风格收回手中[每回合限 1]。",
+   "optional": true
+  }
+ ],
+ "source": "DIY"
+}

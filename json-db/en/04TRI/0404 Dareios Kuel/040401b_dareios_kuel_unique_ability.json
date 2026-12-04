@@ -2,6 +2,8 @@
  "id": "040401b",
  "name": "DIPSOMANIA",
  "category": "Unique Ability",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "effects": [
   {
    "timing": "Setup",

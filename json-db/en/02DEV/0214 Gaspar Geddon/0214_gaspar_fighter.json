@@ -2,6 +2,8 @@
  "id": "0214",
  "name": "Gaspar",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "source": "Official Card",
  "unique_ability": "Realities Lost",
  "mechanic_summary": "",
@@ -12,6 +14,8 @@
  "level": "Advanced",
  "component_list": [
   "021401b",
+  "021404",
+  "021404b",
   "021405",
   "021406",
   "021407",

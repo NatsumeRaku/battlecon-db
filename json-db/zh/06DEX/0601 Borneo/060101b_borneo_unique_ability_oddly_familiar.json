@@ -3,6 +3,10 @@
  "name": "Oddly Familiar",
  "name_zh": "似曾相识",
  "category": "Unique Ability",
+ "series": "DEX",
+ "series_zh": "扩展",
+ "series_full": "Devastation Expansion",
+ "series_full_zh": "因甸斯的毁灭扩展",
  "effects": [
   {
    "timing": "Setup",

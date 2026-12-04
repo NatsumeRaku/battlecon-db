@@ -3,6 +3,10 @@
  "name": "Electroshock Trap",
  "name_zh": "电击陷阱",
  "category": "Trap Card",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "stats": {},
  "flavor": "「真是令人震惊的转折……」",
  "effects": [

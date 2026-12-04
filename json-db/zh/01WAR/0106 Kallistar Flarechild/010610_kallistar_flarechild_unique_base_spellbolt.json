@@ -3,6 +3,10 @@
  "name": "Spellbolt",
  "name_zh": "法术弹",
  "category": "Unique Base",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~6",

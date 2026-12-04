@@ -2,6 +2,8 @@
  "id": "011006",
  "name": "Feinting",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+1",

@@ -3,6 +3,10 @@
  "name": "Power Unleashed",
  "name_zh": "力量释放",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "023307",
  "stats": {

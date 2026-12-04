@@ -2,6 +2,8 @@
  "id": "010680",
  "name": "Vulcanized",
  "category": "Status Effect",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "010607",
  "stats": {

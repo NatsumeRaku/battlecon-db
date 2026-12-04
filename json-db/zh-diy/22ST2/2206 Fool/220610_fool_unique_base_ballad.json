@@ -1,0 +1,26 @@
+{
+ "id": "220610",
+ "name": "Ballad",
+ "name_zh": "民谣",
+ "category": "Unique Base",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "the Opponent did not move last beat",
+   "effect": "+4 威力且其被自动眩晕[猎手之眼]。",
+   "text": "<i-sb>+4 威力</i-sb>且其被自动眩晕[猎手之眼]。"
+  }
+ ],
+ "source": "DIY"
+}

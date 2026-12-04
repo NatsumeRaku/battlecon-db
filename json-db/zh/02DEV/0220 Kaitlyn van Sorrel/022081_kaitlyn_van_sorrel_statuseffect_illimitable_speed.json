@@ -3,6 +3,10 @@
  "name": "Illimitable Speed",
  "name_zh": "无限之速",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<green-tri-down>",
  "produced_by": "022008",
  "stats": {

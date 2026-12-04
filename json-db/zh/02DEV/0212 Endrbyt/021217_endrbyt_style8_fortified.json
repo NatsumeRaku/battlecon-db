@@ -1,8 +1,12 @@
 {
  "id": "021217",
  "name": "Fortified",
- "name_zh": "加固",
+ "name_zh": "稳固",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<green-club>",
  "stats": {
   "range": "+0",

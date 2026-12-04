@@ -2,6 +2,8 @@
  "id": "071416",
  "name": "Skull Blaster",
  "category": "Weapon Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<purple-star>",
  "stats": {
   "range": "+1~2",

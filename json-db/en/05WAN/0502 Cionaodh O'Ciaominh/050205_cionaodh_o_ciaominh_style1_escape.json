@@ -2,6 +2,8 @@
  "id": "050205",
  "name": "Escape",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+3~5",

@@ -2,6 +2,8 @@
  "id": "060116",
  "name": "Slippery",
  "category": "Style",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

@@ -2,6 +2,8 @@
  "id": "011504",
  "name": "Reading Fate",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~3",

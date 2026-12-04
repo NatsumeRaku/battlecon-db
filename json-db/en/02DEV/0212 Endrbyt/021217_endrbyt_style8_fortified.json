@@ -2,6 +2,8 @@
  "id": "021217",
  "name": "Fortified",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<green-club>",
  "stats": {
   "range": "+0",

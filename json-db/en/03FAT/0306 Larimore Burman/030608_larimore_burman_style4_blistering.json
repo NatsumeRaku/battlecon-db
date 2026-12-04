@@ -2,6 +2,8 @@
  "id": "030608",
  "name": "Blistering",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

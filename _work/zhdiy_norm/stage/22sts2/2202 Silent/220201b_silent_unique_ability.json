@@ -1,0 +1,29 @@
+{
+ "id": "220201b",
+ "name": "Mirage Poison",
+ "name_zh": "蜃毒",
+ "category": "Unique Ability",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "You may have at most 6 Poison counters.",
+   "text": "你至多6毒素计数物。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "The Opponent takes Chip X; X = your Poison; then remove 1 Poison.",
+   "text": "对手受到<b>削命 X</b>,X=你<i-sb>毒素</i-sb>数;然后移除 <i-sb>1 毒素</i-sb>。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "Remove <i-sb>2 Poison</i-sb>",
+   "effect": "The Opponent's attacks deal 2 less damage to you next beat.",
+   "text": "对手下回合攻击对你造成的伤害 -2。"
+  }
+ ],
+ "source": "DIY-工坊v2",
+ "mechanic_summary": "你至多<i-sb>6 毒素</i-sb>计数物;【结束】对手受到削命X,X=你<i-sb>毒素</i-sb>数;移除<i-sb>1 毒素</i-sb>;【限定投注】移除<i-sb>2 毒素</i-sb>:对手下回合攻击对你伤害-2(蜃景剧毒护体)"
+}

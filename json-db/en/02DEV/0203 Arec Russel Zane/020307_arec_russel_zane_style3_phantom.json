@@ -2,6 +2,8 @@
  "id": "020307",
  "name": "Phantom",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~2",

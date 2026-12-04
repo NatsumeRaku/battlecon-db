@@ -3,6 +3,10 @@
  "name": "Fathomless",
  "name_zh": "莫测",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0~1",

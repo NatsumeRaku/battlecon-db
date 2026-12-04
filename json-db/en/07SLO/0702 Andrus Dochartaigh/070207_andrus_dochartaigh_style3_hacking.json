@@ -2,6 +2,8 @@
  "id": "070207",
  "name": "Hacking",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

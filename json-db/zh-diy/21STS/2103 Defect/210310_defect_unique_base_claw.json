@@ -1,0 +1,26 @@
+{
+ "id": "210310",
+ "name": "Claw",
+ "name_zh": "爪击",
+ "category": "Unique Base",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Power +X; X = the number of times you have used Claw this game.",
+   "text": "威力+X，X=本局你使用爪击的次数。"
+  }
+ ],
+ "source": "DIY"
+}

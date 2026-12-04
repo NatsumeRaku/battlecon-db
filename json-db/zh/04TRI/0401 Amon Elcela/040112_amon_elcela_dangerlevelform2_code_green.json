@@ -3,6 +3,10 @@
  "name": "Code Green",
  "name_zh": "绿色代码",
  "category": "Form",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "",
  "stats": {
   "guard": "+3"

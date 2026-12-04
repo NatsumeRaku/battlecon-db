@@ -2,6 +2,8 @@
  "id": "0310",
  "name": "Xenitia",
  "category": "Fighter",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "",
  "stats": {},
  "effects": [],
@@ -20,6 +22,11 @@
   "031008",
   "031009",
   "031010",
+  "031011",
+  "031012",
+  "031013",
+  "031014",
+  "031015",
   "031099"
  ]
 }

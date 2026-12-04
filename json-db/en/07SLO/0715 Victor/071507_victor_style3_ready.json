@@ -2,6 +2,8 @@
  "id": "071507",
  "name": "Ready",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~1",

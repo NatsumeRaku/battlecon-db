@@ -2,6 +2,8 @@
  "id": "022414",
  "name": "Wall Spike Trap",
  "category": "Trap Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "stats": {},
  "flavor": "\"Perhaps now you see my point...\"",
  "effects": [

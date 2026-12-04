@@ -1,0 +1,37 @@
+{
+ "id": "011610",
+ "name": "Whirlpool",
+ "category": "Unique Base",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Push or Pull 1 towards Juto",
+   "text": "<g-b>Start:</g-b> Push or Pull 1 towards <i-sb>Juto</i-sb>."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2.",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Shift Juto 1-2",
+   "text": "<bl-b>After, Optional:</bl-b> Shift <i-sb>Juto</i-sb> 1-2.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

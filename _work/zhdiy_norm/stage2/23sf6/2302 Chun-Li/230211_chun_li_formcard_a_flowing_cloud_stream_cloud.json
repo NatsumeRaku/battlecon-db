@@ -1,0 +1,26 @@
+{
+ "id": "230211",
+ "name": "Flowing Cloud Stream: Cloud",
+ "name_zh": "行云流水·行云",
+ "category": "Form",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "你的攻击 +1 威力。",
+   "text": "你的攻击 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "230211b"
+ },
+ "source": "DIY"
+}

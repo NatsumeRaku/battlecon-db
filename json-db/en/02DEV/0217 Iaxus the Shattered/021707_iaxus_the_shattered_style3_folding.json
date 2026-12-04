@@ -2,6 +2,8 @@
  "id": "021707",
  "name": "Folding",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~1",

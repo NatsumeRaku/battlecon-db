@@ -1,0 +1,23 @@
+{
+ "id": "070706",
+ "name": "Insurmountable",
+ "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

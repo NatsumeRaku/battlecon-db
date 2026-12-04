@@ -3,6 +3,10 @@
  "name": "Surprise",
  "name_zh": "奇袭",
  "category": "Style",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

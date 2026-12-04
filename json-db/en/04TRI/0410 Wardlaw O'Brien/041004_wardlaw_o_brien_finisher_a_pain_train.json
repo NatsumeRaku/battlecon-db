@@ -2,6 +2,8 @@
  "id": "041004",
  "name": "Pain Train",
  "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

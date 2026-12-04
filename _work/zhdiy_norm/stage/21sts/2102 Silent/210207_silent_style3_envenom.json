@@ -1,0 +1,34 @@
+{
+ "id": "210207",
+ "name": "Envenom",
+ "name_zh": "淬毒",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Gain 1 Poison; if you have 3+ Poison, become 2.",
+   "text": "你获得 <i-sb>1 毒素</i-sb>;你 3+<i-sb>毒素</i-sb>:改为 2。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "The Opponent may take Chip X; X = half your Poison (round up). If so, remove all your Poison.",
+   "text": "对手可以选择受到<b>削命 X</b>,X 是你<i-sb>毒素</i-sb>数一半<i>(向上取整)</i>。若对手如此做,你移除全部<i-sb>毒素</i-sb>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2.",
+   "text": "前进或后退 1-2。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

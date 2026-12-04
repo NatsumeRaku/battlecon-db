@@ -1,0 +1,30 @@
+{
+ "id": "050406",
+ "name": "Meticulous",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Perform a triggered effect on a card in the Geas Pile. You cannot Advance past the opponent",
+   "text": "<r-b>Hit:</r-b> Perform a triggered effect on a card in the <i-sb>Geas Pile</i-sb>. You cannot Advance past the opponent."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Pick up a Base from the Geas Pile. Put a Base into the Geas Pile",
+   "text": "<g-b>End, Optional:</g-b> Pick up a <i-sb>Base</i-sb> from the <i-sb>Geas Pile</i-sb>. Put a <i-sb>Base</i-sb> into the <i-sb>Geas Pile</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

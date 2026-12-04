@@ -1,0 +1,22 @@
+{
+ "id": "070701b",
+ "name": "Invincible Armor",
+ "name_zh": "无敌装甲",
+ "category": "Unique Ability",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "flavor": "「太棒了。」",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "You are Invincible",
+   "text": "<b>初始设置：</b>你处于<i-sb>无敌</i-sb>状态。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)",
+ "mechanic_summary": "Himel has powerful armor which reduces incoming damage. In order to target his weak points, opponents must wait for Himel to move, or must maneuver behind him."
+}

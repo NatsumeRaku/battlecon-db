@@ -2,6 +2,8 @@
  "id": "030104b",
  "name": "Umbral Vice",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1~5",

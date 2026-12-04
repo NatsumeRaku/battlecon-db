@@ -1,0 +1,22 @@
+{
+ "id": "220310",
+ "name": "Claw",
+ "name_zh": "爪击",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X,X=本局爪击的使用次数。",
+   "text": "威力+X,X=本局爪击的使用次数。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

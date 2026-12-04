@@ -3,6 +3,10 @@
  "name": "FIRE AT WILL!",
  "name_zh": "随意开火",
  "category": "Finisher",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "crest": "<star8-beta>",
  "stats": {
   "range": "N/A",

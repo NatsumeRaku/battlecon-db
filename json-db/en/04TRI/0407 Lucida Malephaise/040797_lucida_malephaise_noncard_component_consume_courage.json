@@ -2,6 +2,8 @@
  "id": "040797",
  "name": "Consume Courage",
  "category": "Noncard Component",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 1,

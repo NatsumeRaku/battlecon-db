@@ -2,6 +2,8 @@
  "id": "070114",
  "name": "Aspect of Death",
  "category": "Aspect Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {
   "range": "+1~3",

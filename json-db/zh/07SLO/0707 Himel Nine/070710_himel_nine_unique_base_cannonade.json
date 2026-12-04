@@ -1,0 +1,27 @@
+{
+ "id": "070710",
+ "name": "Cannonade",
+ "name_zh": "炮击",
+ "category": "Unique Base",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "4~6",
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1-2",
+   "text": "<g-b>开始：</g-b>后退 1-2。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

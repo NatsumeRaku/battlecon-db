@@ -1,0 +1,123 @@
+﻿id,category,name(en),timing/字段,condition,effect(en),英文原文
+010706,Style,Quicksilver,Ongoing,,Morph: Quickness,<i-sb>Morph</i-sb>: <i-sb>Quickness</i-sb>.
+010706,Style,Quicksilver,End,,Advance or Retreat 1,"<g-b>End, Optional:</g-b> Advance or Retreat 1."
+011408,Style,Repelling,Start,,Spend Mirror for Push 1 and the Opponent cannot enter spaces adjacent to you,"<g-b>Start, Optional:</g-b> Spend <i>Mirror</i> for Push 1 and the Opponent cannot enter spaces adjacent to you."
+011610,Unique Base,Whirlpool,Start,,Push or Pull 1 towards Juto,<g-b>Start:</g-b> Push or Pull 1 towards <i-sb>Juto</i-sb>.
+011610,Unique Base,Whirlpool,After,,Advance or Retreat 1-2,"<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2."
+011610,Unique Base,Whirlpool,After,,Shift Juto 1-2,"<bl-b>After, Optional:</bl-b> Shift <i-sb>Juto</i-sb> 1-2."
+020605,Style,Overlord's,Reveal,,+1 Priority per held Curse,<gy-b>Reveal:</gy-b> <i-sb>+1 Priority</i-sb> per held <i-sb>Curse</i-sb>.
+020605,Style,Overlord's,Before,,Pull 1-3. -1 Power per space pulled,"<bl-b>Before, Optional:</bl-b> Pull 1-3. <i-sb>-1 Power</i-sb> per space pulled."
+020811,Stim Card,Crozma Infusion,Rush,,+1 Power (in addition to the +1 this active card already provides),<b>Rush:</b> <i-sb>+1 Power</i-sb> (in addition to the <i-sb>+1</i-sb> this active card already provides).
+020811,Stim Card,Crozma Infusion,Sustain,,You suffer Chip 1,<b>Sustain:</b> You suffer <b>Chip 1</b>.
+020811,Stim Card,Crozma Infusion,flavor,,,"""I'll power through!"""
+020812,Stim Card,Ehrlite Infusion,Rush,,+1 Priority (in addition to the +1 this active card already provides),<b>Rush:</b> <i-sb>+1 Priority</i-sb> (in addition to the <i-sb>+1</i-sb> this active card already provides).
+020812,Stim Card,Ehrlite Infusion,Sustain,,You suffer Chip 1,<b>Sustain:</b> You suffer <b>Chip 1</b>.
+020812,Stim Card,Ehrlite Infusion,flavor,,,"""You've left an opening!"""
+020813,Stim Card,Hylatine Infusion,Rush,,Armor 2 (in addition to the +2 Guard this active card already provides),<b>Rush:</b> <b>Armor 2</b> (in addition to the <i-sb>+2 Guard</i-sb> this active card already provides).
+020813,Stim Card,Hylatine Infusion,Sustain,,You suffer Chip 1,<b>Sustain:</b> You suffer <b>Chip 1</b>.
+020813,Stim Card,Hylatine Infusion,flavor,,,"""I can't stop here."""
+020913,Module Card,Atomic Reactor,,,,
+020913,Module Card,Atomic Reactor,flavor,,,"""It takes heart, and a little bit of luck to come out ahead. The atomic reactor is a big help too!"""
+020918,Module Card,Auto-Repair,End,,Regain 1 life. Deactivate this,<g-b>End:</g-b> Regain 1 life. Deactivate this.
+020918,Module Card,Auto-Repair,flavor,,,"""I'll be right as rain in no time at all!"""
+021404,Finisher,Inception,Reveal,Duplicated active,Clone copies this attack instead of performing its attack pair,"<gy-b>Reveal, Duplicated active:</gy-b> <i-sb>Clone</i-sb> copies this attack instead of performing its attack pair."
+021404,Finisher,Inception,Hit,,Push or Pull 1-2,<r-b>Hit:</r-b> Push or Pull 1-2.
+021404,Finisher,Inception,flavor,,,"""You were once one with us, you will be one with us again."""
+021404b,Finisher,Blank Infinity,Ongoing,,Ignore Guard,<b>Ignore Guard</b>.
+021404b,Finisher,Blank Infinity,Hit,Opponent stunned,Pick up 2 Bases from the Opponent's Discard Piles. Pick up 2 Bases from your Discard Piles,"<r-b>Hit, Opponent stunned:</r-b> Pick up 2 <i-sb>Bases</i-sb> from the Opponent's Discard Piles. Pick up 2 <i-sb>Bases</i-sb> from your Discard Piles."
+021404b,Finisher,Blank Infinity,flavor,,,"""Give yourself to the Naught!"""
+021509,Style,Avaricious,Reveal,,"If you have more Gold than active Mercenaries, +1 Power. Otherwise, +1 Priority","<gy-b>Reveal:</gy-b> If you have more <i-sb>Gold</i-sb> than active <i-sb>Mercenaries</i-sb>, <i-sb>+1 Power</i-sb>. Otherwise, <i-sb>+1 Priority</i-sb>."
+021509,Style,Avaricious,Start,,Advance 1,<g-b>Start:</g-b> Advance 1.
+021509,Style,Avaricious,Hit,,Regain 2 Gold,<r-b>Hit:</r-b> Regain 2 <i-sb>Gold</i-sb>.
+021514,Mercenary Card,Archer,After,Range 3-4,Chip 1,"<bl-b>After, Range 3-4:</bl-b> <b>Chip 1</b>."
+021514,Mercenary Card,Archer,flavor,,,"""You almost make this too easy."""
+021516,Mercenary Card,Gunslinger,Ante,,Spend 3 Gold to Push or Pull 1,<o-b>Ante:</o-b> Spend <i-sb>3 Gold</i-sb> to Push or Pull 1.
+021516,Mercenary Card,Gunslinger,flavor,,,"""Come on! Come on! Ha ha ha! Let's see you dance!"""
+021518,Mercenary Card,Heavy Knight,Ante,,Spend 3 Gold to prevent the Opponent from Advancing past you,<o-b>Ante:</o-b> Spend <i-sb>3 Gold</i-sb> to prevent the Opponent from Advancing past you.
+021518,Mercenary Card,Heavy Knight,flavor,,,"""Fight's not over. No running away, scrub."""
+022211,Familiar Card,Borneo,Ante,,Trash this for +2 Blood,<o-b>Ante:</o-b> Trash this for <i-sb>+2 Blood</i-sb>.
+022211,Familiar Card,Borneo,flavor,,,"""I can think of one thing you'll be useful for..."""
+022609,Style,Apocalyptic,Ongoing,,Stun Immunity,"<b>Stun Immunity</b>, <b>Armor 2</b>."
+022609,Style,Apocalyptic,Ongoing,,Armor 2,"<b>Stun Immunity</b>, <b>Armor 2</b>."
+022609,Style,Apocalyptic,Ongoing,,You cannot regain Seals,You cannot regain <i-sb>Seals</i-sb>.
+022609,Style,Apocalyptic,Start,,Retreat 1,<g-b>Start:</g-b> Retreat 1.
+022807,Style,Calamity,Start,3+ Chaos,+3 Guard,"<g-b>Start, 3+ Chaos:</g-b> <i-sb>+3 Guard</i-sb>."
+022807,Style,Calamity,Hit,2+ Chaos,Chip 2,"<r-b>Hit, 2+ Chaos:</r-b> <b>Chip 2</b>."
+022807,Style,Calamity,Hit,5+ Chaos,Ignore Guard,"<r-b>Hit, 5+ Chaos:</r-b> <b>Ignore Guard</b>."
+031011,Draw Card,Draw 1,,,<draw> = 1,<draw> = 1.
+031011,Draw Card,Draw 1,flavor,,,"""Life and power, intertwined."""
+031012,Draw Card,Draw 2,,,<draw> = 2,<draw> = 2.
+031012,Draw Card,Draw 2,flavor,,,"""As the heart beats, life springs forth."""
+031013,Draw Card,Draw 3,,,<draw> = 3,<draw> = 3.
+031013,Draw Card,Draw 3,flavor,,,"""There is a power in this blood."""
+031014,Draw Card,Draw 4,,,<draw> = 4,<draw> = 4.
+031014,Draw Card,Draw 4,flavor,,,"""For great power, a greater sacrifice..."""
+031015,Draw Card,Draw 5,,,<draw> = 5,<draw> = 5.
+031015,Draw Card,Draw 5,flavor,,,"""Do I dare it? Has my life become merely a weapon?"""
+040504,Finisher,Blue Dragon's Sling Teeth,Ongoing,,Armor 4,<b>Armor 4</b>.
+040504,Finisher,Blue Dragon's Sling Teeth,Reveal,Steam,You are stunned,"<gy-b>Reveal, Steam:</gy-b> You are stunned."
+040504,Finisher,Blue Dragon's Sling Teeth,flavor,,,"""And then, when victory seemed impossible, the patient dragon struck. Just... like... this!"""
+040504b,Finisher,Blue Dragon's Scalding Breath,Reveal,Ice,You are stunned,"<gy-b>Reveal, Ice:</gy-b> You are stunned."
+040504b,Finisher,Blue Dragon's Scalding Breath,Before,,Retreat 1,"<bl-b>Before, Optional:</bl-b> Retreat 1."
+040504b,Finisher,Blue Dragon's Scalding Breath,flavor,,,"""Let me tell you a story in the old tongue..."""
+040814,Embellishment Card,+ of the Ages!,Hit,,Push 1. The Opponent discards a Base,<r-b>Hit:</r-b> Push 1. The Opponent discards a <i-sb>Base</i-sb>.
+040814,Embellishment Card,+ of the Ages!,flavor,,,"""There's only room for one star in Indines!"""
+040815,Embellishment Card,+ from the Heavens!,End,damage taken,Advance or Retreat 0-1 per damage taken this beat,"<g-b>End, damage taken:</g-b> Advance or Retreat 0-1 per damage taken this beat."
+040815,Embellishment Card,+ from the Heavens!,flavor,,,"""Just as I planned it!"""
+040816,Embellishment Card,+ with Style!,Ongoing,,You cannot be Pushed or Pulled,You cannot be Pushed or Pulled.
+040816,Embellishment Card,+ with Style!,flavor,,,"""Try as you might, try as you may, Trias will always win the day! Ha ha ha!"""
+050105,Style,Roundhouse,Hit,,"Push 1-2. If the opponent is on an edge of the arena, +2 Power","<r-b>Hit:</r-b> Push 1-2. If the opponent is on an edge of the arena, <i-sb>+2 Power</i-sb>."
+050105,Style,Roundhouse,End,Flying,Advance or Retreat 1,"<g-b>End, Optional, Flying:</g-b> Advance or Retreat 1."
+050209,Style,Somersault,Hit,,"Advance or Retreat 1-2 towards the Motorcycle. If you are on the Motorcycle, Advance or Retreat 1 instead","<r-b>Hit, Optional:</r-b> Advance or Retreat 1-2 towards the <i-sb>Motorcycle</i-sb>. If you are on the <i-sb>Motorcycle</i-sb>, Advance or Retreat 1 instead."
+050405,Style,Professional,Reveal,,"+1 Priority per card in the Geas Pile, up to +3","<gy-b>Reveal:</gy-b> <i-sb>+1 Priority</i-sb> per card in the <i-sb>Geas Pile</i-sb>, up to <i-sb>+3</i-sb>."
+050405,Style,Professional,End,,Advance 1-2,<g-b>End:</g-b> Advance 1-2.
+050406,Style,Meticulous,Hit,,Perform a triggered effect on a card in the Geas Pile. You cannot Advance past the opponent,<r-b>Hit:</r-b> Perform a triggered effect on a card in the <i-sb>Geas Pile</i-sb>. You cannot Advance past the opponent.
+050406,Style,Meticulous,End,,Pick up a Base from the Geas Pile. Put a Base into the Geas Pile,"<g-b>End, Optional:</g-b> Pick up a <i-sb>Base</i-sb> from the <i-sb>Geas Pile</i-sb>. Put a <i-sb>Base</i-sb> into the <i-sb>Geas Pile</i-sb>."
+050407,Style,Lawful,Reveal,Conviction,+1 Power and +1 Priority,"<gy-b>Reveal, Conviction:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+050407,Style,Lawful,Reveal,no Conviction,+0~2 Range,"<gy-b>Reveal, no Conviction:</gy-b> <i-sb>+0~2 Range</i-sb>."
+050409,Style,Athletic,Before,,Advance 1,<bl-b>Before:</bl-b> Advance 1.
+050409,Style,Athletic,Hit,,Push or Pull 0-X. X is the number of cards in the Geas Pile,<r-b>Hit:</r-b> Push or Pull 0-X. X is the number of cards in the <i-sb>Geas Pile</i-sb>.
+050506,Style,Granite,When,you are hit,Stun Immunity if you have not moved this beat,"<p-b>When you are hit,</p-b> <b>Stun Immunity</b> if you have not moved this beat."
+050506,Style,Granite,After,,Advance 1,<bl-b>After:</bl-b> Advance 1.
+050509,Style,Landslide,Start,,Advance 1,<g-b>Start:</g-b> Advance 1.
+050608,Style,Mysterious,Ongoing,,Ignore Guard,"<b>Ignore Guard</b>, <b>Ignore Armor</b>."
+050608,Style,Mysterious,Ongoing,,Ignore Armor,"<b>Ignore Guard</b>, <b>Ignore Armor</b>."
+050608,Style,Mysterious,Reveal,Perplexed,+3 Guard,"<gy-b>Reveal, Perplexed:</gy-b> <i-sb>+3 Guard</i-sb>."
+050611,Function Card,Button,,,,
+050611,Function Card,Button,flavor,,,"""Don't push that carelessly."""
+050612,Function Card,Switch,,,,
+050612,Function Card,Switch,flavor,,,"""A minor adjustment, but a powerful one."""
+050613,Function Card,Lock,Hit,,Gain 2 Force,<r-b>Hit:</r-b> Gain 2 <i-sb>Force</i-sb>.
+050613,Function Card,Lock,flavor,,,"""There's a good reason for this seal."""
+050614,Function Card,Panel,,,,
+050614,Function Card,Panel,flavor,,,"""A simple shift, but unveiling such possibilities."""
+050615,Function Card,Knob,Before,,Advance or Retreat 1,"<bl-b>Before, Optional:</bl-b> Advance or Retreat 1."
+050615,Function Card,Knob,flavor,,,"""One good turn can change everything."""
+050708,Style,Poisonous,Reveal,,+2 Priority per held Thorn,<gy-b>Reveal:</gy-b> <i-sb>+2 Priority</i-sb> per held <i-sb>Thorn</i-sb>.
+070109,Style,Leashing,Hit,,+1 Power if you pulled the Opponent past you,<r-b>Hit:</r-b> Pull 2. <i-sb>+1 Power</i-sb> if you pulled the Opponent past you.
+070701b,Unique Ability,Invincible Armor,Setup,,You are Invincible,<b>Setup:</b> You are <i-sb>Invincible</i-sb>.
+070701b,Unique Ability,Invincible Armor,flavor,,,SO GOOD.
+070704,Finisher,Take the Shot,Before,the Opponent did not move,Your Range becomes 1~6*,"<bl-b>Before, the Opponent did not move:</bl-b> Your Range becomes 1~6*."
+070704,Finisher,Take the Shot,flavor,,,"""YO 'TAVIA, A LITTLE HELP HERE? THX."" ""Seriously? Can you not do anything yourself?"""
+070704b,Finisher,I.K.38,,,Vulnerable,<b>Vulnerable</b>
+070704b,Finisher,I.K.38,flavor,,,"""THIS BAD BOY WILL KILL PRETTY MUCH ANYBODY. BUT I'M THINKING SPECIFICALLY YOU. I HOPE THAT YOU'VE MADE YOUR PEACE AND SAID YOUR FINAL WORDS. BECAUSE ONCE I LAUNCH THIS ONE, THAT'S IT. THERE'S NO MORE OPPORTUNITY TO DO THAT. BECAUSE YOU'LL BE DEAD. BOOM. TOAST. GONE. NADA... ...WELP, HERE GOES NUTHIN'."""
+070705,Style,Danger,Start,,Advance or Retreat 1,<g-b>Start:</g-b> Advance or Retreat 1.
+070705,Style,Danger,After,,Gain Armor 3,<bl-b>After:</bl-b> Gain <b>Armor 3</b>.
+070706,Style,Insurmountable,Before,,Advance 1,<bl-b>Before:</bl-b> Advance 1.
+070707,Style,Detonation,Start,Invincible,+2 Power and become Exposed,"<g-b>Start, Invincible, Optional:</g-b> <i-sb>+2 Power</i-sb> and become <i-sb>Exposed</i-sb>."
+070707,Style,Detonation,Hit,,Push 3,<r-b>Hit:</r-b> Push 3.
+070707,Style,Detonation,After,,"Suffer damage equal to your Power if you were hit. Otherwise, suffer Chip 2","<bl-b>After:</bl-b> Suffer damage equal to your Power if you were hit. Otherwise, suffer <b>Chip 2</b>."
+070708,Style,Decompression,,,You cannot be Pushed or Pulled,You cannot be Pushed or Pulled.
+070708,Style,Decompression,,,You cannot avoid attacks,You cannot avoid attacks.
+070708,Style,Decompression,After,,Regain 1 life and become Invincible,<bl-b>After:</bl-b> Regain 1 life and become <i-sb>Invincible</i-sb>.
+070709,Style,Sentinel,,,The Opponent cannot Advance past you,The Opponent cannot Advance past you.
+070709,Style,Sentinel,After,,Advance 1,<bl-b>After:</bl-b> Advance 1.
+070710,Unique Base,Cannonade,Start,,Retreat 1-2,<g-b>Start:</g-b> Retreat 1-2.
+070711,Form,Invincible,When,you Advance or Retreat or the Opponent Advances past you,Become Exposed,"<p-b>When you Advance or Retreat or the Opponent Advances past you,</p-b> become <i-sb>Exposed</i-sb>."
+070711,Form,Invincible,When,you would take more than 1 damage,Take 1 damage instead,"<p-b>When you would take more than 1 damage,</p-b> take 1 damage instead."
+070711,Form,Invincible,flavor,,,"""YOU FOOL! I'M LITERALLY INVINCIBLE!"""
+070711b,Form,Exposed,Ante,,Spend 1 Life to become Invincible,<o-b>Ante:</o-b> Spend 1 Life to become <i-sb>Invincible</i-sb>.
+070711b,Form,Exposed,flavor,,,"""WHAT!?... BUT THAT'S IMPOSSIBLE!!!"""
+071510,Unique Base,?,Ongoing,,Stun Immunity,<b>Stun Immunity</b>.
+071510,Unique Base,?,Before,trashed a Suggestion this beat,Advance or Retreat 1-2,"<bl-b>Before, trashed a <i-sb>Suggestion</i-sb> this beat, Optional:</bl-b> Advance or Retreat 1-2."
+071510,Unique Base,?,End,your attack hit,Activate a Suggestion. It is not discarded this beat,"<g-b>End, your attack hit:</g-b> Activate a <i-sb>Suggestion</i-sb>. It is not discarded this beat."

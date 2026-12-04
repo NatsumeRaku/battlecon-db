@@ -2,6 +2,8 @@
  "id": "0203",
  "name": "Arec",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "\"You're about to be out-voted!\"",
  "source": "Official Card",
  "unique_ability": "Subtle Influence",

@@ -1,8 +1,12 @@
 {
  "id": "020509",
  "name": "Breathless",
- "name_zh": "息绝",
+ "name_zh": "无息",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+3~4",

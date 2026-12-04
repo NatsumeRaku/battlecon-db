@@ -1,0 +1,34 @@
+{
+ "id": "021404b",
+ "name": "Blank Infinity",
+ "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~6",
+  "power": 1,
+  "priority": "3<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Give yourself to the Naught!\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "Opponent stunned",
+   "effect": "Pick up 2 Bases from the Opponent's Discard Piles. Pick up 2 Bases from your Discard Piles",
+   "text": "<r-b>Hit, Opponent stunned:</r-b> Pick up 2 <i-sb>Bases</i-sb> from the Opponent's Discard Piles. Pick up 2 <i-sb>Bases</i-sb> from your Discard Piles."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

@@ -2,6 +2,8 @@
  "id": "010307",
  "name": "Darkside",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

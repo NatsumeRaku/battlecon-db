@@ -1,0 +1,26 @@
+{
+ "id": "220609",
+ "name": "Arc Shot",
+ "name_zh": "曲射",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "本攻击可跨越对手计算距离(弧线箭)",
+   "text": "本攻击可跨越对手计算距离<i>(弧线箭)</i>"
+  }
+ ],
+ "source": "DIY"
+}

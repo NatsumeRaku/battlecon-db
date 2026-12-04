@@ -1,0 +1,30 @@
+{
+ "id": "2202",
+ "name": "Silent",
+ "name_zh": "静默猎手",
+ "category": "Fighter",
+ "source": "DIY-工坊v2",
+ "unique_ability": "Mirage Poison",
+ "unique_ability_zh": "蜃毒",
+ "mechanic_summary": "你至多<i-sb>6 毒素</i-sb>计数物;【结束】对手受到削命X,X=你<i-sb>毒素</i-sb>数;移除<i-sb>1 毒素</i-sb>;【限定投注】移除<i-sb>2 毒素</i-sb>:对手下回合攻击对你伤害-2(蜃景剧毒护体)",
+ "special_mechanic": "Mirage Poison",
+ "special_mechanic_zh": "蜃毒",
+ "full_name": "The Silent",
+ "full_name_zh": "静默猎手",
+ "title": "Wraith Form",
+ "title_zh": "幽魂形态",
+ "fighting_styles": "Disruptor",
+ "level": "Advanced",
+ "component_list": [
+  "220201b",
+  "220204",
+  "220204b",
+  "220205",
+  "220206",
+  "220207",
+  "220208",
+  "220209",
+  "220210",
+  "220298"
+ ]
+}

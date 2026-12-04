@@ -1,0 +1,29 @@
+{
+ "id": "050407",
+ "name": "Lawful",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1<initiative>",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Conviction",
+   "effect": "+1 Power and +1 Priority",
+   "text": "<gy-b>Reveal, Conviction:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "no Conviction",
+   "effect": "+0~2 Range",
+   "text": "<gy-b>Reveal, no Conviction:</gy-b> <i-sb>+0~2 Range</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

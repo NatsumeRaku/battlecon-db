@@ -2,6 +2,8 @@
  "id": "022213",
  "name": "Rune Knight",
  "category": "Familiar Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "",
  "stats": {},
  "blood_cost": 5,

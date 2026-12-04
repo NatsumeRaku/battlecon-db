@@ -3,6 +3,10 @@
  "name": "Loyal Unto Death",
  "name_zh": "至死不渝",
  "category": "Status Effect",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "origin_crest": "<green-tri-down>",
  "produced_by": "050908",
  "stats": {

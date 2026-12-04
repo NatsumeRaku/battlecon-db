@@ -3,6 +3,10 @@
  "name": "Realm Bound",
  "name_zh": "境界束缚",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "flavor": "",
  "effects": [
   {

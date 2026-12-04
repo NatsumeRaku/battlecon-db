@@ -2,6 +2,8 @@
  "id": "051004",
  "name": "Precision Strike",
  "category": "Finisher",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "X",

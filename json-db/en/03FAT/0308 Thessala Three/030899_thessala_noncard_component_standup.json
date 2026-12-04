@@ -2,6 +2,8 @@
  "id": "030899",
  "name": "Thessala Three",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

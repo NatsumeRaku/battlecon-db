@@ -2,6 +2,8 @@
  "id": "071309",
  "name": "Faithful",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0~2",

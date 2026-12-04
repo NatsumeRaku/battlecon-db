@@ -2,6 +2,8 @@
  "id": "070204b",
  "name": "Dancing Blade",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-beta>",
  "stats": {
   "range": "3~4",

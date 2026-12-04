@@ -1,0 +1,38 @@
+{
+ "id": "021404",
+ "name": "Inception",
+ "name_zh": "源始归一",
+ "category": "Finisher",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": 1,
+  "power": 5,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "flavor": "「你曾与我们同为一体，你也将再次与我们同为一体。」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Duplicated active",
+   "effect": "Clone copies this attack instead of performing its attack pair",
+   "text": "<gy-b>展示，二重生效：</gy-b><i-sb>克隆</i-sb>复制本攻击，而不是执行它的攻击组合。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-2",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "021404b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

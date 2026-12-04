@@ -2,6 +2,8 @@
  "id": "051097",
  "name": "Target B",
  "category": "Noncard Component",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 1,

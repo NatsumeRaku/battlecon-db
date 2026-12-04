@@ -2,6 +2,8 @@
  "id": "022201b",
  "name": "Blood Pact",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

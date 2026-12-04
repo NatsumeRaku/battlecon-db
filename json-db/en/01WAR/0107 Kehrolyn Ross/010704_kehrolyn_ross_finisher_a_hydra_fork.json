@@ -2,6 +2,8 @@
  "id": "010704",
  "name": "Hydra Fork",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~3",

@@ -1,8 +1,12 @@
 {
  "id": "021216",
  "name": "Seizing",
- "name_zh": "攫取",
+ "name_zh": "捆缚",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<purple-heart>",
  "stats": {
   "range": "+1~2",

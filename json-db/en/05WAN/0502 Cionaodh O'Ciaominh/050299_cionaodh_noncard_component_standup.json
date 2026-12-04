@@ -2,6 +2,8 @@
  "id": "050299",
  "name": "Cionaodh",
  "category": "Noncard Component",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

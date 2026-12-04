@@ -1,0 +1,33 @@
+{
+ "id": "050409",
+ "name": "Athletic",
+ "name_zh": "矫健",
+ "category": "Style",
+ "category_zh": "",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>前置：</bl-b>前进 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 0-X. X is the number of cards in the Geas Pile",
+   "text": "<r-b>命中：</r-b>推动或拉动 0-X。X 为<i-sb>缚约区</i-sb>中的牌数。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

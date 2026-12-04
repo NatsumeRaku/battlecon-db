@@ -1,8 +1,12 @@
 {
  "id": "023701b",
  "name": "Everyone Together Now!",
- "name_zh": "Everyone现在一起来！",
+ "name_zh": "大家现在一起来！",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "effects": [
   {
    "timing": "Setup",

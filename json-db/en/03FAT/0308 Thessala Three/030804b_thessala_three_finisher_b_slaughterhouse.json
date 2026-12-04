@@ -2,6 +2,8 @@
  "id": "030804b",
  "name": "Slaughterhouse",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1~2",

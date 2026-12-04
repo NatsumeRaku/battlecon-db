@@ -1,0 +1,24 @@
+{
+ "id": "020918",
+ "name": "Auto-Repair",
+ "category": "Module Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"I'll be right as rain in no time at all!\"",
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 life. Deactivate this",
+   "text": "<g-b>End:</g-b> Regain 1 life. Deactivate this."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

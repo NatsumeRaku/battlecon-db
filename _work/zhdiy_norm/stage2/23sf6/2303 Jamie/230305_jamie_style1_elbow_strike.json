@@ -1,0 +1,22 @@
+{
+ "id": "230305",
+ "name": "Elbow Strike",
+ "name_zh": "肘击",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "you have 3+ Drunk",
+   "effect": "眩晕对手。",
+   "text": "眩晕对手。"
+  }
+ ],
+ "source": "DIY"
+}

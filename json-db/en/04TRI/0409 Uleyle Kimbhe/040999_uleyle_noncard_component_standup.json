@@ -2,6 +2,8 @@
  "id": "040999",
  "name": "Uleyle",
  "category": "Noncard Component",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

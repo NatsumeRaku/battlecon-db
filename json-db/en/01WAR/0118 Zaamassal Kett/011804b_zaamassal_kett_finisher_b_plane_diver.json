@@ -2,6 +2,8 @@
  "id": "011804b",
  "name": "Plane Diver",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": 1,

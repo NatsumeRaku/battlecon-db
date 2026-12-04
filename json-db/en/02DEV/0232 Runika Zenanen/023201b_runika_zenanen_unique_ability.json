@@ -2,6 +2,8 @@
  "id": "023201b",
  "name": "Artifice",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

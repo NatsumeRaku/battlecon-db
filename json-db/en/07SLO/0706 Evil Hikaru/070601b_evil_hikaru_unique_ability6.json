@@ -2,6 +2,8 @@
  "id": "070601b",
  "name": "Vile Rage of the Ultimate Darkness",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "effects": [
   {
    "timing": "Setup",

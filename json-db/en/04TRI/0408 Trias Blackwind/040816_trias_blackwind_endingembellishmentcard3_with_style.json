@@ -1,0 +1,19 @@
+{
+ "id": "040816",
+ "name": "+ with Style!",
+ "category": "Embellishment Card",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Try as you might, try as you may, Trias will always win the day! Ha ha ha!\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "You cannot be Pushed or Pulled",
+   "text": "You cannot be Pushed or Pulled."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

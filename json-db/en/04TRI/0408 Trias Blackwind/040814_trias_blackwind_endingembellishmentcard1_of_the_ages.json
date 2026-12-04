@@ -1,0 +1,19 @@
+{
+ "id": "040814",
+ "name": "+ of the Ages!",
+ "category": "Embellishment Card",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"There's only room for one star in Indines!\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1. The Opponent discards a Base",
+   "text": "<r-b>Hit:</r-b> Push 1. The Opponent discards a <i-sb>Base</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

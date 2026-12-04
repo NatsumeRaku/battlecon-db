@@ -3,6 +3,10 @@
  "name": "Scene Shift",
  "name_zh": "转场",
  "category": "Unique Base",
+ "series": "DEX",
+ "series_zh": "扩展",
+ "series_full": "Devastation Expansion",
+ "series_full_zh": "因甸斯的毁灭扩展",
  "crest": "<gray-moon>",
  "stats": {
   "range": "N/A",

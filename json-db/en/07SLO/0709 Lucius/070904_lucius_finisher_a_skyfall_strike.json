@@ -2,6 +2,8 @@
  "id": "070904",
  "name": "Skyfall Strike",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-alpha>",
  "alpha": "<star8-alpha>",
  "beta": "<star8-beta>",

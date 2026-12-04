@@ -2,6 +2,8 @@
  "id": "011116",
  "name": "Level 5",
  "category": "Form",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "",
  "stats": {
   "power": "+5",

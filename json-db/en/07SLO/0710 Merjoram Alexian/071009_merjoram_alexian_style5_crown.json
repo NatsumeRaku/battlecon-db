@@ -2,6 +2,8 @@
  "id": "071009",
  "name": "Crown",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0",

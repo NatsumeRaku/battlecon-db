@@ -2,6 +2,8 @@
  "id": "040399",
  "name": "Cindra",
  "category": "Noncard Component",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

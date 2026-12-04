@@ -1,0 +1,26 @@
+{
+ "fighter": "暮色之玛格莉娜",
+ "name": "圣凯尔布兰的",
+ "category": "Spirit Platform Card",
+ "series": "DEV",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "speed": "4<initiative>",
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "text": "<b><b>无视护甲</b></b>"
+  }
+ ],
+ "source": "Official Card",
+ "linked": {
+  "side": "front",
+  "file": "unbound_platform_burning_wrath_back.json",
+  "name": "金刚怒目"
+ }
+}

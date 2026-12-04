@@ -2,6 +2,8 @@
  "id": "071011",
  "name": "Press the Attack",
  "category": "Tactics Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {},
  "flavor": "“I'm not done yet!”",

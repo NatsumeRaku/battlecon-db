@@ -1,0 +1,21 @@
+{
+ "id": "021514",
+ "name": "Archer",
+ "category": "Mercenary Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "gold_cost": 3
+ },
+ "flavor": "\"You almost make this too easy.\"",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "Range 3-4",
+   "effect": "Chip 1",
+   "text": "<bl-b>After, Range 3-4:</bl-b> <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "210301b",
+ "name": "Orb Slot",
+ "name_zh": "充能球槽",
+ "category": "Unique Ability",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place all Orbs in the supply; generate 1 Lightning Orb and 1 Frost Orb.",
+   "text": "将所有充能球放在供应区。生成 1 闪电球，1 冰霜球。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "You have 3 Orb Slots and an Orb supply: Lightning x2, Frost x2.",
+   "text": "你有 3 个充能球槽与充能球供应区：闪电×2、冰霜×2<i>(每型 2 枚=该型终身供给，消耗区不可回收)</i>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Resolve the effect of each Orb in each Orb Slot.",
+   "text": "结算每个充能球槽中充能球的效果。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Generate: place 1 Orb from the supply into a Slot; if you cannot, Evoke 1 Orb first.",
+   "text": "生成：将供应区 1 充能球放入充能球槽。若无法做到，先激发 1 充能球。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Evoke: resolve the corresponding effect twice and consume the Orb.",
+   "text": "激发：结算对应效果两次，消耗该充能球。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Evoke 1 Orb.",
+   "text": "激发 1 个球。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Focus (max 3, start 0): Lightning Orbs gain Chip X, Frost Orbs gain Armor X; X = your Focus.",
+   "text": "集中<i>(至多 3，开局 0)</i>：你的闪电球效果获得<b>削命 X</b>，冰霜球效果获得<b>护甲 X</b>，X=你的集中数。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Lightning Orb: Chip 1. Frost Orb: Armor 2.",
+   "text": "闪电球效果：<b>削命 1</b>。冰霜球效果：<b>护甲 2</b>。"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Defect has 3 orb slots and a supply zone (2 Lightning, 2 Frost; consumed orbs cannot be recovered). He starts with every orb in supply and generates 1 Lightning and 1 Frost. Orbs resolve at Start. Generate places an orb into a slot (evoke first when no slot is free); evoke resolves that orb's effect twice and consumes it. Limited Ante: evoke 1 orb. Focus (max 3): Lightning orbs gain Chip X and Frost orbs gain Armor X, where X is his Focus. Lightning orb: Chip 1; Frost orb: Armor 2."
+}

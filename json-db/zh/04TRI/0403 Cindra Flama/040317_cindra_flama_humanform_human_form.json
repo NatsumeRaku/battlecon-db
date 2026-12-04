@@ -3,6 +3,10 @@
  "name": "Human Form",
  "name_zh": "人形",
  "category": "Form",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "",
  "stats": {
   "range": "N/A",

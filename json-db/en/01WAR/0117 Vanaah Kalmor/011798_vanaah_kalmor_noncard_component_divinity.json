@@ -2,6 +2,8 @@
  "id": "011798",
  "name": "Divinity",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 1,

@@ -2,6 +2,8 @@
  "id": "030898",
  "name": "Tracker",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 8,

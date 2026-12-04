@@ -2,6 +2,8 @@
  "id": "050706",
  "name": "Barbed",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0~1",

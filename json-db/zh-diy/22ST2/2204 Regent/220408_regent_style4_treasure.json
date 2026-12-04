@@ -1,0 +1,26 @@
+{
+ "id": "220408",
+ "name": "Treasure",
+ "name_zh": "宝匣",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "回收 1 辉星;若你有 2+辉星,改为回收 1 剑级。",
+   "text": "回收 1 辉星；若你有 2+辉星，改为回收 1 剑级。"
+  }
+ ],
+ "source": "DIY"
+}

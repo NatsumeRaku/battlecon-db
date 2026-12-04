@@ -1,0 +1,32 @@
+{
+ "id": "210204b",
+ "name": "Wraith",
+ "name_zh": "幽魂",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "This beat you cannot be Hit or take damage.",
+   "text": "本回合你无法被命中或受到伤害。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "-2 Priority next beat; gain 1 Energy.",
+   "text": "你下回合 <i-sb>-2 速度</i-sb>;获得 1 能量。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "210204"
+ },
+ "source": "DIY-工坊v2"
+}

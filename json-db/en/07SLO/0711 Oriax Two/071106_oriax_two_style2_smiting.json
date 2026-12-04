@@ -2,6 +2,8 @@
  "id": "071106",
  "name": "Smiting",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0~1",

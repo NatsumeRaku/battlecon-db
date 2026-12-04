@@ -2,6 +2,8 @@
  "id": "030804",
  "name": "Deadlock",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

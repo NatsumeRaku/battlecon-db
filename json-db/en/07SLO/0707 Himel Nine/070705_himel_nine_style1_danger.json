@@ -1,0 +1,29 @@
+{
+ "id": "070705",
+ "name": "Danger",
+ "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<g-b>Start:</g-b> Advance or Retreat 1."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Gain Armor 3",
+   "text": "<bl-b>After:</bl-b> Gain <b>Armor 3</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "070707",
+ "name": "Detonation",
+ "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Invincible",
+   "effect": "+2 Power and become Exposed",
+   "text": "<g-b>Start, Invincible, Optional:</g-b> <i-sb>+2 Power</i-sb> and become <i-sb>Exposed</i-sb>.",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 3",
+   "text": "<r-b>Hit:</r-b> Push 3."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Suffer damage equal to your Power if you were hit. Otherwise, suffer Chip 2",
+   "text": "<bl-b>After:</bl-b> Suffer damage equal to your Power if you were hit. Otherwise, suffer <b>Chip 2</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

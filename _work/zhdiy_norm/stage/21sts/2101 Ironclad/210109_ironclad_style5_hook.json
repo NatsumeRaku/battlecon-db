@@ -1,0 +1,22 @@
+{
+ "id": "210109",
+ "name": "Hook",
+ "name_zh": "勾拳",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent has -2 Power and -1 Priority next beat.",
+   "text": "对手下回合 <i-sb>-2 威力</i-sb>、<i-sb>-1 速度</i-sb>。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

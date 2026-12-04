@@ -3,6 +3,11 @@
  "name": "Kai",
  "name_zh": "凯",
  "category": "Fighter",
+ "category_zh": "角色",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "PUZZLING BOX",
  "unique_ability_zh": "谜盒",
@@ -19,8 +24,14 @@
   "050605",
   "050606",
   "050607",
+  "050608",
   "050609",
   "050610",
+  "050611",
+  "050612",
+  "050613",
+  "050614",
+  "050615",
   "050699"
  ]
 }

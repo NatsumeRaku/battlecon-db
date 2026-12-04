@@ -3,12 +3,18 @@
  "name": "Udstad",
  "name_zh": "犹斯塔",
  "category": "Fighter",
+ "category_zh": "角色",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "unique_ability": "[blank]",
  "mechanic_summary": "[blank]",
  "special_mechanic": "Platform/Foundation/Break/Area-Attack/Unbreakable/Boss Armor/attacks cannot be avoided",
  "title": "Dragonslayer",
  "fighting_styles": "Boss",
  "level": "",
+ "level_zh": "",
  "component_list": [
   "023699"
  ]

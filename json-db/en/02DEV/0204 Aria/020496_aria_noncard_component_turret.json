@@ -2,6 +2,8 @@
  "id": "020496",
  "name": "Turret",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 1,

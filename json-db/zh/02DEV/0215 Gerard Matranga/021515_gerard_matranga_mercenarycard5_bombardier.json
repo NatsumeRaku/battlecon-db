@@ -3,6 +3,10 @@
  "name": "Bombardier",
  "name_zh": "炮手",
  "category": "Mercenary Card",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "",
  "stats": {
   "gold_cost": 3

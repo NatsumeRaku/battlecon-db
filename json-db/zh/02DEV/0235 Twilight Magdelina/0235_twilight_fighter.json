@@ -3,6 +3,11 @@
  "name": "Twilight Magdelina",
  "name_zh": "暮色之玛格莉娜",
  "category": "Fighter",
+ "category_zh": "角色",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "source": "Official Card (Scan)",
  "unique_ability": "[blank]",
  "unique_ability_zh": "[blank]",
@@ -13,6 +18,7 @@
  "title_zh": "预告者",
  "fighting_styles": "Boss",
  "level": "",
+ "level_zh": "",
  "component_list": [
   "023598",
   "023599"

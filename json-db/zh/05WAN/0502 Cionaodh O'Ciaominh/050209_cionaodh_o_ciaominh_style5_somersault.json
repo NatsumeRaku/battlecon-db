@@ -1,0 +1,28 @@
+{
+ "id": "050209",
+ "name": "Somersault",
+ "name_zh": "空翻",
+ "category": "Style",
+ "category_zh": "",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2 towards the Motorcycle. If you are on the Motorcycle, Advance or Retreat 1 instead",
+   "text": "<r-b>命中，可选：</r-b>朝<i-sb>摩托</i-sb>前进或后退 1-2。若你位于<i-sb>摩托</i-sb>上，则改为前进或后退 1。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

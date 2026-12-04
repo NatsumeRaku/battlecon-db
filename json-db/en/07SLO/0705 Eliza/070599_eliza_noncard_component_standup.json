@@ -2,6 +2,8 @@
  "id": "070599",
  "name": "Eliza",
  "category": "Noncard Component",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

@@ -2,6 +2,8 @@
  "id": "0602",
  "name": "Juto",
  "category": "Fighter",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Strangely Familiar",
  "mechanic_summary": "Uses 7 Unique Bases from other fighters in War of Indines; added to hand at setup, no Standard Bases.",

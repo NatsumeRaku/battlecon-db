@@ -2,6 +2,8 @@
  "id": "022410",
  "name": "Master Plan",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "N/A",

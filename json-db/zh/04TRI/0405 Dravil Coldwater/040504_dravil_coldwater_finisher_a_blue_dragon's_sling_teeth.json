@@ -1,0 +1,38 @@
+{
+ "id": "040504",
+ "name": "Blue Dragon's Sling Teeth",
+ "name_zh": "蓝龙·掷牙[待核]",
+ "category": "Finisher",
+ "category_zh": "",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 7,
+  "priority": "1<initiative>",
+  "guard": 2
+ },
+ "flavor": "「就在胜利看似无望之际，那条耐心的龙出手了。就像……这样！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 4",
+   "text": "<b>护甲 4</b>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Steam",
+   "effect": "You are stunned",
+   "text": "<gy-b>展示，蒸汽：</gy-b>你被眩晕。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

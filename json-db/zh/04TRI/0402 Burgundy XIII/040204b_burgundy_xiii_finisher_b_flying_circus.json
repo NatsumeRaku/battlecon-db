@@ -3,6 +3,10 @@
  "name": "THE FLYING CIRCUS",
  "name_zh": "飞行马戏团",
  "category": "Finisher",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<star8-beta>",
  "stats": {
   "range": "0~1",

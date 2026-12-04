@@ -1,0 +1,41 @@
+{
+ "id": "022609",
+ "name": "Apocalyptic",
+ "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+3",
+  "priority": "-2",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>Stun Immunity</b>, <b>Armor 2</b>."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>Stun Immunity</b>, <b>Armor 2</b>."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "You cannot regain Seals",
+   "text": "You cannot regain <i-sb>Seals</i-sb>."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>Start:</g-b> Retreat 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

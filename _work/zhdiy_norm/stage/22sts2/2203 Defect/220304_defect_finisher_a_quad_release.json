@@ -1,0 +1,26 @@
+{
+ "id": "220304",
+ "name": "Quad Release",
+ "name_zh": "四重释放",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 6,
+  "priority": 5,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "依次激发每个球各 1 次(由你选择结算顺序;玻璃球激发=效果翻倍并碎裂)。",
+   "text": "依次激发每个球各 1 次<i>(由你选择结算顺序;玻璃球激发=效果翻倍并碎裂)</i>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "220304b"
+ },
+ "source": "DIY-工坊v2"
+}

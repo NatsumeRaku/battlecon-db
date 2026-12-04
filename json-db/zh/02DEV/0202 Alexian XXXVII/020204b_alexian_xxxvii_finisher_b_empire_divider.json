@@ -1,8 +1,12 @@
 {
  "id": "020204b",
  "name": "Empire Divider",
- "name_zh": "帝国斩断",
+ "name_zh": "帝国斩击",
  "category": "Finisher",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1~2",

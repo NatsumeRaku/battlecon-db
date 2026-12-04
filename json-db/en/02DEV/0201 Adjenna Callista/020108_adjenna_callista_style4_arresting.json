@@ -2,6 +2,8 @@
  "id": "020108",
  "name": "Arresting",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

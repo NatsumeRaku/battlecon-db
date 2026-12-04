@@ -1,0 +1,36 @@
+{
+ "id": "220204",
+ "name": "Toxic Outbreak",
+ "name_zh": "毒性爆发",
+ "category": "Finisher",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": "X",
+  "priority": 4,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X,X=你毒素数 +2。",
+   "text": "威力+X，X=你<i-sb>毒素</i-sb>数 +2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "移除你的全部毒素",
+   "text": "移除你的全部<i-sb>毒素</i-sb>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "220204b"
+ },
+ "source": "DIY"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "210108",
+ "name": "Offering",
+ "name_zh": "献祭",
+ "category": "Style",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Take Chip 1; +2 Priority.",
+   "text": "受到<b>削命 1</b>，<i-sb>+2 速度</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

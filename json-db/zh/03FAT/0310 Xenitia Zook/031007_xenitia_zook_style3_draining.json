@@ -3,6 +3,10 @@
  "name": "Draining",
  "name_zh": "枯竭",
  "category": "Style",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~2",

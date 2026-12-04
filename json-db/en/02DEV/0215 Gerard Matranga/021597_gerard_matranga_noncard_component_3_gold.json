@@ -2,6 +2,8 @@
  "id": "021597",
  "name": "3 Gold",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 2,

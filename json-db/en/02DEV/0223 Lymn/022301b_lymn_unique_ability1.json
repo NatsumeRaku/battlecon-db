@@ -2,6 +2,8 @@
  "id": "022301b",
  "name": "Dreamscape Madness",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "When",

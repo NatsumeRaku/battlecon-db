@@ -1,0 +1,28 @@
+{
+ "id": "210105",
+ "name": "Heavy Blade",
+ "name_zh": "重刃",
+ "category": "Style",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2.",
+   "text": "前进 1-2。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "For each Blood Rage spent on this attack: +1 Power.",
+   "text": "本攻击每消耗 1 血怒:<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

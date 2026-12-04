@@ -2,6 +2,8 @@
  "id": "060218",
  "name": "Snuggly",
  "category": "Style",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

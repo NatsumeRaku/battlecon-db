@@ -2,6 +2,8 @@
  "id": "023212",
  "name": "Battlefist",
  "category": "Artifact Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "power": "+1"

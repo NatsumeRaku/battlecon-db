@@ -2,6 +2,8 @@
  "id": "011506",
  "name": "Vanishing",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+1",

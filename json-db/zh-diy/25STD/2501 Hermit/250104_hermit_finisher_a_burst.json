@@ -1,0 +1,30 @@
+{
+ "id": "250104",
+ "name": "Burst",
+ "name_zh": "连发",
+ "category": "Finisher",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 5,
+  "priority": 5,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "For each bullet: +2 Power; fire all bullets.",
+   "text": "每有 1 弹：<i-sb>+2 威力</i-sb>；射出全部弹。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "250104b"
+ },
+ "source": "DIY"
+}

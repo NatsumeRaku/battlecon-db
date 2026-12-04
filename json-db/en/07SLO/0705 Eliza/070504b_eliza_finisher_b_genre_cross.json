@@ -2,6 +2,8 @@
  "id": "070504b",
  "name": "Genre Cross",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-beta>",
  "stats": {
   "range": 2,

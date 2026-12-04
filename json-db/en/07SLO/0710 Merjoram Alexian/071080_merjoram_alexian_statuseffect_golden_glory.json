@@ -2,6 +2,8 @@
  "id": "071080",
  "name": "Golden Glory",
  "category": "Status Effect",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "origin_crest": "<red-diamond>",
  "produced_by": "071005",
  "stats": {

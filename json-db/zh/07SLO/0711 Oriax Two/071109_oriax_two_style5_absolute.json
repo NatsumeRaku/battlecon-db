@@ -3,6 +3,10 @@
  "name": "Absolute",
  "name_zh": "绝对",
  "category": "Style",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0~1",

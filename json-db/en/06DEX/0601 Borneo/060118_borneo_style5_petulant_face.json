@@ -2,6 +2,8 @@
  "id": "060118",
  "name": "Petulant",
  "category": "Style",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

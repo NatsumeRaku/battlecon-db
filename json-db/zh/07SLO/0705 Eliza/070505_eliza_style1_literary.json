@@ -3,6 +3,10 @@
  "name": "Literary",
  "name_zh": "文学",
  "category": "Style",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

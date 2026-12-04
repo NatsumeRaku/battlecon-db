@@ -2,6 +2,8 @@
  "id": "021312",
  "name": "Lunge",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "",
  "stats": {
   "range": "1~3",

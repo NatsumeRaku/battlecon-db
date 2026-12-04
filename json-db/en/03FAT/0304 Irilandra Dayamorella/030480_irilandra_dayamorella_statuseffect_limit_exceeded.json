@@ -2,6 +2,8 @@
  "id": "030480",
  "name": "Limit Exceeded",
  "category": "Status Effect",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "origin_crest": "<star8-alpha>",
  "produced_by": "030404",
  "stats": {},

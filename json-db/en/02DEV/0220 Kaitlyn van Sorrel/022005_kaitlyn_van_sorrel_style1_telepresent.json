@@ -2,6 +2,8 @@
  "id": "022005",
  "name": "Telepresent",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+1~3",

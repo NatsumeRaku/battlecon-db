@@ -1,0 +1,22 @@
+{
+ "id": "240108",
+ "name": "Frost Punishment",
+ "name_zh": "霜罚",
+ "category": "Style",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "推动或拉动 1",
+   "text": "推动或拉动 1"
+  }
+ ],
+ "source": "DIY"
+}

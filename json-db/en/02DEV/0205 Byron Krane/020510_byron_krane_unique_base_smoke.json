@@ -2,6 +2,8 @@
  "id": "020510",
  "name": "Smoke",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~5*",

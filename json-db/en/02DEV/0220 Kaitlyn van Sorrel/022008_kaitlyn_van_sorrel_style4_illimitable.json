@@ -2,6 +2,8 @@
  "id": "022008",
  "name": "Illimitable",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+2~5",

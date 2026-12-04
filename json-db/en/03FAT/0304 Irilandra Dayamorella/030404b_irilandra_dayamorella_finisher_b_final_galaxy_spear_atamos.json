@@ -2,6 +2,8 @@
  "id": "030404b",
  "name": "Final Galaxy Spear Atamos",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "3~6",

@@ -2,6 +2,8 @@
  "id": "060199",
  "name": "Borneo",
  "category": "Noncard Component",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

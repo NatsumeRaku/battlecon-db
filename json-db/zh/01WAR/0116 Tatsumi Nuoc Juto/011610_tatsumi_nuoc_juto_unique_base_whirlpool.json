@@ -1,0 +1,41 @@
+{
+ "id": "011610",
+ "name": "Whirlpool",
+ "name_zh": "漩涡",
+ "category": "Unique Base",
+ "category_zh": "",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Push or Pull 1 towards Juto",
+   "text": "<g-b>开始：</g-b>朝<i-sb>朱托</i-sb>推动或拉动 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>后置，可选：</bl-b>前进或后退 1-2。",
+   "optional": true
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Shift Juto 1-2",
+   "text": "<bl-b>后置，可选：</bl-b>转移<i-sb>朱托</i-sb> 1-2。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

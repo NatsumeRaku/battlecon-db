@@ -1,0 +1,22 @@
+{
+ "id": "210410",
+ "name": "Finale",
+ "name_zh": "终式",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 5,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Enter Calm.",
+   "text": "进入<i-sb>平静</i-sb>。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

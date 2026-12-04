@@ -1,0 +1,30 @@
+{
+ "id": "240111b",
+ "name": "Prayer Form",
+ "name_zh": "<i-sb>预求</i-sb>身",
+ "category": "Form",
+ "series": "WWA",
+ "series_zh": "鸣潮",
+ "series_full": "Wuthering Waves",
+ "series_full_zh": "鸣潮",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "你的攻击+1 威力。",
+   "text": "你的攻击<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "240111"
+ },
+ "source": "DIY"
+}

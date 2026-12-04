@@ -1,0 +1,32 @@
+{
+ "id": "2401",
+ "name": "Hiyuki",
+ "name_zh": "绯雪",
+ "category": "Fighter",
+ "source": "DIY",
+ "unique_ability": "Blade Return",
+ "unique_ability_zh": "<i-sb>归刃</i-sb>",
+ "mechanic_summary": "Hiyuki has 3 <i-sb>Blade Return</i-sb>, starting with 0 and up to 3: consume all to start, Regain 1 on Hit, and spend <i-sb>3 Blade Return</i-sb> to trigger Frostbite or gain +2 Power. Her Finisher beta spends all <i-sb>Blade Return</i-sb> for a burst. <i-sb>Eternal Form</i-sb>/<i-sb>Prayer Form</i-sb> is a two-sided Form card; <i-sb>Prayer Form</i-sb> gives +1 Power. Her Unique Base <i-sb>Prayer</i-sb> switches stance.",
+ "special_mechanic": "Blade Return",
+ "special_mechanic_zh": "<i-sb>归刃</i-sb>",
+ "full_name": "Hiyuki",
+ "full_name_zh": "绯雪",
+ "title": "Frost Blade Returns to One",
+ "title_zh": "霜刃归一",
+ "fighting_styles": "Mage",
+ "level": "Advanced",
+ "component_list": [
+  "240101b",
+  "240104",
+  "240104b",
+  "240105",
+  "240106",
+  "240107",
+  "240108",
+  "240109",
+  "240110",
+  "240111",
+  "240111b",
+  "240180"
+ ]
+}

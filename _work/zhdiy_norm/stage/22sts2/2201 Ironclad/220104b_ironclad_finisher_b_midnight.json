@@ -1,0 +1,26 @@
+{
+ "id": "220104b",
+ "name": "Midnight",
+ "name_zh": "午夜",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": "X",
+  "priority": "1<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "消耗全部余烬,每 1 余烬就 +4 威力(至多 +12 威力);女巫之刻。",
+   "text": "消耗全部余烬,每 1 余烬就 <i-sb>+4 威力</i-sb><i>(至多 +12 威力)</i>;女巫之刻。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "220104"
+ },
+ "source": "DIY-工坊v2"
+}

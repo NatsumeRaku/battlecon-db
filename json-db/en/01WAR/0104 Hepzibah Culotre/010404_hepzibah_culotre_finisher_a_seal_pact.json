@@ -2,6 +2,8 @@
  "id": "010404",
  "name": "Seal the Pact",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "N/A",

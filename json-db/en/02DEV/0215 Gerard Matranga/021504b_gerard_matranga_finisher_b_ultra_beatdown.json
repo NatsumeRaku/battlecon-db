@@ -2,6 +2,8 @@
  "id": "021504b",
  "name": "Ultra Beatdown",
  "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1~3",

@@ -1,0 +1,19 @@
+{
+ "id": "031011",
+ "name": "Draw 1",
+ "category": "Draw Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Life and power, intertwined.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 1",
+   "text": "<draw> = 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -3,6 +3,10 @@
  "name": "Wall",
  "name_zh": "墙",
  "category": "Unique Base",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

@@ -2,6 +2,8 @@
  "id": "050609",
  "name": "Strange",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+1~2",

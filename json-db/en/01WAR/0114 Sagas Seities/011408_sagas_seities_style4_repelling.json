@@ -1,0 +1,24 @@
+{
+ "id": "011408",
+ "name": "Repelling",
+ "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend Mirror for Push 1 and the Opponent cannot enter spaces adjacent to you",
+   "text": "<g-b>Start, Optional:</g-b> Spend <i>Mirror</i> for Push 1 and the Opponent cannot enter spaces adjacent to you.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

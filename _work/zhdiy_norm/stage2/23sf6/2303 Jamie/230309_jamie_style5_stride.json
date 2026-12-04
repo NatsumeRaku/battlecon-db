@@ -1,0 +1,28 @@
+{
+ "id": "230309",
+ "name": "Stride",
+ "name_zh": "阔步",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-3.",
+   "text": "前进 1-3。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "4+酒意:面板 +1 威力。",
+   "text": "4+酒意：面板 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

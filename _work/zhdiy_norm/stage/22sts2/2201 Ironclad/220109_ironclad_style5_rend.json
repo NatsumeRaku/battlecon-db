@@ -1,0 +1,34 @@
+{
+ "id": "220109",
+ "name": "Rend",
+ "name_zh": "扯碎",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "前进 1-2[撕裂逼近,v 1.4]。",
+   "text": "前进 1-2[撕裂逼近,v 1.4]。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "本回合你每因削命失去 1 点生命:+1 威力。",
+   "text": "本回合你每因削命失去 1 点生命:<i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "推动 0-1。",
+   "text": "推动 0-1。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

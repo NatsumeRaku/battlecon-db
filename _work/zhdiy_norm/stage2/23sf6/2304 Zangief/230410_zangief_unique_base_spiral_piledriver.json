@@ -1,0 +1,22 @@
+{
+ "id": "230410",
+ "name": "Spiral Piledriver",
+ "name_zh": "螺旋打桩机",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 4,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "对手被自动眩晕。",
+   "text": "对手被自动眩晕。"
+  }
+ ],
+ "source": "DIY"
+}

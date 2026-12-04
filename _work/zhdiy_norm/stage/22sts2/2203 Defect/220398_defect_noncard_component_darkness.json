@@ -1,0 +1,11 @@
+{
+ "id": "220398",
+ "name": "Darkness",
+ "name_zh": "黑暗",
+ "category": "Noncard Component",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 5,
+ "effects": [],
+ "source": "DIY-工坊v2"
+}

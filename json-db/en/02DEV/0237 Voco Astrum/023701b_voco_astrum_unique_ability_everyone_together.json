@@ -2,6 +2,8 @@
  "id": "023701b",
  "name": "Everyone Together Now!",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

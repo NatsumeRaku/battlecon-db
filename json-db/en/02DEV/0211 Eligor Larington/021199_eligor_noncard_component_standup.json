@@ -2,6 +2,8 @@
  "id": "021199",
  "name": "Eligor",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

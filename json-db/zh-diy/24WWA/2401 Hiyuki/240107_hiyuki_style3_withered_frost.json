@@ -1,0 +1,26 @@
+{
+ "id": "240107",
+ "name": "Withered Frost",
+ "name_zh": "枯霜",
+ "category": "Style",
+ "series": "WWA",
+ "series_zh": "鸣潮",
+ "series_full": "Wuthering Waves",
+ "series_full_zh": "鸣潮",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "there are 3 <i-sb>Blade Return</i-sb> in your supply",
+   "effect": "支付 3 归刃:本攻击+2 威力。",
+   "text": "支付 <i-sb>3 归刃</i-sb>：本攻击<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

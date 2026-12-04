@@ -1,0 +1,32 @@
+{
+ "id": "220606",
+ "name": "Leap Shot",
+ "name_zh": "跳射",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2.",
+   "text": "前进或后退 1-2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "推动 0-1。",
+   "text": "推动 0-1。"
+  }
+ ],
+ "source": "DIY"
+}

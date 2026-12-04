@@ -1,0 +1,15 @@
+{
+ "id": "220298",
+ "name": "Poison",
+ "name_zh": "毒素",
+ "category": "Noncard Component",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "kind": "Counter",
+ "shape": "Pentagon",
+ "count": 6,
+ "effects": [],
+ "source": "DIY"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "022211",
+ "name": "Borneo",
+ "name_zh": "婆罗",
+ "category": "Familiar Card",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "",
+ "stats": {
+  "priority": "+0<initiative>"
+ },
+ "blood_cost": 2,
+ "flavor": "「我能想到一件你会派上用场的事……」",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Trash this for +2 Blood",
+   "text": "<o-b>投注：</o-b>移除本使魔来获得 <i-sb>+2 鲜血</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

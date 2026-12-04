@@ -2,6 +2,8 @@
  "id": "050408",
  "name": "Serious",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

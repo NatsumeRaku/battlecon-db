@@ -1,0 +1,26 @@
+{
+ "id": "230104b",
+ "name": "Pale Rider",
+ "name_zh": "苍白骑士",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~5",
+  "power": 7,
+  "priority": 5,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "眩晕对手;若生命≤初始 1/4:改为 +4 威力。",
+   "text": "眩晕对手；若生命≤初始 1/4：改为 <i-sb>+4 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "230104"
+ },
+ "source": "DIY"
+}

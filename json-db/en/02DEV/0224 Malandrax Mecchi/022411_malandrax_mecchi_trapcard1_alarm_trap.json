@@ -2,6 +2,8 @@
  "id": "022411",
  "name": "Alarm Trap",
  "category": "Trap Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "stats": {},
  "flavor": "\"I predicted this would come in handy!\"",
  "effects": [

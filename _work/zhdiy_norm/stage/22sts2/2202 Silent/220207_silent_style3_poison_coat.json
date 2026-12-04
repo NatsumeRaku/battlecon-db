@@ -1,0 +1,22 @@
+{
+ "id": "220207",
+ "name": "Poison Coat",
+ "name_zh": "涂毒",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "本次攻击未被护甲与韧性减免的伤害,转化为你等量的毒素。",
+   "text": "本次攻击未被护甲与韧性减免的伤害,转化为你等量的<i-sb>毒素</i-sb>。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

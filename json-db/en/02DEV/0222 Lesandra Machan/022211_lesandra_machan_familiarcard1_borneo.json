@@ -1,0 +1,22 @@
+{
+ "id": "022211",
+ "name": "Borneo",
+ "category": "Familiar Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "priority": "+0<initiative>"
+ },
+ "blood_cost": 2,
+ "flavor": "\"I can think of one thing you'll be useful for...\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Trash this for +2 Blood",
+   "text": "<o-b>Ante:</o-b> Trash this for <i-sb>+2 Blood</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

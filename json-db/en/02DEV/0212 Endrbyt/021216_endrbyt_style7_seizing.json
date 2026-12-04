@@ -2,6 +2,8 @@
  "id": "021216",
  "name": "Seizing",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<purple-heart>",
  "stats": {
   "range": "+1~2",

@@ -2,6 +2,8 @@
  "id": "040101b",
  "name": "DAMAGE CONTROL",
  "category": "Unique Ability",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "effects": [
   {
    "timing": "Setup",

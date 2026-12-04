@@ -2,6 +2,8 @@
  "id": "070607",
  "name": "Pure Evil",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~1",

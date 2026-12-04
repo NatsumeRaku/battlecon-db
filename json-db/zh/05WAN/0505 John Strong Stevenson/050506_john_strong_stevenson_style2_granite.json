@@ -1,0 +1,33 @@
+{
+ "id": "050506",
+ "name": "Granite",
+ "name_zh": "花岗岩[待核]",
+ "category": "Style",
+ "category_zh": "",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Stun Immunity if you have not moved this beat",
+   "text": "<p-b>当你被命中时，</p-b>若你本回合未移动，则 <b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>后置：</bl-b>前进 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

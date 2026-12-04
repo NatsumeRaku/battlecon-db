@@ -2,6 +2,8 @@
  "id": "021905",
  "name": "Burrowing",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

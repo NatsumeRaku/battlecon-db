@@ -1,0 +1,28 @@
+{
+ "id": "230109",
+ "name": "Revenge",
+ "name_zh": "复仇",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2.",
+   "text": "前进 1-2。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "后退 0-1。",
+   "text": "后退 0-1。"
+  }
+ ],
+ "source": "DIY"
+}

@@ -2,6 +2,8 @@
  "id": "022101b",
  "name": "Hunting Pack",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

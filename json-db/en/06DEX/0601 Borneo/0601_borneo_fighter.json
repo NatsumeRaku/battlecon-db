@@ -2,6 +2,8 @@
  "id": "0601",
  "name": "Borneo",
  "category": "Fighter",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Oddly Familiar",
  "mechanic_summary": "Uses 7 Unique Bases from other fighters in Devastation of Indines; added to hand at setup, no Standard Bases.",

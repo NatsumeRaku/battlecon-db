@@ -3,6 +3,10 @@
  "name": "BLUE DRAGON'S FROZEN CLAW",
  "name_zh": "青龙冰爪",
  "category": "Finisher",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "crest": "<star8-beta>",
  "stats": {
   "range": "N/A",

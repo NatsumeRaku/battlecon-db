@@ -2,6 +2,8 @@
  "id": "022811",
  "name": "Metamagical",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0~X",

@@ -1,0 +1,19 @@
+{
+ "id": "250108",
+ "name": "Snipe",
+ "name_zh": "狙杀",
+ "category": "Style",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+3",
+  "priority": "-3",
+  "guard": "+0"
+ },
+ "effects": [],
+ "source": "DIY"
+}

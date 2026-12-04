@@ -3,6 +3,10 @@
  "name": "Warhammer",
  "name_zh": "战锤",
  "category": "Unique Base",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

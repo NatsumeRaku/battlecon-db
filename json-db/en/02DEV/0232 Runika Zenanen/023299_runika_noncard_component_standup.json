@@ -2,6 +2,8 @@
  "id": "023299",
  "name": "Runika",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

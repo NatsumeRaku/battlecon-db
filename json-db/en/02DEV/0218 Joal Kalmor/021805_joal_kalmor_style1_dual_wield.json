@@ -2,6 +2,8 @@
  "id": "021805",
  "name": "Dual Wield",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

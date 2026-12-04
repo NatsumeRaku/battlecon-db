@@ -1,0 +1,26 @@
+{
+ "id": "210308",
+ "name": "Amplify",
+ "name_zh": "增幅",
+ "category": "Style",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Regain 1 Focus.",
+   "text": "回收 1 集中。"
+  }
+ ],
+ "source": "DIY"
+}

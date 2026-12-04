@@ -2,6 +2,8 @@
  "id": "020101b",
  "name": "Crystal Gaze",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

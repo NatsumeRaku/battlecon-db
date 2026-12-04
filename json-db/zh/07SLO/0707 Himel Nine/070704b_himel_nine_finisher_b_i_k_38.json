@@ -1,0 +1,28 @@
+{
+ "id": "070704b",
+ "name": "I.K.38",
+ "name_zh": "I.K. 38",
+ "category": "Finisher",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~6",
+  "power": 38,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "「这家伙几乎能干掉任何人。但我现在想的是你。我希望你已经做好了心理准备，说完了最后的遗言。因为一旦我发射这一发，就完了。没有机会了。因为你会死。砰。完蛋。没了。啥都不剩……好吧，这就来了。」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Vulnerable",
+   "text": "<b>脆弱</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

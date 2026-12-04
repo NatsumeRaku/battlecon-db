@@ -3,6 +3,10 @@
  "name": "Haunted",
  "name_zh": "闹鬼",
  "category": "Style",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+1~2",

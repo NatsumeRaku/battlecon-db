@@ -2,6 +2,8 @@
  "id": "070913",
  "name": "Ruby Shackle",
  "category": "Shackle Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {},
  "flavor": {

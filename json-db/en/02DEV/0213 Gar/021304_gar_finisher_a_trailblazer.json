@@ -2,6 +2,8 @@
  "id": "021304",
  "name": "Trailblazer",
  "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~4",

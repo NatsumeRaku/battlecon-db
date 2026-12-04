@@ -2,6 +2,8 @@
  "id": "0207",
  "name": "Cesar",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "\"I will not waver.\"",
  "source": "Official Card",
  "unique_ability": "Threat Level",

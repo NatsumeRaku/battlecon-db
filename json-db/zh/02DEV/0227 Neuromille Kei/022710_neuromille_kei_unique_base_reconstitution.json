@@ -1,8 +1,12 @@
 {
  "id": "022710",
  "name": "Reconstitution",
- "name_zh": "重组",
+ "name_zh": "重构",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~4*",

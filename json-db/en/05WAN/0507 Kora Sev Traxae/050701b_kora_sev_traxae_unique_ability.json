@@ -2,6 +2,8 @@
  "id": "050701b",
  "name": "DESERT'S EMBRACE",
  "category": "Unique Ability",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "effects": [
   {
    "timing": "Setup",

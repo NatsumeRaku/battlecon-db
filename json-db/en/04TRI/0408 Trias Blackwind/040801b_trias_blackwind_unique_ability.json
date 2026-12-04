@@ -2,6 +2,8 @@
  "id": "040801b",
  "name": "EMBELLISH",
  "category": "Unique Ability",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "effects": [
   {
    "timing": "Setup",

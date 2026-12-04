@@ -1,0 +1,39 @@
+{
+ "id": "220401b",
+ "name": "King's Sword",
+ "name_zh": "君王之剑",
+ "category": "Unique Ability",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "你拥有 1 剑级;消耗其余剑级。消耗所有辉星。",
+   "text": "你拥有 1 剑级；消耗其余剑级。消耗所有辉星。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "剑级:1 枚=你的所有攻击 +1 威力;2 枚=+1 威力,+0~1 距离,每回合首次你受到伤害时:护甲 1;3 枚=+2 威力,+0~1 距离,每回合首次受伤护甲 1,+0速度。",
+   "text": "剑级：1 枚=你的所有攻击 <i-sb>+1 威力</i-sb>；2 枚=<i-sb>+1 威力</i-sb>，<i-sb>+0~1 距离</i-sb>，每回合首次你受到伤害时：<b>护甲 1</b>；3 枚=<i-sb>+2 威力</i-sb>，<i-sb>+0~1 距离</i-sb>，每回合首次受伤<b>护甲 1</b>，+0<initiative>速度。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "回收 1 辉星。",
+   "text": "回收 1 辉星。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "支付 2 辉星,回收 1 剑级(3 级后改为恢复 2 生命)",
+   "text": "支付 2 辉星，回收 1 剑级<i>(3 级后改为恢复 2 生命)</i>"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Regent has up to 3 Sword Rank counters, starting at 1. 1 counter: attacks +1 Power. 2 counters: +1 Power, Range +0~1, and Armor 1 the first time he takes damage each beat. 3 counters: +2 Power, Range +0~1, Armor 1, +0 Priority. Radiant Star max 5, starting at 0: Regain 1 at End. Limited Ante: spend 2 Radiant Star to Regain 1 Sword Rank (once at rank 3, restore 2 Life instead)."
+}

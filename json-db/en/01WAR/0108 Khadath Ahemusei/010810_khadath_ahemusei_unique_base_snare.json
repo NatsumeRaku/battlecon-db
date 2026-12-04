@@ -2,6 +2,8 @@
  "id": "010810",
  "name": "Snare",
  "category": "Unique Base",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "X",

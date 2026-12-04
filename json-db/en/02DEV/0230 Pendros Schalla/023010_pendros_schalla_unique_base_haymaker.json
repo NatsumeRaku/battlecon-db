@@ -2,6 +2,8 @@
  "id": "023010",
  "name": "Haymaker",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": 1,

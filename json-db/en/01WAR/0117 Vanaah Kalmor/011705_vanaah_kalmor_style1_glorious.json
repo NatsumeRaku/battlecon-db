@@ -2,6 +2,8 @@
  "id": "011705",
  "name": "Glorious",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

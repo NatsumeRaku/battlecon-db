@@ -1,0 +1,13 @@
+{
+ "id": "050611",
+ "name": "Button",
+ "category": "Function Card",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "",
+ "stats": {
+  "power": "+2"
+ },
+ "flavor": "\"Don't push that carelessly.\"",
+ "source": "Official Card (TTS Mod)"
+}

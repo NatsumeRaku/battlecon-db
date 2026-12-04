@@ -1,0 +1,24 @@
+{
+ "id": "070704b",
+ "name": "I.K.38",
+ "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~6",
+  "power": 38,
+  "priority": "0<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"THIS BAD BOY WILL KILL PRETTY MUCH ANYBODY. BUT I'M THINKING SPECIFICALLY YOU. I HOPE THAT YOU'VE MADE YOUR PEACE AND SAID YOUR FINAL WORDS. BECAUSE ONCE I LAUNCH THIS ONE, THAT'S IT. THERE'S NO MORE OPPORTUNITY TO DO THAT. BECAUSE YOU'LL BE DEAD. BOOM. TOAST. GONE. NADA... ...WELP, HERE GOES NUTHIN'.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Vulnerable",
+   "text": "<b>Vulnerable</b>"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "220604",
+ "name": "Treble",
+ "name_zh": "高音",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~5",
+  "power": "X",
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X,X=箭矢数×2+2,然后箭矢归零[全箭倾泻]。",
+   "text": "威力+X,X=箭矢数×2+2,然后箭矢归零[全箭倾泻]。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "220604b"
+ },
+ "source": "DIY-工坊v2"
+}

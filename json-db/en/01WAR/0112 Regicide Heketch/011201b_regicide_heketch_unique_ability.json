@@ -2,6 +2,8 @@
  "id": "011201b",
  "name": "Shadowstep",
  "category": "Unique Ability",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "effects": [
   {
    "timing": "Setup",

@@ -1,0 +1,39 @@
+{
+ "id": "021509",
+ "name": "Avaricious",
+ "name_zh": "贪婪",
+ "category": "Style",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "If you have more Gold than active Mercenaries, +1 Power. Otherwise, +1 Priority",
+   "text": "<gy-b>展示：</gy-b>若你拥有比生效<i-sb>佣兵</i-sb>数量更多的<i-sb>金币</i-sb>，<i-sb>+1 威力</i-sb>。否则，<i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<g-b>开始：</g-b>前进 1。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 Gold",
+   "text": "<r-b>命中：</r-b>回收 2 <i-sb>金币</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

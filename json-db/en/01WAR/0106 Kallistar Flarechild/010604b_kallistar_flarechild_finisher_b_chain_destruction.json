@@ -2,6 +2,8 @@
  "id": "010604b",
  "name": "Chain of Destruction",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "4~6",

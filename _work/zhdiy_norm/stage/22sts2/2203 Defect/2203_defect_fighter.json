@@ -1,0 +1,30 @@
+{
+ "id": "2203",
+ "name": "Defect",
+ "name_zh": "机煲",
+ "category": "Fighter",
+ "source": "DIY-工坊v2",
+ "unique_ability": "Fuel Core",
+ "unique_ability_zh": "燃料核心",
+ "mechanic_summary": "3球槽+供给区(闪电×2/冰霜×2/黑暗×2/玻璃×2);初始生成1闪电1冰霜;开始结算每球(闪电=对手削命1/冰霜=护甲1/黑暗=计数+1/玻璃=上述翻倍);生成/激发/触发关键词;投注激发1球+投注消耗1张手牌中的风格牌:获得1能量,或弃牌堆最早风格牌提前1回合回手;集中至多3;黑暗计数物至多5;玻璃球碎裂移除",
+ "special_mechanic": "Fuel Core",
+ "special_mechanic_zh": "燃料核心",
+ "full_name": "The Defect",
+ "full_name_zh": "机煲",
+ "title": "Echo Form",
+ "title_zh": "回响形态",
+ "fighting_styles": "Mage",
+ "level": "Advanced",
+ "component_list": [
+  "220301b",
+  "220304",
+  "220304b",
+  "220305",
+  "220306",
+  "220307",
+  "220308",
+  "220309",
+  "220310",
+  "220398"
+ ]
+}

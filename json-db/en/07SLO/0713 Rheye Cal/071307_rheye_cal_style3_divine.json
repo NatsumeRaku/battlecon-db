@@ -2,6 +2,8 @@
  "id": "071307",
  "name": "Divine",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+1~2",

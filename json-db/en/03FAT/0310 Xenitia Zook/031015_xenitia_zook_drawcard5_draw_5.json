@@ -1,0 +1,19 @@
+{
+ "id": "031015",
+ "name": "Draw 5",
+ "category": "Draw Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"Do I dare it? Has my life become merely a weapon?\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 5",
+   "text": "<draw> = 5."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

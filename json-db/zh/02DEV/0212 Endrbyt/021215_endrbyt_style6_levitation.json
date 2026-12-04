@@ -3,6 +3,10 @@
  "name": "Levitation",
  "name_zh": "悬浮",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<black-spade>",
  "stats": {
   "range": "+0",

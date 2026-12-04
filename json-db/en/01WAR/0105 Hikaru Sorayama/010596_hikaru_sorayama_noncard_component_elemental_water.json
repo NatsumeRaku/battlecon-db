@@ -2,6 +2,8 @@
  "id": "010596",
  "name": "Elemental Water",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 1,

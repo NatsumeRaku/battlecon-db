@@ -1,0 +1,31 @@
+{
+ "id": "070711",
+ "name": "Invincible",
+ "category": "Form",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"YOU FOOL! I'M LITERALLY INVINCIBLE!\"",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you Advance or Retreat or the Opponent Advances past you",
+   "effect": "Become Exposed",
+   "text": "<p-b>When you Advance or Retreat or the Opponent Advances past you,</p-b> become <i-sb>Exposed</i-sb>.",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "When",
+   "condition": "you would take more than 1 damage",
+   "effect": "Take 1 damage instead",
+   "text": "<p-b>When you would take more than 1 damage,</p-b> take 1 damage instead.",
+   "background": "Gray Bar"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070711b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

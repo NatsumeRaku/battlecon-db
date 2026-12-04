@@ -3,6 +3,10 @@
  "name": "Sacred",
  "name_zh": "圣洁",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0~1",
@@ -15,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 3+",
-   "text": "回避距离 3+的攻击。"
+   "text": "<b>回避在距离</b><i-sb>3+</i-sb><b>的攻击。</b>"
   }
  ],
  "source": "Official Card"

@@ -1,0 +1,29 @@
+{
+ "id": "050409",
+ "name": "Athletic",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>Before:</bl-b> Advance 1."
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 0-X. X is the number of cards in the Geas Pile",
+   "text": "<r-b>Hit:</r-b> Push or Pull 0-X. X is the number of cards in the <i-sb>Geas Pile</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

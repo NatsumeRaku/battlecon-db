@@ -1,0 +1,23 @@
+{
+ "id": "050708",
+ "name": "Poisonous",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+2 Priority per held Thorn",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+2 Priority</i-sb> per held <i-sb>Thorn</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

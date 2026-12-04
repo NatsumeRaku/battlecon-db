@@ -1,0 +1,19 @@
+{
+ "id": "250105",
+ "name": "Quickdraw",
+ "name_zh": "快枪",
+ "category": "Style",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [],
+ "source": "DIY"
+}

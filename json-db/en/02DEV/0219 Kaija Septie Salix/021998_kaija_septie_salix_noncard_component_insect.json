@@ -2,6 +2,8 @@
  "id": "021998",
  "name": "Insect",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 7,

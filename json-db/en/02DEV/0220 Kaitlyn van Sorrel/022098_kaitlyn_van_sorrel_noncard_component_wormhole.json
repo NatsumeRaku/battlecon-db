@@ -2,6 +2,8 @@
  "id": "022098",
  "name": "Wormhole",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 3,

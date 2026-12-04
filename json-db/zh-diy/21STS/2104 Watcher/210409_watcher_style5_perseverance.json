@@ -1,0 +1,26 @@
+{
+ "id": "210409",
+ "name": "Perseverance",
+ "name_zh": "坚忍",
+ "category": "Style",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>护甲 1</b>"
+  }
+ ],
+ "source": "DIY"
+}

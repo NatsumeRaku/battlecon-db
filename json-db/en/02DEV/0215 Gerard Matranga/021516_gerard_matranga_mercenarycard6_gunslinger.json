@@ -1,0 +1,21 @@
+{
+ "id": "021516",
+ "name": "Gunslinger",
+ "category": "Mercenary Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "gold_cost": 2
+ },
+ "flavor": "\"Come on! Come on! Ha ha ha! Let's see you dance!\"",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 3 Gold to Push or Pull 1",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>3 Gold</i-sb> to Push or Pull 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

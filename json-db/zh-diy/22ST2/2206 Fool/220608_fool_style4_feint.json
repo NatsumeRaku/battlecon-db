@@ -1,0 +1,26 @@
+{
+ "id": "220608",
+ "name": "Feint",
+ "name_zh": "佯攻",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "公开宣言本回合谁先手(记录在案);揭示后:猜中回收 1 喜悦,猜错回收 1 悲伤[塔罗读心]。",
+   "text": "公开宣言本回合谁先手<i>(记录在案)</i>；揭示后：猜中回收 1 喜悦，猜错回收 1 悲伤[塔罗读心]。"
+  }
+ ],
+ "source": "DIY"
+}

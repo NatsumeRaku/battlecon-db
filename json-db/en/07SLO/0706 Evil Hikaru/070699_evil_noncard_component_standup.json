@@ -2,6 +2,8 @@
  "id": "070699",
  "name": "Evil Hikaru",
  "category": "Noncard Component",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

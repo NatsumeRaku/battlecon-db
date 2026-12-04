@@ -2,6 +2,8 @@
  "id": "071004",
  "name": "Foehammer",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~2",

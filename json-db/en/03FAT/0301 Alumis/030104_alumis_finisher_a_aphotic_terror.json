@@ -2,6 +2,8 @@
  "id": "030104",
  "name": "Aphotic Terror",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~6",

@@ -1,0 +1,69 @@
+{
+ "id": "220301b",
+ "name": "Fuel Core",
+ "name_zh": "燃料核心",
+ "category": "Unique Ability",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "你有 3 球槽(位置无关,至多同时持有 3 球)与球供应区:闪电×2、冰霜×2、黑暗×2、玻璃×2(每型 2 枚=终身供给,消耗区不可回收;玻璃球碎裂移除游戏同此)。",
+   "text": "你有 3 球槽<i>(位置无关，至多同时持有 3 球)</i>与球供应区：闪电×2、冰霜×2、黑暗×2、玻璃×2<i>(每型 2 枚=终身供给，消耗区不可回收；玻璃球碎裂移除游戏同此)</i>。"
+  },
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "将所有球放在供应区。生成 1 闪电球,1 冰霜球。",
+   "text": "将所有球放在供应区。生成 1 闪电球，1 冰霜球。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "结算每个球槽中球的效果(顺序无关):闪电球=对手削命 1;冰霜球=护甲 1;黑暗球=黑暗计数物 +1;玻璃球=上述效果翻倍。",
+   "text": "结算每个球槽中球的效果<i>(顺序无关)</i>：闪电球=对手<b>削命 1</b>；冰霜球=<b>护甲 1</b>；黑暗球=黑暗计数物 +1；玻璃球=上述效果翻倍。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "生成:将供应区 1 球放入空槽。若无法做到,先激发 1 球。",
+   "text": "生成：将供应区 1 球放入空槽。若无法做到，先激发 1 球。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "激发:结算对应效果两次,消耗该球。触发=仅结算对应效果,不消耗(线圈)。",
+   "text": "激发：结算对应效果两次，消耗该球。触发=仅结算对应效果，不消耗<i>(线圈)</i>。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "你可激发 1 个球(由你选择哪个球)。",
+   "text": "你可激发 1 个球<i>(由你选择哪个球)</i>。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "消耗 1 张手牌中的风格牌:获得 1 能量,或弃牌堆中最早的风格牌提前 1 回合回手。",
+   "text": "消耗 1 张手牌中的风格牌：获得 1 能量，或弃牌堆中最早的风格牌提前 1 回合回手。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "集中(至多 3,开局 0):所有球效果数值+集中数;黑暗计数物(至多 5,开局 0):由黑暗球累积;投注激发黑暗球=按当前数量削命后归零。",
+   "text": "集中<i>(至多 3，开局 0)</i>：所有球效果数值+集中数；黑暗计数物<i>(至多 5，开局 0)</i>：由黑暗球累积；投注激发黑暗球=按当前数量削命后归零。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "玻璃球特性:每个结束阶段或它被激发时碎裂(移除游戏,不可回收)——供给仅 2 枚。",
+   "text": "玻璃球特性：每个结束阶段或它被激发时碎裂<i>(移除游戏，不可回收)</i>——供给仅 2 枚。"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Defect has 3 orb slots and a supply zone (2 Lightning, 2 Frost, 2 Dark, 2 Glass). He starts by generating 1 Lightning and 1 Frost. Orbs resolve at Start (Lightning: the Opponent takes Chip 1; Frost: Armor 1; Dark: +1 counter; Glass: double the above). Generate, evoke and trigger are keywords. Ante to evoke 1 orb plus ante to consume 1 Style card from hand: gain 1 Energy, or return the earliest Style card in the discard pile to hand 1 beat early. Focus max 3; Dark counters max 5; Glass orbs shatter and are removed."
+}

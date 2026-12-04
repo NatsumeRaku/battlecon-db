@@ -3,6 +3,10 @@
  "name": "Wall Spike Trap",
  "name_zh": "墙针陷阱",
  "category": "Trap Card",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "stats": {},
  "flavor": "「也许现在你明白我的意思了……」",
  "effects": [

@@ -1,0 +1,30 @@
+{
+ "id": "2102",
+ "name": "Silent",
+ "name_zh": "先古·静默猎手",
+ "category": "Fighter",
+ "source": "DIY-工坊v2",
+ "unique_ability": "致命<i-sb>毒素</i-sb> [待核]",
+ "unique_ability_zh": "致命<i-sb>毒素</i-sb>",
+ "mechanic_summary": "你至多<i-sb>6 毒素</i-sb>计数物;【结束】对手受到削命X,X=你<i-sb>毒素</i-sb>数;然后移除<i-sb>1 毒素</i-sb>;风格与专属可获得<i-sb>毒素</i-sb>;部分效果视<i-sb>毒素</i-sb>数量加成",
+ "special_mechanic": "Deadly Poison",
+ "special_mechanic_zh": "致命<i-sb>毒素</i-sb>",
+ "full_name": "The Silent",
+ "full_name_zh": "先古·静默猎手",
+ "title": "Deadly Poison",
+ "title_zh": "致命<i-sb>毒素</i-sb>",
+ "fighting_styles": "Disruptor",
+ "level": "Intermediate",
+ "component_list": [
+  "210201b",
+  "210204",
+  "210204b",
+  "210205",
+  "210206",
+  "210207",
+  "210208",
+  "210209",
+  "210210",
+  "210298"
+ ]
+}

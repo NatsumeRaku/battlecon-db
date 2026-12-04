@@ -2,6 +2,8 @@
  "id": "040408",
  "name": "Staggering",
  "category": "Style",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

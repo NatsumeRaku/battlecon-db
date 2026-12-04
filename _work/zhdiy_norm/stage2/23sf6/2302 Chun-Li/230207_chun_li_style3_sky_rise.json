@@ -1,0 +1,22 @@
+{
+ "id": "230207",
+ "name": "Sky Rise",
+ "name_zh": "天升",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "流水时:+1 威力,+0速度。",
+   "text": "流水时：<i-sb>+1 威力</i-sb>，+0<initiative>速度。"
+  }
+ ],
+ "source": "DIY"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "210406",
+ "name": "Concentration",
+ "name_zh": "凝神",
+ "category": "Style",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Enter Calm.",
+   "text": "进入<i-sb>平静</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1-2.",
+   "text": "后退 1-2。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 1",
+   "text": "<b>护甲 1</b>"
+  }
+ ],
+ "source": "DIY"
+}

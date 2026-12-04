@@ -2,6 +2,8 @@
  "id": "0209",
  "name": "Clive",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "I can fix that!",
  "source": "Official Card",
  "unique_ability": "Modular Systems",
@@ -23,10 +25,12 @@
   "020910",
   "020911",
   "020912",
+  "020913",
   "020914",
   "020915",
   "020916",
   "020917",
+  "020918",
   "020999"
  ]
 }

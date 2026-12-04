@@ -1,0 +1,40 @@
+{
+ "id": "070707",
+ "name": "Detonation",
+ "name_zh": "起爆",
+ "category": "Style",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "Invincible",
+   "effect": "+2 Power and become Exposed",
+   "text": "<g-b>开始，无敌，可选：</g-b><i-sb>+2 威力</i-sb> 并变为<i-sb>暴露</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 3",
+   "text": "<r-b>命中：</r-b>推动 3。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Suffer damage equal to your Power if you were hit. Otherwise, suffer Chip 2",
+   "text": "<bl-b>后置：</bl-b>若你被命中，则受到等同于你威力的伤害。否则，受到 <b>削命 2</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

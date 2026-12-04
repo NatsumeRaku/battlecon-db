@@ -2,6 +2,8 @@
  "id": "011199",
  "name": "Magdelina",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

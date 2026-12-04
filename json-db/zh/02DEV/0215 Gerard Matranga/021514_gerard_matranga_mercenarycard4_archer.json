@@ -1,0 +1,25 @@
+{
+ "id": "021514",
+ "name": "Archer",
+ "name_zh": "弓箭手",
+ "category": "Mercenary Card",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "",
+ "stats": {
+  "gold_cost": 3
+ },
+ "flavor": "「你让这一切不费吹灰之力。」",
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "Range 3-4",
+   "effect": "Chip 1",
+   "text": "<bl-b>后置，距离 3-4：</bl-b><b>削命 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

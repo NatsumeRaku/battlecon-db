@@ -2,6 +2,8 @@
  "id": "021301b",
  "name": "The Six Paths",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

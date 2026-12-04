@@ -2,6 +2,8 @@
  "id": "071301b",
  "name": "Sacred Seal",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "effects": [
   {
    "timing": "Setup",

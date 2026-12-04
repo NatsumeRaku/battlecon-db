@@ -1,0 +1,39 @@
+{
+ "id": "022807",
+ "name": "Calamity",
+ "name_zh": "灾祸",
+ "category": "Style",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "3+ Chaos",
+   "effect": "+3 Guard",
+   "text": "<g-b>开始，3+ 混沌：</g-b><i-sb>+3 韧性</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "2+ Chaos",
+   "effect": "Chip 2",
+   "text": "<r-b>命中，2+ 混沌：</r-b><b>削命 2</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "5+ Chaos",
+   "effect": "Ignore Guard",
+   "text": "<r-b>命中，5+ 混沌：</r-b><b>无视韧性</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

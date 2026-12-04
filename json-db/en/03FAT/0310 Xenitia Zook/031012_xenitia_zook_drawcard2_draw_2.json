@@ -1,0 +1,19 @@
+{
+ "id": "031012",
+ "name": "Draw 2",
+ "category": "Draw Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"As the heart beats, life springs forth.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 2",
+   "text": "<draw> = 2."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

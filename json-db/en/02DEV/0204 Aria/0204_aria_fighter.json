@@ -2,6 +2,8 @@
  "id": "0204",
  "name": "Aria",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "\"As it turns out, they all have lasers too!\"",
  "source": "Official Card",
  "unique_ability": "Support Droids",

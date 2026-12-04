@@ -1,0 +1,22 @@
+{
+ "id": "220607",
+ "name": "Echo",
+ "name_zh": "回响",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "you did not Hit this beat",
+   "effect": "回收 1 箭矢[捡箭保险]。",
+   "text": "回收 1 箭矢[捡箭保险]。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

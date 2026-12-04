@@ -2,6 +2,8 @@
  "id": "021705",
  "name": "Diffuse",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+2~4",

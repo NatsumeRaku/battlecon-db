@@ -1,0 +1,33 @@
+{
+ "id": "2104",
+ "name": "Watcher",
+ "name_zh": "先古·观者",
+ "category": "Fighter",
+ "source": "DIY-工坊v2",
+ "unique_ability": "<i-sb>无极姿态</i-sb> [待核]",
+ "unique_ability_zh": "<i-sb>无极姿态</i-sb>",
+ "mechanic_summary": "<i-sb>无极姿态</i-sb>为双面形态牌(<i-sb>平静</i-sb>/<i-sb>愤怒</i-sb>),开局<i-sb>平静</i-sb>面朝上,<i-sb>奇迹</i-sb>(至多3,开局1);<i-sb>平静</i-sb>:无效果,【展示】若离开<i-sb>平静</i-sb>获得1能量,【结束】若<i-sb>平静</i-sb>回收<i-sb>1 奇迹</i-sb>(至多3);<i-sb>愤怒</i-sb>:+X威力(X是你实际的威力),你受到的伤害翻倍;【投注】消耗<i-sb>3 奇迹</i-sb>变为<i-sb>神格</i-sb>(<i-sb>神格</i-sb>牌正面朝上,<i-sb>无极姿态</i-sb>自动停用):+2X威力(X是你实际的威力),结束变为<i-sb>平静</i-sb>(未命中额外+1能量);终结技α面可不消耗<i-sb>奇迹</i-sb>变为<i-sb>神格</i-sb>",
+ "special_mechanic": "Nirvana Stance",
+ "special_mechanic_zh": "<i-sb>无极姿态</i-sb>",
+ "full_name": "The Watcher",
+ "full_name_zh": "先古·观者",
+ "title": "Flowing Cloud Sleeves",
+ "title_zh": "流云飞袖",
+ "fighting_styles": "Brawler",
+ "level": "Advanced",
+ "component_list": [
+  "210401b",
+  "210404",
+  "210404b",
+  "210405",
+  "210406",
+  "210407",
+  "210408",
+  "210409",
+  "210410",
+  "210411",
+  "210411b",
+  "210412",
+  "210412b"
+ ]
+}

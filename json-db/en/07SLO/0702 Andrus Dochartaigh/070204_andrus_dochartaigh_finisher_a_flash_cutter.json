@@ -2,6 +2,8 @@
  "id": "070204",
  "name": "Flash Cutter",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~2",

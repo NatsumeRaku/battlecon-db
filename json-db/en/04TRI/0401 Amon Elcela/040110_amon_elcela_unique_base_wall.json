@@ -2,6 +2,8 @@
  "id": "040110",
  "name": "Wall",
  "category": "Unique Base",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

@@ -1,0 +1,29 @@
+{
+ "id": "2204",
+ "name": "Regent",
+ "name_zh": "储君",
+ "category": "Fighter",
+ "source": "DIY-工坊v2",
+ "unique_ability": "King's Sword",
+ "unique_ability_zh": "君王之剑",
+ "mechanic_summary": "剑级指示物至多3(开局1):1枚=攻击+1威力;2枚=+1威力,距离+0~1,每回合首次受伤护甲1;3枚=+2威力,距离+0~1,护甲1,+0 速度;辉星至多5(开局0):结束回收1;【限定投注】消耗2辉星,回收1剑级(3级后改为恢复2生命)",
+ "special_mechanic": "King's Sword",
+ "special_mechanic_zh": "君王之剑",
+ "full_name": "The Regent",
+ "full_name_zh": "储君",
+ "title": "Void Form",
+ "title_zh": "虚空形态",
+ "fighting_styles": "Mage",
+ "level": "Advanced",
+ "component_list": [
+  "220401b",
+  "220404",
+  "220404b",
+  "220405",
+  "220406",
+  "220407",
+  "220408",
+  "220409",
+  "220410"
+ ]
+}

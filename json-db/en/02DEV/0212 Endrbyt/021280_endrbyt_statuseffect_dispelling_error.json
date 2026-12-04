@@ -2,6 +2,8 @@
  "id": "021280",
  "name": "Dispelling Error",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<star8-alpha>",
  "produced_by": "021209",
  "stats": {},

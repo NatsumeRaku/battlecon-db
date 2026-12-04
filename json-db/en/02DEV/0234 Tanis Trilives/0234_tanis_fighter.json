@@ -2,6 +2,8 @@
  "id": "0234",
  "name": "Tanis",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "[blank]",
  "source": "Official Card",
  "unique_ability": "Grand Play",

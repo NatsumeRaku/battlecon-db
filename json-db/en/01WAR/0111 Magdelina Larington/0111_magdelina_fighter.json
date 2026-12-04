@@ -2,6 +2,8 @@
  "id": "0111",
  "name": "Magdelina",
  "category": "Fighter",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Divine Conduit",
  "mechanic_summary": "",

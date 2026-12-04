@@ -1,0 +1,16 @@
+{
+ "id": "020913",
+ "name": "Atomic Reactor",
+ "category": "Module Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "+1",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "flavor": "\"It takes heart, and a little bit of luck to come out ahead. The atomic reactor is a big help too!\"",
+ "source": "Official Card (TTS Mod)"
+}

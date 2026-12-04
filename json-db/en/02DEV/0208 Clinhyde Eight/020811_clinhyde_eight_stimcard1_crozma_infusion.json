@@ -1,0 +1,27 @@
+{
+ "id": "020811",
+ "name": "Crozma Infusion",
+ "category": "Stim Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "power": "+1"
+ },
+ "flavor": "\"I'll power through!\"",
+ "effects": [
+  {
+   "timing": "Rush",
+   "condition": "",
+   "effect": "+1 Power (in addition to the +1 this active card already provides)",
+   "text": "<b>Rush:</b> <i-sb>+1 Power</i-sb> (in addition to the <i-sb>+1</i-sb> this active card already provides)."
+  },
+  {
+   "timing": "Sustain",
+   "condition": "",
+   "effect": "You suffer Chip 1",
+   "text": "<b>Sustain:</b> You suffer <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

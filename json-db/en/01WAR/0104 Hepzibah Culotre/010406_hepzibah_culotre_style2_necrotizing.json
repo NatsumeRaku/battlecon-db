@@ -2,6 +2,8 @@
  "id": "010406",
  "name": "Necrotizing",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0~2",

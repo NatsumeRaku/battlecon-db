@@ -2,6 +2,8 @@
  "id": "030404",
  "name": "Limit Exceed",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

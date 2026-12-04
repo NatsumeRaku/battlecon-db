@@ -1,0 +1,22 @@
+{
+ "id": "230107",
+ "name": "Rising Dragon",
+ "name_zh": "升龙",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "若对手攻击速度比你快:+1 威力,+0速度。",
+   "text": "若对手攻击速度比你快：<i-sb>+1 威力</i-sb>，+0<initiative>速度。"
+  }
+ ],
+ "source": "DIY"
+}

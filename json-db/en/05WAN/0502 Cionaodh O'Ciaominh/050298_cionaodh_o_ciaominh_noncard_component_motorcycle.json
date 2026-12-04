@@ -2,6 +2,8 @@
  "id": "050298",
  "name": "Motorcycle",
  "category": "Noncard Component",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 1,

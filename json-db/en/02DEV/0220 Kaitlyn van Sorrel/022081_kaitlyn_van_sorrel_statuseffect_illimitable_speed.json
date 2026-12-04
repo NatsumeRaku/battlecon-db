@@ -2,6 +2,8 @@
  "id": "022081",
  "name": "Illimitable Speed",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<green-tri-down>",
  "produced_by": "022008",
  "stats": {

@@ -1,0 +1,39 @@
+{
+ "id": "070708",
+ "name": "Decompression",
+ "name_zh": "泄压",
+ "category": "Style",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-3",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You cannot be Pushed or Pulled",
+   "text": "你不能被推动或拉动。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You cannot avoid attacks",
+   "text": "你不能回避攻击。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 1 life and become Invincible",
+   "text": "<bl-b>后置：</bl-b>回复 1 生命并变为<i-sb>无敌</i-sb>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

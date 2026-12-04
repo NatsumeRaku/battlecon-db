@@ -1,0 +1,30 @@
+{
+ "id": "250104b",
+ "name": "Requiem",
+ "name_zh": "绝响",
+ "category": "Finisher",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": "X",
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Power +X. X = bullets in the Cylinder x3 (max 6); fire all bullets and reset the marker to slot 1.",
+   "text": "威力+X。X=巢内弹数×3<i>（至多 6）</i>；射出全部弹，弹头归零至 1 号格。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "250104"
+ },
+ "source": "DIY"
+}

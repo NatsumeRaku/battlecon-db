@@ -2,6 +2,8 @@
  "id": "070309",
  "name": "Cyclone",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0",

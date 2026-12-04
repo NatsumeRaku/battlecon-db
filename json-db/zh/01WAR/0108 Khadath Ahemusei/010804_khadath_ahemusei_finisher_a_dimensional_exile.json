@@ -3,6 +3,10 @@
  "name": "Dimensional Exile",
  "name_zh": "次元放逐",
  "category": "Finisher",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "X",

@@ -3,6 +3,10 @@
  "name": "Plating",
  "name_zh": "镀层",
  "category": "Trait Card",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<gray-moon>",
  "stats": {
   "range": "N/A",

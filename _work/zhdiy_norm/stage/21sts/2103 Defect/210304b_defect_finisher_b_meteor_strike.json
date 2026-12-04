@@ -1,0 +1,32 @@
+{
+ "id": "210304b",
+ "name": "Meteor Strike",
+ "name_zh": "流星撞击",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "2~4",
+  "power": 9,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Gain 2 Energy.",
+   "text": "你获得 2 能量。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent skips the Ante step.",
+   "text": "对手跳过投注阶段。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "210304"
+ },
+ "source": "DIY-工坊v2"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "220501b",
+ "name": "Nether Pact",
+ "name_zh": "殁境契约",
+ "category": "Unique Ability",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "你至多6灾厄计数物。",
+   "text": "你至多6灾厄计数物。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "若你的灾厄数≥对手当前生命,对手直接判负。",
+   "text": "若你的<i-sb>灾厄</i-sb>数≥对手当前生命，对手直接判负。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "奥斯提:随从标记。生命至多 4,开局为 4,与你处于同一格。",
+   "text": "奥斯提：随从标记。生命至多 4，开局为 4，与你处于同一格。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "替伤:每回合首次你受到攻击伤害时,改为奥斯提生命 -1。",
+   "text": "替伤：每回合首次你受到攻击伤害时，改为奥斯提生命 -1。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "奥斯提生命归零时:休眠:贴你弃牌堆中最早的风格牌;该牌回手时:重置奥斯提(回复 4 生命,置于你所在格)",
+   "text": "奥斯提生命归零时：休眠：贴你弃牌堆中最早的风格牌；该牌回手时：重置奥斯提<i>(回复 4 生命，置于你所在格)</i>"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "奥斯提朝对手转移 1 格(不可越过);随从标记位置变更用转移。",
+   "text": "奥斯提朝对手转移 1 格<i>(不可越过)</i>；随从标记位置变更用转移。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "多人局替伤为每回合首次(全体对手合计);休眠期间不在场上。",
+   "text": "多人局替伤为每回合首次<i>(全体对手合计)</i>；休眠期间不在场上。"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Necrobinder has up to 6 Calamity counters. At End, if her Calamity count is at least the Opponent's current Life, the Opponent loses immediately. Ostin (the necrotic hand, officially confirmed to be her own left hand) is a follower with up to 4 Life that starts at 4 in her slot. Once per beat, the first time she takes attack damage, that damage is changed to Ostin's Life -1, without triggering her damage-linked effects. At 0 Life Ostin goes dormant, attached to the earliest Style card in the discard pile, and resets to 4 Life when that card returns to hand. At End, Ostin moves 1 slot toward the Opponent without passing through. Chip does not trigger this redirection."
+}

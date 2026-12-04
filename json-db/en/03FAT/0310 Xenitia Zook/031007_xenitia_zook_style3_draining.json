@@ -2,6 +2,8 @@
  "id": "031007",
  "name": "Draining",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~2",

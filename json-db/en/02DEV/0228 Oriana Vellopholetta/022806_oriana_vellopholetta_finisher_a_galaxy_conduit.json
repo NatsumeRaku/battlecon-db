@@ -2,6 +2,8 @@
  "id": "022806",
  "name": "Galaxy Conduit",
  "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~4",

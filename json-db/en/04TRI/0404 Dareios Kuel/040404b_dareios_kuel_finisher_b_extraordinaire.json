@@ -2,6 +2,8 @@
  "id": "040404b",
  "name": "Extraordinaire Ether",
  "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1~2",

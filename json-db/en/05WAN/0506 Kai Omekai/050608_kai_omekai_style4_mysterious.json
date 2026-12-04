@@ -1,0 +1,35 @@
+{
+ "id": "050608",
+ "name": "Mysterious",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>, <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>Ignore Guard</b>, <b>Ignore Armor</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Perplexed",
+   "effect": "+3 Guard",
+   "text": "<gy-b>Reveal, Perplexed:</gy-b> <i-sb>+3 Guard</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

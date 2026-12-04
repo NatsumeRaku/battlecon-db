@@ -2,6 +2,8 @@
  "id": "060210",
  "name": "Spellbolt",
  "category": "Unique Base",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~6",

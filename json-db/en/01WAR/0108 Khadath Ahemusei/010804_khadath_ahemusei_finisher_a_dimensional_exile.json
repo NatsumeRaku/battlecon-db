@@ -2,6 +2,8 @@
  "id": "010804",
  "name": "Dimensional Exile",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "X",

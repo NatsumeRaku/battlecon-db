@@ -2,6 +2,8 @@
  "id": "030412",
  "name": "Knight Form",
  "category": "Form",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "",
  "stats": {
   "Transform": {

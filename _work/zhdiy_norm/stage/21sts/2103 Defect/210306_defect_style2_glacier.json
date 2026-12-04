@@ -1,0 +1,28 @@
+{
+ "id": "210306",
+ "name": "Glacier",
+ "name_zh": "冰川",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Generate 1 Frost Orb.",
+   "text": "生成 1 冰霜球。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Retreat 1-2.",
+   "text": "后退 1-2。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

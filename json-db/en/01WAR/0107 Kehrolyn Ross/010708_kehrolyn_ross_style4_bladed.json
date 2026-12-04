@@ -2,6 +2,8 @@
  "id": "010708",
  "name": "Bladed",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

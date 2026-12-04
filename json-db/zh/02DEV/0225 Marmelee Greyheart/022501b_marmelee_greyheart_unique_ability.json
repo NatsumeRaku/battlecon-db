@@ -1,8 +1,12 @@
 {
  "id": "022501b",
  "name": "",
- "name_zh": "[blank]",
+ "name_zh": "专注",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "effects": [
   {
    "timing": "Setup",

@@ -2,6 +2,8 @@
  "id": "030101b",
  "name": "Shadow Manipulation",
  "category": "Unique Ability",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "effects": [
   {
    "timing": "Setup",

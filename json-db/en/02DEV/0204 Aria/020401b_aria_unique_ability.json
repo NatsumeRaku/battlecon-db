@@ -2,6 +2,8 @@
  "id": "020401b",
  "name": "Support Droids",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

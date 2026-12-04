@@ -1,0 +1,26 @@
+{
+ "id": "210209",
+ "name": "After Image",
+ "name_zh": "残影",
+ "category": "Style",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+2",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Retreat 1-2.",
+   "text": "后退 1-2。"
+  }
+ ],
+ "source": "DIY"
+}

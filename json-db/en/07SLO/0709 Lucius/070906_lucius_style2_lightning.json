@@ -2,6 +2,8 @@
  "id": "070906",
  "name": "Lightning",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

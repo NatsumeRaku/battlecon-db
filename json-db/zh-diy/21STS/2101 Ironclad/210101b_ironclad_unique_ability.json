@@ -1,0 +1,33 @@
+{
+ "id": "210101b",
+ "name": "Burning Blood",
+ "name_zh": "燃血之躯",
+ "category": "Unique Ability",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "You have 2 Blood Rage; consume the rest.",
+   "text": "你拥有 2 血怒；消耗其余血怒。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Take Chip 1 to Regain 1 Blood Rage (max 3 times per beat).",
+   "text": "受到<b>削命 1 </b>回收 1 血怒<i>(每回合最多 3 次)</i>"
+  },
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 1 Blood Rage: +1 Power.",
+   "text": "支付 1 血怒：<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Ironclad has up to 5 Blood Rage counters and starts with 2. He can ante to take Chip 1 and Regain 1 Blood Rage (max 3 times per beat), or ante to spend 1 Blood Rage for +1 Power."
+}

@@ -2,6 +2,8 @@
  "id": "0101",
  "name": "Cadenza",
  "category": "Fighter",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Iron Body",
  "mechanic_summary": "Cadenza has 3 Shield Tokens he can use to gain 99 Guard or Stun Immunity. Use these along with his already great defenses to strike back at the Opponent with overwhelming force.",

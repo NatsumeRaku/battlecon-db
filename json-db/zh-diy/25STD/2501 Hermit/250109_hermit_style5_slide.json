@@ -1,0 +1,26 @@
+{
+ "id": "250109",
+ "name": "Slide",
+ "name_zh": "滑步",
+ "category": "Style",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1-2.",
+   "text": "前进 1-2。"
+  }
+ ],
+ "source": "DIY"
+}

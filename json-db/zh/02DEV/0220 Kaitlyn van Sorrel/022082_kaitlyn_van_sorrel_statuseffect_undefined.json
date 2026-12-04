@@ -3,6 +3,10 @@
  "name": "Undefined",
  "name_zh": "未定义",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<star8-alpha>",
  "produced_by": "022004",
  "stats": {

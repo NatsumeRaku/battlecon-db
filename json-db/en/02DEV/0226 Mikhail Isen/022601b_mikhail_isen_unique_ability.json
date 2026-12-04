@@ -2,6 +2,8 @@
  "id": "022601b",
  "name": "Sealed Power",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

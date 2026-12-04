@@ -2,6 +2,8 @@
  "id": "010610",
  "name": "Spellbolt",
  "category": "Unique Base",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~6",

@@ -2,6 +2,8 @@
  "id": "0503",
  "name": "Dajiin",
  "category": "Fighter",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "WISHFUL THINKING",
  "special_mechanic": "Wish/Granted/Powerless/Empowered",

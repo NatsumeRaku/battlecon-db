@@ -2,6 +2,8 @@
  "id": "070111",
  "name": "Aspect of Devastation",
  "category": "Aspect Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {
   "range": "+0",

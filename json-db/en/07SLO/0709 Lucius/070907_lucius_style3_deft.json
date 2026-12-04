@@ -2,6 +2,8 @@
  "id": "070907",
  "name": "Deft",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

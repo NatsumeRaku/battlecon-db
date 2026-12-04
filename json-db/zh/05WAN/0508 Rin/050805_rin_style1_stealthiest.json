@@ -3,6 +3,10 @@
  "name": "Stealthiest",
  "name_zh": "最隐秘",
  "category": "Style",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

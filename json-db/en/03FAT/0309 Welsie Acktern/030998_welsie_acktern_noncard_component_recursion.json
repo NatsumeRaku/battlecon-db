@@ -2,6 +2,8 @@
  "id": "030998",
  "name": "Recursion",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 5,

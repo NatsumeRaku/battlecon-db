@@ -2,6 +2,8 @@
  "id": "070304b",
  "name": "Wind Crash",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-beta>",
  "stats": {
   "range": "3~4",

@@ -2,6 +2,8 @@
  "id": "020381",
  "name": "Manipulated",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<red-diamond>",
  "produced_by": "020305",
  "stats": {},

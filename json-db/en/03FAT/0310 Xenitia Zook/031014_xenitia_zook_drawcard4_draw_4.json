@@ -1,0 +1,19 @@
+{
+ "id": "031014",
+ "name": "Draw 4",
+ "category": "Draw Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"For great power, a greater sacrifice...\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 4",
+   "text": "<draw> = 4."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

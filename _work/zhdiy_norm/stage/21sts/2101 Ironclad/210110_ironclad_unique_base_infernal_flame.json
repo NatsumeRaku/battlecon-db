@@ -1,0 +1,22 @@
+{
+ "id": "210110",
+ "name": "Infernal Flame",
+ "name_zh": "恶魔之焰",
+ "category": "Unique Base",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 3,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "You may consume any number of Style cards in hand (max 2), +2 Power each. Set consumed Styles aside; Recycle: discard them.",
+   "text": "你可以消耗任意张手牌中的风格牌<i>(至多 2 张)</i>,每张 <i-sb>+2 威力</i-sb>。被消耗的风格置于一边。下回合循环:将一边的风格弃置。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

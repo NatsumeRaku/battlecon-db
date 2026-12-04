@@ -2,6 +2,8 @@
  "id": "050104b",
  "name": "THEME SONG",
  "category": "Finisher",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1~2",

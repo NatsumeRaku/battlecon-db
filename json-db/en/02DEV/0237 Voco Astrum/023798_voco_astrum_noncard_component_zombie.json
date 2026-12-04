@@ -2,6 +2,8 @@
  "id": "023798",
  "name": "Zombie",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 6,

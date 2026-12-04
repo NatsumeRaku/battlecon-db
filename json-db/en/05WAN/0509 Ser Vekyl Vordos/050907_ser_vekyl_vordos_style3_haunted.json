@@ -2,6 +2,8 @@
  "id": "050907",
  "name": "Haunted",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+1~2",

@@ -3,6 +3,10 @@
  "name": "Galvanized",
  "name_zh": "电锻",
  "category": "Style",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

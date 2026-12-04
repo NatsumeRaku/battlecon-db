@@ -2,6 +2,8 @@
  "id": "040704",
  "name": "Whet the Jaws",
  "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

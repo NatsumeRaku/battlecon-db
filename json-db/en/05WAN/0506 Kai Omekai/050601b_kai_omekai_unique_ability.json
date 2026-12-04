@@ -2,6 +2,8 @@
  "id": "050601b",
  "name": "PUZZLING BOX",
  "category": "Unique Ability",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "effects": [
   {
    "timing": "Setup",

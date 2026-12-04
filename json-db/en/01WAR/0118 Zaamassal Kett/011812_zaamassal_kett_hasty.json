@@ -2,6 +2,8 @@
  "id": "011812",
  "name": "Hasty",
  "category": "Form",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "",
  "stats": {
   "priority": "+0"

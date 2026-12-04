@@ -2,6 +2,8 @@
  "id": "021212",
  "name": "Collection",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+1~2",

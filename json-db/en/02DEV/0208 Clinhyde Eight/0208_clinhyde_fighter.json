@@ -2,6 +2,8 @@
  "id": "0208",
  "name": "Clinhyde",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "\"I can't stop here.\"",
  "source": "Official Card",
  "unique_ability": "Powersuit",
@@ -21,6 +23,9 @@
   "020808",
   "020809",
   "020810",
+  "020811",
+  "020812",
+  "020813",
   "020880",
   "020881",
   "020899"

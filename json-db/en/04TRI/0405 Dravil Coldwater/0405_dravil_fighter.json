@@ -2,6 +2,8 @@
  "id": "0405",
  "name": "Dravil",
  "category": "Fighter",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "EBBING TIDE",
  "special_mechanic": "Ice/Steam",
@@ -9,6 +11,8 @@
  "title": "Chronicler from the North",
  "component_list": [
   "040501b",
+  "040504",
+  "040504b",
   "040505",
   "040506",
   "040507",

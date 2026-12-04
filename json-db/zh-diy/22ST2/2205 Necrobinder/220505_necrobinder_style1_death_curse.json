@@ -1,0 +1,26 @@
+{
+ "id": "220505",
+ "name": "Death Curse",
+ "name_zh": "死咒",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "你获得 1 灾厄。",
+   "text": "你获得 <i-sb>1 灾厄</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

@@ -2,6 +2,8 @@
  "id": "070696",
  "name": "Evil Wind",
  "category": "Noncard Component",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "kind": "Token",
  "shape": "Round",
  "count": 1,

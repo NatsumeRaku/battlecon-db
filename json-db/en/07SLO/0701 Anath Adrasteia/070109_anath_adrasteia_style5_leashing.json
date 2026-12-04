@@ -1,0 +1,23 @@
+{
+ "id": "070109",
+ "name": "Leashing",
+ "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "+1 Power if you pulled the Opponent past you",
+   "text": "<r-b>Hit:</r-b> Pull 2. <i-sb>+1 Power</i-sb> if you pulled the Opponent past you."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

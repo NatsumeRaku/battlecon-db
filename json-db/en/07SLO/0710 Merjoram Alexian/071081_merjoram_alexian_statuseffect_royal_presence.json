@@ -2,6 +2,8 @@
  "id": "071081",
  "name": "Royal Presence",
  "category": "Status Effect",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "071007",
  "stats": {},

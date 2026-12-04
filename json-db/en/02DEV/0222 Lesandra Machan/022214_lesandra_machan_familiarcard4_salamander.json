@@ -2,6 +2,8 @@
  "id": "022214",
  "name": "Salamander",
  "category": "Familiar Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "",
  "stats": {
   "power": "+1"

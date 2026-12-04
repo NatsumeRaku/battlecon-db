@@ -2,6 +2,8 @@
  "id": "070801b",
  "name": "Tactical Warfare",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "effects": [
   {
    "timing": "Setup",

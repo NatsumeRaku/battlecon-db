@@ -1,0 +1,26 @@
+{
+ "id": "250106",
+ "name": "Headshot",
+ "name_zh": "爆头",
+ "category": "Style",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "the marker's slot has a bullet",
+   "effect": "If the marker's slot has a bullet: +2 Power.",
+   "text": "若弹头格有弹：<i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

@@ -3,6 +3,10 @@
  "name": "Temporal Recursion",
  "name_zh": "时序递归",
  "category": "Finisher",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

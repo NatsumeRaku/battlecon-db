@@ -1,0 +1,33 @@
+{
+ "id": "210208",
+ "name": "Catalyst",
+ "name_zh": "催化",
+ "category": "Style",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Double your Poison (max 6).",
+   "text": "你的<i-sb>毒素</i-sb>翻倍<i>(至多 6)</i>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Discard 1 Style from hand; gain 1 Energy.",
+   "text": "弃 1 张手牌中的风格牌，获得 1 能量。",
+   "optional": true
+  }
+ ],
+ "source": "DIY"
+}

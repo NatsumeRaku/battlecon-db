@@ -2,6 +2,8 @@
  "id": "040204b",
  "name": "THE FLYING CIRCUS",
  "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "0~1",

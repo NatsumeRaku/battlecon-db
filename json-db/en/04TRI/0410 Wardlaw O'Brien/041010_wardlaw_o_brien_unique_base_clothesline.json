@@ -2,6 +2,8 @@
  "id": "041010",
  "name": "Clothesline",
  "category": "Unique Base",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "N/A",

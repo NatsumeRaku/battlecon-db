@@ -1,0 +1,32 @@
+{
+ "id": "210104b",
+ "name": "Body Slam",
+ "name_zh": "全身撞击",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": "2X",
+  "priority": 5,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 4 (Full Body Cast)",
+   "text": "<b>护甲 4</b><i>(全身浇筑)</i>"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "+2X Power; X = your current Armor (min 2; including this card and Barricade carryover).",
+   "text": "+2X 威力,X=你当前护甲值<i>(不足 2 则改为 2;含本卡护甲+壁垒结转)</i>"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "210104"
+ },
+ "source": "DIY-工坊v2"
+}

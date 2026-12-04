@@ -3,6 +3,10 @@
  "name": "Heart of Wonder",
  "name_zh": "奇景之心",
  "category": "Status Effect",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "origin_crest": "",
  "produced_by": "070514",
  "stats": {

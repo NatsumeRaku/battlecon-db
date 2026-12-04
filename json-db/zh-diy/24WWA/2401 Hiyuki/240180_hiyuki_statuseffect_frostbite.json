@@ -1,0 +1,35 @@
+{
+ "id": "240180",
+ "name": "Frostbite",
+ "name_zh": "霜冻",
+ "category": "Status Effect",
+ "series": "WWA",
+ "series_zh": "鸣潮",
+ "series_full": "Wuthering Waves",
+ "series_full_zh": "鸣潮",
+ "origin_crest": "",
+ "produced_by": "240101b",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "你的-1 速度",
+   "text": "你的<i-sb>-1 速度</i-sb>"
+  },
+  {
+   "timing": "Damage",
+   "condition": "you take attack damage",
+   "effect": "伤害 +1,然后移除此状态牌。",
+   "text": "伤害 +1，然后移除此状态牌。"
+  }
+ ],
+ "target": "opponent",
+ "duration": "until removed",
+ "source": "DIY"
+}

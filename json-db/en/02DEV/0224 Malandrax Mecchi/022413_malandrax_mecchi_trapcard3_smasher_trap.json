@@ -2,6 +2,8 @@
  "id": "022413",
  "name": "Smasher Trap",
  "category": "Trap Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "stats": {},
  "flavor": "\"I promise you this one's a real hit!\"",
  "effects": [

@@ -2,6 +2,8 @@
  "id": "040604b",
  "name": "TOTAL CONTROL",
  "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "2~3",

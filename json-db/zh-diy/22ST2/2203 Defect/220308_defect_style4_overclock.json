@@ -1,0 +1,32 @@
+{
+ "id": "220308",
+ "name": "Overclock",
+ "name_zh": "超频",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Regain 1 Focus.",
+   "text": "回收 1 集中。"
+  },
+  {
+   "timing": "End",
+   "condition": "you did not spend a Style this beat",
+   "effect": "受到削命 2。",
+   "text": "受到<b>削命 2</b>。"
+  }
+ ],
+ "source": "DIY"
+}

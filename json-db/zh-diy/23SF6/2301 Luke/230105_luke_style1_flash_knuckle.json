@@ -1,0 +1,33 @@
+{
+ "id": "230105",
+ "name": "Flash Knuckle",
+ "name_zh": "光拳",
+ "category": "Style",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "消耗 1 蓄力,+1 威力。",
+   "text": "消耗 1 蓄力，<i-sb>+1 威力</i-sb>。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "推动 0-1。",
+   "text": "推动 0-1。"
+  }
+ ],
+ "source": "DIY"
+}

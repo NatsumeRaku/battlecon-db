@@ -2,6 +2,8 @@
  "id": "030604",
  "name": "Dragon's Descent",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

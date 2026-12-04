@@ -2,6 +2,8 @@
  "id": "030512",
  "name": "Wolf's Fang Fugue",
  "category": "Signature Move Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~2",

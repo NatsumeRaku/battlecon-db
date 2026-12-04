@@ -1,0 +1,26 @@
+{
+ "id": "210104",
+ "name": "Reaper",
+ "name_zh": "死神",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": 4,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Restore Life equal to the damage dealt by this attack (not above starting Life).",
+   "text": "你恢复等于本次攻击造成伤害的生命<i>(不超过初始生命)</i>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "210104b"
+ },
+ "source": "DIY-工坊v2"
+}

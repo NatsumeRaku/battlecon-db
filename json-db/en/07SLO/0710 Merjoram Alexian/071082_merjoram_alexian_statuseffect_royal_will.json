@@ -2,6 +2,8 @@
  "id": "071082",
  "name": "Royal Will",
  "category": "Status Effect",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "071007",
  "stats": {

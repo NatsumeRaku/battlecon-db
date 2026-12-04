@@ -2,6 +2,8 @@
  "id": "060208",
  "name": "Whirlpool",
  "category": "Unique Base",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

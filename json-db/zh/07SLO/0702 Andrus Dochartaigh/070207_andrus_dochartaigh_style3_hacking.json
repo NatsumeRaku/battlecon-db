@@ -3,6 +3,10 @@
  "name": "Hacking",
  "name_zh": "劈砍",
  "category": "Style",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

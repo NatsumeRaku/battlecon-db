@@ -2,6 +2,8 @@
  "id": "020207",
  "name": "Gestalt",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

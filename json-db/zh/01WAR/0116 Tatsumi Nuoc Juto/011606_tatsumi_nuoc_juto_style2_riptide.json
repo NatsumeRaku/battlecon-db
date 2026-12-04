@@ -3,6 +3,10 @@
  "name": "Riptide",
  "name_zh": "激流",
  "category": "Style",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0~2",

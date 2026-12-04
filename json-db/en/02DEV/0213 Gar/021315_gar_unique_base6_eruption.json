@@ -2,6 +2,8 @@
  "id": "021315",
  "name": "Eruption",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "",
  "stats": {
   "range": "2~4",

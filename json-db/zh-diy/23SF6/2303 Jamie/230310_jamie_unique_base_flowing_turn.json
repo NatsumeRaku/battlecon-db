@@ -1,0 +1,27 @@
+{
+ "id": "230310",
+ "name": "Flowing Turn",
+ "name_zh": "流转",
+ "category": "Unique Base",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": 5,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "消耗任意数量酒意:每 1 酒意就前进 1 并 +2 威力。",
+   "text": "消耗任意数量酒意：每 1 酒意就前进 1 并 <i-sb>+2 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "DIY"
+}

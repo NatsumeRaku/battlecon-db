@@ -2,6 +2,8 @@
  "id": "022605",
  "name": "Sacred",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0~1",
@@ -14,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 3+",
-   "text": "Avoid attacks at Range 3+."
+   "text": "<b>Avoid attacks at Range </b><i-sb>3+</i-sb><b>.</b>"
   }
  ],
  "source": "Official Card"

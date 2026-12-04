@@ -2,6 +2,8 @@
  "id": "010204b",
  "name": "The Watchers",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "2~4",

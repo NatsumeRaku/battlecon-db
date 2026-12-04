@@ -72,8 +72,12 @@
 0118,WAR,Zaamassal Kett,Fighter·称号,Corrupted Planestalker,堕落位面追猎者[待核],拟译,英文源 en 树「Corrupted Planestalker」；中文无官方中译，自拟,2026-12-02
 011805,WAR,Zaamassal Kett,Finisher α,Plane Diver,位面潜行者[待核],待核,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对,2026-12-02
 0201,DEV,Adjenna Callista,Fighter,Adjenna,阿德婕娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020105,DEV,Adjenna,Style,Beckoning,挑逗,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
+020107,DEV,Adjenna,Style,Alluring,诱惑,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 020199,DEV,Adjenna Callista,Noncard Component,Adjenna,阿德婕娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020204b,DEV,Alexian XXXVII,Finisher,Empire Divider,帝国斩击,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 020207,DEV,Alexian XXXVII,Style,Gestalt,全力,官方来源,用户2026-12-03更正；DEV 译名改正来源按官方来源登记（原「完全」作废）,2026-12-03
+020210,DEV,Alexian XXXVII,Unique Base,Divider,重斩,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 0203,DEV,Arec Russel Zane,Fighter,Arec,艾瑞克,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 020381,DEV,Arec Russel Zane,Status Effect,Manipulated,受操纵[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
 020382,DEV,Arec Russel Zane,Status Effect,Dominated Mind,支配心智[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
@@ -82,7 +86,9 @@
 020397,DEV,Arec Russel Zane,Noncard Component,Hesitation,犹豫,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 020398,DEV,Arec Russel Zane,Noncard Component,Fear,恐惧,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 020399,DEV,Arec Russel Zane,Noncard Component,Arec,艾瑞克,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020406,DEV,Aria,Style,Dimensional,维度,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 0205,DEV,Byron Krane,Fighter,Byron,拜伦,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020509,DEV,Byron Krane,Style,Breathless,无息,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 020599,DEV,Byron Krane,Noncard Component,Byron,拜伦,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0206,DEV,Cairngort Rexan,Fighter,Cairngort,凯恩戈特,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 020601b,DEV,Cairngort Rexan,Unique Ability,Cairngort's Curse,凯恩戈特的诅咒[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
@@ -92,16 +98,36 @@
 0208,DEV,Clinhyde Eight,Fighter,Clinhyde,克林海德,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 020899,DEV,Clinhyde Eight,Noncard Component,Clinhyde,克林海德,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0209,DEV,Clive Melmont,Fighter,Clive,克莱夫,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+020907,DEV,Clive Melmont,Style,Upgradeable,升级,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 020999,DEV,Clive Melmont,Noncard Component,Clive,克莱夫,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0211,DEV,Eligor Larington,Fighter·角色名,Eligor,埃力格,待核,同上；赤鸮全名埃力格·拉灵顿,2026-12-02
 0211,DEV,Eligor Larington,Fighter·称号,Successor to Saint Kelbran,圣凯尔布兰的继任者,待核,赤鸮译名库+对照表行1803 改定，无实卡照片核对,2026-12-02
+021101b,DEV,Eligor Larington,Unique Ability,,报仇之刃,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源,2026-12-03
 021101b,DEV,Eligor Larington,Unique Ability,Sword of Vengeance,[blank],缺名,仅赤鸮「复仇之刃」（3.5级、未采纳），待定名,2026-12-02
+021104,DEV,Eligor Larington,Finisher,Sweet Revenge,甜蜜的复仇,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
+021104b,DEV,Eligor Larington,Finisher,Sheet Lightning,斩雷,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 021105,DEV,Eligor Larington,Finisher α,Sweet Revenge,甜美的复仇,拟译,赤鸮作「甜蜜的复仇」（3.5级）、对照表行1068 拟译「甜蜜复仇」；现用「甜美的复仇」无来源,2026-12-02
 021105b,DEV,Eligor Larington,Finisher β,Sheet Lightning,[blank],缺名,仅赤鸮「斩电」（3.5级），待定名,2026-12-02
 021111,DEV,Eligor Larington,Unique Base,Aegis,庇护,待核,双树官方对照「庇护」 vs 对照表行1069 拟译「神盾」，两源冲突,2026-12-02
 021180,DEV,Eligor Larington,Status Effect,Lightning Struck,雷霆一击[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
 021198,DEV,Eligor Larington,Noncard Component,Vengeance,[blank],缺名,仅赤鸮「复仇」（3.5级）；effects.text 内暂用「报仇」（自拟）,2026-12-02
 021199,DEV,Eligor Larington,Noncard Component,Eligor,埃力格,待核,赤鸮全名「埃力格·拉灵顿」，现取简称，无实卡核对,2026-12-02
+021201b,DEV,Endrbyt,Unique Ability,,循环,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
+021210,DEV,Endrbyt,Style,Displacement,位移,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021211,DEV,Endrbyt,Style,Capturing,捕捉,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021212,DEV,Endrbyt,Style,Collection,收集,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021213,DEV,Endrbyt,Style,Dispersal,吸收,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021214,DEV,Endrbyt,Style,Sonic,音爆,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021215,DEV,Endrbyt,Style,Levitation,悬浮,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021216,DEV,Endrbyt,Style,Seizing,捆缚,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021217,DEV,Endrbyt,Style,Fortified,稳固,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021218,DEV,Endrbyt,Style,Forceful,强力,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021219,DEV,Endrbyt,Style,Terrifying,惊骇,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021220,DEV,Endrbyt,Style,Endrbyt's Switch,安德伯特的变招,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021221,DEV,Endrbyt,Unique Base,Vent,排放,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021222,DEV,Endrbyt,Unique Base,Slice,切割,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021223,DEV,Endrbyt,Unique Base,Leap,跃击,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
+021224,DEV,Endrbyt,Unique Base,Buster,死光,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名,2026-12-03
 021301b,DEV,Gar,Unique Ability,The Six Paths,六道,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0214,DEV,Gaspar Geddon,Fighter,Gaspar,加斯帕,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 021499,DEV,Gaspar Geddon,Noncard Component,Gaspar,加斯帕,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
@@ -129,16 +155,20 @@
 022698,DEV,Mikhail Isen,Noncard Component,Seal,封印,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 022699,DEV,Mikhail Isen,Noncard Component,Mikhail,米哈伊尔,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0227,DEV,Neuromille Kei,Fighter,Neuromille,神经算脑,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+022710,DEV,Neuromille Kei,Unique Base,Reconstitution,重构,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 022799,DEV,Neuromille Kei,Noncard Component,Neuromille,神经算脑,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0228,DEV,Oriana Vellopholetta,Fighter,Oriana,奥莉安娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 022899,DEV,Oriana Vellopholetta,Noncard Component,Oriana,奥莉安娜,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0229,DEV,Ottavia Six,Fighter,Ottavia,奥塔维亚,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 022999,DEV,Ottavia Six,Noncard Component,Ottavia,奥塔维亚,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0230,DEV,Pendros Schalla,Fighter,Pendros,潘德洛斯,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023001b,DEV,Pendros Schalla,Unique Ability,,环境[待核],拟译,zh_old 无 UA 译名；按 en 机制拟译,2026-12-03
 023001b,DEV,Pendros Schalla,Unique Ability,[blank],[blank],沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023005,DEV,Pendros,Style,Tectonic,筑石,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 023097,DEV,Pendros Schalla,Noncard Component,Lightning Storm,雷暴[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
 023099,DEV,Pendros Schalla,Noncard Component,Pendros,潘德洛斯,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0232,DEV,Runika Zenanen,Fighter,Runika,茹妮卡,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023201b,DEV,Runika,Unique Ability,Artifice,高超炼器,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正,2026-12-03
 023299,DEV,Runika Zenanen,Noncard Component,Runika,茹妮卡,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 023301b,DEV,Shekhtur Lenmorre,Unique Ability,,[blank],沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 023398,DEV,Shekhtur Lenmorre,Noncard Component,Malice,恶意,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
@@ -146,6 +176,7 @@
 023499,DEV,Tanis Trilives,Noncard Component,Tanis,塔妮丝,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 023598,DEV,Twilight Magdelina,Noncard Component,[blank],[blank],沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0237,DEV,Voco Astrum,Fighter,Voco,沃客,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
+023701b,DEV,Voco Astrum,Unique Ability,Everyone Together Now!,大家现在一起来！,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源,2026-12-03
 023711b,DEV,Voco Astrum,Form,The Chorus,合唱[待核],拟译,en树无现成中译；按字面/旧zh参考拟译，标[待核],2026-12-03
 023799,DEV,Voco Astrum,Noncard Component,Voco,沃客,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目,2026-12-03
 0301,FAT,Alumis,Fighter·称号,Shadow Puppeteer,影偶师,拟译,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟,2026-12-03
@@ -340,3 +371,17 @@
 0714,SLO,Takeshi Kamikaze,Fighter·全名,Takeshi Kamikaze,神风武[待核],待核,参照0105空山光日式姓前名后；Kamikaze无现成中译源，取「神风」带二战联想,2026-12-03
 0715,SLO,Victor,Unique Ability,Inner Fears,内心恐惧[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
 0715,SLO,Victor,Finisher,Stroke of Midnight,午夜钟声[待核],拟译,en树无现成译名；按字面/背景拟译,2026-12-03
+020605,DEV,Cairngort Rexan,Style·卡名,Overlord's,帝王的,赤鸮覆盖,2026-12-04 用户裁定卡名读作 Overlord's 无误（去[待核]）；中文取赤鸮用词库官方斗士卡表（斗士-浩劫 v2.xls）风格「帝王的」,2026-12-04
+071510,SLO,Victor,Unique Base,?,？,拟译,实卡卡名原印单个问号（2026-12-04 用户确认，非扫描缺失）；中文照形拟作全角「？」,2026-12-04
+0405,TRI,Dravil Coldwater,终结技·卡名,Blue Dragon's Sling Teeth,蓝龙·掷牙[待核],拟译,Dravil 系列沿用「蓝龙斩·试炼」前缀；Sling Teeth 按字面「掷牙」,2026-12-04
+0405,TRI,Dravil Coldwater,终结技·卡名,Blue Dragon's Scalding Breath,蓝龙·灼息[待核],拟译,Scalding Breath=灼热吐息，压缩为「灼息」以对齐四字格式,2026-12-04
+0501,WAN,Anya Southwind,Style·卡名,Roundhouse,回旋踢[待核],拟译,Roundhouse 指回旋踢；安雅空手道背景,2026-12-04
+0505,WAN,John Strong Stevenson,Style·卡名,Granite,花岗岩[待核],拟译,角色为石人，Granite 直取岩石材质,2026-12-04
+0506,WAN,Kai Omekai,Style·卡名,Mysterious,神秘[待核],拟译,与谜盒（PUZZLING BOX）主题呼应，按字面,2026-12-04
+0507,WAN,Kora Sev Traxae,Style·卡名,Poisonous,淬毒[待核],拟译,索恩机制为毒刺；Venomous 已用「剧毒」，此处取「淬毒」区分,2026-12-04
+0310,FAT,Xenitia Zook,血注卡·卡名,Draw 1,血注 1,拟译,对照表行75：血注卡卡文 <draw> = N；卡名按 血注+数值,2026-12-04
+0310,FAT,Xenitia Zook,血注卡·卡名,Draw 2,血注 2,拟译,同上,2026-12-04
+0310,FAT,Xenitia Zook,血注卡·卡名,Draw 3,血注 3,拟译,同上,2026-12-04
+0310,FAT,Xenitia Zook,血注卡·卡名,Draw 4,血注 4,拟译,同上,2026-12-04
+0310,FAT,Xenitia Zook,血注卡·卡名,Draw 5,血注 5,拟译,同上,2026-12-04
+0715,SLO,Victor,独有招式·卡名,?,？[待核],拟译,卡面卡名即为问号（_work/_crops/071510_title.png 已确认），中文用全角,2026-12-04

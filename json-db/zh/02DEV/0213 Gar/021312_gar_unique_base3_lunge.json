@@ -3,6 +3,10 @@
  "name": "Lunge",
  "name_zh": "袭",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "",
  "stats": {
   "range": "1~3",

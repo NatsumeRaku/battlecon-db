@@ -1,8 +1,12 @@
 {
  "id": "021212",
  "name": "Collection",
- "name_zh": "收藏",
+ "name_zh": "收集",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+1~2",

@@ -2,6 +2,8 @@
  "id": "041005",
  "name": "Charging",
  "category": "Style",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

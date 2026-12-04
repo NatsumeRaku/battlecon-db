@@ -2,6 +2,8 @@
  "id": "020480",
  "name": "Synchro Power",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<star8-beta>",
  "produced_by": "020404b",
  "stats": {

@@ -1,0 +1,26 @@
+{
+ "id": "220604b",
+ "name": "Finale",
+ "name_zh": "终曲",
+ "category": "Finisher",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 4,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "每 1 箭矢就 +1 威力;移出情绪卡:喜悦面获得 2 能量,悲伤面每枚 +2 威力[肥料兑现,v 2.2]。",
+   "text": "每 1 箭矢就 <i-sb>+1 威力</i-sb>;移出情绪卡:喜悦面获得 2 能量,悲伤面每枚 <i-sb>+2 威力</i-sb>[肥料兑现,v 2.2]。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "220604"
+ },
+ "source": "DIY-工坊v2"
+}

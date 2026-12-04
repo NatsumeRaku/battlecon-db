@@ -1,0 +1,29 @@
+{
+ "id": "070709",
+ "name": "Sentinel",
+ "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "The Opponent cannot Advance past you",
+   "text": "The Opponent cannot Advance past you."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>After:</bl-b> Advance 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

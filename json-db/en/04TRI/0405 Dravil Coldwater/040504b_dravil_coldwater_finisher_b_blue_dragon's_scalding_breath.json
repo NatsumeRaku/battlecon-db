@@ -1,0 +1,35 @@
+{
+ "id": "040504b",
+ "name": "Blue Dragon's Scalding Breath",
+ "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~6",
+  "power": 5,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "\"Let me tell you a story in the old tongue...\"",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Ice",
+   "effect": "You are stunned",
+   "text": "<gy-b>Reveal, Ice:</gy-b> You are stunned."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Retreat 1.",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

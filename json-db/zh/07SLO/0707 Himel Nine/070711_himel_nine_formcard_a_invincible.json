@@ -1,0 +1,35 @@
+{
+ "id": "070711",
+ "name": "Invincible",
+ "name_zh": "无敌",
+ "category": "Form",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "",
+ "stats": {},
+ "flavor": "「你这蠢货！我可是真的无敌！」",
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you Advance or Retreat or the Opponent Advances past you",
+   "effect": "Become Exposed",
+   "text": "<p-b>当你前进或后退，或对手前进越过你时，</p-b>变为<i-sb>暴露</i-sb>。",
+   "background": "Gray Bar"
+  },
+  {
+   "timing": "When",
+   "condition": "you would take more than 1 damage",
+   "effect": "Take 1 damage instead",
+   "text": "<p-b>当你将受到超过 1 点伤害时，</p-b>改为受到 1 点伤害。",
+   "background": "Gray Bar"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "070711b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

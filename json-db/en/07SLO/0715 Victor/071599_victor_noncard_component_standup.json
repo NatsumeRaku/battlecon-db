@@ -2,6 +2,8 @@
  "id": "071599",
  "name": "Victor",
  "category": "Noncard Component",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

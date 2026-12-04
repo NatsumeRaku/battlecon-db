@@ -2,6 +2,8 @@
  "id": "030706",
  "name": "Hollow",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+1~2",

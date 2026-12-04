@@ -1,0 +1,28 @@
+{
+ "id": "210206",
+ "name": "Weaken",
+ "name_zh": "弱化",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent's attacks deal 2 less damage to you next beat.",
+   "text": "对手下回合攻击对你造成的伤害 -2。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "3+ <i-sb>Poison</i-sb>",
+   "effect": "The Opponent has -1 Priority.",
+   "text": "对手 <i-sb>-1 速度</i-sb>。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

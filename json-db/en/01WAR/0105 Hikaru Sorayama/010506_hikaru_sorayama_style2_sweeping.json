@@ -2,6 +2,8 @@
  "id": "010506",
  "name": "Sweeping",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

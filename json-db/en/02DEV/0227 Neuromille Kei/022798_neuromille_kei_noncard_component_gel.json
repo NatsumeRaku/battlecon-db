@@ -2,6 +2,8 @@
  "id": "022798",
  "name": "Gel",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 6,

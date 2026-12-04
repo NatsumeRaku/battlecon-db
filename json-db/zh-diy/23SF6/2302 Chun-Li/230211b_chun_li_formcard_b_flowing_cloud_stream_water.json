@@ -1,0 +1,30 @@
+{
+ "id": "230211b",
+ "name": "Flowing Cloud Stream: Water",
+ "name_zh": "行云流水·流水",
+ "category": "Form",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": "N/A",
+  "guard": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "你的攻击 +1 速度,+0~1 距离。",
+   "text": "你的攻击 <i-sb>+1 速度</i-sb>，<i-sb>+0~1 距离</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "230211"
+ },
+ "source": "DIY"
+}

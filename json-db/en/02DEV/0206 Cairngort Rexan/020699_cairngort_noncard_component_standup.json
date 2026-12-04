@@ -2,6 +2,8 @@
  "id": "020699",
  "name": "Cairngort",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

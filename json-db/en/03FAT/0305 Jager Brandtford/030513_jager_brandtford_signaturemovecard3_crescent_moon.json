@@ -2,6 +2,8 @@
  "id": "030513",
  "name": "Crescent Moon Claw",
  "category": "Signature Move Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "2~4",

@@ -2,6 +2,8 @@
  "id": "030206",
  "name": "Spellforge",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

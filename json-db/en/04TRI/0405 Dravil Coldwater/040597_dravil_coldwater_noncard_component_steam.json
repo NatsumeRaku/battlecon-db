@@ -2,6 +2,8 @@
  "id": "040597",
  "name": "Steam",
  "category": "Noncard Component",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 1,

@@ -2,6 +2,8 @@
  "id": "040601b",
  "name": "BREAKING POINT",
  "category": "Unique Ability",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "effects": [
   {
    "timing": "Setup",

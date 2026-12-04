@@ -1,0 +1,590 @@
+## 020104b | Gaze of the Basilisk | Finisher | 蛇怪凝视
+FL: "Come closer... look into my eyes..."
+T: <b>Stun Immunity</b>, <b>Armor 2</b>
+T: <b>Stun Immunity</b>, <b>Armor 2</b>
+T: <r-b>Hit:</r-b> Regain a <i><i-sb>Petrify</i-sb></i>.
+## 020104 | Fossilize | Finisher | 冻晶
+FL: "Join my collection, mortal."
+T: <b>Armor 2</b>
+T: <p-b>When</p-b> you are hit, regain a <i><i-sb>Petrify</i-sb></i>.
+T: <r-b>Hit:</r-b> <i-sb>+2 Power</i-sb> per held <i-sb>Petrify</i-sb>.
+## 020105 | Beckoning | Style | 召唤
+T: <gy-b>Reveal, 3+ <i-sb>Petrify</i-sb> held:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>.
+T: <gy-b>Reveal, 3+ <i-sb>Petrify</i-sb> held:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>.
+T: <r-b>Hit, Optional:</r-b> Pull 1-3.
+## 020107 | Alluring | Style | 魅惑
+T: <r-b>Hit, 3+ <i-sb>Petrify</i-sb> held:</r-b> <i-sb>+3 Power</i-sb>.
+## 020199 | Adjenna | Noncard Component | 
+
+## 0201 | Adjenna | Fighter | 
+FL: "Join my collection, mortal..."
+## 020204b | Empire Divider | Finisher | 帝国斩断
+FL: "A worthy challenge, but a fool none the less!"
+T: <b>Armor 4</b>, <b>Stun Immunity</b>
+T: <b>Armor 4</b>, <b>Stun Immunity</b>
+T: <gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>.
+T: <r-b>Hit:</r-b> Regain all <i-sb>Chivalry</i-sb>.
+## 020207 | Gestalt | Style | 完全
+T: <b>Ignore Armor</b>
+T: You cannot be Pushed or Pulled.
+T: <g-b>Start, Optional:</g-b> Advance 1.
+## 020210 | Divider | Unique Base | 分隔者
+T: <b>Stun Immunity</b>, <b>Armor 2</b>
+T: <b>Stun Immunity</b>, <b>Armor 2</b>
+T: <r-b>Hit:</r-b> Push 1-3.
+T: <g-b>End:</g-b> Regain <i-sb>1 Chivalry</i-sb>.
+## 020298 | Chivalry | Noncard Component | 骑士精神
+
+## 020299 | Alexian XXXVII | Noncard Component | 亚历克希安三十七世
+
+## 020301b | Subtle Influence | Unique Ability | 潜移默化
+T: <b>Setup:</b> You have all Influences.
+T: <o-b>Limited Ante:</o-b> Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · <i-sb>Fear</i-sb>: Prevent Start triggers. <i-sb>Hesitation</i-sb>: Prevent Before and After triggers. <i-sb>Mercy</i-sb>: Prevent Hit and Damage triggers. · <i-sb>Determination</i-sb>: <b>Stun Immunity</b>
+## 020380 | Mirror Image | Status Effect | 镜中影像
+T: (Limited Ante: Teleport to the nearest space behind the Opponent.)
+## 020381 | Manipulated | Status Effect | 受操纵[待核]
+T: (Next beat, you have "Reveal: If the named Base is not part of the Opponent's attack, Chip 2.")
+## 020382 | Dominated Mind | Status Effect | 支配心智[待核]
+T: (Next beat, you choose the Opponent's attack pair and control all decisions for them.)
+## 020395 | Determination | Noncard Component | 
+
+## 020396 | Mercy | Noncard Component | 
+
+## 020397 | Hesitation | Noncard Component | 
+
+## 020398 | Fear | Noncard Component | 
+
+## 020399 | Arec | Noncard Component | 
+
+## 0203 | Arec | Fighter | 
+FL: "You're about to be out-voted!"
+## 020401b | Support Droids | Unique Ability | 支援无人机
+T: <b>Setup:</b> Place a Droid Marker in your space. The remaining Droids are in your supply.
+T: <p-b>When you are hit,</p-b> if the Opponent is on or adjacent to the <i-sb>Dampener</i-sb>, <b>Armor 1</b>.
+T: <gy-b>Reveal, Opponent on or adjacent to <i-sb>Magnetron</i-sb>:</gy-b> <i-sb>+1 Priority</i-sb>.
+T: <r-b>Hit, Opponent on or adjacent to <i-sb>Turret</i-sb>:</r-b> <b>Chip 1</b>.
+## 020404 | Laser Lattice | Finisher | 光栅
+FL: "As it turns out, they all have lasers too!"
+T: <r-b>Hit:</r-b> Push or Pull 1-3. <i-sb>+2 Power</i-sb> each time the opponent leaves a Droid's space.
+## 020406 | Dimensional | Style | 次元
+T: <r-b>Hit:</r-b> The Opponent gains <b>Stun Immunity</b>.
+T: <r-b>Hit, Range 3:</r-b> <i-sb>+3 Power</i-sb>. Push or Pull 1.
+T: <g-b>End:</g-b> Teleport to any space.
+## 020496 | Turret | Noncard Component | 防卫塔
+
+## 020497 | Magnetron | Noncard Component | 磁控管
+
+## 020498 | Dampener | Noncard Component | 阻尼器
+
+## 020499 | Aria | Noncard Component | 阿莉娅
+
+## 0204 | Aria | Fighter | 阿莉娅
+FL: "As it turns out, they all have lasers too!"
+## 020501b | Soulbound Mask | Unique Ability | 缚魂假面
+T: <b>Setup:</b> You have a <i-sb>Mask</i-sb> for every 4 life you begin with (round down, use additional counters if necessary). Trash any excess <i-sb>Masks</i-sb>.
+T: <p-b>When you take damage,</p-b> deplete a <i-sb>Mask</i-sb>.
+T: <g-b>Start:</g-b> Your life becomes 3 times the number of <i-sb>Masks</i-sb> you hold, to a minimum of 1.
+## 020506 | Heartless | Style | 无心
+T: <r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb>, <b>Ignore Armor</b>.
+T: <r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb>, <b>Ignore Armor</b>.
+T: <r-b>Damage:</r-b> <b>Armor 4</b>.
+## 020507 | Soulless | Style | 无魂
+T: <b>Stun Immunity</b>. Prevent all incoming damage.
+T: <gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>.
+T: <gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>.
+T: <g-b>End:</g-b> Deplete a <i-sb>Mask</i-sb>. You are eliminated if you could not.
+## 020509 | Breathless | Style | 息绝
+T: <g-b>Start, Optional:</g-b> Teleport to any space behind the Opponent.
+T: <r-b>Hit, Range 5:</r-b> <b>Armor 3</b>, <b>Chip 2</b>.
+T: <r-b>Hit, Range 5:</r-b> <b>Armor 3</b>, <b>Chip 2</b>.
+## 020599 | Byron | Noncard Component | 
+
+## 0205 | Byron | Fighter | 
+FL: "I'll add yours to my collection..."
+## 020601b | Cairngort's Curse | Unique Ability | 
+T: <b>Setup:</b> All <i-sb>Curses</i-sb> are depleted.
+T: [Opponent] Ante: Use a <i-sb>Curse</i-sb> to give Rexan <i-sb>+1 Priority</i-sb> and <b>Armor 1</b>.
+T: <p-b>When you are hit,</p-b> if no <i-sb>Curses</i-sb> were anted, regain a <i-sb>Curse</i-sb>. If you could not (due to having all <i-sb>Curses</i-sb> already), <b>Chip 2</b>.
+T: <gy-b>Recycle, you were not hit and you did not hit any Opponent:</gy-b> Regain all anted <i-sb>Curses</i-sb>.
+## 020604 | Zero Hour | Finisher | 零时
+FL: “My curse will consume you!”
+T: <g-b>Start:</g-b> Inflict 3 damage per held <i-sb>Curse</i-sb>.
+T: <g-b>End, 3 held Curses:</g-b> Eliminate the Opponent.
+## 020607 | Unyielding | Style | 不屈
+T: <g-b>Reveal, 3 Curses held:</g-b> Avoid attacks.
+T: <bl-b>Before, <i-sb>1+ Curses</i-sb> anted:</bl-b> <i-sb>+0~5 Range</i-sb> and <i-sb>+2 Power</i-sb>.
+T: <bl-b>Before, <i-sb>1+ Curses</i-sb> anted:</bl-b> <i-sb>+0~5 Range</i-sb> and <i-sb>+2 Power</i-sb>.
+## 020698 | Curse | Noncard Component | 诅咒
+
+## 020699 | Cairngort | Noncard Component | 
+
+## 0206 | Cairngort | Fighter | 
+
+## 020701b | Threat Level | Unique Ability | 威胁等级
+T: <b>Setup:</b> You have <i-sb>1 Threat</i-sb>. Deplete all remaining <i-sb>Threat</i-sb>. You are Unkillable.
+T: <g-b>Start:</g-b> Perform an effect based on the amount of <i-sb>Threat</i-sb> you have.
+T: <i-sb>0 Threat</i-sb>: No benefits.
+T: <i-sb>1 Threat</i-sb>: <i-sb>+1 Power</i-sb>, <i-sb>+2 Guard</i-sb> <i-sb>2 Threat</i-sb>: <i-sb>+2 Power</i-sb>, <i-sb>+4 Guard</i-sb>.
+T: <i-sb>3 Threat</i-sb>: <i-sb>+3 Power</i-sb>, <b>Stun Immunity</b>.
+T: <i-sb>4+ Threat</i-sb>: You cannot avoid attacks. Become stunned.
+T: <gy-b>Recycle:</gy-b> Regain a <i-sb>Threat</i-sb>. If you have 5 or more <i-sb>Threat</i-sb>, regain 2 life and deplete <i-sb>5 Threat</i-sb>.
+## 020780 | Inevitability | Status Effect | 势不可挡
+T: (Armor 2)
+## 020781 | Unending Vigil | Status Effect | 不休守夜
+T: (Double Threat bonuses from your UA. When you have 4+ Threat, you are eliminated.)
+## 020799 | Cesar | Noncard Component | 
+
+## 0207 | Cesar | Fighter | 
+FL: "I will not waver."
+## 020801b | Powersuit | Unique Ability | 强化服
+T: <b>Setup:</b> All Stims are inactive.
+T: <o-b>Limited Ante:</o-b> Activate a Stim. Perform the Rush trigger on that Stim.
+T: <g-b>End:</g-b> Perform the Sustain trigger on each active Stim.
+## 020810 | Frenzy | Unique Base | 狂暴
+T: <g-b>Start:</g-b> Advance 1.
+T: +2 active Stims: <i-sb>+2 Power</i-sb>.
+T: <bl-b>Before:</bl-b> +2 active Stims: <i-sb>+2 Power</i-sb>.
+T: <bl-b>After:</bl-b> Deactivate any number of Stims.
+## 020899 | Clinhyde | Noncard Component | 
+
+## 0208 | Clinhyde | Fighter | 
+FL: "I can't stop here."
+## 020901b | Modular Systems | Unique Ability | 模块化系统
+T: <b>Setup:</b> All Modules are inactive.
+T: <o-b>Limited Ante:</o-b> Activate a Module.
+T: <p-b>When you are stunned,</p-b> trash all active Modules.
+## 020907 | Upgradeable | Style | 可升级
+T: <gy-b>Reveal, 3+ <i>Modules</i> active:</gy-b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>.
+T: <gy-b>Reveal, 3+ <i>Modules</i> active:</gy-b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>.
+T: <bl-b>Before:</bl-b> Advance or Retreat 1.
+## 020908 | Rocket Boots | Style | 火箭靴
+FL: "Woah woah woah!"
+T: <bl-b>Before:</bl-b> Advance 1.
+## 020915 | Rocket | Module Card | 火箭
+T: <g-b>Start, Optional:</g-b> Retreat 1.
+T: <r-b>Hit:</r-b> Push or Pull 1.
+## 020916 | Force Gloves | Module Card | 力场手套
+FL: "Here's something with a little extra oomph!"
+T: <r-b>Hit:</r-b> Push 1.
+## 020999 | Clive | Noncard Component | 
+
+## 0209 | Clive | Fighter | 
+FL: I can fix that!
+## 021099 | Dragon Burman | Noncard Component | 巨龙伯尔曼
+
+## 0210 | Dragon Burman | Fighter | 巨龙伯尔曼
+
+## 021180 | Lightning Struck | Status Effect | 
+T: (The Opponent cannot move next beat.)
+## 021201b |  | Unique Ability | 
+T: <b>Setup:</b> Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have <i-sb>3 Energy</i-sb>. Deplete all remaining <i-sb>Energy</i-sb>.
+## 021205 | Break | Finisher | 击破
+FL: "I need you to just... yeah, could you step a little bit that way... great, thanks."
+T: <b>Ignore Guard</b>.
+T: <g-b>Start:</g-b> Spend any amount of <i-sb>Energy</i-sb> for <i-sb>-1 Range</i-sb> each.
+## 021206 | Vanish | Finisher | 隐没
+FL: "Behold! I mean, wait, you can't behold, because I'm invisible!"
+T: <g-b>Start:</g-b> Spend <i-sb>5 Energy</i-sb> to avoid attacks.
+## 021207 | Equilibrium | Finisher | 均衡
+FL: "Hey now, don't you think we should even up the odds a bit, here?"
+T: <b>Ignore Guard</b>.
+T: <r-b>Damage:</r-b> The Opponent's life becomes equal to your life (after damage is dealt).
+## 021208 | Expel | Finisher | 排除
+FL: "Well excu~se me!"
+T: <g-b>Start:</g-b> Spend all <i-sb>Energy</i-sb> for <i-sb>+2 Power</i-sb> each.
+## 021209 | Dispel | Finisher | 消除
+FL: "Choke detection warning!"
+T: <r-b>Hit:</r-b> Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.
+## 021217 | Fortified | Style | 加固
+T: <b>Armor 1</b>
+T: <g-b>Start, Optional:</g-b> Spend 4 <i-sb>Energy</i-sb> for <b>Armor 2</b>.
+## 021219 | Terrifying | Style | 恐怖
+T: <g-b>Start:</g-b> <i-sb>+1 Power</i-sb> and <b>Chip 1</b> for each time you Clashed.
+T: <bl-b>Before, Optional:</bl-b> Advance or Retreat 1.
+## 021220 | Endrbyt's Switch | Style | 安德伯特之切换
+T: <gy-b>Reveal:</gy-b> Spend <i-sb>Force</i-sb> equal to your life to replace your attack with your <i-sb>Finisher</i-sb>, remove this card from play, and pick up your <i-sb>Base</i-sb>.
+T: <g-b>End:</g-b> Regain a <i-sb>Force</i-sb>. You may flip both your <i-sb>Finisher</i-sb> and <i-sb>Mode</i-sb> to their reverse sides.
+## 021222 | Slice | Unique Base | 切割
+T: <g-b>Start:</g-b> Retreat 1-2.
+T: <bl-b>Before:</bl-b> Teleport to any space behind the Opponent.
+## 021280 | Dispelling Error | Status Effect | 正在消错中
+T: (Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.)
+## 021298 | Energy | Noncard Component | 能源
+
+## 021299 | Endrbyt | Noncard Component | 安德伯特
+
+## 021301b | The Six Paths | Unique Ability | 
+T: <b>Setup:</b> Add your 7 Unique Bases to your hand. You do not have Standard Bases.
+T: <p-b>Whenever an opponent's effect would check if your Base has the same name as theirs,</p-b> compare color instead. This effect does not apply to your Path unique base.
+## 021399 | Gar | Noncard Component | 伽尔
+
+## 021401b | Realities Lost | Unique Ability | 现实迷失
+T: <b>Setup:</b> Place the <i-sb>Clone</i-sb> in the furthest space in the arena. Duplicated is inactive. (Gaspar's kit does not include a Dodge Base.)
+T: <o-b>Ante:</o-b> Activate Duplicated and place a Base from your hand on it face-up.
+T: <gy-b>Reveal, Clone in an unoccupied space, Duplicated:</gy-b> <i-sb>Clone</i-sb> becomes an allied fighter that executes the attack pair on your Duplicated card. While <i-sb>Clone</i-sb> is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information.
+T: <gy-b>Recycle, Duplicated:</gy-b> Discard the Base on <i-sb>Duplicated</i-sb> and deactivate it.
+## 021412 | Duplicated | Clone Card | 复制
+T: <p-b>When</p-b> <i-sb>Clone</i-sb> is stunned, Gaspar becomes stunned and suffers <i-sb>Chip 2</i-sb>.
+T: <b>Vulnerable</b> (any damage taken by <i-sb>Clone</i-sb> will stun it, unless it has <b>Stun Immunity</b>)
+T: <bl-b>Before, Gaspar stunned:</bl-b> Your range becomes N/A.
+## 021499 | Gaspar | Noncard Component | 
+
+## 0214 | Gaspar | Fighter | 
+
+## 021501b | Band of Brigands | Unique Ability | 拉帮结派
+T: <b>Setup:</b> You have <i-sb>3 Gold</i-sb>. Deplete all remaining <i-sb>Gold</i-sb>. All Mercenaries are inactive.
+T: <o-b>Ante:</o-b> Spend <i-sb>Gold</i-sb> equal to a Mercenary's <i-sb>Gold</i-sb> Cost to activate it.
+T: <g-b>End:</g-b> Regain <i-sb>1 Gold</i-sb>.
+## 021511 | Bookie | Mercenary Card | 庄家
+FL: "Who's ready to make some money?! Come place your bets against the Mercenary King!"
+T: <g-b>End, hit the Opponent:</g-b> Regain 1 <i><i-sb>Gold</i-sb></i>.
+## 021515 | Bombardier | Mercenary Card | 炮手
+FL: "I hear you're looking to make a bit of a bang..."
+T: <bl-b>After, Range 5~6:</bl-b> <b>Chip 1</b>.
+## 021597 | 3 Gold | Noncard Component | 
+
+## 021598 | Gold | Noncard Component | 
+
+## 021599 | Gerard | Noncard Component | 
+
+## 0215 | Gerard | Fighter | 
+
+## 021699 | Havoc | Noncard Component | 浩劫
+
+## 0216 | Havoc | Fighter | 浩劫
+
+## 021701b | Planar Overlay | Unique Ability | 平面相叠
+T: <b>Setup:</b> Activate a Plane. All other Planes are inactive. Place <i-sb>1 Growth</i-sb> in your supply, and the rest in depletion.
+T: <gy-b>Reveal:</gy-b> Regain <i-sb>1 Growth</i-sb> and perform your Plane's Rift trigger.
+T: <p-b>When you are hit,</p-b> regain <i-sb>1 Growth</i-sb> and perform your active Plane's Rift trigger.
+T: <g-b>End:</g-b> If all Planes are trashed, you are defeated.
+## 021706 | Minimized | Style | 极微
+T: <b>Stun Immunity</b> and <b>Armor 2</b>.
+T: <b>Stun Immunity</b> and <b>Armor 2</b>.
+## 021798 | Growth | Noncard Component | 生长
+
+## 021799 | Iaxus | Noncard Component | 
+
+## 0217 | Iaxus | Fighter | 
+
+## 021801b | Weapon Master | Unique Ability | 武器大师
+T: <b>Setup:</b> You have all of your Unique Bases. Select 7 Bases to form your initial hand. The remaining Bases are put into your Stockpile.
+T: Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles.
+## 021807 | Warded | Style | 招架
+T: <g-b>Start, Reactive Player:</g-b> <i-sb>+2 Guard</i-sb>, <b>Armor 1</b>.
+T: <g-b>Start, Reactive Player:</g-b> <i-sb>+2 Guard</i-sb>, <b>Armor 1</b>.
+T: <r-b>Hit, Active Player:</r-b> <i-sb>+1 Power</i-sb>. The Opponent Discards a Base.
+## 021899 | Joal | Noncard Component | 
+
+## 0218 | Joal | Fighter | 
+FL: [blank]
+## 021901b | Infestation | Unique Ability | 飞虫横行
+T: <b>Setup:</b> You have all <i-sb>Insects</i-sb>.
+T: <p-b>Whenever the Opponent Advances or is Pulled past you,</p-b> deplete an <i-sb>Insect</i-sb>.
+T: <gy-b>Recycle:</gy-b> Regain all <i-sb>Insects</i-sb> in your Discard Pile 2. <b>Chip 1</b> per <i-sb>Insect</i-sb> regained this way. Move all <i-sb>Insects</i-sb> in Discard 1 into Discard Pile 2. Place all <i-sb>Insects</i-sb> depleted this beat into Discard Pile 1.
+## 021999 | Kaija | Noncard Component | 
+
+## 0219 | Kaija | Fighter | 
+
+## 022001b | Spatial Manipulation | Unique Ability | 空间操纵
+T: <b>Setup:</b> All <i-sb>Wormholes</i-sb> are in your supply.
+T: <i-sb>Wormhole</i-sb>: You and the Opponent have <i-sb>-1 Range</i-sb> per <i-sb>Wormhole</i-sb> between them and you. You may ignore any amount of this penalty when checking your range.
+T: <p-b>Whenever the Opponent enters a Wormhole's space,</p-b> withdraw the <i-sb>Wormhole</i-sb> and <b>Armor 1</b>.
+T: <bl-b>After, Optional:</bl-b> Place a <i-sb>Wormhole</i-sb> in an unoccupied space within your attack's range.
+## 022004b | Planar Disjunction | Finisher | 二维析取
+FL: "Consider your next move very carefully..."
+T: <p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>.
+T: <p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>.
+## 022004 | Divide by Zero | Finisher | 除以零
+FL: "Let me give you a hand..."
+T: <r-b>Damage:</r-b> For the rest of the duel, the Opponent has <b>+2 Range</b>.
+## 022005 | Telepresent | Style | 遥现
+T: <bl-b>Before, Optional:</bl-b> Check range from that <i-sb>Wormhole</i-sb>'s space, then withdraw that <i-sb>Wormhole</i-sb>.
+T: <r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per <i-sb>Wormhole</i-sb> withdrawn.
+## 022006 | Paradox | Style | 悖论
+T: <p-b>Whenever</p-b> the Opponent would Advance or Retreat, they do the other instead.
+T: <g-b>End:</g-b> Place a <i-sb>Wormhole</i-sb> in your space. Retreat 1.
+## 022007 | Mobius | Style | 莫比乌斯
+T: <r-b>Hit, Optional:</r-b> Withdraw a <i-sb>Wormhole</i-sb> adjacent to the Opponent for <i-sb>+1 Power</i-sb> and Push or Pull 2.
+## 022008 | Illimitable | Style | 无限
+T: <bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>, Advance or Retreat 1–2, and <b>Ignore Armor</b>.
+T: <g-b>End, Choose One:</g-b> Advance 1. Next beat, <i-sb>+2 Priority</i-sb>. / Retreat 1. Next beat, <i-sb>+2 Power</i-sb>.
+## 022009 | Axiomatic | Style | 公理
+T: <r-b>Hit:</r-b> Advance or Retreat 1. If you Advanced, place a <i-sb>Wormhole</i-sb> in an unoccupied space.
+## 022010 | Transposition | Unique Base | 换位
+T: This attack's damage does not stun the Opponent.
+T: <r-b>Hit:</r-b> Push or Pull 3. <i-sb>+2 Power</i-sb> if a <i-sb>Wormhole</i-sb> was withdrawn due to this movement.
+## 022080 | Illimitable Power | Status Effect | 无限之力
+T: (Next beat, +2 Power.)
+## 022081 | Illimitable Speed | Status Effect | 无限之速
+T: (Next beat, +2 Priority.)
+## 022082 | Undefined | Status Effect | 未定义
+T: For the rest of the duel, the Opponent has +2 Range.
+## 022098 | Wormhole | Noncard Component | 虫洞
+
+## 022099 | Kaitlyn | Noncard Component | 
+
+## 0220 | Kaitlyn | Fighter | 
+
+## 022101b | Hunting Pack | Unique Ability | 行猎双牙
+T: <b>Setup:</b> Place <i-sb>Jager</i-sb> in the center of the arena.
+T: <g-b>End, Optional, you are not stunned:</g-b> Shift <i-sb>Jager</i-sb> 1-2.
+## 022199 | Karin | Noncard Component | 
+
+## 0221 | Karin | Fighter | 
+
+## 022201b | Blood Pact | Unique Ability | 血之契约
+T: <b>Setup:</b> Borneo is active. Other Familiars are inactive.
+T: Blood: Your Blood is equal to the damage you dealt during this beat (it re sets to 0 after Recycle).
+T: <g-b>End, Optional:</g-b> Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood.
+## 022209 | Binding | Style | 魔缚
+T: <bl-b>Before, Opponent moved:</bl-b> <i-sb>+2 Power</i-sb> and regain 1 life.
+T: <bl-b>Before, Opponent moved:</bl-b> <i-sb>+2 Power</i-sb> and regain 1 life.
+## 022215 | Raven Guide | Familiar Card | 暗鸦向导
+FL: I call ye now, guide who art both servant and master to the arcane!
+T: <bl-b>After, Range 1-2:</bl-b> Chip 1.
+T: <o-b>Ante:</o-b> Trash this for <i-sb>+4 Priority</i-sb>.
+## 022280 | Mazzaroth Comes... | Status Effect | Mazzaroth Comes!
+T: (At the end of the next beat, eliminate the Opponent.)
+## 022299 | Lesandra | Noncard Component | 
+
+## 0222 | Lesandra | Fighter | 
+
+## 022301b | Dreamscape Madness | Unique Ability | 疯梦狂域
+T: <p-b>When Active Player is determined,</p-b> your △ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero).
+T: <o-b>Limited Ante, Choose One:</o-b> · <i-sb>+1 Priority</i-sb> · <i-sb>-1 Priority</i-sb>
+## 022306 | Fathomless | Style | 莫测
+T: <g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>.
+T: <g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>.
+T: <g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>.
+T: <g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>.
+T: <g-b>Start, Δ ≥ 7:</g-b> Become Active Player and Teleport to any space.
+## 022380 | Hope | Status Effect | 希望
+T: (+1 Priority)
+## 022399 | Lymn | Noncard Component | 灵牧
+
+## 022401b | Perfect Planning | Unique Ability | 完美计划
+T: <b>Setup:</b> Your Traps are all in your hand.
+T: <o-b>Limited Ante:</o-b> Select and set a Trap face-down with your attack pair.
+T: <p-b>Whenever the opponent fulfills the Trigger condition on a set Trap Card,</p-b> reveal it and perform its Spring effect, then pick it up.
+T: <g-b>End:</g-b> Pick up any Traps which are still set.
+## 022404b | Deathtrap | Finisher | 死亡陷阱
+FL: "Let's see what's behind door number 2..."
+T: <p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, inflict 6 damage and avoid attacks.
+T: <g-b>End:</g-b> Teleport to any space.
+## 022404 | Plots Within Plots | Finisher | 
+FL: "You're just playing into my hands!"
+T: <p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, Chip 3 and avoid attacks.
+T: <bl-b>After:</bl-b> For the rest of the duel, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>.
+## 022405 | Calculated | Style | 预算
+T: <r-b>Damage:</r-b> Chip 3 if the damage dealt equals your Range to the Opponent.
+T: <bl-b>After:</bl-b> Advance or Retreat 1.
+## 022406 | Leading | Style | 引领
+T: <g-b>Start:</g-b> The Opponent chooses to be Pushed or Pulled 1.
+T: <r-b>Hit:</r-b> The Opponent chooses to be Pushed or Pulled 1.
+## 022407 | Plotting | Style | 谋划
+T: <bl-b>After:</bl-b> Advance or Retreat 1-2.
+T: <g-b>End:</g-b> Next beat, when you set a <i-sb>Trap</i-sb>, you may set one additional <i-sb>Trap</i-sb>.
+## 022408 | Precision | Style | 精确
+T: <p-b>Whenever</p-b> the Opponent ends an Advance or Retreat, Push or Pull 0-1.
+T: <b>Opponents cannot Advance past you.</b>
+T: <bl-b>After, Opponent stunned:</bl-b> Chip 2.
+## 022409 | Ingenious | Style | 绝妙
+T: <p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, <i-sb>+1 Power</i-sb> and <b>Armor 2</b>.
+T: <p-b>Whenever</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, <i-sb>+1 Power</i-sb> and <b>Armor 2</b>.
+T: <r-b>Hit:</r-b> Push or Pull 1.
+## 022410 | Master Plan | Unique Base | 宏图
+T: <b>Stun Immunity</b>
+T: <p-b>When</p-b> you <i-sb>Spring</i-sb> a <i-sb>Trap</i-sb>, your Range becomes 1~6*.
+## 022411 | Alarm Trap | Trap Card | 告警陷阱
+FL: "I predicted this would come in handy!"
+T: <p-b>Trigger:</p-b> The Opponent enters a space adjacent to you.
+T: <b>Spring:</b> Retreat 1-3. Avoid attacks at Range 3+.
+## 022412 | Electroshock Trap | Trap Card | 电击陷阱
+FL: "What a shocking turn of events..."
+T: <p-b>Trigger:</p-b> The Opponent enters the center space of the arena.
+T: <b>Spring:</b> <i-sb>+2 Power</i-sb>. The Opponent has <i-sb>-2 Power</i-sb>.
+## 022413 | Smasher Trap | Trap Card | 冲击陷阱
+FL: "I promise you this one's a real hit!"
+T: <p-b>Trigger:</p-b> The Opponent concludes their attack, having not moved this beat.
+T: <b>Spring:</b> Inflict 2 damage.
+## 022414 | Wall Spike Trap | Trap Card | 墙针陷阱
+FL: "Perhaps now you see my point..."
+T: <p-b>Trigger:</p-b> The Opponent enters a space at the edge of the arena.
+T: <b>Spring:</b> Chip 2.
+## 022480 | Plots in Motion | Status Effect | 
+T: (Next beat, when you set a Trap, you may set one additional Trap.)
+## 022481 | Mastermind Plot | Status Effect | 神机妙算
+T: (For the rest of the duel, when you set a Trap, you may set an additional Trap.)
+## 022499 | Malandrax | Noncard Component | 
+
+## 022501b |  | Unique Ability | 
+T: <b>Setup:</b> You have <i-sb>2 Concentration</i-sb>. Deplete all remaining <i-sb>Concentration</i-sb>.
+T: <p-b>When you are stunned,</p-b> deplete <i-sb>3 Concentration</i-sb> (or as much as possible, if you have less than 3).
+T: <gy-b>Recycle:</gy-b> Regain a <i-sb>Concentration</i-sb>.
+## 022599 | Marmelee | Noncard Component | 玛玫莉
+
+## 0225 | Marmelee | Fighter | 玛玫莉
+
+## 022604 | Magnus Malleus | Finisher | 巨锤
+FL: “No mortal may escape the reach of the Celestials—or of me.”
+T: <r-b>Hit, Optional:</r-b> Spend any number of <i-sb>Seals</i-sb> for <i-sb>+3 Power</i-sb> each.
+## 022698 | Seal | Noncard Component | 
+
+## 022699 | Mikhail | Noncard Component | 
+
+## 0226 | Mikhail | Fighter | 
+
+## 022701b | Gelatinous Form | Unique Ability | 凝胶形态
+T: <b>Setup:</b> All <i-sb>Gel</i-sb> is in your supply.
+T: <i-sb>Gel</i-sb>: Unlike other Markers, multiple <i-sb>Gel</i-sb> may occupy the same space.
+T: <o-b>Limited Ante:</o-b> Place 1-<i-sb>2 Gel</i-sb> into different spaces between you and the Opponent for <i-sb>+0~1 Range</i-sb> each.
+T: <p-b>Whenever you enter a space with Gel,</p-b> withdraw <i-sb>1 Gel</i-sb> from that space.
+## 022710 | Reconstitution | Unique Base | 重组
+T: <bl-b>Before:</bl-b> Withdraw all Go on and adjacent to the Opponent. <i-sb>+2 Power</i-sb> if any Go was withdrawn.
+T: <g-b>End:</g-b> Teleport to a space within Range.
+## 022799 | Neuromille | Noncard Component | 
+
+## 0227 | Neuromille | Fighter | 
+FL: [blank]
+## 022801b | Chaos Magic | Unique Ability | 混沌魔法
+T: <b>Setup:</b> Place <i-sb>6 Magic</i-sb> in your supply, and the remaining 4 in depletion.
+T: <o-b>Limited Ante:</o-b> Spend any amount of <i-sb>Magic</i-sb> and/or Force. Your Chaos is the amount spent.
+T: <r-b>Hit:</r-b> Regain <i-sb>2 Magic</i-sb>.
+## 022897 | 3 Magic | Noncard Component | 3 魔力
+
+## 022899 | Oriana | Noncard Component | 
+
+## 0228 | Oriana | Fighter | 
+
+## 022901b | Target Lock | Unique Ability | 一射一杀
+T: <o-b>Ante:</o-b> Choose a number as your Target Lock (replacing any previous selection). Then you pass (if the Opponent passes, this ends the ante).
+T: Locked On: While the Opponent's printed Priority matches your Target Lock, you are Locked On.
+T: <gy-b>Reveal, Locked On:</gy-b> +10<initiative> Priority. The opponent cannot avoid attacks.
+T: (If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step).
+## 022999 | Ottavia | Noncard Component | 
+
+## 0229 | Ottavia | Fighter | 
+
+## 023001b | [blank] | Unique Ability | 
+T: <b>Setup:</b> You have all Environment Markers.
+T: <gy-b>Reveal:</gy-b> Perform the effects of each face-up Environment on the fighter occupying that Environment's space. Withdraw all face-up Environments. Flip all face-down Environments face-up.
+T: <bl-b>Before, Optional:</bl-b> Place an Environment in a space without another Environment.
+## 023004b | Continental Divide | Finisher | 重岭裂破
+FL: "Let me break this down for you."
+T: Avoid attacks at range 1.
+T: <r-b>Hit, Optional:</r-b> Push 1-6.
+## 023004 | Landslide Punch | Finisher | 山崩拳
+FL: "Ready to eat dirt!?"
+T: <r-b>Hit:</r-b> Close 6. Push as far as possible.
+## 023006 | Eco | Style | 生态
+T: <r-b>Hit, Optional:</r-b> Push 1-2.
+T: <bl-b>After, Optional:</bl-b> Advance 1-2. Regain 1 life if you entered an <i>Environment</i>'s space.
+## 023007 | Wandering | Style | 流浪
+T: <r-b>Hit:</r-b> Pull 1-2.
+T: <r-b>Damage:</r-b> Place an <i>Environment</i> face-down in an unoccupied space.
+## 023008 | Arboreal | Style | 树栖
+T: <gy-b>Reveal:</gy-b> The opponent has <i-sb>+2 Power</i-sb>.
+T: <g-b>Start, Optional:</g-b> Advance 1-3.
+## 023009 | Polymorphed | Style | 变形
+T: <gy-b>Reveal:</gy-b> This Style's Maximum Range, Power, Priority, and Guard each copy the matching stat on the Opponent's Style, if it is higher.
+T: <g-b>Start:</g-b> Advance or Retreat 1.
+## 023010 | Haymaker | Unique Base | 重拳
+T: <bl-b>Before:</bl-b> Advance 1.
+T: <r-b>Hit:</r-b> Push or Pull 1.
+## 023095 | Earth Wall | Noncard Component | 大地之墙
+
+## 023096 | Spring Breeze | Noncard Component | 春之薰风
+
+## 023097 | Lightning Storm | Noncard Component | 
+
+## 023098 | Geyser | Noncard Component | 间歇喷泉
+
+## 023099 | Pendros | Noncard Component | 
+
+## 0230 | Pendros | Fighter | 
+
+## 023201b | Artifice | Unique Ability | 炼器
+T: <b>Setup:</b> All Artifacts are active.
+T: <p-b>When you are hit,</p-b> the opponent chooses an Artifact. Deactivate that Artifact.
+## 023209 | Impact | Style | 冲击
+T: <bl-b>Before:</bl-b> Advance 1.
+T: <r-b>Hit:</r-b> Push 1-2.
+## 023211 | Autodeflector | Artifact Card | 自动反射器
+FL: “Get through this!”
+T: <g-b>End, 2+ damage taken:</g-b> Regain 2 life.
+<i-sb>◆Overcharge:</i-sb> <b>Armor 4</b>, and prevent incoming <i-sb>Chip</i-sb>.
+## 023212 | Battlefist | Artifact Card | 战斗拳套
+FL: “It packs a lot of punch!”
+T: <i-sb>POWER +1</i-sb>
+<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>.
+T: <i-sb>POWER +1</i-sb>
+<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>.
+## 023213 | Hover Boots | Artifact Card | 悬浮飞靴
+FL: “Too fast for you?”
+T: <i-sb>PRIORITY +2</i-sb>
+<i-sb>◆Overcharge:</i-sb> Become <i-sb>Active Player</i-sb>.
+## 023214 | Shield Prism | Artifact Card | 护盾棱镜
+FL: “It's not over yet!”
+T: <i-sb>GUARD +3</i-sb>
+<i-sb>◆Overcharge:</i-sb> <b>Stun Immunity</b>. You cannot be Pushed or Pulled.
+## 023215 | Phase Amulet | Artifact Card | 相位护符
+FL: “Victory is within my reach!”
+T: <i-sb>RANGE +0~1</i-sb>
+<i-sb>◆Overcharge:</i-sb> <i-sb>+0~2 Range</i-sb>, <i-sb>Ignore Guard</i-sb>.
+## 023299 | Runika | Noncard Component | 
+
+## 0232 | Runika | Fighter | 
+
+## 023301b |  | Unique Ability | 
+T: <b>Setup:</b> You have <i-sb>3 Malice</i-sb>. Deplete all remaining <i-sb>Malice</i-sb>.
+T: <o-b>Ante:</o-b> Use a <i-sb>Malice</i-sb> for <i-sb>+1 Priority</i-sb>.
+T: <r-b>Damage:</r-b> Regain one <i-sb>Malice</i-sb> per damage dealt.
+## 023304 | Coffin Nails | Finisher | 收殓千钉
+T: Ignore Guard.
+T: <r-b>Damage:</r-b> For the rest of the duel, Ignore Guard and Ignore Armor.
+## 023308 | Combination | Style | 组合
+T: Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>.
+T: Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>.
+T: <g-b>Start, Priority 7+:</g-b> Ignore Armor.
+T: <bl-b>Before, Range 3+:</bl-b> This attack does not hit the opponent.
+## 023398 | Malice | Noncard Component | 
+
+## 023399 | Shekhtur | Noncard Component | 谢珂图尔
+
+## 0233 | Shekhtur | Fighter | 谢珂图尔
+
+## 023401b | Grand Play | Unique Ability | 华丽开演
+T: <b>Setup:</b> Place a Puppet in each space adjacent to your Standup. The third Puppet remains in your supply.
+T: Possessed: The Puppet in your supply is considered Possessed.
+T: <gy-b>Recycle:</gy-b> Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left.
+T: E
+## 023496 | Mephisto | Noncard Component | 梅菲斯特
+
+## 023497 | Loki | Noncard Component | 洛基
+
+## 023498 | Eris | Noncard Component | 厄里斯
+
+## 023499 | Tanis | Noncard Component | 
+
+## 0234 | Tanis | Fighter | 
+FL: [blank]
+## 023598 | [blank] | Noncard Component | 
+
+## 023599 | Twilight Magdelina | Noncard Component | 暮色之玛格莉娜
+
+## 023699 | Udstad | Noncard Component | 犹斯塔
+
+## 0236 | Udstad | Fighter | 犹斯塔
+
+## 023701b | Everyone Together Now! | Unique Ability | Everyone现在一起来！
+T: <b>Setup:</b> All <i-sb>Zombies</i-sb> are in your supply. You are Playing Solo.
+T: (Each space can contain only one <i-sb>Zombie</i-sb>.)
+## 023711b | The Chorus | Form | 
+T: <bl-b>Before:</bl-b> Your Range becomes a space containing a <i-sb>Zombie</i-sb>.
+T: <r-b>Hit:</r-b> Withdraw all <i-sb>Zombies</i-sb>.
+T: <g-b>End:</g-b> Activate <i-sb>Playing Solo</i-sb>.
+## 023799 | Voco | Noncard Component | 
+
+## 0237 | Voco | Fighter | 
+FL: [blank]

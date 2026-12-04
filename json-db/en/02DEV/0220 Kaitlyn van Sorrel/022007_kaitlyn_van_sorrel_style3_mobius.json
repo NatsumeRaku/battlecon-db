@@ -2,6 +2,8 @@
  "id": "022007",
  "name": "Mobius",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+2~3",

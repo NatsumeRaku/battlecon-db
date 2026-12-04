@@ -2,6 +2,8 @@
  "id": "060201b",
  "name": "Strangely Familiar",
  "category": "Unique Ability",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "effects": [
   {
    "timing": "Setup",

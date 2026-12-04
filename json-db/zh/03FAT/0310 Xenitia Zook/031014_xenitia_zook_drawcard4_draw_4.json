@@ -1,0 +1,23 @@
+{
+ "id": "031014",
+ "name": "Draw 4",
+ "name_zh": "血注 4",
+ "category": "Draw Card",
+ "category_zh": "",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "crest": "",
+ "stats": {},
+ "flavor": "「欲得大能，须付更大的牺牲……」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 4",
+   "text": "<draw> = 4。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

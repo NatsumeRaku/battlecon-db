@@ -1,0 +1,33 @@
+{
+ "id": "240101b",
+ "name": "Blade Return",
+ "name_zh": "<i-sb>归刃</i-sb>",
+ "category": "Unique Ability",
+ "series": "WWA",
+ "series_zh": "鸣潮",
+ "series_full": "Wuthering Waves",
+ "series_full_zh": "鸣潮",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "消耗所有归刃;常世身面朝上。",
+   "text": "消耗所有<i-sb>归刃</i-sb>；<i-sb>常世身</i-sb>面朝上。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "获得 1 归刃。",
+   "text": "获得 <i-sb>1 归刃</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "there are 3 <i-sb>Blade Return</i-sb> in your supply (once per beat)",
+   "effect": "支付 3 归刃:将霜冻状态牌放到对手面前。",
+   "text": "支付 <i-sb>3 归刃</i-sb>：将霜冻状态牌放到对手面前。"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Hiyuki has 3 Blade Return counters (consuming all Blade Return starts her at 0, max 3; she gains 1 on Hit; spend 3 Blade Return to trigger Frostbite or gain +2 Power; her Finisher beta spends all Blade Return in a burst). Frostbite is a Status Effect card (the Opponent has -1 Priority and takes +1 damage, then it is removed). Eternal Form/Prayer Form is a two-sided Form card; Prayer Form gives attacks +1 Power, and her Unique Base Prayer switches stance."
+}

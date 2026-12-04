@@ -1,0 +1,27 @@
+{
+ "id": "020813",
+ "name": "Hylatine Infusion",
+ "category": "Stim Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "guard": "+2"
+ },
+ "flavor": "\"I can't stop here.\"",
+ "effects": [
+  {
+   "timing": "Rush",
+   "condition": "",
+   "effect": "Armor 2 (in addition to the +2 Guard this active card already provides)",
+   "text": "<b>Rush:</b> <b>Armor 2</b> (in addition to the <i-sb>+2 Guard</i-sb> this active card already provides)."
+  },
+  {
+   "timing": "Sustain",
+   "condition": "",
+   "effect": "You suffer Chip 1",
+   "text": "<b>Sustain:</b> You suffer <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

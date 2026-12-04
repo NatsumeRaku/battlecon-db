@@ -2,6 +2,8 @@
  "id": "040298",
  "name": "Paint Marker",
  "category": "Noncard Component",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 5,

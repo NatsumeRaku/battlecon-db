@@ -2,6 +2,8 @@
  "id": "023215",
  "name": "Phase Amulet",
  "category": "Artifact Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0~1"

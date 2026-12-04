@@ -2,6 +2,8 @@
  "id": "010905",
  "name": "Venomous",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

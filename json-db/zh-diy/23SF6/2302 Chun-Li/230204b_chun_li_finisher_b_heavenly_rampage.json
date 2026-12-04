@@ -1,0 +1,30 @@
+{
+ "id": "230204b",
+ "name": "Heavenly Rampage",
+ "name_zh": "苍天乱华",
+ "category": "Finisher",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": 6,
+  "priority": 4,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "眩晕对手。",
+   "text": "眩晕对手。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "230204"
+ },
+ "source": "DIY"
+}

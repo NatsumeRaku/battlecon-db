@@ -72,3 +72,12 @@ battlecon-diy-zh/
 - 引擎文件: 4个
 - 规则书: 4个
 - 总大小: ~625KB
+
+## 卡库查询器
+- 生成：`python _build_index.py` → `docs/index.html`（单文件，数据内嵌，双击即用）+ `docs/battlecon.db`（SQLite + FTS5）
+- 覆盖：en / zh / zh-diy 三树全量；同一 id 跨树自动对照
+- 检索：关键词空格分词 AND；树 / 系列 / 类别 / 难度筛选；`?id=021110&tree=zh` 深链
+- 时点着色：按 `convention/时点词表.md`「字色为时点派生样式」派生——初始设置/展示灰、开始/结束绿、前置/后置蓝、命中/伤害红、当/每当紫、投注/限定投注橙、专属时点（变形/稳定/超越等）斜半粗；`background` 的 `Gray Bar`/`Orange Bar` 渲染为灰底/橙底段
+- 富文本渲染：按 `convention/符号映射表.md` 还原——6 色时点粗体（展示灰/开始结束绿/前后置蓝/伤害命中红/当即紫/投注橙）、`<b>` 加粗、`<sb>` 半粗、`<i>` 斜体、`<i-sb>` 斜半粗、`<b-i>` 粗斜、`<s>` 删除线、`<br>` 换行、25 个角标符号；搜索高亮与格式共存
+- 远程：`.github/workflows/pages.yml` 于 push 时构建并部署 GitHub Pages（仓库 Settings → Pages → Source 选 **GitHub Actions**）；也可手动 `Settings → Pages → Deploy from a branch → /docs`
+- `docs/` 为生成产物，已列入 `.gitignore`

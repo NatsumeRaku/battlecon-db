@@ -2,6 +2,8 @@
  "id": "010399",
  "name": "Demitras",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

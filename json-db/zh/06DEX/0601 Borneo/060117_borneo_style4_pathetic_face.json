@@ -3,6 +3,10 @@
  "name": "Pathetic",
  "name_zh": "可悲",
  "category": "Style",
+ "series": "DEX",
+ "series_zh": "扩展",
+ "series_full": "Devastation Expansion",
+ "series_full_zh": "因甸斯的毁灭扩展",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0~2",

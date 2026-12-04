@@ -1,0 +1,28 @@
+{
+ "id": "220506",
+ "name": "Bone Wall",
+ "name_zh": "亡墙",
+ "category": "Style",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>护甲 2</b>"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "奥斯提转移到你所在格。",
+   "text": "奥斯提转移到你所在格。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

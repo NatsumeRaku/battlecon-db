@@ -2,6 +2,8 @@
  "id": "070101b",
  "name": "Aspect of Devastation",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "effects": [
   {
    "timing": "Setup",

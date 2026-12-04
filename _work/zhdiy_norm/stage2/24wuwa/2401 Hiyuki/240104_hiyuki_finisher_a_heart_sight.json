@@ -1,0 +1,26 @@
+{
+ "id": "240104",
+ "name": "Heart Sight",
+ "name_zh": "见心",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 5,
+  "priority": 5,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "进入预求身。本攻击命中时,若归刃区满 3 枚,可触发霜冻(不另耗归刃——见心自带霜冻许可)",
+   "text": "进入<i-sb>预求</i-sb>身。本攻击命中时，若<i-sb>归刃</i-sb>区满 3 枚，可触发霜冻<i>(不另耗<i-sb>归刃</i-sb>——见心自带霜冻许可)</i>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "240104b"
+ },
+ "source": "DIY"
+}

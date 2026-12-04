@@ -2,6 +2,8 @@
  "id": "022908",
  "name": "Demolition",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

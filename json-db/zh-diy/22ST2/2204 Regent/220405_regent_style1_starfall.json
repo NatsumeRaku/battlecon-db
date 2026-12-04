@@ -1,0 +1,33 @@
+{
+ "id": "220405",
+ "name": "Starfall",
+ "name_zh": "星坠",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "for each Starlight spent",
+   "effect": "+1 威力(至多 +3)",
+   "text": "<i-sb>+1 威力</i-sb><i>(至多 +3)</i>",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "推动 0-1。",
+   "text": "推动 0-1。"
+  }
+ ],
+ "source": "DIY"
+}

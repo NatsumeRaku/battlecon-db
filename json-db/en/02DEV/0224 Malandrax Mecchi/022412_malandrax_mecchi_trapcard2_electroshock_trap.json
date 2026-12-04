@@ -2,6 +2,8 @@
  "id": "022412",
  "name": "Electroshock Trap",
  "category": "Trap Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "stats": {},
  "flavor": "\"What a shocking turn of events...\"",
  "effects": [

@@ -1,0 +1,26 @@
+{
+ "id": "220107",
+ "name": "Dominion",
+ "name_zh": "主宰",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "每 1 易伤就 +1 威力。",
+   "text": "每 1 易伤就 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

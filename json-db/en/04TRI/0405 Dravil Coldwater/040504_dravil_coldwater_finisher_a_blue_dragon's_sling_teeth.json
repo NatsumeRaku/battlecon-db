@@ -1,0 +1,34 @@
+{
+ "id": "040504",
+ "name": "Blue Dragon's Sling Teeth",
+ "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 7,
+  "priority": "1<initiative>",
+  "guard": 2
+ },
+ "flavor": "\"And then, when victory seemed impossible, the patient dragon struck. Just... like... this!\"",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 4",
+   "text": "<b>Armor 4</b>."
+  },
+  {
+   "timing": "Reveal",
+   "condition": "Steam",
+   "effect": "You are stunned",
+   "text": "<gy-b>Reveal, Steam:</gy-b> You are stunned."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "040504b"
+ },
+ "source": "Official Card (TTS Mod)"
+}

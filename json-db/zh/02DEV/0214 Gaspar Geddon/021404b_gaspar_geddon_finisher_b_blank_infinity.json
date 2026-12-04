@@ -1,0 +1,38 @@
+{
+ "id": "021404b",
+ "name": "Blank Infinity",
+ "name_zh": "空白无限",
+ "category": "Finisher",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~6",
+  "power": 1,
+  "priority": "3<initiative>",
+  "guard": 0
+ },
+ "flavor": "「把自己献给虚无吧！」",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Opponent stunned",
+   "effect": "Pick up 2 Bases from the Opponent's Discard Piles. Pick up 2 Bases from your Discard Piles",
+   "text": "<r-b>命中，对手被眩晕：</r-b>从对手的弃牌堆拿起 2 张<i-sb>招式</i-sb>。从你的弃牌堆拿起 2 张<i-sb>招式</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "021404"
+ },
+ "source": "Official Card (TTS Mod)"
+}

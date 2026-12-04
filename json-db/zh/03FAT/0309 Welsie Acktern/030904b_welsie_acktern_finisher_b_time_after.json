@@ -3,6 +3,10 @@
  "name": "Time After Time",
  "name_zh": "一次又一次",
  "category": "Finisher",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<star8-beta>",
  "stats": {
   "range": 1,

@@ -1,0 +1,30 @@
+{
+ "id": "240104b",
+ "name": "Blade Return",
+ "name_zh": "<i-sb>归刃</i-sb>",
+ "category": "Finisher",
+ "series": "WWA",
+ "series_zh": "鸣潮",
+ "series_full": "Wuthering Waves",
+ "series_full_zh": "鸣潮",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "1~2",
+  "power": "X",
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "威力+X。X=归刃区数量×2(至多 6);支付全部归刃,退出预求身。",
+   "text": "威力+X。X=<i-sb>归刃</i-sb>区数量×2<i>(至多 6)</i>；支付全部<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "240104"
+ },
+ "source": "DIY"
+}

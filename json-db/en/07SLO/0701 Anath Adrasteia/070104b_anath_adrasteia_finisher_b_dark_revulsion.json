@@ -2,6 +2,8 @@
  "id": "070104b",
  "name": "Dark Revulsion",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1*",

@@ -2,6 +2,8 @@
  "id": "020407",
  "name": "Photovoltaic",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~1",

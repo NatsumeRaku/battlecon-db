@@ -2,6 +2,8 @@
  "id": "030909",
  "name": "Anomalous",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+1~3",

@@ -1,0 +1,30 @@
+{
+ "id": "220304b",
+ "name": "Shatter",
+ "name_zh": "碎裂",
+ "category": "Finisher",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "碎裂所有在场玻璃球,每枚 +2 威力(至多 +4)。",
+   "text": "碎裂所有在场玻璃球，每枚 <i-sb>+2 威力</i-sb><i>(至多 +4)</i>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "220304"
+ },
+ "source": "DIY"
+}

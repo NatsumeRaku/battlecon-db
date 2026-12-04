@@ -1,0 +1,26 @@
+{
+ "id": "230404",
+ "name": "Whirlwind Neck Lock",
+ "name_zh": "旋风绕颈",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~3",
+  "power": 5,
+  "priority": 4,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "拉动 1-3;若因此与对手相邻,+2 威力且对手被自动眩晕。",
+   "text": "拉动 1-3；若因此与对手相邻，<i-sb>+2 威力</i-sb>且对手被自动眩晕。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "230404b"
+ },
+ "source": "DIY"
+}

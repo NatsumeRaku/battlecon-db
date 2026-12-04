@@ -1,0 +1,25 @@
+{
+ "id": "021516",
+ "name": "Gunslinger",
+ "name_zh": "炫技者",
+ "category": "Mercenary Card",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "",
+ "stats": {
+  "gold_cost": 2
+ },
+ "flavor": "「来啊！来啊！哈哈哈！让我们看看你的舞步！」",
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 3 Gold to Push or Pull 1",
+   "text": "<o-b>投注：</o-b>支付 <i-sb>3 金币</i-sb>来推动或拉动 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

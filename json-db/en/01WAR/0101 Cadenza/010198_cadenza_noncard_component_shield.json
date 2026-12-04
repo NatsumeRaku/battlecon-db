@@ -2,12 +2,13 @@
  "id": "010198",
  "name": "Shield",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 3,
  "effects": [
-  "Use a Shield (to gain Stun Immunity).",
-  "Whenever you are hit, you may spend a Shield for +99 Guard."
+  "Stun Immunity"
  ],
  "source": "Official Card (TTS Mod)"
 }

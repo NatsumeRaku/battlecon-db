@@ -1,0 +1,26 @@
+{
+ "id": "220208",
+ "name": "Catalyst",
+ "name_zh": "触媒",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "本回合结束阶段,你的毒素结算两次(每回合限 1 次)",
+   "text": "本回合结束阶段，你的<i-sb>毒素</i-sb>结算两次<i>(每回合限 1 次)</i>"
+  }
+ ],
+ "source": "DIY"
+}

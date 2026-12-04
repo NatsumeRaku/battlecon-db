@@ -1,0 +1,24 @@
+{
+ "id": "050209",
+ "name": "Somersault",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0~1",
+  "power": "-1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2 towards the Motorcycle. If you are on the Motorcycle, Advance or Retreat 1 instead",
+   "text": "<r-b>Hit, Optional:</r-b> Advance or Retreat 1-2 towards the <i-sb>Motorcycle</i-sb>. If you are on the <i-sb>Motorcycle</i-sb>, Advance or Retreat 1 instead.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

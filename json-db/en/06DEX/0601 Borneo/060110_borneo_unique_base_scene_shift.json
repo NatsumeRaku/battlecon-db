@@ -2,6 +2,8 @@
  "id": "060110",
  "name": "Scene Shift",
  "category": "Unique Base",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<gray-moon>",
  "stats": {
   "range": "N/A",

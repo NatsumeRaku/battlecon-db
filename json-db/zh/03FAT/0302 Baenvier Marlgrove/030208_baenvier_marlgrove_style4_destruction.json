@@ -3,6 +3,10 @@
  "name": "Destruction",
  "name_zh": "毁灭",
  "category": "Style",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0",

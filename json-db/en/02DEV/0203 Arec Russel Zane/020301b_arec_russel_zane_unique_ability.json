@@ -2,6 +2,8 @@
  "id": "020301b",
  "name": "Subtle Influence",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

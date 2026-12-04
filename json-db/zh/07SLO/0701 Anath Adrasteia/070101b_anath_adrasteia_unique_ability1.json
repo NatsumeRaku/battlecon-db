@@ -3,6 +3,10 @@
  "name": "Aspect of Devastation",
  "name_zh": "毁灭面相",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "effects": [
   {
    "timing": "Setup",

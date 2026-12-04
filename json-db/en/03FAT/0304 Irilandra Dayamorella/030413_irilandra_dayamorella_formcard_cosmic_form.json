@@ -2,6 +2,8 @@
  "id": "030413",
  "name": "Cosmic Form",
  "category": "Form",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "",
  "stats": {
   "Transform": {

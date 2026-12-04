@@ -2,6 +2,8 @@
  "id": "040305",
  "name": "CINDER STORM",
  "category": "Finisher",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "3~4",

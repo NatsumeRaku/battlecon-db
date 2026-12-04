@@ -2,6 +2,8 @@
  "id": "030580",
  "name": "Refinement",
  "category": "Status Effect",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "030507",
  "stats": {},

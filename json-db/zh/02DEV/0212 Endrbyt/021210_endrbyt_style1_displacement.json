@@ -1,8 +1,12 @@
 {
  "id": "021210",
  "name": "Displacement",
- "name_zh": "置换",
+ "name_zh": "位移",
  "category": "Style",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

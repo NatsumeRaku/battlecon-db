@@ -1,0 +1,26 @@
+{
+ "id": "250107",
+ "name": "Curse",
+ "name_zh": "诅咒",
+ "category": "Style",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Take Chip 1; Load 1 (buying ammo from the dark side).",
+   "text": "受到<b>削命 1</b>，装弹 1<i>（向黑暗面买弹药）</i>。"
+  }
+ ],
+ "source": "DIY"
+}

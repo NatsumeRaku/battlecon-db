@@ -1,0 +1,467 @@
+0201	Adjenna	Fighter	
+020101b	Crystal Gaze	Unique Ability	晶化凝视
+020104	Fossilize	Finisher	冻晶
+020104b	Gaze of the Basilisk	Finisher	蛇怪凝视
+020105	Beckoning	Style	召唤 |赤:挑逗
+020106	Irresistible	Style	难拒 |赤:迷魂
+020107	Alluring	Style	魅惑 |赤:诱惑
+020108	Arresting	Style	拘捕 |赤:夺目
+020109	Pacifying	Style	抚慰
+020110	Gaze	Unique Base	凝视
+020198	Petrify	Noncard Component	晶化
+020199	Adjenna	Noncard Component	
+0202	Alexian XXXVII	Fighter	亚历克希安三十七世
+020201b	Chivalry	Unique Ability	骑士精神
+020204	Hail the King	Finisher	吾王万岁 |赤:君王万岁
+020204b	Empire Divider	Finisher	帝国斩断
+020205	Mighty	Style	威猛
+020206	Stalwart	Style	坚毅 |赤:坚定
+020207	Gestalt	Style	完全 |赤:全力
+020208	Regal	Style	王威 |赤:王者
+020209	Steeled	Style	钢化 |赤:钢铁
+020210	Divider	Unique Base	分隔者 |赤:分割者
+020298	Chivalry	Noncard Component	骑士精神
+020299	Alexian XXXVII	Noncard Component	亚历克希安三十七世
+0203	Arec	Fighter	
+020301b	Subtle Influence	Unique Ability	潜移默化
+020304	Dominate Person	Finisher	支配人类 |赤:人体支配
+020304b	Uncanny Oblivion	Finisher	诡奇湮灭 |赤:离奇忘却
+020305	Manipulative	Style	操纵
+020306	Returning	Style	回返 |赤:归还
+020307	Phantom	Style	幻影
+020308	Perceptional	Style	感知 |赤:知觉
+020309	Mirrored	Style	镜影 |赤:镜像
+020310	Hex	Unique Base	恶咒 |赤:六咒
+020380	Mirror Image	Status Effect	镜中影像
+020381	Manipulated	Status Effect	受操纵[待核] |赤:掌控
+020382	Dominated Mind	Status Effect	支配心智[待核] |赤:思想支配
+020395	Determination	Noncard Component	
+020396	Mercy	Noncard Component	
+020397	Hesitation	Noncard Component	
+020398	Fear	Noncard Component	
+020399	Arec	Noncard Component	
+0204	Aria	Fighter	阿莉娅
+020401b	Support Droids	Unique Ability	支援无人机
+020404	Laser Lattice	Finisher	光栅 |赤:镭射网阵
+020404b	Synchro Merge	Finisher	同调合体 |赤:同步融合
+020405	Catalyst	Style	触媒 |赤:催化
+020406	Dimensional	Style	次元 |赤:维度
+020407	Photovoltaic	Style	光伏 |赤:光电
+020408	Laser	Style	镭射
+020409	Ionic	Style	离子
+020410	Reconfiguration	Unique Base	重构 |赤:重组
+020480	Synchro Power	Status Effect	能量同步
+020496	Turret	Noncard Component	防卫塔
+020497	Magnetron	Noncard Component	磁控管
+020498	Dampener	Noncard Component	阻尼器
+020499	Aria	Noncard Component	阿莉娅
+0205	Byron	Fighter	
+020501b	Soulbound Mask	Unique Ability	缚魂假面
+020504	Soul Trap	Finisher	灵魂陷阱
+020504b	Soul Gate	Finisher	灵魂之门
+020505	Faceless	Style	无面
+020506	Heartless	Style	无心
+020507	Soulless	Style	无魂
+020508	Deathless	Style	不死 |赤:无死
+020509	Breathless	Style	息绝 |赤:无息
+020510	Smoke	Unique Base	烟幕 |赤:烟雾
+020580	Faceless Shadow	Status Effect	无面之影
+020598	Mask	Noncard Component	假面
+020599	Byron	Noncard Component	
+0206	Cairngort	Fighter	
+020601b	Cairngort's Curse	Unique Ability	
+020604	Zero Hour	Finisher	零时 |赤:零点时刻
+020604b	Black Eclipse	Finisher	漆黑星蚀
+020606	Vanglorious	Style	
+020607	Unyielding	Style	不屈
+020608	Devastating	Style	肃清
+020609	Enervating	Style	致衰
+020610	Malediction	Unique Base	诅咒
+020680	Eclipsed	Status Effect	晦蚀
+020698	Curse	Noncard Component	诅咒
+020699	Cairngort	Noncard Component	
+0207	Cesar	Fighter	
+020701b	Threat Level	Unique Ability	威胁等级
+020704	Endless Vigil	Finisher	无尽守夜
+020704b	Level 4 Protocol	Finisher	等级4协议
+020705	Bulwark	Style	壁垒 |赤:堡垒
+020706	Fueled	Style	充能 |赤:推进
+020707	Phalanx	Style	方阵
+020708	Unstoppable	Style	无阻 |赤:不移
+020709	Inevitable	Style	必然 |赤:不当
+020710	Suppression	Unique Base	镇压
+020711	Unkillable	Form	不死
+020711b	In Danger	Form	垂危
+020780	Inevitability	Status Effect	势不可挡
+020781	Unending Vigil	Status Effect	不休守夜
+020798	Threat	Noncard Component	威胁
+020799	Cesar	Noncard Component	
+0208	Clinhyde	Fighter	
+020801b	Powersuit	Unique Ability	强化服
+020804	Vital Silver Infusion	Finisher	活化银注射
+020804b	Ritherwhyte Infusion	Finisher	瑞泽怀特注射
+020805	Gravity	Style	引力
+020806	Shock	Style	震撼 |赤:电击
+020807	Toxic	Style	激毒
+020808	Diffusion	Style	弥散
+020809	Phase	Style	阶段
+020810	Frenzy	Unique Base	狂暴
+020880	Ritherwyte Rush	Status Effect	
+020881	Vital Silver Rush	Status Effect	Vital Silcer Rush |赤:活化银急涌
+020899	Clinhyde	Noncard Component	
+0209	Clive	Fighter	
+020901b	Modular Systems	Unique Ability	模块化系统
+020904	System Reset	Finisher	系统重置 |赤:系统复位
+020904b	System Shock	Finisher	系统震荡
+020905	Megaton	Style	兆吨
+020906	Leaping	Style	跃动 |赤:跳跃
+020907	Upgradeable	Style	可升级 |赤:升级
+020908	Rocket Boots	Style	火箭靴 |赤:火箭加速器
+020909	Burnout	Style	过载 |赤:耗竭
+020910	Wrench	Unique Base	扳手 |赤:扳钳
+020911	Extending Arms	Module Card	伸缩臂 |赤:延展手臂
+020912	Synapse Boost	Module Card	突触强化
+020914	Barrier Chip	Module Card	屏障芯片
+020915	Rocket	Module Card	火箭
+020916	Force Gloves	Module Card	力场手套 |赤:力量手套
+020917	Afterburner	Module Card	尾焰推进 |赤:加力燃烧室
+020999	Clive	Noncard Component	
+0210	Dragon Burman	Fighter	巨龙伯尔曼
+021099	Dragon Burman	Noncard Component	巨龙伯尔曼
+021198	Vengeance	Noncard Component	复仇
+0212	Endrbyt	Fighter	安德伯特
+021201b		Unique Ability	
+021205	Break	Finisher	击破
+021205b	Acquisition Mode	Form	获取模式 |赤:猎获模式
+021206	Vanish	Finisher	隐没
+021206b	Analysis Mode	Form	分析模式
+021207	Equilibrium	Finisher	均衡
+021207b	Balance Mode	Form	平衡模式
+021208	Expel	Finisher	排除
+021208b	Reactor Mode	Form	反应炉模式 |赤:核能模式
+021209	Dispel	Finisher	消除
+021209b	Lockdown Mode	Form	封锁模式
+021210	Displacement	Style	置换 |赤:位移
+021211	Capturing	Style	捕获 |赤:捕捉
+021212	Collection	Style	收藏 |赤:收集
+021213	Dispersal	Style	吸收
+021214	Sonic	Style	音爆
+021215	Levitation	Style	悬浮
+021216	Seizing	Style	攫取 |赤:捆缚
+021217	Fortified	Style	加固 |赤:稳固
+021218	Forceful	Style	强取 |赤:强力
+021219	Terrifying	Style	恐怖 |赤:惊骇
+021220	Endrbyt's Switch	Style	安德伯特之切换 |赤:安德伯特的变招
+021221	Vent	Unique Base	通风口 |赤:排放
+021222	Slice	Unique Base	切割
+021223	Leap	Unique Base	腾跃 |赤:飞跃
+021224	Buster	Unique Base	死光
+021280	Dispelling Error	Status Effect	正在消错中
+021298	Energy	Noncard Component	能源
+021299	Endrbyt	Noncard Component	安德伯特
+0213	Gar	Fighter	伽尔
+021301b	The Six Paths	Unique Ability	
+021304	Trailblazer	Finisher	开道
+021304b	Six Paths' Backstep	Finisher	
+021305	Grasping Darkness	Style	驭暗
+021306	Driving Rain	Style	驾雨
+021307	Blazing Sun	Style	燃阳
+021308	Clear Sky	Style	净空
+021309	Freezing Blizzard	Style	冻雪
+021310	Path	Unique Base	道
+021311	Smash	Unique Base	击
+021312	Lunge	Unique Base	突进
+021313	Step	Unique Base	步
+021314	Hurl	Unique Base	擒
+021315	Eruption	Unique Base	破
+021316	Fire	Unique Base	射
+021399	Gar	Noncard Component	伽尔
+0214	Gaspar	Fighter	
+021401b	Realities Lost	Unique Ability	现实迷失
+021405	Recursive	Style	递归
+021406	Gordian	Style	斩绳
+021407	Instanced	Style	引证
+021408	Replicated	Style	重复
+021409	Cascading	Style	串联
+021410	Bladestorm	Unique Base	剑旋
+021411	Warp	Unique Base	翘曲
+021412	Duplicated	Clone Card	复制
+021498	Clone	Noncard Component	克隆
+021499	Gaspar	Noncard Component	
+0215	Gerard	Fighter	
+021501b	Band of Brigands	Unique Ability	拉帮结派
+021504	Winfall	Finisher	
+021504b	Ultra Beatdown	Finisher	杀一儆百
+021505	Initiation	Style	启动
+021506	Hooked	Style	钩索
+021507	Villainous	Style	恶棍
+021508	Gilded	Style	镀金
+021510	Larceny	Unique Base	— |赤:盗窃
+021511	Bookie	Mercenary Card	庄家
+021512	Lackey	Mercenary Card	侍从
+021513	Brawler	Mercenary Card	格斗型
+021515	Bombardier	Mercenary Card	炮手
+021517	Mage	Mercenary Card	法师型
+021597	3 Gold	Noncard Component	
+021598	Gold	Noncard Component	
+021599	Gerard	Noncard Component	
+0216	Havoc	Fighter	浩劫
+021699	Havoc	Noncard Component	浩劫
+0217	Iaxus	Fighter	
+021701b	Planar Overlay	Unique Ability	平面相叠
+021704	Seize Control	Finisher	夺控 |赤:绝地反击
+021704b	Zone Eater	Finisher	空间吞噬
+021705	Diffuse	Style	漫散 |赤:漫射
+021706	Minimized	Style	极微 |赤:压缩
+021707	Folding	Style	折叠
+021708	Seismic	Style	地震
+021709	Exemplary	Style	典范 |赤:惩戒
+021710	Plane Step	Unique Base	位面步
+021711	Solar Field	Plane Card	日轮场
+021712	Temporal Field	Plane Card	时序场 |赤:时间领域
+021713	Entropy Field	Plane Card	熵力场 |赤:热熵领域
+021714	Singularity Field	Plane Card	奇点场 |赤:奇点领域
+021715	Gravity Field	Plane Card	引力场 |赤:重力领域
+021798	Growth	Noncard Component	生长 |赤:开裂
+021799	Iaxus	Noncard Component	
+0218	Joal	Fighter	
+021801b	Weapon Master	Unique Ability	武器大师
+021804	Annihilator	Finisher	歼灭者
+021804b	Neutralizer	Finisher	中和剂
+021805	Dual Wield	Style	双持
+021806	Cutthroat	Style	割喉
+021807	Warded	Style	招架
+021808	Slayer's	Style	杀手的
+021809	Relentless	Style	无情
+021810	Hand Canon	Unique Base	手持加农
+021811	Rifleblade	Unique Base	步枪刃
+021812	Ironstar	Unique Base	铁星
+021813	Knuckle	Unique Base	指节套 |赤:指虎
+021814	Binding Knife	Unique Base	缚刃 |赤:魔缚匕
+021880	Arcane Binding	Status Effect	Azure Bands |赤:奥术魔缚
+021881	Knuckle Cross	Status Effect	Assault Crisis |赤:交叉指虎
+021882	Cannon Follow-Up	Status Effect	Cannot Follow-Up |赤:手炮跟进
+021883	Innervating Runes	Status Effect	Wreaking Knees |赤:兴奋符文
+021884	Ironstar Bulwark	Status Effect	Form Blur |赤:钢星守卫
+021899	Joal	Noncard Component	
+0219	Kaija	Fighter	
+021901b	Infestation	Unique Ability	飞虫横行
+021904	Wormwood	Finisher	驱虫秘草
+021904b	Imago Emergence	Finisher	成虫羽化
+021905	Burrowing	Style	钻挖
+021906	Biting	Style	撕咬
+021907	Stinging	Style	叮刺
+021908	Swarming	Style	虫群
+021909	Parasitic	Style	寄生
+021910	Mandibles	Unique Base	大颚
+021998	Insect	Noncard Component	飞虫
+021999	Kaija	Noncard Component	
+0220	Kaitlyn	Fighter	
+022001b	Spatial Manipulation	Unique Ability	空间操纵
+022004	Divide by Zero	Finisher	除以零
+022004b	Planar Disjunction	Finisher	二维析取
+022005	Telepresent	Style	遥现
+022006	Paradox	Style	悖论
+022007	Mobius	Style	莫比乌斯
+022008	Illimitable	Style	无限
+022009	Axiomatic	Style	公理
+022010	Transposition	Unique Base	换位 |赤:移项
+022080	Illimitable Power	Status Effect	无限之力
+022081	Illimitable Speed	Status Effect	无限之速
+022082	Undefined	Status Effect	未定义
+022098	Wormhole	Noncard Component	虫洞
+022099	Kaitlyn	Noncard Component	
+0221	Karin	Fighter	
+022101b	Hunting Pack	Unique Ability	行猎双牙
+022104	Lunar Cross	Finisher	圆月十字
+022104b	Red Moon Rage	Finisher	血月狂怒
+022105	Full Moon	Style	满月
+022106	Feral	Style	兽人
+022107	Howling	Style	嗥啸
+022108	Coordinated	Style	连携
+022109	Dual	Style	双子
+022110	Claw	Unique Base	爪 |赤:爪击
+022198	Jager	Noncard Component	雅格
+022199	Karin	Noncard Component	
+0222	Lesandra	Fighter	
+022201b	Blood Pact	Unique Ability	血之契约
+022204	Mazzaroth	Finisher	十二宫
+022204b	Invoke Duskstalker	Finisher	恭请薄暮巡者
+022205	Guardian	Style	守卫
+022206	Window	Style	门户
+022207	Invocation	Style	乞灵
+022208	Pactbreaker	Style	毁契
+022209	Binding	Style	魔缚
+022210	Summons	Unique Base	召唤
+022212	Wyvern	Familiar Card	双足飞龙
+022213	Rune Knight	Familiar Card	符文骑士
+022214	Salamander	Familiar Card	火蜥蜴
+022215	Raven Guide	Familiar Card	暗鸦向导
+022280	Mazzaroth Comes...	Status Effect	Mazzaroth Comes! |赤:十二宫将至……
+022299	Lesandra	Noncard Component	
+0223	Lymn	Fighter	灵牧
+022301b	Dreamscape Madness	Unique Ability	疯梦狂域
+022304	Conceit	Finisher	直上云霄
+022304b	Megrim	Finisher	坠入谷底
+022305	Surreal	Style	离奇
+022306	Fathomless	Style	莫测
+022307	Maddening	Style	发狂
+022308	Chimeric	Style	荒诞
+022309	Reverie	Style	空想
+022310	Visions	Unique Base	景象
+022380	Hope	Status Effect	希望
+022399	Lymn	Noncard Component	灵牧
+0224	Malandrax	Fighter	
+022401b	Perfect Planning	Unique Ability	完美计划
+022404	Plots Within Plots	Finisher	
+022404b	Deathtrap	Finisher	死亡陷阱
+022405	Calculated	Style	预算
+022406	Leading	Style	引领
+022407	Plotting	Style	谋划
+022408	Precision	Style	精确
+022409	Ingenious	Style	绝妙
+022410	Master Plan	Unique Base	宏图 |赤:总策
+022411	Alarm Trap	Trap Card	告警陷阱
+022412	Electroshock Trap	Trap Card	电击陷阱
+022413	Smasher Trap	Trap Card	冲击陷阱
+022414	Wall Spike Trap	Trap Card	墙针陷阱
+022480	Plots in Motion	Status Effect	
+022481	Mastermind Plot	Status Effect	神机妙算
+022499	Malandrax	Noncard Component	
+0225	Marmelee	Fighter	玛玫莉
+022501b		Unique Ability	
+022504	Astral Barrier	Finisher	星界屏障 |赤:星界障壁
+022504b	Astral Cannon	Finisher	星界爆轰
+022505	Nullifying	Style	抵消
+022506	Sorceress	Style	巫术
+022507	Petrifying	Style	石化
+022508	Magnificent	Style	宏伟
+022509	Barrier	Style	障壁
+022510	Meditation	Unique Base	冥想
+022598	Concentration	Noncard Component	专注
+022599	Marmelee	Noncard Component	玛玫莉
+0226	Mikhail	Fighter	
+022601b	Sealed Power	Unique Ability	被封印的力量
+022604	Magnus Malleus	Finisher	巨锤 |赤:伟力之锤
+022604b	The Fourth Seal	Finisher	第四道封印
+022605	Sacred	Style	圣洁
+022606	Hallowed	Style	受颂
+022607	Immutable	Style	永恒
+022608	Transcendent	Style	超然
+022610	Scroll	Unique Base	卷轴
+022698	Seal	Noncard Component	
+022699	Mikhail	Noncard Component	
+0227	Neuromille	Fighter	
+022701b	Gelatinous Form	Unique Ability	凝胶形态
+022704	Dehydrate	Finisher	脱水
+022704b	Restoring Control	Finisher	逆流
+022705	Divergent	Style	分散
+022706	Splattering	Style	溅落
+022707	Spiking	Style	射钉
+022708	Tentacular	Style	触须
+022709	Crystal	Style	晶化
+022710	Reconstitution	Unique Base	重组 |赤:重构
+022798	Gel	Noncard Component	凝胶
+022799	Neuromille	Noncard Component	
+0228	Oriana	Fighter	
+022801b	Chaos Magic	Unique Ability	混沌魔法
+022806	Galaxy Conduit	Finisher	银河导管 |赤:银河之洞
+022806b	Null Eraser	Finisher	
+022808	Unstable	Style	易变
+022809	Celestial	Style	天界
+022810	Stellar	Style	恒星
+022811	Metamagical	Style	超魔
+022812	Meteor	Unique Base	流星 |赤:星陨
+022897	3 Magic	Noncard Component	3 魔力
+022898	Magic	Noncard Component	魔力
+022899	Oriana	Noncard Component	
+0229	Ottavia	Fighter	
+022901b	Target Lock	Unique Ability	一射一杀
+022904	Extreme Prejudice	Finisher	格杀勿论 |赤:即刻处决
+022904b	Double Barrel	Finisher	双重霰射
+022905	Anti-Personnel	Style	对人
+022906	Cybernetic	Style	赛博
+022907	Snapback	Style	回跃
+022908	Demolition	Style	爆破
+022909	Cover	Style	掩蔽
+022910	Shooter	Unique Base	开枪 |赤:射击
+022980	Double Tap	Status Effect	双发快射
+022999	Ottavia	Noncard Component	
+0230	Pendros	Fighter	
+023001b	[blank]	Unique Ability	
+023004	Landslide Punch	Finisher	山崩拳 |赤:大山崩击
+023004b	Continental Divide	Finisher	重岭裂破
+023005	Tectonic	Style	地构
+023006	Eco	Style	生态
+023007	Wandering	Style	流浪
+023008	Arboreal	Style	树栖
+023009	Polymorphed	Style	变形
+023010	Haymaker	Unique Base	重拳
+023095	Earth Wall	Noncard Component	大地之墙
+023096	Spring Breeze	Noncard Component	春之薰风
+023097	Lightning Storm	Noncard Component	
+023098	Geyser	Noncard Component	间歇喷泉
+023099	Pendros	Noncard Component	
+0232	Runika	Fighter	
+023201b	Artifice	Unique Ability	炼器
+023204	Upstad Beam	Finisher	阿普斯塔光束
+023204b	Artifice Avarice	Finisher	炼器之强欲
+023205	Overcharged	Style	过载
+023206	Explosive	Style	引爆
+023207	Channeled	Style	调试
+023208	Maintenance	Style	维护
+023209	Impact	Style	冲击
+023210	Tinker	Unique Base	修补 |赤:修复
+023211	Autodeflector	Artifact Card	自动反射器
+023212	Battlefist	Artifact Card	战斗拳套
+023213	Hover Boots	Artifact Card	悬浮飞靴
+023214	Shield Prism	Artifact Card	护盾棱镜
+023215	Phase Amulet	Artifact Card	相位护符
+023299	Runika	Noncard Component	
+0233	Shekhtur	Fighter	谢珂图尔
+023301b		Unique Ability	
+023304	Coffin Nails	Finisher	收殓千钉
+023304b	Soul Breaker	Finisher	灵魂撕裂
+023305	Reaver	Style	掠夺 |赤:掠袭
+023306	Spiral	Style	突旋
+023307	Unleashed	Style	释放
+023308	Combination	Style	组合
+023309	Jugular	Style	刺喉
+023310	Brand	Unique Base	烙印
+023380	Power Unleashed	Status Effect	力量释放
+023381	Nail in the Coffin	Status Effect	盖棺之钉
+023398	Malice	Noncard Component	
+023399	Shekhtur	Noncard Component	谢珂图尔
+0234	Tanis	Fighter	
+023401b	Grand Play	Unique Ability	华丽开演
+023404	Curtain Call	Finisher	谢幕
+023404b	Empathy Strings	Finisher	共情心弦
+023405	Playful	Style	嬉戏
+023406	Storyteller	Style	说书人 |赤:叙事
+023407	Valiant	Style	勇敢
+023408	Climactic	Style	高潮
+023409	Distressed	Style	烦扰
+023410	Scene Shift	Unique Base	转场
+023496	Mephisto	Noncard Component	梅菲斯特
+023497	Loki	Noncard Component	洛基
+023498	Eris	Noncard Component	厄里斯
+023499	Tanis	Noncard Component	
+0235	Twilight Magdelina	Fighter	暮色之玛格莉娜
+023598	[blank]	Noncard Component	
+023599	Twilight Magdelina	Noncard Component	暮色之玛格莉娜
+0236	Udstad	Fighter	犹斯塔
+023699	Udstad	Noncard Component	犹斯塔
+0237	Voco	Fighter	
+023701b	Everyone Together Now!	Unique Ability	Everyone现在一起来！
+023704	Z-Mosh	Finisher	Z之狂舞 |赤:Z-Mosh
+023704b	The Wave	Finisher	浪潮
+023705	Abyssal	Style	深渊
+023706	Hellraising	Style	喧哗
+023707	Monster	Style	怪物
+023708	Metal	Style	金属
+023709	Thunderous	Style	雷鸣
+023710	Shred	Unique Base	撕碎 |赤:速弹
+023711	Playing Solo	Form	独奏
+023711b	The Chorus	Form	
+023798	Zombie	Noncard Component	丧尸
+023799	Voco	Noncard Component	

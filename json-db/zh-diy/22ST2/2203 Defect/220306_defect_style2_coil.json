@@ -1,0 +1,26 @@
+{
+ "id": "220306",
+ "name": "Coil",
+ "name_zh": "线圈",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "触发你的每个闪电球各 1 次。",
+   "text": "触发你的每个闪电球各 1 次。"
+  }
+ ],
+ "source": "DIY"
+}

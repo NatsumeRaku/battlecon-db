@@ -1,0 +1,19 @@
+{
+ "id": "031013",
+ "name": "Draw 3",
+ "category": "Draw Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"There is a power in this blood.\"",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 3",
+   "text": "<draw> = 3."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -2,6 +2,8 @@
  "id": "0218",
  "name": "Joal",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "[blank]",
  "source": "Official Card",
  "unique_ability": "Weapon Master",

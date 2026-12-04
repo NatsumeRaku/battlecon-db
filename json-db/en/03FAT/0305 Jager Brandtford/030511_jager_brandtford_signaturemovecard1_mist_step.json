@@ -2,6 +2,8 @@
  "id": "030511",
  "name": "Mist Step Massacre",
  "category": "Signature Move Card",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

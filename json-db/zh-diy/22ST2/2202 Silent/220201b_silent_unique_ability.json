@@ -1,0 +1,33 @@
+{
+ "id": "220201b",
+ "name": "Mirage Poison",
+ "name_zh": "蜃毒",
+ "category": "Unique Ability",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "You may have at most 6 Poison counters.",
+   "text": "你至多6毒素计数物。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "The Opponent takes Chip X; X = your Poison; then remove 1 Poison.",
+   "text": "对手受到<b>削命 X</b>，X=你<i-sb>毒素</i-sb>数；然后移除 <i-sb>1 毒素</i-sb>。"
+  },
+  {
+   "timing": "Ante",
+   "condition": "Remove <i-sb>2 Poison</i-sb>",
+   "effect": "The Opponent's attacks deal 2 less damage to you next beat.",
+   "text": "对手下回合攻击对你造成的伤害 -2。"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is her Poison, then she removes 1 Poison. Limited Ante: remove 2 Poison: the Opponent's attacks deal her 2 less damage next beat (Mirage Toxin ward)."
+}

@@ -1,0 +1,22 @@
+{
+ "id": "240109",
+ "name": "Iaido",
+ "name_zh": "居合",
+ "category": "Style",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "",
+  "power": "",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "回避距离 1~2 的攻击。若回避成功:获得 1 归刃。",
+   "text": "回避距离 1~2 的攻击。若回避成功：获得 <i-sb>1 归刃</i-sb>。"
+  }
+ ],
+ "source": "DIY"
+}

@@ -2,6 +2,8 @@
  "id": "070805",
  "name": "Dimensional",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

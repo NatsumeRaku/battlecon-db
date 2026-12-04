@@ -2,6 +2,8 @@
  "id": "011608",
  "name": "Fearless",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "-1~0",

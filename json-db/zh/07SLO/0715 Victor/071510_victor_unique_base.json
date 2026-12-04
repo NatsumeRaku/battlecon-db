@@ -1,0 +1,40 @@
+{
+ "id": "071510",
+ "name": "?",
+ "name_zh": "？",
+ "category": "Unique Base",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "priority": 2,
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "trashed a Suggestion this beat",
+   "effect": "Advance or Retreat 1-2",
+   "text": "<bl-b>前置，本回合已移除<i-sb>建议</i-sb>，可选：</bl-b>前进或后退 1-2。",
+   "optional": true
+  },
+  {
+   "timing": "End",
+   "condition": "your attack hit",
+   "effect": "Activate a Suggestion. It is not discarded this beat",
+   "text": "<g-b>结束，你的攻击命中：</g-b>激活 1 张<i-sb>建议</i-sb>。它本回合不被弃置。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

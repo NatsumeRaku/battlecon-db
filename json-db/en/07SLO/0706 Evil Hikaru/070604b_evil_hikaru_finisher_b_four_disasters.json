@@ -2,6 +2,8 @@
  "id": "070604b",
  "name": "Four Disasters",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-beta>",
  "stats": {
   "range": 1,

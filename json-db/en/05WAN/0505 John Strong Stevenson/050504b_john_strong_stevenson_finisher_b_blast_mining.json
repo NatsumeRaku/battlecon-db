@@ -2,6 +2,8 @@
  "id": "050504b",
  "name": "BLAST MINING",
  "category": "Finisher",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": 3,

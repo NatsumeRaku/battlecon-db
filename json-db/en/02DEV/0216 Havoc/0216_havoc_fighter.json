@@ -2,6 +2,8 @@
  "id": "0216",
  "name": "Havoc",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "unique_ability": "[blank]",
  "mechanic_summary": "[blank]",
  "special_mechanic": "Platform/Foundation/Break/Area-Attack/Unbreakable/Boss Armor",

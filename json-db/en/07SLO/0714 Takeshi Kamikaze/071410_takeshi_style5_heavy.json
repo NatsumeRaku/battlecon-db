@@ -2,6 +2,8 @@
  "id": "071410",
  "name": "Heavy",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0",

@@ -1,0 +1,33 @@
+{
+ "id": "230104",
+ "name": "Eraser",
+ "name_zh": "抹除者",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 6,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "本回合你无法被命中。",
+   "text": "本回合你无法被命中。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "消耗 1 蓄力,+2 威力。",
+   "text": "消耗 1 蓄力，<i-sb>+2 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "230104b"
+ },
+ "source": "DIY"
+}

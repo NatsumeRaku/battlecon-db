@@ -2,6 +2,8 @@
  "id": "021807",
  "name": "Warded",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0~1",

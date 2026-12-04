@@ -2,6 +2,8 @@
  "id": "011301b",
  "name": "Custom Ammunition",
  "category": "Unique Ability",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "flavor": "",
  "effects": [
   {

@@ -1,0 +1,45 @@
+{
+ "id": "022609",
+ "name": "Apocalyptic",
+ "name_zh": "天启",
+ "category": "Style",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+2~4",
+  "power": "+3",
+  "priority": "-2",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "<b>眩晕免疫</b>，<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "You cannot regain Seals",
+   "text": "你不能回收<i-sb>封印</i-sb>。"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<g-b>开始：</g-b>后退 1。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -2,6 +2,8 @@
  "id": "020601b",
  "name": "Cairngort's Curse",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

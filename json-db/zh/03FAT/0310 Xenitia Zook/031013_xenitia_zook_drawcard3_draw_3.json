@@ -1,0 +1,23 @@
+{
+ "id": "031013",
+ "name": "Draw 3",
+ "name_zh": "血注 3",
+ "category": "Draw Card",
+ "category_zh": "",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "crest": "",
+ "stats": {},
+ "flavor": "「这血中蕴藏着力量。」",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<draw> = 3",
+   "text": "<draw> = 3。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

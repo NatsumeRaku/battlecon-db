@@ -2,6 +2,8 @@
  "id": "022108",
  "name": "Coordinated",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

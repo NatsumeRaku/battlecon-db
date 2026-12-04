@@ -1,0 +1,22 @@
+{
+ "id": "220307",
+ "name": "Recycle",
+ "name_zh": "回收",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "你可以消耗 1 张手牌中的风格牌(跳过 1 次循环),获得 1 能量。",
+   "text": "你可以消耗 1 张手牌中的风格牌<i>(跳过 1 次循环)</i>,获得 1 能量。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

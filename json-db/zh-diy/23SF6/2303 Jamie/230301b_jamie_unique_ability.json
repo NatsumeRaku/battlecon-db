@@ -1,0 +1,46 @@
+{
+ "id": "230301b",
+ "name": "Drunk",
+ "name_zh": "醉意",
+ "category": "Unique Ability",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "消耗所有酒意。",
+   "text": "消耗所有酒意。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "支付 1 能量,回收 1 酒意。",
+   "text": "支付 1 能量，回收 1 酒意。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "回收 1 酒意。",
+   "text": "回收 1 酒意。",
+   "optional": true
+  },
+  {
+   "timing": "Hit",
+   "condition": "you have 0 Drunk",
+   "effect": "-1 威力",
+   "text": "<i-sb>-1 威力</i-sb>"
+  },
+  {
+   "timing": "Hit",
+   "condition": "you have 3+ Drunk",
+   "effect": "+1 威力",
+   "text": "<i-sb>+1 威力</i-sb>"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "Jamie has up to 4 Drunk counters, starting at 0. Limited Ante: remove 1 Energy to Regain 1 Drunk (drinking in public). At Hit, he may optionally Regain 1 Drunk. At Hit with 0 Drunk: -1 Power. At Hit with 3+ Drunk: +1 Power."
+}

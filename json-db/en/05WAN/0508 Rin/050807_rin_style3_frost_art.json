@@ -2,6 +2,8 @@
  "id": "050807",
  "name": "Frost Art",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+0",

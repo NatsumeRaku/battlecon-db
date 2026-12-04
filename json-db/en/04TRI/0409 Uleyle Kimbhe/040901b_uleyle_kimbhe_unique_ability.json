@@ -2,6 +2,8 @@
  "id": "040901b",
  "name": "ARCHMAGE'S STAFF",
  "category": "Unique Ability",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "effects": [
   {
    "timing": "Setup",

@@ -2,6 +2,8 @@
  "id": "023204",
  "name": "Upstad Beam",
  "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "4~5",

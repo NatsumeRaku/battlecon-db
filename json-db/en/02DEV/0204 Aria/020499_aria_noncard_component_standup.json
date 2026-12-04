@@ -2,6 +2,8 @@
  "id": "020499",
  "name": "Aria",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

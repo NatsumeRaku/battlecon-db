@@ -2,6 +2,8 @@
  "id": "050598",
  "name": "Stoneskin",
  "category": "Noncard Component",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 2,

@@ -3,6 +3,10 @@
  "name": "Tamaris",
  "name_zh": "塔玛里斯",
  "category": "Deity Card",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "crest": "<gray-moon>",
  "stats": {},
  "effects": [

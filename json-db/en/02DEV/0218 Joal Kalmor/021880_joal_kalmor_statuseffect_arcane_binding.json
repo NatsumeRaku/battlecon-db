@@ -2,6 +2,8 @@
  "id": "021880",
  "name": "Arcane Binding",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "",
  "produced_by": "021814",
  "stats": {},

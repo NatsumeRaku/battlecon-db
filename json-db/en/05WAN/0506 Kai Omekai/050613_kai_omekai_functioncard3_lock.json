@@ -1,0 +1,19 @@
+{
+ "id": "050613",
+ "name": "Lock",
+ "category": "Function Card",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"There's a good reason for this seal.\"",
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Gain 2 Force",
+   "text": "<r-b>Hit:</r-b> Gain 2 <i-sb>Force</i-sb>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -2,6 +2,8 @@
  "id": "021313",
  "name": "Step",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "",
  "stats": {
   "range": "1",

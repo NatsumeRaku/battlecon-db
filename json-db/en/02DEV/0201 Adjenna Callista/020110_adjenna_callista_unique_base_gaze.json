@@ -2,6 +2,8 @@
  "id": "020110",
  "name": "Gaze",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~4",

@@ -2,6 +2,8 @@
  "id": "021883",
  "name": "Innervating Runes",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "",
  "produced_by": "021811",
  "stats": {

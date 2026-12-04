@@ -2,6 +2,8 @@
  "id": "040499",
  "name": "Dareios",
  "category": "Noncard Component",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

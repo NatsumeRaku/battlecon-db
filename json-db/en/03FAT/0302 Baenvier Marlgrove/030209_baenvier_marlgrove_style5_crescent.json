@@ -2,6 +2,8 @@
  "id": "030209",
  "name": "Crescent",
  "category": "Style",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+1~2",

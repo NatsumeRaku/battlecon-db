@@ -2,6 +2,8 @@
  "id": "011799",
  "name": "Vanaah",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

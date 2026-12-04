@@ -2,6 +2,8 @@
  "id": "011406",
  "name": "Shattering",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+1~2",

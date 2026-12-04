@@ -2,6 +2,8 @@
  "id": "010499",
  "name": "Hepzibah",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

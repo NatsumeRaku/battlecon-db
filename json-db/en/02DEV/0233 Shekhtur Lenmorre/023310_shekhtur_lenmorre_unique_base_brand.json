@@ -2,6 +2,8 @@
  "id": "023310",
  "name": "Brand",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

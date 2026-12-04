@@ -3,6 +3,10 @@
  "name": "Force Grenade",
  "name_zh": "能量手雷[待核]",
  "category": "Finisher",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1~2",

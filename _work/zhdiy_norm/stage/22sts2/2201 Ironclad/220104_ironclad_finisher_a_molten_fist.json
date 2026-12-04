@@ -1,0 +1,26 @@
+{
+ "id": "220104",
+ "name": "Molten Fist",
+ "name_zh": "熔融之拳",
+ "category": "Finisher",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "1~2",
+  "power": 5,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "每 1 易伤就 +2 威力;消耗全部易伤。",
+   "text": "每 1 易伤就 <i-sb>+2 威力</i-sb>;消耗全部易伤。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "220104b"
+ },
+ "source": "DIY-工坊v2"
+}

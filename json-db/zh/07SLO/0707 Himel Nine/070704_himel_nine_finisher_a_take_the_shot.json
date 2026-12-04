@@ -1,0 +1,28 @@
+{
+ "id": "070704",
+ "name": "Take the Shot",
+ "name_zh": "给它一炮",
+ "category": "Finisher",
+ "category_zh": "",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
+ "crest": "<star8-alpha>",
+ "stats": {
+  "range": "N/A",
+  "power": 7,
+  "priority": "0<initiative>",
+  "guard": 6
+ },
+ "flavor": "「喂，塔维娅，这儿能帮个忙吗？谢了。」「说真的？你自己什么都干不了吗？」",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "the Opponent did not move",
+   "effect": "Your Range becomes 1~6*",
+   "text": "<bl-b>前置，对手未移动：</bl-b>你的距离变为 1~6*。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

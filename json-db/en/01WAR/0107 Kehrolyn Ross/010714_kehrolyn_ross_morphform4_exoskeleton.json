@@ -2,6 +2,8 @@
  "id": "010714",
  "name": "Exoskeleton",
  "category": "Form",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "",
  "stats": {
   "guard": "+2"

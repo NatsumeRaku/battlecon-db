@@ -2,6 +2,8 @@
  "id": "0211",
  "name": "Eligor",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "\"I will have my revenge...\"",
  "source": "Official Card",
  "unique_ability": "[blank]",

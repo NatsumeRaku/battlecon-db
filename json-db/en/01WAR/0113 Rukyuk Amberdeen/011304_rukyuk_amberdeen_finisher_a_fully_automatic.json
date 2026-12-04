@@ -2,6 +2,8 @@
  "id": "011304",
  "name": "Fully Automatic",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "3~6",

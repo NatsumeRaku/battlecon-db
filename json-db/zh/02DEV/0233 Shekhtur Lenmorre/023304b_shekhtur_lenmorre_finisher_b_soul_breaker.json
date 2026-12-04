@@ -3,6 +3,10 @@
  "name": "Soul Breaker",
  "name_zh": "灵魂撕裂",
  "category": "Finisher",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<star8-beta>",
  "stats": {
   "range": 1,

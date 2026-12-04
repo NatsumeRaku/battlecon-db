@@ -2,6 +2,8 @@
  "id": "070604",
  "name": "Rage of the Lands",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

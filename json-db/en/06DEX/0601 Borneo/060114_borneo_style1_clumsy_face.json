@@ -2,6 +2,8 @@
  "id": "060114",
  "name": "Clumsy",
  "category": "Style",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<green-tri-down>",
  "stats": {
   "range": "+0~1",

@@ -1,0 +1,13 @@
+{
+ "id": "050614",
+ "name": "Panel",
+ "category": "Function Card",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "",
+ "stats": {
+  "guard": "+3"
+ },
+ "flavor": "\"A simple shift, but unveiling such possibilities.\"",
+ "source": "Official Card (TTS Mod)"
+}

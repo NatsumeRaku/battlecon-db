@@ -2,6 +2,8 @@
  "id": "041001b",
  "name": "Beatdown",
  "category": "Unique Ability",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "effects": [
   {
    "timing": "Setup",

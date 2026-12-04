@@ -1,0 +1,39 @@
+{
+ "id": "040504b",
+ "name": "Blue Dragon's Scalding Breath",
+ "name_zh": "蓝龙·灼息[待核]",
+ "category": "Finisher",
+ "category_zh": "",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "crest": "<star8-beta>",
+ "stats": {
+  "range": "3~6",
+  "power": 5,
+  "priority": "7<initiative>",
+  "guard": 0
+ },
+ "flavor": "「让我用古老的语言给你讲个故事……」",
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "Ice",
+   "effect": "You are stunned",
+   "text": "<gy-b>展示，冰：</gy-b>你被眩晕。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<bl-b>前置，可选：</bl-b>后退 1。",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "040504"
+ },
+ "source": "Official Card (TTS Mod)"
+}

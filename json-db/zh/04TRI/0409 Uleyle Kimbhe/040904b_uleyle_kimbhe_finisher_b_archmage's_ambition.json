@@ -3,6 +3,10 @@
  "name": "ARCHMAGE'S AMBITION",
  "name_zh": "大法师的野心",
  "category": "Finisher",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "<star8-beta>",
  "stats": {
   "range": "N/A",

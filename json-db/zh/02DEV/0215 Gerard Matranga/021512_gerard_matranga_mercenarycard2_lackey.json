@@ -3,6 +3,10 @@
  "name": "Lackey",
  "name_zh": "侍从",
  "category": "Mercenary Card",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "",
  "stats": {
   "gold_cost": 7

@@ -3,6 +3,11 @@
  "name": "Trias",
  "name_zh": "特里亚斯",
  "category": "Fighter",
+ "category_zh": "角色",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
  "crest": "",
  "stats": {},
  "effects": [],
@@ -28,6 +33,9 @@
   "040811",
   "040812",
   "040813",
+  "040814",
+  "040815",
+  "040816",
   "040899"
  ]
 }

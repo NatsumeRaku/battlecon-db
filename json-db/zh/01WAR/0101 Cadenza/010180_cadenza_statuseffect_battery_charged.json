@@ -3,6 +3,10 @@
  "name": "Battery Charged",
  "name_zh": "蓄能已满[待核]",
  "category": "Status Effect",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "010107",
  "stats": {

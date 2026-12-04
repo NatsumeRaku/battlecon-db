@@ -1,0 +1,20 @@
+{
+ "id": "050615",
+ "name": "Knob",
+ "category": "Function Card",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "",
+ "stats": {},
+ "flavor": "\"One good turn can change everything.\"",
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance or Retreat 1",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

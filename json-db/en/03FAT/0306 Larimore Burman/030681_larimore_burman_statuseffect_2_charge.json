@@ -2,6 +2,8 @@
  "id": "030681",
  "name": "2 Charge",
  "category": "Status Effect",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "origin_crest": "",
  "produced_by": "030601b",
  "stats": {

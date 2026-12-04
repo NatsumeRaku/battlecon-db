@@ -2,6 +2,8 @@
  "id": "022001b",
  "name": "Spatial Manipulation",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

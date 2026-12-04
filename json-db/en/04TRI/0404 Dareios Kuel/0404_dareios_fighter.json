@@ -2,6 +2,8 @@
  "id": "0404",
  "name": "Dareios",
  "category": "Fighter",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "DIPSOMANIA",
  "special_mechanic": "Drink",

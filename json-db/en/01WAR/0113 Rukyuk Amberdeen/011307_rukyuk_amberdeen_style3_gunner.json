@@ -2,6 +2,8 @@
  "id": "011307",
  "name": "Gunner",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
   "range": "+2~4",

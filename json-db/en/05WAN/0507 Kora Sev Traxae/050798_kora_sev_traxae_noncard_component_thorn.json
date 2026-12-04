@@ -2,6 +2,8 @@
  "id": "050798",
  "name": "Thorn",
  "category": "Noncard Component",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "kind": "Counter",
  "shape": "Pentagon",
  "count": 3,

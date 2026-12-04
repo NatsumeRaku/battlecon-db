@@ -1,0 +1,31 @@
+{
+ "id": "020811",
+ "name": "Crozma Infusion",
+ "name_zh": "克里斯玛注射",
+ "category": "Stim Card",
+ "category_zh": "",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "crest": "",
+ "stats": {
+  "power": "+1"
+ },
+ "flavor": "「我会战至最后！」",
+ "effects": [
+  {
+   "timing": "Rush",
+   "condition": "",
+   "effect": "+1 Power (in addition to the +1 this active card already provides)",
+   "text": "<b>急涌：</b><i-sb>+1 威力</i-sb>（在这张生效卡牌已提供的 <i-sb>+1</i-sb> 基础上）。"
+  },
+  {
+   "timing": "Sustain",
+   "condition": "",
+   "effect": "You suffer Chip 1",
+   "text": "<b>维持：</b>受到 <b>削命 1</b>。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

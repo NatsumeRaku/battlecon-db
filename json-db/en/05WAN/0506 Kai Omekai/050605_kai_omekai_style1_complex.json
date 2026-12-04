@@ -2,6 +2,8 @@
  "id": "050605",
  "name": "Complex",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

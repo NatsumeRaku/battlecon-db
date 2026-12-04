@@ -2,6 +2,8 @@
  "id": "022706",
  "name": "Splattering",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

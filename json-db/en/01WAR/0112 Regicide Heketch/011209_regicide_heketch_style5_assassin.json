@@ -2,6 +2,8 @@
  "id": "011209",
  "name": "Assassin",
  "category": "Style",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0",

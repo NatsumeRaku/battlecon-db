@@ -1,0 +1,19 @@
+{
+ "id": "230405",
+ "name": "Gold Crush",
+ "name_zh": "碎金",
+ "category": "Style",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0~1",
+  "power": "+2",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [],
+ "source": "DIY"
+}

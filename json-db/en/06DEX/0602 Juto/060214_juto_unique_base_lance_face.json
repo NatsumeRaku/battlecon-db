@@ -2,6 +2,8 @@
  "id": "060214",
  "name": "Lance",
  "category": "Unique Base",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<gray-moon>",
  "stats": {
   "range": 2,

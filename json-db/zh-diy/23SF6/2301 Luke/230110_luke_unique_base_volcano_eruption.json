@@ -1,0 +1,26 @@
+{
+ "id": "230110",
+ "name": "Volcano Eruption",
+ "name_zh": "火山爆发",
+ "category": "Unique Base",
+ "series": "SF6",
+ "series_zh": "街霸6",
+ "series_full": "Street Fighter 6",
+ "series_full_zh": "街头霸王6",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "2~5",
+  "power": 4,
+  "priority": 5,
+  "guard": 1
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "推动或拉动 1-2。",
+   "text": "推动或拉动 1-2。"
+  }
+ ],
+ "source": "DIY"
+}

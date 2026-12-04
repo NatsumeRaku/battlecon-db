@@ -2,6 +2,8 @@
  "id": "022704b",
  "name": "Restoring Control",
  "category": "Finisher",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": "X",

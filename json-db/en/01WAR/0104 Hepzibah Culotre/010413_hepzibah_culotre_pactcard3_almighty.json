@@ -2,6 +2,8 @@
  "id": "010413",
  "name": "Almighty",
  "category": "Form",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "",
  "stats": {
   "power": "+2"

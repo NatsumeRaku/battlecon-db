@@ -2,6 +2,8 @@
  "id": "020780",
  "name": "Inevitability",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<blue-circle>",
  "produced_by": "020709",
  "stats": {},

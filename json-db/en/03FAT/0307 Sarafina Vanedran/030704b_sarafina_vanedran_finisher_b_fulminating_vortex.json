@@ -2,6 +2,8 @@
  "id": "030704b",
  "name": "Fulminating Vortex",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-beta>",
  "stats": {
   "range": 3,

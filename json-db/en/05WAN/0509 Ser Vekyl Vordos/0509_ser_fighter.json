@@ -2,6 +2,8 @@
  "id": "0509",
  "name": "Ser Vekyl Vordos",
  "category": "Fighter",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "ETERNAL SERVITUDE",
  "special_mechanic": "Wisps",

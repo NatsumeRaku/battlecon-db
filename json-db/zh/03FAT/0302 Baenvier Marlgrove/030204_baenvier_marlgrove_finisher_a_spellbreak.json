@@ -3,6 +3,10 @@
  "name": "Spellbreak",
  "name_zh": "断咒",
  "category": "Finisher",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~2",

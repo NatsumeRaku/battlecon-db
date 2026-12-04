@@ -2,6 +2,8 @@
  "id": "0201",
  "name": "Adjenna",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "flavor": "\"Join my collection, mortal...\"",
  "source": "Official Card",
  "unique_ability": "Crystal Gaze",

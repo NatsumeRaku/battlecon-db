@@ -2,6 +2,8 @@
  "id": "021209b",
  "name": "Lockdown Mode",
  "category": "Form",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "",
  "stats": {
   "range": "N/A",

@@ -2,6 +2,8 @@
  "id": "030198",
  "name": "Shadow",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Marker",
  "shape": "Square",
  "count": 1,

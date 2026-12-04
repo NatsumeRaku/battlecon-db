@@ -2,6 +2,8 @@
  "id": "022401b",
  "name": "Perfect Planning",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

@@ -2,6 +2,8 @@
  "id": "021201b",
  "name": "",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

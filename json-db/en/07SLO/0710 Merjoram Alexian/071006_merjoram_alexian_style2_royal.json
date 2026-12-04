@@ -2,6 +2,8 @@
  "id": "071006",
  "name": "Royal",
  "category": "Style",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0",

@@ -1,0 +1,23 @@
+{
+ "id": "050509",
+ "name": "Landslide",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<g-b>Start:</g-b> Advance 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

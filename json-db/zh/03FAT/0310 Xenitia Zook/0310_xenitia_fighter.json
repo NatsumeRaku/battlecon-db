@@ -3,6 +3,11 @@
  "name": "Xenitia",
  "name_zh": "泽妮提娅",
  "category": "Fighter",
+ "category_zh": "角色",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "",
  "stats": {},
  "effects": [],
@@ -25,6 +30,11 @@
   "031008",
   "031009",
   "031010",
+  "031011",
+  "031012",
+  "031013",
+  "031014",
+  "031015",
   "031099"
  ]
 }

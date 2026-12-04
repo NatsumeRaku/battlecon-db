@@ -2,6 +2,8 @@
  "id": "022905",
  "name": "Anti-Personnel",
  "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+2~4",

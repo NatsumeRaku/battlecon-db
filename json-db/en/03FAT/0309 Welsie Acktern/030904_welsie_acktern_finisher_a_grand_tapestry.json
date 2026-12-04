@@ -2,6 +2,8 @@
  "id": "030904",
  "name": "Grand Tapestry",
  "category": "Finisher",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~2",

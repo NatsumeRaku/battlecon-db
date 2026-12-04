@@ -2,6 +2,8 @@
  "id": "050909",
  "name": "Ghost Form",
  "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<blue-circle>",
  "stats": {
   "range": "+0~1",

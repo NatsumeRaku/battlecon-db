@@ -2,6 +2,8 @@
  "id": "071004b",
  "name": "Blitzhammer",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-beta>",
  "stats": {
   "range": "1",

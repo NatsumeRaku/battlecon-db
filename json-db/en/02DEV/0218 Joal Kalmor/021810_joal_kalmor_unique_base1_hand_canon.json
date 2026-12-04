@@ -2,6 +2,8 @@
  "id": "021810",
  "name": "Hand Canon",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~5",

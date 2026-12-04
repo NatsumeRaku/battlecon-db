@@ -2,6 +2,8 @@
  "id": "060204",
  "name": "Cuddly",
  "category": "Style",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
  "crest": "<red-diamond>",
  "stats": {
   "range": "+0",

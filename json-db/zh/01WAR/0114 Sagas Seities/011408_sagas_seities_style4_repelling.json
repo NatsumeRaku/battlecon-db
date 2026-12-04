@@ -1,0 +1,28 @@
+{
+ "id": "011408",
+ "name": "Repelling",
+ "name_zh": "斥退",
+ "category": "Style",
+ "category_zh": "",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+1~2",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend Mirror for Push 1 and the Opponent cannot enter spaces adjacent to you",
+   "text": "<g-b>开始，可选：</g-b>支付 <i>镜</i> 来推动 1，且对手不能进入与你相邻的格。",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

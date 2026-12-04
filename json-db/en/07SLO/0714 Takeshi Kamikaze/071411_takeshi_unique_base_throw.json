@@ -2,6 +2,8 @@
  "id": "071411",
  "name": "Throw",
  "category": "Unique Base",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~4*",

@@ -2,6 +2,8 @@
  "id": "070301b",
  "name": "Gale Force",
  "category": "Unique Ability",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "effects": [
   {
    "timing": "Setup",

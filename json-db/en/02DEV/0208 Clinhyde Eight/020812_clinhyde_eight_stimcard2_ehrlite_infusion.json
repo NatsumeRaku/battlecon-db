@@ -1,0 +1,27 @@
+{
+ "id": "020812",
+ "name": "Ehrlite Infusion",
+ "category": "Stim Card",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "",
+ "stats": {
+  "priority": "+1"
+ },
+ "flavor": "\"You've left an opening!\"",
+ "effects": [
+  {
+   "timing": "Rush",
+   "condition": "",
+   "effect": "+1 Priority (in addition to the +1 this active card already provides)",
+   "text": "<b>Rush:</b> <i-sb>+1 Priority</i-sb> (in addition to the <i-sb>+1</i-sb> this active card already provides)."
+  },
+  {
+   "timing": "Sustain",
+   "condition": "",
+   "effect": "You suffer Chip 1",
+   "text": "<b>Sustain:</b> You suffer <b>Chip 1</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

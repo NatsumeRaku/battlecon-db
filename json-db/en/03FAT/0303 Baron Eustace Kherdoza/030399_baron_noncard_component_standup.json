@@ -2,6 +2,8 @@
  "id": "030399",
  "name": "Baron Eustace Kherdoza",
  "category": "Noncard Component",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

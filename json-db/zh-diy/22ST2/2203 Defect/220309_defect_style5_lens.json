@@ -1,0 +1,26 @@
+{
+ "id": "220309",
+ "name": "Lens",
+ "name_zh": "透镜",
+ "category": "Style",
+ "series": "ST2",
+ "series_zh": "杀戮尖塔2",
+ "series_full": "Slay the Spire 2",
+ "series_full_zh": "杀戮尖塔2",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "生成 1 玻璃球。",
+   "text": "生成 1 玻璃球。"
+  }
+ ],
+ "source": "DIY"
+}

@@ -2,6 +2,8 @@
  "id": "020380",
  "name": "Mirror Image",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<blue-circle>",
  "produced_by": "020309",
  "stats": {},

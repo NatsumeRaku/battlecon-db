@@ -3,6 +3,10 @@
  "name": "Hail the King",
  "name_zh": "王者之势",
  "category": "Finisher",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "crest": "<star8-alpha>",
  "stats": {
   "range": 1,

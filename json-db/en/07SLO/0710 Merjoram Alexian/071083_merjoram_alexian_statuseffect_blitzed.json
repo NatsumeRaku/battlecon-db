@@ -2,6 +2,8 @@
  "id": "071083",
  "name": "Blitzed",
  "category": "Status Effect",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "origin_crest": "<star8-beta>",
  "produced_by": "071004b",
  "stats": {

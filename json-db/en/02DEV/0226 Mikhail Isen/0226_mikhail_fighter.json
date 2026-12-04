@@ -2,6 +2,8 @@
  "id": "0226",
  "name": "Mikhail",
  "category": "Fighter",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "source": "Official Card",
  "unique_ability": "Sealed Power",
  "mechanic_summary": "",
@@ -18,6 +20,7 @@
   "022606",
   "022607",
   "022608",
+  "022609",
   "022610",
   "022698",
   "022699"

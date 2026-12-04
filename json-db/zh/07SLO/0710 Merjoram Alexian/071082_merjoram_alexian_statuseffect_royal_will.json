@@ -3,6 +3,10 @@
  "name": "Royal Will",
  "name_zh": "王者意志",
  "category": "Status Effect",
+ "series": "SLO",
+ "series_zh": "独立",
+ "series_full": "Solo / Standalone",
+ "series_full_zh": "独立",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "071007",
  "stats": {

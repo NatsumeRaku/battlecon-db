@@ -2,6 +2,8 @@
  "id": "030601b",
  "name": "Firepower",
  "category": "Unique Ability",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
  "effects": [
   {
    "timing": "Setup",

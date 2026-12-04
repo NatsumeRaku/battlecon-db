@@ -2,6 +2,8 @@
  "id": "071413",
  "name": "Butter Knife",
  "category": "Weapon Card",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<purple-star>",
  "stats": {
   "range": "+0",

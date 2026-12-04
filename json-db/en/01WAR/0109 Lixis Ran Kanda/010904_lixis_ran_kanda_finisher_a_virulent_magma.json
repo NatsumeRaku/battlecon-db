@@ -2,6 +2,8 @@
  "id": "010904",
  "name": "Virulent Magma",
  "category": "Finisher",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~3",

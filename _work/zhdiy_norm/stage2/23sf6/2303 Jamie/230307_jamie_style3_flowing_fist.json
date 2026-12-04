@@ -1,0 +1,28 @@
+{
+ "id": "230307",
+ "name": "Flowing Fist",
+ "name_zh": "流拳",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "前进 1;若因此与对手相邻,+2 威力。",
+   "text": "前进 1；若因此与对手相邻，<i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "timing": "Hit",
+   "condition": "you have 2+ Drunk",
+   "effect": "+1 威力",
+   "text": "<i-sb>+1 威力</i-sb>"
+  }
+ ],
+ "source": "DIY"
+}

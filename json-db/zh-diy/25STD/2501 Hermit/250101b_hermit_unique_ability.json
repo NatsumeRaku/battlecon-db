@@ -1,0 +1,39 @@
+{
+ "id": "250101b",
+ "name": "Cylinder",
+ "name_zh": "弹巢",
+ "category": "Unique Ability",
+ "series": "STD",
+ "series_zh": "崩坠",
+ "series_full": "Slay the Spire: Downfall",
+ "series_full_zh": "杀戮尖塔：崩坠",
+ "flavor": "",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You have a Cylinder (6 slots, 1-6, placed openly) and up to 2 live bullets. The bullet marker starts in slot 1 (public).",
+   "text": "你有弹巢轮盘<i>（6 格，1~6 号格，公开放置）</i>与至多 2 枚实体弹。弹头标记开局位于 1 号格<i>（公开）</i>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance the bullet marker 1 slot (6 loops to 1).",
+   "text": "弹头前进 1 格<i>（6 到 1 循环）</i>。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "When your attack resolves: if the marker's slot has a bullet, +3 Power and remove that bullet (fired); an empty slot gives no modifier.",
+   "text": "你的攻击结算时：若弹头所在格有弹：<i-sb>+3 威力</i-sb>，移除该弹<i>（射出）</i>；空弹格：无修正。"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Load: a card effect may place 1 bullet into a slot of your choice (max 2 in the Cylinder; cannot load when full).",
+   "text": "装弹：卡面效果可放置 1 弹至你选择的空格<i>（至多 2 枚在巢；巢满则不能装）</i>。"
+  }
+ ],
+ "source": "DIY",
+ "mechanic_summary": "The Hermit has a 6-slot Cylinder (slots 1-6, placed openly) and up to 2 live bullets. The bullet marker starts in slot 1 (public) and advances 1 slot at End, looping 6 to 1. When his attack resolves, if the marker's slot holds a bullet, +3 Power and remove that bullet (fired); an empty slot gives no modifier. Load: a card effect places 1 bullet into a slot of your choice (max 2 in the Cylinder; cannot load when full)."
+}

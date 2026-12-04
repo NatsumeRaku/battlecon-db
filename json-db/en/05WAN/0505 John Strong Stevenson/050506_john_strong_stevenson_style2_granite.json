@@ -1,0 +1,29 @@
+{
+ "id": "050506",
+ "name": "Granite",
+ "category": "Style",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Stun Immunity if you have not moved this beat",
+   "text": "<p-b>When you are hit,</p-b> <b>Stun Immunity</b> if you have not moved this beat."
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<bl-b>After:</bl-b> Advance 1."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

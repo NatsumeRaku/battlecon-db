@@ -1,0 +1,26 @@
+{
+ "id": "210210",
+ "name": "Death Bloom",
+ "name_zh": "死亡绽放",
+ "category": "Unique Base",
+ "series": "STS",
+ "series_zh": "杀戮尖塔",
+ "series_full": "Slay the Spire",
+ "series_full_zh": "杀戮尖塔",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": 3,
+  "priority": 4,
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Remove any number of Poison: +1 Power per 2 Poison (round up).",
+   "text": "移除任意数量<i-sb>毒素</i-sb>：每有 <i-sb>2 毒素 </i-sb><i-sb>+1 威力</i-sb><i>(向上取整)</i>。"
+  }
+ ],
+ "source": "DIY"
+}

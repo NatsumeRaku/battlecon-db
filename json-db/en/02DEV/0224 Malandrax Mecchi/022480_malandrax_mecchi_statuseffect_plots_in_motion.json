@@ -2,6 +2,8 @@
  "id": "022480",
  "name": "Plots in Motion",
  "category": "Status Effect",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "origin_crest": "<yellow-hexagon>",
  "produced_by": "022407",
  "stats": {},

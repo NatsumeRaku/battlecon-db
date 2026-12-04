@@ -1,0 +1,35 @@
+{
+ "id": "022807",
+ "name": "Calamity",
+ "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "3+ Chaos",
+   "effect": "+3 Guard",
+   "text": "<g-b>Start, 3+ Chaos:</g-b> <i-sb>+3 Guard</i-sb>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "2+ Chaos",
+   "effect": "Chip 2",
+   "text": "<r-b>Hit, 2+ Chaos:</r-b> <b>Chip 2</b>."
+  },
+  {
+   "timing": "Hit",
+   "condition": "5+ Chaos",
+   "effect": "Ignore Guard",
+   "text": "<r-b>Hit, 5+ Chaos:</r-b> <b>Ignore Guard</b>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

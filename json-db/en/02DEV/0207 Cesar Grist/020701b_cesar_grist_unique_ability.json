@@ -2,6 +2,8 @@
  "id": "020701b",
  "name": "Threat Level",
  "category": "Unique Ability",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "effects": [
   {
    "timing": "Setup",

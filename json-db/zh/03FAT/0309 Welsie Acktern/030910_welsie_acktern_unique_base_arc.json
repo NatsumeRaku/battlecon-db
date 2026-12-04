@@ -3,6 +3,10 @@
  "name": "Arc",
  "name_zh": "时弧",
  "category": "Unique Base",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
  "crest": "<gray-moon>",
  "stats": {
   "range": "2~4",

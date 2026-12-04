@@ -2,6 +2,8 @@
  "id": "050910",
  "name": "Doom Blade",
  "category": "Unique Base",
+ "series": "WAN",
+ "series_full": "Wanderers of Indines",
  "crest": "<gray-moon>",
  "stats": {
   "range": "1~2",

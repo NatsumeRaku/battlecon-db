@@ -3,6 +3,10 @@
  "name": "Flesh to Stone",
  "name_zh": "血肉成石",
  "category": "Finisher",
+ "series": "WAN",
+ "series_zh": "浪客",
+ "series_full": "Wanderers of Indines",
+ "series_full_zh": "因甸斯的浪客",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "1~2",

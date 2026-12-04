@@ -1,0 +1,22 @@
+{
+ "id": "210307",
+ "name": "Charge",
+ "name_zh": "充能",
+ "category": "Style",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Generate 1 Lightning Orb.",
+   "text": "生成 1 闪电球。"
+  }
+ ],
+ "source": "DIY-工坊v2"
+}

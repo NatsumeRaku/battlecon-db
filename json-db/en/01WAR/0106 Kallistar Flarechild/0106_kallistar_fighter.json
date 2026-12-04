@@ -2,6 +2,8 @@
  "id": "0106",
  "name": "Kallistar",
  "category": "Fighter",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "source": "Official Card (TTS Mod)",
  "unique_ability": "Form of Disaster",
  "mechanic_summary": "",

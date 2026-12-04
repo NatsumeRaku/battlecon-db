@@ -2,6 +2,8 @@
  "id": "010999",
  "name": "Lixis",
  "category": "Noncard Component",
+ "series": "WAR",
+ "series_full": "War of Indines",
  "kind": "Standup",
  "shape": "Arch",
  "count": 1,

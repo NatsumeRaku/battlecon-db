@@ -2,6 +2,8 @@
  "id": "021316",
  "name": "Fire",
  "category": "Unique Base",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "crest": "",
  "stats": {
   "range": "1~4",

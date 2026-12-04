@@ -1,0 +1,30 @@
+{
+ "id": "020605",
+ "name": "Overlord's",
+ "category": "Style",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "+1 Priority per held Curse",
+   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Priority</i-sb> per held <i-sb>Curse</i-sb>."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Pull 1-3. -1 Power per space pulled",
+   "text": "<bl-b>Before, Optional:</bl-b> Pull 1-3. <i-sb>-1 Power</i-sb> per space pulled.",
+   "optional": true
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

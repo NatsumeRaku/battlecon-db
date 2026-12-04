@@ -2,6 +2,8 @@
  "id": "020397",
  "name": "Hesitation",
  "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
  "kind": "Token",
  "shape": "Round",
  "count": 1,

@@ -2,6 +2,8 @@
  "id": "070804",
  "name": "Siphon",
  "category": "Finisher",
+ "series": "SLO",
+ "series_full": "Solo / Standalone",
  "crest": "<star8-alpha>",
  "stats": {
   "range": "N/A",
