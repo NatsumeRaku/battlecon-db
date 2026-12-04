@@ -77,12 +77,13 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
   border:1px solid #4b5670;border-radius:16px;padding:14px 14px 10px;color:var(--fg);
   box-shadow:0 8px 26px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.03)}
 .card::before{content:'';position:absolute;inset:5px;border:1px solid rgba(255,255,255,.06);border-radius:11px;pointer-events:none}
-.card-up{display:flex;align-items:flex-start;gap:8px;position:relative;z-index:1;min-height:104px}
+.card-up{display:flex;flex-direction:column;align-items:stretch;gap:6px;position:relative;z-index:1;min-height:104px}
 .card-idrow{display:flex;align-items:center;flex:1 1 auto;min-width:0;padding-top:1px}
 .card-crest{font-size:23px;line-height:1;font-weight:700;flex:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
-.card-name{font-size:16.5px;font-weight:700;line-height:1.16;word-break:break-word}
-.card-name .en{display:block;font-size:11px;font-weight:400;color:var(--dim);margin-top:2px}
-.card-stats{display:flex;flex-direction:column;gap:4px;flex:none;width:104px;position:relative;z-index:1}
+.card-name{font-size:18.15px;font-weight:700;line-height:1.16;word-break:break-word}
+.card-name .en{display:block;font-size:15.4px;font-weight:400;color:var(--dim);margin-top:2px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.lang-zh .card-name{font-size:23.1px}
+.card-stats{display:flex;flex-direction:column;gap:4px;flex:none;width:104px;align-self:flex-end;position:relative;z-index:1}
 .st{display:flex;justify-content:space-between;align-items:center;border-radius:6px;
   padding:3px 8px;min-height:24px;color:#0c0f14;font-weight:800;
   box-shadow:inset 0 0 0 1px rgba(0,0,0,.18),0 1px 2px rgba(0,0,0,.3)}
@@ -90,9 +91,10 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .st .val{font-size:14px;line-height:1}
 /* 字体与白色描边：style / unique base / status effect 卡名 + stats 标签 */
 .white-stroke{-webkit-text-stroke:1px #fff;text-shadow:0 0 1px rgba(255,255,255,.35)}
-.lang-en.cat-style .card-name,.lang-en.cat-ub .card-name,.lang-en.cat-se .card-name,.lang-en.cat-fin .card-name,.lang-en .st .lab{font-family:'BC Angry',sans-serif;-webkit-text-stroke:1px #fff}
-.lang-zh.cat-style .card-name,.lang-zh.cat-ub .card-name,.lang-zh.cat-se .card-name,.lang-zh.cat-fin .card-name,.lang-zh .st .lab{font-family:'BC Pangmen',sans-serif;-webkit-text-stroke:1px #fff}
-.lang-zh .st .lab{font-size:14px}
+.lang-en.cat-style .card-name,.lang-en.cat-ub .card-name,.lang-en.cat-se .card-name,.lang-en.cat-fin .card-name{font-family:'BC Angry',sans-serif}
+.lang-zh.cat-style .card-name,.lang-zh.cat-ub .card-name,.lang-zh.cat-se .card-name,.lang-zh.cat-fin .card-name{font-family:'BC Pangmen',sans-serif}
+.lang-en .st .lab{font-family:'BC Angry',sans-serif;-webkit-text-stroke:1px #fff}
+.lang-zh .st .lab{font-family:'BC Pangmen',sans-serif;-webkit-text-stroke:1px #fff;font-size:14px}
 .st .val,.st .val span{font-family:'BC Charlemagne',sans-serif!important}
 .card-box .eff .tx{font-family:'BC Times','Times New Roman',serif}
 .lang-zh .card-box .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
@@ -124,7 +126,7 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .card-nav .cpos{flex:none;color:var(--dim);font-size:12px;font-family:Consolas,monospace}
 .card-meta{width:330px;max-width:94%;flex:none}
 @media(max-width:820px){main{grid-template-columns:180px 1fr}main.collapsed{grid-template-columns:40px 1fr}}
-.card-up.flip{flex-direction:row-reverse}
+.card-up.flip{flex-direction:column;align-items:flex-end}
 .card-up.flip .card-idrow{flex-direction:row-reverse;justify-content:flex-start;text-align:right}
 .card-idrow.fb{flex-direction:column;align-items:flex-start;gap:2px}
 .card-crestwrap{display:flex;align-items:center;gap:6px;min-width:0}
@@ -135,6 +137,8 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .card-box.left .eff{width:100%;text-align:left}
 .card-box.left .eff .tx{text-align:left}
 .card-box.left .flavor{text-align:left}
+.card-box.left *:not(.fc-name):not(.fc-title){font-family:'BC Times','Times New Roman',serif}
+.lang-zh .card-box.left *:not(.fc-name):not(.fc-title){font-family:'BC SourceSerifCN','Songti SC',serif}
 .comp-line{width:100%;text-align:left;font-size:12.5px;line-height:1.5;white-space:normal}
 
 .card{display:flex;flex-direction:column;min-height:600px;}
@@ -164,6 +168,10 @@ main.collapsed #listwrap{display:none!important;}
 .card-wrap .card{width:100%;max-width:100%;margin:0;}
 .card-outid{font-family:Consolas,monospace;font-size:12px;color:#fff;font-weight:600;letter-spacing:.06em;text-align:left;padding:0 4px 5px;}
 .card-crest.crest-mirror{transform:scaleX(-1);margin-left:10px;flex:none;}
+.cat-fin .card-idrow{position:relative;justify-content:center;text-align:center}
+.cat-fin .card-crest{position:absolute;left:0;top:50%;transform:translateY(-50%)}
+.cat-fin .card-crest.crest-mirror{position:absolute;left:auto;right:0;top:50%;margin-left:0;transform:translateY(-50%) scaleX(-1)}
+.has-stats .card-box{margin-top:16px}
 .su-label{font-size:18px;font-weight:700;color:var(--fg);letter-spacing:1px;}
 </style>
 </head>
@@ -424,11 +432,11 @@ function cardHtml(r){
   const upCls='card-up'+(isUB?' flip':'');
   const boxCls='card-box'+(isUA?' left':'');
   const series=(zh&&j.series_zh)?j.series_zh:(j.series||'');
-  return '<div class="'+rootCls+'">'
+  return '<div class="'+rootCls+(statHtml?' has-stats':'')+'">'
     +'<div class="card-outid">ID '+esc(j.id||'')+'</div>'
     +'<div class="card">'
     +'<div class="'+upCls+'">'+mid+idrow
-      +'<div class="card-stats">'+(statHtml||'<div style="width:104px"></div>')+'</div>'
+      +(statHtml?'<div class="card-stats">'+statHtml+'</div>':'')
     +'</div>'
     +'<div class="'+boxCls+'">'+box+'</div>'
     +'<div class="card-foot"><span class="fl">'+esc(fighterName(r))+'</span><span class="fr">'+esc(series)+'</span></div>'
