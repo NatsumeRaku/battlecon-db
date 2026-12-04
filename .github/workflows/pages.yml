@@ -1,4 +1,5 @@
 name: build-index
+# docs/_index_template.html must be tracked; docs/index.html and docs/battlecon.db are generated here.
 
 on:
   push:

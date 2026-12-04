@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BattleCON 卡库查询</title>
+<style>
+:root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--hit:#ffd166;--tag:#1f2733}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;display:flex;flex-direction:column}
+header{padding:10px 14px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--panel);position:sticky;top:0;z-index:5}
+h1{font-size:15px;margin:0;font-weight:600;letter-spacing:.5px;white-space:nowrap}
+#q{flex:1;min-width:220px;background:#0b0e13;border:1px solid var(--line);color:var(--fg);padding:7px 10px;border-radius:6px;font-size:14px;outline:none}
+#q:focus{border-color:var(--acc)}
+select{background:#0b0e13;border:1px solid var(--line);color:var(--fg);padding:6px 8px;border-radius:6px;font-size:13px;outline:none}
+#count{color:var(--dim);font-size:12px;white-space:nowrap}
+main{flex:1;display:grid;grid-template-columns:300px 1fr;min-height:0}
+main.collapsed{grid-template-columns:44px 1fr}
+#listwrap{position:relative;overflow:hidden;border-right:1px solid var(--line);background:var(--panel);min-width:0}
+#list{height:100%;overflow:auto}
+/* list 内部样式改到 #listwrap */
+.ltog{flex:none;width:26px;height:26px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--dim);cursor:pointer;font-size:14px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0}
+.ltog:hover{border-color:var(--acc);color:var(--acc)}
+#list{padding-top:0}
+main.collapsed #listwrap .row,main.collapsed #listwrap .empty{display:none}
+main.collapsed #list{padding-top:0}
+.row{padding:8px 12px;border-bottom:1px solid #1b2029;cursor:pointer;display:flex;gap:8px;align-items:baseline}
+.row:hover{background:#1a1f28}
+.row.sel{background:#1d2633;box-shadow:inset 2px 0 0 var(--acc)}
+.id{font-family:Consolas,monospace;font-size:12px;color:var(--dim);min-width:52px;white-space:nowrap;flex:none}
+.nm{font-weight:600;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nmz{color:var(--dim);margin-left:6px;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+.tag{font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:3px;padding:0 4px;margin-left:auto;white-space:nowrap;flex:none}
+#detail{overflow:auto;padding:14px 18px}
+.empty{color:var(--dim);padding:20px;font-size:13px}
+h2{font-size:17px;margin:0 0 2px}
+.sub{color:var(--dim);font-size:12px;margin-bottom:12px;font-family:Consolas,monospace}
+table.kv{border-collapse:collapse;width:100%;margin-bottom:14px;font-size:13px}
+table.kv td{border-bottom:1px solid #1b2029;padding:4px 6px;vertical-align:top}
+table.kv td:first-child{color:var(--dim);width:110px;font-family:Consolas,monospace;font-size:12px}
+.eff{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-bottom:8px}
+.eff.bg-gray{background:rgba(150,160,175,.10);border-color:rgba(150,160,175,.34)}
+.eff.bg-orange{background:rgba(255,171,94,.09);border-color:rgba(255,171,94,.36)}
+.eff .tm{font-size:11.5px;font-weight:600;color:#8b95a5;letter-spacing:.02em}
+.eff .tm.t-gy{color:#9aa4b2}.eff .tm.t-p{color:#c58bff}
+.eff .tm.t-bl{color:#6ea8fe}.eff .tm.t-r{color:#ff7a7a}
+.eff .tm.t-o{color:#ffab5e}.eff .tm.t-g{color:#6ed18a}
+.eff .tm.t-sb{font-style:italic;font-weight:600;color:#c9d4e3}
+.eff .tx{margin-top:3px;white-space:pre-wrap}
+mark{background:rgba(255,204,64,.26);color:inherit;border-radius:2px;padding:0 1px;box-shadow:inset 0 -1px 0 rgba(255,204,64,.6)}
+.t-gy{color:#9aa4b2;font-weight:700}.t-p{color:#c58bff;font-weight:700}
+.t-bl{color:#6ea8fe;font-weight:700}.t-r{color:#ff7a7a;font-weight:700}
+.t-o{color:#ffab5e;font-weight:700}.t-g{color:#6ed18a;font-weight:700}
+.t-sb{font-style:italic;font-weight:600}.t-bi{font-weight:700;font-style:italic}
+.t-b{font-weight:800;-webkit-text-stroke:.22px currentColor}
+.t-i{font-style:italic}.t-sbw{font-weight:600}.t-s{text-decoration:line-through;opacity:.7}
+.t-song{font-family:SimSun,NSimSun,serif}
+.t-graybg{background:rgba(150,160,175,.22);border-radius:2px;padding:0 2px}
+.sym{color:var(--acc);font-weight:700;padding:0 1px}
+pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10px;overflow:auto;font-size:12px;line-height:1.45}
+.cmp{border-left:2px solid var(--line);padding-left:10px;margin-top:10px;color:var(--dim);font-size:12.5px;white-space:pre-wrap}
+.pill{display:inline-block;background:var(--tag);border-radius:10px;padding:1px 8px;font-size:11px;color:var(--dim);margin-right:4px}
+/* ===== 卡牌外观 ===== */
+.card{position:relative;width:330px;max-width:94%;margin:2px auto 12px;flex:none;
+  background:linear-gradient(155deg,#20273a 0%,#141926 60%,#10141d 100%);
+  border:1px solid #4b5670;border-radius:16px;padding:14px 14px 10px;color:var(--fg);
+  box-shadow:0 8px 26px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.03)}
+.card::before{content:'';position:absolute;inset:5px;border:1px solid rgba(255,255,255,.06);border-radius:11px;pointer-events:none}
+.card-up{display:flex;align-items:flex-start;gap:8px;position:relative;z-index:1;min-height:104px}
+.card-idrow{display:flex;align-items:center;flex:1 1 auto;min-width:0;padding-top:1px}
+.card-crest{font-size:23px;line-height:1;font-weight:700;flex:none;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.card-name{font-size:16.5px;font-weight:700;line-height:1.16;word-break:break-word}
+.card-name .en{display:block;font-size:11px;font-weight:400;color:var(--dim);margin-top:2px}
+.card-stats{display:flex;flex-direction:column;gap:4px;flex:none;width:70px;position:relative;z-index:1}
+.st{display:flex;justify-content:space-between;align-items:center;border-radius:6px;
+  padding:3px 8px;min-height:24px;color:#0c0f14;font-weight:800;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.18),0 1px 2px rgba(0,0,0,.3)}
+.st .lab{font-size:8.5px;font-weight:700;letter-spacing:.04em;opacity:.72}
+.st .val{font-size:14px;line-height:1}
+.sc-blue{background:#54aef5}.sc-red{background:#e8483c;color:#fff}
+.sc-gold{background:#f4c430}.sc-green{background:#3bbd57;color:#fff}
+.card-box{position:relative;z-index:1;margin-top:11px;min-height:158px;border:1px solid #556184;
+  border-radius:10px;background:rgba(8,11,18,.34);display:flex;flex-direction:column;
+  justify-content:center;align-items:center;text-align:center;padding:9px 8px;gap:3px}
+.card-box .eff{background:transparent;border:none;padding:1px 2px;margin:0;width:fit-content;max-width:100%}
+.card-box .eff .tx{margin-top:1px}
+.card-box .flavor{font-style:italic;color:var(--dim);font-size:12px}
+.card-foot{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;
+  gap:10px;margin-top:9px;font-size:10.5px;color:var(--dim)}
+.card-foot .fl{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.card-foot .fr{flex:none;text-align:right;letter-spacing:.05em;font-weight:600}
+.card-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;width:330px;max-width:94%;margin:0 auto 14px}
+.card-nav button{flex:1;background:var(--panel);border:1px solid var(--line);color:var(--fg);padding:7px 10px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:600}
+.card-nav button:hover:not(:disabled){border-color:var(--acc);color:var(--acc)}
+.card-nav button:disabled{opacity:.35;cursor:default}
+.card-nav .cpos{flex:none;color:var(--dim);font-size:12px;font-family:Consolas,monospace}
+.card-meta{width:330px;max-width:94%;flex:none}
+@media(max-width:820px){main{grid-template-columns:180px 1fr}main.collapsed{grid-template-columns:40px 1fr}}
+.card-up.flip{flex-direction:row-reverse}
+.card-up.flip .card-idrow{flex-direction:row-reverse;justify-content:flex-start;text-align:right}
+.card-idrow.fb{flex-direction:column;align-items:flex-start;gap:2px}
+.card-crestwrap{display:flex;align-items:center;gap:6px;min-width:0}
+.card-fbtitle{font-size:12px;font-weight:600;color:#c9d4e3;line-height:1.2}
+.card-fbmeta{font-size:11px;color:var(--dim);line-height:1.2}
+.card-crest-mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:46px;line-height:1;font-weight:700;opacity:.9;z-index:0;pointer-events:none;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.card-box.left{align-items:stretch;text-align:left;justify-content:flex-start}
+.card-box.left .eff{width:100%;text-align:left}
+.card-box.left .eff .tx{text-align:left}
+.card-box.left .flavor{text-align:left}
+.comp-line{width:100%;text-align:left;font-size:12.5px;line-height:1.5;white-space:normal}
+
+.card{display:flex;flex-direction:column;min-height:600px;}
+.card-box{flex:1 1 auto;}
+.card-box.left{justify-content:flex-start;align-items:flex-start;text-align:left;}
+.card-box.left .rule,.card-box.left .comp-line,.card-box.left .flavor{text-align:left;width:100%;}
+.flt-tog{flex:none;width:26px;height:26px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--dim);cursor:pointer;font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center;padding:0;}
+.flt-tog:hover{border-color:var(--acc);color:var(--acc);}
+header.slim h1,header.slim #series,header.slim #cat,header.slim #lv,header.slim #count{display:none!important;}
+header.slim{gap:8px;}
+main.collapsed{grid-template-columns:0 1fr;}
+main.collapsed #listwrap{display:none;}
+/* ===== 本轮修复：列表中文横排 / 收起态卡牌满宽 / 筛选栏按钮位 ===== */
+.row{writing-mode:horizontal-tb;flex-wrap:nowrap;}
+.row .id,.row .nm,.row .nmz,.row .tag{writing-mode:horizontal-tb;word-break:keep-all;white-space:nowrap;}
+.row .nm{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
+.row .nmz{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
+main.collapsed{grid-template-columns:1fr!important;}
+main.collapsed #listwrap{display:none!important;}
+@media(max-width:820px){main{grid-template-columns:240px 1fr;}}
+
+/* ===== 卡框统一 4:5 比例（宽4长5）===== */
+.card{min-height:unset!important;aspect-ratio:4 / 5;}
+
+/* ===== 本轮：卡框外左上角ID / finisher镜像图标 / standup填字 ===== */
+.card-wrap{position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
+.card-wrap .card{width:100%;max-width:100%;margin:0;}
+.card-outid{font-family:Consolas,monospace;font-size:12px;color:var(--dim);letter-spacing:.5px;text-align:left;padding:0 4px 5px;}
+.card-crest.crest-mirror{transform:scaleX(-1);margin-left:10px;flex:none;}
+.su-label{font-size:18px;font-weight:700;color:var(--fg);letter-spacing:1px;}
+</style>
+</head>
+<body>
+<header>
+  <button id="ltog" class="ltog" title="展开 / 收起列表">&#171;</button>
+  <button id="fltTog" class="flt-tog" title="toggle filters">&#8801;</button>
+  <h1>BattleCON 卡库</h1>
+  <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
+  <select id="tree"><option value="">全部树</option><option value="en">en</option><option value="zh" selected>zh</option><option value="zh-diy">zh-diy</option></select>
+  <select id="series"><option value="">全部系列</option></select>
+  <select id="cat"><option value="">全部类别</option></select>
+  <select id="lv"><option value="">全部难度</option></select>
+  <span id="count"></span>
+</header>
+<main id="main">
+  <div id="listwrap">
+    <div id="list"><div class="empty">输入关键词或选择筛选项。按 / 聚焦搜索框。</div></div>
+  </div>
+  <div id="detail"></div>
+</main>
+<script>
+const RECORDS = __DATA__;
+const byId = {};
+for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).push(r); }
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hl = (s, terms) => {
+  let h = esc(s);
+  for (const t of terms) {
+    if (!t) continue;
+    const re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+    h = h.replace(re, '<mark>$1</mark>');
+  }
+  return h;
+};
+
+const RT = {'gy-b':'t-gy','p-b':'t-p','bl-b':'t-bl','r-b':'t-r','o-b':'t-o','g-b':'t-g',
+  'b':'t-b','i':'t-i','sb':'t-sbw','i-sb':'t-sb','b-i':'t-bi','s':'t-s',
+  'simsun':'t-song','song':'t-song','gray-bg':'t-graybg'};
+const SYM = {'red-diamond':'◇','orange-pentagon':'⬠','yellow-hexagon':'⬡','green-tri-down':'▽','blue-circle':'○',
+  'purple-square':'□','green-club':'♣','purple-diamond':'♦','purple-heart':'♥','black-spade':'♠','special-spade':'♠♠',
+  'gray-moon':'☾','purple-star':'★','initiative':'▲','star8-alpha':'✳','star8-beta':'✴','stun-shield':'🛡',
+  'group-attack':'👥','beta-base':'β','ex-base':'EX','almighty-base':'∞','draw':'⚙','pile-1':'①','pile-2':'②',
+  'face-alpha':'☆','face-beta':'★'};
+const TZ = {Setup:'初始设置',Ante:'投注',Start:'开始',Before:'前置',Hit:'命中',Damage:'伤害',After:'后置',
+  End:'结束',Recycle:'循环',Ongoing:'持续',Reveal:'展示',When:'当',Whenever:'每当',Break:'击破',Remove:'移除',
+  Transform:'变形',Stabilize:'稳定',Exceed:'超越',Surge:'急涌',Sustain:'维持'};
+// 时点色：与卡面一致——展示灰／开始结束绿／前后置蓝／伤害命中红／当即紫／投注橙；专属时点整行斜半粗
+const TZC = {Setup:'t-gy',Start:'t-g',End:'t-g',Before:'t-bl',After:'t-bl',Hit:'t-r',Damage:'t-r',
+  Reveal:'t-gy',When:'t-p',Whenever:'t-p'};
+const SPECIAL = ['Transform','Stabilize','Exceed','Surge','Sustain'];
+const tzc = t => {
+  if (!t) return '';
+  if (TZC[t]) return TZC[t];
+  if (String(t).indexOf('Ante') === 0) return 't-o';
+  if (SPECIAL.indexOf(t) >= 0) return 't-sb';
+  return '';
+};
+
+// 存储层标签渲染：格式标签转样式（含彩色粗体/斜体/加粗/半粗/删除线），符号标签转符号，其余文本转义
+function rt(s, terms) {
+  s = String(s == null ? '' : s);
+  const open = [];
+  let out = '', i = 0, m;
+  const re = /<(\/?)([a-z0-9-]+)>/g;
+  const txt = x => (terms && terms.length) ? hl(x, terms) : esc(x);
+  while ((m = re.exec(s))) {
+    out += txt(s.slice(i, m.index));
+    const close = m[1] === '/', n = m[2];
+    if (close) {
+      if (RT[n]) { out += '</span>'; const p = open.lastIndexOf(n); if (p >= 0) open.splice(p, 1); }
+      else out += esc(m[0]);
+    } else if (RT[n]) { out += '<span class="' + RT[n] + '">'; open.push(n); }
+    else if (n === 'br') out += '<br>';
+    else if (SYM[n]) out += '<span class="sym">' + SYM[n] + '</span>';
+    else out += esc(m[0]);
+    i = re.lastIndex;
+  }
+  out += txt(s.slice(i));
+  for (let k = open.length - 1; k >= 0; k--) out += '</span>';
+  return out;
+}
+const tz = v => {
+  if (!v) return '';
+  if (v === 'Ante (Limited)') return '限定投注';
+  return TZ[v] ? TZ[v] : v;
+};
+const tmCls = t => { const c = tzc(t); return 'tm' + (c ? ' ' + c : ''); };
+// 时点段落底色：当/每当=灰底紫字，投注=橙底橙字（convention/时点词表.md）
+const BGC = {'Gray Bar': 'bg-gray', 'Orange Bar': 'bg-orange'};
+
+const seriesSet = [...new Set(RECORDS.map(r => r.j.series).filter(Boolean))].sort();
+const catSet = [...new Set(RECORDS.map(r => r.j.category).filter(Boolean))].sort();
+const lvSet = [...new Set(RECORDS.map(r => r.j.level).filter(Boolean))].sort();
+for (const s of seriesSet) { const o = document.createElement('option'); o.value = s; o.textContent = s; $('#series').append(o); }
+for (const s of catSet) { const o = document.createElement('option'); o.value = s; o.textContent = s; $('#cat').append(o); }
+for (const s of lvSet) { const o = document.createElement('option'); o.value = s; o.textContent = s; $('#lv').append(o); }
+
+let hits = [], sel = -1;
+
+function search() {
+  const terms = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const tr = $('#tree').value, se = $('#series').value, ca = $('#cat').value, lv = $('#lv').value;
+  hits = RECORDS.filter(r => {
+    if (tr && r.t !== tr) return false;
+    if (se && r.j.series !== se) return false;
+    if (ca && r.j.category !== ca) return false;
+    if (lv && r.j.level !== lv) return false;
+    const k = r.k || '';
+    for (const t of terms) if (!k.includes(t)) return false;
+    return true;
+  });
+  hits.sort((a, b) => String(a.j.id).localeCompare(String(b.j.id)) || a.t.localeCompare(b.t));
+  render();
+  hist();
+}
+
+function render() {
+  const terms = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  $('#count').textContent = hits.length + ' / ' + RECORDS.length;
+  const box = $('#list');
+  const max = 400;
+  box.innerHTML = hits.slice(0, max).map((r, i) => {
+    const j = r.j;
+    const nm = j.name_zh || j.name || j.id;
+    const nm2 = j.name_zh && j.name ? j.name : '';
+    return '<div class="row' + (i === sel ? ' sel' : '') + '" data-i="' + i + '">'
+      + '<span class="id">' + esc(j.id) + '</span>'
+      + '<span class="nm">' + hl(nm, terms) + '</span>'
+      + (nm2 ? '<span class="nmz">' + hl(nm2, terms) + '</span>' : '')
+      + '<span class="tag">' + esc(r.t) + (j.series ? ' · ' + esc(j.series) : '') + '</span></div>';
+  }).join('') + (hits.length > max ? '<div class="empty">仅显示前 ' + max + ' 条，请细化条件</div>' : '');
+  box.querySelectorAll('.row').forEach(el => el.onclick = () => { sel = +el.dataset.i; render(); detail(hits[sel]); hist(); });
+  if (sel >= 0 && sel < hits.length) {
+    const el = box.querySelector('.row.sel'); if (el) el.scrollIntoView({block: 'nearest'});
+  }
+}
+
+function effBlock(j, terms) {
+  const e = j.effects; const out = [];
+  // 同一句被判成多条（effect 拆分自同一 text）时只渲染一次，避免详情里重复两遍
+  const seen = Object.create(null);
+  const key = o => typeof o === 'string' ? o : [o.timing || '', o.condition || '', o.text || o.effect || ''].join('\u0001');
+  const mk = (o) => {
+    const k = key(o);
+    if (seen[k]) return;
+    seen[k] = 1;
+    if (typeof o === 'string') { out.push('<div class="eff"><div class="tx">' + rt(o, terms) + '</div></div>'); return; }
+    if (!o || typeof o !== 'object') return;
+    const tm = [tz(o.timing), o.condition].filter(Boolean).join('，');
+    const bg = BGC[o.background] || '';
+    const head = tz(o.timing);
+    const stem = String(o.timing || '').replace(/\(.*?\)/g, '').trim().split(/[\s,]+/)[0] || '';
+    const raw = String(o.text || '').trim();
+    const plain = raw.replace(/<[^>]*>/g, '').trim();
+    const low = plain.toLowerCase();
+    const headTag = /^<(gy-b|g-b|bl-b|r-b|p-b|o-b)>/.test(raw);   // 正文自带时点色粗前缀
+    const hasHead = headTag
+      || (head && plain.indexOf(head) === 0)
+      || (stem && low.indexOf(stem.toLowerCase()) >= 0 && low.indexOf(stem.toLowerCase()) < 16);
+    const showTm = tm && !hasHead;
+    out.push('<div class="eff' + (bg ? ' ' + bg : '') + '">' + (showTm ? '<div class="' + tmCls(o.timing) + '">' + esc(tz(o.timing)) + (o.condition ? '，' + rt(o.condition, terms) : '') + '</div>' : '')
+      + '<div class="tx">' + rt(o.text || o.effect || '', terms) + '</div></div>');
+  };
+  if (Array.isArray(e)) e.forEach(mk);
+  else if (e && typeof e === 'object') for (const k in e) { out.push('<div class="' + tmCls(k) + '">' + esc(tz(k)) + '</div>'); const v = e[k]; Array.isArray(v) ? v.forEach(mk) : mk(v); }
+  return out.join('');
+}
+
+
+// ===== 卡牌渲染：crest 颜色 / 数值栏 / 文本框 / 角标 =====
+const CREST={
+  'red-diamond':{i:'\u25C6',c:'#e8483c'},
+  'orange-pentagon':{i:'\u2B1F',c:'#ff8a3d'},
+  'yellow-hexagon':{i:'\u2B22',c:'#f4c430'},
+  'green-tri-down':{i:'\u25BC',c:'#3bbd57'},
+  'blue-circle':{i:'\u25CF',c:'#54aef5'},
+  'purple-diamond':{i:'\u25C6',c:'#b07bff'},
+  'purple-heart':{i:'\u2665',c:'#b07bff'},
+  'purple-star':{i:'\u2605',c:'#b07bff'},
+  'purple-square':{i:'\u25A0',c:'#b07bff'},
+  'green-club':{i:'\u2663',c:'#3bbd57'},
+  'black-spade':{i:'\u2660',c:'#0c0e12'},
+  'gray-moon':{i:'\u263E',c:'#9aa4b2'},
+  'star8-alpha':{i:'\u2733',c:'#6ea8fe'},
+  'star8-beta':{i:'\u2734',c:'#6ea8fe'}
+};
+const crestKey = c => String(c).replace(/^[<]/,'').replace(/[>]$/,'');
+// fighter 全名索引：同 tree + 同 fighter 目录 的 Fighter 卡
+function dir3(p){ const a=String(p).split('/'); return a.slice(0,3).join('/'); }
+const FIDX=Object.create(null);
+for(const r of RECORDS){ if(r.j && r.j.category==='Fighter'){ const k=r.t+'\t'+dir3(r.p); if(!FIDX[k]) FIDX[k]=r.j; } }
+function fighterName(r){
+  const j=r.j, zh=r.t!=='en';
+  const f=FIDX[r.t+'\t'+dir3(r.p)];
+  if(f){ const v=(zh&&(f.full_name_zh||f.name_zh))||f.full_name; if(v) return String(v); }
+  const seg=(String(r.p).split('/')[2]||'').replace(/^\d+\s*/,'').trim();
+  return seg || j.series_full || j.series || '';
+}
+// 数值栏顺序与配色：range 蓝 / power 红 / priority 黄 / guard 绿
+const STAT_ORD=[['range','RANGE','sc-blue'],['power','POWER','sc-red'],['priority','SPD','sc-gold'],['guard','GRD','sc-green']];
+function cardHtml(r){
+  const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
+  const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
+  const enName=(zh&&j.name_zh&&j.name)?j.name:'';
+  const C=j.category||'';
+  const isFB=C==='Fighter', isSE=C==='Status Effect', isUB=C==='Unique Base', isUA=C==='Unique Ability';
+  const isFIN=C==='Finisher';
+  let crestHtml='',crestMirrorHtml='';
+  const ck=j.crest?crestKey(j.crest):''; const cc=ck&&CREST[ck];
+  let crestColor=cc?cc.c:'';
+  if(isFIN&&cc) crestColor=/b\s*$/i.test(String(j.id||''))?'#9aa4b2':'#f3f5f9';
+  if(cc) crestHtml='<span class="card-crest" style="color:'+crestColor+'">'+cc.i+'</span>';
+  if(isFIN&&cc) crestMirrorHtml='<span class="card-crest crest-mirror" style="color:'+crestColor+'">'+cc.i+'</span>';
+  const st=(j.stats&&typeof j.stats==='object')?j.stats:{}; const used=Object.create(null);
+  let statHtml='';
+  for(const o of STAT_ORD){ const k=o[0]; if(k in st){ used[k]=1;
+    statHtml+='<div class="st '+o[2]+'"><span class="lab">'+o[1]+'</span><span class="val">'+rt(String(st[k]),terms)+'</span></div>'; } }
+  const cyc=['sc-blue','sc-red','sc-gold','sc-green']; let ci=0;
+  for(const k in st){ if(used[k])continue; const cls=cyc[ci%4]; ci++;
+    const lab=String(k).replace(/_/g,' ').toUpperCase();
+    statHtml+='<div class="st '+cls+'"><span class="lab">'+esc(lab)+'</span><span class="val">'+rt(String(st[k]),terms)+'</span></div>'; }
+  const isSU=/standup/i.test(String(r.p||''));
+  let box;
+  if(isSU){ box='<div class="su-label">'+(zh?'\u7acb\u50cf':'Stand Up')+'</div>'; }
+  else if(isFB){ box=compListHtml(r,terms)||'<div class="flavor">\u2014</div>'; }
+  else { box=effBlock(j,terms); if(!box) box=j.flavor?('<div class="flavor">'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
+  const nameSpan='<span class="card-name">'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
+  let idrow;
+  if(isFB){
+    const title=(zh&&j.title_zh)?j.title_zh:j.title;
+    const styles=j.fighting_styles||'';
+    const level=(zh&&j.level_zh)?j.level_zh:j.level;
+    const meta=[styles,level].filter(function(x){return x;}).join(' / ');
+    idrow='<div class="card-idrow fb"><div class="card-crestwrap">'+crestHtml+nameSpan+'</div>'
+      +(title?'<div class="card-fbtitle">'+rt(title,terms)+'</div>':'')
+      +(meta?'<div class="card-fbmeta">'+esc(meta)+'</div>':'')
+      +'</div>';
+  } else {
+    idrow='<div class="card-idrow">'+crestHtml+nameSpan+crestMirrorHtml+'</div>';
+  }
+  let mid='';
+  if(isSE){
+    const pb=j.produced_by; const pbt=(pb&&byId[pb])?byId[pb][0].j:null;
+    const seCr=j.origin_crest||(pbt&&pbt.crest)||'';
+    const skey=seCr?crestKey(seCr):''; const sc=skey&&CREST[skey];
+    if(sc) mid='<div class="card-crest-mid" style="color:'+sc.c+'">'+sc.i+'</div>';
+  }
+  const upCls='card-up'+(isUB?' flip':'');
+  const boxCls='card-box'+(isUA?' left':'');
+  const series=(zh&&j.series_zh)?j.series_zh:(j.series||'');
+  return '<div class="card-wrap">'
+    +'<div class="card-outid">'+esc(j.id||'')+'</div>'
+    +'<div class="card">'
+    +'<div class="'+upCls+'">'+mid+idrow
+      +'<div class="card-stats">'+(statHtml||'<div style="width:70px"></div>')+'</div>'
+    +'</div>'
+    +'<div class="'+boxCls+'">'+box+'</div>'
+    +'<div class="card-foot"><span class="fl">'+esc(fighterName(r))+'</span><span class="fr">'+esc(series)+'</span></div>'
+  +'</div></div>';
+}
+
+function compListHtml(r,terms){
+  const ids=(r.j.component_list||[]).filter(function(id){return !/99$/.test(String(id));});
+  if(!ids.length) return '';
+  const zh=r.t!=='en'; const groups=Object.create(null); const order=[];
+  for(const id of ids){
+    let tj=null; const list=byId[id]||[];
+    for(const x of list){ if(x.t===r.t){tj=x.j;break;} }
+    if(!tj&&list.length) tj=list[0].j;
+    if(!tj) continue;
+    const nm=(zh&&tj.name_zh)?tj.name_zh:(tj.name||id);
+    const g=tj.category||'Other';
+    if(!groups[g]){groups[g]=[];order.push(g);}
+    groups[g].push(nm);
+  }
+  let html='';
+  for(const g of order){
+    html+='<div class="comp-line">'+groups[g].map(function(n){return rt(n,terms);}).join('\uff1b')+'</div>';
+  }
+  return html;
+}
+
+function detail(r) {
+  const j = r.j;
+  const terms = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const kv = [];
+  const push = (k, v) => { if (v !== undefined && v !== null && v !== '' && !(typeof v === 'object' && !Object.keys(v).length)) kv.push([k, typeof v === 'object' ? JSON.stringify(v) : String(v)]); };
+  push('id', j.id); push('name', j.name); push('name_zh', j.name_zh);
+  push('full_name', j.full_name); push('title', j.title); push('title_zh', j.title_zh);
+  push('category', j.category); push('category_zh', j.category_zh);
+  push('series', j.series); push('series_full', j.series_full); push('series_full_zh', j.series_full_zh);
+  push('level', j.level); push('level_zh', j.level_zh);
+  push('fighting_styles', j.fighting_styles); push('special_mechanic', j.special_mechanic);
+  push('unique_ability', j.unique_ability); push('crest', j.crest);
+  push('source', j.source); push('flavor', j.flavor);
+  const peers = (byId[j.id] || []).filter(x => x !== r);
+  $('#detail').innerHTML = cardHtml(r)
+    + '<div class="card-nav"><button id="prevCard"' + (sel <= 0 ? ' disabled' : '') + '>&#8249; 上一张</button>'
+      + '<span class="cpos">' + (sel + 1) + ' / ' + hits.length + '</span>'
+      + '<button id="nextCard"' + (sel >= hits.length - 1 || sel < 0 ? ' disabled' : '') + '>下一张 &#8250;</button></div>'
+    + '<h2>' + esc(j.name_zh || j.name || j.id) + '</h2>'
+    + '<div class="sub">' + esc(r.t) + ' · ' + esc(r.p) + '</div>'
+    + '<div style="margin-bottom:10px">' + ['series', 'category', 'level'].map(k => j[k] ? '<span class="pill">' + esc(j[k]) + '</span>' : '').join('') + '</div>'
+    + (kv.length ? '<table class="kv">' + kv.map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
+    + (j.stats && Object.keys(j.stats).length ? '<table class="kv">' + Object.entries(j.stats).map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
+    + effBlock(j, terms)
+    + peers.map(p => '<div class="cmp"><b>' + esc(p.t) + '</b> ' + esc(p.j.name_zh || p.j.name || '') + ' <span style="opacity:.6">' + esc(p.p) + '</span>'
+        + (p.j.flavor ? '<div style="margin-top:4px">' + rt(p.j.flavor, terms) + '</div>' : '')
+        + '<div style="margin-top:4px">' + effBlock(p.j, terms) + '</div></div>').join('')
+    + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
+  $('#detail').scrollTop = 0;
+  const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
+  const nc = $('#nextCard'); if (nc) nc.onclick = () => goCard(1);
+  const _c=$('#detail').querySelector('.card'); const _b=_c&&_c.querySelector('.card-box');
+  /* unified card height handled by CSS */
+}
+
+function hist() {
+  const p = new URLSearchParams();
+  for (const k of ['q', 'tree', 'series', 'cat', 'lv']) { const v = $('#' + k).value; if (v) p.set(k, v); }
+  if (sel >= 0 && hits[sel] && hits[sel].j.id) p.set('id', hits[sel].j.id);
+  try { history.replaceState(null, '', p.toString() ? '?' + p.toString() : location.pathname); } catch (e) {}
+}
+function load() {
+  const p = new URLSearchParams(location.search);
+  for (const k of ['q', 'tree', 'series', 'cat', 'lv']) if (p.get(k)) $('#' + k).value = p.get(k);
+  search();
+  const want = p.get('id');
+  if (want) {
+    const i = hits.findIndex(r => String(r.j.id) === want);
+    if (i >= 0) { sel = i; render(); detail(hits[i]); hist(); }
+  } else if (hits.length) {
+    // 初始默认展示 0101（找不到则退回列表第一条）
+    let i = hits.findIndex(r => String(r.j.id) === '0101');
+    if (i < 0) i = 0;
+    sel = i; render(); detail(hits[i]); hist();
+  }
+}
+function goCard(d) {
+  const n = sel + d;
+  if (n < 0 || n >= hits.length) return;
+  sel = n; render(); detail(hits[sel]); hist();
+}
+$('#ltog').addEventListener('click', () => {
+  const m = $('#main'); m.classList.toggle('collapsed');
+  $('#ltog').innerHTML = m.classList.contains('collapsed') ? '&#187;' : '&#171;';
+});
+$('#q').addEventListener('input', () => { sel = -1; search(); });
+for (const k of ['tree', 'series', 'cat', 'lv']) $('#' + k).addEventListener('change', () => { sel = -1; search(); });
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); $('#q').select(); }
+  if (e.key === 'Escape') { $('#q').value = ''; sel = -1; search(); }
+  if (document.activeElement === $('#q')) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); goCard(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); goCard(1); }
+});
+
+$('#fltTog').addEventListener('click', () => {
+  const h = document.querySelector('header'); h.classList.toggle('slim');
+  $('#fltTog').innerHTML = h.classList.contains('slim') ? '&#8801;' : '&#10005;';
+});
+(function(){ const m = $('#main'); if(m){ m.classList.add('collapsed'); const t=$('#ltog'); if(t) t.innerHTML='&#187;'; } })();
+
+load();
+</script>
+</body>
+</html>

@@ -3,4 +3,5 @@ __pycache__/
 memory-pending/tts-img/
 output/
 backup/
-docs/
+docs/*
+!docs/_index_template.html
