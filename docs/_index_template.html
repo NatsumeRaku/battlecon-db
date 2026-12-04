@@ -101,6 +101,14 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .st .val,.st .val span{font-family:'BC Charlemagne',sans-serif!important}
 .card-box .eff .tx{font-family:'BC Times','Times New Roman',serif;font-size:16.8px}
 .lang-zh .card-box .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
+/* ===== 断行规则 =====
+   en：JS 在长单词内插软连字符 U+00AD，仅真换行处显示行末连字符
+   zh：Intl.Segmenter 分词，整词包 .zw（nowrap），整词整体移到下一行 */
+.card-box .eff .tx,.card-box .flavor,.card-box .comp-line,.card-name,.fc-name,.fc-title{
+  overflow-wrap:break-word}
+.lang-zh .card-box .eff .tx,.lang-zh .card-box .flavor,.lang-zh .card-box .comp-line{
+  word-break:auto-phrase}
+.zw{white-space:nowrap}
 .fighter-center{margin-top:auto;width:100%;padding-top:10px;text-align:center;line-height:1.25}
 .fc-name{font-size:18px;font-weight:700}
 .fc-title{font-size:12px;color:#c9d4e3;margin-top:3px}
@@ -442,7 +450,7 @@ function cardHtml(r){
   const upCls='card-up'+(isUB?' flip':'');
   const boxCls='card-box'+(isUA?' left':'');
   const series=(zh&&j.series_zh)?j.series_zh:(j.series||'');
-  return '<div class="'+rootCls+(statHtml?' has-stats':'')+'">'
+  return '<div class="'+rootCls+(statHtml?' has-stats':'')+'" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card-outid">ID '+esc(j.id||'')+'</div>'
     +'<div class="card">'
     +'<div class="'+upCls+'">'+idrow+(isSE?mid:'')
@@ -474,6 +482,81 @@ function compListHtml(r,terms){
   return html;
 }
 
+/* ===== 断行后处理：en 软连字符 / zh 整词换行 ===== */
+const EN_SEG = (typeof Intl !== 'undefined' && Intl.Segmenter) ? new Intl.Segmenter('en', {granularity:'word'}) : null;
+const ZH_SEG = (typeof Intl !== 'undefined' && Intl.Segmenter) ? new Intl.Segmenter('zh', {granularity:'word'}) : null;
+const SHY = '\u00AD';
+function softHy(w) {
+  const n = w.length;
+  if (n < 6) return w;
+  const cuts = n < 8 ? [3] : (n < 11 ? [4] : [4, 7]);
+  let out = '', prev = 0;
+  for (const p of cuts) {
+    if (p <= 1 || p >= n - 1) continue;
+    if (p === n - 3 && w[n - 1] === 'e') continue;
+    out += w.slice(prev, p) + SHY; prev = p;
+  }
+  return out + w.slice(prev);
+}
+function fragEn(t) {
+  const f = document.createDocumentFragment();
+  if (!EN_SEG) {
+    String(t).split(/([A-Za-z]+)/).forEach(s => f.appendChild(document.createTextNode(/^[A-Za-z]{2,}$/.test(s) ? softHy(s) : s)));
+    return f;
+  }
+  let pos = 0;
+  for (const {segment, index, isWordLike} of EN_SEG.segment(String(t))) {
+    if (index > pos) f.appendChild(document.createTextNode(t.slice(pos, index)));
+    f.appendChild(document.createTextNode(isWordLike && /^[A-Za-z]{2,}$/.test(segment) ? softHy(segment) : segment));
+    pos = index + segment.length;
+  }
+  if (pos < t.length) f.appendChild(document.createTextNode(t.slice(pos)));
+  return f;
+}
+function fragZh(t) {
+  const f = document.createDocumentFragment();
+  if (!ZH_SEG) { f.appendChild(document.createTextNode(t)); return f; }
+  const re = /[\u3400-\u9fff]+/g;
+  let m, last = 0;
+  const put = s => { if (!s) return; f.appendChild(document.createTextNode(s)); };
+  while ((m = re.exec(t))) {
+    put(t.slice(last, m.index));
+    for (const {segment, isWordLike} of ZH_SEG.segment(m[0])) {
+      if (isWordLike && segment.length >= 2) {
+        const sp = document.createElement('span'); sp.className = 'zw'; sp.textContent = segment;
+        f.appendChild(sp);
+      } else put(segment);
+    }
+    last = re.lastIndex;
+  }
+  put(t.slice(last));
+  return f;
+}
+function applyWrap(root, zh) {
+  if (!root || (zh && !ZH_SEG && !document.createTreeWalker)) return;
+  const sel = '.card-box .eff .tx, .card-box .flavor, .card-box .comp-line, .card-box .card-name, .card-box .fc-name, .card-box .fc-title';
+  const els = new Set();
+  root.querySelectorAll(sel).forEach(el => els.add(el));
+  const nodes = [];
+  for (const el of els) {
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const p = n.parentElement;
+        if (!p || p.closest('pre,script,style,.zw')) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    while (w.nextNode()) nodes.push(w.currentNode);
+  }
+  for (const n of nodes) {
+    const t = n.nodeValue;
+    if (zh && !/[\u3400-\u9fff]/.test(t)) continue;
+    if (!zh && !/[A-Za-z]{6,}/.test(t)) continue;
+    n.parentNode.replaceChild(zh ? fragZh(t) : fragEn(t), n);
+  }
+}
+
 function detail(r) {
   const j = r.j;
   const terms = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -502,6 +585,7 @@ function detail(r) {
         + (p.j.flavor ? '<div style="margin-top:4px">' + rt(p.j.flavor, terms) + '</div>' : '')
         + '<div style="margin-top:4px">' + effBlock(p.j, terms) + '</div></div>').join('')
     + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
+  applyWrap($('#detail'), r.t !== 'en');
   $('#detail').scrollTop = 0;
   const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
   const nc = $('#nextCard'); if (nc) nc.onclick = () => goCard(1);
