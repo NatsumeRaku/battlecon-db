@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BattleCON 卡库查询</title>
 <style>
+/* 字体子集：按卡库实际用字裁剪，随页面下发，跨设备一致 */
+@font-face{font-family:'BC Angry';src:url('fonts/angryblue.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Charlemagne';src:url('fonts/charlemagne-bold.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate';src:url('fonts/copperplate.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate Light';src:url('fonts/copperplate-light.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Times';src:url('fonts/times.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Pangmen';src:url('fonts/pangmen.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC SimHei';src:url('fonts/simhei.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC STLiti';src:url('fonts/stliti.woff2') format('woff2');font-display:swap}
 :root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--hit:#ffd166;--tag:#1f2733}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
@@ -76,8 +86,24 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .st{display:flex;justify-content:space-between;align-items:center;border-radius:6px;
   padding:3px 8px;min-height:24px;color:#0c0f14;font-weight:800;
   box-shadow:inset 0 0 0 1px rgba(0,0,0,.18),0 1px 2px rgba(0,0,0,.3)}
-.st .lab{font-size:8.5px;font-weight:700;letter-spacing:.04em;opacity:.72}
+.st .lab{font-size:9px;font-weight:700;letter-spacing:.04em;opacity:.72}
 .st .val{font-size:14px;line-height:1}
+/* 字体与白色描边：style / unique base / status effect 卡名 + stats 标签 */
+.white-stroke{-webkit-text-stroke:1px #fff;text-shadow:0 0 1px rgba(255,255,255,.35)}
+.lang-en .cat-style .card-name,.lang-en .cat-ub .card-name,.lang-en .cat-se .card-name,.lang-en .st .lab{font-family:'BC Angry',sans-serif;-webkit-text-stroke:1px #fff}
+.lang-zh .cat-style .card-name,.lang-zh .cat-ub .card-name,.lang-zh .cat-se .card-name,.lang-zh .st .lab{font-family:'BC Pangmen',sans-serif;-webkit-text-stroke:1px #fff}
+.st .val{font-family:'BC Charlemagne',sans-serif}
+.card-box .eff .tx{font-family:'BC Times','Times New Roman',serif}
+.lang-zh .card-box .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
+.fighter-center{margin-top:auto;width:100%;padding-top:10px;text-align:center;line-height:1.25}
+.fc-name{font-size:18px;font-weight:700}
+.fc-title{font-size:12px;color:#c9d4e3;margin-top:3px}
+.lang-en.is-fighter .fc-name{font-family:'BC Copperplate',sans-serif}
+.lang-en.is-fighter .fc-title{font-family:'BC Copperplate Light',sans-serif}
+.lang-zh.is-fighter .fc-name{font-family:'BC SimHei',sans-serif;font-weight:700;font-style:italic}
+.lang-zh.is-fighter .fc-title{font-family:'BC Pangmen',sans-serif}
+.lang-en.is-ua .card-name{font-family:'BC Copperplate Light',sans-serif}
+.lang-zh.is-ua .card-name{font-family:'BC STLiti',serif}
 .sc-blue{background:#54aef5}.sc-red{background:#e8483c;color:#fff}
 .sc-gold{background:#f4c430}.sc-green{background:#3bbd57;color:#fff}
 .card-box{position:relative;z-index:1;margin-top:11px;min-height:158px;border:1px solid #556184;
@@ -344,9 +370,12 @@ function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
   const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
   const enName=(zh&&j.name_zh&&j.name)?j.name:'';
+  const title=(zh&&j.title_zh)?j.title_zh:j.title;
   const C=j.category||'';
   const isFB=C==='Fighter', isSE=C==='Status Effect', isUB=C==='Unique Base', isUA=C==='Unique Ability';
   const isFIN=C==='Finisher';
+  const rootCls='card-wrap '+(zh?'lang-zh':'lang-en')+(isFB?' is-fighter':'')+(isUA?' is-ua':'')
+    +(C==='Style'?' cat-style':'')+(isUB?' cat-ub':'')+(isSE?' cat-se':'');
   let crestHtml='',crestMirrorHtml='';
   const ck=j.crest?crestKey(j.crest):''; const cc=ck&&CREST[ck];
   let crestColor=cc?cc.c:'';
@@ -365,17 +394,17 @@ function cardHtml(r){
   const isSU=/standup/i.test(String(r.p||''));
   let box;
   if(isSU){ box='<div class="su-label">'+(zh?'\u7acb\u50cf':'Stand Up')+'</div>'; }
-  else if(isFB){ box=compListHtml(r,terms)||'<div class="flavor">\u2014</div>'; }
+  else if(isFB){ box=(compListHtml(r,terms)||'<div class="flavor">\u2014</div>')
+    +'<div class="fighter-center"><div class="fc-name">'+rt(name,terms)+'</div>'
+    +(title?'<div class="fc-title">'+rt(title,terms)+'</div>':'')+'</div>'; }
   else { box=effBlock(j,terms); if(!box) box=j.flavor?('<div class="flavor">'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
   const nameSpan='<span class="card-name">'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
   let idrow;
   if(isFB){
-    const title=(zh&&j.title_zh)?j.title_zh:j.title;
     const styles=j.fighting_styles||'';
     const level=(zh&&j.level_zh)?j.level_zh:j.level;
     const meta=[styles,level].filter(function(x){return x;}).join(' / ');
-    idrow='<div class="card-idrow fb"><div class="card-crestwrap">'+crestHtml+nameSpan+'</div>'
-      +(title?'<div class="card-fbtitle">'+rt(title,terms)+'</div>':'')
+    idrow='<div class="card-idrow fb"><div class="card-crestwrap">'+crestHtml+'</div>'
       +(meta?'<div class="card-fbmeta">'+esc(meta)+'</div>':'')
       +'</div>';
   } else {
@@ -391,7 +420,7 @@ function cardHtml(r){
   const upCls='card-up'+(isUB?' flip':'');
   const boxCls='card-box'+(isUA?' left':'');
   const series=(zh&&j.series_zh)?j.series_zh:(j.series||'');
-  return '<div class="card-wrap">'
+  return '<div class="'+rootCls+'">'
     +'<div class="card-outid">ID '+esc(j.id||'')+'</div>'
     +'<div class="card">'
     +'<div class="'+upCls+'">'+mid+idrow

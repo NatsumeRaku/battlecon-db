@@ -5,3 +5,5 @@ output/
 backup/
 docs/*
 !docs/_index_template.html
+!docs/fonts/
+!docs/fonts/*
