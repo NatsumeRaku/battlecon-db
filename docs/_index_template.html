@@ -14,6 +14,7 @@
 @font-face{font-family:'BC Pangmen';src:url('fonts/pangmen.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC SimHei';src:url('fonts/simhei.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC YouShe';src:url('fonts/youshe-biaotihei.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC STLiti';src:url('fonts/stliti.woff2') format('woff2');font-display:swap}
 :root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--hit:#ffd166;--tag:#1f2733}
 *{box-sizing:border-box}
@@ -85,6 +86,7 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .card-name{font-size:23.595px;font-weight:700;line-height:1.16;word-break:break-word}
 .card-name .en{display:block;font-size:15.4px;font-weight:400;color:var(--dim);margin-top:2px;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
 .lang-zh .card-name{font-size:27.72px}
+.lang-zh.is-fighter .card-name{font-family:'BC YouShe',sans-serif;font-weight:700;font-style:normal}
 .lang-zh .card-name .en{font-size:18.48px}
 .card-stats{display:flex;flex-direction:column;gap:4px;flex:none;width:104px;align-self:flex-end;position:relative;z-index:1}
 .st{display:flex;justify-content:space-between;align-items:center;border-radius:6px;
@@ -114,7 +116,7 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .fc-title{font-size:12px;color:#c9d4e3;margin-top:3px}
 .lang-en.is-fighter .fc-name{font-family:'BC Copperplate',sans-serif}
 .lang-en.is-fighter .fc-title{font-family:'BC Copperplate Light',sans-serif}
-.lang-zh.is-fighter .fc-name{font-family:'BC SimHei',sans-serif;font-weight:700;font-style:italic}
+.lang-zh.is-fighter .fc-name{font-family:'BC YouShe',sans-serif;font-weight:700;font-style:normal}
 .lang-zh.is-fighter .fc-title{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700}
 .lang-en.is-ua .card-name{font-family:'BC Copperplate Light',sans-serif}
 .lang-zh.is-ua .card-name{font-family:'BC STLiti',serif}
