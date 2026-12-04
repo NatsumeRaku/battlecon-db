@@ -174,8 +174,8 @@ main.collapsed{grid-template-columns:1fr!important;}
 main.collapsed #listwrap{display:none!important;}
 @media(max-width:820px){main{grid-template-columns:240px 1fr;}}
 
-/* ===== 卡框统一 4:5 比例（宽4长5）===== */
-.card{min-height:unset!important;aspect-ratio:4 / 5;}
+/* ===== 卡框统一 4:5 比例（宽4长5）：min-height:0 防内容撑高，溢出裁切 ===== */
+.card{min-height:0!important;aspect-ratio:4 / 5;overflow:hidden;}
 
 /* ===== 本轮：卡框外左上角ID / finisher镜像图标 / standup填字 ===== */
 .card-wrap{position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
@@ -499,28 +499,32 @@ function softHy(w) {
   return out + w.slice(prev);
 }
 function fragEn(t) {
-  const f = document.createDocumentFragment();
-  if (!EN_SEG) {
-    String(t).split(/([A-Za-z]+)/).forEach(s => f.appendChild(document.createTextNode(/^[A-Za-z]{2,}$/.test(s) ? softHy(s) : s)));
-    return f;
-  }
-  let pos = 0;
-  for (const {segment, index, isWordLike} of EN_SEG.segment(String(t))) {
-    if (index > pos) f.appendChild(document.createTextNode(t.slice(pos, index)));
-    f.appendChild(document.createTextNode(isWordLike && /^[A-Za-z]{2,}$/.test(segment) ? softHy(segment) : segment));
-    pos = index + segment.length;
-  }
-  if (pos < t.length) f.appendChild(document.createTextNode(t.slice(pos)));
+  const f = document.createDocumentFragment(), s = String(t);
+  const re = /[\u3400-\u9fff]+/g;
+  let m, last = 0;
+  const putEn = x => {
+    if (!x) return;
+    if (!EN_SEG) { x.split(/([A-Za-z]+)/).forEach(y => f.appendChild(document.createTextNode(/^[A-Za-z]{2,}$/.test(y) ? softHy(y) : y))); return; }
+    let pos = 0;
+    for (const {segment, index, isWordLike} of EN_SEG.segment(x)) {
+      if (index > pos) f.appendChild(document.createTextNode(x.slice(pos, index)));
+      f.appendChild(document.createTextNode(isWordLike && /^[A-Za-z]{2,}$/.test(segment) ? softHy(segment) : segment));
+      pos = index + segment.length;
+    }
+    if (pos < x.length) f.appendChild(document.createTextNode(x.slice(pos)));
+  };
+  while ((m = re.exec(s))) { putEn(s.slice(last, m.index)); f.appendChild(fragZh(m[0])); last = re.lastIndex; }
+  putEn(s.slice(last));
   return f;
 }
 function fragZh(t) {
-  const f = document.createDocumentFragment();
-  if (!ZH_SEG) { f.appendChild(document.createTextNode(t)); return f; }
+  const f = document.createDocumentFragment(), s = String(t);
+  if (!ZH_SEG) { f.appendChild(document.createTextNode(s)); return f; }
   const re = /[\u3400-\u9fff]+/g;
   let m, last = 0;
-  const put = s => { if (!s) return; f.appendChild(document.createTextNode(s)); };
-  while ((m = re.exec(t))) {
-    put(t.slice(last, m.index));
+  const put = x => { if (!x) return; if (/[A-Za-z]{6,}/.test(x)) f.appendChild(fragEn(x)); else f.appendChild(document.createTextNode(x)); };
+  while ((m = re.exec(s))) {
+    put(s.slice(last, m.index));
     for (const {segment, isWordLike} of ZH_SEG.segment(m[0])) {
       if (isWordLike && segment.length >= 2) {
         const sp = document.createElement('span'); sp.className = 'zw'; sp.textContent = segment;
@@ -529,17 +533,17 @@ function fragZh(t) {
     }
     last = re.lastIndex;
   }
-  put(t.slice(last));
+  put(s.slice(last));
   return f;
 }
 function applyWrap(root, zh) {
-  if (!root || (zh && !ZH_SEG && !document.createTreeWalker)) return;
-  const sel = '.card-box .eff .tx, .card-box .flavor, .card-box .comp-line, .card-box .card-name, .card-box .fc-name, .card-box .fc-title';
-  const els = new Set();
-  root.querySelectorAll(sel).forEach(el => els.add(el));
-  const nodes = [];
-  for (const el of els) {
-    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+  if (!root || !document.createTreeWalker) return;
+  const cards = [];
+  if (root.classList && root.classList.contains('card-wrap')) cards.push(root);
+  root.querySelectorAll('.card-wrap').forEach(c => cards.push(c));
+  for (const card of cards) {
+    const nodes = [];
+    const w = document.createTreeWalker(card, NodeFilter.SHOW_TEXT, {
       acceptNode(n) {
         if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
         const p = n.parentElement;
@@ -548,12 +552,36 @@ function applyWrap(root, zh) {
       }
     });
     while (w.nextNode()) nodes.push(w.currentNode);
+    for (const n of nodes) {
+      const t = n.nodeValue;
+      if (!/[\u3400-\u9fff]/.test(t) && !/[A-Za-z]{6,}/.test(t)) continue;
+      n.parentNode.replaceChild(zh ? fragZh(t) : fragEn(t), n);
+    }
   }
-  for (const n of nodes) {
-    const t = n.nodeValue;
-    if (zh && !/[\u3400-\u9fff]/.test(t)) continue;
-    if (!zh && !/[A-Za-z]{6,}/.test(t)) continue;
-    n.parentNode.replaceChild(zh ? fragZh(t) : fragEn(t), n);
+}
+/* 卡框固定 4:5；文字过长时按比例缩小卡框内字号，保证不撑破卡框 */
+function fitCardText(root) {
+  if (!root) return;
+  const cards = [];
+  if (root.classList && root.classList.contains('card-wrap')) cards.push(root);
+  root.querySelectorAll('.card-wrap').forEach(c => cards.push(c));
+  for (const card of cards) {
+    const box = card.querySelector('.card-box');
+    if (!box) continue;
+    const els = [...box.querySelectorAll('.eff .tx, .flavor, .comp-line, .tm, .rule, .su-label, .card-fbtitle, .card-fbmeta')];
+    if (!els.length) continue;
+    const base = els.map(el => {
+      if (el.dataset.fitBase) return parseFloat(el.dataset.fitBase);
+      const v = parseFloat(getComputedStyle(el).fontSize) || 16;
+      el.dataset.fitBase = String(v);
+      return v;
+    });
+    let scale = 1;
+    const fits = () => box.scrollHeight <= box.clientHeight + 2;
+    for (let i = 0; i < 24 && !fits() && scale > 0.5; i++) {
+      scale = Math.max(0.5, scale - 0.04);
+      els.forEach((el, k) => { el.style.fontSize = (base[k] * scale).toFixed(2) + 'px'; });
+    }
   }
 }
 
@@ -586,6 +614,7 @@ function detail(r) {
         + '<div style="margin-top:4px">' + effBlock(p.j, terms) + '</div></div>').join('')
     + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
   applyWrap($('#detail'), r.t !== 'en');
+  fitCardText($('#detail'));
   $('#detail').scrollTop = 0;
   const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
   const nc = $('#nextCard'); if (nc) nc.onclick = () => goCard(1);
@@ -639,6 +668,9 @@ $('#fltTog').addEventListener('click', () => {
 });
 (function(){ const m = $('#main'); if(m){ m.classList.add('collapsed'); const t=$('#ltog'); if(t) t.innerHTML='&#187;'; } })();
 
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitCardText($('#detail')));
+let _fitTimer = 0;
+window.addEventListener('resize', () => { clearTimeout(_fitTimer); _fitTimer = setTimeout(() => fitCardText($('#detail')), 120); });
 load();
 </script>
 </body>
