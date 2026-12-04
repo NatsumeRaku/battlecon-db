@@ -90,9 +90,10 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .st .val{font-size:14px;line-height:1}
 /* 字体与白色描边：style / unique base / status effect 卡名 + stats 标签 */
 .white-stroke{-webkit-text-stroke:1px #fff;text-shadow:0 0 1px rgba(255,255,255,.35)}
-.lang-en .cat-style .card-name,.lang-en .cat-ub .card-name,.lang-en .cat-se .card-name,.lang-en .st .lab{font-family:'BC Angry',sans-serif;-webkit-text-stroke:1px #fff}
-.lang-zh .cat-style .card-name,.lang-zh .cat-ub .card-name,.lang-zh .cat-se .card-name,.lang-zh .st .lab{font-family:'BC Pangmen',sans-serif;-webkit-text-stroke:1px #fff}
-.st .val{font-family:'BC Charlemagne',sans-serif}
+.lang-en.cat-style .card-name,.lang-en.cat-ub .card-name,.lang-en.cat-se .card-name,.lang-en.cat-fin .card-name,.lang-en .st .lab{font-family:'BC Angry',sans-serif;-webkit-text-stroke:1px #fff}
+.lang-zh.cat-style .card-name,.lang-zh.cat-ub .card-name,.lang-zh.cat-se .card-name,.lang-zh.cat-fin .card-name,.lang-zh .st .lab{font-family:'BC Pangmen',sans-serif;-webkit-text-stroke:1px #fff}
+.lang-zh .st .lab{font-size:14px}
+.st .val,.st .val span{font-family:'BC Charlemagne',sans-serif!important}
 .card-box .eff .tx{font-family:'BC Times','Times New Roman',serif}
 .lang-zh .card-box .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
 .fighter-center{margin-top:auto;width:100%;padding-top:10px;text-align:center;line-height:1.25}
@@ -277,7 +278,10 @@ function search() {
     return true;
   });
   hits.sort((a, b) => String(a.j.id).localeCompare(String(b.j.id)) || a.t.localeCompare(b.t));
+  if (sel < 0 || sel >= hits.length) sel = hits.length ? 0 : -1;
   render();
+  if (sel >= 0) detail(hits[sel]);
+  else $('#detail').innerHTML = '<div class="empty">无匹配结果</div>';
   hist();
 }
 
@@ -375,7 +379,7 @@ function cardHtml(r){
   const isFB=C==='Fighter', isSE=C==='Status Effect', isUB=C==='Unique Base', isUA=C==='Unique Ability';
   const isFIN=C==='Finisher';
   const rootCls='card-wrap '+(zh?'lang-zh':'lang-en')+(isFB?' is-fighter':'')+(isUA?' is-ua':'')
-    +(C==='Style'?' cat-style':'')+(isUB?' cat-ub':'')+(isSE?' cat-se':'');
+    +(C==='Style'?' cat-style':'')+(isUB?' cat-ub':'')+(isSE?' cat-se':'')+(isFIN?' cat-fin':'');
   let crestHtml='',crestMirrorHtml='';
   const ck=j.crest?crestKey(j.crest):''; const cc=ck&&CREST[ck];
   let crestColor=cc?cc.c:'';
