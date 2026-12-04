@@ -34,7 +34,8 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 .group+.group{border-top:1px dashed var(--line)}
 .group>h3{margin:0 0 10px;font-size:12px;font-weight:600;color:var(--dim);letter-spacing:.1em}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.tile{display:flex;align-items:stretch;gap:8px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;min-height:86px}
+.tile{display:flex;align-items:stretch;gap:8px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;min-height:86px;color:inherit;text-decoration:none}
+.tile:hover{border-color:var(--acc);background:#19212d}
 .info{display:flex;flex-direction:column;justify-content:center;min-width:0;flex:1 1 auto}
 .hid{font-size:10px;color:var(--dim);letter-spacing:.06em;line-height:1.2}
 .hname{font-size:18px;font-weight:700;line-height:1.25;word-break:break-word}
@@ -96,11 +97,11 @@ function tile(f, byId, zh){
   const name = zh ? (f.name_zh||f.name||'') : (f.name||'');
   const title = zh ? (f.title_zh||f.title||'') : (f.title||'');
   const m = mech(f, byId, zh);
-  return '<div class="tile"><div class="info">'
+  return '<a class="tile" href="browse.html?tree='+(zh?'zh':'en')+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌"><div class="info">'
     +'<div class="hid">ID '+esc(id)+'</div>'
     +'<div class="hname">'+esc(name)+'</div>'
     +(title?'<div class="htitle">'+esc(title)+'</div>':'')
-    +'</div>'+(m?'<div class="mech">'+esc(m)+'</div>':'')+'</div>';
+    +'</div>'+(m?'<div class="mech">'+esc(m)+'</div>':'')+'</a>';
 }
 function groupHtml(title, fighters, byId, zh){
   if(!fighters.length) return '';
