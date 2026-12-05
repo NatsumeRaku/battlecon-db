@@ -1269,6 +1269,8 @@ document.addEventListener('keydown', e => {
   if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); $('#q').select(); }
   if (e.key === 'Escape') { hideEdBar(); $('#q').value = ''; sel = -1; search(); }
   if (document.activeElement === $('#q')) return;
+  // 编辑条 / 建议弹窗打开时，方向键交给输入框，不切卡
+  if (edState || /^(TEXTAREA|INPUT)$/.test(document.activeElement.tagName || '')) return;
   if (e.key === 'ArrowLeft') { e.preventDefault(); goCard(-1); }
   if (e.key === 'ArrowRight') { e.preventDefault(); goCard(1); }
 });
