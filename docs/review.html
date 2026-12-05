@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BattleCON 修正审核</title>
+<script>try{if(localStorage.getItem('bctheme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
 <style>
-:root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--hit:#ffd166;--tag:#1f2733}
+:root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--hit:#ffd166;--tag:#1f2733;--input:#0b0e13;--soft:#c9d4e3;--btn-on:#243449;--btn-on-fg:#fff}
+:root[data-theme="light"]{--bg:#f5f7fb;--panel:#fff;--line:#d9dee7;--fg:#182230;--dim:#667085;--acc:#2563eb;--hit:#b45309;--tag:#eef2f7;--input:#fff;--soft:#475467;--btn-on:#dbe8ff;--btn-on-fg:#182230}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
 body{background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
@@ -17,8 +19,8 @@ h1 a{color:inherit;text-decoration:none}
 button,input{font:inherit}
 button{background:var(--tag);border:1px solid var(--line);color:var(--dim);border-radius:6px;padding:5px 10px;cursor:pointer;font-size:12px}
 button:hover{border-color:var(--acc);color:var(--acc)}
-button.on{color:#fff;border-color:var(--acc);background:#243449}
-input{background:#0b0e13;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:6px 9px;font-size:13px;outline:none}
+button.on{color:var(--btn-on-fg);border-color:var(--acc);background:var(--btn-on)}
+input{background:var(--input);border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:6px 9px;font-size:13px;outline:none}
 input:focus{border-color:var(--acc)}
 main{max-width:1200px;margin:0 auto;padding:16px 14px 60px}
 .note{color:var(--dim);font-size:12px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--hit);border-radius:6px;padding:8px 10px;margin-bottom:14px}
@@ -33,20 +35,20 @@ main{max-width:1200px;margin:0 auto;padding:16px 14px 60px}
 .badge.provenance{color:#6ea8fe;border-color:#3d6fb5}
 .badge.other{color:#ffd166;border-color:#b59035}
 .mono{font-family:Consolas,monospace;color:var(--dim)}
-.key{font-family:Consolas,monospace;color:#c9d4e3;font-size:12px}
+.key{font-family:Consolas,monospace;color:var(--soft);font-size:12px}
 .state{font-size:11px;border:1px solid var(--line);border-radius:10px;padding:1px 7px;color:var(--dim)}
 .state.open{color:#6ed18a;border-color:#3bbd57}
 .state.closed{color:var(--dim)}
 .it-meta{color:var(--dim);font-size:12px;margin-top:7px;word-break:break-word}
-.it-meta b{font-weight:600;color:#c9d4e3}
+.it-meta b{font-weight:600;color:var(--soft)}
 .diff{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin-top:8px}
-.diff>div{flex:1 1 260px;min-width:0;background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:7px 9px;white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.5}
+.diff>div{flex:1 1 260px;min-width:0;background:var(--input);border:1px solid var(--line);border-radius:6px;padding:7px 9px;white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.5}
 .diff .old{color:#ff9a9a}
 .diff .new{color:#8fe0a8}
 .diff .arw{align-self:center;color:var(--dim);flex:0 0 auto}
 details{margin-top:8px;font-size:12px;color:var(--dim)}
 summary{cursor:pointer}
-pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:8px;overflow:auto;font-size:12px;white-space:pre-wrap;word-break:break-word}
+pre{background:var(--input);border:1px solid var(--line);border-radius:6px;padding:8px;overflow:auto;font-size:12px;white-space:pre-wrap;word-break:break-word}
 .gate{max-width:420px;margin:14vh auto;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
 .gate h2{margin:0 0 6px;font-size:17px}
 .gate p{color:var(--dim);font-size:12px;margin:0 0 14px}
@@ -54,6 +56,13 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:8p
 .gate button{margin-top:10px;width:100%}
 .err{color:#ff9a9a;font-size:12px;margin-top:8px;min-height:18px}
 .empty{color:var(--dim);padding:24px;text-align:center}
+.theme-tog{flex:none;width:32px;padding:5px 0;text-align:center}
+[data-theme="light"] .diff .old,[data-theme="light"] .err{color:#b42318}
+[data-theme="light"] .diff .new{color:#067647}
+[data-theme="light"] .badge.direct,[data-theme="light"] .state.open{color:#067647}
+[data-theme="light"] .badge.translation{color:#7a4fb5}
+[data-theme="light"] .badge.provenance{color:#1d5fa8}
+[data-theme="light"] .badge.other{color:#92400e}
 </style>
 </head>
 <body>
@@ -69,6 +78,7 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:8p
     <h1><a href="index.html">总览</a> / 修正审核</h1>
     <a href="browse.html" class="mono">卡库查询</a>
     <span class="spacer"></span>
+    <button id="themeTog" class="theme-tog" type="button" title="切换亮色/暗色">&#9728;</button>
     <button id="refresh">刷新</button>
   </header>
   <main>
@@ -207,6 +217,19 @@ document.querySelectorAll('[data-state]').forEach(b => b.onclick = () => {
 });
 $('#q').addEventListener('input', e => { flt.q = e.target.value; render(); });
 $('#refresh').addEventListener('click', () => load(true));
+/* 亮/暗主题：默认暗色，localStorage 记忆 */
+const THEME_KEY='bctheme';
+let THEME=document.documentElement.getAttribute('data-theme')==='light'?'light':'dark';
+function setTheme(t,persist){
+  THEME=t==='light'?'light':'dark';
+  if(THEME==='light')document.documentElement.setAttribute('data-theme','light');
+  else document.documentElement.removeAttribute('data-theme');
+  if(persist){try{localStorage.setItem(THEME_KEY,THEME);}catch(e){}}
+  const b=document.getElementById('themeTog');
+  if(b){b.innerHTML=THEME==='light'?'&#9790;':'&#9728;';b.title=THEME==='light'?'当前亮色，点击切换暗色':'当前暗色，点击切换亮色';}
+}
+document.getElementById('themeTog').addEventListener('click',function(){setTheme(THEME==='light'?'dark':'light',true);});
+setTheme(THEME,false);
 </script>
 </body>
 </html>

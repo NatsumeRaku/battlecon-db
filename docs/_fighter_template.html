@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>斗士卡牌总览</title>
+<script>try{if(localStorage.getItem('bctheme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
 <style>
 @font-face{font-family:'BC Angry';src:url('fonts/angryblue.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC Copperplate';src:url('fonts/copperplate.woff2') format('woff2');font-display:swap}
@@ -13,6 +14,9 @@
 @font-face{font-family:'BC YouShe';src:url('fonts/youshe-biaotihei.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC STLiti';src:url('fonts/stliti.woff2') format('woff2');font-display:swap}
 :root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--tag:#1f2733}
+:root[data-theme="light"]{--bg:#f5f7fb;--panel:#fff;--line:#d9dee7;--fg:#182230;--dim:#667085;--acc:#2563eb;--tag:#eef2f7}
+.theme-tog{flex:none;width:28px;height:28px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--dim);cursor:pointer;font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.theme-tog:hover{border-color:var(--acc);color:var(--acc)}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
 body{background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
@@ -75,6 +79,12 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .kit{display:flex;flex-wrap:wrap;gap:4px}
 .empty{color:#4e5563;font-size:12.5px;padding:6px 0}
 .blk>.empty{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:70px}
+[data-theme="light"] .blk{background:#fff}
+[data-theme="light"] .item{background:#fff}
+[data-theme="light"] .item:hover{background:#f2f6fc}
+[data-theme="light"] .blk>h2 .cnt,[data-theme="light"] .sub{color:#667085}
+[data-theme="light"] .tbt,[data-theme="light"] .intro{color:#475467}
+[data-theme="light"] .empty{color:#98a2b3}
 </style>
 </head>
 <body>
@@ -85,6 +95,7 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
     <a href="browse.html" id="lnk-browse">卡库查询 →</a>
     <a href="review.html">修正审核 →</a>
   </span>
+  <button id="themeTog" class="theme-tog" type="button" title="切换亮色/暗色">&#9728;</button>
 </header>
 <main id="fm"></main>
 <script>
@@ -231,6 +242,19 @@ function render(){
   c.innerHTML='<b>'+esc(name)+'</b>'+(title?' · '+esc(title):'');
   $('#lnk-browse').href='browse.html?tree='+encodeURIComponent(TREE);
 }
+/* 亮/暗主题：默认暗色，localStorage 记忆 */
+const THEME_KEY='bctheme';
+let THEME=document.documentElement.getAttribute('data-theme')==='light'?'light':'dark';
+function setTheme(t,persist){
+  THEME=t==='light'?'light':'dark';
+  if(THEME==='light')document.documentElement.setAttribute('data-theme','light');
+  else document.documentElement.removeAttribute('data-theme');
+  if(persist){try{localStorage.setItem(THEME_KEY,THEME);}catch(e){}}
+  const b=document.getElementById('themeTog');
+  if(b){b.innerHTML=THEME==='light'?'&#9790;':'&#9728;';b.title=THEME==='light'?'当前亮色，点击切换暗色':'当前暗色，点击切换亮色';}
+}
+document.getElementById('themeTog').addEventListener('click',function(){setTheme(THEME==='light'?'dark':'light',true);});
+setTheme(THEME,false);
 render();
 </script>
 </body>
