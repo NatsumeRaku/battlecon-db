@@ -219,10 +219,16 @@ main.collapsed #listwrap{display:none!important;}
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
+/* 背景斜纹：用角标平均色着色（蒙版保留原图 alpha） */
+.sc-fancy{position:absolute;display:block;pointer-events:none;z-index:1;
+  background-color:var(--fancy-c,#c5c263);
+  -webkit-mask-image:url('assets/style/fancy-bg-mask.png');mask-image:url('assets/style/fancy-bg-mask.png');
+  -webkit-mask-size:100% 100%;mask-size:100% 100%;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .sc-txt{position:absolute;z-index:6;line-height:1.06;overflow:hidden;white-space:normal}
 .sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
   font-size:8.987cqw;letter-spacing:.01em}
-.sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#000;text-align:center;
+.sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#000;text-align:center;background:#fff;
   font-size:5.546cqw;line-height:.85}
 .sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:right;
   font-size:8.5cqw;line-height:1}
@@ -627,17 +633,17 @@ function fighterName(r){
 // 数值栏：en 全称 / zh 中文全称；range 蓝 / power 红 / priority 黄 / guard 绿
 const STAT_ORD=[['range',['RANGE','距离'],'sc-blue'],['power',['POWER','威力'],'sc-red'],['priority',['PRIORITY','速度'],'sc-gold'],['guard',['GUARD','韧性'],'sc-green']];
 /* ===== Style 卡新卡面（仅 zh）：正模板 1504×2106 分层定位，cqw 随卡宽缩放 ===== */
-/* crest 颜色从角标 PNG 中心像素提取；色卡层名 f2d38a 等是时点文字颜色，不是 crest 色 */
+/* crest 颜色取角标 PNG 中央区域平均色（避开深色描边）；用于背景斜纹着色。色卡层名 f2d38a 等是时点文字色 */
 const SC_CREST={
-  diamond:{i:'diamond.png',c:'#f9b9a2',wm:'wm-diamond.png'},
-  pentagon:{i:'pentagon.png',c:'#e2a630',wm:'wm-pentagon.png'},
-  hexagon:{i:'hexagon.png',c:'#eaef19',wm:'wm-hexagon.png'},
-  circle:{i:'circle.png',c:'#86c7d0',wm:'circle.png'},
-  'tri-down':{i:'tri-down.png',c:'#75b451',wm:'tri-down.png'},
-  moon:{i:'moon.png',c:'#5b5c5b',wm:'moon.png'},
-  star8:{i:'star8.png',c:'#bebcbc',wm:'star8.png'},
-  star4:{i:'star4.png',c:'#f9f8f8',wm:'star4.png'},
-  star5:{i:'star5.png',c:'#caa6d9',wm:'star5.png'}
+  diamond:{i:'diamond.png',c:'#d97052',wm:'wm-diamond.png'},
+  pentagon:{i:'pentagon.png',c:'#c6811f',wm:'wm-pentagon.png'},
+  hexagon:{i:'hexagon.png',c:'#a6a916',wm:'wm-hexagon.png'},
+  circle:{i:'circle.png',c:'#45abba',wm:'circle.png'},
+  'tri-down':{i:'tri-down.png',c:'#609745',wm:'tri-down.png'},
+  moon:{i:'moon.png',c:'#6b6b6c',wm:'moon.png'},
+  star8:{i:'star8.png',c:'#8a898a',wm:'star8.png'},
+  star4:{i:'star4.png',c:'#ebeaeb',wm:'star4.png'},
+  star5:{i:'star5.png',c:'#9c6fb2',wm:'star5.png'}
 };
 function scCrest(crest){
   const m=String(crest||'').match(/-([a-z-]+)>\s*$/);
@@ -648,6 +654,10 @@ const scy=y=>(y/2106*100).toFixed(3)+'%';
 function scImg(src,x,y,w,h,z,op,cls){
   return '<img class="sc-ly'+(cls?' '+cls:'')+'" src="assets/style/'+src+'" alt="" style="left:'+scx(x)+';top:'+scy(y)
     +';width:'+scx(w)+';height:'+scy(h)+';z-index:'+z+(op?';opacity:'+op:'')+'">';
+}
+function scFancy(color,x,y,w,h,z){
+  return '<div class="sc-fancy" style="left:'+scx(x)+';top:'+scy(y)+';width:'+scx(w)+';height:'+scy(h)
+    +';z-index:'+z+';--fancy-c:'+color+'"></div>';
 }
 function scBox(cls,x,y,w,h,extra){
   return '<div class="sc-txt '+cls+'" style="left:'+scx(x)+';top:'+scy(y)+';width:'+scx(w)+';height:'+scy(h)+'"'+(extra||'')+'>';
@@ -668,7 +678,7 @@ function styleCardHtml(r, terms){
     +'<div class="card sc-card" style="background:#fff">';
   // 牌框在 PSD 图层面板最上层：最后叠到卡面之上
   h+=scImg('left-frame.png',0,0,1504,2106,20);
-  h+=scImg('fancy-bg.png',0,58,1504,1971,1);
+  h+=scFancy(cr.c,0,58,1504,1971,1);
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
   h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:'+scx(476)+';top:'+scy(1308)
     +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251">';
