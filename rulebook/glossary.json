@@ -1,0 +1,4471 @@
+{
+ "version": 1,
+ "source": "rulebook/规则书词级翻译对照.csv（拆分）",
+ "entries": [
+  {
+   "key": "'printed' values",
+   "en": "'Printed' values",
+   "zh": "\"印刷\"数值",
+   "category": "术语",
+   "type": "中文增补",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "medium",
+   "aliases": [
+    "'Printed' values",
+    "\"印刷\"数值"
+   ],
+   "note": "中文版将英文 printed values 括注独立成词条；别名 印刷",
+   "variants": []
+  },
+  {
+   "key": "3-letter indicator",
+   "en": "3-letter indicator",
+   "zh": "三字母",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "high",
+   "aliases": [
+    "3-letter indicator",
+    "三字母"
+   ],
+   "note": "英文版水印；中文版用「4」",
+   "variants": []
+  },
+  {
+   "key": "9-space board",
+   "en": "9-space board",
+   "zh": "9格战场版图",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p34",
+   "page_en": "34",
+   "confidence": "high",
+   "aliases": [
+    "9格战场"
+   ],
+   "note": "2人板背面",
+   "variants": []
+  },
+  {
+   "key": "[opponent] antes",
+   "en": "[Opponent] antes",
+   "zh": "【对手】投注",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p19",
+   "page_en": "19",
+   "confidence": "high",
+   "aliases": [
+    "对手投注",
+    "Opponent"
+   ],
+   "note": "仅对手可用",
+   "variants": []
+  },
+  {
+   "key": "act quicker",
+   "en": "act quicker",
+   "zh": "更快地行动",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "high",
+   "aliases": [
+    "act quicker",
+    "更快地行动"
+   ],
+   "note": "速度说明",
+   "variants": []
+  },
+  {
+   "key": "activate / deactivate",
+   "en": "Activate / Deactivate",
+   "zh": "激活／停用",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "激活",
+    "停用",
+    "Activate",
+    "Deactivate"
+   ],
+   "note": "与状态「生效/失效」区分",
+   "variants": []
+  },
+  {
+   "key": "active / inactive",
+   "en": "active / inactive",
+   "zh": "生效／失效",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "生效",
+    "失效",
+    "active",
+    "inactive"
+   ],
+   "note": "特殊卡两种状态",
+   "variants": []
+  },
+  {
+   "key": "active player marker",
+   "en": "Active Player Marker",
+   "zh": "先手玩家牌",
+   "category": "关键词",
+   "type": "意译改写",
+   "page_zh": "p17",
+   "page_en": "17",
+   "confidence": "medium",
+   "aliases": [
+    "先手玩家牌",
+    "Marker"
+   ],
+   "note": "Marker 此处译「牌」",
+   "variants": []
+  },
+  {
+   "key": "active player status",
+   "en": "Active Player Status",
+   "zh": "先手玩家牌",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p35",
+   "page_en": "35",
+   "confidence": "medium",
+   "aliases": [
+    "先手玩家牌",
+    "Status"
+   ],
+   "note": "Status→牌；同队平局自行决定",
+   "variants": []
+  },
+  {
+   "key": "active/reactive cards",
+   "en": "Active/Reactive Cards",
+   "zh": "先手／后手玩家牌",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p13",
+   "page_en": "13",
+   "confidence": "medium",
+   "aliases": [
+    "先手玩家",
+    "后手玩家",
+    "Active",
+    "Reactive"
+   ],
+   "note": "Cards 具体化为「玩家牌」",
+   "variants": []
+  },
+  {
+   "key": "adapt to the situation",
+   "en": "adapt to the situation",
+   "zh": "适应局势",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "high",
+   "aliases": [
+    "adapt to the situation",
+    "适应局势"
+   ],
+   "note": "Tinkerer 描述",
+   "variants": []
+  },
+  {
+   "key": "advance",
+   "en": "Advance",
+   "zh": "前进",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p27",
+   "page_en": "27",
+   "confidence": "high",
+   "aliases": [
+    "前进",
+    "Advance"
+   ],
+   "note": "可越过对手以拉开距离",
+   "variants": []
+  },
+  {
+   "key": "after",
+   "en": "After",
+   "zh": "后置",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "后置",
+    "After"
+   ],
+   "note": "八时点之一；非「后」",
+   "variants": []
+  },
+  {
+   "key": "after damage is dealt",
+   "en": "after damage is dealt",
+   "zh": "在造成伤害后",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "after damage is dealt",
+    "在造成伤害后"
+   ],
+   "note": "伤害时点",
+   "variants": []
+  },
+  {
+   "key": "against a wall",
+   "en": "against a wall",
+   "zh": "对手在战场边缘",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p26",
+   "page_en": "26",
+   "confidence": "medium",
+   "aliases": [
+    "against a wall",
+    "对手在战场边缘"
+   ],
+   "note": "示例；wall→战场边缘",
+   "variants": []
+  },
+  {
+   "key": "and penetrate defenses",
+   "en": "and penetrate defenses",
+   "zh": "并击穿韧性",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p35",
+   "page_en": "35",
+   "confidence": "medium",
+   "aliases": [
+    "and penetrate defenses",
+    "并击穿韧性"
+   ],
+   "note": "攻击的目标",
+   "variants": []
+  },
+  {
+   "key": "ante",
+   "en": "Ante",
+   "zh": "投注",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p18",
+   "page_en": "18/19",
+   "confidence": "high",
+   "aliases": [
+    "投注",
+    "Ante"
+   ],
+   "note": "始终可选，且不是触发",
+   "variants": []
+  },
+  {
+   "key": "ante passes between teams",
+   "en": "Ante passes between teams",
+   "zh": "投注以团队形式交替进行",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p34",
+   "page_en": "34",
+   "confidence": "medium",
+   "aliases": [
+    "Ante passes between teams",
+    "投注以团队形式交替进行"
+   ],
+   "note": "团队投注",
+   "variants": []
+  },
+  {
+   "key": "antes are always optional",
+   "en": "Antes are always optional",
+   "zh": "投注始终是可选的",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p19",
+   "page_en": "19",
+   "confidence": "high",
+   "aliases": [
+    "Antes are always optional",
+    "投注始终是可选的"
+   ],
+   "note": "投注阶段",
+   "variants": []
+  },
+  {
+   "key": "antes are not triggers",
+   "en": "Antes are not triggers",
+   "zh": "投注不是触发",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p19",
+   "page_en": "19",
+   "confidence": "high",
+   "aliases": [
+    "Antes are not triggers",
+    "投注不是触发"
+   ],
+   "note": "投注阶段",
+   "variants": []
+  },
+  {
+   "key": "applied during every beat",
+   "en": "applied during every beat",
+   "zh": "每个回合中都能使用",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p10",
+   "page_en": "10",
+   "confidence": "low",
+   "aliases": [
+    "使用",
+    "applied",
+    "applied during every beat",
+    "在游戏的每个回合中都能使用"
+   ],
+   "note": "applied→使用",
+   "variants": [
+    "在游戏的每个回合中都能使用"
+   ]
+  },
+  {
+   "key": "are removed from play",
+   "en": "are removed from play",
+   "zh": "都会移出游戏",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p37",
+   "page_en": "37",
+   "confidence": "high",
+   "aliases": [
+    "are removed from play",
+    "都会移出游戏"
+   ],
+   "note": "多人击败",
+   "variants": []
+  },
+  {
+   "key": "armor",
+   "en": "Armor",
+   "zh": "护甲",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p23",
+   "page_en": "23/30",
+   "confidence": "high",
+   "aliases": [
+    "护甲",
+    "Armor"
+   ],
+   "note": "减伤后被消耗",
+   "variants": []
+  },
+  {
+   "key": "arranged as they wish",
+   "en": "arranged as they wish",
+   "zh": "玩家们可以自由决定他们斗士的前后位置",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p34",
+   "page_en": "34",
+   "confidence": "medium",
+   "aliases": [
+    "arranged as they wish",
+    "玩家们可以自由决定他们斗士的前后位置"
+   ],
+   "note": "团队初始设置",
+   "variants": []
+  },
+  {
+   "key": "at all times",
+   "en": "at all times",
+   "zh": "在任何时候",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "high",
+   "aliases": [
+    "at all times",
+    "在任何时候"
+   ],
+   "note": "信息公开",
+   "variants": []
+  },
+  {
+   "key": "attack pair",
+   "en": "Attack Pair",
+   "zh": "攻击组合",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "攻击组合",
+    "pair"
+   ],
+   "note": "风格+招式",
+   "variants": []
+  },
+  {
+   "key": "attacking player",
+   "en": "attacking player",
+   "zh": "攻击玩家",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "attacking player",
+    "攻击玩家"
+   ],
+   "note": "先结算其触发",
+   "variants": []
+  },
+  {
+   "key": "avoid attacks",
+   "en": "Avoid Attacks",
+   "zh": "回避攻击",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "回避",
+    "Avoid"
+   ],
+   "note": "优先于条件与特殊命中",
+   "variants": []
+  },
+  {
+   "key": "back wall",
+   "en": "back wall",
+   "zh": "后面的战场边缘",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p28",
+   "page_en": "28",
+   "confidence": "medium",
+   "aliases": [
+    "战场边缘",
+    "wall"
+   ],
+   "note": "wall→战场边缘",
+   "variants": []
+  },
+  {
+   "key": "balance the odds",
+   "en": "balance the odds",
+   "zh": "平衡游戏",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p34",
+   "page_en": "34",
+   "confidence": "medium",
+   "aliases": [
+    "平衡游戏"
+   ],
+   "note": "劣势方使用超级/终极斗士",
+   "variants": []
+  },
+  {
+   "key": "bases",
+   "en": "Bases",
+   "zh": "招式",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p4",
+   "page_en": "4/8",
+   "confidence": "high",
+   "aliases": [
+    "招式",
+    "Base"
+   ],
+   "note": "蓝色牌背；旧词「基础」全库禁用",
+   "variants": []
+  },
+  {
+   "key": "bases are fundamental tactics",
+   "en": "Bases are fundamental tactics",
+   "zh": "招式代表基本技巧",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p8",
+   "page_en": "8",
+   "confidence": "medium",
+   "aliases": [
+    "Bases are fundamental tactics",
+    "招式代表基本技巧"
+   ],
+   "note": "章句",
+   "variants": []
+  },
+  {
+   "key": "battlecon",
+   "en": "BattleCON",
+   "zh": "战链",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "high",
+   "aliases": [
+    "BattleCON",
+    "战链"
+   ],
+   "note": "游戏名；官方中文定名「战链」",
+   "variants": []
+  },
+  {
+   "key": "be wary of",
+   "en": "Be wary of",
+   "zh": "密切留意",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "low",
+   "aliases": [
+    "Be wary of",
+    "密切留意",
+    "请谨慎出招"
+   ],
+   "note": "教学句",
+   "variants": [
+    "请谨慎出招"
+   ]
+  },
+  {
+   "key": "beat summary",
+   "en": "Beat Summary",
+   "zh": "游戏流程",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p38",
+   "page_en": "38",
+   "confidence": "medium",
+   "aliases": [
+    "游戏流程",
+    "Beat Summary"
+   ],
+   "note": "中文索引用词",
+   "variants": []
+  },
+  {
+   "key": "beats",
+   "en": "beats (rounds)",
+   "zh": "回合",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p4",
+   "page_en": "4 起全篇",
+   "confidence": "high",
+   "aliases": [
+    "回合",
+    "beat",
+    "round"
+   ],
+   "note": "beat 与 round 中文同译「回合」",
+   "variants": []
+  },
+  {
+   "key": "become",
+   "en": "Become (a form)",
+   "zh": "变为",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "变为",
+    "Become"
+   ],
+   "note": "形态专用动词",
+   "variants": []
+  },
+  {
+   "key": "become active player",
+   "en": "Become Active Player",
+   "zh": "成为先手玩家",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "成为先手玩家"
+   ],
+   "note": "多人按速度排后手",
+   "variants": []
+  },
+  {
+   "key": "before",
+   "en": "Before",
+   "zh": "前置",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "前置",
+    "Before"
+   ],
+   "note": "八时点之一；非「前」",
+   "variants": []
+  },
+  {
+   "key": "board",
+   "en": "Board",
+   "zh": "战场",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p16",
+   "page_en": "16/17",
+   "confidence": "high",
+   "aliases": [
+    "战场",
+    "Board",
+    "arena"
+   ],
+   "note": "多人版为 9 格",
+   "variants": []
+  },
+  {
+   "key": "brawler",
+   "en": "Brawler",
+   "zh": "格斗型",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "格斗型",
+    "Brawler"
+   ],
+   "note": "原页图证：BRAWLER",
+   "variants": []
+  },
+  {
+   "key": "by default",
+   "en": "By default",
+   "zh": "默认情况下",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "high",
+   "aliases": [
+    "By default",
+    "默认情况下"
+   ],
+   "note": "触发强制性",
+   "variants": []
+  },
+  {
+   "key": "certain moments",
+   "en": "certain moments",
+   "zh": "某些时间点",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "certain moments",
+    "某些时间点"
+   ],
+   "note": "timing 说明",
+   "variants": []
+  },
+  {
+   "key": "check range",
+   "en": "Check Range",
+   "zh": "检查距离",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p23",
+   "page_en": "23",
+   "confidence": "high",
+   "aliases": [
+    "检查距离",
+    "Check Range"
+   ],
+   "note": "攻击五步之一",
+   "variants": []
+  },
+  {
+   "key": "chip x",
+   "en": "Chip X",
+   "zh": "削命X",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "削命",
+    "Chip"
+   ],
+   "note": "非伤害、不眩晕、不被护甲减；最低留1",
+   "variants": []
+  },
+  {
+   "key": "clash",
+   "en": "Clash",
+   "zh": "激斗",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p20",
+   "page_en": "20",
+   "confidence": "high",
+   "aliases": [
+    "激斗",
+    "Clash",
+    "冲突"
+   ],
+   "note": "旧译「冲突」已废弃；速度相同时触发",
+   "variants": []
+  },
+  {
+   "key": "class",
+   "en": "class",
+   "zh": "类型",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "high",
+   "aliases": [
+    "类型",
+    "斗士类型",
+    "class"
+   ],
+   "note": "六类斗士类型的字段；与复杂度无关",
+   "variants": []
+  },
+  {
+   "key": "close",
+   "en": "Close",
+   "zh": "逼近",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p29",
+   "page_en": "29",
+   "confidence": "high",
+   "aliases": [
+    "逼近",
+    "Close"
+   ],
+   "note": "尽可能前进但不越过对手",
+   "variants": []
+  },
+  {
+   "key": "close is shorthand for",
+   "en": "Close is shorthand for",
+   "zh": "逼近是…的简称",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p29",
+   "page_en": "29",
+   "confidence": "medium",
+   "aliases": [
+    "Close is shorthand for",
+    "逼近是…的简称"
+   ],
+   "note": "逼近定义",
+   "variants": []
+  },
+  {
+   "key": "colored purple",
+   "en": "colored purple",
+   "zh": "用紫色字体标识",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "colored purple",
+    "用紫色字体标识"
+   ],
+   "note": "即时触发视觉标识",
+   "variants": []
+  },
+  {
+   "key": "colored timings",
+   "en": "colored timings",
+   "zh": "由特定颜色表示",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "colored timings",
+    "由特定颜色表示"
+   ],
+   "note": "效果说明",
+   "variants": []
+  },
+  {
+   "key": "commit their resources",
+   "en": "commit their resources",
+   "zh": "投入自己的资源",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "投入"
+   ],
+   "note": "战斗流程描述",
+   "variants": []
+  },
+  {
+   "key": "compete evenly",
+   "en": "compete evenly",
+   "zh": "匹敌",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "compete evenly",
+    "匹敌"
+   ],
+   "note": "Novice 与 Advanced",
+   "variants": []
+  },
+  {
+   "key": "complex",
+   "en": "complex",
+   "zh": "复杂",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "complex",
+    "复杂"
+   ],
+   "note": "UA 分级描述",
+   "variants": []
+  },
+  {
+   "key": "complex interactions",
+   "en": "complex interactions",
+   "zh": "复杂的交互",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "complex interactions",
+    "复杂的交互"
+   ],
+   "note": "Intermediate 描述",
+   "variants": []
+  },
+  {
+   "key": "components currently held",
+   "en": "components currently held",
+   "zh": "当前所拥有的配件",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "medium",
+   "aliases": [
+    "components currently held",
+    "当前所拥有的配件"
+   ],
+   "note": "条件判定范围",
+   "variants": []
+  },
+  {
+   "key": "conditional triggers",
+   "en": "Conditional Triggers",
+   "zh": "条件触发",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "条件触发"
+   ],
+   "note": "条件不满足则跳过",
+   "variants": []
+  },
+  {
+   "key": "conditionals",
+   "en": "Conditionals",
+   "zh": "条件",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "条件",
+    "conditional"
+   ],
+   "note": "挂灰底",
+   "variants": []
+  },
+  {
+   "key": "considers all movement effects",
+   "en": "considers all movement effects",
+   "zh": "要考虑所有移动效果",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p26",
+   "page_en": "26",
+   "confidence": "high",
+   "aliases": [
+    "considers all movement effects",
+    "要考虑所有移动效果"
+   ],
+   "note": "移动判定",
+   "variants": []
+  },
+  {
+   "key": "consumed",
+   "en": "consumed (Armor)",
+   "zh": "被消耗",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "low",
+   "aliases": [
+    "消耗",
+    "consumed",
+    "used up"
+   ],
+   "note": "同词 used up p31 也译「消耗」",
+   "variants": []
+  },
+  {
+   "key": "counters are pentagonal",
+   "en": "Counters are pentagonal",
+   "zh": "计数物是五边形的",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "Counters are pentagonal",
+    "计数物是五边形的"
+   ],
+   "note": "形状区分",
+   "variants": []
+  },
+  {
+   "key": "craft attacks",
+   "en": "craft attacks",
+   "zh": "发起攻击",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "craft attacks",
+    "发起攻击"
+   ],
+   "note": "Tinkerer 描述",
+   "variants": []
+  },
+  {
+   "key": "cycles through your discard",
+   "en": "cycles through your discard",
+   "zh": "在你的弃牌堆中…进行循环",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "medium",
+   "aliases": [
+    "cycles through your discard",
+    "在你的弃牌堆中…进行循环"
+   ],
+   "note": "变招风格回收",
+   "variants": []
+  },
+  {
+   "key": "damage",
+   "en": "Damage",
+   "zh": "伤害",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "伤害",
+    "Damage"
+   ],
+   "note": "八时点之一，造成伤害后",
+   "variants": []
+  },
+  {
+   "key": "defending player",
+   "en": "defending player",
+   "zh": "防御玩家",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "defending player",
+    "防御玩家"
+   ],
+   "note": "后结算其触发；与「后手玩家」区分",
+   "variants": []
+  },
+  {
+   "key": "deplete",
+   "en": "Deplete",
+   "zh": "消耗",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "消耗",
+    "Deplete"
+   ],
+   "note": "与 Spend 同去向但中文用词不同",
+   "variants": []
+  },
+  {
+   "key": "detail a fighter's ua",
+   "en": "detail a fighter's UA",
+   "zh": "详细说明一名斗士的特技",
+   "category": "关键词",
+   "type": "直译一致",
+   "page_zh": "p10",
+   "page_en": "10",
+   "confidence": "high",
+   "aliases": [
+    "detail a fighter's UA",
+    "详细说明一名斗士的特技"
+   ],
+   "note": "UA 牌说明",
+   "variants": []
+  },
+  {
+   "key": "detail setup steps",
+   "en": "detail setup steps",
+   "zh": "说明了…初始设置步骤",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p10",
+   "page_en": "10",
+   "confidence": "medium",
+   "aliases": [
+    "detail setup steps",
+    "说明了…初始设置步骤"
+   ],
+   "note": "UA 牌说明",
+   "variants": []
+  },
+  {
+   "key": "determines where it hits",
+   "en": "determines where it hits",
+   "zh": "决定了它命中的范围",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "determines where it hits",
+    "决定了它命中的范围"
+   ],
+   "note": "距离说明",
+   "variants": []
+  },
+  {
+   "key": "determining priority",
+   "en": "Determining Priority",
+   "zh": "确定速度",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p33",
+   "page_en": "33",
+   "confidence": "high",
+   "aliases": [
+    "确定速度",
+    "Priority"
+   ],
+   "note": "多人模式无激斗",
+   "variants": []
+  },
+  {
+   "key": "discard piles",
+   "en": "Discard Piles",
+   "zh": "弃牌堆",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p7",
+   "page_en": "7/24",
+   "confidence": "high",
+   "aliases": [
+    "Discard Piles",
+    "弃牌堆"
+   ],
+   "note": "卡牌循环区",
+   "variants": []
+  },
+  {
+   "key": "discard piles recycle again",
+   "en": "Discard Piles recycle again",
+   "zh": "弃牌堆会再进行一次循环",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "Discard Piles recycle again",
+    "弃牌堆会再进行一次循环"
+   ],
+   "note": "Discard 定义",
+   "variants": []
+  },
+  {
+   "key": "discard styles/bases",
+   "en": "Discard Styles/Bases",
+   "zh": "弃置风格／招式",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "弃置",
+    "discard"
+   ],
+   "note": "discard→弃置；与「弃牌堆」区分",
+   "variants": []
+  },
+  {
+   "key": "discard their attack pairs",
+   "en": "discard their Attack Pairs",
+   "zh": "弃置他们本次的攻击组合",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "discard their Attack Pairs",
+    "弃置他们本次的攻击组合"
+   ],
+   "note": "discard→弃置",
+   "variants": []
+  },
+  {
+   "key": "disruptor",
+   "en": "Disruptor",
+   "zh": "扰乱型",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "扰乱型",
+    "Disruptor"
+   ],
+   "note": "原页图证：DISRUPTOR；OCR 曾误读 Dissrupttor",
+   "variants": []
+  },
+  {
+   "key": "dodge incoming attacks",
+   "en": "dodge incoming attacks",
+   "zh": "躲避对手的攻击",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p22",
+   "page_en": "22",
+   "confidence": "medium",
+   "aliases": [
+    "躲避"
+   ],
+   "note": "教学文本",
+   "variants": []
+  },
+  {
+   "key": "dodge retaliation",
+   "en": "dodge retaliation",
+   "zh": "躲避反击",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "dodge retaliation",
+    "躲避反击"
+   ],
+   "note": "Disruptor 描述",
+   "variants": []
+  },
+  {
+   "key": "double-sided finisher card",
+   "en": "double-sided Finisher card",
+   "zh": "双面终结技牌",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "high",
+   "aliases": [
+    "double-sided Finisher card",
+    "双面终结技牌"
+   ],
+   "note": "终结技说明",
+   "variants": []
+  },
+  {
+   "key": "during the reveal step",
+   "en": "During the Reveal Step",
+   "zh": "在展示步骤中",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p35",
+   "page_en": "35",
+   "confidence": "high",
+   "aliases": [
+    "During the Reveal Step",
+    "在展示步骤中"
+   ],
+   "note": "团队展示+速度",
+   "variants": []
+  },
+  {
+   "key": "each turn",
+   "en": "each turn",
+   "zh": "每个回合",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "high",
+   "aliases": [
+    "each turn",
+    "每个回合"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "eliminate a fighter",
+   "en": "Eliminate a Fighter",
+   "zh": "消灭一名斗士",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "low",
+   "aliases": [
+    "消灭",
+    "击败",
+    "eliminate"
+   ],
+   "note": "同词 p7 'Eliminate the Opponent' 译「击败」",
+   "variants": []
+  },
+  {
+   "key": "eliminate the opponent",
+   "en": "Eliminate the Opponent",
+   "zh": "击败对手",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "low",
+   "aliases": [
+    "击败",
+    "消灭",
+    "eliminate"
+   ],
+   "note": "同词 p30 'Eliminate a Fighter' 译「消灭」",
+   "variants": []
+  },
+  {
+   "key": "eliminate them",
+   "en": "eliminate them",
+   "zh": "击败他",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "low",
+   "aliases": [
+    "eliminate them",
+    "击败他"
+   ],
+   "note": "p7 作「击败」，p30 作「消灭」",
+   "variants": []
+  },
+  {
+   "key": "end",
+   "en": "End",
+   "zh": "结束",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "结束",
+    "End"
+   ],
+   "note": "八时点之一",
+   "variants": []
+  },
+  {
+   "key": "enough to hit",
+   "en": "enough to hit",
+   "zh": "足够命中",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p23",
+   "page_en": "23",
+   "confidence": "medium",
+   "aliases": [
+    "enough to hit",
+    "足够命中"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "entitled to",
+   "en": "entitled to",
+   "zh": "应得的数目",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p25",
+   "page_en": "25",
+   "confidence": "medium",
+   "aliases": [
+    "应得"
+   ],
+   "note": "超时补足能量",
+   "variants": []
+  },
+  {
+   "key": "exceeds their guard",
+   "en": "exceeds their Guard",
+   "zh": "超过了他的韧性值",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "exceeds their Guard",
+    "超过了他的韧性值"
+   ],
+   "note": "眩晕判定",
+   "variants": []
+  },
+  {
+   "key": "extremely powerful",
+   "en": "extremely powerful",
+   "zh": "举世无双",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p37",
+   "page_en": "37",
+   "confidence": "medium",
+   "aliases": [
+    "举世无双"
+   ],
+   "note": "终极斗士描述",
+   "variants": []
+  },
+  {
+   "key": "faces down",
+   "en": "faces down",
+   "zh": "面朝下放置",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p19",
+   "page_en": "19",
+   "confidence": "high",
+   "aliases": [
+    "faces down",
+    "面朝下放置"
+   ],
+   "note": "设置阶段",
+   "variants": []
+  },
+  {
+   "key": "fighter",
+   "en": "fighter",
+   "zh": "斗士",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p3",
+   "page_en": "3 起全篇",
+   "confidence": "high",
+   "aliases": [
+    "fighter",
+    "斗士"
+   ],
+   "note": "全篇核心词",
+   "variants": []
+  },
+  {
+   "key": "fighter setup",
+   "en": "Fighter Setup",
+   "zh": "斗士初始设置",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p16",
+   "page_en": "16",
+   "confidence": "high",
+   "aliases": [
+    "初始设置",
+    "Setup"
+   ],
+   "note": "秘密且同时进行",
+   "variants": []
+  },
+  {
+   "key": "finisher",
+   "en": "Finisher",
+   "zh": "终结技",
+   "category": "卡类",
+   "type": "约定术语",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "high",
+   "aliases": [
+    "终结技",
+    "Finisher"
+   ],
+   "note": "双面卡，取代整个攻击组合",
+   "variants": []
+  },
+  {
+   "key": "fixed stat",
+   "en": "Fixed Stat (*)",
+   "zh": "固定数值（*）",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "固定数值",
+    "Fixed Stat",
+    "*"
+   ],
+   "note": "无视所有修正，含另一半卡；英文索引误作 Fixed Range",
+   "variants": []
+  },
+  {
+   "key": "flexible abilities",
+   "en": "flexible abilities",
+   "zh": "灵活的技能",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "flexible abilities",
+    "灵活的技能"
+   ],
+   "note": "Tinkerer 描述",
+   "variants": []
+  },
+  {
+   "key": "force counters",
+   "en": "Force Counters",
+   "zh": "能量计数物",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "能量",
+    "Force",
+    "计数物"
+   ],
+   "note": "兼作对决计时器",
+   "variants": []
+  },
+  {
+   "key": "force pool",
+   "en": "Force Pool",
+   "zh": "能量计数物堆",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p34",
+   "page_en": "34",
+   "confidence": "medium",
+   "aliases": [
+    "能量池",
+    "Force Pool"
+   ],
+   "note": "Pool→计数物堆",
+   "variants": []
+  },
+  {
+   "key": "forming an attack pair",
+   "en": "forming an Attack Pair",
+   "zh": "形成一个攻击组合",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p18",
+   "page_en": "18",
+   "confidence": "high",
+   "aliases": [
+    "forming an Attack Pair",
+    "形成一个攻击组合"
+   ],
+   "note": "设置阶段",
+   "variants": []
+  },
+  {
+   "key": "forms",
+   "en": "Forms",
+   "zh": "形态",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "形态",
+    "Form"
+   ],
+   "note": "排他性特殊卡",
+   "variants": []
+  },
+  {
+   "key": "forms an attack pair",
+   "en": "forms an attack pair",
+   "zh": "组合在一起，就会获得",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "forms an attack pair",
+    "组合在一起，就会获得"
+   ],
+   "note": "中文展开译",
+   "variants": []
+  },
+  {
+   "key": "forms are exclusive",
+   "en": "Forms are exclusive",
+   "zh": "形态是排他的",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "Forms are exclusive",
+    "形态是排他的"
+   ],
+   "note": "Forms 说明",
+   "variants": []
+  },
+  {
+   "key": "frost counters",
+   "en": "Frost Counters",
+   "zh": "冰霜计数物",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "Frost Counters",
+    "冰霜计数物"
+   ],
+   "note": "条件示例",
+   "variants": []
+  },
+  {
+   "key": "fulfill the conditions",
+   "en": "fulfill the conditions",
+   "zh": "满足条件",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "high",
+   "aliases": [
+    "fulfill the conditions",
+    "满足条件"
+   ],
+   "note": "触发前提",
+   "variants": []
+  },
+  {
+   "key": "generate 2 extra force",
+   "en": "generate 2 extra Force",
+   "zh": "额外生成2能量",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p37",
+   "page_en": "37",
+   "confidence": "medium",
+   "aliases": [
+    "生成",
+    "generate"
+   ],
+   "note": "被击败队友每回合生成",
+   "variants": []
+  },
+  {
+   "key": "generates extra force",
+   "en": "generates extra Force",
+   "zh": "生成额外能量",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "medium",
+   "aliases": [
+    "生成",
+    "generates"
+   ],
+   "note": "generates→生成",
+   "variants": []
+  },
+  {
+   "key": "generic tokens",
+   "en": "generic tokens",
+   "zh": "通用指示物",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p32",
+   "page_en": "32",
+   "confidence": "medium",
+   "aliases": [
+    "generic tokens",
+    "通用指示物"
+   ],
+   "note": "补充额外能量/生命",
+   "variants": []
+  },
+  {
+   "key": "get your attacks through",
+   "en": "get your attacks through",
+   "zh": "让你的攻击得以执行",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p22",
+   "page_en": "22",
+   "confidence": "medium",
+   "aliases": [
+    "攻击得以执行"
+   ],
+   "note": "教学文本",
+   "variants": []
+  },
+  {
+   "key": "great defense and offense",
+   "en": "great defense and offense",
+   "zh": "攻防能力优秀",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "great defense and offense",
+    "攻防能力优秀"
+   ],
+   "note": "Slugger 描述",
+   "variants": []
+  },
+  {
+   "key": "have a high guard",
+   "en": "have a high Guard",
+   "zh": "拥有高韧性",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p22",
+   "page_en": "22",
+   "confidence": "medium",
+   "aliases": [
+    "have a high Guard",
+    "拥有高韧性"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "have a high priority",
+   "en": "have a high Priority",
+   "zh": "拥有高速度",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p22",
+   "page_en": "22",
+   "confidence": "medium",
+   "aliases": [
+    "have a high Priority",
+    "拥有高速度"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "held frost",
+   "en": "held Frost",
+   "zh": "拥有冰霜",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "held Frost",
+    "拥有冰霜"
+   ],
+   "note": "条件示例",
+   "variants": []
+  },
+  {
+   "key": "hit",
+   "en": "Hit",
+   "zh": "命中",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "命中",
+    "Hit"
+   ],
+   "note": "八时点之一，伤害前",
+   "variants": []
+  },
+  {
+   "key": "hop over opponents",
+   "en": "hop over opponents",
+   "zh": "跳过对手的所在格",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p26",
+   "page_en": "26",
+   "confidence": "medium",
+   "aliases": [
+    "跳过",
+    "hop over"
+   ],
+   "note": "不计入移动格数",
+   "variants": []
+  },
+  {
+   "key": "ignore armor",
+   "en": "Ignore Armor",
+   "zh": "无视护甲",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "无视护甲",
+    "Ignore Armor"
+   ],
+   "note": "护甲视为0且不被用尽",
+   "variants": []
+  },
+  {
+   "key": "ignore guard",
+   "en": "Ignore Guard",
+   "zh": "无视韧性",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "无视韧性",
+    "Ignore Guard"
+   ],
+   "note": "韧性视为0；中文索引页码误作4，英文索引误作38",
+   "variants": []
+  },
+  {
+   "key": "in response to",
+   "en": "in response to",
+   "zh": "对…做出的响应",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "in response to",
+    "对…做出的响应"
+   ],
+   "note": "即时触发说明",
+   "variants": []
+  },
+  {
+   "key": "in your supply",
+   "en": "in your supply",
+   "zh": "在你供应堆中",
+   "category": "术语",
+   "type": "多词一译",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "low",
+   "aliases": [
+    "供应堆",
+    "供应区",
+    "supply"
+   ],
+   "note": "p14 作「供应区」，此处作「供应堆」；C 册已挂账对账",
+   "variants": []
+  },
+  {
+   "key": "in-time triggers",
+   "en": "In-Time Triggers",
+   "zh": "即时触发",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "即时触发",
+    "In-Time"
+   ],
+   "note": "紫色字体；含「当/每当」",
+   "variants": []
+  },
+  {
+   "key": "innate effects",
+   "en": "innate effects",
+   "zh": "固有效果",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "medium",
+   "aliases": [
+    "固有效果",
+    "innate"
+   ],
+   "note": "印刷在指示物上的效果",
+   "variants": []
+  },
+  {
+   "key": "interplay",
+   "en": "interplay",
+   "zh": "相互影响",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "interplay",
+    "相互影响"
+   ],
+   "note": "攻击间的互动",
+   "variants": []
+  },
+  {
+   "key": "interrupt or modify",
+   "en": "interrupt or modify",
+   "zh": "中断或修改",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "interrupt or modify",
+    "中断或修改"
+   ],
+   "note": "即时触发行为",
+   "variants": []
+  },
+  {
+   "key": "key to victory",
+   "en": "key to victory",
+   "zh": "获胜的关键",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "key to victory",
+    "获胜的关键"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "kit",
+   "en": "kit",
+   "zh": "套件",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5/8",
+   "confidence": "medium",
+   "aliases": [
+    "套件",
+    "角色套件"
+   ],
+   "note": "专属于一名斗士的全部卡牌与配件",
+   "variants": []
+  },
+  {
+   "key": "knock out",
+   "en": "Knock out",
+   "zh": "击倒",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "击倒",
+    "KO"
+   ],
+   "note": "与「击败/消灭」区分",
+   "variants": []
+  },
+  {
+   "key": "land",
+   "en": "land (an attack)",
+   "zh": "命中",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p3",
+   "page_en": "3/23",
+   "confidence": "high",
+   "aliases": [
+    "命中",
+    "land",
+    "hit"
+   ],
+   "note": "攻击判定核心词；全文统一译「命中」",
+   "variants": []
+  },
+  {
+   "key": "life counters",
+   "en": "Life Counters",
+   "zh": "生命计数物",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "生命",
+    "Life"
+   ],
+   "note": "初始通常 20",
+   "variants": []
+  },
+  {
+   "key": "limited ante",
+   "en": "Limited Ante",
+   "zh": "限定投注",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p19",
+   "page_en": "19",
+   "confidence": "high",
+   "aliases": [
+    "限定投注",
+    "Limited Ante"
+   ],
+   "note": "每回合仅一次",
+   "variants": []
+  },
+  {
+   "key": "line them up",
+   "en": "Line them up",
+   "zh": "把它们连接在一起",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "Line them up",
+    "把它们连接在一起"
+   ],
+   "note": "攻击组合拼合",
+   "variants": []
+  },
+  {
+   "key": "locking up both cards",
+   "en": "locking up both cards",
+   "zh": "锁定两个完整的回合",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "locking up both cards",
+    "锁定两个完整的回合"
+   ],
+   "note": "两回合不可用",
+   "variants": []
+  },
+  {
+   "key": "lose that armor",
+   "en": "lose that Armor",
+   "zh": "失去该护甲",
+   "category": "术语",
+   "type": "直译但易混",
+   "page_zh": "p23",
+   "page_en": "23",
+   "confidence": "medium",
+   "aliases": [
+    "失去护甲"
+   ],
+   "note": "与配件的「消耗/移除」不同",
+   "variants": []
+  },
+  {
+   "key": "lunge forward",
+   "en": "lunge forward",
+   "zh": "向前猛冲",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p8",
+   "page_en": "8",
+   "confidence": "medium",
+   "aliases": [
+    "lunge forward",
+    "向前猛冲"
+   ],
+   "note": "示例技巧",
+   "variants": []
+  },
+  {
+   "key": "mage",
+   "en": "Mage",
+   "zh": "法师型",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "法师型",
+    "Mage"
+   ],
+   "note": "原页图证：MAGE；OCR 曾误读为 M age",
+   "variants": []
+  },
+  {
+   "key": "maintain and press advantages",
+   "en": "maintain and press advantages",
+   "zh": "获得与维持战斗优势",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "maintain and press advantages",
+    "获得与维持战斗优势"
+   ],
+   "note": "Mage 描述",
+   "variants": []
+  },
+  {
+   "key": "manage your resources",
+   "en": "manage your resources",
+   "zh": "谨慎管理你的资源",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "medium",
+   "aliases": [
+    "manage your resources",
+    "谨慎管理你的资源"
+   ],
+   "note": "中文补「谨慎」",
+   "variants": []
+  },
+  {
+   "key": "mandatory",
+   "en": "mandatory",
+   "zh": "强制的",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "high",
+   "aliases": [
+    "mandatory",
+    "强制的"
+   ],
+   "note": "与 Optional 相对",
+   "variants": []
+  },
+  {
+   "key": "many moving parts",
+   "en": "many moving parts",
+   "zh": "拥有多种能力与配件",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "many moving parts",
+    "拥有多种能力与配件"
+   ],
+   "note": "Advanced 隐喻，中文具体化",
+   "variants": []
+  },
+  {
+   "key": "markers",
+   "en": "Markers",
+   "zh": "标记物",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "标记物",
+    "Marker"
+   ],
+   "note": "正方形；不阻碍移动",
+   "variants": []
+  },
+  {
+   "key": "mirror one another",
+   "en": "mirror one another",
+   "zh": "布局也是镜面对称的",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "mirror one another",
+    "布局也是镜面对称的"
+   ],
+   "note": "卡牌布局说明",
+   "variants": []
+  },
+  {
+   "key": "more on this later",
+   "en": "More on this later",
+   "zh": "这些效果会在后续规则中详细描述",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "More on this later",
+    "这些效果会在后续规则中详细描述"
+   ],
+   "note": "效果说明",
+   "variants": []
+  },
+  {
+   "key": "movement effects are mandatory",
+   "en": "Movement effects are mandatory",
+   "zh": "移动效果是强制的",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p26",
+   "page_en": "26",
+   "confidence": "high",
+   "aliases": [
+    "Movement effects are mandatory",
+    "移动效果是强制的"
+   ],
+   "note": "移动规则",
+   "variants": []
+  },
+  {
+   "key": "muddle enemy abilities",
+   "en": "muddle enemy abilities",
+   "zh": "扰乱敌方的能力",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "muddle enemy abilities",
+    "扰乱敌方的能力"
+   ],
+   "note": "Disruptor 描述",
+   "variants": []
+  },
+  {
+   "key": "multiplayer rules",
+   "en": "Multiplayer Rules",
+   "zh": "多人模式的规则",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p32",
+   "page_en": "32",
+   "confidence": "high",
+   "aliases": [
+    "多人模式",
+    "multiplayer"
+   ],
+   "note": "3~4 人",
+   "variants": []
+  },
+  {
+   "key": "multiplayer summary",
+   "en": "Multiplayer Summary",
+   "zh": "多人模式的规则概述",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p38",
+   "page_en": "38",
+   "confidence": "medium",
+   "aliases": [
+    "多人模式概述"
+   ],
+   "note": "中文索引用词",
+   "variants": []
+  },
+  {
+   "key": "n/a range or power",
+   "en": "N/A Range or Power",
+   "zh": "N/A距离或威力",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "N/A",
+    "距离",
+    "威力"
+   ],
+   "note": "检查数值时按0；禁改写 N/A",
+   "variants": []
+  },
+  {
+   "key": "name",
+   "en": "Name",
+   "zh": "名称",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "high",
+   "aliases": [
+    "名称",
+    "卡名"
+   ],
+   "note": "卡面八部位之一",
+   "variants": []
+  },
+  {
+   "key": "nametag",
+   "en": "Nametag",
+   "zh": "名签",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "名签",
+    "Nametag"
+   ],
+   "note": "卡面八部位之一，新词",
+   "variants": []
+  },
+  {
+   "key": "negate the hit",
+   "en": "negate the hit",
+   "zh": "取消这次命中",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p23",
+   "page_en": "23",
+   "confidence": "medium",
+   "aliases": [
+    "取消命中"
+   ],
+   "note": "伤害前的移动不取消命中",
+   "variants": []
+  },
+  {
+   "key": "never stuns fighters",
+   "en": "never stuns fighters",
+   "zh": "不会使斗士眩晕",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "never stuns fighters",
+    "不会使斗士眩晕"
+   ],
+   "note": "Chip 定义",
+   "variants": []
+  },
+  {
+   "key": "next beat",
+   "en": "Next Beat",
+   "zh": "下一个回合",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p25",
+   "page_en": "25",
+   "confidence": "high",
+   "aliases": [
+    "下一回合"
+   ],
+   "note": "回到设置阶段",
+   "variants": []
+  },
+  {
+   "key": "occur immediately",
+   "en": "occur immediately",
+   "zh": "立即执行",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "occur immediately",
+    "立即执行"
+   ],
+   "note": "即时触发",
+   "variants": []
+  },
+  {
+   "key": "oldest discard pile",
+   "en": "oldest Discard Pile",
+   "zh": "最早的弃牌堆",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p7",
+   "page_en": "7/24",
+   "confidence": "medium",
+   "aliases": [
+    "oldest Discard Pile",
+    "最早的弃牌堆"
+   ],
+   "note": "循环拿取顺序",
+   "variants": []
+  },
+  {
+   "key": "one at a time",
+   "en": "one at a time",
+   "zh": "依次",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p26",
+   "page_en": "26",
+   "confidence": "medium",
+   "aliases": [
+    "one at a time",
+    "依次"
+   ],
+   "note": "移动规则",
+   "variants": []
+  },
+  {
+   "key": "one special case",
+   "en": "one special case",
+   "zh": "一个特例",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "one special case",
+    "一个特例"
+   ],
+   "note": "被命中/受伤触发的延迟结算",
+   "variants": []
+  },
+  {
+   "key": "open-information game",
+   "en": "open-information game",
+   "zh": "信息公开的游戏",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "medium",
+   "aliases": [
+    "信息公开"
+   ],
+   "note": "固定表达",
+   "variants": []
+  },
+  {
+   "key": "operate both fighters",
+   "en": "operate both fighters",
+   "zh": "控制两名斗士",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p32",
+   "page_en": "32",
+   "confidence": "medium",
+   "aliases": [
+    "operate both fighters",
+    "控制两名斗士"
+   ],
+   "note": "单人玩家对决",
+   "variants": []
+  },
+  {
+   "key": "optional",
+   "en": "Optional",
+   "zh": "可选",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "high",
+   "aliases": [
+    "可选",
+    "Optional"
+   ],
+   "note": "触发默认强制，标注 Optional 才可跳过",
+   "variants": []
+  },
+  {
+   "key": "out trade",
+   "en": "out trade",
+   "zh": "抵抗干扰和持续倾泻伤害",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "out trade",
+    "抵抗干扰和持续倾泻伤害"
+   ],
+   "note": "Slugger 描述，大幅意译",
+   "variants": []
+  },
+  {
+   "key": "outside the normal order",
+   "en": "outside the normal order",
+   "zh": "正常顺序以外",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "outside the normal order",
+    "正常顺序以外"
+   ],
+   "note": "即时触发说明",
+   "variants": []
+  },
+  {
+   "key": "overload tiles",
+   "en": "Overload Tiles",
+   "zh": "超载板块",
+   "category": "关键词",
+   "type": "约定术语",
+   "page_zh": "p12",
+   "page_en": "12/17",
+   "confidence": "high",
+   "aliases": [
+    "超载板块",
+    "Overload Tiles"
+   ],
+   "note": "中文 p18 流程图另作「超载指示物」",
+   "variants": []
+  },
+  {
+   "key": "overload tokens",
+   "en": "Overload Tokens",
+   "zh": "超载指示物",
+   "category": "关键词",
+   "type": "一词多译",
+   "page_zh": "p18",
+   "page_en": "18",
+   "confidence": "low",
+   "aliases": [
+    "超载指示物",
+    "Overload Tokens"
+   ],
+   "note": "与 Overload Tiles 中文不同，依原文区分",
+   "variants": []
+  },
+  {
+   "key": "overloads",
+   "en": "Overloads",
+   "zh": "超载",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p12",
+   "page_en": "12/17",
+   "confidence": "high",
+   "aliases": [
+    "超载",
+    "Overload"
+   ],
+   "note": "三种板块；每回合每种一次",
+   "variants": []
+  },
+  {
+   "key": "overwriting",
+   "en": "overwriting",
+   "zh": "覆盖",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "medium",
+   "aliases": [
+    "覆盖"
+   ],
+   "note": "特殊效果覆盖 N/A",
+   "variants": []
+  },
+  {
+   "key": "pace of combat",
+   "en": "pace of combat",
+   "zh": "战斗节奏",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "pace of combat",
+    "战斗节奏"
+   ],
+   "note": "Brawler 描述",
+   "variants": []
+  },
+  {
+   "key": "pass",
+   "en": "pass",
+   "zh": "跳过",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p19",
+   "page_en": "19",
+   "confidence": "high",
+   "aliases": [
+    "跳过",
+    "pass"
+   ],
+   "note": "连续两次跳过进入展示",
+   "variants": []
+  },
+  {
+   "key": "passive special abilities",
+   "en": "passive special abilities",
+   "zh": "被动特殊能力",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p20",
+   "page_en": "20",
+   "confidence": "high",
+   "aliases": [
+    "被动特殊能力"
+   ],
+   "note": "速度修正来源之一",
+   "variants": []
+  },
+  {
+   "key": "penetrate defenses",
+   "en": "penetrate defenses",
+   "zh": "击穿韧性",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p35",
+   "page_en": "35",
+   "confidence": "medium",
+   "aliases": [
+    "击穿韧性"
+   ],
+   "note": "defenses 具体化为韧性",
+   "variants": []
+  },
+  {
+   "key": "perform a trigger",
+   "en": "Perform a Trigger",
+   "zh": "执行一个触发",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "执行",
+    "Perform"
+   ],
+   "note": "perform→执行",
+   "variants": []
+  },
+  {
+   "key": "persist to future beats",
+   "en": "persist to future beats",
+   "zh": "在未来的回合中还会继续存在",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "medium",
+   "aliases": [
+    "persist to future beats",
+    "在未来的回合中还会继续存在"
+   ],
+   "note": "Status Effect 说明",
+   "variants": []
+  },
+  {
+   "key": "pick up styles/bases",
+   "en": "Pick Up Styles/Bases",
+   "zh": "拿起风格／招式",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "拿起",
+    "Pick Up"
+   ],
+   "note": "pick up 另译「拿取/拿回」",
+   "variants": []
+  },
+  {
+   "key": "play out",
+   "en": "play out",
+   "zh": "依次执行",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "执行"
+   ],
+   "note": "攻击结算",
+   "variants": []
+  },
+  {
+   "key": "pouring damage",
+   "en": "pouring damage",
+   "zh": "倾泻伤害",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "pouring damage",
+    "倾泻伤害"
+   ],
+   "note": "Slugger 描述",
+   "variants": []
+  },
+  {
+   "key": "printed",
+   "en": "printed (value)",
+   "zh": "印刷（数值）",
+   "category": "术语",
+   "type": "中文增补",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "medium",
+   "aliases": [
+    "印刷",
+    "printed"
+   ],
+   "note": "中文版将英文 'printed values' 括注独立成词条",
+   "variants": []
+  },
+  {
+   "key": "printed double-sided",
+   "en": "printed double-sided",
+   "zh": "双面印刷的",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "printed double-sided",
+    "双面印刷的"
+   ],
+   "note": "Forms 说明",
+   "variants": []
+  },
+  {
+   "key": "printed on both cards",
+   "en": "printed on both cards",
+   "zh": "两张卡牌上印刷的",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "printed on both cards",
+    "两张卡牌上印刷的"
+   ],
+   "note": "中文调整语序",
+   "variants": []
+  },
+  {
+   "key": "priority is tallied",
+   "en": "priority is tallied",
+   "zh": "计算速度",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "priority is tallied",
+    "计算速度"
+   ],
+   "note": "tally→计算",
+   "variants": []
+  },
+  {
+   "key": "priority order",
+   "en": "Priority Order",
+   "zh": "速度顺序",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p35",
+   "page_en": "35",
+   "confidence": "high",
+   "aliases": [
+    "速度顺序"
+   ],
+   "note": "按速度递减",
+   "variants": []
+  },
+  {
+   "key": "projectile",
+   "en": "projectile",
+   "zh": "飞行道具",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p8",
+   "page_en": "8",
+   "confidence": "medium",
+   "aliases": [
+    "projectile",
+    "飞行道具"
+   ],
+   "note": "示例技巧",
+   "variants": []
+  },
+  {
+   "key": "public information",
+   "en": "public information",
+   "zh": "公开信息",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "high",
+   "aliases": [
+    "public information",
+    "公开信息"
+   ],
+   "note": "信息公开原则",
+   "variants": []
+  },
+  {
+   "key": "pull",
+   "en": "Pull",
+   "zh": "拉动",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p28",
+   "page_en": "28",
+   "confidence": "high",
+   "aliases": [
+    "拉动",
+    "Pull"
+   ],
+   "note": "使对手接近，可越过你",
+   "variants": []
+  },
+  {
+   "key": "push",
+   "en": "Push",
+   "zh": "推动",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p28",
+   "page_en": "28",
+   "confidence": "high",
+   "aliases": [
+    "推动",
+    "Push"
+   ],
+   "note": "使对手远离",
+   "variants": []
+  },
+  {
+   "key": "quick backstep",
+   "en": "quick backstep",
+   "zh": "快速后撤",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p8",
+   "page_en": "8",
+   "confidence": "medium",
+   "aliases": [
+    "quick backstep",
+    "快速后撤"
+   ],
+   "note": "示例技巧",
+   "variants": []
+  },
+  {
+   "key": "quick, casual games",
+   "en": "quick, casual games",
+   "zh": "快速、休闲的游戏",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "quick, casual games",
+    "快速、休闲的游戏"
+   ],
+   "note": "Novice 适用场景",
+   "variants": []
+  },
+  {
+   "key": "recommended for",
+   "en": "recommended for",
+   "zh": "适合",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "recommended for",
+    "适合"
+   ],
+   "note": "Novice/Advanced 描述",
+   "variants": []
+  },
+  {
+   "key": "recycle",
+   "en": "Recycle",
+   "zh": "循环",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "循环",
+    "Recycle"
+   ],
+   "note": "八时点之一；亦为弃牌堆轮转机制",
+   "variants": []
+  },
+  {
+   "key": "recycling finishers",
+   "en": "Recycling Finishers",
+   "zh": "终结技的循环",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p24",
+   "page_en": "24",
+   "confidence": "high",
+   "aliases": [
+    "终结技循环"
+   ],
+   "note": "使用后跳弃牌堆循环",
+   "variants": []
+  },
+  {
+   "key": "regain",
+   "en": "Regain",
+   "zh": "回收",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "回收",
+    "Regain",
+    "回复"
+   ],
+   "note": "消耗区→供应区；生命处另译「回复」",
+   "variants": []
+  },
+  {
+   "key": "regain life",
+   "en": "Regain Life",
+   "zh": "回复生命",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "low",
+   "aliases": [
+    "回复",
+    "回收",
+    "Regain"
+   ],
+   "note": "Regain 在指示物处译「回收」",
+   "variants": []
+  },
+  {
+   "key": "regardless of their range",
+   "en": "regardless of their range",
+   "zh": "无论他与你的距离如何",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p36",
+   "page_en": "36",
+   "confidence": "medium",
+   "aliases": [
+    "regardless of their range",
+    "无论他与你的距离如何"
+   ],
+   "note": "「对手」是谁",
+   "variants": []
+  },
+  {
+   "key": "rely heavily on",
+   "en": "rely heavily on",
+   "zh": "严重依赖",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "high",
+   "aliases": [
+    "rely heavily on",
+    "严重依赖"
+   ],
+   "note": "Mage 描述",
+   "variants": []
+  },
+  {
+   "key": "reminders only",
+   "en": "reminders only",
+   "zh": "这些卡牌仅用于提示",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "reminders only",
+    "这些卡牌仅用于提示"
+   ],
+   "note": "Status Effect 说明",
+   "variants": []
+  },
+  {
+   "key": "represented by cards",
+   "en": "represented by cards",
+   "zh": "用状态效果牌来表示",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "medium",
+   "aliases": [
+    "represented by cards",
+    "用状态效果牌来表示"
+   ],
+   "note": "Status Effect 说明",
+   "variants": []
+  },
+  {
+   "key": "resistance to stun",
+   "en": "resistance to stun",
+   "zh": "对眩晕的抗性",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "high",
+   "aliases": [
+    "resistance to stun",
+    "对眩晕的抗性"
+   ],
+   "note": "韧性说明",
+   "variants": []
+  },
+  {
+   "key": "resisting disruption",
+   "en": "resisting disruption",
+   "zh": "抵抗干扰",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "resisting disruption",
+    "抵抗干扰"
+   ],
+   "note": "Slugger 描述",
+   "variants": []
+  },
+  {
+   "key": "respectively",
+   "en": "respectively",
+   "zh": "分别",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "respectively",
+    "分别"
+   ],
+   "note": "命中/伤害触发延迟说明",
+   "variants": []
+  },
+  {
+   "key": "respond to your opponent",
+   "en": "respond to your opponent",
+   "zh": "对你的对手做出反应",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "medium",
+   "aliases": [
+    "respond to your opponent",
+    "对你的对手做出反应"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "results of the hits",
+   "en": "results of the hits",
+   "zh": "命中结果如何",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "results of the hits",
+    "命中结果如何"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "retains this status",
+   "en": "retains this status",
+   "zh": "保留先手玩家牌",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p21",
+   "page_en": "21",
+   "confidence": "medium",
+   "aliases": [
+    "先手玩家牌",
+    "status"
+   ],
+   "note": "status 具体化为先手玩家牌",
+   "variants": []
+  },
+  {
+   "key": "retreat",
+   "en": "Retreat",
+   "zh": "后退",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p27",
+   "page_en": "27",
+   "confidence": "high",
+   "aliases": [
+    "后退",
+    "Retreat"
+   ],
+   "note": "远离对手",
+   "variants": []
+  },
+  {
+   "key": "retrieve",
+   "en": "retrieve",
+   "zh": "拿回",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p17",
+   "page_en": "17",
+   "confidence": "low",
+   "aliases": [
+    "拿回",
+    "retrieve",
+    "取回"
+   ],
+   "note": "弃牌堆2最先被拿回",
+   "variants": [
+    "取回"
+   ]
+  },
+  {
+   "key": "reveal",
+   "en": "Reveal",
+   "zh": "展示",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "展示",
+    "Reveal"
+   ],
+   "note": "八时点之一，先于速度结算",
+   "variants": []
+  },
+  {
+   "key": "reveal step",
+   "en": "Reveal Step",
+   "zh": "展示阶段",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p20",
+   "page_en": "20",
+   "confidence": "high",
+   "aliases": [
+    "展示阶段",
+    "Reveal Step"
+   ],
+   "note": "Step 在中文多译「阶段」",
+   "variants": []
+  },
+  {
+   "key": "reveal their actions together",
+   "en": "reveal their actions together",
+   "zh": "同时展示他们选择的行动",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "reveal their actions together",
+    "同时展示他们选择的行动"
+   ],
+   "note": "补「选择的」作定语",
+   "variants": []
+  },
+  {
+   "key": "reveals them simultaneously",
+   "en": "reveals them simultaneously",
+   "zh": "然后同时展示出来",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "high",
+   "aliases": [
+    "reveals them simultaneously",
+    "然后同时展示出来"
+   ],
+   "note": "初始设置时",
+   "variants": []
+  },
+  {
+   "key": "revenge reference",
+   "en": "Revenge Reference",
+   "zh": "复仇参考牌",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p13",
+   "page_en": "13",
+   "confidence": "high",
+   "aliases": [
+    "复仇参考牌",
+    "Revenge"
+   ],
+   "note": "队友被击败后加入",
+   "variants": []
+  },
+  {
+   "key": "rival",
+   "en": "rival",
+   "zh": "对手",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "rival",
+    "对手"
+   ],
+   "note": "single combat 语境",
+   "variants": []
+  },
+  {
+   "key": "select an attack",
+   "en": "select an attack",
+   "zh": "选择一种攻击",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "high",
+   "aliases": [
+    "select an attack",
+    "选择一种攻击"
+   ],
+   "note": "教学句",
+   "variants": []
+  },
+  {
+   "key": "self explanatory",
+   "en": "self explanatory",
+   "zh": "明白易懂",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "self explanatory",
+    "明白易懂"
+   ],
+   "note": "条件说明",
+   "variants": []
+  },
+  {
+   "key": "set",
+   "en": "Set",
+   "zh": "设置",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p18",
+   "page_en": "18",
+   "confidence": "high",
+   "aliases": [
+    "设置",
+    "Set"
+   ],
+   "note": "回合第一阶段",
+   "variants": []
+  },
+  {
+   "key": "set step",
+   "en": "Set Step",
+   "zh": "设置步骤",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "设置步骤"
+   ],
+   "note": "无手牌时弃牌堆再循环",
+   "variants": []
+  },
+  {
+   "key": "shared pool",
+   "en": "shared pool",
+   "zh": "公共堆",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "medium",
+   "aliases": [
+    "公共堆",
+    "shared pool"
+   ],
+   "note": "获得能量时从此拿取",
+   "variants": []
+  },
+  {
+   "key": "shield",
+   "en": "Shield",
+   "zh": "护盾图标",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "medium",
+   "aliases": [
+    "护盾",
+    "Shield"
+   ],
+   "note": "替代韧性数值",
+   "variants": []
+  },
+  {
+   "key": "simple abilities",
+   "en": "simple abilities",
+   "zh": "技能简单易懂",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "simple abilities",
+    "技能简单易懂"
+   ],
+   "note": "Novice 描述",
+   "variants": []
+  },
+  {
+   "key": "simultaneously and secretly",
+   "en": "simultaneously and secretly",
+   "zh": "双方玩家同时秘密执行",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p16",
+   "page_en": "16",
+   "confidence": "high",
+   "aliases": [
+    "simultaneously and secretly",
+    "双方玩家同时秘密执行"
+   ],
+   "note": "斗士初始设置",
+   "variants": []
+  },
+  {
+   "key": "single combat",
+   "en": "single combat",
+   "zh": "一决胜负",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "对决"
+   ],
+   "note": "概览句；非术语",
+   "variants": []
+  },
+  {
+   "key": "six standard bases",
+   "en": "six standard Bases",
+   "zh": "六个普通招式",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p8",
+   "page_en": "8",
+   "confidence": "medium",
+   "aliases": [
+    "six standard Bases",
+    "六个普通招式"
+   ],
+   "note": "standard→普通",
+   "variants": []
+  },
+  {
+   "key": "skip the trigger entirely",
+   "en": "skip the trigger entirely",
+   "zh": "必须完全跳过该触发",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "medium",
+   "aliases": [
+    "skip the trigger entirely",
+    "必须完全跳过该触发"
+   ],
+   "note": "条件不满足时",
+   "variants": []
+  },
+  {
+   "key": "skipping steps 1-3 above",
+   "en": "skipping steps 1-3 above",
+   "zh": "跳过上述步骤1-3",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p24",
+   "page_en": "24",
+   "confidence": "high",
+   "aliases": [
+    "skipping steps 1-3 above",
+    "跳过上述步骤1-3"
+   ],
+   "note": "终结技循环",
+   "variants": []
+  },
+  {
+   "key": "slugger",
+   "en": "Slugger",
+   "zh": "强攻型",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "强攻型",
+    "Slugger"
+   ],
+   "note": "原页图证：SLUGGER；非字面译",
+   "variants": []
+  },
+  {
+   "key": "space 0",
+   "en": "space 0",
+   "zh": "第0格",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p23",
+   "page_en": "23",
+   "confidence": "high",
+   "aliases": [
+    "第0格",
+    "space"
+   ],
+   "note": "玩家当前所在格",
+   "variants": []
+  },
+  {
+   "key": "spacing and positional setups",
+   "en": "spacing and positional setups",
+   "zh": "距离和阵地设置",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "spacing and positional setups",
+    "距离和阵地设置"
+   ],
+   "note": "Tactician 描述",
+   "variants": []
+  },
+  {
+   "key": "special materials",
+   "en": "special materials",
+   "zh": "特殊配件",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "配件",
+    "materials"
+   ],
+   "note": "materials 在规则书中统一作「配件」",
+   "variants": []
+  },
+  {
+   "key": "specific to fighters",
+   "en": "specific to fighters",
+   "zh": "特定的斗士所使用",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "medium",
+   "aliases": [
+    "specific to fighters",
+    "特定的斗士所使用"
+   ],
+   "note": "章节导语",
+   "variants": []
+  },
+  {
+   "key": "speed",
+   "en": "speed (in prose)",
+   "zh": "速度",
+   "category": "术语",
+   "type": "多词一译",
+   "page_zh": "p9",
+   "page_en": "8/9",
+   "confidence": "low",
+   "aliases": [
+    "速度",
+    "Priority",
+    "speed"
+   ],
+   "note": "正文 speed 与数值 Priority 同译「速度」；卡面 Priority 钦定「速度」，禁「先攻」",
+   "variants": []
+  },
+  {
+   "key": "spend",
+   "en": "Spend",
+   "zh": "支付",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "支付",
+    "Spend"
+   ],
+   "note": "供应区→消耗区",
+   "variants": []
+  },
+  {
+   "key": "spend life/counters",
+   "en": "Spend Life/Counters",
+   "zh": "支付生命／计数物",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "支付",
+    "Spend"
+   ],
+   "note": "不能支付最后一点生命",
+   "variants": []
+  },
+  {
+   "key": "standard duel",
+   "en": "standard duel",
+   "zh": "标准对决",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p7",
+   "page_en": "7",
+   "confidence": "high",
+   "aliases": [
+    "standard duel",
+    "标准对决"
+   ],
+   "note": "1v1",
+   "variants": []
+  },
+  {
+   "key": "standups",
+   "en": "Standups",
+   "zh": "立像",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p13",
+   "page_en": "13",
+   "confidence": "medium",
+   "aliases": [
+    "立像",
+    "Standup"
+   ],
+   "note": "斗士战场位置标记",
+   "variants": []
+  },
+  {
+   "key": "start",
+   "en": "Start",
+   "zh": "开始",
+   "category": "时点",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "开始",
+    "Start"
+   ],
+   "note": "八时点之一",
+   "variants": []
+  },
+  {
+   "key": "starting life",
+   "en": "starting life (typically 20)",
+   "zh": "初始生命(一般为20)",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "starting life (typically 20)",
+    "初始生命(一般为20)"
+   ],
+   "note": "Life 说明",
+   "variants": []
+  },
+  {
+   "key": "stat becomes x",
+   "en": "Stat becomes X",
+   "zh": "数值变为X",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "数值变为X",
+    "Stat"
+   ],
+   "note": "无视印刷值与所有修正",
+   "variants": []
+  },
+  {
+   "key": "stats",
+   "en": "stats",
+   "zh": "数值",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "high",
+   "aliases": [
+    "数值",
+    "stats"
+   ],
+   "note": "距离/威力/速度/韧性合计",
+   "variants": []
+  },
+  {
+   "key": "status card",
+   "en": "status card",
+   "zh": "玩家牌",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "medium",
+   "aliases": [
+    "玩家牌",
+    "status card"
+   ],
+   "note": "Active Player status card→先手玩家牌",
+   "variants": []
+  },
+  {
+   "key": "status effect",
+   "en": "Status Effect",
+   "zh": "状态效果",
+   "category": "卡类",
+   "type": "约定术语",
+   "page_zh": "p38",
+   "page_en": "38",
+   "confidence": "high",
+   "aliases": [
+    "状态效果"
+   ],
+   "note": "与「状态牌」区分",
+   "variants": []
+  },
+  {
+   "key": "stun immunity",
+   "en": "Stun Immunity",
+   "zh": "眩晕免疫",
+   "category": "关键词",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "眩晕免疫",
+    "Stun Immunity",
+    "🛡"
+   ],
+   "note": "护盾图标替代韧性，按0计",
+   "variants": []
+  },
+  {
+   "key": "styles",
+   "en": "Styles",
+   "zh": "风格",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p4",
+   "page_en": "4/8",
+   "confidence": "high",
+   "aliases": [
+    "风格",
+    "Style"
+   ],
+   "note": "红色牌背；与招式配对",
+   "variants": []
+  },
+  {
+   "key": "super/ultra reference",
+   "en": "Super/Ultra Reference",
+   "zh": "超级／终极参考牌",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p13",
+   "page_en": "13",
+   "confidence": "high",
+   "aliases": [
+    "超级",
+    "终极",
+    "参考牌"
+   ],
+   "note": "多人模式劣势方使用",
+   "variants": []
+  },
+  {
+   "key": "support combat",
+   "en": "support combat",
+   "zh": "运用…进行战斗",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "support combat",
+    "运用…进行战斗"
+   ],
+   "note": "class 用途",
+   "variants": []
+  },
+  {
+   "key": "switch",
+   "en": "Switch",
+   "zh": "变招",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p8",
+   "page_en": "8/12",
+   "confidence": "high",
+   "aliases": [
+    "变招",
+    "Switch"
+   ],
+   "note": "所有斗士共用的风格",
+   "variants": []
+  },
+  {
+   "key": "switch style",
+   "en": "Switch Style",
+   "zh": "变招风格",
+   "category": "卡类",
+   "type": "约定术语",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "变招风格",
+    "Switch Style"
+   ],
+   "note": "发动终结技或生成能量",
+   "variants": []
+  },
+  {
+   "key": "tactician",
+   "en": "Tactician",
+   "zh": "战术型",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "战术型",
+    "Tactician"
+   ],
+   "note": "原页图证：TACTICIAN",
+   "variants": []
+  },
+  {
+   "key": "take force",
+   "en": "Take Force",
+   "zh": "最后拿取能量",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p18",
+   "page_en": "18",
+   "confidence": "medium",
+   "aliases": [
+    "Take Force",
+    "最后拿取能量"
+   ],
+   "note": "循环阶段",
+   "variants": []
+  },
+  {
+   "key": "targeted fighters",
+   "en": "targeted fighters",
+   "zh": "触发这项效果的斗士",
+   "category": "术语",
+   "type": "中文漏译/偏移",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "low",
+   "aliases": [
+    "回复生命",
+    "targeted"
+   ],
+   "note": "英文为 targeted fighters，中文收窄为触发者；裁定以中文为准",
+   "variants": []
+  },
+  {
+   "key": "targeting attacks / triggers",
+   "en": "Targeting Attacks / Triggers",
+   "zh": "攻击的目标／触发的目标",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p33",
+   "page_en": "33",
+   "confidence": "high",
+   "aliases": [
+    "目标",
+    "targeting"
+   ],
+   "note": "「对手」在多人中按最近敌人判定",
+   "variants": []
+  },
+  {
+   "key": "teaching others",
+   "en": "teaching others",
+   "zh": "进行教学",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "medium",
+   "aliases": [
+    "teaching others",
+    "进行教学"
+   ],
+   "note": "Novice 适用场景",
+   "variants": []
+  },
+  {
+   "key": "teams share force",
+   "en": "Teams Share Force",
+   "zh": "团队共享能量",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p33",
+   "page_en": "33",
+   "confidence": "high",
+   "aliases": [
+    "团队共享能量"
+   ],
+   "note": "全员共享能量池",
+   "variants": []
+  },
+  {
+   "key": "teleport",
+   "en": "Teleport",
+   "zh": "瞬移",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p29",
+   "page_en": "29",
+   "confidence": "high",
+   "aliases": [
+    "瞬移",
+    "Teleport"
+   ],
+   "note": "不进入中间格",
+   "variants": []
+  },
+  {
+   "key": "teleport is shorthand for",
+   "en": "Teleport is shorthand for",
+   "zh": "瞬移是…的简称",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p29",
+   "page_en": "29",
+   "confidence": "medium",
+   "aliases": [
+    "Teleport is shorthand for",
+    "瞬移是…的简称"
+   ],
+   "note": "瞬移定义",
+   "variants": []
+  },
+  {
+   "key": "then and only then",
+   "en": "Then and only then",
+   "zh": "(仅)在那个时间点",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "medium",
+   "aliases": [
+    "Then and only then",
+    "(仅)在那个时间点"
+   ],
+   "note": "中文补「仅」",
+   "variants": []
+  },
+  {
+   "key": "then continue as normal",
+   "en": "then continue as normal",
+   "zh": "然后照常继续进行",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p20",
+   "page_en": "20",
+   "confidence": "high",
+   "aliases": [
+    "then continue as normal",
+    "然后照常继续进行"
+   ],
+   "note": "激斗流程",
+   "variants": []
+  },
+  {
+   "key": "they become stunned",
+   "en": "they become stunned",
+   "zh": "就会被眩晕",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p22",
+   "page_en": "22",
+   "confidence": "high",
+   "aliases": [
+    "they become stunned",
+    "就会被眩晕"
+   ],
+   "note": "眩晕判定",
+   "variants": []
+  },
+  {
+   "key": "throw a heavy punch",
+   "en": "throw a heavy punch",
+   "zh": "挥出一记重拳",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p8",
+   "page_en": "8",
+   "confidence": "medium",
+   "aliases": [
+    "throw a heavy punch",
+    "挥出一记重拳"
+   ],
+   "note": "示例技巧",
+   "variants": []
+  },
+  {
+   "key": "tiebreak",
+   "en": "tiebreak",
+   "zh": "破局",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p33",
+   "page_en": "33",
+   "confidence": "low",
+   "aliases": [
+    "破局",
+    "tiebreak"
+   ],
+   "note": "英文动词，中文作名词术语",
+   "variants": []
+  },
+  {
+   "key": "tiebreaker",
+   "en": "tiebreaker",
+   "zh": "破局",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p21",
+   "page_en": "21",
+   "confidence": "high",
+   "aliases": [
+    "破局",
+    "tiebreaker",
+    "▲"
+   ],
+   "note": "▲标记；非「决胜/先攻」",
+   "variants": []
+  },
+  {
+   "key": "time over",
+   "en": "Time Over",
+   "zh": "超时",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p25",
+   "page_en": "25",
+   "confidence": "high",
+   "aliases": [
+    "超时",
+    "Time Over"
+   ],
+   "note": "能量堆空后的最终回合",
+   "variants": []
+  },
+  {
+   "key": "timing",
+   "en": "timing",
+   "zh": "时间点",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p6",
+   "page_en": "6",
+   "confidence": "high",
+   "aliases": [
+    "时间点",
+    "timing"
+   ],
+   "note": "时点封闭集的「时间点」字段",
+   "variants": []
+  },
+  {
+   "key": "tinkerer",
+   "en": "Tinkerer",
+   "zh": "巧匠型",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p5",
+   "page_en": "5",
+   "confidence": "medium",
+   "aliases": [
+    "巧匠型",
+    "Tinkerer"
+   ],
+   "note": "原页图证：TINKERER",
+   "variants": []
+  },
+  {
+   "key": "to balance the odds",
+   "en": "to balance the odds",
+   "zh": "来平衡游戏",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p34",
+   "page_en": "34",
+   "confidence": "medium",
+   "aliases": [
+    "to balance the odds",
+    "来平衡游戏"
+   ],
+   "note": "团队初始设置",
+   "variants": []
+  },
+  {
+   "key": "tokens are always circular",
+   "en": "Tokens are always circular",
+   "zh": "指示物都是圆形的",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "Tokens are always circular",
+    "指示物都是圆形的"
+   ],
+   "note": "形状区分",
+   "variants": []
+  },
+  {
+   "key": "trash",
+   "en": "Trash (token/counter)",
+   "zh": "移除",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "移除",
+    "Trash"
+   ],
+   "note": "放回游戏盒；卡片/标记物同样译「移除」",
+   "variants": []
+  },
+  {
+   "key": "trash any excess",
+   "en": "trash any excess",
+   "zh": "移除超出的能量",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p24",
+   "page_en": "24",
+   "confidence": "low",
+   "aliases": [
+    "移除",
+    "trash",
+    "trash any excess",
+    "则移除超出的能量"
+   ],
+   "note": "超过 10 能量时",
+   "variants": [
+    "则移除超出的能量"
+   ]
+  },
+  {
+   "key": "trashing 2 force",
+   "en": "trashing 2 Force",
+   "zh": "支付能量计数物／移除2能量",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p12",
+   "page_en": "12/19",
+   "confidence": "low",
+   "aliases": [
+    "trash",
+    "支付",
+    "移除",
+    "能量"
+   ],
+   "note": "正文作「支付」、卡图与投注段作「移除」",
+   "variants": []
+  },
+  {
+   "key": "triggered effect",
+   "en": "Triggered Effect",
+   "zh": "触发效果（触发）",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p38",
+   "page_en": "38",
+   "confidence": "high",
+   "aliases": [
+    "触发效果",
+    "触发"
+   ],
+   "note": "中文索引简作「触发」",
+   "variants": []
+  },
+  {
+   "key": "typical game rules",
+   "en": "typical game rules",
+   "zh": "默认游戏规则",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p10",
+   "page_en": "10",
+   "confidence": "medium",
+   "aliases": [
+    "默认规则"
+   ],
+   "note": "typical→默认",
+   "variants": []
+  },
+  {
+   "key": "unique abilities and tactics",
+   "en": "unique abilities and tactics",
+   "zh": "特有技能和战术",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "medium",
+   "aliases": [
+    "unique abilities and tactics",
+    "特有技能和战术"
+   ],
+   "note": "tactics→战术",
+   "variants": []
+  },
+  {
+   "key": "unique ability",
+   "en": "Unique Ability (UA)",
+   "zh": "特有技能（特技）",
+   "category": "卡类",
+   "type": "约定术语",
+   "page_zh": "p4",
+   "page_en": "4/10",
+   "confidence": "high",
+   "aliases": [
+    "UA",
+    "特技",
+    "特有技能牌"
+   ],
+   "note": "简称「特技」；角色卡类与术语以此为准",
+   "variants": []
+  },
+  {
+   "key": "unique base",
+   "en": "Unique Base",
+   "zh": "独有招式",
+   "category": "卡类",
+   "type": "约定术语",
+   "page_zh": "p8",
+   "page_en": "8/10",
+   "confidence": "high",
+   "aliases": [
+    "独有招式",
+    "Unique Base",
+    "专属招式"
+   ],
+   "note": "非「专属招式」通用写法见项目规范",
+   "variants": []
+  },
+  {
+   "key": "unoccupied space",
+   "en": "unoccupied space",
+   "zh": "未占据格",
+   "category": "术语",
+   "type": "中文增补",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "medium",
+   "aliases": [
+    "未占据格",
+    "unoccupied"
+   ],
+   "note": "英文 v4.2 p31 与索引均无此条；中文版独有",
+   "variants": []
+  },
+  {
+   "key": "use",
+   "en": "Use (a token)",
+   "zh": "使用",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "使用",
+    "Use"
+   ],
+   "note": "获得固有效果后移入消耗区",
+   "variants": []
+  },
+  {
+   "key": "used up",
+   "en": "used up",
+   "zh": "消耗",
+   "category": "术语",
+   "type": "一词多译",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "low",
+   "aliases": [
+    "消耗",
+    "used up"
+   ],
+   "note": "英文 special 括注；中文沿用「消耗」",
+   "variants": []
+  },
+  {
+   "key": "using them is optional",
+   "en": "Using them is optional",
+   "zh": "是否使用它们是可选的",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p13",
+   "page_en": "13",
+   "confidence": "medium",
+   "aliases": [
+    "Using them is optional",
+    "是否使用它们是可选的"
+   ],
+   "note": "多人仍推荐",
+   "variants": []
+  },
+  {
+   "key": "usually it doesn't matter",
+   "en": "Usually it doesn't matter",
+   "zh": "一般而言这无关紧要",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p22",
+   "page_en": "22",
+   "confidence": "high",
+   "aliases": [
+    "Usually it doesn't matter",
+    "一般而言这无关紧要"
+   ],
+   "note": "后手攻击",
+   "variants": []
+  },
+  {
+   "key": "vast world of indines",
+   "en": "vast World of Indines",
+   "zh": "因甸斯世界",
+   "category": "术语",
+   "type": "中文漏译/偏移",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "low",
+   "aliases": [
+    "vast World of Indines",
+    "因甸斯世界"
+   ],
+   "note": "vast 未译出；专名沿用项目译名",
+   "variants": []
+  },
+  {
+   "key": "vulnerable",
+   "en": "Vulnerable",
+   "zh": "脆弱",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "脆弱",
+    "Vulnerable"
+   ],
+   "note": "无视护甲与韧性；非「虚弱」",
+   "variants": []
+  },
+  {
+   "key": "watermark",
+   "en": "Watermark",
+   "zh": "水印",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p9",
+   "page_en": "9",
+   "confidence": "high",
+   "aliases": [
+    "水印",
+    "Watermark"
+   ],
+   "note": "中文版用「4」符号；英文版用「●+三字母」，属版式差异",
+   "variants": []
+  },
+  {
+   "key": "wins the tie",
+   "en": "wins the tie",
+   "zh": "赢得平手",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p21",
+   "page_en": "21",
+   "confidence": "medium",
+   "aliases": [
+    "平手",
+    "tie"
+   ],
+   "note": "与「激斗」互斥",
+   "variants": []
+  },
+  {
+   "key": "wisps",
+   "en": "Wisps",
+   "zh": "魂奴",
+   "category": "术语",
+   "type": "意译改写",
+   "page_zh": "p29",
+   "page_en": "29",
+   "confidence": "medium",
+   "aliases": [
+    "魂奴",
+    "Wisp"
+   ],
+   "note": "维基尔配件，音意兼顾",
+   "variants": []
+  },
+  {
+   "key": "x",
+   "en": "X (Range)",
+   "zh": "X（距离）",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p38",
+   "page_en": "38",
+   "confidence": "high",
+   "aliases": [
+    "X",
+    "距离"
+   ],
+   "note": "距离栏特殊值",
+   "variants": []
+  },
+  {
+   "key": "you resist the stun",
+   "en": "you resist the Stun",
+   "zh": "你就能抵抗眩晕",
+   "category": "术语",
+   "type": "直译一致",
+   "page_zh": "p22",
+   "page_en": "22",
+   "confidence": "high",
+   "aliases": [
+    "you resist the Stun",
+    "你就能抵抗眩晕"
+   ],
+   "note": "韧性说明",
+   "variants": []
+  },
+  {
+   "key": "you/opponent is stunned",
+   "en": "You/Opponent is Stunned",
+   "zh": "你／对手被眩晕",
+   "category": "术语",
+   "type": "约定术语",
+   "page_zh": "p31",
+   "page_en": "31",
+   "confidence": "high",
+   "aliases": [
+    "被眩晕",
+    "Stunned"
+   ],
+   "note": "穿护甲韧性，不穿眩晕免疫",
+   "variants": []
+  }
+ ]
+}

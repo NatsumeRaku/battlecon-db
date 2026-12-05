@@ -1,0 +1,560 @@
+﻿id,en,zh,type,page_zh,page_en,note
+007,powers no other fighter has,与众不同,中文漏译/偏移,p4,4,中文 A 册未译出该从句，仅保留「与众不同」
+013,Novice / Intermediate / Advanced,初级／中级／高级,约定术语,p4,4,UA 复杂度分级，非强度分级
+033,held Frost / Frost Counters,拥有冰霜／冰霜计数物,意译改写,p6,6,held→拥有
+040,Range / Power / Priority / Guard,距离／威力／速度／韧性,约定术语,p9,9,四项数值钦定译名；Priority 禁「先攻」
+048,primarily for the benefit of your opponent,以便你的对手速查之用,意译改写,p11,11,参考牌用途
+055,Force that you trash ... is never returned,（中文未译出「永不返回」）,中文漏译/偏移,p12,12,中文 p14 以「移除=放回游戏盒」定义为准；中文优先
+057,form the clock for a duel,用作对决的计时器,意译改写,p12,12,固定表达
+063,Supply Area / Depletion Area,供应区／消耗区,约定术语,p14,14,指示物与计数物的两个区域
+072,Place / Shift / Withdraw / Trash (marker),放置／转移／撤回／移除,约定术语,p15,15,标记物四操作钦定译名
+080,Power Up! / Defense Up! / Speed Up!,威力强化！／韧性强化！／速度强化！,意译改写,p17,17,Defense→韧性，非「防御强化」
+100,the remaining player,存活玩家,意译改写,p23,23,生命归零时立即结束
+101,second (outermost) Discard Pile,弃牌堆2（最远的弃牌堆）,意译改写,p24,24,outermost→最远
+107,past the edges of the arena,越过战场边缘,约定术语,p26,26,arena→战场
+109,moving under your own power,被你自己的能力移动,意译改写,p26,26,「移动过/不能移动」判定包含被移动
+158,When ... / Whenever ...,当…时／每当,约定术语,p35,35,「当」一次、「每当」多次；英文索引仅列 When
+160,Super Fighters / Ultra Fighters,超级斗士／终极斗士,约定术语,p37,37,2v1 / 3v1 劣势方
+168,Organized Play / Online Play,（中文版未载）,中文漏译/偏移,—,39,中文版 p39 为版权页，未译英文版推广页
+170,take on the role of,扮演,意译改写,p3,3,游戏概览句
+179,whether ... will land,能否命中,约定术语,p3,3,land 统一译「命中」
+181,Knock out your opponent to win,击倒你的对手来赢取胜利,约定术语,p3,3,knock out 译「击倒」
+184,rated according to its complexity,根据复杂度进行分级,意译改写,p4,4,UA 分级依据
+191,duels between two experienced players,富有经验的玩家之间的对决,意译改写,p4,4,Advanced 适用场景
+196,what cards you have access to,你能用到哪些卡牌,意译改写,p4,4,教学句
+197,what your opponent can and can't do,对手能做什么，不能做什么,直译一致,p4,4,教学句
+198,Use their limitations to your advantage,利用这些限制来让自己取得优势,意译改写,p4,4,教学句
+205,put opponents at a disadvantage,致使对手处于不利局面,意译改写,p5,5,Tactician 描述
+206,Draw power from technical abilities,从技能中汲取力量,意译改写,p5,5,Mage 描述
+211,Force the opponent to play around your answers,迫使对手的行动如你所愿,意译改写,p5,5,Disruptor 描述，大幅意译
+213,"consistent, well-rounded attacks",稳定而全面的攻击,意译改写,p5,5,Brawler 描述
+214,landing hits to inflict statuses,通过命中来施加负面状态,意译改写,p5,5,Brawler 描述；中文补「负面」
+217,stacking multiple buffs or triggers,叠加多种增益或触发效果,意译改写,p5,5,buffs→增益，项目术语
+219,no bearing on their strength,与其强度无关,意译改写,p5,5,类型/复杂度与强度无关
+221,balanced to deal with others,不同类型斗士之间也是平衡的,意译改写,p5,5,教学句
+222,resonates with your personal play style,与你的个人游戏风格产生共鸣,意译改写,p5,5,教学句
+223,bound to a specific fighter,与一名特定斗士绑定,意译改写,p5,5,kit 说明
+224,cannot be mixed and matched,不能与其他斗士混用,意译改写,p5,5,kit 说明
+225,carried out all at once,立即全部发动,意译改写,p6,6,触发效果说明
+228,the same timing,同一时间点,直译一致,p6,6,多触发结算顺序
+229,in the order they choose,按照该玩家所选的顺序,意译改写,p6,6,中文补「该玩家」
+230,flip over their Attack Pairs,翻开他们的攻击组合,直译一致,p6,6,展示时点定义
+232,just before a fighter's own attack,就在一名斗士自己的攻击前,意译改写,p6,6,前置时点
+233,deals 1 or more damage,造成至少1点伤害,意译改写,p6,6,伤害时点触发条件
+235,regardless of whether the attack hit or missed,无论这次攻击是否命中,意译改写,p6,6,后置时点；missed 并入「是否命中」
+236,after all attacks are finished resolving,在所有攻击结算完成后,意译改写,p6,6,结束时点
+237,just before players pick up the cards,就在玩家们…拿取卡牌前,意译改写,p6,6,循环时点
+243,When the opponent moves,当对手移动时,约定术语,p6,6,「当」只触发一次
+244,Whenever the opponent would advance,每当对手将要前进,约定术语,p6,6,「每当」可多次；would→将要
+248,at the exact same moment,在同一时间点,意译改写,p6,6,同时触发结算顺序
+251,conditions attached after the timing,时间点后附加条件,意译改写,p6,6,条件句格式
+255,only consider events that happened during this beat,只考虑本回合中所发生的事件,意译改写,p7,7,条件判定时点
+261,may choose to perform them or not,可以选择是否执行,意译改写,p7,7,可选触发
+262,move to the next timing,进入下一个时间点,直译一致,p7,7,触发流程
+266,at every moment throughout the duel,在整个对决过程中随时,意译改写,p7,7,教学句
+268,reduce the opponent's life to zero,将对手的生命减少到0,直译一致,p7,7,击败条件
+271,all members of a team win,玩家团队共同获胜,意译改写,p7,7,多人胜利条件
+278,Grasp / Drive / Strike / Shot / Burst / Dodge,抓投／猛冲／强袭／射击／轰击／闪避,约定术语,p8,8,六基础招式钦定译名
+279,bring at least one Unique Base to their kit,还会有至少一个独有招式,意译改写,p8,8,kit→套件
+280,Styles encapsulate how a fighter attacks,风格概括了一名斗士的攻击方式,意译改写,p8,8,章句
+281,"personal Styles alter the power, speed, and range",威力、速度和距离也会由于个人风格而发生不同变化,意译改写,p8,8,speed 在正文译「速度」
+282,unique to the fighter who owns them,大多数斗士的风格是独有的,意译改写,p8,8,中文补「大多数」
+283,with the exception of Switch,但是所有斗士共有的变招例外,意译改写,p8,8,中文补「所有斗士共有」
+286,sum of both cards' matching stats,两张卡牌的对应数值之和,直译一致,p9,9,攻击数值计算
+287,Add minimum and maximum Range separately,把最小距离和最大距离分别相加,直译一致,p9,9,距离加法
+288,treat that single number as both a minimum and maximum,将这项数值同时视为最小距离和最大距离,直译一致,p9,9,距离加法特例
+290,how much damage will be dealt,将造成多少伤害,直译一致,p9,9,威力说明
+291,determines whose attack executes first,决定了在一个回合中先结算谁的攻击,意译改写,p9,9,速度说明；execute→结算
+293,potentially hitting and stunning the opponent,有机会在对手命中你之前先命中并眩晕他,意译改写,p9,9,速度说明
+298,exclusive to a particular fighter,只能被一名特定斗士使用,意译改写,p9,9,名签说明
+299,otherwise the type of card will be detailed here,卡牌的类别也会在这里标出,意译改写,p9,9,名签说明
+300,which game and which edition,来自于哪款游戏的哪个版本,意译改写,p9,9,水印说明
+302,supersede any typical game rules,取代默认游戏规则,意译改写,p10,10,typical→默认，项目术语
+303,"new materials such as Tokens, Markers, or Counters",新配件（例如指示物、标记物或计数物）,意译改写,p10,10,materials→配件
+304,keep track of their varied states,记录各种状态,意译改写,p10,10,配件用途
+306,any extra materials provided,其提供的任何额外配件,意译改写,p10,10,materials→配件
+308,put these materials into play before a duel begins,在对决开始之前把这些配件加入游戏,意译改写,p10,10,UA 设置
+311,complete border around the edge,卡牌上的边框是完整的,意译改写,p11,11,与风格区分
+312,not half of an Attack Pair,无法组成攻击组合,意译改写,p11,11,终结技说明
+313,replaces the entire Attack Pair,取代整个攻击组合,直译一致,p11,11,终结技说明
+314,not modified by a Style or Base,不会被风格或招式修正,直译一致,p11,11,终结技说明
+315,select which Finisher they wish to use,选择他们想要使用终结技的哪一面,意译改写,p11,11,初始设置时选面
+317,Reference cards detail your fighter's Styles and Bases,参考牌上详细列出了你的斗士的风格和招式,直译一致,p11,11,参考牌说明
+319,track this by looking at the colors,通过查看…颜色来推算,意译改写,p11,11,参考牌用途，已有条目另录
+321,viewed by any player at any time,任何玩家都可以在任何时候查看,直译一致,p11,11,信息公开原则
+322,face-down during the Set Phase,在设置阶段面朝下放置攻击组合时,意译改写,p11,11,唯一例外
+323,a resource used during ante,一种用于在投注阶段中强化你数值的资源,意译改写,p12,12,Force 说明
+325,All fighters are able to use the three Overloads,所有斗士都能使用三种超载,中文漏译/偏移,p12,12,中文 p12 正文以「激活超载需要支付能量计数物」起首，省译本句
+326,each Overload can only be used once per beat,每个回合只能使用每个超载板块各一次,意译改写,p12,12,中文 p12 未译，p19 投注段补全
+327,Use the Overload Tiles to track,（中文未译出）,中文漏译/偏移,p12,12,中文规则书 p12 省略；p18 流程图作「超载指示物」
+328,Once the pile is empty,当能量计数物堆为空时,直译一致,p12,12,对决计时
+329,the game will end after the next beat,游戏会在下个回合结束后结束,直译一致,p12,12,对决计时
+330,Whenever a fighter gains Force for any reason,每当一名斗士因任何原因而获得能量时,直译一致,p12,12,Force 获取
+331,comes out of this shared pool,就从公共能量计数物堆中拿取,意译改写,p12,12,shared pool 另译「公共堆」
+332,Life Counters are useful for tracking your life,生命计数物用来记录你的生命,意译改写,p12,12,Life 说明
+334,Remove them from the game when you take damage,当你受到伤害时，就把它们移出游戏,直译一致,p12,12,Life 说明
+335,tracks their position on the board,用来记录他们在战场中位置的立像,意译改写,p13,13,Standup 定义
+336,Two standups can never exist in the same space,两个立像永远不能在战场中同处一格,意译改写,p13,13,立像规则
+337,These Status cards can be used to track,这些状态牌可以用来记录,意译改写,p13,13,Active/Reactive 说明
+339,especially handy in multiplayer games,在多人模式中使用它们会非常方便,意译改写,p13,13,Active/Reactive 说明
+340,give extra bonuses to the lone player,为单人玩家提供额外强化,意译改写,p13,13,bonuses→强化
+341,surviving player gains when their teammate is defeated,队友被击败时幸存玩家获得的强化,意译改写,p13,13,Revenge 说明
+343,come with them based on their Unique Abilities,根据他们的特技来配备,意译改写,p14,14,章节导语
+344,Terms used to describe the movement of these pieces,用于描述这些配件移动的术语,直译一致,p14,14,章节导语
+345,Players have a Supply Area and a Depletion Area,玩家有一个供应区和一个消耗区,直译一致,p14,14,Token 说明
+346,When a Token is used or spent,当使用或支付一个指示物时,直译一致,p14,14,Token 说明
+348,Counters have no innate effects,计数物本身没有效果,直译一致,p14,14,Counter 说明
+349,They exist only to keep track of resources,它们只用来记录资源,直译一致,p14,14,Counter 说明
+350,gained and spent through other game effects,通过游戏中的其他效果来获得或支付,直译一致,p14,14,Counter 说明
+352,If not otherwise stated,如果没有额外说明,意译改写,p14,14,配件初始位置
+353,Move the specified Token/Counter from Depletion to your Supply,将指定的指示物/计数物从消耗区移动到你的供应区,直译一致,p14,14,Regain 定义
+354,"When Force is gained, it always comes from the shared pool",当获得能量时，总是从公共堆中拿取,意译改写,p14,14,Force 特例
+355,Usually spending happens in conjunction with some other effect on a card,支付通常是和卡牌上的一些其他效果一起发生的,意译改写,p14,14,Spend 说明
+356,Gain the innate effect printed on the Token,获得印刷在指示物上的固有效果,直译一致,p14,14,Use 定义
+357,Return the specified Token/Counter from wherever it is to the box,将指定的指示物/计数物(无论在哪)放回游戏盒,直译一致,p14,14,Trash 定义
+358,removing it from the game,将其移出游戏,直译一致,p14,14,Trash 定义
+359,When Trashing Force,当移除能量时,约定术语,p14,14,Trash→移除
+360,always trash from your own Supply,总是移除己方供应区中的能量,意译改写,p14,14,Trash Force 特例
+361,Markers will interfere with a fighter's movement,标记物会妨碍斗士的移动,直译一致,p14,14,Marker 说明（中文 p14 段落与英文 p15 对应）
+362,Most bonuses to fighters last only for the current beat,大多数对斗士的强化都只会持续到当前回合结束为止,意译改写,p14,14,Status Effect 说明
+365,can be put into play as a reminder,加入到游戏中以提示你拥有一个特定的状态,意译改写,p14,14,Status Effect 说明
+366,"to help you remember which Style, Base, or Finisher generated the effect",用来提示是哪张风格、招式或终结技牌产生了这个效果,意译改写,p14,14,Status Effect 说明
+368,have no inherent effects beyond those printed on the cards that generated them,除了产生它们的卡牌上所印的效果以外，它们本身没有效果,意译改写,p14,14,Status Effect 说明
+369,"Markers may be on the board, like standups",标记物可以像立像一样放置到战场上,意译改写,p15,15,Marker 说明
+370,do not usually interfere with a fighter's movement,但一般不会妨碍斗士的移动,直译一致,p15,15,Marker 说明
+371,A fighter's UA will explain how to set up any Markers,斗士的特技会解释如何设置他拥有的任何标记物,意译改写,p15,15,Marker 说明
+372,"Typically, multiple Markers with the same name cannot occupy the same space",通常，相同名称的多个标记物不能位于同一格,意译改写,p15,15,Marker 说明
+373,Put the specified Marker from your supply or from the board (your choice),将指定的标记物从你的供应区或战场上(由你选择)放到指定格,直译一致,p15,15,Place 定义
+374,"If no restriction is specified, place anywhere",如果没有说明限制，那么放到哪一格都没问题,意译改写,p15,15,Place 定义
+375,Shift - Move the specified Marker a number of spaces indicated in either direction,转移 - 将指定的标记物向朝任一方向移动一定数量的格,意译改写,p15,15,Shift 定义
+376,Withdraw - Return the specified Marker from the board to your supply,撤回 - 将指定的标记物从战场上放回你的供应区,直译一致,p15,15,Withdraw 定义
+377,Some fighters possess special cards with 2 states,某些斗士拥有具备2种状态的特殊卡牌,直译一致,p15,15,Special Cards 说明
+378,"While active, they apply their effects to all of a fighter's attacks",在生效时，特殊卡牌的效果会作用于斗士的所有攻击,意译改写,p15,15,Special Cards 说明
+379,Any stats on these cards are also applied,特殊卡牌上的任何数值也会作用于斗士的攻击,意译改写,p15,15,Special Cards 说明
+380,"Activate - Turn a card face-up, making it active",激活 - 将一张卡牌翻到面朝上，使其生效,直译一致,p15,15,Activate 定义
+381,"Deactivate - Turn a card face-down, making it inactive",停用 - 将一张卡牌翻到面朝下，使其失效,直译一致,p15,15,Deactivate 定义
+382,Active - A face-up card is active,生效 - 面朝上的卡牌生效,直译一致,p15,15,状态定义
+383,Inactive - A face-down card is inactive,失效 - 面朝下的卡牌失效,直译一致,p15,15,状态定义
+384,"Forms are Special Cards that describe a persistent state, stance, or mode",形态是一种描述斗士的持续状态、姿态或模式的特殊卡牌,意译改写,p15,15,Forms 定义
+386,activating a Form causes any other Form to become deactivated,激活一种形态就会使任何其他形态失效,意译改写,p15,15,Forms 说明
+388,activating one side automatically deactivates the other,显示激活的一面就会自动停用另一面,意译改写,p15,15,Forms 说明
+389,"Become - Turn the Form face-up, activating it",变为 - 将对应的形态翻到面朝上(激活),直译一致,p15,15,Become 定义
+390,Turn any other Forms on this fighter face-down,将这名斗士的任何其他形态翻到面朝下(停用),直译一致,p15,15,Become 定义
+391,You cannot 'become' a form if you are already in that form,"如果你已经处于某个形态，就不能再""变为""这个形态",直译一致,p15,15,Become 定义
+392,Each player chooses one fighter,每名玩家选择一名斗士,直译一致,p16,16,斗士选择
+393,"take all of that fighter's Styles, Unique Base, and a Switch Style card",拿取这名斗士的所有风格牌、招式牌、特有技能牌、变招风格牌,意译改写,p16,16,中文补「特有技能牌」
+394,to form a starting hand,作为起始手牌,意译改写,p16,16,斗士选择
+395,their fighter uses and place them into play as specified,按照斗士特技上的说明将它们加入游戏,意译改写,p16,16,斗士选择
+396,Both players also take a complete set of Bases,双方玩家再分别拿取一整套招式,意译改写,p16,16,斗士选择
+397,Each fighter has a Reference Card that details their Styles and Bases,每名斗士都有一组参考牌，详细说明其风格和招式,意译改写,p16,16,斗士选择
+398,Trade Reference Cards with your opponent,与对手交换参考牌,直译一致,p16,16,斗士选择
+399,so you have an idea of what their capabilities are,这样你们就能知道彼此的能力了,意译改写,p16,16,斗士选择
+400,Fighters' complete kits are listed in the Character & Story Guide,"斗士的套件内容会列在""角色与故事指南""中",直译一致,p16,16,kit 说明
+401,The name of the fighter a card belongs to is listed in the bottom left,每张卡牌所属的斗士名字列于卡牌的左下角,意译改写,p16,16,名签位置
+402,either face-up (active) or face-down (inactive),面朝上(生效)或面朝下(失效)放置,直译一致,p16,16,特殊卡设置
+403,as indicated by the fighter's setup instructions,根据斗士的初始设置说明,直译一致,p16,16,特殊卡设置
+404,anything that doesn't start in your discard piles starts in your hand,所有在游戏开始时不在弃牌堆中的卡牌都在你的手中,意译改写,p16,16,起始手牌
+405,Keep your fighter's UA card handy,便于你随时参考自己的初始设置及特有技能,意译改写,p16,16,初始设置
+406,Status cards may come into play during the duel,状态牌可能会在对决过程中加入游戏,意译改写,p16,16,初始设置
+407,Keep them with your reference cards until they're needed,将它们与你的参考牌放在一起，直到需要使用它们为止,意译改写,p16,16,初始设置
+408,Boards may look different from game to game,每款游戏的战场看起来可能会有些许不同,意译改写,p16,16,战场设置
+409,but their basic layout is the same,但基本布局是相同的,直译一致,p16,16,战场设置
+410,Perform any Setup steps listed on your UA card,同时秘密执行自己斗士的特技上所述的初始设置步骤,意译改写,p16,16,斗士初始设置
+412,choose and reveal one side of your Finisher,选择终结技的一面，然后双方同时展示,意译改写,p16,16,斗士初始设置
+413,Set it to the side of the board with the chosen side face up,将它以你所选择的那一面朝上，放到战场一侧,意译改写,p16,16,斗士初始设置
+414,Place standups on the third and fifth spaces respectively,将立像分别放到第3格和第5格,直译一致,p17,17,战场初始设置
+415,so that each fighter is on its owner's left hand side of the board,让每名斗士位于其所有者的战场左手边的位置,意译改写,p17,17,战场初始设置
+416,"Use the Life Counters to track life, starting with 20 life per fighter",使用生命计数物来记录生命，每名斗士的初始生命是20,意译改写,p17,17,战场初始设置
+417,Give a random player the Active Player Marker,随机选择一名玩家，把先手玩家牌给他,意译改写,p17,17,战场初始设置
+418,Place the 45 Force Counters in a pile to the side,将45个能量计数物摆成一堆，放在一旁,直译一致,p17,17,战场初始设置
+419,each player takes two of these from that pile,然后每名玩家从中拿取2个能量计数物,意译改写,p17,17,战场初始设置
+420,Give each player 3 different Overload Tiles,每名玩家再拿取3个不同的超载板块,直译一致,p17,17,战场初始设置
+421,45 Force Counters form a pool and serve as the game's timer,45个能量计数物形成能量计数物堆，同时也作为游戏的计时器,意译改写,p17,17,战场初始设置
+422,Some Tokens and Counters begin in the supply,有些指示物和计数物在游戏开始时位于供应区中,意译改写,p17,17,战场初始设置
+423,Others begin in depletion according to your fighter's setup instructions,有些则位于消耗区中。请遵循你的斗士的初始设置说明,意译改写,p17,17,战场初始设置
+424,Your finisher should remain in sight but out of the play area,你的终结技需要放在游戏区域外双方都能看到的地方,意译改写,p17,17,战场初始设置
+425,Most fighters begin a duel with 20 life,大多数斗士在对决开始时拥有20生命,直译一致,p17,17,战场初始设置
+426,Keep your active statuses and forms together with your UA card,将你的生效的状态牌和形态牌放在你的特技牌旁,意译改写,p17,17,战场初始设置
+427,Players will choose one Style and one Base to set face-down,玩家们各自选择一张风格和一张招式，面朝下设置,意译改写,p18,18,设置阶段
+429,"Players will take turns using any antes provided by their UAs, Overload Tokens, or their opponent",玩家们将会轮流使用他们的特有技能、超载指示物或对手所提供的投注,意译改写,p18,18,投注阶段
+430,This continues until both players pass in succession,持续到双方玩家连续选择跳过为止,意译改写,p18,18,投注阶段
+431,"Compare Priorities, and determine who is the Active Player",比较双方的速度，确定谁是先手玩家,意译改写,p18,18,展示阶段
+432,"If there's a tie for Priority, a Clash occurs",如果速度相同，就会发生激斗,意译改写,p18,18,展示阶段
+433,The Active Player activates all Start of Beat triggered effects they possess,先手玩家激活他拥有的在回合开始时触发的所有效果,意译改写,p18,18,回合开始
+434,then the Reactive Player does the same,然后后手玩家重复此过程,直译一致,p18,18,回合开始
+435,The Active Player performs their attack,先手玩家执行他的攻击,直译一致,p18,18,先手攻击
+436,"The Reactive Player takes their turn, if they are not stunned",如果后手玩家没有被眩晕，那么执行他的攻击,意译改写,p18,18,后手攻击
+437,The Active Player activates all End of Beat triggered effects,先手玩家激活他拥有的在回合结束时触发的所有效果,意译改写,p18,18,回合结束
+438,Players return older attacks to their hands,玩家们把之前的攻击组合返回到手中,意译改写,p18,18,循环阶段
+439,place the Attack Pairs played this Beat into their Discards,然后把本回合打出的攻击组合放到弃牌堆中,意译改写,p18,18,循环阶段
+441,Each player chooses one Style and one Base from their hand,每名玩家从手牌中选择1张风格和1张招式,直译一致,p19,19,设置阶段
+443,A legal Attack Pair always has one red-backed and one blue-backed card,符合规则的攻击组合总是由一张红色牌背的卡牌和一张蓝色牌背的卡牌组成,意译改写,p19,19,设置阶段
+444,"Any Style can pair with any Base, regardless of colors or symbols",任何风格可以和任何招式形成组合，无论颜色或符号如何,直译一致,p19,19,设置阶段
+445,Once both players have Attack Pairs placed down,当双方玩家都把攻击组合放在面前之后,意译改写,p19,19,设置阶段
+446,move on to the Ante Phase,进入投注阶段,直译一致,p19,19,流程
+447,A fighter's UA will often provide them with additional Ante Actions,斗士的特技通常会为他们提供额外的投注行动,意译改写,p19,19,投注阶段
+448,additional Tokens or other effects,指示物或其他可以在投注阶段中使用的效果,意译改写,p19,19,投注阶段
+449,Every fighter also has access to the three Overload Tiles,每名斗士还可以使用三种超载板块,意译改写,p19,19,投注阶段
+450,which can be used by trashing 2 Force each,但每使用一个需要移除2能量,意译改写,p19,19,投注阶段
+451,Each fighter may only use each Overload Tile once per Beat,每名斗士在每个回合只能使用每个超载板块各一次,直译一致,p19,19,投注阶段
+454,Starting with the Active Player,从先手玩家开始,直译一致,p19,19,投注顺序
+455,players take turns anteing or passing,玩家们轮流投注或选择跳过,直译一致,p19,19,投注顺序
+456,Even after a player passes,即使一名玩家选择了跳过,意译改写,p19,19,投注阶段
+457,they may still ante later on in the turn,他依然可以在再次轮到自己时进行投注,意译改写,p19,19,投注阶段
+458,as long as the Ante Phase has not ended yet,只要投注阶段尚未结束,直译一致,p19,19,投注阶段
+459,consecutively passed on anteing,连续跳过投注(意思就是两次跳过连在一起),意译改写,p19,19,投注阶段
+460,move on to the Reveal Phase,就进入展示阶段,直译一致,p19,19,流程
+461,Other kinds of antes can be used as many times as the owner wants,其他类型的投注则可以使用任意多次,意译改写,p19,19,限定投注对比
+462,Some fighters provide their opponents with ante options,一些斗士会为对手提供投注选项,直译一致,p19,19,【对手】投注
+463,These [Opponent] antes can never be used by the fighter themselves,斗士自身无法使用这些【对手】投注,意译改写,p19,19,【对手】投注
+464,"Instead, the opponent may use them during the ante step",相反，对手可以在他的投注步骤中使用,意译改写,p19,19,【对手】投注
+465,Both players simultaneously flip their face-down Attack Pairs,双方玩家同时翻开面朝下的攻击组合,直译一致,p20,20,展示阶段
+466,Any Reveal triggers are performed at this time,任何展示触发会在这个时间点执行,直译一致,p20,20,展示阶段
+467,"with the Active Player resolving all effects, then the Reactive Player doing the same",先手玩家先结算所有效果，然后轮到后手玩家结算,意译改写,p20,20,展示阶段
+468,After performing all Reveal triggers,在执行完所有展示触发后,直译一致,p20,20,展示阶段
+469,check the Priorities of both attacks,检查双方攻击的速度,直译一致,p20,20,展示阶段
+470,"considering any modifications from tokens, Styles, and passive special abilities",包括指示物、风格和被动特殊能力所提供的任何修正,意译改写,p20,20,展示阶段
+471,The player with the higher Priority becomes the Active Player,速度数值更高的玩家成为先手玩家,意译改写,p20,20,展示阶段
+472,Priority Tie? - Clash!,速度相同？——激斗！,意译改写,p20,20,激斗标题
+473,A Clash occurs if both players have the same Priority,如果双方玩家的速度相同，就会发生激斗,意译改写,p20,20,激斗条件
+474,both players play a new Base face-down from their hands,双方玩家分别从手中面朝下打出一张新的招式,意译改写,p20,20,激斗流程
+475,without picking-up previously revealed Bases,但不拿起先前展示的招式,意译改写,p20,20,激斗流程
+476,They simultaneously show the new Base and put it on top of the old one,双方同时展示新的招式，将其放在之前的招式上面,意译改写,p20,20,激斗流程
+477,hiding the original Base and forming a new attack,盖住之前的招式并形成新的攻击组合,意译改写,p20,20,激斗流程
+478,In the rare case that there are Reveal triggers that were not executed previously,"在少数情况下，会有先前尚未结算的""展示""触发",意译改写,p20,20,激斗流程
+479,"which are on the new Base, perform those now","而新的招式上也可能有""展示""触发，现在立即执行它们",意译改写,p20,20,激斗流程
+480,Check to see if another Clash has occurred,检查是否发生另一次激斗,直译一致,p20,20,激斗流程
+481,"If it has, clash again",如果是，则再次进行激斗,直译一致,p20,20,激斗流程
+482,"Otherwise, pick up all the other revealed Bases",否则，拿起所有其他已展示的招式,意译改写,p20,20,激斗流程
+484,Only the Base that was actually executed during this beat will cycle into your Discard Pile,只有在本回合中实际结算的招式才会循环进入你的弃牌堆,意译改写,p20,20,激斗流程
+485,If either player runs out of Bases,如果任何一位玩家用完了招式,意译改写,p20,20,激斗流程
+486,skip directly to the Recycle Phase,就直接跳到循环阶段(拿回所有打出的卡牌),意译改写,p20,20,激斗流程
+487,Some attacks have a triangle (▲) after their Priority Stat,一些攻击在其速度数值后带有一个三角形(▲)标识,意译改写,p21,21,破局定义
+488,This is called a tiebreaker,称为破局,约定术语,p21,21,tiebreaker→破局
+489,When such an attack is tied in Priority with another attack,当这样一次攻击的速度与其他攻击相等时,直译一致,p21,21,破局触发
+490,it wins the tie instead of causing a Clash,带有破局标识的攻击将赢得平手，而不会导致激斗,意译改写,p21,21,破局效果
+491,If both attacks have tiebreakers,如果双方的攻击都带有破局标识,直译一致,p21,21,破局效果
+492,the current Active Player wins the tie and retains this status,当前的先手玩家赢得平手，并保留先手玩家牌,意译改写,p21,21,status 具体化为先手玩家牌
+493,If either Attack Pair has a tiebreaker (▲),如果任何一个攻击组合带有破局标识(▲),直译一致,p21,21,破局效果
+494,a clash cannot occur during this beat,本回合中都不会发生激斗,意译改写,p21,21,破局效果
+495,regardless of any other game effect,无论其他游戏效果如何,意译改写,p21,21,破局效果
+496,The Switch Style can cause your Finisher to replace your attack pair during Reveal,变招风格能让你在展示自己的攻击组合时，将攻击组合替换为终结技,意译改写,p21,21,终结技发动
+497,Just follow the steps on the Switch Style,按照变招风格上所述的步骤执行即可,意译改写,p21,21,终结技发动
+498,This will cause the Switch Style to be removed from the game,这会导致变招风格被移出游戏,直译一致,p21,21,终结技发动
+499,so only one Finisher can be used per fighter per duel,所以每名斗士在每次对决中只能使用一次终结技,意译改写,p21,21,终结技发动
+501,"In this phase, the Active Player performs all of their Start triggered effects",在本阶段，先手玩家执行他的所有开始触发效果,意译改写,p21,21,回合开始
+502,Even Stunned fighters must perform their Start triggers,即使是被眩晕的斗士，也必须执行他的开始触发,意译改写,p21,21,回合开始
+503,2 or more triggers with the same timing,在同一时间点拥有2项或更多触发,意译改写,p21,21,多触发结算
+504,in any order they choose,按照自己选择的任意顺序,意译改写,p21,21,多触发结算
+505,This is true for all timings and all triggers,这适用于所有时间点及所有触发,意译改写,p21,21,多触发结算
+506,If the Active Player is not stunned,如果先手玩家没被眩晕,直译一致,p22,22,先手攻击
+507,that fighter performs their attack now,现在他的斗士会执行攻击,意译改写,p22,22,先手攻击
+508,"Once an attack starts, it must be carried out completely",一旦一次攻击开始执行，就必须完全执行它的所有效果,意译改写,p22,22,攻击执行
+509,Any effect which causes damage to the attacker or stuns them,任何对攻击方造成伤害或使攻击方眩晕的效果,意译改写,p22,22,攻击执行
+510,does not stop the attack mid-way through,都不会让这次攻击中途停止执行,意译改写,p22,22,攻击执行
+511,If the Reactive Player is not stunned,如果后手玩家没被眩晕,直译一致,p22,22,后手攻击
+512,just like the Active Player,就可以像先手玩家一样执行攻击,意译改写,p22,22,后手攻击
+513,The Active Player can still be stunned,先手玩家也可以被眩晕,直译一致,p22,22,后手攻击
+514,A player carries out their Attack by performing these steps,一名玩家会按照这些步骤来执行自己的攻击,意译改写,p23,23,攻击步骤
+515,Perform all Before triggered effects,执行所有前置触发效果,直译一致,p23,23,攻击步骤
+516,Check if the opponent is within Range,检查对手是否在攻击距离内,意译改写,p23,23,攻击步骤
+517,Range is counted in spaces,距离按照格数计算,直译一致,p23,23,攻击步骤
+518,with the space occupied by the player being space 0,玩家目前的所在格视为第0格,意译改写,p23,23,攻击步骤
+519,Once you hit a fighter,一旦你命中一名斗士,约定术语,p23,23,攻击步骤
+520,any movement inflicted before dealing damage does not negate the hit,在造成伤害前遭到的任何移动效果都不会取消这次命中,意译改写,p23,23,攻击步骤
+521,"If your attack hit, perform any and all Hit triggered effects",如果你的攻击命中了，执行所有命中触发效果,意译改写,p23,23,攻击步骤
+522,they take damage equal to the Power of the attack,他会受到等于这次攻击威力数值的伤害,意译改写,p23,23,攻击步骤
+523,This damage is reduced by any Armor the opponent possesses,伤害会减少等于对手护甲的数值,意译改写,p23,23,攻击步骤
+524,then they lose that Armor,然后对手失去该护甲,直译一致,p23,23,攻击步骤
+525,If 1 or more damage was dealt,如果造成了1点或更多的伤害,意译改写,p23,23,攻击步骤
+526,Damage triggered effects are performed,伤害触发效果就会被执行,直译一致,p23,23,攻击步骤
+527,"If any damage was done, the opponent may become stunned",如果造成了伤害，对手就可能会被眩晕,意译改写,p23,23,攻击步骤
+528,Perform all After triggered effects,执行所有后置触发效果,直译一致,p23,23,攻击步骤
+529,regardless of whether or not the attack hit or did damage,无论这次攻击是否命中或造成伤害,意译改写,p23,23,攻击步骤
+530,If a player's life is reduced to zero or fewer points at any time,如果在任意时刻一名玩家的生命减少到0或更低,意译改写,p23,23,击败判定
+531,the duel immediately ends,对决会立即结束,直译一致,p23,23,击败判定
+532,with the remaining player declared the winner,存活玩家即是胜利者,意译改写,p23,23,击败判定
+534,She cannot choose not to hit him,安雅不能选择她的这次攻击不命中维基尔,意译改写,p23,23,教学句
+535,"In this phase, the Active Player performs all of their End triggers",在本阶段中，先手玩家先执行他的所有结束触发,意译改写,p24,24,回合结束
+536,Even Stunned fighters must perform their End triggers,即使是被眩晕的斗士，也必须执行他的结束触发,意译改写,p24,24,回合结束
+537,The Active Player performs all of their Recycle triggers,先手玩家先执行他的所有循环触发,直译一致,p24,24,循环阶段
+538,The Reactive Player then performs all of their Recycle triggers,然后，后手玩家执行他的所有循环触发,直译一致,p24,24,循环阶段
+539,Even stunned fighters must perform their Recycle triggers,即使是被眩晕的斗士也必须执行他的循环触发,意译改写,p24,24,循环阶段
+540,"Then, both players perform these steps simultaneously",接着，双方玩家同时执行以下步骤,直译一致,p24,24,循环阶段
+541,Pick up their second (outermost) Discard Pile,拿起各自的弃牌堆2(最远的弃牌堆),意译改写,p24,24,循环步骤1
+542,and add it to their hand,并将其加入手牌中,直译一致,p24,24,循环步骤1
+543,Move their first (innermost) Discard Pile into their second Discard Pile,将各自的弃牌堆1(最近的弃牌堆)移到弃牌堆2,意译改写,p24,24,循环步骤2
+544,Move the Attack Pair they just played face-up into their first Discard Pile,将各自刚才打出的攻击组合面朝上移到弃牌堆1,意译改写,p24,24,循环步骤3
+545,Each player takes 1 Force Counter from the Force Counter Pile,每名玩家从能量计数物堆中拿取1个能量计数物,意译改写,p24,24,循环步骤4
+546,A player with 7 or fewer life takes an additional Force Counter,生命等于或少于7的玩家额外拿取1个能量计数物,意译改写,p24,24,循环步骤4；C册定案非冲突
+547,If you have more than 10 Force after this,在此步骤之后，如果你有多于10能量,意译改写,p24,24,循环步骤4
+549,On the Beat when a player uses a Finisher,如果玩家在回合中使用了终结技,意译改写,p24,24,终结技循环
+550,they remove the Finisher from the game,他会将这张终结技移出游戏,直译一致,p24,24,终结技循环
+551,and do not recycle their Discard Piles as normal,而不会照常循环他的弃牌堆,意译改写,p24,24,终结技循环
+553,Some components enter a player's discard,有些角色的配件会进入弃牌堆中,意译改写,p24,24,其余配件循环
+554,these components are moved according to the character's effect,此时这些配件会根据角色的效果进行移动,意译改写,p24,24,其余配件循环
+555,At the end of the Recycle Phase,在循环阶段结束时,直译一致,p25,25,超时
+556,if the Force Counter Pile is empty,如果能量计数物堆空了,直译一致,p25,25,超时
+557,then the duel has timed out,那么本次对决已经超时,直译一致,p25,25,超时
+558,Use Counters from the box to give each fighter the full amount of Force they are entitled to,每名玩家从游戏盒中拿取计数物来补足应得的数目,意译改写,p25,25,超时
+559,if there is not enough left in the pool,如果能量计数物堆中没有足够多的剩余能量计数物,意译改写,p25,25,超时
+560,One final beat is played,游戏会进行一个最终回合,意译改写,p25,25,超时
+561,if there is no winner after this final Beat,如果在最终回合之后依然没有胜者,意译改写,p25,25,超时
+562,the player with the highest remaining Life total wins,剩余总生命最多的玩家获胜,直译一致,p25,25,超时
+563,If both players have the same Life total at the end of the final Beat,如果双方玩家在最终回合之后拥有相同的总生命,意译改写,p25,25,超时
+564,the Reactive Player is declared the winner,则后手玩家获胜,直译一致,p25,25,超时
+565,When a fighter's life is reduced to 0,当一名斗士的生命减少至0时,直译一致,p25,25,击败
+566,that fighter is immediately defeated,这名斗士立即被击败,直译一致,p25,25,击败
+567,Defeated fighters are removed entirely from the game,被击败的斗士会被彻底移出游戏,意译改写,p25,25,击败
+568,and all of their effects stop working immediately,并且他的所有效果会立即停止生效,意译改写,p25,25,击败
+569,"If all of your opponents are defeated, you win",如果你的所有对手都被击败，你就获胜了,意译改写,p25,25,击败
+570,If no player has won the game by defeating all opponents,如果没有玩家通过击败所有对手来赢得游戏,意译改写,p25,25,下一回合
+571,continue on to the next Beat by returning to the Set Phase,那么回到设置阶段，继续进行下一个回合,意译改写,p25,25,下一回合
+573,it can be important for some effects,但这对于一些效果来说可能会很重要,直译一致,p22,22,后手攻击
+574,When a Player takes damage exceeding their Guard,当一名玩家受到超出他韧性的伤害时,意译改写,p22,22,眩晕判定
+576,"When a player is stunned, they do not attack",被眩晕的玩家无法在先手或后手攻击步骤中执行攻击,意译改写,p22,22,眩晕判定
+577,It's important to dodge incoming attacks,躲避对手的攻击…就十分重要,意译改写,p22,22,教学句
+580,in order to get your attacks through,为了让你的攻击得以执行,意译改写,p22,22,教学句
+581,Guard prevents you from becoming stunned,韧性能够防止你因受到伤害而被眩晕,意译改写,p22,22,韧性说明
+582,If the total damage you have taken is less than or equal to your Guard,如果你受到的总伤害小于或等于你的韧性,直译一致,p22,22,韧性说明
+584,and can still carry out your attack,并且能照常执行你的攻击,意译改写,p22,22,韧性说明
+585,Many effects cause fighters' standups to move,许多效果会让斗士的立像进行移动,直译一致,p26,26,移动总则
+586,The only way to move is by these effects,斗士也只能通过这些效果来进行移动,意译改写,p26,26,移动总则
+587,Players cannot move past the edges of the arena,玩家不能移动越过战场边缘,意译改写,p26,26,移动规则
+589,advance 1 or 2 spaces,前进1或2格,直译一致,p26,26,移动规则
+590,You cannot choose to remain where you are,你不能选择停留在原地,意译改写,p26,26,移动规则
+591,"If an effect says 'Move 3 spaces', you must move exactly 3 spaces","如果一个效果说""移动3格""，你就必须移动正好3格",意译改写,p26,26,移动规则
+592,"if you cannot, then you don't move",如果你不能做到，那么你就不移动,直译一致,p26,26,移动规则
+593,move into and out of each space on the way to your destination,你要依次进入和离开前往目的地途中的每格,意译改写,p26,26,移动规则
+595,"This is true of all types of movement, except Teleport",这适用于除了瞬移以外的所有类型的移动,意译改写,p26,26,移动规则
+596,hop over opponents and do not count the spaces they occupy,在移动时跳过对手的所在格，在计算移动格数时也不计入对手的所在格,意译改写,p26,26,移动规则
+597,You can never move into the same space as an opponent's standup,你永远不能移动到对手的立像所在格,意译改写,p26,26,移动规则
+598,If a legal movement is possible then it must be taken,如果可以进行符合规则的移动，就必须移动,意译改写,p26,26,移动规则
+599,"If no possible legal movement can be made, then the movement is ignored entirely",如果不能进行符合规则的移动，则完全无视这次移动,意译改写,p26,26,移动规则
+601,you would be forced to choose the Pull 1 effect,"你只能选择""拉动1""效果",意译改写,p26,26,示例
+602,effects that move in steps,逐步移动的效果,意译改写,p26,26,移动规则
+603,"add all these movements together, then apply one singular movement",会将这些移动加在一起，然后执行一个单次移动,意译改写,p26,26,移动规则
+604,spending 3 Counters would create a 'Pull 3' effect,"支付3个计数物将会产生一次""拉动3""效果",意译改写,p26,26,示例
+605,not three separate 'Pull 1' effects,"而不是三次独立的""拉动1""效果",直译一致,p26,26,示例
+606,Any effect which checks to see if a player 'has moved' or 'cannot move',"当任何效果需要检查一名玩家是否""移动过""或""不能移动""时",意译改写,p26,26,移动判定
+608,both moving under your own power and being moved by opponents,既包括被你自己的能力移动的效果，也包括被对手移动的效果,意译改写,p26,26,移动判定
+609,Cannot vs. Do,不能（金色侧栏）,中文漏译/偏移,p26,26,中文仅译「不能」，未译 vs. Do
+610,Any effect that says 'cannot' takes precedence over other effects,"任何描述中带有""不能""的效果优先于其他效果",意译改写,p26,26,不能规则
+611,will prevent any effect that instructs you to advance or retreat,将会防止所有导致你前进或后退的效果,意译改写,p26,26,不能规则
+612,Advancing brings you closer to the opponent,前进会让你朝接近对手的方向移动,意译改写,p27,27,前进定义
+613,If you would advance further than the distance between you and the opponent,如果你需要前进的格数超过你与对手的距离,意译改写,p27,27,前进定义
+614,you keep moving in the same direction,你就会朝着同一方向继续移动,直译一致,p27,27,前进定义
+615,longer advances can be used to create distance,一些长距离的前进也可以用来拉开距离,意译改写,p27,27,前进定义
+616,Retreating moves you away from the opponent,后退会让你朝远离对手的方向移动,意译改写,p27,27,后退定义
+617,but she only has 1 space open to Retreat,但是她只有1格可退,意译改写,p27,27,示例
+618,Thus she has to take the option to Retreat 1,因此她只能选择后退1,意译改写,p27,27,示例
+619,Pulling brings the Opponent closer to you,拉动会让对手朝接近你的方向移动,意译改写,p28,28,拉动定义
+620,"Like Advance, this movement may carry the Opponent past you",和前进一样，这种移动可能会让对手越过你,意译改写,p28,28,拉动定义
+621,and can be used to create distance,所以也能用于拉开距离,意译改写,p28,28,拉动定义
+622,Pushing moves the Opponent away from you,推动会让对手朝远离你的方向移动,意译改写,p28,28,推动定义
+623,Anya has the option to Push or Pull with her Grasp,安雅的抓投可以让她选择推动或拉动,意译改写,p28,28,示例
+624,Since there is no available space to Pull,因为没有格子可供拉动,意译改写,p28,28,示例
+625,she is forced to choose the Push instead,所以她只能选择推动,意译改写,p28,28,示例
+626,"pushes 0-3, as far as possible","执行""尽可能推动0-3""的效果",意译改写,p28,28,示例
+627,he has to push Vekyl to the back wall,他只能把维基尔推动到后面的战场边缘,意译改写,p28,28,示例；wall→战场边缘
+628,He isn't allowed to push less,他不能选择推动更少的格数,意译改写,p28,28,示例
+630,"Advance as far as possible, up to the amount specified, but not past the Opponent",尽可能前进，直到走完指定的格数，但不能越过对手,意译改写,p29,29,逼近定义
+631,Any effect that interacts with Advance interacts similarly with Close,任何影响前进的效果，都会同样影响逼近,意译改写,p29,29,逼近定义
+633,Advance or Retreat directly to the space specified,直接前进或后退到指定的格,直译一致,p29,29,瞬移定义
+634,without entering or leaving any of the spaces in between,而不会进入或离开中间的任何格,意译改写,p29,29,瞬移定义
+635,Any effect that interacts with Advance or Retreat interacts with Teleporting in that direction,任何影响前进或后退的效果，都同样会影响朝那个方向的瞬移,意译改写,p29,29,瞬移定义
+636,You can never teleport into a space occupied by another fighter,你不能瞬移到另一名斗士所在格,意译改写,p29,29,瞬移定义
+637,lets him move straight to any one of his Wisps,让他直接移动到他的任意一个魂奴所在格,意译改写,p29,29,瞬移示例；Wisp→魂奴
+638,will advance her up to 2 spaces,将会让她前进最多2格,意译改写,p29,29,逼近示例
+639,She must take the longest possible movement,她必须尽可能多地进行移动,意译改写,p29,29,逼近示例
+640,These pages detail how to perform most other triggers,这一页会详细说明如何执行《战链》中的大部分其他效果,意译改写,p30,30,其他效果导语
+641,You don't need to read all of these to get started,你不必先阅读本部分就可以开始游戏,意译改写,p30,30,其他效果导语
+642,Just reference them as they come up in your games,只需要在游戏中遇到这些效果时参考,意译改写,p30,30,其他效果导语
+643,Terms that describe the movements of components,关于配件的移动规则,意译改写,p30,30,交叉引用
+644,Armor decreases the damage taken from attacks,护甲会减少受到的攻击伤害,直译一致,p30,30,Armor 定义
+645,Armor gained from different effects adds together,从不同效果获得的护甲会叠加在一起,意译改写,p30,30,Armor 定义
+646,"Once Armor reduces damage, it is consumed",当护甲减少了伤害之后，就会被消耗掉,意译改写,p30,30,Armor 定义
+647,If you are hit multiple times,如果你被命中多次,意译改写,p30,30,Armor 定义
+648,Armor will only prevent the first X damage dealt to you,护甲只会防止对你造成的最初X点伤害,意译改写,p30,30,Armor 定义
+649,Prevent all hits (or certain kinds of hits) from being landed on you,防止将对你造成的所有命中（或特定类型的命中）,意译改写,p30,30,Avoid 定义
+650,When the opponent checks their range during the 'check range' step,"当对手在攻击的""检查距离""步骤中检查他的距离时",意译改写,p30,30,Avoid 定义
+651,the attack does not hit regardless of your actual position,无论你在战场上的实际位置如何，这次攻击都无法命中,意译改写,p30,30,Avoid 定义
+652,Avoid takes precedence over conditional and special hit effects as well,回避攻击也优先于条件和特殊命中效果,意译改写,p30,30,Avoid 定义
+653,"You become the Active Player, and take the Active Player status card",你成为先手玩家，并拿取先手玩家牌,意译改写,p30,30,Become Active Player 定义
+654,The opponent becomes the Reactive Player,对手成为后手玩家,直译一致,p30,30,Become Active Player 定义
+655,other players then become Reactive Players in order of their Priority,其他玩家会根据各自的速度变为对应顺序的后手玩家,意译改写,p30,30,多人模式
+656,You can only choose to perform triggers with conditions that you fulfill,你只有在满足条件时才能选择执行这些带有条件的触发,意译改写,p30,30,条件触发定义
+657,If you can no longer choose to perform triggers,如果你因剩下的所有触发都不满足条件而无法选择执行这些触发,意译改写,p30,30,条件触发定义
+658,move to the next timing,则进入下一个时间点,直译一致,p30,30,条件触发定义
+659,if a previously unfulfilled condition becomes fulfilled,如果一个先前不满足条件的触发在当前时间点满足条件了,意译改写,p30,30,条件触发定义
+660,you must carry out that trigger before moving on,你必须在进入下一个时间点之前执行这个触发,意译改写,p30,30,条件触发定义
+661,"The target player (the Opponent by default, if no target is specified)",目标玩家（如果没有指定目标的话，默认目标为对手）,意译改写,p30,30,Chip 定义
+662,loses the amount of life specified,失去指定数值的生命,直译一致,p30,30,Chip 定义
+663,This cannot reduce a player's life to zero,这个效果不能把一名玩家的生命减少到0,意译改写,p30,30,Chip 定义
+664,"If it would, they will remain at 1 life instead",如果将要减少到0，则改为保留1生命,意译改写,p30,30,Chip 定义
+665,Chip does not count as 'Damage',"削命不视为""伤害""",意译改写,p30,30,Chip 定义
+667,is not reduced by Armor,也不会被护甲所减少,意译改写,p30,30,Chip 定义
+668,Some effects make you discard more Styles and Bases from your hand,一些效果会让你从手中弃置风格和招式,意译改写,p30,30,Discard 定义
+669,These go to the Discard Pile specified and cycle normally,这些卡牌会进入指定的弃牌堆，并正常进行循环,意译改写,p30,30,Discard 定义
+670,If no Discard Pile is specified,如果没有指定弃牌堆,直译一致,p30,30,Discard 定义
+671,they are discarded with your current Attack Pair,它们会和你当前的攻击组合一起弃置,意译改写,p30,30,Discard 定义
+672,if a player somehow has no Styles or no Bases in their hand,如果一名玩家手中没有风格或招式,意译改写,p30,30,Discard 定义
+674,without performing 'Recycle' triggers,"(但不会执行""循环""触发)",意译改写,p30,30,Discard 定义
+675,leaving one pile temporarily empty,这会导致一个弃牌堆暂时为空,意译改写,p30,30,Discard 定义
+676,The fighter is defeated and removed from the game,这名斗士被击败并移出游戏,直译一致,p30,30,Eliminate 定义
+677,Some cards have an asterisk after one or more of their stat values,一些卡牌会在它们的一项或多项数值后面标有星号,意译改写,p30,30,Fixed Stat 定义
+678,that stat is defined entirely by that side of the Attack Pair,本次攻击组合的这项数值完全由标有星号的数值决定,意译改写,p30,30,Fixed Stat 定义
+679,Ignore any modifiers to the stat,无视对这项数值的任何修正,直译一致,p30,30,Fixed Stat 定义
+680,even those on the other side of the Attack Pair,包括攻击组合中另一张卡牌的数值,意译改写,p30,30,Fixed Stat 定义
+681,"their Armor is considered '0', regardless of its actual value","无论他的实际护甲数值是多少，都直接视为""0""",意译改写,p30,30,Ignore Armor 定义
+682,The Armor is not 'used up' when hit by such an attack,"当被这种攻击命中时，护甲不会被""消耗""",意译改写,p30,30,Ignore Armor 定义
+683,this is relevant in multiplayer,这在多人模式中很重要,意译改写,p30,30,Ignore Armor 定义
+684,"their Guard is considered '0', regardless of its actual value","无论他的实际韧性数值是多少，都直接视为""0""",意译改写,p31,31,Ignore Guard 定义
+685,Attacks with a Range of N/A do not hit the opponent,距离为N/A的攻击不会命中对手,直译一致,p31,31,N/A 定义
+686,Attacks with a Power of N/A do not deal damage when they hit,威力为N/A的攻击在命中时不会造成伤害,意译改写,p31,31,N/A 定义
+687,regardless of any other bonuses to power that may be present,无论其他效果给威力提供了怎样的强化,意译改写,p31,31,N/A 定义
+688,Special effects on these cards can often change your range,这些卡牌上的特殊效果通常会改变你的距离,直译一致,p31,31,N/A 定义
+689,overwriting the N/A with a different value,用另一项数值覆盖N/A,意译改写,p31,31,N/A 定义
+690,If a game effect needs to check the numeric value of your Range or Power,如果一个游戏效果需要检查你的距离或威力的数值,意译改写,p31,31,N/A 定义
+691,the 'N/A' can be read as '0',"""N/A""被视为""0""",意译改写,p31,31,N/A 定义
+692,The total Range or Power also becomes '0',"总距离或总威力也变为""0""",直译一致,p31,31,N/A 定义
+693,Picked up Styles and Bases move from wherever they are into your hand,拿起风格和招式（无论它们在哪里）到你的手中,意译改写,p31,31,Pick Up 定义
+694,"Do all the steps on the trigger, just as if it had been activated normally",如同被正常激活一样，执行这个触发的所有步骤,意译改写,p31,31,Perform Trigger 定义
+695,cause the targeted fighters to regain life,让触发这项效果的斗士回复指定数值的生命,中文漏译/偏移,p31,31,英文 targeted fighters，中文收窄为触发者；裁定以中文为准
+696,Your total life can never exceed your starting life,你的总生命不能超过你的起始生命,直译一致,p31,31,Regain Life 定义
+697,You may spend the specified resource for the given effect,你可以支付指定的资源来获得特定的效果,意译改写,p31,31,Spend 定义
+698,You cannot spend your last point of life,你不能支付最后一点生命,直译一致,p31,31,Spend 定义
+699,you cannot spend life or counters that you do not possess in your supply,也不能支付不在你供应堆中的生命或计数物,意译改写,p31,31,Spend 定义；「供应堆」对账项
+700,This alters your entire stat to the specified value,将你的数值改变为指定数值,直译一致,p31,31,Stat becomes X 定义
+701,"ignoring all active bonuses, penalties, and printed values",无视距离、威力、速度或韧性的印刷数值和所有生效的强化、惩罚,意译改写,p31,31,Stat becomes X 定义
+702,You cannot be stunned by any effect or damage,你不能被任何效果或伤害眩晕,直译一致,p31,31,Stun Immunity 定义
+703,a Shield replaces that card's Guard rating,一个护盾图标会取代这张卡牌的韧性数值,意译改写,p31,31,Stun Immunity 定义
+704,as a reminder of this effect,以作为这种效果的提示,意译改写,p31,31,Stun Immunity 定义
+705,This shield icon can be read as '0',"这个护盾图标被视为""0""",意译改写,p31,31,Stun Immunity 定义
+706,If any fighter has a tiebreaker modifying their Priority,如果任意斗士拥有破局来修正他的速度,意译改写,p31,31,破局（关键词）
+707,then a clash will not occur,就不会发生激斗,直译一致,p31,31,破局（关键词）
+708,the fighter or team with the tiebreaker will win Priority,拥有破局的斗士或团队会赢得平手,意译改写,p31,31,破局（关键词）
+709,If both teams/fighters have a tiebreaker,如果双方（斗士/团队）都拥有破局,意译改写,p31,31,破局（关键词）
+710,Active Player remains with whoever held it during the previous beat,那么上个回合中的先手玩家仍作为先手玩家,意译改写,p31,31,破局（关键词）
+711,Opponents ignore your Armor and Guard,对手无视你的护甲和韧性,直译一致,p31,31,Vulnerable 定义
+712,meaning that damage cannot be reduced,这意味着伤害不能被减少,直译一致,p31,31,Vulnerable 定义
+713,any damage will stun you,并且任何伤害都会导致你眩晕,意译改写,p31,31,Vulnerable 定义
+714,unless you are Stun Immune,除非你拥有眩晕免疫,直译一致,p31,31,Vulnerable 定义
+715,The specified fighter becomes stunned,指定的斗士变为眩晕,直译一致,p31,31,Stunned 定义
+716,This ignores any Armor and Guard,无视这名斗士拥有的护甲和韧性,意译改写,p31,31,Stunned 定义
+717,but will not bypass Stun Immunity,但不能绕过眩晕免疫,意译改写,p31,31,Stunned 定义
+718,A fighter can only be stunned once,一名斗士只能被眩晕一次,直译一致,p31,31,Stunned 定义
+719,so this has no further effect on a stunned foe,所以对已经被眩晕的斗士不会有进一步的效果,意译改写,p31,31,Stunned 定义
+720,You cannot take more than X damage at a time,你每次最多受到X伤害,意译改写,p31,31,伤害上限定义
+721,"This is applied when a fighter is taking damage, after Armor has already reduced the incoming damage",这个效果会在斗士受到伤害，并用护甲减少伤害之后生效,意译改写,p31,31,伤害上限定义
+722,Any incoming damage in excess of X is prevented,防止伤害中超过X的部分,意译改写,p31,31,伤害上限定义
+723,Damage that is prevented does not count towards stunning,被防止的伤害部分不会计入使斗士眩晕的伤害,意译改写,p31,31,伤害上限定义
+724,Your life cannot drop below 1,你的生命不会减少到1以下,直译一致,p31,31,保底生命定义
+725,any damage that would reduce life below 1 is prevented,任何会将他的生命降到1以下的伤害部分将会被防止,意译改写,p31,31,保底生命定义
+726,The multiplayer rules are recommended for advanced players,多人模式推荐给已经熟悉游戏的进阶玩家,意译改写,p32,32,多人模式导语
+727,who are already familiar with BattleCON,已经熟悉游戏的,意译改写,p32,32,多人模式导语
+728,3 or 4 players can play BattleCON together all at once,多人模式可以让3或4名玩家一同进行游戏,意译改写,p32,32,多人模式导语
+730,highly tactical single-player battles,更具策略性的单人玩家对决,意译改写,p32,32,单人玩家对决
+731,You may need to combine multiple BattleCON games,你可能需要多套《战链》游戏,意译改写,p32,32,多人模式导语
+733,to have enough Force and Life tokens to support additional players,来表示额外玩家的能量与生命,意译改写,p32,32,多人模式导语
+734,Here's a quick summary of all the team rules,以下是对所有团队规则的简要说明,意译改写,p33,33,多人规则概述导语
+735,These are explained fully in the following pages,这些内容在接下来的几页会有详细说明,意译改写,p33,33,多人规则概述导语
+736,this reference can be useful when playing the game,这个概述方便玩家在游戏过程中进行参考,意译改写,p33,33,多人规则概述导语
+737,Jump over both allies and enemies when moving,在移动时跳过友方和敌方,直译一致,p33,33,团队移动
+738,No two standups can ever occupy the same space,两个立像不能位于同一格,意译改写,p33,33,团队移动
+739,Advance can be either direction as long as you are moving towards an opponent,前进可以朝着任一方向（只要你是朝着一名对手移动）,意译改写,p33,33,团队移动
+740,"Retreat can be either direction, as long as you are moving further from an opponent",后退可以朝着任一方向（只要你是移动远离一名对手）,意译改写,p33,33,团队移动
+741,Each team member takes Force individually during Recycle,每名团队成员在循环阶段中单独拿取能量,意译改写,p33,33,团队共享能量
+742,but the pool of Force is shared among the entire team,但整个团队共享一个能量池,意译改写,p33,33,团队共享能量
+743,Each fighter can use each Overload Tile separately,每名斗士可以单独使用每种超载板块,意译改写,p33,33,团队共享能量
+744,Team members decide among themselves their action order when tied,当速度相等的情况出现在团队成员之间时，他们自行决定顺序,意译改写,p33,33,确定速度
+745,There are never Clashes in multiplayer,在多人模式中不会发生激斗,意译改写,p33,33,确定速度
+746,If a clash would occur and no player has a tiebreak,如果原本会发生激斗，且没有玩家拥有破局,意译改写,p33,33,确定速度
+747,the team with the Active Player Status gains a tiebreak,拥有先手玩家牌的团队获得破局,意译改写,p33,33,确定速度
+748,You hit the nearest opponent within Range on either side,你会命中在你的攻击距离内任一方向最近的对手,意译改写,p33,33,攻击的目标
+749,'The Opponent' is the nearest opponent,"""对手""是指离你最近的那一名对手",意译改写,p33,33,触发的目标
+750,OR the one you just Hit when performing Hit and Damage Triggers,"当你执行命中和伤害触发时，""对手""是指你刚刚命中的那一名对手",意译改写,p33,33,触发的目标
+751,antes can be used by any fighter who sees you as 'the Opponent',"当任一斗士可以将你视为""对手""时，这名斗士可以使用你的【对手】投注效果",意译改写,p33,33,触发的目标
+752,Your remaining teammates share a copy of the Revenge Reference Card,你的幸存队友共享一张复仇参考牌,直译一致,p33,33,多人击败
+753,It is possible to have multiple copies of these effects in play,在游戏中可能会因此获得多张复仇参考牌,意译改写,p33,33,多人击败
+754,All of the fighter's components are removed from play immediately,被击败的斗士的所有配件立即移出游戏,直译一致,p33,33,多人击败
+755,Players select their fighters as usual in a team game,在团队游戏中，玩家们照常选择他们的斗士,意译改写,p34,34,团队初始设置
+756,If one team is disadvantaged,如果有一个团队处于劣势,意译改写,p34,34,团队初始设置
+757,as in a 2v1 or 3v1 battle,像是在2对1或3对1游戏中,直译一致,p34,34,团队初始设置
+758,they can use a Super or Ultra fighter,他们可以使用一名超级或终极斗士,直译一致,p34,34,团队初始设置
+760,Team play uses a 9-space board,团队游戏使用一张9格战场版图,意译改写,p34,34,团队初始设置
+761,found on the reverse of the 2-player game board,在2人战场版图的背面,直译一致,p34,34,团队初始设置
+762,One fighter must begin the game on the team's starting space,团队中的一名斗士必须在团队起始格开始游戏,意译改写,p34,34,团队初始设置
+763,other team members start in the spaces behind this fighter,其他团队成员位于这名斗士身后的任意格中,意译改写,p34,34,团队初始设置
+765,The team that randomly begins with the Active Player status should place first,随机决定哪个团队获得先手玩家牌，他们要先放置自己的斗士,意译改写,p34,34,团队初始设置
+766,The Force Pool starts with 20 additional Force for each character in the game,在游戏开始时，每多一名角色，就往能量计数物堆中额外增加20能量,意译改写,p34,34,团队初始设置
+767,65 in a 2v1 game,在2对1游戏中有65能量,直译一致,p34,34,团队初始设置
+768,85 in a 2v2 or 3v1 game,在2对2或3对1游戏中有85能量,直译一致,p34,34,团队初始设置
+769,Fighters skip over both allies and enemies when moving,斗士们在移动时会跳过所有的友方斗士和敌方斗士,意译改写,p34,34,团队移动
+770,a single movement effect can skip multiple spaces,一次移动效果可能会跳过多个格,直译一致,p34,34,团队移动
+772,"On your team's Ante, any one character may Ante",在你的团队投注时，可以选择任意一名斗士进行投注,意译改写,p34,34,团队投注
+773,"Afterward, Ante passes to the other team",之后，另一个团队进行投注,意译改写,p34,34,团队投注
+774,The Ante phase ends when each team passes in succession,当双方团队连续选择跳过时，投注阶段结束,意译改写,p34,34,团队投注
+775,Teammates share a single Force pool,队友共用一个能量池,意译改写,p34,34,团队投注
+776,Each member of the team may use each Overload Tile separately,团队中的每名成员可以单独使用每种超载板块,意译改写,p34,34,团队投注
+777,Clashes cannot occur in multiplayer games,在多人模式的游戏中不会发生激斗,意译改写,p35,35,团队展示+速度
+779,the Active Player Status goes to the team with the single highest-priority fighter during reveal,展示的单个最高速度的斗士所属的团队获得先手玩家牌,意译改写,p35,35,团队展示+速度
+780,the remaining player order is assigned by descending priority,其余玩家的顺序按照速度递减进行排列,意译改写,p35,35,团队展示+速度
+781,"In the case of any ties in priority, where neither side has a tiebreaker",当出现速度相等的情况，且双方都没有破局时,意译改写,p35,35,团队展示+速度
+782,the team with the Active Player Status breaks that tie in their favor,拥有先手玩家牌的团队赢得平手,意译改写,p35,35,团队展示+速度
+783,If members of the same team are tied for priority,如果同一团队的斗士出现速度相等的情况,意译改写,p35,35,团队展示+速度
+784,they may decide among themselves which order to act,他们可以自行决定顺序,直译一致,p35,35,团队展示+速度
+785,"Starting with the Active Player, and continuing in Priority Order",从先手玩家开始，按照速度顺序,意译改写,p35,35,团队展示+速度
+786,each player carries out their attacks individually,每名玩家依次像标准游戏中一样单独执行他们的攻击,意译改写,p35,35,团队展示+速度
+787,just like in a standard game of BattleCON,像标准游戏中一样,意译改写,p35,35,团队展示+速度
+788,Attacks can hit the nearest opponent within the attack's range in either direction,攻击会命中攻击距离内任一方向最近的那一名对手,意译改写,p35,35,攻击的目标
+789,"After this, they deal damage and activate their effects as normal",之后，它会照常造成伤害并激活其效果,意译改写,p35,35,攻击的目标
+790,You must choose and hit an opponent in range if possible,只要有可能，你就必须选择并命中攻击距离内的一名对手,意译改写,p35,35,攻击的目标
+791,it is possible for players to be hit multiple times,一名玩家可能会被命中多次,意译改写,p35,35,攻击的目标
+792,Guard is applied against the total damage taken during a beat,韧性作用于一个回合中受到的总伤害,意译改写,p35,35,攻击的目标
+793,even if the first hit doesn't stun the opponent,即使第一次命中没有眩晕对手,意译改写,p35,35,攻击的目标
+794,successive attacks can more easily inflict stun,接下来的攻击也能够更容易地…造成眩晕,意译改写,p35,35,攻击的目标
+796,When triggers are only performed once,"""当…时""触发只会执行一次",约定术语,p35,35,规则书重申；项目铁律一致
+797,Whenever triggers can be performed multiple times,"""每当""触发可以执行多次",约定术语,p35,35,规则书重申；项目铁律一致
+798,Cards in BattleCON use 'the Opponent' to refer to the player who can be targeted by their effects,"游戏中的卡牌使用""对手""来指代能够作为其效果的目标的玩家",意译改写,p36,36,「对手」是谁
+799,since there are multiple opponents,由于存在多名对手,直译一致,p36,36,「对手」是谁
+800,'the Opponent' refers to the enemy fighter that fulfills specific conditions,"""对手""指的是满足特定条件的敌方斗士",意译改写,p36,36,「对手」是谁
+801,The Opponent is the nearest enemy fighter on either side of your standup,"""对手""是你的立像两侧距离你最近的敌方斗士",意译改写,p36,36,「对手」是谁
+802,"If all enemies are on the same side, this is fairly simple",如果所有敌方斗士都位于你的同一侧，那么答案就很简单,意译改写,p36,36,「对手」是谁
+803,If you have enemies on both sides,如果你的两侧都存在敌方斗士,直译一致,p36,36,「对手」是谁
+804,you get to choose between the closest one on each side,你可以在两侧距离最近的敌方斗士中选择一个作为对手,意译改写,p36,36,「对手」是谁
+805,you must always choose a legal target for the effect if one exists,一般来说，如果存在符合规则的目标，你就必须为效果选择一个符合规则的目标,意译改写,p36,36,「对手」是谁
+806,Hit and Damage triggered effects work differently,"""命中""和""伤害""触发效果确定""对手""的方式有所不同",意译改写,p36,36,「对手」是谁
+807,the Opponent is always the fighter you just hit,"""对手""总是你刚刚命中的那名斗士",意译改写,p36,36,「对手」是谁
+809,For effects triggered by being hit or avoiding certain hits,"对于由""被命中""或""回避特定命中""触发的效果",意译改写,p36,36,「对手」是谁
+810,the Opponent is the player attempting to hit you,"""对手""指的是正在尝试命中你的玩家",直译一致,p36,36,「对手」是谁
+811,For fighters who provide ante actions to the Opponent,对于会为对手提供投注行动的斗士,意译改写,p36,36,【对手】投注
+812,these antes are available to any fighter who sees you as 'the Opponent',"这些投注对任何将你视为""对手""的斗士都是可用的",意译改写,p36,36,【对手】投注
+813,"that is, any enemy fighter to whom you are the closest enemy fighter in one direction",也就是说，在一个方向上距离你最近的任意敌方斗士,意译改写,p36,36,【对手】投注
+814,The enemy team may only use such an Ante once per beat,敌方团队在每个回合只能使用一次这种投注,意译改写,p36,36,【对手】投注
+815,no matter which enemy fighter used it,无论是哪个敌方斗士使用,直译一致,p36,36,【对手】投注
+816,Each member of the team takes Force separately,团队中的每名成员单独拿取能量,意译改写,p37,37,团队的能量
+817,"1 normally, 2 if at 7 life or below",通常拿取1能量，如果生命小于或等于7则拿取2,意译改写,p37,37,团队的能量；C册定案
+818,and adds it to the team's total,然后加入到团队的总能量中,意译改写,p37,37,团队的能量
+819,Defeated team members generate 2 extra Force each turn,被击败的团队成员在每个回合中会额外生成2能量,意译改写,p37,37,团队的能量
+820,as detailed on the Revenge Reference card,详见复仇参考牌,直译一致,p37,37,团队的能量
+821,A team's total Force cannot exceed 20,一个团队的总能量不能超过20,直译一致,p37,37,团队的能量
+822,When a fighter is eliminated,当一名斗士被消灭时,意译改写,p37,37,多人击败
+823,all of their game components,他的所有配件（立像、标记物、状态效果、指示物等）,意译改写,p37,37,多人击败
+824,along with all of their cards,和他的所有卡牌,直译一致,p37,37,多人击败
+826,Put the Revenge Reference Card into play,将复仇参考牌加入游戏,直译一致,p37,37,多人击败
+827,to remind your surviving team members of the bonuses they get,以提示你的幸存队友能够获得哪些强化,意译改写,p37,37,多人击败
+828,"In a 3v1 game, it is possible to have 2 copies of the Revenge Reference Card",在3对1游戏中，幸存队友可能会获得2张复仇参考牌,意译改写,p37,37,多人击败
+829,along with all their cumulative bonuses,叠加它们的所有强化,意译改写,p37,37,多人击败
+830,Super fighters are more powerful fighters,超级斗士是更为强大的斗士,直译一致,p37,37,2对1超级斗士
+831,capable of taking on two opponents at once,足以同时对抗两名对手,意译改写,p37,37,2对1超级斗士
+832,The Super Fighter Reference card will explain,超级斗士参考牌将会介绍,直译一致,p37,37,2对1超级斗士
+833,how to set up your fighter on one side,如何设置你的斗士,意译改写,p37,37,2对1超级斗士
+834,what bonuses they receive during the battle,你在战斗中能够获得哪些强化,意译改写,p37,37,2对1超级斗士
+835,Ultra fighters are extremely powerful fighters,终极斗士是举世无双的斗士,意译改写,p37,37,3对1终极斗士
+836,capable of taking on three opponents at once,足以同时对抗三名对手,意译改写,p37,37,3对1终极斗士
+837,The Ultra Fighter Reference card,终极斗士参考牌,直译一致,p37,37,3对1终极斗士
+838,An unoccupied space is a space that does not contain a standup,未占据格是指不包含立像的格,中文增补,p31,31,英文 v4.2 p31 与索引均无此条；中文版独有；别名 未占据格
+839,Markers do not occupy a space,标记物不会占据一格,中文增补,p31,31,英文 v4.2 p31 无此条；中文版独有；别名 标记物
+840,Take the specified removed component and add it to a player's supply,拿取指定的被移除的配件，并将其加入到玩家的供应区中,中文增补,p31,31,英文 v4.2 p31 与索引均无此条；中文版独有；别名 取回
+842,ignoring all modifiers (but including modifiers printed in a Style's stat box),在无视所有修正（但包括印刷在风格数值框中的修正数值）的情况下,中文增补,p31,31,官方印刷定义，与库内一致且更精确；别名 印刷

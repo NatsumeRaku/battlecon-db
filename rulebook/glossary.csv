@@ -1,0 +1,279 @@
+﻿key,en,zh,category,type,page_zh,page_en,confidence,note
+'printed' values,'Printed' values,"""印刷""数值",术语,中文增补,p31,31,medium,中文版将英文 printed values 括注独立成词条；别名 印刷
+3-letter indicator,3-letter indicator,三字母,术语,直译一致,p9,9,high,英文版水印；中文版用「4」
+9-space board,9-space board,9格战场版图,术语,约定术语,p34,34,high,2人板背面
+[opponent] antes,[Opponent] antes,【对手】投注,术语,约定术语,p19,19,high,仅对手可用
+act quicker,act quicker,更快地行动,术语,直译一致,p9,9,high,速度说明
+activate / deactivate,Activate / Deactivate,激活／停用,术语,约定术语,p15,15,high,与状态「生效/失效」区分
+active / inactive,active / inactive,生效／失效,术语,约定术语,p15,15,high,特殊卡两种状态
+active player marker,Active Player Marker,先手玩家牌,关键词,意译改写,p17,17,medium,Marker 此处译「牌」
+active player status,Active Player Status,先手玩家牌,术语,意译改写,p35,35,medium,Status→牌；同队平局自行决定
+active/reactive cards,Active/Reactive Cards,先手／后手玩家牌,术语,意译改写,p13,13,medium,Cards 具体化为「玩家牌」
+adapt to the situation,adapt to the situation,适应局势,术语,直译一致,p5,5,high,Tinkerer 描述
+advance,Advance,前进,术语,约定术语,p27,27,high,可越过对手以拉开距离
+after,After,后置,时点,约定术语,p6,6,high,八时点之一；非「后」
+after damage is dealt,after damage is dealt,在造成伤害后,术语,直译一致,p6,6,high,伤害时点
+against a wall,against a wall,对手在战场边缘,术语,意译改写,p26,26,medium,示例；wall→战场边缘
+and penetrate defenses,and penetrate defenses,并击穿韧性,术语,意译改写,p35,35,medium,攻击的目标
+ante,Ante,投注,时点,约定术语,p18,18/19,high,始终可选，且不是触发
+ante passes between teams,Ante passes between teams,投注以团队形式交替进行,术语,意译改写,p34,34,medium,团队投注
+antes are always optional,Antes are always optional,投注始终是可选的,术语,直译一致,p19,19,high,投注阶段
+antes are not triggers,Antes are not triggers,投注不是触发,术语,直译一致,p19,19,high,投注阶段
+applied during every beat,applied during every beat,每个回合中都能使用,术语,意译改写,p10,10,low,applied→使用
+are removed from play,are removed from play,都会移出游戏,术语,直译一致,p37,37,high,多人击败
+armor,Armor,护甲,术语,约定术语,p23,23/30,high,减伤后被消耗
+arranged as they wish,arranged as they wish,玩家们可以自由决定他们斗士的前后位置,术语,意译改写,p34,34,medium,团队初始设置
+at all times,at all times,在任何时候,术语,直译一致,p11,11,high,信息公开
+attack pair,Attack Pair,攻击组合,术语,约定术语,p4,4,high,风格+招式
+attacking player,attacking player,攻击玩家,术语,直译一致,p6,6,high,先结算其触发
+avoid attacks,Avoid Attacks,回避攻击,术语,约定术语,p30,30,high,优先于条件与特殊命中
+back wall,back wall,后面的战场边缘,术语,意译改写,p28,28,medium,wall→战场边缘
+balance the odds,balance the odds,平衡游戏,术语,意译改写,p34,34,medium,劣势方使用超级/终极斗士
+bases,Bases,招式,术语,约定术语,p4,4/8,high,蓝色牌背；旧词「基础」全库禁用
+bases are fundamental tactics,Bases are fundamental tactics,招式代表基本技巧,术语,意译改写,p8,8,medium,章句
+battlecon,BattleCON,战链,术语,约定术语,p3,3,high,游戏名；官方中文定名「战链」
+be wary of,Be wary of,密切留意,术语,意译改写,p4,4,low,教学句
+beat summary,Beat Summary,游戏流程,术语,意译改写,p38,38,medium,中文索引用词
+beats,beats (rounds),回合,术语,约定术语,p4,4 起全篇,high,beat 与 round 中文同译「回合」
+become,Become (a form),变为,术语,约定术语,p15,15,high,形态专用动词
+become active player,Become Active Player,成为先手玩家,术语,约定术语,p30,30,high,多人按速度排后手
+before,Before,前置,时点,约定术语,p6,6,high,八时点之一；非「前」
+board,Board,战场,术语,约定术语,p16,16/17,high,多人版为 9 格
+brawler,Brawler,格斗型,术语,意译改写,p5,5,medium,原页图证：BRAWLER
+by default,By default,默认情况下,术语,直译一致,p7,7,high,触发强制性
+certain moments,certain moments,某些时间点,术语,意译改写,p6,6,medium,timing 说明
+check range,Check Range,检查距离,术语,约定术语,p23,23,high,攻击五步之一
+chip x,Chip X,削命X,术语,约定术语,p30,30,high,非伤害、不眩晕、不被护甲减；最低留1
+clash,Clash,激斗,术语,约定术语,p20,20,high,旧译「冲突」已废弃；速度相同时触发
+class,class,类型,术语,约定术语,p5,5,high,六类斗士类型的字段；与复杂度无关
+close,Close,逼近,术语,约定术语,p29,29,high,尽可能前进但不越过对手
+close is shorthand for,Close is shorthand for,逼近是…的简称,术语,意译改写,p29,29,medium,逼近定义
+colored purple,colored purple,用紫色字体标识,术语,意译改写,p6,6,medium,即时触发视觉标识
+colored timings,colored timings,由特定颜色表示,术语,意译改写,p9,9,medium,效果说明
+commit their resources,commit their resources,投入自己的资源,术语,意译改写,p3,3,medium,战斗流程描述
+compete evenly,compete evenly,匹敌,术语,意译改写,p5,5,medium,Novice 与 Advanced
+complex,complex,复杂,术语,直译一致,p4,4,high,UA 分级描述
+complex interactions,complex interactions,复杂的交互,术语,直译一致,p4,4,high,Intermediate 描述
+components currently held,components currently held,当前所拥有的配件,术语,意译改写,p7,7,medium,条件判定范围
+conditional triggers,Conditional Triggers,条件触发,术语,约定术语,p30,30,high,条件不满足则跳过
+conditionals,Conditionals,条件,术语,约定术语,p6,6,high,挂灰底
+considers all movement effects,considers all movement effects,要考虑所有移动效果,术语,直译一致,p26,26,high,移动判定
+consumed,consumed (Armor),被消耗,术语,一词多译,p30,30,low,同词 used up p31 也译「消耗」
+counters are pentagonal,Counters are pentagonal,计数物是五边形的,术语,直译一致,p14,14,high,形状区分
+craft attacks,craft attacks,发起攻击,术语,意译改写,p5,5,medium,Tinkerer 描述
+cycles through your discard,cycles through your discard,在你的弃牌堆中…进行循环,术语,意译改写,p12,12,medium,变招风格回收
+damage,Damage,伤害,时点,约定术语,p6,6,high,八时点之一，造成伤害后
+defending player,defending player,防御玩家,术语,意译改写,p6,6,medium,后结算其触发；与「后手玩家」区分
+deplete,Deplete,消耗,术语,约定术语,p14,14,high,与 Spend 同去向但中文用词不同
+detail a fighter's ua,detail a fighter's UA,详细说明一名斗士的特技,关键词,直译一致,p10,10,high,UA 牌说明
+detail setup steps,detail setup steps,说明了…初始设置步骤,术语,意译改写,p10,10,medium,UA 牌说明
+determines where it hits,determines where it hits,决定了它命中的范围,术语,意译改写,p9,9,medium,距离说明
+determining priority,Determining Priority,确定速度,术语,约定术语,p33,33,high,多人模式无激斗
+discard piles,Discard Piles,弃牌堆,术语,约定术语,p7,7/24,high,卡牌循环区
+discard piles recycle again,Discard Piles recycle again,弃牌堆会再进行一次循环,术语,直译一致,p30,30,high,Discard 定义
+discard styles/bases,Discard Styles/Bases,弃置风格／招式,术语,约定术语,p30,30,high,discard→弃置；与「弃牌堆」区分
+discard their attack pairs,discard their Attack Pairs,弃置他们本次的攻击组合,术语,约定术语,p6,6,high,discard→弃置
+disruptor,Disruptor,扰乱型,术语,意译改写,p5,5,medium,原页图证：DISRUPTOR；OCR 曾误读 Dissrupttor
+dodge incoming attacks,dodge incoming attacks,躲避对手的攻击,术语,意译改写,p22,22,medium,教学文本
+dodge retaliation,dodge retaliation,躲避反击,术语,意译改写,p5,5,medium,Disruptor 描述
+double-sided finisher card,double-sided Finisher card,双面终结技牌,术语,直译一致,p11,11,high,终结技说明
+during the reveal step,During the Reveal Step,在展示步骤中,术语,直译一致,p35,35,high,团队展示+速度
+each turn,each turn,每个回合,术语,直译一致,p3,3,high,教学句
+eliminate a fighter,Eliminate a Fighter,消灭一名斗士,术语,一词多译,p30,30,low,同词 p7 'Eliminate the Opponent' 译「击败」
+eliminate the opponent,Eliminate the Opponent,击败对手,术语,一词多译,p7,7,low,同词 p30 'Eliminate a Fighter' 译「消灭」
+eliminate them,eliminate them,击败他,术语,一词多译,p7,7,low,p7 作「击败」，p30 作「消灭」
+end,End,结束,时点,约定术语,p6,6,high,八时点之一
+enough to hit,enough to hit,足够命中,术语,意译改写,p23,23,medium,教学句
+entitled to,entitled to,应得的数目,术语,意译改写,p25,25,medium,超时补足能量
+exceeds their guard,exceeds their Guard,超过了他的韧性值,术语,意译改写,p9,9,medium,眩晕判定
+extremely powerful,extremely powerful,举世无双,术语,意译改写,p37,37,medium,终极斗士描述
+faces down,faces down,面朝下放置,术语,直译一致,p19,19,high,设置阶段
+fighter,fighter,斗士,术语,约定术语,p3,3 起全篇,high,全篇核心词
+fighter setup,Fighter Setup,斗士初始设置,术语,约定术语,p16,16,high,秘密且同时进行
+finisher,Finisher,终结技,卡类,约定术语,p11,11,high,双面卡，取代整个攻击组合
+fixed stat,Fixed Stat (*),固定数值（*）,术语,约定术语,p30,30,high,无视所有修正，含另一半卡；英文索引误作 Fixed Range
+flexible abilities,flexible abilities,灵活的技能,术语,意译改写,p5,5,medium,Tinkerer 描述
+force counters,Force Counters,能量计数物,术语,约定术语,p12,12,high,兼作对决计时器
+force pool,Force Pool,能量计数物堆,术语,意译改写,p34,34,medium,Pool→计数物堆
+forming an attack pair,forming an Attack Pair,形成一个攻击组合,术语,直译一致,p18,18,high,设置阶段
+forms,Forms,形态,术语,约定术语,p15,15,high,排他性特殊卡
+forms an attack pair,forms an attack pair,组合在一起，就会获得,术语,意译改写,p4,4,medium,中文展开译
+forms are exclusive,Forms are exclusive,形态是排他的,术语,直译一致,p15,15,high,Forms 说明
+frost counters,Frost Counters,冰霜计数物,术语,约定术语,p6,6,high,条件示例
+fulfill the conditions,fulfill the conditions,满足条件,术语,直译一致,p7,7,high,触发前提
+generate 2 extra force,generate 2 extra Force,额外生成2能量,术语,意译改写,p37,37,medium,被击败队友每回合生成
+generates extra force,generates extra Force,生成额外能量,术语,意译改写,p12,12,medium,generates→生成
+generic tokens,generic tokens,通用指示物,术语,意译改写,p32,32,medium,补充额外能量/生命
+get your attacks through,get your attacks through,让你的攻击得以执行,术语,意译改写,p22,22,medium,教学文本
+great defense and offense,great defense and offense,攻防能力优秀,术语,意译改写,p5,5,medium,Slugger 描述
+have a high guard,have a high Guard,拥有高韧性,术语,意译改写,p22,22,medium,教学句
+have a high priority,have a high Priority,拥有高速度,术语,意译改写,p22,22,medium,教学句
+held frost,held Frost,拥有冰霜,术语,意译改写,p6,6,medium,条件示例
+hit,Hit,命中,时点,约定术语,p6,6,high,八时点之一，伤害前
+hop over opponents,hop over opponents,跳过对手的所在格,术语,意译改写,p26,26,medium,不计入移动格数
+ignore armor,Ignore Armor,无视护甲,术语,约定术语,p30,30,high,护甲视为0且不被用尽
+ignore guard,Ignore Guard,无视韧性,术语,约定术语,p31,31,high,韧性视为0；中文索引页码误作4，英文索引误作38
+in response to,in response to,对…做出的响应,术语,意译改写,p6,6,medium,即时触发说明
+in your supply,in your supply,在你供应堆中,术语,多词一译,p31,31,low,p14 作「供应区」，此处作「供应堆」；C 册已挂账对账
+in-time triggers,In-Time Triggers,即时触发,术语,意译改写,p6,6,medium,紫色字体；含「当/每当」
+innate effects,innate effects,固有效果,术语,意译改写,p14,14,medium,印刷在指示物上的效果
+interplay,interplay,相互影响,术语,意译改写,p3,3,medium,攻击间的互动
+interrupt or modify,interrupt or modify,中断或修改,术语,直译一致,p6,6,high,即时触发行为
+key to victory,key to victory,获胜的关键,术语,意译改写,p4,4,medium,教学句
+kit,kit,套件,术语,意译改写,p5,5/8,medium,专属于一名斗士的全部卡牌与配件
+knock out,Knock out,击倒,术语,意译改写,p3,3,medium,与「击败/消灭」区分
+land,land (an attack),命中,术语,约定术语,p3,3/23,high,攻击判定核心词；全文统一译「命中」
+life counters,Life Counters,生命计数物,术语,约定术语,p12,12,high,初始通常 20
+limited ante,Limited Ante,限定投注,术语,约定术语,p19,19,high,每回合仅一次
+line them up,Line them up,把它们连接在一起,术语,意译改写,p9,9,medium,攻击组合拼合
+locking up both cards,locking up both cards,锁定两个完整的回合,术语,意译改写,p4,4,medium,两回合不可用
+lose that armor,lose that Armor,失去该护甲,术语,直译但易混,p23,23,medium,与配件的「消耗/移除」不同
+lunge forward,lunge forward,向前猛冲,术语,意译改写,p8,8,medium,示例技巧
+mage,Mage,法师型,术语,意译改写,p5,5,medium,原页图证：MAGE；OCR 曾误读为 M age
+maintain and press advantages,maintain and press advantages,获得与维持战斗优势,术语,意译改写,p5,5,medium,Mage 描述
+manage your resources,manage your resources,谨慎管理你的资源,术语,意译改写,p7,7,medium,中文补「谨慎」
+mandatory,mandatory,强制的,术语,约定术语,p7,7,high,与 Optional 相对
+many moving parts,many moving parts,拥有多种能力与配件,术语,意译改写,p4,4,medium,Advanced 隐喻，中文具体化
+markers,Markers,标记物,术语,约定术语,p15,15,high,正方形；不阻碍移动
+mirror one another,mirror one another,布局也是镜面对称的,术语,意译改写,p9,9,medium,卡牌布局说明
+more on this later,More on this later,这些效果会在后续规则中详细描述,术语,意译改写,p9,9,medium,效果说明
+movement effects are mandatory,Movement effects are mandatory,移动效果是强制的,术语,直译一致,p26,26,high,移动规则
+muddle enemy abilities,muddle enemy abilities,扰乱敌方的能力,术语,意译改写,p5,5,medium,Disruptor 描述
+multiplayer rules,Multiplayer Rules,多人模式的规则,术语,约定术语,p32,32,high,3~4 人
+multiplayer summary,Multiplayer Summary,多人模式的规则概述,术语,意译改写,p38,38,medium,中文索引用词
+n/a range or power,N/A Range or Power,N/A距离或威力,术语,约定术语,p31,31,high,检查数值时按0；禁改写 N/A
+name,Name,名称,术语,约定术语,p9,9,high,卡面八部位之一
+nametag,Nametag,名签,术语,意译改写,p9,9,medium,卡面八部位之一，新词
+negate the hit,negate the hit,取消这次命中,术语,意译改写,p23,23,medium,伤害前的移动不取消命中
+never stuns fighters,never stuns fighters,不会使斗士眩晕,术语,直译一致,p30,30,high,Chip 定义
+next beat,Next Beat,下一个回合,术语,约定术语,p25,25,high,回到设置阶段
+occur immediately,occur immediately,立即执行,术语,意译改写,p6,6,medium,即时触发
+oldest discard pile,oldest Discard Pile,最早的弃牌堆,术语,意译改写,p7,7/24,medium,循环拿取顺序
+one at a time,one at a time,依次,术语,意译改写,p26,26,medium,移动规则
+one special case,one special case,一个特例,术语,直译一致,p6,6,high,被命中/受伤触发的延迟结算
+open-information game,open-information game,信息公开的游戏,术语,意译改写,p11,11,medium,固定表达
+operate both fighters,operate both fighters,控制两名斗士,术语,意译改写,p32,32,medium,单人玩家对决
+optional,Optional,可选,术语,约定术语,p7,7,high,触发默认强制，标注 Optional 才可跳过
+out trade,out trade,抵抗干扰和持续倾泻伤害,术语,意译改写,p5,5,medium,Slugger 描述，大幅意译
+outside the normal order,outside the normal order,正常顺序以外,术语,意译改写,p6,6,medium,即时触发说明
+overload tiles,Overload Tiles,超载板块,关键词,约定术语,p12,12/17,high,中文 p18 流程图另作「超载指示物」
+overload tokens,Overload Tokens,超载指示物,关键词,一词多译,p18,18,low,与 Overload Tiles 中文不同，依原文区分
+overloads,Overloads,超载,术语,约定术语,p12,12/17,high,三种板块；每回合每种一次
+overwriting,overwriting,覆盖,术语,意译改写,p31,31,medium,特殊效果覆盖 N/A
+pace of combat,pace of combat,战斗节奏,术语,意译改写,p5,5,medium,Brawler 描述
+pass,pass,跳过,术语,约定术语,p19,19,high,连续两次跳过进入展示
+passive special abilities,passive special abilities,被动特殊能力,术语,约定术语,p20,20,high,速度修正来源之一
+penetrate defenses,penetrate defenses,击穿韧性,术语,意译改写,p35,35,medium,defenses 具体化为韧性
+perform a trigger,Perform a Trigger,执行一个触发,术语,约定术语,p31,31,high,perform→执行
+persist to future beats,persist to future beats,在未来的回合中还会继续存在,术语,意译改写,p14,14,medium,Status Effect 说明
+pick up styles/bases,Pick Up Styles/Bases,拿起风格／招式,术语,约定术语,p31,31,high,pick up 另译「拿取/拿回」
+play out,play out,依次执行,术语,意译改写,p3,3,medium,攻击结算
+pouring damage,pouring damage,倾泻伤害,术语,意译改写,p5,5,medium,Slugger 描述
+printed,printed (value),印刷（数值）,术语,中文增补,p31,31,medium,中文版将英文 'printed values' 括注独立成词条
+printed double-sided,printed double-sided,双面印刷的,术语,直译一致,p15,15,high,Forms 说明
+printed on both cards,printed on both cards,两张卡牌上印刷的,术语,意译改写,p4,4,medium,中文调整语序
+priority is tallied,priority is tallied,计算速度,术语,意译改写,p6,6,medium,tally→计算
+priority order,Priority Order,速度顺序,术语,约定术语,p35,35,high,按速度递减
+projectile,projectile,飞行道具,术语,意译改写,p8,8,medium,示例技巧
+public information,public information,公开信息,术语,直译一致,p11,11,high,信息公开原则
+pull,Pull,拉动,术语,约定术语,p28,28,high,使对手接近，可越过你
+push,Push,推动,术语,约定术语,p28,28,high,使对手远离
+quick backstep,quick backstep,快速后撤,术语,意译改写,p8,8,medium,示例技巧
+"quick, casual games","quick, casual games",快速、休闲的游戏,术语,直译一致,p4,4,high,Novice 适用场景
+recommended for,recommended for,适合,术语,意译改写,p4,4,medium,Novice/Advanced 描述
+recycle,Recycle,循环,时点,约定术语,p6,6,high,八时点之一；亦为弃牌堆轮转机制
+recycling finishers,Recycling Finishers,终结技的循环,术语,约定术语,p24,24,high,使用后跳弃牌堆循环
+regain,Regain,回收,术语,约定术语,p14,14,high,消耗区→供应区；生命处另译「回复」
+regain life,Regain Life,回复生命,术语,一词多译,p31,31,low,Regain 在指示物处译「回收」
+regardless of their range,regardless of their range,无论他与你的距离如何,术语,意译改写,p36,36,medium,「对手」是谁
+rely heavily on,rely heavily on,严重依赖,术语,直译一致,p5,5,high,Mage 描述
+reminders only,reminders only,这些卡牌仅用于提示,术语,直译一致,p14,14,high,Status Effect 说明
+represented by cards,represented by cards,用状态效果牌来表示,术语,意译改写,p14,14,medium,Status Effect 说明
+resistance to stun,resistance to stun,对眩晕的抗性,术语,直译一致,p9,9,high,韧性说明
+resisting disruption,resisting disruption,抵抗干扰,术语,意译改写,p5,5,medium,Slugger 描述
+respectively,respectively,分别,术语,直译一致,p6,6,high,命中/伤害触发延迟说明
+respond to your opponent,respond to your opponent,对你的对手做出反应,术语,意译改写,p7,7,medium,教学句
+results of the hits,results of the hits,命中结果如何,术语,意译改写,p3,3,medium,教学句
+retains this status,retains this status,保留先手玩家牌,术语,意译改写,p21,21,medium,status 具体化为先手玩家牌
+retreat,Retreat,后退,术语,约定术语,p27,27,high,远离对手
+retrieve,retrieve,拿回,术语,意译改写,p17,17,low,弃牌堆2最先被拿回
+reveal,Reveal,展示,时点,约定术语,p6,6,high,八时点之一，先于速度结算
+reveal step,Reveal Step,展示阶段,术语,约定术语,p20,20,high,Step 在中文多译「阶段」
+reveal their actions together,reveal their actions together,同时展示他们选择的行动,术语,意译改写,p3,3,medium,补「选择的」作定语
+reveals them simultaneously,reveals them simultaneously,然后同时展示出来,术语,直译一致,p11,11,high,初始设置时
+revenge reference,Revenge Reference,复仇参考牌,术语,约定术语,p13,13,high,队友被击败后加入
+rival,rival,对手,术语,意译改写,p3,3,medium,single combat 语境
+select an attack,select an attack,选择一种攻击,术语,直译一致,p3,3,high,教学句
+self explanatory,self explanatory,明白易懂,术语,意译改写,p6,6,medium,条件说明
+set,Set,设置,术语,约定术语,p18,18,high,回合第一阶段
+set step,Set Step,设置步骤,术语,约定术语,p30,30,high,无手牌时弃牌堆再循环
+shared pool,shared pool,公共堆,术语,意译改写,p14,14,medium,获得能量时从此拿取
+shield,Shield,护盾图标,术语,意译改写,p31,31,medium,替代韧性数值
+simple abilities,simple abilities,技能简单易懂,术语,意译改写,p4,4,medium,Novice 描述
+simultaneously and secretly,simultaneously and secretly,双方玩家同时秘密执行,术语,直译一致,p16,16,high,斗士初始设置
+single combat,single combat,一决胜负,术语,意译改写,p3,3,medium,概览句；非术语
+six standard bases,six standard Bases,六个普通招式,术语,意译改写,p8,8,medium,standard→普通
+skip the trigger entirely,skip the trigger entirely,必须完全跳过该触发,术语,意译改写,p7,7,medium,条件不满足时
+skipping steps 1-3 above,skipping steps 1-3 above,跳过上述步骤1-3,术语,直译一致,p24,24,high,终结技循环
+slugger,Slugger,强攻型,术语,意译改写,p5,5,medium,原页图证：SLUGGER；非字面译
+space 0,space 0,第0格,术语,约定术语,p23,23,high,玩家当前所在格
+spacing and positional setups,spacing and positional setups,距离和阵地设置,术语,意译改写,p5,5,medium,Tactician 描述
+special materials,special materials,特殊配件,术语,意译改写,p4,4,medium,materials 在规则书中统一作「配件」
+specific to fighters,specific to fighters,特定的斗士所使用,术语,意译改写,p14,14,medium,章节导语
+speed,speed (in prose),速度,术语,多词一译,p9,8/9,low,正文 speed 与数值 Priority 同译「速度」；卡面 Priority 钦定「速度」，禁「先攻」
+spend,Spend,支付,术语,约定术语,p14,14,high,供应区→消耗区
+spend life/counters,Spend Life/Counters,支付生命／计数物,术语,约定术语,p31,31,high,不能支付最后一点生命
+standard duel,standard duel,标准对决,术语,约定术语,p7,7,high,1v1
+standups,Standups,立像,术语,意译改写,p13,13,medium,斗士战场位置标记
+start,Start,开始,时点,约定术语,p6,6,high,八时点之一
+starting life,starting life (typically 20),初始生命(一般为20),术语,直译一致,p12,12,high,Life 说明
+stat becomes x,Stat becomes X,数值变为X,术语,约定术语,p31,31,high,无视印刷值与所有修正
+stats,stats,数值,术语,约定术语,p9,9,high,距离/威力/速度/韧性合计
+status card,status card,玩家牌,术语,意译改写,p30,30,medium,Active Player status card→先手玩家牌
+status effect,Status Effect,状态效果,卡类,约定术语,p38,38,high,与「状态牌」区分
+stun immunity,Stun Immunity,眩晕免疫,关键词,约定术语,p31,31,high,护盾图标替代韧性，按0计
+styles,Styles,风格,术语,约定术语,p4,4/8,high,红色牌背；与招式配对
+super/ultra reference,Super/Ultra Reference,超级／终极参考牌,术语,约定术语,p13,13,high,多人模式劣势方使用
+support combat,support combat,运用…进行战斗,术语,意译改写,p5,5,medium,class 用途
+switch,Switch,变招,术语,约定术语,p8,8/12,high,所有斗士共用的风格
+switch style,Switch Style,变招风格,卡类,约定术语,p12,12,high,发动终结技或生成能量
+tactician,Tactician,战术型,术语,意译改写,p5,5,medium,原页图证：TACTICIAN
+take force,Take Force,最后拿取能量,术语,意译改写,p18,18,medium,循环阶段
+targeted fighters,targeted fighters,触发这项效果的斗士,术语,中文漏译/偏移,p31,31,low,英文为 targeted fighters，中文收窄为触发者；裁定以中文为准
+targeting attacks / triggers,Targeting Attacks / Triggers,攻击的目标／触发的目标,术语,约定术语,p33,33,high,「对手」在多人中按最近敌人判定
+teaching others,teaching others,进行教学,术语,意译改写,p4,4,medium,Novice 适用场景
+teams share force,Teams Share Force,团队共享能量,术语,约定术语,p33,33,high,全员共享能量池
+teleport,Teleport,瞬移,术语,约定术语,p29,29,high,不进入中间格
+teleport is shorthand for,Teleport is shorthand for,瞬移是…的简称,术语,意译改写,p29,29,medium,瞬移定义
+then and only then,Then and only then,(仅)在那个时间点,术语,意译改写,p6,6,medium,中文补「仅」
+then continue as normal,then continue as normal,然后照常继续进行,术语,直译一致,p20,20,high,激斗流程
+they become stunned,they become stunned,就会被眩晕,术语,直译一致,p22,22,high,眩晕判定
+throw a heavy punch,throw a heavy punch,挥出一记重拳,术语,意译改写,p8,8,medium,示例技巧
+tiebreak,tiebreak,破局,术语,一词多译,p33,33,low,英文动词，中文作名词术语
+tiebreaker,tiebreaker,破局,术语,约定术语,p21,21,high,▲标记；非「决胜/先攻」
+time over,Time Over,超时,术语,约定术语,p25,25,high,能量堆空后的最终回合
+timing,timing,时间点,术语,约定术语,p6,6,high,时点封闭集的「时间点」字段
+tinkerer,Tinkerer,巧匠型,术语,意译改写,p5,5,medium,原页图证：TINKERER
+to balance the odds,to balance the odds,来平衡游戏,术语,意译改写,p34,34,medium,团队初始设置
+tokens are always circular,Tokens are always circular,指示物都是圆形的,术语,直译一致,p14,14,high,形状区分
+trash,Trash (token/counter),移除,术语,约定术语,p14,14,high,放回游戏盒；卡片/标记物同样译「移除」
+trash any excess,trash any excess,移除超出的能量,术语,意译改写,p24,24,low,超过 10 能量时
+trashing 2 force,trashing 2 Force,支付能量计数物／移除2能量,术语,一词多译,p12,12/19,low,正文作「支付」、卡图与投注段作「移除」
+triggered effect,Triggered Effect,触发效果（触发）,术语,约定术语,p38,38,high,中文索引简作「触发」
+typical game rules,typical game rules,默认游戏规则,术语,意译改写,p10,10,medium,typical→默认
+unique abilities and tactics,unique abilities and tactics,特有技能和战术,术语,意译改写,p3,3,medium,tactics→战术
+unique ability,Unique Ability (UA),特有技能（特技）,卡类,约定术语,p4,4/10,high,简称「特技」；角色卡类与术语以此为准
+unique base,Unique Base,独有招式,卡类,约定术语,p8,8/10,high,非「专属招式」通用写法见项目规范
+unoccupied space,unoccupied space,未占据格,术语,中文增补,p31,31,medium,英文 v4.2 p31 与索引均无此条；中文版独有
+use,Use (a token),使用,术语,约定术语,p14,14,high,获得固有效果后移入消耗区
+used up,used up,消耗,术语,一词多译,p31,31,low,英文 special 括注；中文沿用「消耗」
+using them is optional,Using them is optional,是否使用它们是可选的,术语,意译改写,p13,13,medium,多人仍推荐
+usually it doesn't matter,Usually it doesn't matter,一般而言这无关紧要,术语,直译一致,p22,22,high,后手攻击
+vast world of indines,vast World of Indines,因甸斯世界,术语,中文漏译/偏移,p3,3,low,vast 未译出；专名沿用项目译名
+vulnerable,Vulnerable,脆弱,术语,约定术语,p31,31,high,无视护甲与韧性；非「虚弱」
+watermark,Watermark,水印,术语,约定术语,p9,9,high,中文版用「4」符号；英文版用「●+三字母」，属版式差异
+wins the tie,wins the tie,赢得平手,术语,意译改写,p21,21,medium,与「激斗」互斥
+wisps,Wisps,魂奴,术语,意译改写,p29,29,medium,维基尔配件，音意兼顾
+x,X (Range),X（距离）,术语,约定术语,p38,38,high,距离栏特殊值
+you resist the stun,you resist the Stun,你就能抵抗眩晕,术语,直译一致,p22,22,high,韧性说明
+you/opponent is stunned,You/Opponent is Stunned,你／对手被眩晕,术语,约定术语,p31,31,high,穿护甲韧性，不穿眩晕免疫
