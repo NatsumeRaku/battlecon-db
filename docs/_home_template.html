@@ -53,19 +53,20 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 .lang-zh .hname{font-family:'BC YouShe',sans-serif;font-weight:400;font-style:normal;font-size:25.92px}
 .lang-zh .htitle{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700}
 .lang-zh .mech{font-family:'BC SourceSerifCN','Songti SC',serif}
-/* 手机端：一行两斗士（隐藏机制说明，缩小字号与留白） */
+/* 手机端：一行两斗士（纵向排列，机制说明保留在名字下方） */
 @media(max-width:640px){
   main{padding:12px 8px 40px}
   .group{padding:9px 8px}
   .group>h3{font-size:11px;margin-bottom:7px}
   .series>h2{padding:8px 10px;font-size:13.5px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .tile{padding:7px 8px;min-height:62px;gap:6px}
+  .tile{flex-direction:column;gap:3px;padding:7px 8px;min-height:0}
   .hid{font-size:8.5px}
   .hname{font-size:15px;line-height:1.22}
   .lang-zh .hname{font-size:16.5px}
   .htitle{font-size:10.5px;margin-top:1px;line-height:1.2}
-  .mech{display:none}
+  .mech{flex:0 0 auto;max-width:100%;justify-content:flex-start;text-align:left;
+    font-size:10.5px;line-height:1.25;margin-top:2px}
 }
 .empty{color:var(--dim);padding:24px;text-align:center}
 [data-theme="light"] .tabs button.on{color:#182230;border-color:var(--acc);background:#dbe8ff}
@@ -161,9 +162,29 @@ function render(lang){
   const root=$('#home');
   root.className=zh?'lang-zh':'lang-en';
   root.innerHTML=out||'<div class="empty">无数据</div>';
+  fitNames();
   document.querySelectorAll('.tabs button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang===lang); });
   try{ localStorage.setItem('bc-home-lang', lang); }catch(e){}
 }
+/* 斗士名自适应：两行放不下就逐档缩小字号（下限约 55%） */
+function fitNames(){
+  document.querySelectorAll('#home .tile .hname').forEach(function(el){
+    el.style.fontSize='';
+    const base=parseFloat(getComputedStyle(el).fontSize)||16;
+    const min=Math.max(9,Math.round(base*0.55*10)/10);
+    let fs=base;
+    for(let i=0;i<30;i++){
+      const maxH=fs*1.25*2+1;   /* 允许两行（line-height 1.22，留容差） */
+      if(el.getBoundingClientRect().height<=maxH) break;
+      if(fs<=min){ el.style.fontSize=min+'px'; break; }
+      fs=Math.max(min,fs-0.5);
+      el.style.fontSize=fs+'px';
+    }
+  });
+}
+let fitTimer=0;
+window.addEventListener('resize',function(){ clearTimeout(fitTimer); fitTimer=setTimeout(fitNames,150); });
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ fitNames(); });
 document.querySelectorAll('.tabs button').forEach(function(b){
   b.addEventListener('click', function(){ render(b.dataset.lang); });
 });
