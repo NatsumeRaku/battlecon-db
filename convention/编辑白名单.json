@@ -3,5 +3,11 @@
   "users": [
     "NatsumeRaku"
   ],
+  "maintainers": [
+    {
+      "name": "NatsumeRaku",
+      "passHash": ""
+    }
+  ],
   "updated": "2026-12-05"
 }
