@@ -291,6 +291,14 @@ body.edit-mode .ed-seg .sym{user-select:none}
 .ed-bar input{background:#0b0e13;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:5px 8px;font-size:12px}
 .ed-bar input.src{flex:1;min-width:180px}
 .ed-bar .ed-note{color:var(--dim);font-size:11px;margin-top:5px}
+.ed-bar button.primary{background:#243449;border-color:var(--acc);color:#fff}
+.ed-bar.sug-out{border-color:#6ed18a}
+.ed-bar.sug-out textarea{min-height:160px;font-size:12px}
+.sug-hint{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:30;max-width:94vw;
+  background:#243449;border:1px solid var(--acc);border-radius:8px;padding:9px 14px;color:var(--fg);font-size:13px;
+  box-shadow:0 8px 30px rgba(0,0,0,.6)}
+.sug-hint[hidden]{display:none}
+#sugTog{width:auto;padding:0 9px;font-size:12px;color:var(--acc);border-color:var(--acc)}
 /* emoji 模式：符号不继承斜/粗，统一素色等宽表情字 */
 .emo{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji","Segoe UI Symbol",sans-serif;font-style:normal;font-weight:400;letter-spacing:0}
 </style>
@@ -303,6 +311,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <button id="tplTog" class="ltog" title="模板模式">&#9638;</button>
   <button id="emoTog" class="ltog" title="emoji 模式">&#128512;</button>
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
+  <button id="sugTog" class="ltog" title="提建议（点选卡片文字后生成 JSON）">建议</button>
   <a href="review.html" title="查看所有修正与建议" style="font-size:12px;color:var(--dim);text-decoration:none;white-space:nowrap">修正审核</a>
   <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
   <select id="tree"><option value="">全部树</option><option value="en">en</option><option value="zh" selected>zh</option><option value="zh-diy">zh-diy</option></select>
@@ -544,18 +553,15 @@ function showEdBar(seg, a, b) {
   edState = {key, absStart, absEnd, oldSel: fieldOld.slice(absStart, absEnd), fieldOld};
   let bar = $('#edBar');
   if (!bar) { bar = document.createElement('div'); bar.id = 'edBar'; bar.className = 'ed-bar'; bar.hidden = true; document.body.appendChild(bar); }
-  bar.innerHTML = '<div class="ed-hd"><span>编辑 · ' + esc(key) + ' · ' + esc(r.j.id) + ' · ' + esc(edState.oldSel.slice(0, 40)) + '</span><button id="edClose">关闭</button></div>'
+  bar.innerHTML = '<div class="ed-hd"><span>建议 · ' + esc(key) + ' · ' + esc(r.j.id) + ' · ' + esc(edState.oldSel.slice(0, 40)) + '</span><button id="edClose">关闭</button></div>'
     + '<textarea spellcheck="false">' + esc(edState.oldSel) + '</textarea>'
+    + '<div class="ed-row"><input class="reason" placeholder="理由 / 说明（可选）"></div>'
     + '<div class="ed-row">标签：<button data-tag="g-b">&lt;g-b&gt;</button><button data-tag="p-b">&lt;p-b&gt;</button>'
     + '<button data-tag="bl-b">&lt;bl-b&gt;</button><button data-tag="r-b">&lt;r-b&gt;</button>'
     + '<button data-tag="i-sb">&lt;i-sb&gt;</button><button data-tag="b">&lt;b&gt;</button><button data-tag="i">&lt;i&gt;</button></div>'
-    + '<div class="ed-row"><input class="src" placeholder="source：官方规则书页码 / 实卡 / 用户口述（直接修正必填）">'
-    + '<input class="reason" placeholder="理由 / 说明（建议可填）"></div>'
-    + '<div class="ed-row"><button class="direct" data-mode="direct">直接修正</button>'
-    + '<button data-mode="suggestion" data-cat="汉化">建议·汉化</button>'
-    + '<button data-mode="suggestion" data-cat="录入溯源">建议·录入溯源</button>'
-    + '<button data-mode="suggestion" data-cat="其他">建议·其他</button></div>'
-    + '<div class="ed-note">提交由 GitHub 登录身份确认；直接修正仅白名单账号会被回写。选区不跨段。</div>';
+    + '<div class="ed-row"><button id="sugGen" class="primary">生成建议 JSON</button>'
+    + '<button id="sugDirect" class="direct" style="margin-left:auto">维护者直接修正</button></div>'
+    + '<div class="ed-note">改好上方文字 → 生成 JSON → 复制发到会话。不会改动卡库数据。</div>';
   bar.hidden = false;
   const ta = bar.querySelector('textarea'); ta.focus(); ta.setSelectionRange(0, ta.value.length);
   $('#edClose').onclick = hideEdBar;
@@ -564,35 +570,76 @@ function showEdBar(seg, a, b) {
     if (tag === 'p-b' && !/^(当|每当|When|Whenever)$/.test(s)) { alert('<p-b> 只能包 当/每当/When/Whenever'); return; }
     ta.value = '<' + tag + '>' + s + '</' + tag + '>'; ta.focus();
   });
-  bar.querySelectorAll('[data-mode]').forEach(btn => btn.onclick = () => submitPatch(btn.getAttribute('data-mode'), btn.getAttribute('data-cat')));
+  $('#sugGen').onclick = genSuggestion;
+  $('#sugDirect').onclick = submitDirect;
 }
-function submitPatch(mode, category) {
-  if (!edState) return;
-  const bar = $('#edBar'), ta = bar.querySelector('textarea');
-  const src = bar.querySelector('.src').value.trim(), reason = bar.querySelector('.reason').value.trim();
-  const newSel = ta.value;
+function validEdText(newSel) {
   for (const t of ['gy-b', 'p-b', 'bl-b', 'r-b', 'o-b', 'g-b', 'b', 'i', 'sb', 'i-sb', 'b-i', 's', 'simsun', 'song', 'gray-bg']) {
     const o = (newSel.match(new RegExp('<' + t + '>', 'g')) || []).length;
     const c = (newSel.match(new RegExp('</' + t + '>', 'g')) || []).length;
-    if (o !== c) { alert('标签 ' + t + ' 未闭合'); return; }
+    if (o !== c) { alert('标签 ' + t + ' 未闭合'); return false; }
   }
-  if (/[▲🛡👥▶◀]/.test(newSel)) { alert('禁止图形字符，请用存储层标签'); return; }
-  if (mode === 'direct' && !src) { alert('直接修正必须填 source'); return; }
-  const r = hits[sel], fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
+  if (/[▲🛡👥▶◀]/.test(newSel)) { alert('禁止图形字符，请用存储层标签'); return false; }
+  return true;
+}
+function genSuggestion() {
+  if (!edState) return;
+  const bar = $('#edBar'), newSel = bar.querySelector('textarea').value;
+  if (!validEdText(newSel)) return;
+  const reason = bar.querySelector('.reason').value.trim();
+  const r = hits[sel];
+  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
   const patch = {
-    id: r.j.id, tree: 'zh', key: edState.key, mode: mode,
-    category: mode === 'direct' ? '' : category,
+    type: 'battlecon-suggestion', version: 1,
+    id: r.j.id, tree: 'zh', field: edState.key,
+    selected_old: edState.oldSel, selected_new: newSel,
+    full_old: edState.fieldOld, full_new: fieldNew,
+    reason: reason, status: 'pending', created_at: new Date().toISOString()
+  };
+  let out = $('#sugOut');
+  if (!out) { out = document.createElement('div'); out.id = 'sugOut'; out.className = 'ed-bar sug-out'; out.hidden = true; document.body.appendChild(out); }
+  const json = JSON.stringify(patch, null, 2);
+  out.innerHTML = '<div class="ed-hd"><span>建议 JSON 已生成 · ' + esc(patch.id) + '</span><button id="sugOutClose">关闭</button></div>'
+    + '<textarea readonly spellcheck="false">' + esc(json) + '</textarea>'
+    + '<div class="ed-row"><button id="sugCopy" class="primary">复制 JSON</button><button id="sugDl">下载 .json</button>'
+    + '<span class="ed-note">复制后发到会话即可；不会改动卡库数据。</span></div>';
+  out.hidden = false;
+  out.querySelector('#sugOutClose').onclick = () => { out.hidden = true; };
+  out.querySelector('#sugCopy').onclick = async () => {
+    const ta = out.querySelector('textarea');
+    try { await navigator.clipboard.writeText(ta.value); }
+    catch (e) { ta.select(); document.execCommand('copy'); }
+    const b2 = out.querySelector('#sugCopy'); b2.textContent = '已复制 ✓'; setTimeout(() => { b2.textContent = '复制 JSON'; }, 1500);
+  };
+  out.querySelector('#sugDl').onclick = () => {
+    const blob = new Blob([out.querySelector('textarea').value], {type: 'application/json'});
+    const link = document.createElement('a'); link.href = URL.createObjectURL(blob);
+    link.download = 'suggestion_' + patch.id + '_' + Date.now() + '.json'; link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  };
+  hideEdBar();
+}
+function submitDirect() {
+  if (!edState) return;
+  const bar = $('#edBar'), newSel = bar.querySelector('textarea').value;
+  if (!validEdText(newSel)) return;
+  const src = prompt('source：官方规则书页码 / 实卡 / 用户口述');
+  if (!src) return;
+  const reason = bar.querySelector('.reason').value.trim();
+  const r = hits[sel];
+  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
+  const patch = {
+    id: r.j.id, tree: 'zh', key: edState.key, mode: 'direct',
     user: '<提交时由 GitHub 登录身份确认>', created_at: new Date().toISOString(),
     old_value: edState.fieldOld, new_value: fieldNew,
     selected_old: edState.oldSel, selected_new: newSel,
     source: src, reason: reason, status: 'pending', issue: '待 GitHub 生成后回填'
   };
-  const title = '[' + (mode === 'direct' ? '直接修正' : '建议·' + category) + '] ' + r.j.id + ' ' + edState.key;
+  const title = '[直接修正] ' + r.j.id + ' ' + edState.key;
   const body = '```yaml\n' + JSON.stringify(patch, null, 2) + '\n```\n\n'
-    + '说明：直接修正仅白名单账号会被回写；建议由会话读取后决定是否落库。采纳后请回填 commit 与台账行。\n';
-  const labels = mode === 'direct' ? 'direct-fix' : 'suggestion:' + category;
+    + '说明：直接修正仅白名单账号会被回写；采纳后请回填 commit 与台账行。\n';
   const url = 'https://github.com/NatsumeRaku/battlecon-diy-zh/issues/new?'
-    + new URLSearchParams({title, body, labels}).toString();
+    + new URLSearchParams({title, body, labels: 'direct-fix'}).toString();
   window.open(url, '_blank');
   setPath(r.j, edState.key, fieldNew);
   hideEdBar(); detail(r);
@@ -1136,6 +1183,19 @@ function goCard(d) {
 $('#ltog').addEventListener('click', () => {
   const m = $('#main'); m.classList.toggle('collapsed');
   $('#ltog').innerHTML = m.classList.contains('collapsed') ? '&#187;' : '&#171;';
+});
+$('#sugTog').addEventListener('click', () => {
+  if ($('#tree').value && $('#tree').value !== 'zh') { alert('仅 zh 树可提建议'); return; }
+  if (!EDIT) {
+    EDIT = true; localStorage.setItem('bcedit', '1');
+    document.body.classList.add('edit-mode');
+    $('#editTog').classList.add('on'); $('#editTog').innerHTML = '&#10003;';
+    if (sel >= 0 && hits[sel]) detail(hits[sel]);
+  }
+  let hint = $('#sugHint');
+  if (!hint) { hint = document.createElement('div'); hint.id = 'sugHint'; hint.className = 'sug-hint'; hint.hidden = true; document.body.appendChild(hint); }
+  hint.textContent = '在卡片上点选要改的文字，改好后点「生成建议 JSON」';
+  hint.hidden = false; clearTimeout(hint._t); hint._t = setTimeout(() => { hint.hidden = true; }, 5000);
 });
 $('#editTog').addEventListener('click', () => {
   EDIT = !EDIT; localStorage.setItem('bcedit', EDIT ? '1' : '0');
