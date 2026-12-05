@@ -358,7 +358,7 @@ const emoF = (ch, sign) => (m, n, off, str) => padAt(off, str) + sign + (parseIn
 const padAt = (off, str) => (off > 0 && /[\u4e00-\u9fa5A-Za-z0-9]/.test(str[off - 1]) ? ' ' : '');
 const EMO_RULES = [
   [/无视护甲/g, '❌🛡️'], [/无视韧性/g, '❌🪖'], [/眩晕免疫/g, '💫'],
-  [/受到((?:<\/?[a-z0-9-]+>)*)\s*削命\s*(\d+)/g, (m, tags, n, off, str) => '受到' + tags + emoN('💔', '', true)('', n, off + 2 + tags.length, str)],
+  [/受到((?:<\/?[a-z0-9-]+>)*)\s*削命\s*(\d+)/g, (m, tags, n) => { const v = parseInt(n, 10) || 0; return tags + (v >= 4 ? '💔' + v : '💔'.repeat(Math.max(v, 1))); }],
   [/削命\s*(\d+)/g, emoN('❤️‍🩹', '', true)],
   [/回复\s*(\d+)\s*生命/g, emoN('❤️', '+')],
   [/获得\s*(\d+)\s*生命/g, emoF('❤️', '+')],
