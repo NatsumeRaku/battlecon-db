@@ -559,9 +559,9 @@ function showEdBar(seg, a, b) {
     + '<div class="ed-row">标签：<button data-tag="g-b" title="&lt;g-b&gt; 绿粗：开始/结束时点">绿粗</button><button data-tag="p-b" title="&lt;p-b&gt; 紫粗：只包 当/每当/When/Whenever 四词">紫粗</button>'
     + '<button data-tag="bl-b" title="&lt;bl-b&gt; 蓝粗：前置/后置时点">蓝粗</button><button data-tag="r-b" title="&lt;r-b&gt; 红粗：伤害/命中时点">红粗</button>'
     + '<button data-tag="i-sb" title="&lt;i-sb&gt; 斜体半粗：专名/计数物/修正值">斜半粗</button><button data-tag="b" title="&lt;b&gt; 加粗(Heavy)：关键词">加粗</button><button data-tag="i" title="&lt;i&gt; 斜体：括注">斜体</button><button data-tag="br" title="&lt;br&gt; 换行：单标签，在光标处插入">换行</button></div>'
-    + '<div class="ed-row"><button id="sugGen" class="primary">生成建议 JSON</button>'
+    + '<div class="ed-row"><button id="sugGen" class="primary">提交建议</button>'
     + '<button id="sugDirect" class="direct" style="margin-left:auto">维护者直接修正</button></div>'
-    + '<div class="ed-note">选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→ 生成 JSON → 复制发到会话。不会改动卡库数据。</div>';
+    + '<div class="ed-note">选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→ 提交建议。不会改动卡库数据。</div>';
   bar.hidden = false;
   const ta = bar.querySelector('textarea'); ta.focus(); ta.setSelectionRange(0, 0);
   $('#edClose').onclick = hideEdBar;
@@ -581,7 +581,7 @@ function showEdBar(seg, a, b) {
     const pos = a + open.length + s.length;
     ta.setSelectionRange(pos, pos);
   });
-  $('#sugGen').onclick = genSuggestion;
+  $('#sugGen').onclick = sendSuggestion;
   $('#sugDirect').onclick = submitDirect;
 }
 function validEdText(newSel) {
@@ -593,27 +593,19 @@ function validEdText(newSel) {
   if (/[▲🛡👥▶◀]/.test(newSel)) { alert('禁止图形字符，请用存储层标签'); return false; }
   return true;
 }
-function genSuggestion() {
-  if (!edState) return;
-  const bar = $('#edBar'), newSel = bar.querySelector('textarea').value;
-  if (!validEdText(newSel)) return;
-  const reason = bar.querySelector('.reason').value.trim();
-  const r = hits[sel];
-  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
-  const patch = {
-    type: 'battlecon-suggestion', version: 1,
-    id: r.j.id, tree: 'zh', field: edState.key,
-    selected_old: edState.oldSel, selected_new: newSel,
-    full_old: edState.fieldOld, full_new: fieldNew,
-    reason: reason, status: 'pending', created_at: new Date().toISOString()
-  };
+function sugToast(msg) {
+  let hint = $('#sugHint');
+  if (!hint) { hint = document.createElement('div'); hint.id = 'sugHint'; hint.className = 'sug-hint'; document.body.appendChild(hint); }
+  hint.textContent = msg; hint.hidden = false; clearTimeout(hint._t); hint._t = setTimeout(() => { hint.hidden = true; }, 4500);
+}
+function showPatchJson(patch) {
   let out = $('#sugOut');
   if (!out) { out = document.createElement('div'); out.id = 'sugOut'; out.className = 'ed-bar sug-out'; out.hidden = true; document.body.appendChild(out); }
   const json = JSON.stringify(patch, null, 2);
-  out.innerHTML = '<div class="ed-hd"><span>建议 JSON 已生成 · ' + esc(patch.id) + '</span><button id="sugOutClose">关闭</button></div>'
+  out.innerHTML = '<div class="ed-hd"><span>提交失败 · 建议 JSON · ' + esc(patch.id) + '</span><button id="sugOutClose">关闭</button></div>'
     + '<textarea readonly spellcheck="false">' + esc(json) + '</textarea>'
     + '<div class="ed-row"><button id="sugCopy" class="primary">复制 JSON</button><button id="sugDl">下载 .json</button>'
-    + '<span class="ed-note">复制后发到会话即可；不会改动卡库数据。</span></div>';
+    + '<span class="ed-note">复制后发到会话；不会改动卡库数据。</span></div>';
   out.hidden = false;
   out.querySelector('#sugOutClose').onclick = () => { out.hidden = true; };
   out.querySelector('#sugCopy').onclick = async () => {
@@ -628,7 +620,36 @@ function genSuggestion() {
     link.download = 'suggestion_' + patch.id + '_' + Date.now() + '.json'; link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   };
-  hideEdBar();
+}
+function sendSuggestion() {
+  if (!edState) return;
+  const bar = $('#edBar'), newSel = bar.querySelector('textarea').value;
+  if (!validEdText(newSel)) return;
+  const reason = bar.querySelector('.reason').value.trim();
+  const r = hits[sel];
+  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
+  const patch = {
+    type: 'battlecon-suggestion', version: 1,
+    id: r.j.id, tree: 'zh', field: edState.key,
+    selected_old: edState.oldSel, selected_new: newSel,
+    full_old: edState.fieldOld, full_new: fieldNew,
+    reason: reason, status: 'pending', created_at: new Date().toISOString(),
+    page: location.href
+  };
+  const payload = Object.assign({}, patch, {
+    _subject: '[BattleCON建议] ' + patch.id + ' ' + patch.field,
+    _template: 'table', _captcha: 'false'
+  });
+  sugToast('正在提交…');
+  fetch('https://formsubmit.co/ajax/3523628504@qq.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(payload)
+  }).then(resp => resp.json()).then(() => {
+    sugToast('已提交，谢谢！'); hideEdBar();
+  }).catch(() => {
+    sugToast('提交失败，已生成 JSON 供手动发送'); showPatchJson(patch);
+  });
 }
 function submitDirect() {
   if (!edState) return;
