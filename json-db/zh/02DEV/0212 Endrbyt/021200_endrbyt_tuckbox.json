@@ -1,0 +1,31 @@
+{
+ "id": "021200",
+ "name": "Endrbyt",
+ "name_zh": "安德伯特",
+ "category": "Tuckbox",
+ "fighter": "Endrbyt",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "title": "THE COLLECTOR",
+ "title_zh": "",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Endrbyt is fully customizable, and has a huge",
+  "array of styles bases, and unique abilities to choose",
+  "from. Build your ultimate fighter by combining",
+  "these cards to play to opponents weaknesses, or to",
+  "resist their strengths.",
+  "By customizing to suit the needs of the situation, you can overcome any enemy!"
+ ],
+ "intro_zh": [],
+ "quote_on_box": "\"Just hand it over and make both of our lives a little bit easier, won'tyou?\"",
+ "quote_on_box_zh": "",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

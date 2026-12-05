@@ -1,0 +1,42 @@
+{
+ "id": "010100",
+ "name": "Cadenza",
+ "name_zh": "华彩乐段",
+ "category": "Tuckbox",
+ "fighter": "Cadenza",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "CLOCKWORK KNIGHT",
+ "title_zh": "发条骑士",
+ "archetype": "Slugger",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Slow, imposing, and unstoppable, Cadenza's",
+  "attacks give him a powerful edge against foes.",
+  "Able to withstand any attack without flinching,",
+  "he delivers crushing strikes without hesitation or",
+  "remorse.",
+  "Resist your opponents attacks and power",
+  "through with unstoppable force to crush everyone",
+  "in your path!"
+ ],
+ "intro_zh": [
+  "缓慢、威严且不可阻挡，",
+  "他的攻击在与敌交锋时占尽优势。",
+  "能面不改色地承受任何攻击，",
+  "他出手便是摧枯拉朽的重击，",
+  "毫不迟疑，毫无怜悯。",
+  "顶住对手的攻势，",
+  "以不可阻挡的力量强推过去，",
+  "碾碎挡在你路上的一切！"
+ ],
+ "quote_on_box": "\"The Cadenza model is Will at's most powerful soldier. It fights without hesitation, ain, or remorse-a perfect engine of destruction!\"",
+ "quote_on_box_zh": "“华彩乐段型是威拉特最强的士兵。它战斗时毫不迟疑、不觉疼痛、不知怜悯——一台完美的毁灭机器！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "010800",
+ "name": "Khadath Ahemusei",
+ "name_zh": "卡达斯",
+ "category": "Tuckbox",
+ "fighter": "Khadath Ahemusei",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "DIMENSIONAL RANGER",
+ "title_zh": "次元游侠",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Khadath's Gate blocks movement, limiting",
+  "the options of his opponents and allowing him",
+  "to attack tactically from many different angles.",
+  "With high mobility and excellent range, Khadath",
+  "is dificult to pin down, and excels and fighting",
+  "wherever his opponent is weakest.",
+  "Position your trap to cut off escape and lock",
+  "down your foe!"
+ ],
+ "intro_zh": [
+  "卡达斯的门径阻断移动，",
+  "限制对手的选择，",
+  "让他能从各种角度发动攻击。",
+  "凭借高机动与出色的距离，卡达斯难以被钉住，",
+  "总能在对手最弱处开战。",
+  "布好陷阱截断退路，",
+  "锁死你的敌人！"
+ ],
+ "quote_on_box": "\"Ifyouitfufearifudr, then you are already trapped.\"",
+ "quote_on_box_zh": "“若你心生畏惧，那你已被困住。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

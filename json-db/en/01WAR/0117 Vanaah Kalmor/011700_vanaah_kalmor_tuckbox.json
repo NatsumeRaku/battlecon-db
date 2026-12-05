@@ -1,0 +1,24 @@
+{
+ "id": "011700",
+ "name": "Vanaah Kalmor",
+ "category": "Tuckbox",
+ "fighter": "Vanaah Kalmor",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "DESERT PALADIN",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Fight with divine strength and the reach and",
+  "grace of a dancer. Vanaah's scythe allows her to",
+  "defend and attack with a balanced style, threatening",
+  "large portions of the arena with each strike.",
+  "Tap into your divine power to land extra powerful attacks and outmaneuver foes!"
+ ],
+ "quote_on_box": "\"By the goddess'will, I will purge this world of darkness, no matter the depths I must delve.",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

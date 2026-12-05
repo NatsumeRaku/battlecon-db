@@ -1,0 +1,25 @@
+{
+ "id": "030700",
+ "name": "Sarafina Vanedran",
+ "category": "Tuckbox",
+ "fighter": "Sarafina Vanedran",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "title": "MAGISTER OF WILLAT",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Sarafna'sholoprojector allows her to appear in",
+  "two places at once!During each beat, she is able to",
+  "project a holographic clone and swap places with it",
+  "during the following ante.",
+  "Mix up your positioning to confound foes and",
+  "move rapidly around the board!"
+ ],
+ "quote_on_box": "\"Let the games begin.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "021500",
+ "name": "Gerard Matranga",
+ "category": "Tuckbox",
+ "fighter": "Gerard Matranga",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "THE MERCENARY KING",
+ "archetype": "Tinkerer",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Gerard accumulates gold as he fights, and he",
+  "can use this gold to hire various mercenaries. These",
+  "mercenaries assist in the fight by providing him",
+  "with bonuses or additional damage each round.",
+  "Manage your money and customize your team",
+  "of me rcs to capitalize on rivals'weaknesses!"
+ ],
+ "quote_on_box": "\"One way or another, I'll get my due.",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

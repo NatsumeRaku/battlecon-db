@@ -1,0 +1,24 @@
+{
+ "id": "022300",
+ "name": "Lymn",
+ "category": "Tuckbox",
+ "fighter": "Lymn",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "DREAMWITHINADREAM",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Lymn's disparity changes based upon the difference between her priority and the opponent's",
+  "priority. By properly anticipating and playing into",
+  "these differences, Lymn can gain incredible advantages and sabotage her opponents'strategies.",
+  "Anticipate and play into your rivals' strategy to",
+  "disrupt and out power them!"
+ ],
+ "quote_on_box": "“I willead you to a vision of the truth.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

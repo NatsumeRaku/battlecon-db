@@ -1,0 +1,27 @@
+{
+ "id": "010700",
+ "name": "Kehrolyn Ross",
+ "category": "Tuckbox",
+ "fighter": "Kehrolyn Ross",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "HOMUNCULUS",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kehrolyn adapts rapidly, utilizing two of",
+  "her powerful styles per beat to create a fluid",
+  "fighting style with few openings for retaliation.",
+  "Straightforward and deadly, she fights without",
+  "reservation.",
+  "Overpower foes with superior s tats and",
+  "relentless offense, changing as you need to cover",
+  "your weaknesses!"
+ ],
+ "quote_on_box": "\"My father gave me the power to be anything, but never told me what I was meant to become.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

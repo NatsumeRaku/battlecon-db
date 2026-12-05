@@ -1,0 +1,26 @@
+{
+ "id": "021300",
+ "name": "Gar",
+ "category": "Tuckbox",
+ "fighter": "Gar",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "GUIDE TO THE SIXPATHS",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Gar has an alternate set of bases. These bases",
+  "have powerful stats, but few special effects. Instead",
+  "her styles provide most of her special effects, and",
+  "must be managed carefully to counter play enemy",
+  "tactics.",
+  "Utilize a different paradigm to overpower and",
+  "out-play foes with your own unique set of movements."
+ ],
+ "quote_on_box": "\"I walk a path which I alone remember:\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

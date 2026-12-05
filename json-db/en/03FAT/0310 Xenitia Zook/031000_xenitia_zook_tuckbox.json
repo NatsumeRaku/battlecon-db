@@ -1,0 +1,24 @@
+{
+ "id": "031000",
+ "name": "Xenitia Zook",
+ "category": "Tuckbox",
+ "fighter": "Xenitia Zook",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "title": "BLOOD MAGE",
+ "archetype": "Mage",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Xenitia fights by drawing power from her own",
+  "life each round. By taking on additional risk, she",
+  "can make stronger plays. However, if things go",
+  "awry, she stands to lose everything. Predict your",
+  "foes'actions and draw forth power wisely to prevail!"
+ ],
+ "quote_on_box": "\"There isa strange power in this blood.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

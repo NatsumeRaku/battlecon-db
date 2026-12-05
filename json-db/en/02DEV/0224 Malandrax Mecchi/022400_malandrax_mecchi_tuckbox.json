@@ -1,0 +1,25 @@
+{
+ "id": "022400",
+ "name": "Malandrax Mecchi",
+ "category": "Tuckbox",
+ "fighter": "Malandrax Mecchi",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "DEADLY GENIUS",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Malandrax can set traps, which trigger based",
+  "upon his opponent's movements during a beat.",
+  "Each trap has different effects and threatens a different area. By anticipating his rival's intentions",
+  "and forcing their hand, Malandrax can create devastating plays that are dificult to escape.",
+  "Predict your opponent'smovements and punish them, sending foes into a spiral of paralyzing",
+  "fear!"
+ ],
+ "quote_on_box": "\"You simpleton! Can't you see that I've already won?\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

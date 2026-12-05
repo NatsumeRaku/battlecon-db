@@ -1,0 +1,26 @@
+{
+ "id": "010400",
+ "name": "Hepzibah Culotre",
+ "category": "Tuckbox",
+ "fighter": "Hepzibah Culotre",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "VIVIMANCER",
+ "archetype": "Tinkerer",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Hepzibah can exchange her own life fora",
+  "variety of different powers. Each one provides",
+  "her with various advantages, but the more life she",
+  "spends, the more important it becomes that she",
+  "trades blows effectively to stay ahead.",
+  "Lock down foes by choosing the right abilities,",
+  "and drain away their life to pay your debts!"
+ ],
+ "quote_on_box": "“Dark Masters reveal toe all the mysteries of life and power!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

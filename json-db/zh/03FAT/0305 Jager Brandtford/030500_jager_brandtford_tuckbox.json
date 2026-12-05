@@ -1,0 +1,39 @@
+{
+ "id": "030500",
+ "name": "Jager Brandtford",
+ "name_zh": "雅格",
+ "category": "Tuckbox",
+ "fighter": "Jager Brandtford",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "title": "WOLF BORN",
+ "title_zh": "狼裔",
+ "archetype": "Disruptor",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Jager hasa selection of powerful Signature",
+  "Moves which he can set instead ofhis regular",
+  "attacks. Signature Moves allow him to threaten",
+  "different ranges and to utilize special maneuvers.",
+  "Each one can be used only once.",
+  "Use your Signature Moves to defeat your",
+  "opponents with style and flourish!"
+ ],
+ "intro_zh": [
+  "雅格拥有一组强力的招牌招式，",
+  "可以替代常规攻击设置。",
+  "招牌招式让他能威胁不同距离，",
+  "并施展特殊战法。",
+  "每一招都只能使用一次。",
+  "用招牌招式华丽地击败对手！"
+ ],
+ "quote_on_box": "\"I can smell the fear on you the guilt and the guile.\"",
+ "quote_on_box_zh": "“我能闻到你身上的恐惧、罪疚与狡诈。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

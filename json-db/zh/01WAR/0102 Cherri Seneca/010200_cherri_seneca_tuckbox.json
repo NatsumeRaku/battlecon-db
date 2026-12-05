@@ -1,0 +1,37 @@
+{
+ "id": "010200",
+ "name": "Cherri Seneca",
+ "name_zh": "雪莉",
+ "category": "Tuckbox",
+ "fighter": "Cherri Seneca",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "DREAM WALKER",
+ "title_zh": "梦行者",
+ "archetype": "Disruptor",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Shatter your opponent's senses with psychic",
+  "power, breaking their resolve and forcing them to",
+  "change their attacks. Cherri's insight allows her to",
+  "outplay rivals with cunning instead of pure power.",
+  "Leverage fear and uncertainty as your weapons",
+  "to pick apart your foes!"
+ ],
+ "intro_zh": [
+  "以心灵之力粉碎对手的知觉，",
+  "击溃他们的意志，迫使对方改变攻击。",
+  "雪莉的洞察让她能以狡黠而非蛮力压倒对手。",
+  "把恐惧与不确定当作你的武器，",
+  "逐一拆解你的敌人！"
+ ],
+ "quote_on_box": "\"I feel myself slipping away into mad nes. but somehow, everything wondered at before has become so terribly clear\"",
+ "quote_on_box_zh": "“我感到自己正滑向疯狂……但不知为何，从前困惑我的一切如今都清晰得可怕。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

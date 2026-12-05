@@ -1,0 +1,25 @@
+{
+ "id": "011800",
+ "name": "Zaamassal Kett",
+ "category": "Tuckbox",
+ "fighter": "Zaamassal Kett",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "CORRUPTED PLANE STALKER",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Alter the rules of the game with powerful",
+  "paradigms, each granting a new ability passively",
+  "while it remains active. Adapt your stances to fight",
+  "opportunistically, or to cover your weaknesses.",
+  "Force opponents to fight on your terms to gain",
+  "the advantage!"
+ ],
+ "quote_on_box": "\"All that exists is my world. Let me show you the chaos behind these eyes.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

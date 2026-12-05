@@ -1,0 +1,27 @@
+{
+ "id": "022900",
+ "name": "Ottavia Six",
+ "category": "Tuckbox",
+ "fighter": "Ottavia Six",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "CYBERNETIC SNIPER",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Ottavia's heavy rifle and cybernetic implants allow her to fight effectively at both melee and range.",
+  "If she can predict an enemy'recisespeed, she can",
+  "sabotage their attack and act first. Use this to force",
+  "opponents away from their most powerful plays, or",
+  "punish their transparency.",
+  "Lock on to your enemies and take them down",
+  "through a combination of superior range and",
+  "strength!"
+ ],
+ "quote_on_box": "\"You're just another target.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

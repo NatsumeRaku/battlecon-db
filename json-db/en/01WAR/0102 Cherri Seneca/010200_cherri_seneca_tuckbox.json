@@ -1,0 +1,25 @@
+{
+ "id": "010200",
+ "name": "Cherri Seneca",
+ "category": "Tuckbox",
+ "fighter": "Cherri Seneca",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "DREAM WALKER",
+ "archetype": "Disruptor",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Shatter your opponent's senses with psychic",
+  "power, breaking their resolve and forcing them to",
+  "change their attacks. Cherri's insight allows her to",
+  "outplay rivals with cunning instead of pure power.",
+  "Leverage fear and uncertainty as your weapons",
+  "to pick apart your foes!"
+ ],
+ "quote_on_box": "\"I feel myself slipping away into mad nes. but somehow, everything wondered at before has become so terribly clear\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

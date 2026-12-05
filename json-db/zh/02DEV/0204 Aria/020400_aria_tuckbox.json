@@ -1,0 +1,33 @@
+{
+ "id": "020400",
+ "name": "Aria",
+ "name_zh": "阿莉娅",
+ "category": "Tuckbox",
+ "fighter": "Aria",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "title": "PROTOTYPE PLANE STALKER",
+ "title_zh": "机械位面行者原型",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "ARIA fights by summoning a number of",
+  "drones, each of which possesses different combat",
+  "capabilities to aid her or hinder foes. These drones",
+  "are difficult to move, and so ARIA must carefully",
+  "plan her strategy around their proper positioning",
+  "and her opponent‘s play style.",
+  "Gate in your combat platform and tear foes",
+  "apart with superior technology!"
+ ],
+ "intro_zh": [],
+ "quote_on_box": "\"'m ready for action!How does this thing work again?",
+ "quote_on_box_zh": "",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

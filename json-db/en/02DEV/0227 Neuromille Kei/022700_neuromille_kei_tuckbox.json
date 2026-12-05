@@ -1,0 +1,26 @@
+{
+ "id": "022700",
+ "name": "Neuromille Kei",
+ "category": "Tuckbox",
+ "fighter": "Neuromille Kei",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "AMORPHOUS MASTERMIND",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kei can spend gel to extend its reach, depleting",
+  "its finite supply of this resource, but extending its",
+  "range to threaten attacks at unconventional ranges.",
+  "Only by moving around the arena can Kei reclaim",
+  "its lost gel and restore its full capabilities.",
+  "Use your unorthodox reach and uncanny tricks",
+  "to zone out and shutdown foes!"
+ ],
+ "quote_on_box": "“Nice to meet you!Put it there, buddy!”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

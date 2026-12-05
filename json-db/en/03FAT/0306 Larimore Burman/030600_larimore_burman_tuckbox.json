@@ -1,0 +1,26 @@
+{
+ "id": "030600",
+ "name": "Larimore Burman",
+ "category": "Tuckbox",
+ "fighter": "Larimore Burman",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "title": "WARMAGE",
+ "archetype": "Mage",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Burman can charge up Firepower, which costs",
+  "him priority and mobility while charging. However,",
+  "his Firepower counters allow him to launch",
+  "incredibly powerful and safe attacks on later beats.",
+  "Predict your opponent'smovements to charge",
+  "power at opportune times, then turn the tables with",
+  "deadly attacks!"
+ ],
+ "quote_on_box": "\"Allow me to test your skills.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

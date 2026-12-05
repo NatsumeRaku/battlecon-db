@@ -1,0 +1,26 @@
+{
+ "id": "023000",
+ "name": "Pendros Schalla",
+ "category": "Tuckbox",
+ "fighter": "Pendros Schalla",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "WANDERING DRUID",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Pendros places environments which provide",
+  "powerful effects to anyone-friend or foe, who",
+  "stands on them. His kit contains a variety of powerful movement andre positioning effects to make",
+  "sure that he can control his positioning and make",
+  "the best use of these effects.",
+  "Out fight and out-plan, using the constantly",
+  "shifting terrain to your advantage to win!"
+ ],
+ "quote_on_box": "\"Don't turn back now-adventure awaits us!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

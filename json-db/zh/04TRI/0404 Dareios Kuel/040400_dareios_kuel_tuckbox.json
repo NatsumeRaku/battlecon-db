@@ -1,0 +1,37 @@
+{
+ "id": "040400",
+ "name": "Dareios Kuel",
+ "name_zh": "达雷俄斯",
+ "category": "Tuckbox",
+ "fighter": "Dareios Kuel",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "WANDERING BREW MASTER",
+ "title_zh": "流浪酿酒大师",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Dareios hasa wide selection of magical drinks",
+  "that he can ingest throughout a duel. With each one",
+  "he drinks, he gains extraordinary abilities. However,",
+  "each one also makes him a bit harder to control.",
+  "Make smart use of your movement effects to",
+  "while making sure that your wobbly, yet devastating attacks still connect!"
+ ],
+ "intro_zh": [
+  "达雷俄斯有一整套可在决斗中饮下的魔法酒。",
+  "每饮一杯，他便获得非凡的能力，",
+  "但也让他更难自控。",
+  "善用你的移动效果，",
+  "确保踉跄却毁灭性的攻击仍能命中！"
+ ],
+ "quote_on_box": "\"Next round's on me!\"",
+ "quote_on_box_zh": "“下一轮我请！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

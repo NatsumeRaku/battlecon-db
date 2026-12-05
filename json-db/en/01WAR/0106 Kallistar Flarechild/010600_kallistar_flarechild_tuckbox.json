@@ -1,0 +1,26 @@
+{
+ "id": "010600",
+ "name": "Kallistar Flarechild",
+ "category": "Tuckbox",
+ "fighter": "Kallistar Flarechild",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "FIRE ELEMENTAL",
+ "archetype": "Mage",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kallistar utilizes two forms to fight—her",
+  "human form provides defense and mobility, while",
+  "her elemental form burns away life, but provides",
+  "speed and power. Choosing the right form for each",
+  "moment in combat is key to victory.",
+  "Tap into the advantages of your two forms to",
+  "adapt to the situation and overcome your enemies!"
+ ],
+ "quote_on_box": "“Fire within, consume my heart, that Imih destroy those who stand in my way!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

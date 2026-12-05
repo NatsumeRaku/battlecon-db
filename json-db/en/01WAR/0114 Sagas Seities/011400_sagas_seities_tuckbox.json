@@ -1,0 +1,25 @@
+{
+ "id": "011400",
+ "name": "Sagas Seities",
+ "category": "Tuckbox",
+ "fighter": "Sagas Seities",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "DOPPELGANGER",
+ "archetype": "Brawler",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Sagas possesses the power to copy his foes",
+  "abilities, turning their styles, stats, and bases",
+  "back on them. His unique fighting style adapts to",
+  "challenge enemies where they are the strongest.",
+  "Duplicate opponents'powers to turn their",
+  "strengths against them!"
+ ],
+ "quote_on_box": "\"Those who learn from the past are able to exceed it.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

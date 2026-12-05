@@ -1,0 +1,38 @@
+{
+ "id": "040700",
+ "name": "Lucida Malephaise",
+ "name_zh": "露西达",
+ "category": "Tuckbox",
+ "fighter": "Lucida Malephaise",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "THE DEVOURER",
+ "title_zh": "吞噬者",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Lucida uses the Jaws of Malephaise to consume the souls of her opponents. Each time she",
+  "hits them, she rends a portion of their power, de",
+  "bil it a ting them. Lucida, then, ingests their strength,",
+  "empowering herself.",
+  "Chase and corner your opponents to land your",
+  "devastating attacks and compound your advantages!"
+ ],
+ "intro_zh": [
+  "露西达以玛勒菲斯的巨颚吞噬对手的灵魂。",
+  "每次命中，",
+  "她都撕下对方的一部分力量使其衰弱，",
+  "再将这份力量吞入自身。",
+  "追击并围困对手，",
+  "打出毁灭性攻击并不断累积优势！"
+ ],
+ "quote_on_box": "\"You're hardly a snack.\"",
+ "quote_on_box_zh": "“你连开胃小菜都算不上。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

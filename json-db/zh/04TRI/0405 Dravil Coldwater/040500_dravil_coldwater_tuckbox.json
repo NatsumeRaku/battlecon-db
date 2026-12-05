@@ -1,0 +1,38 @@
+{
+ "id": "040500",
+ "name": "Dravil Coldwater",
+ "name_zh": "德拉维尔",
+ "category": "Tuckbox",
+ "fighter": "Dravil Coldwater",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "CHRONICLER FROM THE NORTH",
+ "title_zh": "北方编年史家",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Dravil has access to two forms: a defensive",
+  "Steam Form and an offensive Ice Form. However, unlike most Form characters, Dravil can easily",
+  "change forms mid-attack by simply moving past",
+  "his opponent.",
+  "Stay on your toes and dance around foes to",
+  "change between Steam and Ice, adapting as necessary to win!"
+ ],
+ "intro_zh": [
+  "德拉维尔拥有两种形态：",
+  "防御性的蒸汽形态与进攻性的寒冰形态。",
+  "与多数形态角色不同，",
+  "他只需越过对手，便能在攻击中途切换形态。",
+  "保持灵活、绕行对手，",
+  "在蒸汽与寒冰间切换，随机应变取胜！"
+ ],
+ "quote_on_box": "\"A song of steam and ice.\"",
+ "quote_on_box_zh": "“一首蒸汽与寒冰之歌。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

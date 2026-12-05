@@ -1,0 +1,36 @@
+{
+ "id": "030100",
+ "name": "Alumis",
+ "name_zh": "阿露米丝",
+ "category": "Tuckbox",
+ "fighter": "Alumis",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "title": "SHADOW PUPPETEER",
+ "title_zh": "影偶师",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Alumis's shadow haunts the opponent as they",
+  "move around the board. Based on its position, she is",
+  "able to use many different trick sincombat.",
+  "Drain your opponents with relentless terror as",
+  "you attack from every angle!"
+ ],
+ "intro_zh": [
+  "阿露米丝的影子随对手移动而纠缠不休。",
+  "依据它的位置，",
+  "她能在战斗中使出各种诡计。",
+  "以不息的恐惧抽干对手，",
+  "从每个角度发起攻击！"
+ ],
+ "quote_on_box": "\"These secrets too will soon belong to me.\"",
+ "quote_on_box_zh": "“这些秘密很快也将归我所有。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

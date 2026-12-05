@@ -1,0 +1,24 @@
+{
+ "id": "020100",
+ "name": "Adjenna Callista",
+ "category": "Tuckbox",
+ "fighter": "Adjenna Callista",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "QUEEN OF THE DRAGONS",
+ "archetype": "Mage",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Adjenna builds up Petrification, which empowers her abilities and can allow her to instantly defeat foes. As Petrification grows, your styles",
+  "become increasingly deadly and snowball out of",
+  "control.",
+  "Dare your opponents to fight you face-to-face,",
+  "and shatter their resolve!"
+ ],
+ "quote_on_box": "\"You'll make a fine statue to add tomy collection!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

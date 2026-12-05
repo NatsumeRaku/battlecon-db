@@ -1,0 +1,23 @@
+{
+ "id": "021100",
+ "name": "Eligor Larington",
+ "category": "Tuckbox",
+ "fighter": "Eligor Larington",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "SUCCESSOR TO SAINT KELBRAN",
+ "archetype": "Slugger",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Taking damage causes Eligor to build up Vengeance. Vengeance can be spent to increase his defenses on future turns, providing powerful bonuses",
+  "to guard. Eligor fights best when aggressively trading hits with his opponent over multiple beats.",
+  "Face foes head-on, and s how them the relentless power of the divinities!",
+  "SUCCESSOR TO SAINT KEL BRAN"
+ ],
+ "quote_on_box": "\"Who is worthy to stand and face me?\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

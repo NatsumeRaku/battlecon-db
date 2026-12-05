@@ -1,0 +1,40 @@
+{
+ "id": "010700",
+ "name": "Kehrolyn Ross",
+ "name_zh": "凯罗琳",
+ "category": "Tuckbox",
+ "fighter": "Kehrolyn Ross",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "HOMUNCULUS",
+ "title_zh": "人造人",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kehrolyn adapts rapidly, utilizing two of",
+  "her powerful styles per beat to create a fluid",
+  "fighting style with few openings for retaliation.",
+  "Straightforward and deadly, she fights without",
+  "reservation.",
+  "Overpower foes with superior s tats and",
+  "relentless offense, changing as you need to cover",
+  "your weaknesses!"
+ ],
+ "intro_zh": [
+  "凯罗琳适应极快，",
+  "每回合动用两种强力风格，",
+  "织出流畅而破绽极少的战法。",
+  "直接而致命，她出手毫无保留。",
+  "以压倒性的数值与连绵攻势压制敌人，",
+  "随时变形补上自己的短板！"
+ ],
+ "quote_on_box": "\"My father gave me the power to be anything, but never told me what I was meant to become.\"",
+ "quote_on_box_zh": "“父亲给了我成为任何东西的力量，却从未告诉我该成为什么。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

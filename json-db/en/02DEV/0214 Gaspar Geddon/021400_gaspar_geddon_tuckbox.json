@@ -1,0 +1,24 @@
+{
+ "id": "021400",
+ "name": "Gaspar Geddon",
+ "category": "Tuckbox",
+ "fighter": "Gaspar Geddon",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "DISCIPLE OF THE NAUGHT",
+ "archetype": "Brawler",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Gaspar utilizes a clone, whichfghts as an additional companion and performs its own attacks. By",
+  "leveraging the clone, Gaspar can combo together",
+  "with himself, flank enemies, and utilize unique tac",
+  "tics impossible for a single fighter.",
+  "Combine forces with your mirror image to unleash mayhem on the battlefield!"
+ ],
+ "quote_on_box": "\"We will not all disappear.. but we will all be changed.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

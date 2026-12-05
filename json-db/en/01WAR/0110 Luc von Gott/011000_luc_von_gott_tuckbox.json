@@ -1,0 +1,25 @@
+{
+ "id": "011000",
+ "name": "Luc von Gott",
+ "category": "Tuckbox",
+ "fighter": "Luc von Gott",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "ROYAL HISTORIAN",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Luc's time battery allows him to utilize several",
+  "different abilities, increasing speed and mobility.",
+  "Stay toe-to-toe with foes using his many combat",
+  "trick s and dynamic fighting style.",
+  "Unwind time to gain the upper hand on your",
+  "rivals!"
+ ],
+ "quote_on_box": "\"Every age needs a hero. Perhaps I could be of use to this one, too.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

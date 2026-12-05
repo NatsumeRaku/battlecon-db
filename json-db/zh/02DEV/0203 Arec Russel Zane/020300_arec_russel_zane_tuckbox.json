@@ -1,0 +1,31 @@
+{
+ "id": "020300",
+ "name": "Arec Russel Zane",
+ "name_zh": "艾瑞克",
+ "category": "Tuckbox",
+ "fighter": "Arec Russel Zane",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "title": "PRODIGAL SORCERER",
+ "title_zh": "",
+ "archetype": "Disruptor",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Arec utilizes influence tokens to deny both",
+  "himself and the opponent access to their most",
+  "powerful effects. Selectively prevent the right effects at the right time, and you can shutdown foes",
+  "strategies.",
+  "Anticipate your enemies movements, and",
+  "counter them preemptively to wear them down!"
+ ],
+ "intro_zh": [],
+ "quote_on_box": "\"Only a true hero such as myself could save In dines from the forces of darkness\"",
+ "quote_on_box_zh": "",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "010300",
+ "name": "Demitras Denigrande",
+ "name_zh": "德米特拉斯",
+ "category": "Tuckbox",
+ "fighter": "Demitras Denigrande",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "VAMPIRE KNIGHT",
+ "title_zh": "吸血鬼骑士",
+ "archetype": "Disruptor",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Each hit Demitras lands builds up his power",
+  "and speed, culminating in a few finishing blows",
+  "to secure victory. Each strike compounds his",
+  "advantages, making the battle more and more",
+  "dangerous for his opponent.",
+  "Once you have built up enough momentum,",
+  "obliterate your foe in a single stroke!"
+ ],
+ "intro_zh": [
+  "德米特拉斯每命中一次，",
+  "威力与速度便累积一分，",
+  "最终以几记终结重击锁定胜局。",
+  "每一击都在叠加他的优势，",
+  "让战局对对手越来越危险。",
+  "一旦攒够势头，",
+  "就以一击将敌人彻底抹除！"
+ ],
+ "quote_on_box": "\"Do you hear it?The bated breath, fast-beating heart, the whimper of fear?The symphony of demise draws ever closer to your grand finale.",
+ "quote_on_box_zh": "“你听见了吗？屏住的呼吸、急促的心跳、恐惧的呜咽？终焉的交响正一步步逼近你的盛大终幕。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

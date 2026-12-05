@@ -1,0 +1,37 @@
+{
+ "id": "030700",
+ "name": "Sarafina Vanedran",
+ "name_zh": "萨拉菲娜",
+ "category": "Tuckbox",
+ "fighter": "Sarafina Vanedran",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "title": "MAGISTER OF WILLAT",
+ "title_zh": "威拉特的大魔导师",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Sarafna'sholoprojector allows her to appear in",
+  "two places at once!During each beat, she is able to",
+  "project a holographic clone and swap places with it",
+  "during the following ante.",
+  "Mix up your positioning to confound foes and",
+  "move rapidly around the board!"
+ ],
+ "intro_zh": [
+  "萨拉菲娜的全息投影仪让她同时出现在两处！",
+  "每回合她能投出一个全息分身，",
+  "并在下一次投注时与它交换位置。",
+  "打乱你的站位迷惑敌人，",
+  "在场上飞速游走！"
+ ],
+ "quote_on_box": "\"Let the games begin.\"",
+ "quote_on_box_zh": "“游戏开始。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

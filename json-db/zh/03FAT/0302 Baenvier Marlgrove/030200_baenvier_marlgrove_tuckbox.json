@@ -1,0 +1,38 @@
+{
+ "id": "030200",
+ "name": "Baenvier Marlgrove",
+ "name_zh": "贝恩维尔",
+ "category": "Tuckbox",
+ "fighter": "Baenvier Marlgrove",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "title": "KNIGHT COMMANDER",
+ "title_zh": "骑士指挥官",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Baenvier fights with raw power and excellent",
+  "stats. Using his Spellbreaker Tokens, he is able to",
+  "deny Styles to both himself and the Opponent,",
+  "making contests a pure test of skill and power.",
+  "Deny your opponents their critical advantages",
+  "and beat them indirect combat!"
+ ],
+ "intro_zh": [
+  "贝恩维尔以纯粹的力量与出色的数值作战。",
+  "借助破咒者指示物，",
+  "他能同时封印自己与对手的风格，",
+  "让对局回归纯粹的技术与力量较量。",
+  "剥夺对手的关键优势，",
+  "在正面交锋中击败他们！"
+ ],
+ "quote_on_box": "\"Show me your strength!\"",
+ "quote_on_box_zh": "“让我看看你的实力！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

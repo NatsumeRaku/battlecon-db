@@ -1,0 +1,23 @@
+{
+ "id": "022500",
+ "name": "Marmelee Greyheart",
+ "category": "Tuckbox",
+ "fighter": "Marmelee Greyheart",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "PRINCESS OF THE DRAGONS",
+ "archetype": "Mage",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Marmelee is a powerful s pell caster who constantly accumulates Concentration. She can spend",
+  "Concentration with her styles to utilize exceptionally powerful effects on-demand. When Marmelee",
+  "is stunned, her Concentration is disrupted, so judicious play is key to victory.",
+  "Sustain your concentration and overpower opponents with game-changing spells!"
+ ],
+ "quote_on_box": "\"I fight today for the promise of peace tomorrow.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

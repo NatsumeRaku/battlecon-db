@@ -1,0 +1,25 @@
+{
+ "id": "022800",
+ "name": "Oriana Vellopholetta",
+ "category": "Tuckbox",
+ "fighter": "Oriana Vellopholetta",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "ASTRAL CONQUEROR",
+ "archetype": "Mage",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Oriana spends force alongside her own unique",
+  "resource, magic, to empower her attacks and activate their various unique properties. The diversity",
+  "of her abilities makes her volatile and dangerous,",
+  "though her limited resources allow her to use only",
+  "some of these powerful tricks.",
+  "most devastating spells at the correct moment!"
+ ],
+ "quote_on_box": "\"I shall become the only reality!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

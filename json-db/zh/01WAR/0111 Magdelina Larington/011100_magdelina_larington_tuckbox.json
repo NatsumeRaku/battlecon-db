@@ -1,0 +1,39 @@
+{
+ "id": "011100",
+ "name": "Magdelina Larington",
+ "name_zh": "玛格莉娜",
+ "category": "Tuckbox",
+ "fighter": "Magdelina Larington",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "BATTLE CHANNELER",
+ "title_zh": "战斗引导者",
+ "archetype": "Mage",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Magdelina constantly gains power over time as",
+  "her connection with her spirit companion grows",
+  "stronger. Though she begins a duel in a weakened",
+  "state, she can become an unstoppable force if left",
+  "unchecked.",
+  "Stall your opponent to build up power, then",
+  "overpower them with divine might!"
+ ],
+ "intro_zh": [
+  "玛格莉娜的力量随时间不断增长，",
+  "她与灵伴的联结愈发牢固。",
+  "虽然决斗之初她身形虚弱，",
+  "若放任不管，她终会化作不可阻挡之力。",
+  "拖住对手积蓄力量，",
+  "再以神圣之威碾过他们！"
+ ],
+ "quote_on_box": "\"Solar Saint, let your light shine through me, that I might deliver Justice by your sword!",
+ "quote_on_box_zh": "“太阳圣者，让你的光透过我，让我以你的剑行正义！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

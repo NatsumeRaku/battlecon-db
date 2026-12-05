@@ -1,0 +1,26 @@
+{
+ "id": "020700",
+ "name": "Cesar Grist",
+ "category": "Tuckbox",
+ "fighter": "Cesar Grist",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "RELIQUARY HUNTER",
+ "archetype": "Slugger",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Each turn, Cesar gains Threat. As Threat builds,",
+  "he gains additional power and defense, gradually",
+  "becoming unstoppable. When his Threat grows",
+  "too high, he crashes back to zero, losing a turn in",
+  "the process.",
+  "Manage your Threat Level and capitalize on",
+  "your high and low-power beats to overpower foes!"
+ ],
+ "quote_on_box": "\"I stand sentinel.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

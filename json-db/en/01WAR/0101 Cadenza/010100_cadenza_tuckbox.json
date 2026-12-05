@@ -1,0 +1,27 @@
+{
+ "id": "010100",
+ "name": "Cadenza",
+ "category": "Tuckbox",
+ "fighter": "Cadenza",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "CLOCKWORK KNIGHT",
+ "archetype": "Slugger",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Slow, imposing, and unstoppable, Cadenza's",
+  "attacks give him a powerful edge against foes.",
+  "Able to withstand any attack without flinching,",
+  "he delivers crushing strikes without hesitation or",
+  "remorse.",
+  "Resist your opponents attacks and power",
+  "through with unstoppable force to crush everyone",
+  "in your path!"
+ ],
+ "quote_on_box": "\"The Cadenza model is Will at's most powerful soldier. It fights without hesitation, ain, or remorse-a perfect engine of destruction!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

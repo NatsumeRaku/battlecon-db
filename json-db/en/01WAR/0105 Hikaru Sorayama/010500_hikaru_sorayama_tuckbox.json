@@ -1,0 +1,25 @@
+{
+ "id": "010500",
+ "name": "Hikaru Sorayama",
+ "category": "Tuckbox",
+ "fighter": "Hikaru Sorayama",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "GEOMANCER",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Hikaru's elements provide him with many",
+  "paths to victory. Tap into them for power, speed,",
+  "defense, and range at the right moments to secure",
+  "your advantages and out-fight the competition.",
+  "Use your elements wisely and brawl your",
+  "opponents into submission!"
+ ],
+ "quote_on_box": "“Motion, Power, Clarity Purposfg is to experience the thrill of living!",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

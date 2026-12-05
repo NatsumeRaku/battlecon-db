@@ -1,0 +1,27 @@
+{
+ "id": "023300",
+ "name": "Shekhtur Lenmorre",
+ "category": "Tuckbox",
+ "fighter": "Shekhtur Lenmorre",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "CURSED HEROINE",
+ "archetype": "Disruptor",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Shekhtur's cursed claw accumulates malice",
+  "with each point of damage dealt. Spend this malice",
+  "to gain increased priority and chain attacks against",
+  "the opponent. Beware though-missed attacks",
+  "generate no malice, and can cripple your ability to",
+  "fight.",
+  "Relentless lychase down and attack opponents,",
+  "leaving no opening for escape!"
+ ],
+ "quote_on_box": "“This power was meant for evil but maybe I can use it for good.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "023700",
+ "name": "Voco Astrum",
+ "category": "Tuckbox",
+ "fighter": "Voco Astrum",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "EVIL OVERLORD?",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Voco's wide-ranging sonic attacks place down",
+  "hordes of zombies on the field as he fights. He can",
+  "use these to attack by playing the crowd against his",
+  "foes, threatening to strike from every angle.",
+  "Raise the dead with thunderous heavy metal,",
+  "then bury your rivals beneath your zombie hordes!"
+ ],
+ "quote_on_box": "\"Sorry, but I don't do requests. Especially not for the fans.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

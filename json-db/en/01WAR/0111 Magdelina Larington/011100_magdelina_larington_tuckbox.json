@@ -1,0 +1,26 @@
+{
+ "id": "011100",
+ "name": "Magdelina Larington",
+ "category": "Tuckbox",
+ "fighter": "Magdelina Larington",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "BATTLE CHANNELER",
+ "archetype": "Mage",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Magdelina constantly gains power over time as",
+  "her connection with her spirit companion grows",
+  "stronger. Though she begins a duel in a weakened",
+  "state, she can become an unstoppable force if left",
+  "unchecked.",
+  "Stall your opponent to build up power, then",
+  "overpower them with divine might!"
+ ],
+ "quote_on_box": "\"Solar Saint, let your light shine through me, that I might deliver Justice by your sword!",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

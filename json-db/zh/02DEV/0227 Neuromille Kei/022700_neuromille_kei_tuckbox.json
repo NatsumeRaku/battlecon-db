@@ -1,0 +1,32 @@
+{
+ "id": "022700",
+ "name": "Neuromille Kei",
+ "name_zh": "神经算脑",
+ "category": "Tuckbox",
+ "fighter": "Neuromille Kei",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "title": "AMORPHOUS MASTERMIND",
+ "title_zh": "不定形的策划者",
+ "archetype": "Brawler",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kei can spend gel to extend its reach, depleting",
+  "its finite supply of this resource, but extending its",
+  "range to threaten attacks at unconventional ranges.",
+  "Only by moving around the arena can Kei reclaim",
+  "its lost gel and restore its full capabilities.",
+  "Use your unorthodox reach and uncanny tricks",
+  "to zone out and shutdown foes!"
+ ],
+ "intro_zh": [],
+ "quote_on_box": "“Nice to meet you!Put it there, buddy!”",
+ "quote_on_box_zh": "“很高兴见到你！把它放那儿就好，老兄！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

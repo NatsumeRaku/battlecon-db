@@ -1,0 +1,26 @@
+{
+ "id": "022600",
+ "name": "Mikhail Isen",
+ "category": "Tuckbox",
+ "fighter": "Mikhail Isen",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "HAND OF DIVINITY",
+ "archetype": "Slugger",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Mikhail's incredibly powerful styles are sealed",
+  "behind his tokens, which are required to unleash",
+  "their fury. When he takes damage, he regains these",
+  "tokens, and can tap into this incredible power once",
+  "more.",
+  "Trade blows with your opponent to pour out",
+  "divine wrath and destroy them utterly!"
+ ],
+ "quote_on_box": "\"Through all adversity, let us stand together as one!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

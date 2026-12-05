@@ -1,0 +1,37 @@
+{
+ "id": "010500",
+ "name": "Hikaru Sorayama",
+ "name_zh": "光",
+ "category": "Tuckbox",
+ "fighter": "Hikaru Sorayama",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "GEOMANCER",
+ "title_zh": "风水师",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Hikaru's elements provide him with many",
+  "paths to victory. Tap into them for power, speed,",
+  "defense, and range at the right moments to secure",
+  "your advantages and out-fight the competition.",
+  "Use your elements wisely and brawl your",
+  "opponents into submission!"
+ ],
+ "intro_zh": [
+  "光的元素为他铺出多条胜利之路。",
+  "在恰当的时刻取用威力、速度、防御与距离，",
+  "稳固优势，赢下每一场对拼。",
+  "善用你的元素，",
+  "把对手打到屈服！"
+ ],
+ "quote_on_box": "“Motion, Power, Clarity Purposfg is to experience the thrill of living!",
+ "quote_on_box_zh": "“动、力、明。人生的意义就是体验活着的悸动！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

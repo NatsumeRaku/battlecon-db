@@ -1,0 +1,36 @@
+{
+ "id": "011000",
+ "name": "Luc von Gott",
+ "name_zh": "卢克",
+ "category": "Tuckbox",
+ "fighter": "Luc von Gott",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "ROYAL HISTORIAN",
+ "title_zh": "皇家史官",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Luc's time battery allows him to utilize several",
+  "different abilities, increasing speed and mobility.",
+  "Stay toe-to-toe with foes using his many combat",
+  "trick s and dynamic fighting style.",
+  "Unwind time to gain the upper hand on your",
+  "rivals!"
+ ],
+ "intro_zh": [
+  "卢克的时间电池让他能启用多种能力，",
+  "提升速度与机动。",
+  "用繁多的战斗技巧与灵动的打法与敌周旋。",
+  "拨回时间来抢得先机！"
+ ],
+ "quote_on_box": "\"Every age needs a hero. Perhaps I could be of use to this one, too.\"",
+ "quote_on_box_zh": "“每个时代都需要英雄。或许这一个时代，我也能派上用场。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

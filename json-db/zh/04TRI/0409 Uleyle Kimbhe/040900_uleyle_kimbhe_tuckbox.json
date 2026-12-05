@@ -1,0 +1,38 @@
+{
+ "id": "040900",
+ "name": "Uleyle Kimbhe",
+ "name_zh": "金碧",
+ "category": "Tuckbox",
+ "fighter": "Uleyle Kimbhe",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "ARCHMAGE OF RELECOUR",
+ "title_zh": "雷勒库尔大法师",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kimbhe isa powerful Arch mage who uses a",
+  "magical staff in combat. Using the staffs magical",
+  "powers, Kimbhe augments her attacks to deal massive amounts of damage. However, her staff can be",
+  "fickle and could just as easily empower her opponents instead.",
+  "Keep tabs on your staff's positioning and control its placement to seize the benefits for your sel!"
+ ],
+ "intro_zh": [
+  "金碧是位以法杖作战的强大法师。",
+  "凭借法杖的魔力，",
+  "她的攻击能造成巨额伤害。",
+  "但法杖喜怒无常，",
+  "转眼就可能转而为对手助威。",
+  "留意法杖的位置、控制它的落点，",
+  "把好处留给自己！"
+ ],
+ "quote_on_box": "“I don't go easy, and I don't back down.\"",
+ "quote_on_box_zh": "“我从不留情，也从不退让。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

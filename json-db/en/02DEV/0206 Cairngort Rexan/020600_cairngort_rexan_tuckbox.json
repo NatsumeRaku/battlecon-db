@@ -1,0 +1,26 @@
+{
+ "id": "020600",
+ "name": "Cairngort Rexan",
+ "category": "Tuckbox",
+ "fighter": "Cairngort Rexan",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "OVERLORD OFGESSELHEIM",
+ "archetype": "Slugger",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Rex an's curse grows stronger as he is attacked.",
+  "Only by sacrificing their own strength can foes dispel this curse, before it becomes powerful enough",
+  "to overwhelm them. Use these opportunities to",
+  "punish foes in their moment of weakness.",
+  "Bury insolent rivals beneath the weight of your",
+  "curse, or tactically outmaneuver those who respect",
+  "it!"
+ ],
+ "quote_on_box": "\"Countrymen, together once again we stand and shout‘we will not be left behind!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

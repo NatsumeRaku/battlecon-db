@@ -1,0 +1,36 @@
+{
+ "id": "030900",
+ "name": "Welsie Acktern",
+ "name_zh": "薇尔西",
+ "category": "Tuckbox",
+ "fighter": "Welsie Acktern",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "title": "TIME TRAVELER",
+ "title_zh": "时间旅行者",
+ "archetype": "Disruptor",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Welsie is able to repeat attacks from her discard",
+  "piles, activating attack pairs from the past. Many of",
+  "her attacks get even stronger the second or third",
+  "time around!Select your attacks with an eye to",
+  "both present and future to out-plan your foes!"
+ ],
+ "intro_zh": [
+  "薇尔西能重演弃牌堆中的攻击，",
+  "启用过去的攻击组合。",
+  "她的许多攻击在第二次、第三次重演时更强！",
+  "兼顾当下与未来地选招，",
+  "在谋略上胜过对手！"
+ ],
+ "quote_on_box": "\"Let's try this one more time...",
+ "quote_on_box_zh": "“让我们再来一次……”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

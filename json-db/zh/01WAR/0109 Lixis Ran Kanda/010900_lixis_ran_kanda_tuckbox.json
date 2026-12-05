@@ -1,0 +1,37 @@
+{
+ "id": "010900",
+ "name": "Lixis Ran Kanda",
+ "name_zh": "莉克希斯",
+ "category": "Tuckbox",
+ "fighter": "Lixis Ran Kanda",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "BIOMANCER",
+ "title_zh": "生术师",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Wear opponents down with Lixis's toxic lance",
+  "and poisonous vines. Each strike whittles down",
+  "your foes’options, making their prospects even",
+  "more deadly against your follow-up attack.",
+  "Pin rivals down with relentless pressure to gain",
+  "the upper hand!"
+ ],
+ "intro_zh": [
+  "用莉克希斯的毒矛与毒藤磨垮对手。",
+  "每一击都在削去敌人的选项，",
+  "让他们的处境在后续攻击前更加致命。",
+  "以连绵压力钉住对手，",
+  "抢占上风！"
+ ],
+ "quote_on_box": "\"I will defy nature and master it, and I will live!\"",
+ "quote_on_box_zh": "“我要违逆自然、驾驭自然，然后活下去！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

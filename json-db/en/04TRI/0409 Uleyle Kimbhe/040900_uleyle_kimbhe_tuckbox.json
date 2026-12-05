@@ -1,0 +1,24 @@
+{
+ "id": "040900",
+ "name": "Uleyle Kimbhe",
+ "category": "Tuckbox",
+ "fighter": "Uleyle Kimbhe",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "ARCHMAGE OF RELECOUR",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kimbhe isa powerful Arch mage who uses a",
+  "magical staff in combat. Using the staffs magical",
+  "powers, Kimbhe augments her attacks to deal massive amounts of damage. However, her staff can be",
+  "fickle and could just as easily empower her opponents instead.",
+  "Keep tabs on your staff's positioning and control its placement to seize the benefits for your sel!"
+ ],
+ "quote_on_box": "“I don't go easy, and I don't back down.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

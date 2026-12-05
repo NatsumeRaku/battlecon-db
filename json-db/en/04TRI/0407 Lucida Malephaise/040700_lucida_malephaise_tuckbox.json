@@ -1,0 +1,25 @@
+{
+ "id": "040700",
+ "name": "Lucida Malephaise",
+ "category": "Tuckbox",
+ "fighter": "Lucida Malephaise",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "THE DEVOURER",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Lucida uses the Jaws of Malephaise to consume the souls of her opponents. Each time she",
+  "hits them, she rends a portion of their power, de",
+  "bil it a ting them. Lucida, then, ingests their strength,",
+  "empowering herself.",
+  "Chase and corner your opponents to land your",
+  "devastating attacks and compound your advantages!"
+ ],
+ "quote_on_box": "\"You're hardly a snack.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

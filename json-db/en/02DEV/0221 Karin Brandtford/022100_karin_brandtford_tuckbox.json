@@ -1,0 +1,24 @@
+{
+ "id": "022100",
+ "name": "Karin Brandtford",
+ "category": "Tuckbox",
+ "fighter": "Karin Brandtford",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "WEREWOLF&TWIN",
+ "archetype": "Tactician",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Karin fights in tandem with her wolf partner,",
+  "Jager. Jager moves constantly around the battlefield, and assists Karin by providing extra power to",
+  "her attacks and hindering opponents'movement.",
+  "Tear through your rivals'defenses in a furious",
+  "assault from all sides!"
+ ],
+ "quote_on_box": "\"The time has come to hunt.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

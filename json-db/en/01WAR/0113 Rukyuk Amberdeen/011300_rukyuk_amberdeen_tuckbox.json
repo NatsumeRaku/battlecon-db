@@ -1,0 +1,27 @@
+{
+ "id": "011300",
+ "name": "Rukyuk Amberdeen",
+ "category": "Tuckbox",
+ "fighter": "Rukyuk Amberdeen",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "WANDERING SHARPSHOOTER",
+ "archetype": "Brawler",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Rukyuk uses a supply of custom ammunition",
+  "tokens, each with a unique property. He can spend",
+  "these to alter the properties ofhis attacks, and",
+  "must reclaim them by reloading, which leaves him",
+  "vulnerable for a beat.",
+  "Choose the right ammunition to tear through",
+  "foes'defenses and target their weaknesses!",
+  "WANDERING SHARPSHOOTER"
+ ],
+ "quote_on_box": "\"A little money, a little excitement, nd to think I'mdoinga little good--those are the only payments I need.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "040300",
+ "name": "Cindra Flama",
+ "category": "Tuckbox",
+ "fighter": "Cindra Flama",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "RISEN FROM THE ASHES",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Cindra starts the game in her evasive Human",
+  "Form. However, once she drops below half her",
+  "health, the Phoenix inside Cindra is awoken, giving her an entirely new set of cards. Phoenix Form",
+  "Cindra is much less elegant, electing to throw giant,",
+  "terrifying attacks.",
+  "Make use of your Human Form's defenses to",
+  "control your opponent and whittle them down.",
+  "Then, transform into the powerful Phoenix to close",
+  "the game with huge burst attacks!"
+ ],
+ "quote_on_box": "\"Ashes to ashes.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

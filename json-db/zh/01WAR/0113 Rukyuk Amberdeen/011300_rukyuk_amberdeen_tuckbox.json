@@ -1,0 +1,41 @@
+{
+ "id": "011300",
+ "name": "Rukyuk Amberdeen",
+ "name_zh": "路基客",
+ "category": "Tuckbox",
+ "fighter": "Rukyuk Amberdeen",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "WANDERING SHARPSHOOTER",
+ "title_zh": "流浪神射手",
+ "archetype": "Brawler",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Rukyuk uses a supply of custom ammunition",
+  "tokens, each with a unique property. He can spend",
+  "these to alter the properties ofhis attacks, and",
+  "must reclaim them by reloading, which leaves him",
+  "vulnerable for a beat.",
+  "Choose the right ammunition to tear through",
+  "foes'defenses and target their weaknesses!",
+  "WANDERING SHARPSHOOTER"
+ ],
+ "intro_zh": [
+  "路基客使用一批特制弹药指示物，",
+  "每一枚都有独特属性。",
+  "他可支付它们改变攻击的属性，",
+  "且必须通过装填收回，",
+  "而装填的那一回合他会露出破绽。",
+  "选对弹药撕开敌方防御，",
+  "直击其弱点！"
+ ],
+ "quote_on_box": "\"A little money, a little excitement, nd to think I'mdoinga little good--those are the only payments I need.\"",
+ "quote_on_box_zh": "“一点钱、一点刺激，再加上想到自己做了点好事——这就是我要的全部报酬。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

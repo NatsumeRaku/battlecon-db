@@ -1,0 +1,25 @@
+{
+ "id": "030200",
+ "name": "Baenvier Marlgrove",
+ "category": "Tuckbox",
+ "fighter": "Baenvier Marlgrove",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "title": "KNIGHT COMMANDER",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Baenvier fights with raw power and excellent",
+  "stats. Using his Spellbreaker Tokens, he is able to",
+  "deny Styles to both himself and the Opponent,",
+  "making contests a pure test of skill and power.",
+  "Deny your opponents their critical advantages",
+  "and beat them indirect combat!"
+ ],
+ "quote_on_box": "\"Show me your strength!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

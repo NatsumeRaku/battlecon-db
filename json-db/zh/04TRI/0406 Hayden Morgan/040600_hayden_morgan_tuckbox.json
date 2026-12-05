@@ -1,0 +1,40 @@
+{
+ "id": "040600",
+ "name": "Hayden Morgan",
+ "name_zh": "海登",
+ "category": "Tuckbox",
+ "fighter": "Hayden Morgan",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "LATENT PSIONIC",
+ "title_zh": "潜伏灵能者",
+ "archetype": "Mage",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Hayden's abilities are dictated by her Fury/",
+  "Control Markers. She can spend these Counters to",
+  "trigger powerful effects, which then flips them onto",
+  "the other side. Whether she masters Control or unleashes her Fury Hayden is a force to be reckoned",
+  "with!",
+  "Manage your the power of Fury and the stillness Control to access your latent abilities and",
+  "crush your opponents!"
+ ],
+ "intro_zh": [
+  "海登的能力由她的狂怒／控制标记决定。",
+  "她可支付这些计数物触发强力效果，",
+  "随后将它们翻到另一面。",
+  "无论精于控制还是释放狂怒，",
+  "海登都不容小觑！",
+  "驾驭狂怒之力与控制的静，",
+  "唤醒你潜伏的能力，碾碎对手！"
+ ],
+ "quote_on_box": "“I won't let this power master me.\"",
+ "quote_on_box_zh": "“我不会让这份力量主宰我。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

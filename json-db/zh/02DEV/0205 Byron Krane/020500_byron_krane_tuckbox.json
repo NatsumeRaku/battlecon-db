@@ -1,0 +1,31 @@
+{
+ "id": "020500",
+ "name": "Byron Krane",
+ "name_zh": "拜伦",
+ "category": "Tuckbox",
+ "fighter": "Byron Krane",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "title": "THE IMMORTAL BOUND",
+ "title_zh": "不朽束缚",
+ "archetype": "Mage",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Byron's fragile life is tied directly to his masks,",
+  "which are depleted each time he takes damage.",
+  "Avoid retaliation and move quickly around the battlefield, unleashing powerful spells at range to deal",
+  "critical damage to your foes.",
+  "Protect your limited masks and overpower foes",
+  "with your deadly magic!"
+ ],
+ "intro_zh": [],
+ "quote_on_box": "\"The time of my ascension has come at last!\"",
+ "quote_on_box_zh": "",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

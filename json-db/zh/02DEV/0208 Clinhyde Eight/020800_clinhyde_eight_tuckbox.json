@@ -1,0 +1,31 @@
+{
+ "id": "020800",
+ "name": "Clinhyde Eight",
+ "name_zh": "克林海德",
+ "category": "Tuckbox",
+ "fighter": "Clinhyde Eight",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "title": "SPECIAL OPERATIVE",
+ "title_zh": "特工",
+ "archetype": "Disruptor",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Clinhyde's s tim packs grant him a rush of powerful stats, and constant bonuses thereafter, but at",
+  "the cost of his life. Carefully choose which stims",
+  "to use to empower your own attacks and defend",
+  "against foes, or else you can do as much harm to",
+  "yourself as your opponents.",
+  "Charge fearlessly into the fray with overpowering force to quickly execute foes!"
+ ],
+ "intro_zh": [],
+ "quote_on_box": "\"This is going to hurt you more than it hurts me.\"",
+ "quote_on_box_zh": "“这对你的伤害更甚于它对我的伤害。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

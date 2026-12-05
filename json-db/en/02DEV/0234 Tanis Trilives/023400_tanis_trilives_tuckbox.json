@@ -1,0 +1,26 @@
+{
+ "id": "023400",
+ "name": "Tanis Trilives",
+ "category": "Tuckbox",
+ "fighter": "Tanis Trilives",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "GHOSTLY PUPPETEER",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Tanis fights by possessing three dolls, and she",
+  "constantly shifts around the battlefield to alternate",
+  "which one she is controlling. Each of her dolls",
+  "has its own personality and special effects, so opponents must be constantly wary of her changing",
+  "capabilities.",
+  "Set the stage, then use your puppets to create a",
+  "deadly show for your opponent!"
+ ],
+ "quote_on_box": "\"Will you be a star on tonight's stage, or just another extra?”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

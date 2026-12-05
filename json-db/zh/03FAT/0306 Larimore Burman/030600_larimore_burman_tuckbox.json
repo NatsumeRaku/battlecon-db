@@ -1,0 +1,39 @@
+{
+ "id": "030600",
+ "name": "Larimore Burman",
+ "name_zh": "拉里莫尔",
+ "category": "Tuckbox",
+ "fighter": "Larimore Burman",
+ "series": "FAT",
+ "series_zh": "命运",
+ "series_full": "Fate of Indines",
+ "series_full_zh": "因甸斯的命运",
+ "title": "WARMAGE",
+ "title_zh": "战斗法师",
+ "archetype": "Mage",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Burman can charge up Firepower, which costs",
+  "him priority and mobility while charging. However,",
+  "his Firepower counters allow him to launch",
+  "incredibly powerful and safe attacks on later beats.",
+  "Predict your opponent'smovements to charge",
+  "power at opportune times, then turn the tables with",
+  "deadly attacks!"
+ ],
+ "intro_zh": [
+  "伯尔曼可以蓄积火力，",
+  "但蓄力期间会牺牲速度与机动。",
+  "然而他的火力指示物让他能在后续回合",
+  "打出既强又安全的攻击。",
+  "预判对手的动向择机蓄力，",
+  "再以致命的攻击扭转战局！"
+ ],
+ "quote_on_box": "\"Allow me to test your skills.\"",
+ "quote_on_box_zh": "“容我来检验你的本事。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

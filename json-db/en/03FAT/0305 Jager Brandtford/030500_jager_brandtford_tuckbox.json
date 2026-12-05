@@ -1,0 +1,26 @@
+{
+ "id": "030500",
+ "name": "Jager Brandtford",
+ "category": "Tuckbox",
+ "fighter": "Jager Brandtford",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "title": "WOLF BORN",
+ "archetype": "Disruptor",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Jager hasa selection of powerful Signature",
+  "Moves which he can set instead ofhis regular",
+  "attacks. Signature Moves allow him to threaten",
+  "different ranges and to utilize special maneuvers.",
+  "Each one can be used only once.",
+  "Use your Signature Moves to defeat your",
+  "opponents with style and flourish!"
+ ],
+ "quote_on_box": "\"I can smell the fear on you the guilt and the guile.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

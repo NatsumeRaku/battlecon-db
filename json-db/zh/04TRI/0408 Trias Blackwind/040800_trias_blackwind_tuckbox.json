@@ -1,0 +1,39 @@
+{
+ "id": "040800",
+ "name": "Trias Blackwind",
+ "name_zh": "特里亚斯",
+ "category": "Tuckbox",
+ "fighter": "Trias Blackwind",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "THE ONE AND ONLY",
+ "title_zh": "举世无双",
+ "archetype": "Tinkerer",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Trias is a bard who tends to exaggerate his attacks. By making use of Embellishments, Trias can",
+  "play up to two extra cards that further modify his",
+  "attacks, which lets him play long-winded attacks.",
+  "However, doing so tends to make his attacks slower.",
+  "Embellish your strikes with the proper Beginnings and Endings to create hilarious yet powerful",
+  "attacks!"
+ ],
+ "intro_zh": [
+  "特里亚斯是个总把攻击吹大的吟游诗人。",
+  "借助饰品牌，",
+  "他可额外打出至多两张牌进一步改写攻击，",
+  "做出冗长的连段。",
+  "代价是攻击往往变得更慢。",
+  "用恰到好处的起与结修饰你的攻击，",
+  "打出既滑稽又强力的招式！"
+ ],
+ "quote_on_box": "\".and that's how I got this scar!\"",
+ "quote_on_box_zh": "“……这疤就是这么来的！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

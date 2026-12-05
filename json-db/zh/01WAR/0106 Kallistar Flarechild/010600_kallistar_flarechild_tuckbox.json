@@ -1,0 +1,40 @@
+{
+ "id": "010600",
+ "name": "Kallistar Flarechild",
+ "name_zh": "凯莉斯妲",
+ "category": "Tuckbox",
+ "fighter": "Kallistar Flarechild",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "FIRE ELEMENTAL",
+ "title_zh": "火元素",
+ "archetype": "Mage",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kallistar utilizes two forms to fight—her",
+  "human form provides defense and mobility, while",
+  "her elemental form burns away life, but provides",
+  "speed and power. Choosing the right form for each",
+  "moment in combat is key to victory.",
+  "Tap into the advantages of your two forms to",
+  "adapt to the situation and overcome your enemies!"
+ ],
+ "intro_zh": [
+  "凯莉斯妲以两种形态作战——",
+  "人形态带来防御与机动，",
+  "元素形态则燃尽生命，",
+  "换取速度与威力。",
+  "每一刻选对形态，是取胜的关键。",
+  "取用双形态之长，",
+  "随机应变，击败你的敌人！"
+ ],
+ "quote_on_box": "“Fire within, consume my heart, that Imih destroy those who stand in my way!\"",
+ "quote_on_box_zh": "“心中之火，燃尽我的心，让我摧毁一切挡路者！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

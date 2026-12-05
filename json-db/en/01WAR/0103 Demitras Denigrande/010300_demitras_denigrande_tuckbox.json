@@ -1,0 +1,26 @@
+{
+ "id": "010300",
+ "name": "Demitras Denigrande",
+ "category": "Tuckbox",
+ "fighter": "Demitras Denigrande",
+ "series": "WAR",
+ "series_full": "War of Indines",
+ "title": "VAMPIRE KNIGHT",
+ "archetype": "Disruptor",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Each hit Demitras lands builds up his power",
+  "and speed, culminating in a few finishing blows",
+  "to secure victory. Each strike compounds his",
+  "advantages, making the battle more and more",
+  "dangerous for his opponent.",
+  "Once you have built up enough momentum,",
+  "obliterate your foe in a single stroke!"
+ ],
+ "quote_on_box": "\"Do you hear it?The bated breath, fast-beating heart, the whimper of fear?The symphony of demise draws ever closer to your grand finale.",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

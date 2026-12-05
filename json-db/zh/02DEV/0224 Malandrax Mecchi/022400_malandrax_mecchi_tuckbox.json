@@ -1,0 +1,31 @@
+{
+ "id": "022400",
+ "name": "Malandrax Mecchi",
+ "name_zh": "马兰德克斯",
+ "category": "Tuckbox",
+ "fighter": "Malandrax Mecchi",
+ "series": "DEV",
+ "series_zh": "毁灭",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "title": "DEADLY GENIUS",
+ "title_zh": "",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Malandrax can set traps, which trigger based",
+  "upon his opponent's movements during a beat.",
+  "Each trap has different effects and threatens a different area. By anticipating his rival's intentions",
+  "and forcing their hand, Malandrax can create devastating plays that are dificult to escape.",
+  "Predict your opponent'smovements and punish them, sending foes into a spiral of paralyzing",
+  "fear!"
+ ],
+ "intro_zh": [],
+ "quote_on_box": "\"You simpleton! Can't you see that I've already won?\"",
+ "quote_on_box_zh": "",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

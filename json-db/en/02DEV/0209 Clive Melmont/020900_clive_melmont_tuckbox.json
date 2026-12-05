@@ -1,0 +1,27 @@
+{
+ "id": "020900",
+ "name": "Clive Melmont",
+ "category": "Tuckbox",
+ "fighter": "Clive Melmont",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "THE HERO'S APPRENTICE",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Clive possesses a wide variety of modules, each",
+  "of which gives him unique advantages while it is",
+  "active. When he is stunned, all of his active modules are lost. Take care to defend yourself while",
+  "building up the ultimate custom robot, and adapt",
+  "as needed to compensate for foes'strengths.",
+  "Arm yourself with the best tools and options,",
+  "adapting to the situation to constantly surprise",
+  "your rival!"
+ ],
+ "quote_on_box": "\"I've s till got a lot to learn, but I'm only getting better!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "041000",
+ "name": "Wardlaw O'Brien",
+ "name_zh": "沃德劳",
+ "category": "Tuckbox",
+ "fighter": "Wardlaw O'Brien",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "SELF-STYLED VILLAIN",
+ "title_zh": "自封恶棍",
+ "archetype": "Slugger",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Wardlaw is a rough and tough bruiser who likes",
+  "to throw his weight around. This heavy weight fighter",
+  "makes liberal use of the board’s corners, smacking",
+  "opponents into them for bonus damage or jumping",
+  "off them for high-flying maneuvers.",
+  "Throw your opponents into the corner and pressure them with your fearsome damage potential!"
+ ],
+ "intro_zh": [
+  "沃德劳是个粗野凶狠的重装打手，",
+  "喜欢靠体量压人。",
+  "这位重量级斗士善用场地的角落，",
+  "把对手砸进去换取额外伤害，",
+  "或从中跃起施展高飞战法。",
+  "把对手扔进角落，",
+  "以可怕的伤害潜力压制他们！"
+ ],
+ "quote_on_box": "\"Hey, you!Fight me!\"",
+ "quote_on_box_zh": "“喂，你！跟我打！”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

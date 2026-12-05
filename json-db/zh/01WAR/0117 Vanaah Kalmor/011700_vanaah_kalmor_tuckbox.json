@@ -1,0 +1,36 @@
+{
+ "id": "011700",
+ "name": "Vanaah Kalmor",
+ "name_zh": "瓦娜",
+ "category": "Tuckbox",
+ "fighter": "Vanaah Kalmor",
+ "series": "WAR",
+ "series_zh": "纷争",
+ "series_full": "War of Indines",
+ "series_full_zh": "因甸斯的纷争",
+ "title": "DESERT PALADIN",
+ "title_zh": "荒漠圣骑",
+ "archetype": "Brawler",
+ "level": "Novice",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Fight with divine strength and the reach and",
+  "grace of a dancer. Vanaah's scythe allows her to",
+  "defend and attack with a balanced style, threatening",
+  "large portions of the arena with each strike.",
+  "Tap into your divine power to land extra powerful attacks and outmaneuver foes!"
+ ],
+ "intro_zh": [
+  "以神圣之力，配以舞者般的距离与优雅作战。",
+  "瓦娜的巨镰让她攻守兼备，",
+  "每一击都威胁着场地的大片区域。",
+  "引动你的神力打出超强攻击，",
+  "在机动上压过敌人！"
+ ],
+ "quote_on_box": "\"By the goddess'will, I will purge this world of darkness, no matter the depths I must delve.",
+ "quote_on_box_zh": "“以女神之名，我要涤净此世的黑暗，无论要深入多深。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "023200",
+ "name": "Runika Zenanen",
+ "category": "Tuckbox",
+ "fighter": "Runika Zenanen",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "ARTIFICER EXTRAORDINAIRE",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Runika possesses a suite of powerful artifacts,",
+  "which grant her constant bonuses to her stats.",
+  "When she is damaged, her artifacts get disrupted,",
+  "and must be repaired before they can come back",
+  "online to support her strategy once more.",
+  "Carefully manage your gear and capitalize on",
+  "your unique advantages and superior stats to win",
+  "the day!",
+  "ARTIFICEREXTRAORDINAIRE"
+ ],
+ "quote_on_box": "“Challenge me if you like, but I'm warning you: I always win!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

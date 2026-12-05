@@ -1,0 +1,26 @@
+{
+ "id": "022000",
+ "name": "Kaitlyn van Sorrel",
+ "category": "Tuckbox",
+ "fighter": "Kaitlyn van Sorrel",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "GRAND MARSHAL OF THE PLANE STALKERS",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Kaitlyn creates wormholes, which alter the",
+  "range between herself and opponents. They also",
+  "impede movement for opponents. A dedicated",
+  "ranger, Kaitlyn must constantly reposition herself",
+  "and opponents to make use of her best attacks.",
+  "Bend space to your advantage and befuddle",
+  "foes as you wreck havoc from afar!"
+ ],
+ "quote_on_box": "\"No forces in this universe are stronger than discipline and resolve.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

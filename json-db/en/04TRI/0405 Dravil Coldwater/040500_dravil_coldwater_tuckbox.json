@@ -1,0 +1,25 @@
+{
+ "id": "040500",
+ "name": "Dravil Coldwater",
+ "category": "Tuckbox",
+ "fighter": "Dravil Coldwater",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "CHRONICLER FROM THE NORTH",
+ "archetype": "Tactician",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Dravil has access to two forms: a defensive",
+  "Steam Form and an offensive Ice Form. However, unlike most Form characters, Dravil can easily",
+  "change forms mid-attack by simply moving past",
+  "his opponent.",
+  "Stay on your toes and dance around foes to",
+  "change between Steam and Ice, adapting as necessary to win!"
+ ],
+ "quote_on_box": "\"A song of steam and ice.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

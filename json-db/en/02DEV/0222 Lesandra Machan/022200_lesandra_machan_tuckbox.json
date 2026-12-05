@@ -1,0 +1,27 @@
+{
+ "id": "022200",
+ "name": "Lesandra Machan",
+ "category": "Tuckbox",
+ "fighter": "Lesandra Machan",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "APPRENTICE SUMMONER",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Lesandra can summon powerful familiars,",
+  "which provide her with stat bonuses and single-use",
+  "effects. Damage enemies or sacrifice your own life",
+  "to summon familiars, then choose whether to keep",
+  "them in play for residual bonuses, or to sacrifice",
+  "them to fuel your immediate ambitions.",
+  "Choose the right familiars and build a deadly",
+  "menagerie to overwhelm your foes!"
+ ],
+ "quote_on_box": "\"By blood, let our pact be fulfilled.",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

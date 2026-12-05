@@ -1,0 +1,25 @@
+{
+ "id": "040400",
+ "name": "Dareios Kuel",
+ "category": "Tuckbox",
+ "fighter": "Dareios Kuel",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "WANDERING BREW MASTER",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Dareios hasa wide selection of magical drinks",
+  "that he can ingest throughout a duel. With each one",
+  "he drinks, he gains extraordinary abilities. However,",
+  "each one also makes him a bit harder to control.",
+  "Make smart use of your movement effects to",
+  "while making sure that your wobbly, yet devastating attacks still connect!"
+ ],
+ "quote_on_box": "\"Next round's on me!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

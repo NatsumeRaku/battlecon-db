@@ -1,0 +1,24 @@
+{
+ "id": "030800",
+ "name": "Thessala Three",
+ "category": "Tuckbox",
+ "fighter": "Thessala Three",
+ "series": "FAT",
+ "series_full": "Fate of Indines",
+ "title": "SPECIAL OPERATIVE",
+ "archetype": "Tinkerer",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Thessala has multiple Traits that she can invest",
+  "Trackers into. She can clear all these Trackers to",
+  "gain benefits based on how many were removed.",
+  "Invest into the right Traits to reap their powerful",
+  "bonuses and adapt to any opponent!"
+ ],
+ "quote_on_box": "\"No one can surpass me!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

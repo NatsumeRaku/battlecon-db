@@ -1,0 +1,26 @@
+{
+ "id": "040600",
+ "name": "Hayden Morgan",
+ "category": "Tuckbox",
+ "fighter": "Hayden Morgan",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "LATENT PSIONIC",
+ "archetype": "Mage",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Hayden's abilities are dictated by her Fury/",
+  "Control Markers. She can spend these Counters to",
+  "trigger powerful effects, which then flips them onto",
+  "the other side. Whether she masters Control or unleashes her Fury Hayden is a force to be reckoned",
+  "with!",
+  "Manage your the power of Fury and the stillness Control to access your latent abilities and",
+  "crush your opponents!"
+ ],
+ "quote_on_box": "“I won't let this power master me.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

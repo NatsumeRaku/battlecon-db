@@ -1,0 +1,26 @@
+{
+ "id": "021700",
+ "name": "Iaxus the Shattered",
+ "category": "Tuckbox",
+ "fighter": "Iaxus the Shattered",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "title": "THE ANCIENT AT THE GATE",
+ "archetype": "Slugger",
+ "level": "Advanced",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Iaxus's planes change the rules of the game,",
+  "greatly altering the capabilities of Iaxus himself",
+  "or both players. Each plane has only a limited life,",
+  "however, and its collapse must be properly timed",
+  "and used to your advantage.",
+  "Change the game and force opponents to fight",
+  "on your terms with your constantly shifting powers!"
+ ],
+ "quote_on_box": "\"Behold the confluence of worlds.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

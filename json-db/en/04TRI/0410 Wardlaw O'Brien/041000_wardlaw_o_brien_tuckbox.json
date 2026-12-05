@@ -1,0 +1,25 @@
+{
+ "id": "041000",
+ "name": "Wardlaw O'Brien",
+ "category": "Tuckbox",
+ "fighter": "Wardlaw O'Brien",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "SELF-STYLED VILLAIN",
+ "archetype": "Slugger",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Wardlaw is a rough and tough bruiser who likes",
+  "to throw his weight around. This heavy weight fighter",
+  "makes liberal use of the board’s corners, smacking",
+  "opponents into them for bonus damage or jumping",
+  "off them for high-flying maneuvers.",
+  "Throw your opponents into the corner and pressure them with your fearsome damage potential!"
+ ],
+ "quote_on_box": "\"Hey, you!Fight me!\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

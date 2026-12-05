@@ -1,0 +1,41 @@
+{
+ "id": "040100",
+ "name": "Amon Elcela",
+ "name_zh": "阿蒙",
+ "category": "Tuckbox",
+ "fighter": "Amon Elcela",
+ "series": "TRI",
+ "series_zh": "试炼",
+ "series_full": "Trials of Indines",
+ "series_full_zh": "因甸斯的试炼",
+ "title": "CONTAINMENT SPECIALIST",
+ "title_zh": "遏制专家",
+ "archetype": "Slugger",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Amon raises his Danger Levels as a response to",
+  "enemy aggression, increasing his already amazing",
+  "defenses. Be wary as taking any damage will result",
+  "in it rising, which can lead to maxing out his Danger",
+  "Level and opening himself up to attacks.",
+  "Be methodical and take a s low approach as you",
+  "come out on top of most exchanges thanks to your",
+  "massive defensive capabilities!"
+ ],
+ "intro_zh": [
+  "阿蒙会因敌人的侵略性而提升危险等级，",
+  "让他本就惊人的防御更强。",
+  "但要当心：受到任何伤害都会使等级上升，",
+  "一旦升满，他就会露出破绽。",
+  "稳扎稳打、步步为营，",
+  "凭你庞大的防御能力，",
+  "在大多数交锋中占得上风！"
+ ],
+ "quote_on_box": "\"Engaging containment protocol.\"",
+ "quote_on_box_zh": "“启动收容协议。”",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}

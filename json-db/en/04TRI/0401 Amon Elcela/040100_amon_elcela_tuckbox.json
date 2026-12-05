@@ -1,0 +1,27 @@
+{
+ "id": "040100",
+ "name": "Amon Elcela",
+ "category": "Tuckbox",
+ "fighter": "Amon Elcela",
+ "series": "TRI",
+ "series_full": "Trials of Indines",
+ "title": "CONTAINMENT SPECIALIST",
+ "archetype": "Slugger",
+ "level": "Intermediate",
+ "age": "",
+ "gender": "",
+ "race": "",
+ "intro": [
+  "Amon raises his Danger Levels as a response to",
+  "enemy aggression, increasing his already amazing",
+  "defenses. Be wary as taking any damage will result",
+  "in it rising, which can lead to maxing out his Danger",
+  "Level and opening himself up to attacks.",
+  "Be methodical and take a s low approach as you",
+  "come out on top of most exchanges thanks to your",
+  "massive defensive capabilities!"
+ ],
+ "quote_on_box": "\"Engaging containment protocol.\"",
+ "kit_content": [],
+ "source": "官方实卡(TTS图包)"
+}
