@@ -12,7 +12,9 @@
 @font-face{font-family:'BC Copperplate Light';src:url('fonts/copperplate-light.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC Times';src:url('fonts/times.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC Pangmen';src:url('fonts/pangmen.woff2') format('woff2');font-display:swap}
-@font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/* Heavy 真字重：<b>/<i-sb> 不再用描边伪粗 */
+@font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn-heavy.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}
 @font-face{font-family:'BC SimHei';src:url('fonts/simhei.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC YouShe';src:url('fonts/youshe-biaotihei.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC STLiti';src:url('fonts/stliti.woff2') format('woff2');font-display:swap}
@@ -103,6 +105,10 @@ pre{background:#0b0e13;border:1px solid var(--line);border-radius:6px;padding:10
 .st .val,.st .val span{font-family:'BC Charlemagne',sans-serif!important}
 .card-box .eff .tx{font-family:'BC Times','Times New Roman',serif;font-size:16.8px}
 .lang-zh .card-box .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
+/* zh 效果文本框：<b>/<b-i>/<i-sb> 走 Source Serif 真 Heavy 字重，去掉描边伪粗；斜体仍由浏览器倾斜 */
+.lang-zh .card-box .eff .tx .t-b,
+.lang-zh .card-box .eff .tx .t-bi,
+.lang-zh .card-box .eff .tx .t-sb{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:900;-webkit-text-stroke:0}
 /* ===== 断行规则 =====
    en：JS 在长单词内插软连字符 U+00AD，仅真换行处显示行末连字符
    zh：Intl.Segmenter 分词，整词包 .zw（nowrap），整词整体移到下一行 */
