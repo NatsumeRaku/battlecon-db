@@ -1,5 +1,203 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:40:00+08:00",
-  "suggestions": []
+  "updatedAt": "2026-12-05T23:40:00+08:00",
+  "suggestions": [
+    {
+      "sid": "s-20261205-001",
+      "target": {
+        "tree": "zh",
+        "card": "010409",
+        "field": "effects.2.text"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T17:30:50+08:00",
+      "status": "accepted",
+      "old": "每当你被命中时，移除 1 个契约（已激活或未激活）。",
+      "new": "<p-b>每当</p-b>你被命中时，移除 1 个契约（已激活或未激活）。",
+      "note": "库内早已是该写法（与建议完全一致），无需改动；视同已上线。",
+      "resolvedIn": "e6a44af8"
+    },
+    {
+      "sid": "s-20261205-002",
+      "target": {
+        "tree": "zh",
+        "card": "010198",
+        "field": "effects.0"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T18:02:45+08:00",
+      "status": "accepted",
+      "old": "眩晕免疫",
+      "new": "<b>眩晕免疫</b>",
+      "note": "采纳。依据 2026-12-02 裁定：Stun Immunity 归 <b> 关键词，同树 010597 作 <b>护甲 3</b>。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-003",
+      "target": {
+        "tree": "zh",
+        "card": "020204",
+        "field": "name_zh"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T18:43:24+08:00",
+      "status": "accepted",
+      "old": "王者之势",
+      "new": "君王万岁",
+      "note": "采纳。用户认定官方译名；对照表原「吾王万岁」同日作废。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-004",
+      "target": {
+        "tree": "zh",
+        "card": "020204b",
+        "field": "name_zh"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T18:43:45+08:00",
+      "status": "accepted",
+      "old": "帝国斩击",
+      "new": "帝国斩断",
+      "note": "采纳。用户认定官方译名；对照表新增 Empire Divider=帝国斩断。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-005",
+      "target": {
+        "tree": "zh",
+        "card": "020201b",
+        "field": "effects.1.text"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T18:45:24+08:00",
+      "status": "accepted",
+      "old": "支付亚历克希安的 <i-sb>1 骑士精神</i-sb>,获得 <i-sb>+1 威力</i-sb>与 <i-sb>+1 速度</i-sb>。",
+      "new": "<o-b>【对手】投注：</o-b>支付亚历克希安的 <i-sb>1 骑士精神</i-sb>,获得 <i-sb>+1 威力</i-sb>与 <i-sb>+1 速度</i-sb>。",
+      "note": "采纳。依据官方句对库 L44：<b>[Opponent] Ante:</b> ＝「【对手】投注」，<o-b> 为对手投注前缀。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-006",
+      "target": {
+        "tree": "zh",
+        "card": "0230",
+        "field": "name_zh"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T19:00:07+08:00",
+      "status": "accepted",
+      "old": "潘德洛斯",
+      "new": "潘卓罗斯",
+      "note": "采纳。对照表登记「潘卓罗斯·斯卡拉」；同步改 023099、023000 两档同名。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-007",
+      "target": {
+        "tree": "zh",
+        "card": "023001b",
+        "field": "name_zh"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T19:00:34+08:00",
+      "status": "accepted",
+      "old": "环境[待核]",
+      "new": "生态魔法",
+      "note": "采纳。en 侧 name 为 [blank]（无源），按用户认定官方译名补入；对照表新增一条。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-008",
+      "target": {
+        "tree": "zh",
+        "card": "023001b",
+        "field": "effects.0.text"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T19:01:07+08:00",
+      "status": "accepted",
+      "old": "<b>初始设置：</b>你拥有所有环境标记。",
+      "new": "<b>初始设置：</b>你拥有所有<i-sb>环境</i-sb>标记。",
+      "note": "采纳（修正落库）。提交串把 </b> 吞掉了，实际写入保留闭合标签，只给配件名加 <i-sb>。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-009",
+      "target": {
+        "tree": "zh",
+        "card": "023097",
+        "field": "name_zh"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T19:02:31+08:00",
+      "status": "accepted",
+      "old": "雷暴[待核]",
+      "new": "闪电风暴",
+      "note": "采纳。对照表 Lightning=闪电，en 为 Lightning Storm。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-010",
+      "target": {
+        "tree": "zh",
+        "card": "070501b",
+        "field": "effects.1.text"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T20:25:04+08:00",
+      "status": "accepted",
+      "old": "你不能激活本回合已停用的流派。",
+      "new": "你不能激活本回合已停用的<i-sb>流派</i-sb>。",
+      "note": "采纳，并统一同档另 3 处「流派」。依据：流派=Genre 属牌类别词，070510 已同写法。",
+      "resolvedIn": "1f8e25bf"
+    },
+    {
+      "sid": "s-20261205-011",
+      "target": {
+        "tree": "zh",
+        "card": "070510",
+        "field": "effects.1.text"
+      },
+      "author": {
+        "kind": "anon",
+        "label": "访客"
+      },
+      "submittedAt": "2026-12-05T20:27:10+08:00",
+      "status": "rejected",
+      "old": "<g-b>结束，你被命中：</g-b>激活 1 个 <i-sb>流派</i-sb>。",
+      "new": "<g-b>结束，你被命中：激活 1  <i-sb>流派</i-sb>。",
+      "note": "驳回。提交串丢掉 </g-b> 闭合标签、并多出双空格；库内「激活 1 个 <i-sb>流派</i-sb>」有 070507/050308 先例，维持原样。"
+    }
+  ]
 }
