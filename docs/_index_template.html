@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23161a21'/%3E%3Cpath d='M8 2.5l5.5 5.5-5.5 5.5L2.5 8z' fill='%236ea8fe'/%3E%3C/svg%3E">
 <title>BattleCON 卡库查询</title>
 <script>try{if(localStorage.getItem('bctheme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
 <style>
@@ -308,7 +309,65 @@ body.edit-mode .ed-seg .sym{user-select:none}
   background:var(--sug-bg);border:1px solid var(--acc);border-radius:8px;padding:9px 14px;color:var(--fg);font-size:13px;
   box-shadow:0 8px 30px rgba(0,0,0,.6)}
 .sug-hint[hidden]{display:none}
+/* 编辑条可拖动（拖标题栏），位置记 localStorage bcedpos */
+.ed-bar .ed-hd{cursor:move;user-select:none}
+.ed-bar.dragging{opacity:.94}
+.ed-bar .ed-cartinfo{color:var(--dim);font-size:12px;margin-left:auto}
+.ed-bar .ed-cartinfo b{color:var(--acc)}
+/* ===== 改动篮 ===== */
+#cartChip{position:fixed;right:14px;bottom:14px;z-index:25;background:var(--btn-on);border:1px solid var(--acc);
+  color:var(--btn-on-fg);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+#cartChip[hidden]{display:none}
+#cartPanel{position:fixed;right:14px;bottom:62px;z-index:26;width:min(440px,94vw);max-height:62vh;overflow:auto;
+  background:var(--ed-panel);border:1px solid var(--acc);border-radius:10px;padding:10px 12px;
+  box-shadow:0 12px 40px rgba(0,0,0,.6);font-size:12px;color:var(--fg)}
+#cartPanel[hidden]{display:none}
+#cartPanel .ci{border:1px solid var(--line);border-radius:8px;padding:7px 9px;margin-bottom:7px;position:relative}
+#cartPanel .ci .del{position:absolute;right:6px;top:6px}
+#cartPanel .ci .ci-t{color:var(--dim);margin-top:3px;word-break:break-word}
+/* ===== 建议台账徽标（离线，__SUG__ 内嵌） ===== */
+.sug-line{display:inline-flex;gap:5px;flex-wrap:wrap;margin:2px 0 2px 6px;vertical-align:middle}
+.sug-badge{display:inline-flex;align-items:center;gap:4px;border-radius:10px;padding:1px 8px;font-size:11px;cursor:pointer;
+  border:1px solid var(--line);color:var(--dim);background:var(--tag);white-space:nowrap;font-family:inherit;line-height:1.6}
+.sug-badge:hover{filter:brightness(1.12)}
+.sug-badge.st-open{color:#d9b23a;border-color:#8a7420}
+.sug-badge.st-accepted{color:#f0b429;border-color:#9a7b1f}
+.sug-badge.st-deployed{color:#5fd47f;border-color:#2f7d46}
+.sug-badge.st-rejected{color:#d97a83;border-color:#7a3a41}
+.sug-cardline{margin:0 0 6px;color:var(--dim);font-size:12px}
+.sug-tpl-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:8px 0 2px;font-size:12px;color:var(--dim)}
+.sug-tpl-tip{font-size:11px;letter-spacing:.04em;color:var(--dim)}
+.sug-cardline b{color:var(--acc);font-weight:600}
+#sugBubble{position:fixed;z-index:40;width:min(460px,92vw);max-height:60vh;overflow:auto;background:var(--ed-panel);
+  border:1px solid var(--acc);border-radius:10px;padding:10px 12px;box-shadow:0 16px 48px rgba(0,0,0,.65);
+  font-size:12px;color:var(--fg)}
+#sugBubble[hidden]{display:none}
+#sugBubble .sb-hd{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:6px;color:var(--dim)}
+#sugBubble .sb-t{font-size:11px;color:var(--dim);margin:4px 0}
+#sugBubble .sb-lab{font-size:10.5px;color:var(--dim);letter-spacing:.06em;margin-top:6px}
+#sugBubble .sb-old,#sugBubble .sb-new{border-radius:6px;padding:6px 8px;margin:3px 0;white-space:pre-wrap;
+  word-break:break-word;background:var(--input);border:1px solid var(--line);font-family:Consolas,"Microsoft YaHei",monospace}
+#sugBubble .sb-old{color:#ff9a9a}
+#sugBubble .sb-new{color:#8fe0a8}
+[data-theme="light"] #sugBubble .sb-old{color:#b42318}
+[data-theme="light"] #sugBubble .sb-new{color:#067647}
+[data-theme="light"] .sug-badge.st-open{color:#7a5f00;border-color:#c9a227}
+[data-theme="light"] .sug-badge.st-accepted{color:#8a6400;border-color:#b8860b}
+[data-theme="light"] .sug-badge.st-deployed{color:#067647;border-color:#2f7d46}
+[data-theme="light"] .sug-badge.st-rejected{color:#b42318;border-color:#c26b6b}
 #sugTog{width:auto;padding:0 9px;font-size:12px;color:var(--acc);border-color:var(--acc)}
+#directTog{width:auto;padding:0 9px;font-size:12px;white-space:nowrap;color:var(--hit);border-color:var(--hit)}
+/* 键盘焦点可见（不改变鼠标态外观） */
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#q:focus-visible,#tree:focus-visible,#series:focus-visible,#cat:focus-visible,#lv:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+/* 手机端触摸目标 ≥44px：图标按钮放大，文字链接补足高度 */
+@media(max-width:640px){
+  header{gap:8px;position:static}   /* 手机上页头较高，改为随页面滚走，避免长期遮挡正文 */
+  header .ltog,header .flt-tog{width:44px;height:44px;font-size:16px}
+  #sugTog,#directTog{width:auto;padding:0 12px;font-size:13px;min-height:44px}
+  header h1 a{display:inline-flex;align-items:center;min-height:44px}
+  header a[href$=".html"]{display:inline-flex;align-items:center;min-height:44px}
+}
 /* 亮色主题：页面浅色，卡面保持暗色（文字沿用暗色卡面配色） */
 [data-theme="light"] .card{--fg:#e6e9ef;--dim:#aab4c4;color:#e6e9ef}
 [data-theme="light"] .card-outid{color:#182230}
@@ -324,7 +383,6 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <button id="editTog" class="ltog" title="编辑模式（仅 zh 中文层）">&#9998;</button>
   <button id="tplTog" class="ltog" title="模板模式">&#9638;</button>
   <button id="emoTog" class="ltog" title="emoji 模式">&#128512;</button>
-  <button id="themeTog" class="ltog" title="切换亮色/暗色">&#9728;</button>
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
   <button id="sugTog" class="ltog" title="提建议（点选卡片文字后生成 JSON）">建议</button>
   <button id="directTog" class="ltog" title="直接修正（点选文字，填 source 后提交）" style="color:var(--hit);border-color:var(--hit)">直接修正</button>
@@ -334,6 +392,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <select id="cat"><option value="">全部类别</option></select>
   <select id="lv"><option value="">全部难度</option></select>
   <span id="count"></span>
+  <button id="themeTog" class="ltog" title="切换亮色/暗色">&#9728;</button>
 </header>
 <main id="main">
   <div id="listwrap">
@@ -491,62 +550,110 @@ function rt(s, terms, emo) {
   for (let k = open.length - 1; k >= 0; k--) out += '</span>';
   return out;
 }
-/* ===== 句级切分与编辑条 =====
+/* ===== 句级切分与编辑条（两阶段：先 tokenize，再切句） =====
    切分点：冒号/逗号/分号/句号/问号/感叹号/<br>；一对全半角括号整体不切。
-   每段记录原串绝对偏移与「可见字符→源偏移」映射，选区只映射回该段。 */
+   每段 data-src 自平衡：段首补当前作用域的起始标签、段尾补闭合标签，
+   这样每段都能单独通过 validEdText，且不会以 </ 开头。data-map 记录
+   「可见字符索引 → 段内偏移」，选区只映射回该段。 */
 const BREAK_RE = /[：:，,；;。.！!？?]/;
-function parenEnd(s, i) {
-  const open = s[i], close = open === '（' ? '）' : ')';
-  let depth = 0;
-  for (let p = i; p < s.length; p++) {
-    if (s[p] === '<') { const q = s.indexOf('>', p); if (q > p) { p = q; continue; } }
-    const c = s[p];
-    if (c === open) depth++;
-    else if (c === close) { depth--; if (!depth) return p; }
+const SRC_TAG_RE = /<(\/?)([a-z0-9-]+)>/g;
+/* tokenize：把源串切成 text / open / close 三类 token，position 为绝对偏移 */
+function tokenizeSrc(s) {
+  const toks = [], re = new RegExp(SRC_TAG_RE.source, 'g');
+  let i = 0, m;
+  while ((m = re.exec(s))) {
+    if (m.index > i) toks.push({ k: 'text', s: s.slice(i, m.index), pos: i });
+    toks.push({ k: m[1] ? 'close' : 'open', name: m[2], raw: m[0], pos: m.index, end: re.lastIndex });
+    i = re.lastIndex;
   }
-  return -1;
+  if (i < s.length) toks.push({ k: 'text', s: s.slice(i), pos: i });
+  return toks;
 }
 function rtEdit(s, key, terms) {
   s = String(s == null ? '' : s);
-  const re = /<(\/?)([a-z0-9-]+)>/g;
-  const segs = [];
-  let body = '', map = [0], vis = 0, start = 0, open = [], i = 0, m;
-  const finish = next => {
-    if (!vis) { body = ''; map = [0]; start = next; return; }
-    for (let k = open.length - 1; k >= 0; k--) body += '</span>';
-    const rel = map[map.length - 1], end = start + rel;
-    const attrs = ' data-key="' + esc(key) + '" data-start="' + start + '" data-end="' + end
-      + '" data-src="' + encodeURIComponent(s.slice(start, end)) + '" data-map="' + encodeURIComponent(JSON.stringify(map)) + '"';
-    segs.push('<span class="ed-seg"' + attrs + '>' + body + '</span>');
-    body = ''; for (const n of open) body += '<span class="' + RT[n] + '">';
-    map = [0]; vis = 0; start = next;
-  };
-  const put = (ch, p) => { body += (terms && terms.length) ? hl(ch, terms) : esc(ch); vis++; map.push(p + 1 - start); };
-  const text = (from, to) => {
-    for (let p = from; p < to; p++) {
-      const c = s[p];
-      if (BREAK_RE.test(c)) { put(c, p); finish(p + 1); }
-      else if (c === '（' || c === '(') {
-        const pe = parenEnd(s, p);
-        if (pe > p) { for (let q = p; q <= pe; q++) put(s[q], q); p = pe; }
-        else put(c, p);
-      } else put(c, p);
-    }
-  };
-  while ((m = re.exec(s))) {
-    text(i, m.index);
-    const n = m[2];
-    if (m[1] === '/') {
-      if (RT[n]) { body += '</span>'; const k = open.lastIndexOf(n); if (k >= 0) open.splice(k, 1); }
-      else body += esc(m[0]);
-    } else if (RT[n]) { body += '<span class="' + RT[n] + '">'; open.push(n); }
-    else if (n === 'br') finish(re.lastIndex);
-    else if (SYM[n]) body += '<span class="sym">' + SYM[n] + '</span>';
-    else body += esc(m[0]);
-    i = re.lastIndex;
+  const toks = tokenizeSrc(s);
+  // 1) 可见字符流（含绝对偏移），并标记括号内的断句符（不切）
+  const flat = [];
+  for (const t of toks) {
+    if (t.k !== 'text') continue;
+    for (let i = 0; i < t.s.length; i++) flat.push({ ch: t.s[i], pos: t.pos + i });
   }
-  text(i, s.length); finish(s.length);
-  return segs.join('');
+  const inParen = Object.create(null);
+  for (let i = 0; i < flat.length; i++) {
+    const c = flat[i].ch;
+    if (c !== '（' && c !== '(') continue;
+    let depth = 0, close = -1;
+    for (let j = i; j < flat.length; j++) {
+      const d = flat[j].ch;
+      if (d === '（' || d === '(') depth++;
+      else if (d === '）' || d === ')') { depth--; if (!depth) { close = j; break; } }
+    }
+    if (close > i) { for (let j = i + 1; j < close; j++) inParen[flat[j].pos] = 1; i = close; }
+  }
+  // 2) 切点集合（绝对偏移）：断句符之后、<br> 之后
+  const cuts = new Set([0, s.length]);
+  for (const c of flat) if (BREAK_RE.test(c.ch) && !inParen[c.pos]) cuts.add(c.pos + 1);
+  for (const t of toks) if (t.k === 'open' && t.name === 'br') cuts.add(t.end);
+  /* 切点若正落在闭合标签上，整体挪到该标签之后：闭合标签属于上一段，
+     这样两段都不用补合成标签，编辑框里也不会出现 <b></b> 这种空壳 */
+  const normCut = p => {
+    while (p > 0 && p < s.length && s.slice(p, p + 2) === '</') {
+      const q = s.indexOf('>', p);
+      if (q < 0) break;
+      p = q + 1;
+    }
+    return p;
+  };
+  const pts = [...new Set([...cuts].map(normCut))].sort((a, b) => a - b);
+  // 3) 逐段渲染：段首补开、段尾补闭，data-src 自平衡
+  const out = [];
+  for (let pi = 0; pi < pts.length - 1; pi++) {
+    const start = pts[pi], end = pts[pi + 1];
+    let hasVis = false;
+    for (const c of flat) if (c.pos >= start && c.pos < end) { hasVis = true; break; }
+    if (!hasVis) continue;
+    // 段首作用域：处理 pos < start 的标签（RT 标签栈）
+    const stack = [];
+    for (const t of toks) {
+      if (t.pos >= start) break;
+      if (t.k === 'open' && RT[t.name]) stack.push(t.name);
+      else if (t.k === 'close' && RT[t.name]) {
+        const k = stack.lastIndexOf(t.name); if (k >= 0) stack.splice(k, 1);
+      }
+    }
+    const openStack = stack.slice();
+    let body = stack.map(n => '<span class="' + RT[n] + '">').join('');
+    const map = [0];
+    for (const t of toks) {
+      if (t.pos < start || t.pos >= end) continue;
+      if (t.k === 'text') {
+        for (let i = 0; i < t.s.length; i++) {
+          const ch = t.s[i];
+          body += (terms && terms.length) ? hl(ch, terms) : esc(ch);
+          map.push(t.pos + i + 1 - start);
+        }
+      } else if (t.k === 'open') {
+        if (RT[t.name]) { body += '<span class="' + RT[t.name] + '">'; openStack.push(t.name); }
+        else if (t.name === 'br') body += '<br>';
+        else if (SYM[t.name]) body += '<span class="sym">' + SYM[t.name] + '</span>';
+        else body += esc(t.raw);
+      } else {
+        if (RT[t.name]) {
+          body += '</span>';
+          const k = openStack.lastIndexOf(t.name); if (k >= 0) openStack.splice(k, 1);
+        } else body += esc(t.raw);
+      }
+    }
+    const pre = stack.map(n => '<' + n + '>').join('');
+    const suf = openStack.slice().reverse().map(n => '</' + n + '>').join('');
+    for (let k = openStack.length - 1; k >= 0; k--) body += '</span>';   // 渲染层补闭合
+    const src = pre + s.slice(start, end) + suf;
+    const attrs = ' data-key="' + esc(key) + '" data-start="' + start + '" data-end="' + end
+      + '" data-pre="' + encodeURIComponent(pre) + '" data-suf="' + encodeURIComponent(suf)
+      + '" data-src="' + encodeURIComponent(src) + '" data-map="' + encodeURIComponent(JSON.stringify(map)) + '"';
+    out.push('<span class="ed-seg"' + attrs + '>' + body + '</span>');
+  }
+  return out.join('');
 }
 function markEditable(root, r) {
   if (!EDIT || !r || r.t !== 'zh' || !root) return;
@@ -570,29 +677,126 @@ function visibleOffset(seg, node, off) {
 }
 let edState = null;
 let ED_MODE = 'suggestion';   // 'suggestion' | 'direct'（页头入口决定）
-function hideEdBar() { const b = $('#edBar'); if (b) b.hidden = true; edState = null; }
+/* 编辑条只在「关闭 / Esc / 切树切筛选 / 切卡」时关；有未提交内容时要确认 */
+function edBarDirty() {
+  const bar = $('#edBar');
+  if (!bar || bar.hidden || !edState) return false;
+  const ta = bar.querySelector('textarea');
+  return !!ta && ta.value !== edState.text;
+}
+function hideEdBar(force) {
+  const bar = $('#edBar');
+  if (!bar) { edState = null; return true; }
+  if (!bar.hidden && !force && edBarDirty()) {
+    if (!confirm('这段改动还没提交（可先点「加入改动」）。确定关闭并丢弃？')) return false;
+  }
+  bar.hidden = true; edState = null; return true;
+}
+/* 去掉为「自平衡」补上的开头/结尾标签，还原成源串片段 */
+function stripWrapper(text, pre, suf) {
+  let t = String(text == null ? '' : text);
+  if (pre) { if (t.slice(0, pre.length) !== pre) return null; t = t.slice(pre.length); }
+  if (suf) { if (t.length < suf.length || t.slice(t.length - suf.length) !== suf) return null; t = t.slice(0, t.length - suf.length); }
+  return t;
+}
+const TAG_BTNS = [
+  ['g-b', '绿粗', '<g-b> 绿粗：开始/结束时点'],
+  ['p-b', '紫粗', '<p-b> 紫粗：只包 当/每当/When/Whenever 四词'],
+  ['bl-b', '蓝粗', '<bl-b> 蓝粗：前置/后置时点'],
+  ['r-b', '红粗', '<r-b> 红粗：伤害/命中时点'],
+  ['o-b', '橙粗', '<o-b> 橙粗：投注 / 限定投注 / 对手投注'],
+  ['gy-b', '灰粗', '<gy-b> 灰粗：展示 / 初始设置'],
+  ['i-sb', '斜半粗', '<i-sb> 斜体半粗：专名/计数物/修正值'],
+  ['sb', '半粗', '<sb> 半粗：800 以下的关键词'],
+  ['b', '加粗', '<b> 加粗（Heavy）：关键词'],
+  ['b-i', '粗斜', '<b-i> 粗斜'],
+  ['i', '斜体', '<i> 斜体：括注'],
+  ['s', '删除线', '<s> 删除线'],
+  ['br', '换行', '<br> 换行：单标签，在光标处插入']
+].map(a => '<button data-tag="' + a[0] + '" title="' + esc(a[2]) + '">' + a[1] + '</button>').join('');
+function applyBarPos(bar) {
+  let p = null;
+  try { p = JSON.parse(localStorage.getItem('bcedpos') || 'null'); } catch (e) {}
+  if (p && typeof p.left === 'number' && typeof p.top === 'number') {
+    /* 先落到左上角再量实际尺寸：跨设备（桌面存的位置拿到 390 手机用）时按视口夹回来 */
+    bar.style.left = '0px'; bar.style.top = '0px';
+    bar.style.bottom = 'auto'; bar.style.transform = 'none';
+    const w = bar.offsetWidth || 360, h = bar.offsetHeight || 200;
+    const left = Math.max(4, Math.min(p.left, innerWidth - w - 4));
+    const top = Math.max(4, Math.min(p.top, innerHeight - Math.min(h, innerHeight) + 4));
+    bar.style.left = left + 'px';
+    bar.style.top = top + 'px';
+  } else {
+    bar.style.left = ''; bar.style.top = ''; bar.style.bottom = ''; bar.style.transform = '';
+  }
+}
+function enableBarDrag(bar) {
+  const hd = bar.querySelector('.ed-hd');
+  if (!hd) return;
+  hd.onmousedown = e => {
+    if (e.target.closest('button')) return;
+    const r0 = bar.getBoundingClientRect();
+    const dx = e.clientX - r0.left, dy = e.clientY - r0.top;
+    bar.classList.add('dragging');
+    bar.style.left = r0.left + 'px'; bar.style.top = r0.top + 'px';
+    bar.style.bottom = 'auto'; bar.style.transform = 'none';
+    const mv = ev => {
+      bar.style.left = Math.max(4, Math.min(ev.clientX - dx, innerWidth - 80)) + 'px';
+      bar.style.top = Math.max(4, Math.min(ev.clientY - dy, innerHeight - 60)) + 'px';
+    };
+    const up = () => {
+      document.removeEventListener('mousemove', mv);
+      document.removeEventListener('mouseup', up);
+      bar.classList.remove('dragging');
+      try { localStorage.setItem('bcedpos', JSON.stringify({ left: parseFloat(bar.style.left), top: parseFloat(bar.style.top) })); } catch (err) {}
+    };
+    document.addEventListener('mousemove', mv);
+    document.addEventListener('mouseup', up);
+    e.preventDefault();
+  };
+}
 function showEdBar(seg, a, b) {
   const r = hits[sel]; if (!r) return;
+  // 换到另一段前，先把当前未提交内容收进改动篮，避免丢
+  if (edState && edBarDirty()) {
+    if (!addToCart(true) && !confirm('当前改动加不进改动篮，换一段会丢弃。继续？')) return;
+  }
   const key = seg.getAttribute('data-key');
   const map = JSON.parse(decodeURIComponent(seg.getAttribute('data-map')));
-  const from = map[a], to = map[b];
-  if (from == null || to == null) return;
-  const segStart = +seg.getAttribute('data-start'), absStart = segStart + from, absEnd = segStart + to;
+  const start = +seg.getAttribute('data-start'), end = +seg.getAttribute('data-end');
+  const whole = (a <= 0 && b >= map.length - 1);
   const fieldOld = String(getPath(r.j, key) || '');
-  edState = {key, absStart, absEnd, oldSel: fieldOld.slice(absStart, absEnd), fieldOld};
+  let absStart, absEnd, oldSel, text, pre = '', suf = '';
+  if (whole) {
+    absStart = start; absEnd = end;
+    oldSel = fieldOld.slice(start, end);
+    pre = decodeURIComponent(seg.getAttribute('data-pre') || '');
+    suf = decodeURIComponent(seg.getAttribute('data-suf') || '');
+    text = decodeURIComponent(seg.getAttribute('data-src') || '') || (pre + oldSel + suf);
+  } else {
+    const from = map[a], to = map[b];
+    if (from == null || to == null) return;
+    absStart = start + from; absEnd = start + to;
+    oldSel = fieldOld.slice(absStart, absEnd);
+    text = oldSel;
+  }
+  edState = { key, absStart, absEnd, oldSel, fieldOld, text, pre, suf };
   let bar = $('#edBar');
   if (!bar) { bar = document.createElement('div'); bar.id = 'edBar'; bar.className = 'ed-bar'; bar.hidden = true; document.body.appendChild(bar); }
-  bar.innerHTML = '<div class="ed-hd"><span>' + (ED_MODE === 'direct' ? '直接修正' : '建议') + ' · ' + esc(key) + ' · ' + esc(r.j.id) + ' · ' + esc(edState.oldSel.slice(0, 40)) + '</span><button id="edClose">关闭</button></div>'
-    + '<textarea spellcheck="false">' + esc(edState.oldSel) + '</textarea>'
+  bar.innerHTML = '<div class="ed-hd"><span>' + (ED_MODE === 'direct' ? '直接修正' : '建议') + ' · ' + esc(key) + ' · ' + esc(r.j.id) + ' · ' + esc(text.slice(0, 40)) + '</span><button id="edClose">关闭</button></div>'
+    + '<textarea spellcheck="false">' + esc(text) + '</textarea>'
     + '<div class="ed-row"><input class="reason" placeholder="理由 / 说明（可选）"></div>'
-    + '<div class="ed-row">标签：<button data-tag="g-b" title="&lt;g-b&gt; 绿粗：开始/结束时点">绿粗</button><button data-tag="p-b" title="&lt;p-b&gt; 紫粗：只包 当/每当/When/Whenever 四词">紫粗</button>'
-    + '<button data-tag="bl-b" title="&lt;bl-b&gt; 蓝粗：前置/后置时点">蓝粗</button><button data-tag="r-b" title="&lt;r-b&gt; 红粗：伤害/命中时点">红粗</button>'
-    + '<button data-tag="i-sb" title="&lt;i-sb&gt; 斜体半粗：专名/计数物/修正值">斜半粗</button><button data-tag="b" title="&lt;b&gt; 加粗(Heavy)：关键词">加粗</button><button data-tag="i" title="&lt;i&gt; 斜体：括注">斜体</button><button data-tag="br" title="&lt;br&gt; 换行：单标签，在光标处插入">换行</button></div>'
-    + '<div class="ed-row"><button id="sugGen" class="primary">' + (ED_MODE === 'direct' ? '提交直接修正（需 source）' : '提交建议') + '</button></div>'
-    + '<div class="ed-note">' + (ED_MODE === 'direct' ? '选中要改的词 → 点标签 → 提交直接修正（会问 source）→ 把收到的邮件转发给维护者。不会改动卡库数据。' : '选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→ 提交建议。不会改动卡库数据。') + '</div>';
+    + '<div class="ed-row">标签：' + TAG_BTNS + '</div>'
+    + '<div class="ed-row"><button id="sugGen" class="primary">' + (ED_MODE === 'direct' ? '提交直接修正（需 source）' : '提交建议') + '</button>'
+    + '<button id="sugAdd">加入改动</button>'
+    + '<span class="ed-cartinfo">改动篮 <b id="edCartN">' + CART.length + '</b> 条</span></div>'
+    + '<div class="ed-note">' + (ED_MODE === 'direct' ? '选中要改的词 → 点标签 → 提交直接修正（会问 source）→ 把收到的邮件转发给维护者。不会改动卡库数据。' : '选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→「加入改动」攒批，或直接提交这一条。不会改动卡库数据。')
+    + ' 首次投稿后，收件邮箱需点一次 FormSubmit 确认信才会开始送达；提交失败会在这里落成可复制的 JSON。</div>';
   bar.hidden = false;
+  applyBarPos(bar);
+  enableBarDrag(bar);
   const ta = bar.querySelector('textarea'); ta.focus(); ta.setSelectionRange(0, 0);
-  $('#edClose').onclick = hideEdBar;
+  $('#edClose').onclick = () => hideEdBar();
   bar.querySelectorAll('[data-tag]').forEach(btn => btn.onclick = () => {
     const tag = btn.getAttribute('data-tag');
     const a = ta.selectionStart, b = ta.selectionEnd, s = ta.value.slice(a, b);
@@ -610,6 +814,11 @@ function showEdBar(seg, a, b) {
     ta.setSelectionRange(pos, pos);
   });
   $('#sugGen').onclick = ED_MODE === 'direct' ? sendDirect : sendSuggestion;
+  $('#sugAdd').onclick = () => {
+    if (!addToCart()) return;
+    sugToast('已加入改动篮（' + CART.length + ' 条）');
+    hideEdBar(true);
+  };
 }
 function validEdText(newSel) {
   for (const t of ['gy-b', 'p-b', 'bl-b', 'r-b', 'o-b', 'g-b', 'b', 'i', 'sb', 'i-sb', 'b-i', 's', 'simsun', 'song', 'gray-bg']) {
@@ -629,7 +838,8 @@ function showPatchJson(patch) {
   let out = $('#sugOut');
   if (!out) { out = document.createElement('div'); out.id = 'sugOut'; out.className = 'ed-bar sug-out'; out.hidden = true; document.body.appendChild(out); }
   const json = JSON.stringify(patch, null, 2);
-  out.innerHTML = '<div class="ed-hd"><span>提交失败 · 建议 JSON · ' + esc(patch.id) + '</span><button id="sugOutClose">关闭</button></div>'
+  const label = patch.id || (Array.isArray(patch.items) ? (patch.items.length + ' 条批量') : (patch.type || '载荷'));
+  out.innerHTML = '<div class="ed-hd"><span>提交失败 · JSON · ' + esc(label) + '</span><button id="sugOutClose">关闭</button></div>'
     + '<textarea readonly spellcheck="false">' + esc(json) + '</textarea>'
     + '<div class="ed-row"><button id="sugCopy" class="primary">复制 JSON</button><button id="sugDl">下载 .json</button>'
     + '<span class="ed-note">复制后发到会话；不会改动卡库数据。</span></div>';
@@ -644,70 +854,322 @@ function showPatchJson(patch) {
   out.querySelector('#sugDl').onclick = () => {
     const blob = new Blob([out.querySelector('textarea').value], {type: 'application/json'});
     const link = document.createElement('a'); link.href = URL.createObjectURL(blob);
-    link.download = 'suggestion_' + patch.id + '_' + Date.now() + '.json'; link.click();
+    link.download = 'suggestion_' + (patch.id || (Array.isArray(patch.items) ? 'batch' : 'payload')) + '_' + Date.now() + '.json'; link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   };
 }
-function sendSuggestion() {
-  if (!edState) return;
-  const bar = $('#edBar'), newSel = bar.querySelector('textarea').value;
-  if (!validEdText(newSel)) return;
-  const reason = bar.querySelector('.reason').value.trim();
+/* 提交到 FormSubmit：HTTP 失败或 success:false（未激活/限流）都算失败，
+   降级为可复制/下载的 JSON，避免「看起来成功、实际没送到」 */
+function postPatch(payload, patch, okMsg) {
+  sugToast('正在提交…');
+  return fetch('https://formsubmit.co/ajax/3523628504@qq.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(payload)
+  }).then(resp => resp.json().catch(() => ({})).then(json => ({ resp, json })))
+    .then(({ resp, json }) => {
+      const failed = json && (json.success === false || json.success === 'false');
+      if (!resp.ok || failed) throw new Error((json && (json.message || json.error)) || ('HTTP ' + resp.status));
+      sugToast(okMsg); hideEdBar();
+    })
+    .catch(() => {
+      sugToast('提交失败，已生成 JSON 供手动发送'); showPatchJson(patch);
+    });
+}
+/* 从编辑条取出「要替换成什么」：去掉自平衡补的标签，还原源片段 */
+function submissionFromBar() {
+  if (!edState) return null;
+  const bar = $('#edBar');
+  if (!bar) return null;
+  const raw = bar.querySelector('textarea').value;
+  if (!validEdText(raw)) return null;
+  const core = stripWrapper(raw, edState.pre, edState.suf);
+  if (core == null) {
+    alert('标签结构被改动（段落自平衡用的开始/闭合标签不见了）。请重新点选这一段再改。');
+    return null;
+  }
   const r = hits[sel];
-  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
+  if (!r) return null;
+  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + core + edState.fieldOld.slice(edState.absEnd);
+  const reasonEl = bar.querySelector('.reason');
+  return { raw, core, fieldNew, reason: reasonEl ? reasonEl.value.trim() : '', r };
+}
+function sendSuggestion() {
+  const sub = submissionFromBar();
+  if (!sub) return;
   const patch = {
     type: 'battlecon-suggestion', version: 1,
-    id: r.j.id, tree: 'zh', field: edState.key,
-    selected_old: edState.oldSel, selected_new: newSel,
-    full_old: edState.fieldOld, full_new: fieldNew,
-    reason: reason, status: 'pending', created_at: new Date().toISOString(),
+    id: sub.r.j.id, tree: 'zh', field: edState.key,
+    selected_old: edState.oldSel, selected_new: sub.core,
+    full_old: edState.fieldOld, full_new: sub.fieldNew,
+    reason: sub.reason, status: 'pending', created_at: new Date().toISOString(),
     page: location.href
   };
   const payload = Object.assign({}, patch, {
     _subject: '[BattleCON建议] ' + patch.id + ' ' + patch.field,
     _template: 'table', _captcha: 'false'
   });
-  sugToast('正在提交…');
-  fetch('https://formsubmit.co/ajax/3523628504@qq.com', {
-    method: 'POST',
-    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-    body: JSON.stringify(payload)
-  }).then(resp => resp.json()).then(() => {
-    sugToast('已提交，谢谢！'); hideEdBar();
-  }).catch(() => {
-    sugToast('提交失败，已生成 JSON 供手动发送'); showPatchJson(patch);
-  });
+  postPatch(payload, patch, '已提交，谢谢！');
 }
 function sendDirect() {
-  if (!edState) return;
-  const bar = $('#edBar'), newSel = bar.querySelector('textarea').value;
-  if (!validEdText(newSel)) return;
+  const sub = submissionFromBar();
+  if (!sub) return;
   const src = prompt('source：官方规则书页码 / 实卡 / 用户口述');
   if (!src) return;
-  const reason = bar.querySelector('.reason').value.trim();
-  const r = hits[sel];
-  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
   const patch = {
     type: 'battlecon-direct-fix', version: 1,
-    id: r.j.id, tree: 'zh', field: edState.key, mode: 'direct', source: src,
-    selected_old: edState.oldSel, selected_new: newSel,
-    full_old: edState.fieldOld, full_new: fieldNew,
-    reason: reason, status: 'pending', created_at: new Date().toISOString(),
+    id: sub.r.j.id, tree: 'zh', field: edState.key, mode: 'direct', source: src,
+    selected_old: edState.oldSel, selected_new: sub.core,
+    full_old: edState.fieldOld, full_new: sub.fieldNew,
+    reason: sub.reason, status: 'pending', created_at: new Date().toISOString(),
     page: location.href
   };
   const payload = Object.assign({}, patch, {
     _subject: '[直接修正] ' + patch.id + ' ' + patch.field,
     _template: 'table', _captcha: 'false'
   });
+  postPatch(payload, patch, '直接修正已提交，请转发邮件给维护者');
+}
+
+/* ===== 改动篮：localStorage 持久化，跨卡保留，一次提交一个 battlecon-batch ===== */
+const CART_KEY = 'bcsug_cart', AUTHOR_KEY = 'bcsug_author';
+let CART = [];
+try { const c = JSON.parse(localStorage.getItem(CART_KEY) || '[]'); CART = Array.isArray(c) ? c : []; } catch (e) { CART = []; }
+function saveCart() { try { localStorage.setItem(CART_KEY, JSON.stringify(CART)); } catch (e) {} }
+function loadAuthor() { try { return JSON.parse(localStorage.getItem(AUTHOR_KEY) || '{}') || {}; } catch (e) { return {}; } }
+function saveAuthor(a) { try { localStorage.setItem(AUTHOR_KEY, JSON.stringify(a)); } catch (e) {} }
+function addToCart(silent) {
+  if (!edState) return false;
+  const bar = $('#edBar');
+  if (!bar) return false;
+  const raw = bar.querySelector('textarea').value;
+  if (!validEdText(raw)) return false;
+  const core = stripWrapper(raw, edState.pre, edState.suf);
+  if (core == null) {
+    alert('标签结构被改动（段落自平衡用的开始/闭合标签不见了）。请重新点选这一段再改。');
+    return false;
+  }
+  if (core === edState.oldSel) { if (!silent) sugToast('内容没有变化'); return false; }
+  const r = hits[sel];
+  if (!r) return false;
+  const fieldNew = edState.fieldOld.slice(0, edState.absStart) + core + edState.fieldOld.slice(edState.absEnd);
+  const reasonEl = bar.querySelector('.reason');
+  CART.push({
+    id: r.j.id, tree: 'zh', field: edState.key,
+    selected_old: edState.oldSel, selected_new: core,
+    full_old: edState.fieldOld, full_new: fieldNew,
+    reason: reasonEl ? reasonEl.value.trim() : '',
+    created_at: new Date().toISOString()
+  });
+  saveCart(); renderCartChip();
+  return true;
+}
+function cartChipEl() {
+  let chip = $('#cartChip');
+  if (!chip) {
+    chip = document.createElement('button');
+    chip.id = 'cartChip'; chip.type = 'button';
+    chip.onclick = () => toggleCartPanel();
+    document.body.appendChild(chip);
+  }
+  return chip;
+}
+function renderCartChip() {
+  const chip = cartChipEl();
+  const pnl = $('#cartPanel');
+  chip.textContent = '改动篮 ' + CART.length + ' 条';
+  chip.hidden = !CART.length || !!(pnl && !pnl.hidden);
+  const n = $('#edCartN'); if (n) n.textContent = CART.length;
+  if (!CART.length) { if (pnl) pnl.hidden = true; }
+  else if (pnl && !pnl.hidden) renderCartPanel();
+}
+function hideCartPanel() {
+  const p = $('#cartPanel'); if (p) p.hidden = true;
+  renderCartChip();
+}
+function renderCartPanel() {
+  let pnl = $('#cartPanel');
+  if (!pnl) {
+    pnl = document.createElement('div'); pnl.id = 'cartPanel'; pnl.hidden = true;
+    document.body.appendChild(pnl);
+  }
+  const auth = loadAuthor();
+  pnl.innerHTML = '<div class="ed-hd"><b>改动篮</b><span>' + CART.length + ' 条（跨卡保留）</span><button id="cartClose" type="button">收起</button></div>'
+    + (CART.length
+      ? CART.map((it, i) => '<div class="ci"><button class="del" type="button" data-i="' + i + '">删除</button><b>' + esc(it.id) + '</b> · ' + esc(it.field)
+        + '<div class="ci-t">' + esc(String(it.selected_old || '').slice(0, 70)) + ' → ' + esc(String(it.selected_new || '').slice(0, 70)) + '</div></div>').join('')
+      : '<div class="ci-t">空。在卡片上点选一段文字，改好后点「加入改动」。</div>')
+    + '<div class="ed-row"><input id="cartName" placeholder="昵称（必填，会随台账公开）" value="' + esc(auth.label || '') + '">'
+    + '<input id="cartMail" placeholder="邮箱（可选，不公开）" value="' + esc(auth.email || '') + '"></div>'
+    + '<div class="ed-row"><button id="cartSubmit" class="primary" type="button"' + (CART.length ? '' : ' disabled') + '>提交全部（' + CART.length + ' 条）</button>'
+    + '<button id="cartClear" type="button">清空</button></div>'
+    + '<div class="ed-note">一次提交只发一个 battlecon-batch 载荷；失败会保留改动篮并生成可复制 JSON。</div>';
+  pnl.querySelectorAll('.del').forEach(b => b.onclick = () => {
+    CART.splice(+b.getAttribute('data-i'), 1); saveCart(); renderCartChip(); renderCartPanel();
+  });
+  $('#cartClose').onclick = hideCartPanel;
+  $('#cartSubmit').onclick = submitCart;
+  $('#cartClear').onclick = () => {
+    if (!CART.length) return;
+    if (!confirm('清空改动篮（' + CART.length + ' 条）？')) return;
+    CART = []; saveCart(); renderCartChip(); renderCartPanel();
+  };
+}
+function toggleCartPanel() {
+  let pnl = $('#cartPanel');
+  if (pnl && !pnl.hidden) { hideCartPanel(); return; }
+  renderCartPanel();
+  pnl = $('#cartPanel'); pnl.hidden = false;
+  const chip = $('#cartChip'); if (chip) chip.hidden = true;   // 面板展开时收起角标，避免遮住按钮
+}
+function submitCart() {
+  if (!CART.length) { sugToast('改动篮是空的'); return; }
+  const nameEl = $('#cartName'), mailEl = $('#cartMail');
+  const label = ((nameEl && nameEl.value) || '').trim();
+  const email = ((mailEl && mailEl.value) || '').trim();
+  if (!label) { alert('请先填昵称（会随台账公开，邮箱不会）'); if (nameEl) nameEl.focus(); return; }
+  saveAuthor({ label, email });
+  const payload = {
+    type: 'battlecon-batch', version: 1,
+    author: { kind: 'anon', label },
+    items: CART.map(x => ({
+      id: x.id, tree: x.tree, field: x.field,
+      selected_old: x.selected_old, selected_new: x.selected_new,
+      full_old: x.full_old, full_new: x.full_new, reason: x.reason
+    })),
+    created_at: new Date().toISOString(),
+    page: location.href
+  };
+  if (email) payload.author.email = email;
+  const subject = '[BattleCON批量] ' + CART.length + ' 条 ' + CART[0].id + '…';
   sugToast('正在提交…');
   fetch('https://formsubmit.co/ajax/3523628504@qq.com', {
     method: 'POST',
     headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-    body: JSON.stringify(payload)
-  }).then(resp => resp.json()).then(() => {
-    sugToast('直接修正已提交，请转发邮件给维护者'); hideEdBar();
-  }).catch(() => {
-    sugToast('提交失败，已生成 JSON 供手动发送'); showPatchJson(patch);
+    body: JSON.stringify(Object.assign({}, payload, { _subject: subject, _template: 'table', _captcha: 'false' }))
+  }).then(resp => resp.json().catch(() => ({})).then(json => ({ resp, json })))
+    .then(({ resp, json }) => {
+      const failed = json && (json.success === false || json.success === 'false');
+      if (!resp.ok || failed) throw new Error('bad response');
+      const n = CART.length;
+      CART = []; saveCart(); renderCartChip(); hideCartPanel();
+      sugToast('已提交 ' + n + ' 条，谢谢！');
+    })
+    .catch(() => {
+      sugToast('提交失败，改动篮已保留；已生成 JSON 可手动发送');
+      showPatchJson(payload);
+    });
+}
+
+/* ===== 建议台账徽标：构建期注入 window.__SUG__（在 </body> 前），离线可用 ===== */
+function sugData() {
+  const v = (typeof window !== 'undefined') ? window.__SUG__ : null;
+  return (v && v.items) ? v : { items: [], byTarget: {}, byCard: {}, buildSha: '' };
+}
+const SUG_LABEL = { open: '待处理', accepted: '已采纳·待上线', deployed: '已上线', rejected: '已驳回' };
+const sugStatus = it => (it && (it.derivedStatus || it.status)) || 'open';
+const sugCls = s => s === 'accepted' ? 'st-accepted' : s === 'deployed' ? 'st-deployed' : (s === 'rejected' ? 'st-rejected' : 'st-open');
+function sugBySid() {
+  const m = Object.create(null);
+  (sugData().items || []).forEach(it => { if (it && it.sid) m[it.sid] = it; });
+  return m;
+}
+function sugForTarget(tree, id, field) {
+  const d = sugData(), idx = sugBySid();
+  return (((d.byTarget || {})[tree + ':' + id + ':' + field]) || []).map(s => idx[s]).filter(Boolean);
+}
+function sugForCard(tree, id) {
+  const d = sugData(), idx = sugBySid();
+  return (((d.byCard || {})[tree + ':' + id]) || []).map(s => idx[s]).filter(Boolean);
+}
+function fmtWhen(v) {
+  if (!v) return '';
+  const d = new Date(v);
+  if (isNaN(d.getTime())) return String(v);
+  const p = n => (n < 10 ? '0' : '') + n;
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+}
+function hideSugBubble() { const b = $('#sugBubble'); if (b) b.hidden = true; }
+function showSugBubble(it, anchor) {
+  let b = $('#sugBubble');
+  if (!b) { b = document.createElement('div'); b.id = 'sugBubble'; b.hidden = true; document.body.appendChild(b); }
+  const st = sugStatus(it), a = it.author || {}, tgt = it.target || {};
+  b.innerHTML = '<div class="sb-hd"><b>' + esc(SUG_LABEL[st] || st) + '</b><button id="sbClose" type="button">关闭</button></div>'
+    + '<div class="sb-t">' + esc(a.label || '访客') + ' · ' + esc(fmtWhen(it.submittedAt)) + ' · ' + esc((tgt.tree || '') + ':' + (tgt.card || '') + ':' + (tgt.field || '')) + '</div>'
+    + (it.old ? '<div class="sb-lab">原文</div><div class="sb-old">' + esc(it.old) + '</div>' : '')
+    + (it.new ? '<div class="sb-lab">建议</div><div class="sb-new">' + esc(it.new) + '</div>' : '')
+    + (it.note ? '<div class="sb-t">批注：' + esc(it.note) + '</div>' : '')
+    + (it.deployedIn ? '<div class="sb-t">已上线于 ' + esc(String(it.deployedIn).slice(0, 8)) + '</div>' : '')
+    + (it.resolvedIn && !it.deployedIn ? '<div class="sb-t">已改入 ' + esc(String(it.resolvedIn).slice(0, 8)) + '，待部署</div>' : '');
+  b.hidden = false;
+  const r0 = anchor.getBoundingClientRect();
+  const bw = b.offsetWidth, bh = b.offsetHeight;
+  let left = Math.min(r0.left, innerWidth - bw - 8);
+  let top = r0.bottom + 6;
+  if (top + bh > innerHeight - 8) top = Math.max(8, r0.top - bh - 6);
+  b.style.left = Math.max(8, left) + 'px';
+  b.style.top = Math.max(8, top) + 'px';
+  const cl = b.querySelector('#sbClose'); if (cl) cl.onclick = hideSugBubble;
+}
+function decorateSug(root, r) {
+  if (!root || !r || !window.__SUG__) return;
+  hideSugBubble();
+  const tree = r.t, id = String(r.j.id || '');
+  const d = sugData();
+  const main = root.querySelector('.card-wrap');
+  if (!main) return;
+  const oldLine = root.querySelector('.sug-cardline'); if (oldLine) oldLine.remove();
+  const oldStrip = root.querySelector('.sug-tpl-strip'); if (oldStrip) oldStrip.remove();
+  const cardList = sugForCard(tree, id);
+  if (cardList.length) {
+    const line = document.createElement('div');
+    line.className = 'sug-cardline';
+    line.innerHTML = '本卡 <b>' + cardList.length + '</b> 条建议 · 构建 ' + esc(String(d.buildSha || '').slice(0, 7) || '本地');
+    root.insertBefore(line, root.firstChild);
+  }
+  /* PSD 模板卡的字段是绝对定位在画面上的：徽标不能塞进卡面，改成卡下方一条「字段 · 徽标」带 */
+  const tplMode = main.classList.contains('style-card-wrap');
+  const fieldLabel = k => {
+    if (k === 'name_zh') return '名称';
+    if (k === 'title_zh' || k === 'title') return '称号';
+    if (k === 'flavor') return '风味';
+    const m = String(k).match(/^effects\.(\d+)\./);
+    return m ? ('效果 ' + (+m[1] + 1)) : k;
+  };
+  let strip = null;
+  if (tplMode) {
+    strip = document.createElement('div');
+    strip.className = 'sug-tpl-strip';
+    const tip = document.createElement('span');
+    tip.className = 'sug-tpl-tip';
+    tip.textContent = '字段建议：';
+    strip.appendChild(tip);
+    main.insertAdjacentElement('afterend', strip);
+  }
+  main.querySelectorAll('[data-edit-key]').forEach(el => {
+    const key = el.getAttribute('data-edit-key');
+    const list = sugForTarget(tree, id, key);
+    if (!list.length) return;
+    const box = document.createElement('span');
+    box.className = 'sug-line';
+    if (strip) {
+      const lb = document.createElement('span');
+      lb.className = 'sug-tpl-tip';
+      lb.textContent = fieldLabel(key);
+      strip.appendChild(lb);
+      strip.appendChild(box);
+    }
+    list.forEach(it => {
+      const st = sugStatus(it);
+      const bd = document.createElement('button');
+      bd.type = 'button';
+      bd.className = 'sug-badge ' + sugCls(st);
+      bd.textContent = SUG_LABEL[st] || st;
+      bd.title = '点击查看这条建议';
+      bd.onclick = ev => { ev.stopPropagation(); ev.preventDefault(); showSugBubble(it, bd); };
+      box.appendChild(bd);
+    });
+    if (!strip) el.insertAdjacentElement('afterend', box);
   });
 }
 
@@ -772,9 +1234,10 @@ function render() {
 
 function effBlock(j, terms, opt) {
   const e = j.effects; const out = [];
-  const ed = !!(opt && opt.edit), prefix = (opt && opt.prefix) || 'effects';
+  const prefix = (opt && opt.prefix) || 'effects';
   const emo = !!(opt && opt.emo), emoTz = s => (emo ? emoHtml(esc(s)) : esc(s));
-  const edAttr = p => (ed && isEditKey(p) ? ' data-edit-key="' + esc(p) + '"' : '');
+  /* data-edit-key 只标 zh 层：编辑锚点与建议徽标都靠它定位，非编辑态也保留 */
+  const edAttr = p => ((opt && opt.mark && isEditKey(p)) ? ' data-edit-key="' + esc(p) + '"' : '');
   // 同一句被判成多条（effect 拆分自同一 text）时只渲染一次，避免详情里重复两遍
   const seen = Object.create(null);
   const key = o => typeof o === 'string' ? o : [o.timing || '', o.condition || '', o.text || o.effect || ''].join('\u0001');
@@ -967,10 +1430,10 @@ function cardHtml(r){
   let box;
   if(isSU){ box='<div class="su-label">'+(zh?'\u7acb\u50cf':'Stand Up')+'</div>'; }
   else if(isFB){ box=(compListHtml(r,terms)||'<div class="flavor">\u2014</div>')
-    +'<div class="fighter-center"><div class="fc-name"'+(ed&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+'</div>'
-    +(title?'<div class="fc-title"'+(ed?(j.title_zh?' data-edit-key="title_zh"':(j.title?' data-edit-key="title"':'')):'')+'>'+rt(title,terms)+'</div>':'')+'</div>'; }
-  else { box=effBlock(j,terms,{edit:ed,prefix:'effects',emo:emo}); if(!box) box=j.flavor?('<div class="flavor"'+(ed?' data-edit-key="flavor"':'')+'>'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
-  const nameSpan='<span class="card-name"'+(ed&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
+    +'<div class="fighter-center"><div class="fc-name"'+(zh&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+'</div>'
+    +(title?'<div class="fc-title"'+(zh?(j.title_zh?' data-edit-key="title_zh"':(j.title?' data-edit-key="title"':'')):'')+'>'+rt(title,terms)+'</div>':'')+'</div>'; }
+  else { box=effBlock(j,terms,{mark:zh,prefix:'effects',emo:emo}); if(!box) box=j.flavor?('<div class="flavor"'+(zh?' data-edit-key="flavor"':'')+'>'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
+  const nameSpan='<span class="card-name"'+(zh&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
   let idrow;
   if(isFB){
     const styles=j.fighting_styles||'';
@@ -1202,12 +1665,13 @@ function detail(r) {
     + '<div style="margin-bottom:10px">' + ['series', 'category', 'level'].map(k => j[k] ? '<span class="pill">' + esc(j[k]) + '</span>' : '').join('') + '</div>'
     + (kv.length ? '<table class="kv">' + kv.map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
     + (j.stats && Object.keys(j.stats).length ? '<table class="kv">' + Object.entries(j.stats).map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
-    + effBlock(j, terms, {edit: EDIT && r.t === 'zh', prefix: 'effects', emo: EMO && r.t === 'zh' && !EDIT})
+    + effBlock(j, terms, {mark: r.t === 'zh', prefix: 'effects', emo: EMO && r.t === 'zh' && !EDIT})
     + peers.map(p => '<div class="cmp"><b>' + esc(p.t) + '</b> ' + esc(p.j.name_zh || p.j.name || '') + ' <span style="opacity:.6">' + esc(p.p) + '</span>'
         + (p.j.flavor ? '<div style="margin-top:4px">' + rt(p.j.flavor, terms) + '</div>' : '')
         + '<div style="margin-top:4px">' + effBlock(p.j, terms, {emo: EMO && p.t === 'zh' && !EDIT}) + '</div></div>').join('')
     + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
   markEditable($('#detail'), r);
+  decorateSug($('#detail'), r);
   applyWrap($('#detail'), r.t !== 'en');
   fitFighterNameEn($('#detail'));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); });
@@ -1244,6 +1708,7 @@ function load() {
 function goCard(d) {
   const n = sel + d;
   if (n < 0 || n >= hits.length) return;
+  if (!hideEdBar()) return;          // 切卡前收尾：有未提交内容要确认
   sel = n; render(); detail(hits[sel]); hist();
 }
 $('#ltog').addEventListener('click', () => {
@@ -1301,13 +1766,25 @@ $('#emoTog').addEventListener('click', () => {
   persistModes(); syncTplTog(); syncEmoTog();
   if (sel >= 0 && hits[sel]) detail(hits[sel]);
 });
-$('#q').addEventListener('input', () => { sel = -1; search(); });
-for (const k of ['tree', 'series', 'cat', 'lv']) $('#' + k).addEventListener('change', () => {
-  hideEdBar(); sel = -1; search();
+$('#q').addEventListener('input', () => { hideEdBar(); sel = -1; search(); });
+/* 切树/切筛选：有未提交内容先确认；取消则把下拉恢复到切换前的值 */
+const FILTER_IDS = ['tree', 'series', 'cat', 'lv'];
+const FILTER_VALS = {};
+const snapFilters = () => { for (const k of FILTER_IDS) FILTER_VALS[k] = $('#' + k).value; };
+snapFilters();
+for (const k of FILTER_IDS) $('#' + k).addEventListener('change', () => {
+  if (!hideEdBar()) { for (const kk of FILTER_IDS) $('#' + kk).value = FILTER_VALS[kk]; return; }
+  snapFilters(); sel = -1; search();
 });
 document.addEventListener('keydown', e => {
   if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); $('#q').select(); }
-  if (e.key === 'Escape') { hideEdBar(); $('#q').value = ''; sel = -1; search(); }
+  if (e.key === 'Escape') {
+    if (edState) { hideEdBar(); return; }          // 先关编辑条，不动搜索
+    const bub = $('#sugBubble'); if (bub && !bub.hidden) { hideSugBubble(); return; }
+    const pnl = $('#cartPanel'); if (pnl && !pnl.hidden) { hideCartPanel(); return; }
+    $('#q').value = ''; sel = -1; search();
+    return;
+  }
   if (document.activeElement === $('#q')) return;
   // 编辑条 / 建议弹窗打开时，方向键交给输入框，不切卡
   if (edState || /^(TEXTAREA|INPUT)$/.test(document.activeElement.tagName || '')) return;
@@ -1322,29 +1799,46 @@ $('#fltTog').addEventListener('click', () => {
 (function(){ const m = $('#main'); if(m){ m.classList.add('collapsed'); const t=$('#ltog'); if(t) t.innerHTML='&#187;'; } })();
 
 document.addEventListener('mouseup', e => {
-  if (!EDIT || $('#tree').value !== 'zh') { hideEdBar(); return; }
-  if (e.target.closest && e.target.closest('#edBar')) return;
+  /* 不再「点空白就关」：只在明确关闭 / Esc / 切树切筛选 / 切卡时关 */
+  if (!EDIT || $('#tree').value !== 'zh') return;
+  if (e.target.closest && e.target.closest('#edBar,#sugBubble,#cartPanel,#cartChip')) return;
   const seg = e.target.closest && e.target.closest('.ed-seg');
-  if (!seg) { hideEdBar(); return; }
+  if (!seg) return;
   const s = window.getSelection();
   if (!s || s.isCollapsed) { showEdBar(seg, 0, seg.textContent.length); return; }
   const aSeg = s.anchorNode && s.anchorNode.parentElement && s.anchorNode.parentElement.closest('.ed-seg');
   const fSeg = s.focusNode && s.focusNode.parentElement && s.focusNode.parentElement.closest('.ed-seg');
-  if (aSeg && fSeg && aSeg !== fSeg) { alert('选区不能跨多个切分段'); hideEdBar(); return; }
+  if (aSeg && fSeg && aSeg !== fSeg) { alert('选区不能跨多个切分段'); return; }
   const a = visibleOffset(seg, s.anchorNode, s.anchorOffset);
   const b = visibleOffset(seg, s.focusNode, s.focusOffset);
   showEdBar(seg, Math.min(a, b), Math.max(a, b));
+});
+/* 徽标气泡：点空白关（点徽标/气泡本身不算） */
+document.addEventListener('click', e => {
+  const b = $('#sugBubble');
+  if (!b || b.hidden) return;
+  if (e.target.closest && (e.target.closest('#sugBubble') || e.target.closest('.sug-badge'))) return;
+  hideSugBubble();
 });
 document.body.classList.toggle('edit-mode', EDIT);
 $('#editTog').classList.toggle('on', EDIT);
 $('#editTog').innerHTML = EDIT ? '&#10003;' : '&#9998;';
 if (EMO && TPL) { EMO = false; persistModes(); }   // 旧缓存可能两个都开：收敛为模板优先
 syncTplTog(); syncEmoTog(); setTheme(THEME, false);
+renderCartChip();
 
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitStyleText($('#detail')); });
 let _fitTimer = 0;
-window.addEventListener('resize', () => { clearTimeout(_fitTimer); _fitTimer = setTimeout(() => { fitCardText($('#detail')); fitStyleText($('#detail')); }, 120); });
-load();
+window.addEventListener('resize', () => {
+  clearTimeout(_fitTimer);
+  _fitTimer = setTimeout(() => {
+    fitCardText($('#detail')); fitStyleText($('#detail'));
+    const b = $('#edBar'); if (b && !b.hidden) applyBarPos(b);
+  }, 120);
+});
+/* 构建脚本把 window.__SUG__ 注入在 </body> 前，首屏渲染要等它解析完 */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load);
+else load();
 </script>
 </body>
 </html>

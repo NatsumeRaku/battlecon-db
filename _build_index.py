@@ -1,6 +1,6 @@
 # 生成 docs/index.html（斗士主页）+ docs/browse.html（单文件查询器）+ docs/battlecon.db（SQLite 索引）
 # 用法: python _build_index.py
-import json, os, glob, sqlite3, sys, re, subprocess
+import json, os, glob, sqlite3, sys, re, subprocess, hashlib
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(ROOT, 'json-db')
@@ -182,6 +182,71 @@ def inject_suggestions(html, sug):
     return html[:idx] + script + html[idx:]
 
 
+def load_ledger(recs):
+    """读 convention/译名来源.json，校验 valueHash，产出页面用的来源索引。
+
+    - hash 匹配 → 条目有效；
+    - hash 不匹配 → stale（值改过但台账没跟），仍返回但标注，页面可显示「待复核」；
+    - 库内无此 id/field → orphan，不进索引，只计数。
+    """
+    path = os.path.join(ROOT, 'convention', '译名来源.json')
+    entries, by_key = [], {}
+    stale = orphan = 0
+    try:
+        doc = json.load(open(path, encoding='utf-8-sig'))
+    except FileNotFoundError:
+        doc = {'entries': []}
+    except Exception as e:
+        print('NSRC SKIP', e, file=sys.stderr)
+        doc = {'entries': []}
+
+    zh_by_id = {str(r['j'].get('id')): r['j'] for r in recs if r['t'] == 'zh'}
+    for raw in (doc.get('entries') or []):
+        if not isinstance(raw, dict):
+            continue
+        rid = str(raw.get('id') or '')
+        field = str(raw.get('field') or '')
+        j = zh_by_id.get(rid)
+        current = j.get(field) if isinstance(j, dict) else None
+        if not isinstance(current, str):
+            orphan += 1
+            continue
+        want = str(raw.get('valueHash') or '')
+        got = hashlib.sha1(current.encode('utf-8')).hexdigest()
+        item = {
+            'key': raw.get('key') or ('zh:%s:%s' % (rid, field)),
+            'id': rid,
+            'field': field,
+            'value': current,
+            'source': raw.get('source') or '拟定',
+            'status': raw.get('status') or '待核',
+            'note': raw.get('note') or '',
+            'updatedAt': raw.get('updatedAt') or '',
+            'stale': bool(want) and want != got,
+        }
+        if item['stale']:
+            stale += 1
+        entries.append(item)
+        by_key[item['key']] = item
+    return {
+        'version': 1,
+        'entries': entries,
+        'byKey': by_key,
+        'coverage': {'total': len(entries), 'stale': stale, 'orphan': orphan},
+    }
+
+
+def inject_ledger(html, nsrc):
+    """把译名来源台账注入页面（与 __SUG__ 并列，前端按 byKey 查）。"""
+    if not nsrc or not nsrc.get('byKey'):
+        return html
+    script = '<script>window.__NSRC__=' + js_literal(nsrc) + ';</script>'
+    idx = html.rfind('</body>')
+    if idx < 0:
+        return html + script
+    return html[:idx] + script + html[idx:]
+
+
 def fighter_pack(recs):
     """每斗士一包：Fighter 摘要 + Tuckbox 全文 + component_list 内卡的精简条目（供 fighter.html 免全库加载）"""
     out = {}
@@ -218,22 +283,25 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     db = build_db(recs)
     sug = load_suggestions()
+    nsrc = load_ledger(recs)
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
-    browse = inject_suggestions(tpl.replace('__DATA__', data), sug)
+    browse = inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc)
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
-    home = inject_suggestions(home_tpl.replace('__DATA__', data), sug)
+    home = inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc)
     home_out = os.path.join(OUT, 'index.html')
     open(home_out, 'w', encoding='utf-8', newline='\n').write(home)
     # 斗士卡牌总览（每斗士一页，数据按 fighter 分包，不含全库 k 字段）
     fpack = json.dumps(fighter_pack(recs), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     ftpl = open(FIGHTER_TEMPLATE, encoding='utf-8').read()
     fighter_out = os.path.join(OUT, 'fighter.html')
-    open(fighter_out, 'w', encoding='utf-8', newline='\n').write(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug))
+    open(fighter_out, 'w', encoding='utf-8', newline='\n').write(
+        inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc))
     print('records', len(recs))
     print('suggestions', len(sug['items']), 'build', sug['buildSha'] or '(no git)')
+    print('nsrc', nsrc['coverage'])
     print('home', home_out, round(os.path.getsize(home_out) / 1048576, 2), 'MB')
     print('fighter', fighter_out, round(os.path.getsize(fighter_out) / 1048576, 2), 'MB')
     print('browse', browse_out, round(os.path.getsize(browse_out) / 1048576, 2), 'MB')
