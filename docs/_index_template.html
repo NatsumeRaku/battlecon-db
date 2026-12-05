@@ -243,7 +243,7 @@ main.collapsed #listwrap{display:none!important;}
   -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .sc-txt{position:absolute;z-index:6;line-height:1.06;overflow:hidden;white-space:normal}
 .sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
-  font-size:8.987cqw;letter-spacing:.01em}
+  font-size:8.987cqw;letter-spacing:.01em;line-height:1.14;overflow:visible}
 .sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#000;text-align:center;background:#fff;
   font-size:5.546cqw;line-height:.85}
 .sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:right;
@@ -261,13 +261,13 @@ main.collapsed #listwrap{display:none!important;}
   background:rgba(150,160,175,.30);z-index:-1}
 .face-badge-bg{position:absolute;z-index:5;pointer-events:none}
 .sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.329cqw;font-weight:700;
-  -webkit-text-stroke:.6px #777;text-shadow:0 .2cqw .5cqw rgba(0,0,0,.75);white-space:nowrap}
+  -webkit-text-stroke:.25px rgba(0,0,0,.6);text-shadow:0 .2cqw .5cqw rgba(0,0,0,.8);white-space:nowrap}
 .sc-foot.fr{text-align:right}
 /* en Style 卡：标题手写体 Angry、正文 Times、页脚全大写 */
 .style-card-wrap .sc-title{white-space:nowrap}
 .style-card-wrap.lang-en .sc-title{font-family:'BC Angry',sans-serif;font-weight:400;font-size:9.2cqw;letter-spacing:0}
 .style-card-wrap.lang-en .sc-effect{font-family:'BC Times','Times New Roman',serif;font-size:5.4cqw;line-height:1.22}
-.style-card-wrap.lang-en .sc-lab{font-size:4.4cqw;letter-spacing:.01em}
+.style-card-wrap.lang-en .sc-lab{font-size:5cqw;letter-spacing:.01em}
 .style-card-wrap.lang-en .sc-foot{text-transform:uppercase}
 body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
 
@@ -723,7 +723,7 @@ function styleCardHtml(r, terms, zh){
   h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
   h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(110)+';top:'+scy(77)
     +';width:'+scx(166)+';height:'+scy(167)+';z-index:8">';
-  h+=scBox('sc-title',zh?1010:420,120,zh?420:1010,150, zh?' data-edit-key="name_zh"':'')+rt(nm,terms)+'</div>';
+  h+=scBox('sc-title',zh?1010:420,122,zh?420:1010,150, zh?' data-edit-key="name_zh"':'')+rt(nm,terms)+'</div>';
   for(const s of SC_STATS){
     const k=s[0]; if(!(k in st)) continue;
     // en 标签（RANGE/PRIORITY 等）比中文长：以数值条中心为准放宽，避免被裁
