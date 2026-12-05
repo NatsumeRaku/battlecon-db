@@ -1,0 +1,18 @@
+{
+ "id": "00030403",
+ "name": "Roll",
+ "name_zh": "翻滚",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "0",
+  "power": 0,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

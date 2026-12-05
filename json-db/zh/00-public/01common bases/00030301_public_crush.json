@@ -1,0 +1,18 @@
+{
+ "id": "00030301",
+ "name": "Crush",
+ "name_zh": "碎击",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1",
+  "power": 5,
+  "priority": 2,
+  "guard": 3
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

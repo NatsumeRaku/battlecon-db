@@ -1,0 +1,15 @@
+{
+ "id": "00030104",
+ "name": "Grasp",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1",
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

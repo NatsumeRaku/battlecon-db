@@ -1,0 +1,18 @@
+{
+ "id": "00030401",
+ "name": "Breaker",
+ "name_zh": "崩击",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1",
+  "power": 6,
+  "priority": 3,
+  "guard": "<stun-shield>"
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "00030306",
+ "name": "Bolt",
+ "name_zh": "魔弹",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "00030101",
+ "name": "Strike",
+ "name_zh": "强袭",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1",
+  "power": 4,
+  "priority": 3,
+  "guard": 5
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "00030106",
+ "name": "Shot",
+ "name_zh": "射击",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "priority": 2,
+  "guard": 2
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

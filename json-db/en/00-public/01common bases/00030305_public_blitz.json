@@ -1,0 +1,15 @@
+{
+ "id": "00030305",
+ "name": "Blitz",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1",
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

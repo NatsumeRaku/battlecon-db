@@ -1,0 +1,15 @@
+{
+ "id": "00030304",
+ "name": "Slide",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "N/A",
+  "power": 1,
+  "priority": 7,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

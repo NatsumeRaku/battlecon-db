@@ -1,0 +1,15 @@
+{
+ "id": "00030403",
+ "name": "Roll",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "0",
+  "power": 0,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

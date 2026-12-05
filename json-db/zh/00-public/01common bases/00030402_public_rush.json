@@ -1,0 +1,18 @@
+{
+ "id": "00030402",
+ "name": "Rush",
+ "name_zh": "奔袭",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1",
+  "power": 5,
+  "priority": 5,
+  "guard": 4
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

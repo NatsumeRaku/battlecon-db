@@ -1,0 +1,15 @@
+{
+ "id": "00030306",
+ "name": "Bolt",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "priority": 3,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "00030302",
+ "name": "Grip",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

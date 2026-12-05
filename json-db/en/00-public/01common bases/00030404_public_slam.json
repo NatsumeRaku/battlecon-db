@@ -1,0 +1,15 @@
+{
+ "id": "00030404",
+ "name": "Slam",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "priority": 7,
+  "guard": 2
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

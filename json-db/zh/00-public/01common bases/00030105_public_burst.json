@@ -1,0 +1,18 @@
+{
+ "id": "00030105",
+ "name": "Burst",
+ "name_zh": "轰击",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "2~3",
+  "power": 3,
+  "priority": 1,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

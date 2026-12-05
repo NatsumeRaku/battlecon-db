@@ -1,0 +1,15 @@
+{
+ "id": "00030204",
+ "name": "Spike",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "2",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

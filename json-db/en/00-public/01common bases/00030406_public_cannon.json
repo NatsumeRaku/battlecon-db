@@ -1,0 +1,15 @@
+{
+ "id": "00030406",
+ "name": "Cannon",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "2~6",
+  "power": 3,
+  "priority": 4,
+  "guard": 3
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

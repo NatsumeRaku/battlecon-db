@@ -1,0 +1,18 @@
+{
+ "id": "00030202",
+ "name": "Force",
+ "name_zh": "强打",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1",
+  "power": 4,
+  "priority": 2,
+  "guard": 2
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

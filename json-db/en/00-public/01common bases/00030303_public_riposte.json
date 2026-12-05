@@ -1,0 +1,15 @@
+{
+ "id": "00030303",
+ "name": "Riposte",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "priority": 1,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

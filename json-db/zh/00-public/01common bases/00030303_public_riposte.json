@@ -1,0 +1,18 @@
+{
+ "id": "00030303",
+ "name": "Riposte",
+ "name_zh": "回击",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "priority": 1,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

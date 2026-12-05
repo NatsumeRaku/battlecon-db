@@ -1,0 +1,15 @@
+{
+ "id": "00030401",
+ "name": "Breaker",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1",
+  "power": 6,
+  "priority": 3,
+  "guard": "<stun-shield>"
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

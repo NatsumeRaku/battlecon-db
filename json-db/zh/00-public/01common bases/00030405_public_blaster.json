@@ -1,0 +1,18 @@
+{
+ "id": "00030405",
+ "name": "Blaster",
+ "name_zh": "暴击",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "priority": 2,
+  "guard": 4
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

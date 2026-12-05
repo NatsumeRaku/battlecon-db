@@ -1,0 +1,18 @@
+{
+ "id": "00030203",
+ "name": "Parry",
+ "name_zh": "格挡",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "N/A",
+  "power": 3,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

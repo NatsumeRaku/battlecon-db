@@ -1,0 +1,15 @@
+{
+ "id": "00030405",
+ "name": "Blaster",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "2~4",
+  "power": 4,
+  "priority": 2,
+  "guard": 4
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

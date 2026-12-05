@@ -1,0 +1,15 @@
+{
+ "id": "00030402",
+ "name": "Rush",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1",
+  "power": 5,
+  "priority": 5,
+  "guard": 4
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

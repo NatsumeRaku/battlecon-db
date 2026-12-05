@@ -1,0 +1,18 @@
+{
+ "id": "00030102",
+ "name": "Drive",
+ "name_zh": "猛冲",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

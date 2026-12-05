@@ -1,0 +1,15 @@
+{
+ "id": "00030102",
+ "name": "Drive",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "00030106",
+ "name": "Shot",
+ "category": "Base",
+ "series": "PUB",
+ "series_full": "Public / Common",
+ "stats": {
+  "range": "1~4",
+  "power": 3,
+  "priority": 2,
+  "guard": 2
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

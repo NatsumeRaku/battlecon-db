@@ -1,0 +1,18 @@
+{
+ "id": "00030304",
+ "name": "Slide",
+ "name_zh": "滑步",
+ "category": "Base",
+ "series": "PUB",
+ "series_zh": "公共",
+ "series_full": "Public / Common",
+ "series_full_zh": "公共牌池",
+ "stats": {
+  "range": "N/A",
+  "power": 1,
+  "priority": 7,
+  "guard": 0
+ },
+ "effects": [],
+ "source": "Official Card (Scan)"
+}
