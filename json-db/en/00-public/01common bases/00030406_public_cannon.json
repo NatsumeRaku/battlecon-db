@@ -2,8 +2,6 @@
  "id": "00030406",
  "name": "Cannon",
  "category": "Base",
- "series": "PUB",
- "series_full": "Public / Common",
  "stats": {
   "range": "2~6",
   "power": 3,

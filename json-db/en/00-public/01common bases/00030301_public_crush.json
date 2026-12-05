@@ -2,8 +2,6 @@
  "id": "00030301",
  "name": "Crush",
  "category": "Base",
- "series": "PUB",
- "series_full": "Public / Common",
  "stats": {
   "range": "1",
   "power": 5,

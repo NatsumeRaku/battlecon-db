@@ -3,10 +3,6 @@
  "name": "Cannon",
  "name_zh": "炮轰",
  "category": "Base",
- "series": "PUB",
- "series_zh": "公共",
- "series_full": "Public / Common",
- "series_full_zh": "公共牌池",
  "stats": {
   "range": "2~6",
   "power": 3,

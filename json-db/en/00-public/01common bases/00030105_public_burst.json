@@ -2,8 +2,6 @@
  "id": "00030105",
  "name": "Burst",
  "category": "Base",
- "series": "PUB",
- "series_full": "Public / Common",
  "stats": {
   "range": "2~3",
   "power": 3,

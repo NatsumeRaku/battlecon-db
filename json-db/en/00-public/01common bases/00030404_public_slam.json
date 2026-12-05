@@ -2,8 +2,6 @@
  "id": "00030404",
  "name": "Slam",
  "category": "Base",
- "series": "PUB",
- "series_full": "Public / Common",
  "stats": {
   "range": "1",
   "power": 3,

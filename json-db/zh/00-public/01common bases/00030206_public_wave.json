@@ -3,10 +3,6 @@
  "name": "Wave",
  "name_zh": "发波",
  "category": "Base",
- "series": "PUB",
- "series_zh": "公共",
- "series_full": "Public / Common",
- "series_full_zh": "公共牌池",
  "stats": {
   "range": "3~5",
   "power": 3,

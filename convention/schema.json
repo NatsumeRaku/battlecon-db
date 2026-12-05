@@ -232,5 +232,6 @@
    "intro",
    "intro_zh"
   ]
- }
+ },
+ "seriesExemptIdPrefix": "00"
 }

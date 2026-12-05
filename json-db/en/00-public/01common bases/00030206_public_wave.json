@@ -2,8 +2,6 @@
  "id": "00030206",
  "name": "Wave",
  "category": "Base",
- "series": "PUB",
- "series_full": "Public / Common",
  "stats": {
   "range": "3~5",
   "power": 3,
