@@ -267,6 +267,7 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap .sc-title{white-space:nowrap}
 .style-card-wrap.lang-en .sc-title{font-family:'BC Angry',sans-serif;font-weight:400;font-size:9.2cqw;letter-spacing:0}
 .style-card-wrap.lang-en .sc-effect{font-family:'BC Times','Times New Roman',serif;font-size:5.4cqw;line-height:1.22}
+.style-card-wrap.lang-en .sc-lab{font-size:4.4cqw;letter-spacing:.01em}
 .style-card-wrap.lang-en .sc-foot{text-transform:uppercase}
 body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
 
@@ -722,10 +723,12 @@ function styleCardHtml(r, terms, zh){
   h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
   h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(110)+';top:'+scy(77)
     +';width:'+scx(166)+';height:'+scy(167)+';z-index:8">';
-  h+=scBox('sc-title',zh?1010:690,120,zh?420:740,150, zh?' data-edit-key="name_zh"':'')+rt(nm,terms)+'</div>';
+  h+=scBox('sc-title',zh?1010:420,120,zh?420:1010,150, zh?' data-edit-key="name_zh"':'')+rt(nm,terms)+'</div>';
   for(const s of SC_STATS){
     const k=s[0]; if(!(k in st)) continue;
-    h+=scBox('sc-lab',s[10],s[11],s[12]-s[10],s[13]-s[11])+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
+    // en 标签（RANGE/PRIORITY 等）比中文长：以数值条中心为准放宽，避免被裁
+    const lx=zh?s[10]:1084, lw=zh?(s[12]-s[10]):360;
+    h+=scBox('sc-lab',lx,s[11],lw,s[13]-s[11])+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
     h+=scBox('sc-val',s[14],s[15],s[16]-s[14],s[17]-s[15])+rt(String(st[k]),terms)+'</div>';
   }
   h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1330)+';width:'+scx(1312)+';height:'+scy(590)+'">';
@@ -895,7 +898,7 @@ function applyWrap(root, zh) {
       acceptNode(n) {
         if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
         const p = n.parentElement;
-        if (!p || p.closest('pre,script,style,.zw')) return NodeFilter.FILTER_REJECT;
+        if (!p || p.closest('pre,script,style,.zw,.sc-effect')) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
       }
     });
