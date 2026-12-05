@@ -178,6 +178,9 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 /* UA 文字框（风格/招式等段落）：对齐对应树正文 text 字体，字号放大 15% */
 .card-box.left .eff .tx{font-family:'BC Times','Times New Roman',serif;font-size:19.32px}
 .lang-zh .card-box.left .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
+/* 正文换行策略：en 行尾连字符断词，zh 整词转下一行 */
+.card-box .eff .tx,.card-box .flavor,.card-box .comp-line{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+.lang-zh .card-box .eff .tx,.lang-zh .card-box .flavor,.lang-zh .card-box .comp-line{word-break:keep-all}
 .comp-line{width:100%;text-align:left;font-size:12.5px;line-height:1.5;white-space:normal}
 /* 斗士卡（4 位 id）：卡面文字 ×1.2；名字/标题再 ×1.2（合计 ×1.44） */
 .is-fighter .card-fbmeta{font-size:13.2px}
