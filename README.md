@@ -78,7 +78,8 @@ battlecon-diy-zh/
 - 页面层级：总览页点斗士 → 斗士卡牌总览（五块：斗士信息 / 终结技 / 风格 / 招式 / 非卡配件与立像）→ 点卡进卡库对应 id
 - 覆盖：en / zh / zh-diy 三树全量；同一 id 跨树自动对照
 - 检索：关键词空格分词 AND；树 / 系列 / 类别 / 难度筛选；`?id=021110&tree=zh` 深链
-- 建议：页头「建议」按钮 → 点选卡片文字 → 改好后点「提交建议」→ 经 FormSubmit.co 直达维护者邮箱（3523628504@qq.com）；提交失败时降级生成 JSON 供手动发送。不走 GitHub Issue，不改动卡库数据。维护者直接修正仍保留（需 source）。
+- 建议：页头「建议」按钮 → 点选卡片文字 → 改好后点「提交建议」→ 经 FormSubmit.co 直达维护者邮箱（3523628504@qq.com）；提交失败时降级生成 JSON 供手动发送。
+- 直接修正：页头「直接修正」按钮 → 同样点选文字并改好 → 填 source 后提交到同一邮箱，由维护者按官方规则书 / 实卡核验后入库。原「修正审核」GitHub Issue 面板已移除，不再使用 Issue 提交。
 - 时点着色：按 `convention/时点词表.md`「字色为时点派生样式」派生——初始设置/展示灰、开始/结束绿、前置/后置蓝、命中/伤害红、当/每当紫、投注/限定投注橙、专属时点（变形/稳定/超越等）斜半粗；`background` 的 `Gray Bar`/`Orange Bar` 渲染为灰底/橙底段
 - 富文本渲染：按 `convention/符号映射表.md` 还原——6 色时点粗体（展示灰/开始结束绿/前后置蓝/伤害命中红/当即紫/投注橙）、`<b>` 加粗、`<sb>` 半粗、`<i>` 斜体、`<i-sb>` 斜半粗、`<b-i>` 粗斜、`<s>` 删除线、`<br>` 换行、25 个角标符号；搜索高亮与格式共存
 - 远程：`.github/workflows/pages.yml` 于 push 时构建并部署 GitHub Pages（仓库 Settings → Pages → Source 选 **GitHub Actions**）；也可手动 `Settings → Pages → Deploy from a branch → /docs`

@@ -312,7 +312,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <button id="emoTog" class="ltog" title="emoji 模式">&#128512;</button>
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
   <button id="sugTog" class="ltog" title="提建议（点选卡片文字后生成 JSON）">建议</button>
-  <a href="review.html" title="查看所有修正与建议" style="font-size:12px;color:var(--dim);text-decoration:none;white-space:nowrap">修正审核</a>
+  <button id="directTog" class="ltog" title="直接修正（点选文字，填 source 后提交）" style="color:var(--hit);border-color:var(--hit)">直接修正</button>
   <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
   <select id="tree"><option value="">全部树</option><option value="en">en</option><option value="zh" selected>zh</option><option value="zh-diy">zh-diy</option></select>
   <select id="series"><option value="">全部系列</option></select>
@@ -541,6 +541,7 @@ function visibleOffset(seg, node, off) {
   return Math.max(0, total - 1);
 }
 let edState = null;
+let ED_MODE = 'suggestion';   // 'suggestion' | 'direct'（页头入口决定）
 function hideEdBar() { const b = $('#edBar'); if (b) b.hidden = true; edState = null; }
 function showEdBar(seg, a, b) {
   const r = hits[sel]; if (!r) return;
@@ -553,15 +554,14 @@ function showEdBar(seg, a, b) {
   edState = {key, absStart, absEnd, oldSel: fieldOld.slice(absStart, absEnd), fieldOld};
   let bar = $('#edBar');
   if (!bar) { bar = document.createElement('div'); bar.id = 'edBar'; bar.className = 'ed-bar'; bar.hidden = true; document.body.appendChild(bar); }
-  bar.innerHTML = '<div class="ed-hd"><span>建议 · ' + esc(key) + ' · ' + esc(r.j.id) + ' · ' + esc(edState.oldSel.slice(0, 40)) + '</span><button id="edClose">关闭</button></div>'
+  bar.innerHTML = '<div class="ed-hd"><span>' + (ED_MODE === 'direct' ? '直接修正' : '建议') + ' · ' + esc(key) + ' · ' + esc(r.j.id) + ' · ' + esc(edState.oldSel.slice(0, 40)) + '</span><button id="edClose">关闭</button></div>'
     + '<textarea spellcheck="false">' + esc(edState.oldSel) + '</textarea>'
     + '<div class="ed-row"><input class="reason" placeholder="理由 / 说明（可选）"></div>'
     + '<div class="ed-row">标签：<button data-tag="g-b" title="&lt;g-b&gt; 绿粗：开始/结束时点">绿粗</button><button data-tag="p-b" title="&lt;p-b&gt; 紫粗：只包 当/每当/When/Whenever 四词">紫粗</button>'
     + '<button data-tag="bl-b" title="&lt;bl-b&gt; 蓝粗：前置/后置时点">蓝粗</button><button data-tag="r-b" title="&lt;r-b&gt; 红粗：伤害/命中时点">红粗</button>'
     + '<button data-tag="i-sb" title="&lt;i-sb&gt; 斜体半粗：专名/计数物/修正值">斜半粗</button><button data-tag="b" title="&lt;b&gt; 加粗(Heavy)：关键词">加粗</button><button data-tag="i" title="&lt;i&gt; 斜体：括注">斜体</button><button data-tag="br" title="&lt;br&gt; 换行：单标签，在光标处插入">换行</button></div>'
-    + '<div class="ed-row"><button id="sugGen" class="primary">提交建议</button>'
-    + '<button id="sugDirect" class="direct" style="margin-left:auto">维护者直接修正</button></div>'
-    + '<div class="ed-note">选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→ 提交建议。不会改动卡库数据。</div>';
+    + '<div class="ed-row"><button id="sugGen" class="primary">' + (ED_MODE === 'direct' ? '提交直接修正（需 source）' : '提交建议') + '</button></div>'
+    + '<div class="ed-note">' + (ED_MODE === 'direct' ? '选中要改的词 → 点标签 → 提交直接修正（会问 source）→ 把收到的邮件转发给维护者。不会改动卡库数据。' : '选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→ 提交建议。不会改动卡库数据。') + '</div>';
   bar.hidden = false;
   const ta = bar.querySelector('textarea'); ta.focus(); ta.setSelectionRange(0, 0);
   $('#edClose').onclick = hideEdBar;
@@ -581,8 +581,7 @@ function showEdBar(seg, a, b) {
     const pos = a + open.length + s.length;
     ta.setSelectionRange(pos, pos);
   });
-  $('#sugGen').onclick = sendSuggestion;
-  $('#sugDirect').onclick = submitDirect;
+  $('#sugGen').onclick = ED_MODE === 'direct' ? sendDirect : sendSuggestion;
 }
 function validEdText(newSel) {
   for (const t of ['gy-b', 'p-b', 'bl-b', 'r-b', 'o-b', 'g-b', 'b', 'i', 'sb', 'i-sb', 'b-i', 's', 'simsun', 'song', 'gray-bg']) {
@@ -651,7 +650,7 @@ function sendSuggestion() {
     sugToast('提交失败，已生成 JSON 供手动发送'); showPatchJson(patch);
   });
 }
-function submitDirect() {
+function sendDirect() {
   if (!edState) return;
   const bar = $('#edBar'), newSel = bar.querySelector('textarea').value;
   if (!validEdText(newSel)) return;
@@ -661,20 +660,27 @@ function submitDirect() {
   const r = hits[sel];
   const fieldNew = edState.fieldOld.slice(0, edState.absStart) + newSel + edState.fieldOld.slice(edState.absEnd);
   const patch = {
-    id: r.j.id, tree: 'zh', key: edState.key, mode: 'direct',
-    user: '<提交时由 GitHub 登录身份确认>', created_at: new Date().toISOString(),
-    old_value: edState.fieldOld, new_value: fieldNew,
+    type: 'battlecon-direct-fix', version: 1,
+    id: r.j.id, tree: 'zh', field: edState.key, mode: 'direct', source: src,
     selected_old: edState.oldSel, selected_new: newSel,
-    source: src, reason: reason, status: 'pending', issue: '待 GitHub 生成后回填'
+    full_old: edState.fieldOld, full_new: fieldNew,
+    reason: reason, status: 'pending', created_at: new Date().toISOString(),
+    page: location.href
   };
-  const title = '[直接修正] ' + r.j.id + ' ' + edState.key;
-  const body = '```yaml\n' + JSON.stringify(patch, null, 2) + '\n```\n\n'
-    + '说明：直接修正仅白名单账号会被回写；采纳后请回填 commit 与台账行。\n';
-  const url = 'https://github.com/NatsumeRaku/battlecon-diy-zh/issues/new?'
-    + new URLSearchParams({title, body, labels: 'direct-fix'}).toString();
-  window.open(url, '_blank');
-  setPath(r.j, edState.key, fieldNew);
-  hideEdBar(); detail(r);
+  const payload = Object.assign({}, patch, {
+    _subject: '[直接修正] ' + patch.id + ' ' + patch.field,
+    _template: 'table', _captcha: 'false'
+  });
+  sugToast('正在提交…');
+  fetch('https://formsubmit.co/ajax/3523628504@qq.com', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+    body: JSON.stringify(payload)
+  }).then(resp => resp.json()).then(() => {
+    sugToast('直接修正已提交，请转发邮件给维护者'); hideEdBar();
+  }).catch(() => {
+    sugToast('提交失败，已生成 JSON 供手动发送'); showPatchJson(patch);
+  });
 }
 
 const tz = v => {
@@ -1216,8 +1222,9 @@ $('#ltog').addEventListener('click', () => {
   const m = $('#main'); m.classList.toggle('collapsed');
   $('#ltog').innerHTML = m.classList.contains('collapsed') ? '&#187;' : '&#171;';
 });
-$('#sugTog').addEventListener('click', () => {
-  if ($('#tree').value && $('#tree').value !== 'zh') { alert('仅 zh 树可提建议'); return; }
+function openEditHint(mode, msg) {
+  ED_MODE = mode;
+  if ($('#tree').value && $('#tree').value !== 'zh') { alert('仅 zh 树可操作'); return; }
   if (!EDIT) {
     EDIT = true; localStorage.setItem('bcedit', '1');
     document.body.classList.add('edit-mode');
@@ -1226,9 +1233,11 @@ $('#sugTog').addEventListener('click', () => {
   }
   let hint = $('#sugHint');
   if (!hint) { hint = document.createElement('div'); hint.id = 'sugHint'; hint.className = 'sug-hint'; hint.hidden = true; document.body.appendChild(hint); }
-  hint.textContent = '在卡片上点选要改的文字，改好后点「生成建议 JSON」';
-  hint.hidden = false; clearTimeout(hint._t); hint._t = setTimeout(() => { hint.hidden = true; }, 5000);
-});
+  hint.textContent = msg;
+  hint.hidden = false; clearTimeout(hint._t); hint._t = setTimeout(() => { hint.hidden = true; }, 6000);
+}
+$('#sugTog').addEventListener('click', () => openEditHint('suggestion', '在卡片上点选要改的文字，改好后点「提交建议」'));
+$('#directTog').addEventListener('click', () => openEditHint('direct', '在卡片上点选要改的文字，改好后点「提交直接修正」，并把收到的邮件转发给维护者'));
 $('#editTog').addEventListener('click', () => {
   EDIT = !EDIT; localStorage.setItem('bcedit', EDIT ? '1' : '0');
   document.body.classList.toggle('edit-mode', EDIT);
