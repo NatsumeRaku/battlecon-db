@@ -910,7 +910,7 @@ function styleCardHtml(r, terms, zh){
   // 灰底不再整块铺：只有 effects[].background === 'Gray Bar' 的段落才加灰条
   // 右下 α/β/1 面标：仅定位占位（用于 finisher），Style 卡不渲染
   h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
-  h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(110)+';top:'+scy(77)
+  h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(110)+';top:'+scy(100)
     +';width:'+scx(166)+';height:'+scy(167)+';z-index:8">';
   h+=scBox('sc-title',zh?1010:420,122,zh?420:1010,150, zh?' data-edit-key="name_zh"':'')+rt(nm,terms)+'</div>';
   for(const s of SC_STATS){
