@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Cause a Clash if the Opponent's printed Priority is less than yours. +2 Power if you could not",
-   "text": "<gy-b>展示：</gy-b>若对手的印刷速度低于你，造成一次激斗。若无法造成，则 <i-sb>+2 威力</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>若对手的印刷速度低于你，进行一次激斗。若无法进行，则 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

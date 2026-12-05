@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "the Opponent moves",
    "effect": "Chip 1 per held Petrify",
-   "text": "<p-b>当</p-b>当对手移动时： <b>削命 1</b>就<i-sb>晶化</i-sb>。",
+   "text": "<p-b>当</p-b>对手移动时：<b>削命 1</b>就<i-sb>晶化</i-sb>。",
    "background": "Gray Bar"
   },
   {
