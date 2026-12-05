@@ -112,6 +112,13 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 .lang-en .st .lab{font-family:'BC Angry',sans-serif;-webkit-text-stroke:1px #fff}
 .lang-zh .st .lab{font-family:'BC Pangmen',sans-serif;-webkit-text-stroke:1px #fff;font-size:14px}
 .st .val,.st .val span{font-family:'BC Charlemagne',sans-serif!important}
+/* stats 四栏文字（标签 + 数值）沿用卡名字体：zh 标题是 SourceSerifCN（斗士用 YouShe），en 是 Angry */
+.lang-zh .st .lab,.lang-zh .st .val,.lang-zh .st .val span{font-family:'BC SourceSerifCN','Songti SC',serif!important}
+.lang-zh.is-fighter .st .lab,.lang-zh.is-fighter .st .val,.lang-zh.is-fighter .st .val span{font-family:'BC YouShe',sans-serif!important}
+.lang-en.cat-style .st .lab,.lang-en.cat-style .st .val,.lang-en.cat-style .st .val span,
+.lang-en.cat-ub .st .lab,.lang-en.cat-ub .st .val,.lang-en.cat-ub .st .val span,
+.lang-en.cat-se .st .lab,.lang-en.cat-se .st .val,.lang-en.cat-se .st .val span,
+.lang-en.cat-fin .st .lab,.lang-en.cat-fin .st .val,.lang-en.cat-fin .st .val span{font-family:'BC Angry',sans-serif!important}
 .card-box .eff .tx{font-family:'BC Times','Times New Roman',serif;font-size:16.8px}
 .lang-zh .card-box .eff .tx{font-family:'BC SourceSerifCN','Songti SC',serif}
 /* zh 效果文本框：<b>/<b-i>/<i-sb> 走 Source Serif 真 Heavy 字重，去掉描边伪粗；斜体仍由浏览器倾斜 */
@@ -212,6 +219,9 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 .flt-tog:hover{border-color:var(--acc);color:var(--acc);}
 header.slim h1,header.slim #series,header.slim #cat,header.slim #lv,header.slim #count{display:none!important;}
 header.slim{gap:8px;}
+/* 筛选栏：默认折叠，点 ≡ 展开/收起 */
+.filters{display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap}
+header.fold-filters .filters{display:none!important}
 main.collapsed{grid-template-columns:0 1fr;}
 main.collapsed #listwrap{display:none;}
 /* ===== 本轮修复：列表中文横排 / 收起态卡牌满宽 / 筛选栏按钮位 ===== */
@@ -312,8 +322,21 @@ body.edit-mode .ed-seg .sym{user-select:none}
 /* 编辑条可拖动（拖标题栏），位置记 localStorage bcedpos */
 .ed-bar .ed-hd{cursor:move;user-select:none}
 .ed-bar.dragging{opacity:.94}
-.ed-bar .ed-cartinfo{color:var(--dim);font-size:12px;margin-left:auto}
+.ed-bar .ed-cartinfo{color:var(--dim);font-size:12px;margin-left:auto;background:none;border:0;cursor:pointer;padding:0}
 .ed-bar .ed-cartinfo b{color:var(--acc)}
+/* 标签收进折叠区，编辑条默认只留「输入框 + 理由 + 两个动作」 */
+.ed-tags{margin-top:7px}
+.ed-tags>summary{cursor:pointer;color:var(--dim);font-size:12px;list-style:none;user-select:none}
+.ed-tags>summary::-webkit-details-marker{display:none}
+.ed-tags>summary::before{content:'▸ 标签'}
+.ed-tags[open]>summary::before{content:'▾ 标签'}
+.ed-tags .ed-row{margin-top:6px}
+.ed-bar textarea{min-height:52px}
+@media(max-width:640px){ .ed-bar{width:min(680px,96vw)} .ed-bar textarea{min-height:44px} }
+#cartPanel .who{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--dim);font-size:11.5px;margin:2px 0 8px}
+#cartPanel .who a{color:var(--acc);cursor:pointer}
+#cartPanel .errline{color:#ff9a9a;font-size:11.5px;margin-top:6px;min-height:14px}
+[data-theme="light"] #cartPanel .errline{color:#b42318}
 /* ===== 改动篮 ===== */
 #cartChip{position:fixed;right:14px;bottom:14px;z-index:25;background:var(--btn-on);border:1px solid var(--acc);
   color:var(--btn-on-fg);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.45)}
@@ -420,7 +443,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
 </style>
 </head>
 <body>
-<header>
+<header class="fold-filters">
   <button id="ltog" class="ltog" title="展开 / 收起列表">&#171;</button>
   <button id="fltTog" class="flt-tog" title="toggle filters">&#8801;</button>
   <button id="editTog" class="ltog" title="编辑模式（仅 zh 中文层）">&#9998;</button>
@@ -431,9 +454,11 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <button id="directTog" class="ltog" title="直接修正（点选文字，填 source 后提交）" style="color:var(--hit);border-color:var(--hit)">直接修正</button>
   <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
   <select id="tree"><option value="">全部树</option><option value="en">en</option><option value="zh" selected>zh</option><option value="zh-diy">zh-diy</option></select>
-  <select id="series"><option value="">全部系列</option></select>
-  <select id="cat"><option value="">全部类别</option></select>
-  <select id="lv"><option value="">全部难度</option></select>
+  <span class="filters" id="filters">
+    <select id="series"><option value="">全部系列</option></select>
+    <select id="cat"><option value="">全部类别</option></select>
+    <select id="lv"><option value="">全部难度</option></select>
+  </span>
   <span id="count"></span>
   <button id="themeTog" class="ltog" title="切换亮色/暗色">&#9728;</button>
 </header>
@@ -831,12 +856,11 @@ function showEdBar(seg, a, b) {
     + (srcEntry ? '<div class="ed-src ' + nsrcCls(srcEntry) + '"><i class="sw"></i>来源：' + esc(srcEntry.source || '拟定') + ' · ' + esc(nsrcStatus(srcEntry)) + (nsrcDate(srcEntry) ? ' · ' + esc(nsrcDate(srcEntry)) : '') + '</div>' : '')
     + '<textarea spellcheck="false">' + esc(text) + '</textarea>'
     + '<div class="ed-row"><input class="reason" placeholder="理由 / 说明（可选）"></div>'
-    + '<div class="ed-row">标签：' + TAG_BTNS + '</div>'
-    + '<div class="ed-row"><button id="sugGen" class="primary">' + (ED_MODE === 'direct' ? '提交直接修正（需 source）' : '提交建议') + '</button>'
+    + '<details class="ed-tags"><summary></summary><div class="ed-row">' + TAG_BTNS + '</div></details>'
+    + '<div class="ed-row"><button id="sugGen" class="primary">' + (ED_MODE === 'direct' ? '提交直接修正' : '提交这条') + '</button>'
     + '<button id="sugAdd">加入改动</button>'
-    + '<span class="ed-cartinfo">改动篮 <b id="edCartN">' + CART.length + '</b> 条</span></div>'
-    + '<div class="ed-note">' + (ED_MODE === 'direct' ? '选中要改的词 → 点标签 → 提交直接修正（会问 source）→ 把收到的邮件转发给维护者。不会改动卡库数据。' : '选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→「加入改动」攒批，或直接提交这一条。不会改动卡库数据。')
-    + ' 首次投稿后，收件邮箱需点一次 FormSubmit 确认信才会开始送达；提交失败会在这里落成可复制的 JSON。</div>';
+    + '<button id="sugCart" class="ed-cartinfo" type="button">改动篮 <b id="edCartN">' + CART.length + '</b> 条</button></div>'
+    + '<div class="ed-note">选中词 → 点标签（或直接改）→ 提交这条，或「加入改动」攒批一次提交。不会改动卡库数据。</div>';
   bar.hidden = false;
   applyBarPos(bar);
   enableBarDrag(bar);
@@ -859,6 +883,7 @@ function showEdBar(seg, a, b) {
     ta.setSelectionRange(pos, pos);
   });
   $('#sugGen').onclick = ED_MODE === 'direct' ? sendDirect : sendSuggestion;
+  $('#sugCart').onclick = () => toggleCartPanel();
   $('#sugAdd').onclick = () => {
     if (!addToCart()) return;
     sugToast('已加入改动篮（' + CART.length + ' 条）');
@@ -915,7 +940,8 @@ function postPatch(payload, patch, okMsg) {
     .then(({ resp, json }) => {
       const failed = json && (json.success === false || json.success === 'false');
       if (!resp.ok || failed) throw new Error((json && (json.message || json.error)) || ('HTTP ' + resp.status));
-      sugToast(okMsg); hideEdBar();
+      sugToast(okMsg); hideEdBar(true);   // 已提交成功：强制关闭，不再弹「未提交」确认
+      if (CART.length) sugToast(okMsg + ' 改动篮还有 ' + CART.length + ' 条，可点「改动篮」一起提交');
     })
     .catch(() => {
       sugToast('提交失败，已生成 JSON 供手动发送'); showPatchJson(patch);
@@ -1039,21 +1065,26 @@ function renderCartPanel() {
     document.body.appendChild(pnl);
   }
   const auth = loadAuthor();
+  const editing = !auth.label || window.__cartEditAuthor;
   pnl.innerHTML = '<div class="ed-hd"><b>改动篮</b><span>' + CART.length + ' 条（跨卡保留）</span><button id="cartClose" type="button">收起</button></div>'
     + (CART.length
       ? CART.map((it, i) => '<div class="ci"><button class="del" type="button" data-i="' + i + '">删除</button><b>' + esc(it.id) + '</b> · ' + esc(it.field)
         + '<div class="ci-t">' + esc(String(it.selected_old || '').slice(0, 70)) + ' → ' + esc(String(it.selected_new || '').slice(0, 70)) + '</div></div>').join('')
       : '<div class="ci-t">空。在卡片上点选一段文字，改好后点「加入改动」。</div>')
-    + '<div class="ed-row"><input id="cartName" placeholder="昵称（必填，会随台账公开）" value="' + esc(auth.label || '') + '">'
-    + '<input id="cartMail" placeholder="邮箱（可选，不公开）" value="' + esc(auth.email || '') + '"></div>'
+    + (editing
+      ? '<div class="ed-row"><input id="cartName" placeholder="昵称（必填，会随台账公开）" value="' + esc(auth.label || '') + '">'
+        + '<input id="cartMail" placeholder="邮箱（可选，不公开）" value="' + esc(auth.email || '') + '"></div>'
+      : '<div class="who">昵称：<b>' + esc(auth.label || '') + '</b>' + (auth.email ? ' · ' + esc(auth.email) : '') + ' <a id="cartWho">改</a></div>')
     + '<div class="ed-row"><button id="cartSubmit" class="primary" type="button"' + (CART.length ? '' : ' disabled') + '>提交全部（' + CART.length + ' 条）</button>'
     + '<button id="cartClear" type="button">清空</button></div>'
-    + '<div class="ed-note">一次提交只发一个 battlecon-batch 载荷；失败会保留改动篮并生成可复制 JSON。</div>';
+    + '<div class="errline" id="cartErr"></div>'
+    + '<div class="ed-note">一次提交只发一个请求；失败会保留改动篮并生成可复制 JSON。</div>';
   pnl.querySelectorAll('.del').forEach(b => b.onclick = () => {
     CART.splice(+b.getAttribute('data-i'), 1); saveCart(); renderCartChip(); renderCartPanel();
   });
   $('#cartClose').onclick = hideCartPanel;
   $('#cartSubmit').onclick = submitCart;
+  const who = $('#cartWho'); if (who) who.onclick = () => { window.__cartEditAuthor = true; renderCartPanel(); };
   $('#cartClear').onclick = () => {
     if (!CART.length) return;
     if (!confirm('清空改动篮（' + CART.length + ' 条）？')) return;
@@ -1070,10 +1101,16 @@ function toggleCartPanel() {
 function submitCart() {
   if (!CART.length) { sugToast('改动篮是空的'); return; }
   const nameEl = $('#cartName'), mailEl = $('#cartMail');
-  const label = ((nameEl && nameEl.value) || '').trim();
-  const email = ((mailEl && mailEl.value) || '').trim();
+  const auth = loadAuthor();
+  const label = ((nameEl && nameEl.value) || auth.label || '').trim();
+  const email = ((mailEl && mailEl.value) || auth.email || '').trim();
   if (!label) { alert('请先填昵称（会随台账公开，邮箱不会）'); if (nameEl) nameEl.focus(); return; }
   saveAuthor({ label, email });
+  const btn = $('#cartSubmit');
+  const errEl = $('#cartErr');
+  if (errEl) errEl.textContent = '';
+  const resetBtn = () => { if (btn) { btn.disabled = false; btn.textContent = '提交全部（' + CART.length + ' 条）'; } };
+  if (btn) { btn.disabled = true; btn.textContent = '提交中…'; }
   const payload = {
     type: 'battlecon-batch', version: 1,
     author: { kind: 'anon', label },
@@ -1097,11 +1134,14 @@ function submitCart() {
       const failed = json && (json.success === false || json.success === 'false');
       if (!resp.ok || failed) throw new Error('bad response');
       const n = CART.length;
-      CART = []; saveCart(); renderCartChip(); hideCartPanel();
+      CART = []; saveCart(); window.__cartEditAuthor = false;
+      renderCartChip(); hideCartPanel();
       sugToast('已提交 ' + n + ' 条，谢谢！');
     })
     .catch(() => {
-      sugToast('提交失败，改动篮已保留；已生成 JSON 可手动发送');
+      resetBtn();
+      if (errEl) errEl.textContent = '提交失败：改动篮已保留。可复制下面的 JSON 手动发送。';
+      sugToast('提交失败，改动篮已保留');
       showPatchJson(payload);
     });
 }
@@ -1969,10 +2009,31 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') { e.preventDefault(); goCard(1); }
 });
 
+/* 筛选栏折叠：默认折叠，按钮 ≡ / × 切换，状态记忆 */
+const FLT_KEY = 'bcfilters';
+function syncFltTog() {
+  const h = document.querySelector('header');
+  const folded = h.classList.contains('fold-filters');
+  const b = $('#fltTog');
+  if (!b) return;
+  b.innerHTML = folded ? '&#8801;' : '&#10005;';
+  b.title = folded ? '展开筛选栏' : '收起筛选栏';
+  b.setAttribute('aria-expanded', folded ? 'false' : 'true');
+}
+function setFilters(open, persist) {
+  const h = document.querySelector('header');
+  h.classList.toggle('fold-filters', !open);
+  syncFltTog();
+  if (persist) { try { localStorage.setItem(FLT_KEY, open ? '1' : '0'); } catch (e) {} }
+}
 $('#fltTog').addEventListener('click', () => {
-  const h = document.querySelector('header'); h.classList.toggle('slim');
-  $('#fltTog').innerHTML = h.classList.contains('slim') ? '&#8801;' : '&#10005;';
+  const h = document.querySelector('header');
+  setFilters(h.classList.contains('fold-filters'), true);
 });
+(function initFilters() {
+  try { if (localStorage.getItem(FLT_KEY) === '1') document.querySelector('header').classList.remove('fold-filters'); } catch (e) {}
+  syncFltTog();
+})();
 (function(){ const m = $('#main'); if(m){ m.classList.add('collapsed'); const t=$('#ltog'); if(t) t.innerHTML='&#187;'; } })();
 
 document.addEventListener('mouseup', e => {

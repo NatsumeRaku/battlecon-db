@@ -33,6 +33,51 @@ h1 a:hover{text-decoration:underline}
 .tabs button.on{color:#fff;border-color:var(--acc);background:#243449}
 .browse{margin-left:auto;color:var(--acc);text-decoration:none;font-size:13px}
 .browse:hover{text-decoration:underline}
+/* 顶部「斗士 / 公共」滑动开关 */
+.modesw{position:relative;display:inline-flex;flex:none;background:var(--tag);border:1px solid var(--line);border-radius:999px;padding:2px}
+.modesw .knob{position:absolute;top:2px;left:2px;height:calc(100% - 4px);width:calc(50% - 2px);border-radius:999px;background:#243449;transition:transform .18s ease;z-index:0}
+.modesw[data-tab="public"] .knob{transform:translateX(100%)}
+.modesw button{position:relative;z-index:1;border:0;background:none;color:var(--dim);font:inherit;font-size:13px;padding:3px 14px;border-radius:999px;cursor:pointer;min-width:56px}
+.modesw button.on{color:#fff}
+/* 公共牌池：4 组 × 6 张卡面缩略，深色底按 id 循环红橙黄绿蓝紫 */
+.pub-n,.g-n{font-weight:400;color:var(--dim);font-size:12px;margin-left:4px}
+.pub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.pub-card{--pc:#12161d;--pcb:#262c37;display:block;text-decoration:none;color:#e6e9ef;border:1px solid var(--pcb);
+  background:linear-gradient(180deg,var(--pc),#0f1319 150%);border-radius:10px;padding:9px 11px;min-height:118px}
+.pub-card:hover{border-color:var(--acc)}
+.pub-card.c-red{--pc:#3a1519;--pcb:#6b2a2f}
+.pub-card.c-orange{--pc:#38220f;--pcb:#6b4a24}
+.pub-card.c-yellow{--pc:#332f0e;--pcb:#6b6220}
+.pub-card.c-green{--pc:#122e1b;--pcb:#2b6b45}
+.pub-card.c-blue{--pc:#12213a;--pcb:#2a4f7d}
+.pub-card.c-purple{--pc:#241535;--pcb:#4a2a6b}
+.pub-card .pc-top{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.pub-card .pc-name{font-size:16px;font-weight:700;line-height:1.25;word-break:break-word}
+.lang-zh .pub-card .pc-name{font-family:'BC YouShe',sans-serif;font-weight:400}
+.pub-card .pc-id{font-size:10px;color:#8b94a3;letter-spacing:.06em;flex:none}
+.pub-card .pc-en{font-size:11px;color:#aab4c4;margin-top:1px}
+.lang-en .pub-card .pc-en{font-family:'BC Copperplate Light',sans-serif}
+.pub-card .pc-stats{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 6px}
+.pub-card .ps{display:inline-flex;align-items:center;gap:4px;border-radius:5px;padding:1px 6px;font-size:11px;line-height:1.5;color:#0f1115;font-weight:700}
+.pub-card .ps.r{background:#54aef5}
+.pub-card .ps.p{background:#e8483c;color:#fff}
+.pub-card .ps.s{background:#f4c430}
+.pub-card .ps.g{background:#3bbd57}
+.pub-card .ps i{font-style:normal;font-size:10px;opacity:.8;font-weight:400}
+.pub-card .pc-txt{font-size:11.5px;line-height:1.45;color:#d7dee9;overflow:hidden}
+.pub-card .pc-txt b{color:#fff}
+@media(max-width:640px){
+  .modesw button{min-height:40px;padding:3px 12px}
+  .pub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .pub-card{padding:8px 9px;min-height:104px}
+  .pub-card .pc-name{font-size:14px}
+  .pub-card .pc-txt{font-size:10.5px}
+  .pub-card .ps{font-size:9.5px;padding:0 4px;gap:3px}
+  .pub-card .ps i{font-size:9px}
+}
+[data-theme="light"] .modesw .knob{background:#dbe8ff}
+[data-theme="light"] .modesw button.on{color:#182230}
+[data-theme="light"] .pub-card{color:#e6e9ef}
 main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 .series{border:1px solid var(--line);border-radius:10px;background:rgba(22,26,33,.55);margin-bottom:18px;overflow:hidden}
 .series>h2{margin:0;padding:10px 14px;font-size:15px;font-weight:700;background:var(--tag);border-bottom:1px solid var(--line);letter-spacing:.04em}
@@ -89,6 +134,11 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 </head>
 <body>
 <header>
+  <div class="modesw" id="modesw" data-tab="fighter" role="tablist" aria-label="总览分类">
+    <span class="knob" aria-hidden="true"></span>
+    <button type="button" role="tab" data-tab="fighter" aria-selected="true" class="on">斗士</button>
+    <button type="button" role="tab" data-tab="public" aria-selected="false">公共</button>
+  </div>
   <h1><a href="index.html" title="回到总览">BattleCON 斗士总览</a></h1>
   <div class="tabs"><button data-lang="zh" class="on">中文</button><button data-lang="en">EN</button></div>
   <a class="browse" href="browse.html">卡库查询 →</a>
@@ -157,10 +207,100 @@ function groupHtml(title, fighters, byId, zh){
   fighters.forEach(function(f){ h+=tile(f,byId,zh); });
   return h+'</div></div>';
 }
+/* ===== 顶部「斗士 / 公共」开关 ===== */
+const PUB_GROUPS = [['000301', '基础', 'Basic'], ['000302', '乙型', 'Beta'], ['000303', '超凡', 'EX'], ['000304', '无限', 'Almighty']];
+const PUB_COLORS = ['red', 'orange', 'yellow', 'green', 'blue', 'purple'];
+const PUB_SYM = { 'stun-shield': '🛡', 'initiative': '▲', 'group-attack': '👥' };
+const PUB_STATS = [['range', '距离', 'RANGE', 'r'], ['power', '威力', 'POWER', 'p'], ['priority', '速度', 'PRIORITY', 's'], ['guard', '韧性', 'GUARD', 'g']];
+let TAB = 'fighter';
+let LANG = 'zh';
+function pubStatVal(v) { return String(v == null ? '' : v).replace(/<([a-z0-9-]+)>/g, function (m, k) { return PUB_SYM[k] || m; }); }
+/* 卡面缩略只需要 b/i/s/br，其余存储层标签直接丢掉 */
+function rtMini(s) {
+  s = String(s == null ? '' : s);
+  let out = '', i = 0, m;
+  const re = /<(\/?)([a-z0-9-]+)>/g;
+  while ((m = re.exec(s))) {
+    out += esc(s.slice(i, m.index));
+    const close = m[1] === '/', n = m[2];
+    if (n === 'br' && !close) out += '<br>';
+    else if (n === 'b' || n === 'i' || n === 's') out += close ? ('</' + n + '>') : ('<' + n + '>');
+    else if (n === 'i-sb' || n === 'sb' || n === 'b-i') out += close ? '</b>' : '<b>';
+    i = re.lastIndex;
+  }
+  out += esc(s.slice(i));
+  return out;
+}
+function pubEff(j) {
+  const e = j.effects;
+  if (!e) return '';
+  const arr = Array.isArray(e) ? e : [].concat.apply([], Object.keys(e).map(function (k) { return e[k]; }));
+  return arr.map(function (x) { return typeof x === 'string' ? x : ((x && (x.text || x.effect)) || ''); }).filter(Boolean).join('<br>');
+}
+function publicCard(j, zh, color) {
+  const id = String(j.id || '');
+  const name = zh ? (j.name_zh || j.name || '') : (j.name || '');
+  const en = zh ? (j.name || '') : (j.name_zh || '');
+  const st = j.stats || {};
+  let stats = '';
+  PUB_STATS.forEach(function (s) {
+    if (!(s[0] in st)) return;
+    stats += '<span class="ps ' + s[3] + '"><i>' + esc(zh ? s[1] : s[2]) + '</i>' + esc(pubStatVal(st[s[0]])) + '</span>';
+  });
+  const eff = pubEff(j);
+  return '<a class="pub-card c-' + color + '" href="browse.html?tree=' + (zh ? 'zh' : 'en') + '&amp;id=' + encodeURIComponent(id) + '" title="在卡库中打开">'
+    + '<div class="pc-top"><span class="pc-name">' + esc(name) + '</span><span class="pc-id">' + esc(id) + '</span></div>'
+    + (en ? '<div class="pc-en">' + esc(en) + '</div>' : '')
+    + (stats ? '<div class="pc-stats">' + stats + '</div>' : '')
+    + (eff ? '<div class="pc-txt">' + rtMini(eff) + '</div>' : '')
+    + '</a>';
+}
+function publicHtml(rows, zh) {
+  let total = 0, sections = '';
+  PUB_GROUPS.forEach(function (g) {
+    const cards = rows.filter(function (r) { return String(r.j.id || '').indexOf(g[0]) === 0; })
+      .map(function (r) { return r.j; })
+      .sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
+    if (!cards.length) return;
+    total += cards.length;
+    sections += '<div class="group"><h3>' + esc(zh ? g[1] : g[2]) + ' <span class="g-n">' + cards.length + '</span></h3><div class="pub-grid">'
+      + cards.map(function (j, i) { return publicCard(j, zh, PUB_COLORS[i % PUB_COLORS.length]); }).join('')
+      + '</div></div>';
+  });
+  if (!sections) return '<div class="empty">无公共牌数据</div>';
+  return '<section class="series pub-series"><h2>' + esc(zh ? '公共牌池' : 'Public card pool') + ' <span class="pub-n">' + total + '</span></h2>' + sections + '</section>';
+}
+function syncTabUI() {
+  const sw = document.getElementById('modesw');
+  if (!sw) return;
+  sw.setAttribute('data-tab', TAB);
+  sw.querySelectorAll('button[data-tab]').forEach(function (b) {
+    const on = b.getAttribute('data-tab') === TAB;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+}
+function setTab(t, persist) {
+  TAB = (t === 'public') ? 'public' : 'fighter';
+  syncTabUI();
+  if (persist) { try { localStorage.setItem('bc-home-tab', TAB); } catch (e) {} }
+  try {
+    const u = new URL(location.href);
+    if (TAB === 'public') u.searchParams.set('tab', 'public'); else u.searchParams.delete('tab');
+    history.replaceState(null, '', u.pathname + u.search + u.hash);
+  } catch (e) {}
+  render(LANG);
+}
 function render(lang){
+  LANG = lang;
   const zh = lang==='zh';
   const rows = RECORDS.filter(function(r){return r.t===lang;});
   const byId = new Map(rows.map(function(r){return [r.j.id, r.j];}));
+  const root=$('#home');
+  root.className=zh?'lang-zh':'lang-en';
+  if (TAB === 'public') {
+    root.innerHTML = publicHtml(rows, zh);
+  } else {
   const fighters = rows.filter(function(r){return r.j.category==='Fighter';}).map(function(r){return r.j;})
     .sort(function(a,b){return String(a.id).localeCompare(String(b.id));});
   const seriesMap = new Map();
@@ -180,9 +320,8 @@ function render(lang){
       + groupHtml(zh?'首领':'Boss', bosses, byId, zh)
       + '</section>';
   });
-  const root=$('#home');
-  root.className=zh?'lang-zh':'lang-en';
   root.innerHTML=out||'<div class="empty">无数据</div>';
+  }
   /* 译名来源圆点（有台账条目才出现）：斗士名 / 称号 / 机制配件名 */
   if (window.BCNSRC) {
     root.querySelectorAll('.tile').forEach(function(a){
@@ -237,6 +376,19 @@ document.getElementById('themeTog').addEventListener('click',function(){setTheme
 setTheme(THEME,false);
 let initial='zh';
 try{ initial=localStorage.getItem('bc-home-lang')||'zh'; }catch(e){}
+/* 初始页签：?tab= 优先，其次 localStorage */
+(function initTab(){
+  let t = null;
+  try { t = new URLSearchParams(location.search).get('tab'); } catch(e) {}
+  if (t !== 'public' && t !== 'fighter') {
+    try { t = localStorage.getItem('bc-home-tab'); } catch(e) {}
+  }
+  TAB = (t === 'public') ? 'public' : 'fighter';
+  syncTabUI();
+})();
+document.querySelectorAll('#modesw button[data-tab]').forEach(function(b){
+  b.addEventListener('click', function(){ setTab(b.getAttribute('data-tab'), true); });
+});
 /* __NSRC__ 由构建脚本注入在 </body> 前：首屏渲染延后到 DOMContentLoaded，圆点才有数据 */
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ render(initial==='en'?'en':'zh'); });
 else render(initial==='en'?'en':'zh');
