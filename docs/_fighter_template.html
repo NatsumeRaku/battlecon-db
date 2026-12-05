@@ -40,6 +40,8 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .blk>h2 .cnt{font-weight:400;color:#5f6875;letter-spacing:0}
 .blk>h2 .rule{flex:1 1 auto;height:1px;background:var(--line)}
 .sub{margin:12px 0 7px;font-size:11px;letter-spacing:.1em;color:#5f6875}
+/* 「立像」沿用 zh 斗士名（BC YouShe）字体 */
+.zh .sub.standup-label{font-family:'BC YouShe',sans-serif;letter-spacing:.04em}
 .sub:first-of-type{margin-top:0}
 .items{display:flex;flex-wrap:wrap;gap:8px}
 .item{flex:1 1 236px;max-width:100%;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;color:inherit;text-decoration:none}
@@ -217,7 +219,7 @@ function render(){
     + blk(ZH?'③ 风格':'3 Styles', orders.Style.length+' 张', items(orders.Style))
     + blk(ZH?'④ 招式':'4 Bases', orders.Base.length+' 张', items(orders.Base))
     + blk(ZH?'⑤ 非卡配件与立像':'5 Tokens & Standups', (orders.NC.length+orders.Stand.length)+' 件',
-        (orders.Stand.length?'<div class="sub">'+esc(ZH?'立像':'Standup')+'</div>'+items(orders.Stand):'')
+        (orders.Stand.length?'<div class="sub standup-label">'+esc(ZH?'立像':'Standup')+'</div>'+items(orders.Stand):'')
         +(orders.NC.length?'<div class="sub">'+esc(ZH?'非卡配件':'Noncard Component')+'</div>'+items(orders.NC):'')
         +((orders.Stand.length||orders.NC.length)?'':'<div class="empty">—</div>')
         +(other.length?'<div class="sub">'+esc(ZH?'其他':'Other')+'</div>'+items(other):''), true)
