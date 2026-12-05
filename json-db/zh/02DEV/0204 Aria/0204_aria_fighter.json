@@ -14,6 +14,7 @@
  "special_mechanic": "Droid/Dampener/Magnetron/Turret/Dampening Droid",
  "full_name": "Aria",
  "title": "Prototype Planestalker",
+ "title_zh": "机械位面行者原型",
  "component_list": [
   "020401b",
   "020404",
