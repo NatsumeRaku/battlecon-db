@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Cause a Clash. Chip 2 if you could not",
-   "text": "<gy-b>展示：</gy-b>引发激斗。若无法引发，则 <i-sb>削命 2</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>触发激斗。若无法触发，则 <i-sb>削命 2</i-sb>。"
   },
   {
    "eid": "e644490",
