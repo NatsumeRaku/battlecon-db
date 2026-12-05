@@ -575,6 +575,7 @@ function emoHtml(h) {
 const RT = {'gy-b':'t-gy','p-b':'t-p','bl-b':'t-bl','r-b':'t-r','o-b':'t-o','g-b':'t-g',
   'b':'t-b','i':'t-i','sb':'t-sbw','i-sb':'t-sb','b-i':'t-bi','s':'t-s',
   'simsun':'t-song','song':'t-song','gray-bg':'t-graybg'};
+const PUB_GROUPS={'01':['基础','Basic'],'02':['乙型','Beta'],'03':['超凡','EX'],'04':['无限','Almighty']};
 const SYM = {'red-diamond':'◇','orange-pentagon':'⬠','yellow-hexagon':'⬡','green-tri-down':'▽','blue-circle':'○',
   'purple-square':'□','green-club':'♣','purple-diamond':'♦','purple-heart':'♥','black-spade':'♠','special-spade':'♠♠',
   'gray-moon':'☾','purple-star':'★','initiative':'▲','star8-alpha':'✳','star8-beta':'✴','stun-shield':'🛡',
@@ -1669,6 +1670,9 @@ function cardHtml(r){
   const upCls='card-up'+(isUB?' flip':'');
   const boxCls='card-box'+(isUA?' left':'');
   const series=(zh&&(j.series_zh||j.series_full_zh))?(j.series_zh||j.series_full_zh):(j.series||'');
+  /* 公共牌（id 00 开头）卡框左下角写所属组，而不是目录名 common bases */
+  const pubGroup=PUB_GROUPS[String(j.id||'').slice(4,6)];
+  const footLeft=(String(j.id||'').startsWith('00')&&pubGroup)?(zh?pubGroup[0]:pubGroup[1]):fighterName(r);
   return '<div class="'+rootCls+(statHtml?' has-stats':'')+'" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card-outid">ID '+esc(j.id||'')+'</div>'
     +'<div class="card">'
@@ -1676,7 +1680,7 @@ function cardHtml(r){
       +(statHtml?'<div class="card-stats">'+statHtml+'</div>':'')
     +'</div>'
     +'<div class="'+boxCls+'">'+box+'</div>'
-    +'<div class="card-foot"><span class="fl">'+esc(fighterName(r))+'</span><span class="fr">'+esc(series)+'</span></div>'
+    +'<div class="card-foot"><span class="fl">'+esc(footLeft)+'</span><span class="fr">'+esc(series)+'</span></div>'
   +'</div></div>';
 }
 
