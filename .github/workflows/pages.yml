@@ -32,6 +32,8 @@ jobs:
           python-version: '3.12'
       - name: Validate json-db against schema
         run: python scripts/validate_json.py --strict
+      - name: Audit official wording (report only)
+        run: python scripts/check_terms.py
       - name: Build index
         run: python _build_index.py
       - uses: actions/configure-pages@v5
