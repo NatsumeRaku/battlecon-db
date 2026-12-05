@@ -23,9 +23,17 @@
   "some of these powerful tricks.",
   "most devastating spells at the correct moment!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "奥莉安娜同时动用原力与她独有的魔力，",
+  "强化攻击，并激活各式独特属性。",
+  "能力的多样性让她难缠又危险，",
+  "但资源有限，",
+  "只够她挑其中几手强力技巧。",
+  "在最该出手的时刻，",
+  "放出最致命的法术！"
+ ],
  "quote_on_box": "\"I shall become the only reality!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“我将成为唯一的现实！”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

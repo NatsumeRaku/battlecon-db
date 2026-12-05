@@ -25,9 +25,18 @@
   "adapting to the situation to constantly surprise",
   "your rival!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "克莱夫拥有各式各样的模块，",
+  "每个模块在激活时都带来独特的优势。",
+  "一旦他被眩晕，",
+  "所有已激活的模块都会失去。",
+  "一边组装终极定制机体，一边留意自保，",
+  "视对手的强项随时调整配置。",
+  "挑最好的工具上场，",
+  "因势而变，让对手永远猜不到你！"
+ ],
  "quote_on_box": "\"I've s till got a lot to learn, but I'm only getting better!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“我还有很多要学，但我只会越来越强！”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

@@ -24,9 +24,17 @@
   "Utilize a different paradigm to overpower and",
   "out-play foes with your own unique set of movements."
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "加尔有一套另类的招式。",
+  "这些招式数值强劲，特殊效果却很少。",
+  "她的特殊效果大多来自风格，",
+  "必须小心调度，",
+  "才能反制对手的战术。",
+  "换一套完全不同的思路，",
+  "用你独特的移动方式压制乃至玩弄敌人。"
+ ],
  "quote_on_box": "\"I walk a path which I alone remember:\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“我走的那条路，只有我一个人记得。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

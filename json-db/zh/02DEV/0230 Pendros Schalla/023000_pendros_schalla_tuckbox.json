@@ -9,7 +9,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "title": "WANDERING DRUID",
- "title_zh": "",
+ "title_zh": "漫游德鲁伊",
  "archetype": "Tactician",
  "level": "Advanced",
  "age": "",
@@ -24,9 +24,17 @@
   "Out fight and out-plan, using the constantly",
   "shifting terrain to your advantage to win!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "潘卓罗斯会放置环境，",
+  "无论敌友，站上去都会得到强力效果。",
+  "他的套牌里备有各种强力的移动与站位手段，",
+  "好让自己掌控位置，",
+  "把这些效果用到极致。",
+  "用不断变化的地形斗智斗勇，",
+  "赢下这场对决！"
+ ],
  "quote_on_box": "\"Don't turn back now-adventure awaits us!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“现在可别回头——冒险正等着我们！”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

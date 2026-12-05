@@ -23,7 +23,13 @@
   "Raise the dead with thunderous heavy metal,",
   "then bury your rivals beneath your zombie hordes!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "沃科的范围音波攻击会在战斗中放出成群僵尸。",
+  "他能驱使这群「观众」围攻对手，",
+  "从每个角度施压。",
+  "以轰鸣的重金属唤起亡者，",
+  "再用尸潮把对手彻底掩埋！"
+ ],
  "quote_on_box": "\"Sorry, but I don't do requests. Especially not for the fans.\"",
  "quote_on_box_zh": "“抱歉，但我从不做请求。尤其对不是我粉丝的人。”",
  "kit_content": [],

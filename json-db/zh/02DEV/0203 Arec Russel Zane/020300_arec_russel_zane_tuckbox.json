@@ -9,7 +9,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "title": "PRODIGAL SORCERER",
- "title_zh": "",
+ "title_zh": "浪子术士",
  "archetype": "Disruptor",
  "level": "Advanced",
  "age": "",
@@ -23,9 +23,16 @@
   "Anticipate your enemies movements, and",
   "counter them preemptively to wear them down!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "艾瑞克以影响标记，",
+  "封住自己与对手最强的效果。",
+  "在恰当的时机封住恰当的效果，",
+  "就能直接瘫掉敌人的战术。",
+  "预判对手的动向，",
+  "抢先反制，把他们一点点拖垮！"
+ ],
  "quote_on_box": "\"Only a true hero such as myself could save In dines from the forces of darkness\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“只有像我这样的真正英雄，才能把因甸斯从黑暗势力手中拯救出来。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

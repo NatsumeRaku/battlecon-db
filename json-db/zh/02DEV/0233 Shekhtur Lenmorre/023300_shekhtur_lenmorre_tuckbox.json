@@ -25,9 +25,16 @@
   "Relentless lychase down and attack opponents,",
   "leaving no opening for escape!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "谢克图尔的诅咒之爪每造成 1 点伤害，都会累积恶意。",
+  "消耗恶意可以提升速度，并接连追击对手。",
+  "但要当心——落空的攻击不产生恶意，",
+  "还会让你的战斗能力大幅受损。",
+  "毫不留情地追击、收割对手，",
+  "不给他们任何逃脱的缝隙！"
+ ],
  "quote_on_box": "“This power was meant for evil but maybe I can use it for good.\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“这份力量本是用来作恶的，但或许我能拿它行善。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

@@ -24,7 +24,14 @@
   "Set the stage, then use your puppets to create a",
   "deadly show for your opponent!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "塔妮丝以操控三具人偶作战，",
+  "她在战场上来回移动，切换自己控制的那一具。",
+  "每具人偶都有各自的性格与特殊效果，",
+  "对手必须时刻提防她变化的能力。",
+  "先搭好舞台，",
+  "再用你的傀儡，为对手上演一出致命的戏！"
+ ],
  "quote_on_box": "\"Will you be a star on tonight's stage, or just another extra?”",
  "quote_on_box_zh": "“你会成为今晚舞台上的明星，抑或只是另一个临时演员？”",
  "kit_content": [],

@@ -21,9 +21,16 @@
   "is stunned, her Concentration is disrupted, so judicious play is key to victory.",
   "Sustain your concentration and overpower opponents with game-changing spells!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "玛梅莉是强大的施法者，会不断累积专注。",
+  "她可以用风格消耗专注，随时打出极强的效果。",
+  "一旦被眩晕，专注便会被打断，",
+  "所以审慎取舍才是取胜之道。",
+  "稳住你的专注，",
+  "以扭转战局的法术压垮对手！"
+ ],
  "quote_on_box": "\"I fight today for the promise of peace tomorrow.\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“我今天战斗，是为了明天和平的承诺。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

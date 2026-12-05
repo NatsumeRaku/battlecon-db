@@ -9,7 +9,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "title": "GRAND MARSHAL OF THE PLANE STALKERS",
- "title_zh": "",
+ "title_zh": "位面行者大元帅",
  "archetype": "Tactician",
  "level": "Advanced",
  "age": "",
@@ -24,9 +24,18 @@
   "Bend space to your advantage and befuddle",
   "foes as you wreck havoc from afar!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "凯特琳能制造虫洞，",
+  "改变她与对手之间的距离，",
+  "还能阻碍对手移动。",
+  "作为专精的游侠，",
+  "她必须不断调整自己与对手的位置，",
+  "才能用出最强的攻击。",
+  "让空间为你弯折，把敌人耍得团团转，",
+  "再从远处倾泻火力！"
+ ],
  "quote_on_box": "\"No forces in this universe are stronger than discipline and resolve.\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“这个宇宙里，没有哪种力量比纪律与决心更强。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

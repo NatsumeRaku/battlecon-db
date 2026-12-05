@@ -9,7 +9,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "title": "THE COLLECTOR",
- "title_zh": "",
+ "title_zh": "收藏家",
  "archetype": "Tinkerer",
  "level": "Advanced",
  "age": "",
@@ -23,9 +23,16 @@
   "resist their strengths.",
   "By customizing to suit the needs of the situation, you can overcome any enemy!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "安德伯特完全可定制，",
+  "拥有海量的风格、招式与特技可供选择。",
+  "把这些牌组合起来，打造你的终极斗士，",
+  "专攻对手的弱点，或抵挡他们的强项。",
+  "依局势需要随时改装，",
+  "任何敌人都能被你克服！"
+ ],
  "quote_on_box": "\"Just hand it over and make both of our lives a little bit easier, won'tyou?\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“乖乖交出来，让咱们俩都省点事，行不行？”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

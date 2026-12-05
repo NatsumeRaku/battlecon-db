@@ -23,7 +23,16 @@
   "yourself as your opponents.",
   "Charge fearlessly into the fray with overpowering force to quickly execute foes!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "克林海德的刺激剂能瞬间拉高他的数值，",
+  "此后还会持续提供加成，",
+  "代价则是自己的生命。",
+  "谨慎挑选可用的刺激剂，",
+  "强化自己的攻击、挡住对手的攻势，",
+  "否则你伤自己不比伤敌人轻。",
+  "无所畏惧地冲入战场，",
+  "以压倒之力速斩敌手！"
+ ],
  "quote_on_box": "\"This is going to hurt you more than it hurts me.\"",
  "quote_on_box_zh": "“这对你的伤害更甚于它对我的伤害。”",
  "kit_content": [],

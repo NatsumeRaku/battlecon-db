@@ -24,9 +24,17 @@
   "Trade blows with your opponent to pour out",
   "divine wrath and destroy them utterly!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "米哈伊尔那些强得离谱的风格，",
+  "被封印在他的标记之下，",
+  "必须先取得标记才能释放威力。",
+  "每当他受到伤害，就能取回这些标记，",
+  "再次动用这股可怖的力量。",
+  "与对手对拼交换打击，",
+  "倾泻神怒，将他彻底毁灭！"
+ ],
  "quote_on_box": "\"Through all adversity, let us stand together as one!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“无论多少逆境，让我们合而为一、并肩而立！”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

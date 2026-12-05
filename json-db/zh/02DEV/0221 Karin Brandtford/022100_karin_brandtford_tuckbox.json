@@ -22,9 +22,14 @@
   "Tear through your rivals'defenses in a furious",
   "assault from all sides!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "卡琳与她的狼伴雅格并肩作战。",
+  "雅格在战场上不停游走，",
+  "为她的攻击追加威力，并妨碍对手移动。",
+  "从四面八方发起猛攻，撕开对手的防线！"
+ ],
  "quote_on_box": "\"The time has come to hunt.\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“狩猎的时候到了。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

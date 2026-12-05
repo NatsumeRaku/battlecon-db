@@ -25,9 +25,18 @@
   "through a combination of superior range and",
   "strength!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "奥塔维娅靠重型步枪与赛博义体，",
+  "在近身与远程都能有效作战。",
+  "只要能算准敌人的精确速度，",
+  "她就能破坏对方的攻击，抢先出手。",
+  "借此逼对手放弃最强的打法，",
+  "或惩罚他们暴露出来的破绽。",
+  "锁定敌人，",
+  "以射程与力量的双重优势将他们击落！"
+ ],
  "quote_on_box": "\"You're just another target.\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“你不过是又一个目标。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

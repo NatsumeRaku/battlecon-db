@@ -24,7 +24,15 @@
   "Use your unorthodox reach and uncanny tricks",
   "to zone out and shutdown foes!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "凯可以消耗凝胶来延伸触达，",
+  "用掉有限的存量，",
+  "换取非常规距离上的攻击威胁。",
+  "只有在场上移动，才能收回失去的凝胶，",
+  "恢复全部能力。",
+  "用不合常理的射程与诡异手段，",
+  "把对手封死在外！"
+ ],
  "quote_on_box": "“Nice to meet you!Put it there, buddy!”",
  "quote_on_box_zh": "“很高兴见到你！把它放那儿就好，老兄！”",
  "kit_content": [],

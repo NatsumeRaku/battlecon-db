@@ -24,7 +24,15 @@
   "Manage your Threat Level and capitalize on",
   "your high and low-power beats to overpower foes!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "塞萨每回合都会累积威胁。",
+  "威胁越高，他的威力与防御越强，",
+  "逐渐变得势不可挡。",
+  "可一旦威胁涨得过猛，",
+  "就会跌回零点，还要白白少打一回合。",
+  "管好你的威胁等级，",
+  "在高峰与低谷之间切换，压垮敌人！"
+ ],
  "quote_on_box": "\"I stand sentinel.\"",
  "quote_on_box_zh": "“我来守夜。”",
  "kit_content": [],

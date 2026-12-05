@@ -23,9 +23,17 @@
   "Protect your limited masks and overpower foes",
   "with your deadly magic!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "拜伦脆弱的生命与假面相连，",
+  "每受一次伤害就会消耗一张。",
+  "避开对手的反击，",
+  "快速在战场上周旋，",
+  "在远处倾泻强力法术，予敌重创。",
+  "守住有限的假面，",
+  "以夺命的魔法压垮敌人！"
+ ],
  "quote_on_box": "\"The time of my ascension has come at last!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“我登神的时刻终于到了！”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

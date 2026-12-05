@@ -22,9 +22,17 @@
   "Dare your opponents to fight you face-to-face,",
   "and shatter their resolve!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "阿德婕娜不断累积石化，",
+  "这份力量既强化她的能力，",
+  "也能让她瞬间击倒敌人。",
+  "石化越深，你的风格就越致命，",
+  "如滚雪球般再也停不下来。",
+  "逼对手与你正面相搏，",
+  "粉碎他们的意志！"
+ ],
  "quote_on_box": "\"You'll make a fine statue to add tomy collection!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“你会成为我收藏里一尊出色的雕像！”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

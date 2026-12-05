@@ -25,7 +25,15 @@
   "Choose the right familiars and build a deadly",
   "menagerie to overwhelm your foes!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "莱珊德拉能召唤强大的使魔，",
+  "它们提供数值加成与一次性效果。",
+  "伤害敌人或牺牲自己的生命来召唤使魔，",
+  "再决定是让它们留在场上持续供给，",
+  "还是把它们牺牲掉，换取眼前的野心。",
+  "挑对使魔，凑出一座致命动物园，",
+  "淹没你的敌人！"
+ ],
  "quote_on_box": "\"By blood, let our pact be fulfilled.",
  "quote_on_box_zh": "“以血为媒，履行吾等的契约……”",
  "kit_content": [],

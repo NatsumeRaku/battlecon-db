@@ -9,7 +9,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "title": "THE ANCIENT AT THE GATE",
- "title_zh": "",
+ "title_zh": "门之古者",
  "archetype": "Slugger",
  "level": "Advanced",
  "age": "",
@@ -24,9 +24,16 @@
   "Change the game and force opponents to fight",
   "on your terms with your constantly shifting powers!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "亚克萨斯的位面会改写规则，",
+  "大幅改变他自己、乃至双方的能力。",
+  "但每个位面都有寿命，",
+  "它的崩塌必须掐准时机，为你所用。",
+  "不断改换规则与力量，",
+  "逼对手按你的规则作战！"
+ ],
  "quote_on_box": "\"Behold the confluence of worlds.\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“看吧，这就是诸界的交汇。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

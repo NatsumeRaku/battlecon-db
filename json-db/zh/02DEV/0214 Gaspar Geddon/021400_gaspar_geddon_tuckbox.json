@@ -22,9 +22,16 @@
   "tics impossible for a single fighter.",
   "Combine forces with your mirror image to unleash mayhem on the battlefield!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "加斯帕以克隆体协同作战，",
+  "它会自行攻击，如同多出的一名同伴。",
+  "借克隆体与自己连招、",
+  "包抄敌人，",
+  "用单人打不出的战术制造混乱。",
+  "与镜中的自己合力，让战场彻底失控！"
+ ],
  "quote_on_box": "\"We will not all disappear.. but we will all be changed.\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“我们不会全都消失……但我们都会改变。”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

@@ -21,9 +21,17 @@
   "Face foes head-on, and s how them the relentless power of the divinities!",
   "SUCCESSOR TO SAINT KEL BRAN"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "埃力格每次受伤都会积累报仇。",
+  "报仇可在之后回合用来强化防御，",
+  "为韧性提供强大加成。",
+  "他最擅长在多回合里与对手硬碰硬地交换打击。",
+  "直面敌人，",
+  "让他们见识神祇无穷的力量！",
+  "圣凯尔·布兰的继承者"
+ ],
  "quote_on_box": "\"Who is worthy to stand and face me?\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“谁配站在我面前与我一战？”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

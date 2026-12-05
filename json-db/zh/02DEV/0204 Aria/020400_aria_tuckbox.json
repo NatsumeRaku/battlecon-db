@@ -25,9 +25,18 @@
   "Gate in your combat platform and tear foes",
   "apart with superior technology!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "咏叹以召唤无人机作战，",
+  "每架无人机都有不同的战斗功能，",
+  "或助她，或扰敌。",
+  "这些无人机很难挪动，",
+  "因此她必须围绕它们的站位，",
+  "以及对手的打法精心布局。",
+  "用跃迁把你的战斗平台送进场，",
+  "以压倒性的科技撕碎敌人！"
+ ],
  "quote_on_box": "\"'m ready for action!How does this thing work again?",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“我准备好行动了！话说这东西到底是怎么用来着？”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

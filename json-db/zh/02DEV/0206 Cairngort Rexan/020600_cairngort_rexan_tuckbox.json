@@ -24,9 +24,16 @@
   "curse, or tactically outmaneuver those who respect",
   "it!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "雷克桑的诅咒会随他受到的攻击而滋长。",
+  "对手唯有牺牲自身的力量，",
+  "才能赶在诅咒压垮他们之前将其驱散。",
+  "抓住他们虚弱的瞬间加以惩治。",
+  "以诅咒之重压垮傲慢的对手，",
+  "或用战术把他们绕得晕头转向！"
+ ],
  "quote_on_box": "\"Countrymen, together once again we stand and shout‘we will not be left behind!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“同胞们，我们再次并肩而立，高声呐喊：‘我们绝不被抛在后面！’”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

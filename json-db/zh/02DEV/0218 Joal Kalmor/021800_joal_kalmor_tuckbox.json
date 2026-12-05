@@ -25,7 +25,15 @@
   "Choose the right weapons to break your rivals'",
   "strategy, and go infor the kill!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "乔尔囤着一批额外招式，",
+  "可自由混搭，组成自己的定制套牌。",
+  "这些猎人的特制工具每次命中都会留下余韵。",
+  "借它们的独到之处，",
+  "顺应对手的强项与弱点。",
+  "挑对武器，瓦解对手的战法，",
+  "再给他致命一击！"
+ ],
  "quote_on_box": "\"A true hunter respects both his weapons and his quarry.\"",
  "quote_on_box_zh": "“一个真正的猎人既尊重他的武器也尊重他的猎物。”",
  "kit_content": [],

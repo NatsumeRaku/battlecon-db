@@ -9,7 +9,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "title": "DEADLY GENIUS",
- "title_zh": "",
+ "title_zh": "致命天才",
  "archetype": "Tactician",
  "level": "Advanced",
  "age": "",
@@ -23,9 +23,17 @@
   "Predict your opponent'smovements and punish them, sending foes into a spiral of paralyzing",
   "fear!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "马兰德克斯能布下陷阱，",
+  "依对手在回合中的移动触发。",
+  "每种陷阱效果不同，威胁的区域也不同。",
+  "预判对手的意图、逼他出手，",
+  "就能布出让人无处可逃的杀局。",
+  "算准对手的每一步并加以惩罚，",
+  "让恐惧一点点攫住他！"
+ ],
  "quote_on_box": "\"You simpleton! Can't you see that I've already won?\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“你这蠢货！还看不出我已经赢了吗？”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }

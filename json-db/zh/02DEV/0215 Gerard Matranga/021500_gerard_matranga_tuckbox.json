@@ -23,7 +23,13 @@
   "Manage your money and customize your team",
   "of me rcs to capitalize on rivals'weaknesses!"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "杰拉德在战斗中累积金币，",
+  "再用金币雇佣各色佣兵。",
+  "这些佣兵每回合为他提供加成或额外伤害。",
+  "管好你的钱袋，",
+  "按对手的弱点调配你的佣兵阵容！"
+ ],
  "quote_on_box": "\"One way or another, I'll get my due.",
  "quote_on_box_zh": "“无论用什么方法，我都会拿到我应得的…”",
  "kit_content": [],

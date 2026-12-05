@@ -26,9 +26,19 @@
   "the day!",
   "ARTIFICEREXTRAORDINAIRE"
  ],
- "intro_zh": [],
+ "intro_zh": [
+  "露妮卡拥有一整套强力神器，",
+  "不断为她的数值提供加成。",
+  "一旦受伤，神器便会失灵，",
+  "必须修复后才能重新上线，",
+  "继续支撑她的战法。",
+  "精心打理你的装备，",
+  "把你的独有优势与更高的数值发挥到极致，",
+  "赢下这一天！",
+  "非凡工匠"
+ ],
  "quote_on_box": "“Challenge me if you like, but I'm warning you: I always win!\"",
- "quote_on_box_zh": "",
+ "quote_on_box_zh": "“想挑战就尽管来，但我警告你：我从没输过！”",
  "kit_content": [],
  "source": "官方实卡(TTS图包)"
 }
