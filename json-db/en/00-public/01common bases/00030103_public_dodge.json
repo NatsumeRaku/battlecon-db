@@ -14,14 +14,14 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "ThisattackdoesnothitOpponents.",
-   "text": "ThisattackdoesnothitOpponents."
+   "effect": "This attack does not hit Opponents.",
+   "text": "This attack does not hit Opponents."
   },
   {
    "timing": "Start",
    "condition": "",
-   "effect": "Start: AdvanceorRetreat 1-3.If youmovedpasttheOpponent, avoidtheOpponent's attack.",
-   "text": "Start: AdvanceorRetreat 1-3.If youmovedpasttheOpponent, avoidtheOpponent's attack."
+   "effect": "<g-b>Start:</g-b> Advance or Retreat 1-3. If you moved past the Opponent, avoid the Opponent's attack.",
+   "text": "<g-b>Start:</g-b> Advance or Retreat 1-3. If you moved past the Opponent, avoid the Opponent's attack."
   }
  ],
  "source": "Official Card (TTS Mod)"

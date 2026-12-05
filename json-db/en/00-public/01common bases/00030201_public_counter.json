@@ -14,14 +14,14 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "Armorl",
-   "text": "Armorl"
+   "effect": "<b>Armor 1</b>.",
+   "text": "<b>Armor 1</b>."
   },
   {
    "timing": "Before",
    "condition": "",
-   "effect": "Before: Advance 1-2.",
-   "text": "Before: Advance 1-2."
+   "effect": "<bl-b>Before:</bl-b> Advance 1-2.",
+   "text": "<bl-b>Before:</bl-b> Advance 1-2."
   }
  ],
  "source": "Official Card (TTS Mod)"

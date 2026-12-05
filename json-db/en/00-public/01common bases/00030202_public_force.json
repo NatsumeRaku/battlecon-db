@@ -14,14 +14,14 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "IgnoreGuard",
-   "text": "IgnoreGuard"
+   "effect": "<b>Ignore Guard</b>.",
+   "text": "<b>Ignore Guard</b>."
   },
   {
    "timing": "Start",
    "condition": "",
-   "effect": "Start: Advance 1-2",
-   "text": "Start: Advance 1-2"
+   "effect": "<g-b>Start:</g-b> Advance 1-2.",
+   "text": "<g-b>Start:</g-b> Advance 1-2."
   }
  ],
  "source": "Official Card (TTS Mod)"

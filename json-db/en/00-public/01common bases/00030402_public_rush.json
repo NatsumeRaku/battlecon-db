@@ -14,8 +14,8 @@
   {
    "timing": "Before",
    "condition": "",
-   "effect": "Before: Advance 1-4",
-   "text": "Before: Advance 1-4"
+   "effect": "<bl-b>Before:</bl-b> Advance 1-4.",
+   "text": "<bl-b>Before:</bl-b> Advance 1-4."
   }
  ],
  "source": "Official Card (TTS Mod)"

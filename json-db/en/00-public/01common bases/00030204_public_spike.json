@@ -14,14 +14,14 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "Ignore Guard,IgnoreArmor",
-   "text": "Ignore Guard,IgnoreArmor"
+   "effect": "<b>Ignore Guard</b>, <b>Ignore Armor</b>.",
+   "text": "<b>Ignore Guard</b>, <b>Ignore Armor</b>."
   },
   {
    "timing": "Start",
    "condition": "",
-   "effect": "Start: AdvanceorRetreat 1.",
-   "text": "Start: AdvanceorRetreat 1."
+   "effect": "<g-b>Start:</g-b> Advance or Retreat 1.",
+   "text": "<g-b>Start:</g-b> Advance or Retreat 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

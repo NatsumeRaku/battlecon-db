@@ -14,8 +14,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "Hit: Push orPull 1-2.Inflict 3 damage on each otherfighter adjacent to the Opponent.",
-   "text": "Hit: Push orPull 1-2.Inflict 3 damage on each otherfighter adjacent to the Opponent."
+   "effect": "<r-b>Hit:</r-b> Push or Pull 1-2. Inflict 3 damage on each other fighter adjacent to the Opponent.",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1-2. Inflict 3 damage on each other fighter adjacent to the Opponent."
   }
  ],
  "source": "Official Card (TTS Mod)"

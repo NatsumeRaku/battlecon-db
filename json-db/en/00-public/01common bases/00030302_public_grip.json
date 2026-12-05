@@ -14,14 +14,14 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "Hit: Push orPull 1",
-   "text": "Hit: Push orPull 1"
+   "effect": "<r-b>Hit:</r-b> Push or Pull 1.",
+   "text": "<r-b>Hit:</r-b> Push or Pull 1."
   },
   {
    "timing": "After",
    "condition": "",
-   "effect": "After: AdvanceorRetreat 1.",
-   "text": "After: AdvanceorRetreat 1."
+   "effect": "<bl-b>After:</bl-b> Advance or Retreat 1.",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

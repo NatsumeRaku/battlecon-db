@@ -14,14 +14,14 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "Multi-Attack: Hitseachfighter insidetherangeindividually.)",
-   "text": "Multi-Attack: Hitseachfighter insidetherangeindividually.)"
+   "effect": "(Multi-Attack: Hit each fighter inside the range individually.)",
+   "text": "(Multi-Attack: Hit each fighter inside the range individually.)"
   },
   {
    "timing": "After",
    "condition": "",
-   "effect": "After: Advance orRetreat 1.",
-   "text": "After: Advance orRetreat 1."
+   "effect": "<bl-b>After:</bl-b> Advance or Retreat 1.",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -14,8 +14,8 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "Start: Retreat 1-2.",
-   "text": "Start: Retreat 1-2."
+   "effect": "<g-b>Start:</g-b> Retreat 1-2.",
+   "text": "<g-b>Start:</g-b> Retreat 1-2."
   }
  ],
  "source": "Official Card (TTS Mod)"

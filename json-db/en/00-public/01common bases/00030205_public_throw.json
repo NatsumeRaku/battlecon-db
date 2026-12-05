@@ -14,8 +14,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "Hit: Push 1 orPull 2",
-   "text": "Hit: Push 1 orPull 2"
+   "effect": "<r-b>Hit:</r-b> Push 1 or Pull 2.",
+   "text": "<r-b>Hit:</r-b> Push 1 or Pull 2."
   }
  ],
  "source": "Official Card (TTS Mod)"
