@@ -291,6 +291,8 @@ body.edit-mode .ed-seg .sym{user-select:none}
 .ed-bar input{background:#0b0e13;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:5px 8px;font-size:12px}
 .ed-bar input.src{flex:1;min-width:180px}
 .ed-bar .ed-note{color:var(--dim);font-size:11px;margin-top:5px}
+/* emoji 模式：符号不继承斜/粗，统一素色等宽表情字 */
+.emo{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji","Segoe UI Symbol",sans-serif;font-style:normal;font-weight:400;letter-spacing:0}
 </style>
 </head>
 <body>
@@ -299,6 +301,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <button id="fltTog" class="flt-tog" title="toggle filters">&#8801;</button>
   <button id="editTog" class="ltog" title="编辑模式（仅 zh 中文层）">&#9998;</button>
   <button id="tplTog" class="ltog" title="模板模式">&#9638;</button>
+  <button id="emoTog" class="ltog" title="emoji 模式">&#128512;</button>
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
   <a href="review.html" title="查看所有修正与建议" style="font-size:12px;color:var(--dim);text-decoration:none;white-space:nowrap">修正审核</a>
   <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
@@ -321,8 +324,10 @@ for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).
 const $ = s => document.querySelector(s);
 /* ===== 编辑模式：仅 zh 中文层，补丁经 GitHub Issue 提交 ===== */
 let EDIT = localStorage.getItem('bcedit') === '1';
-/* 模板模式：开启时 Style 卡走 PSD 模板渲染；关闭时沿用旧卡面渲染 */
-let TPL = localStorage.getItem('bctpl') !== '0';
+/* 模板模式：开启时 Style 卡走 PSD 模板渲染；关闭时沿用旧卡面渲染（默认关） */
+let TPL = localStorage.getItem('bctpl') === '1';
+/* emoji 模式：仅 zh 树详情页规则文本符号化；与模板模式互斥，默认关 */
+let EMO = localStorage.getItem('bcemoji') === '1';
 const EDIT_KEYS = ['name_zh', 'full_name_zh', 'title', 'title_zh', 'flavor', 'special_mechanic_zh'];
 const isEditKey = k => EDIT_KEYS.indexOf(k) >= 0 || /^effects(\.|$)/.test(String(k));
 function getPath(o, p) { let x = o; for (const k of String(p).split('.')) { if (x == null) return undefined; x = x[k]; } return x; }
@@ -338,6 +343,35 @@ const hl = (s, terms) => {
   return h;
 };
 
+/* ===== emoji 模式：zh 规则文本 → 符号速记（纯展示层，存储层不动）
+   顺序敏感：长词先于短词（无视护甲→护甲、眩晕免疫→眩晕、受到削命→削命、前进或后退→前进）
+   🎰 只吃「投注」时点（后面跟冒号/逗号/结尾），不动「投注 1 生命」这类投注动作；限定/对手前缀保留 */
+const EMO_RULES = [
+  [/无视护甲/g, '❌🛡'], [/无视韧性/g, '❌🪖'], [/眩晕免疫/g, '💫'],
+  [/受到削命\s*(\d+)/g, '-$1💔'],
+  [/前进或后退\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '↔$1'],
+  [/推动或拉动\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '⇔$1'],
+  [/前进\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '→$1'],
+  [/后退\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '←$1'],
+  [/推动\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '⇒$1'],
+  [/拉动\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '⇐$1'],
+  [/逼近\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '⮕$1'],
+  [/护甲\s*(\d+)/g, '$1🛡'], [/削命\s*(\d+)/g, '-$1❤️'],
+  [/([+-]\d+)\s*威力/g, '$1🗡'], [/([+-]\d+)\s*距离/g, '$1🏹'],
+  [/([+-]\d+)\s*速度/g, '$1💨'], [/([+-]\d+)\s*韧性/g, '$1🪖'],
+  [/威力\s*(\d+(?:\s*[-~]\s*\d+)?)/g, '$1🗡'], [/距离\s*(\d+(?:\s*[-~]\s*\d+)?)/g, '$1🏹'],
+  [/速度\s*(\d+(?:\s*[-~]\s*\d+)?)/g, '$1💨'], [/韧性\s*(\d+(?:\s*[-~]\s*\d+)?)/g, '$1🪖'],
+  [/威力/g, '🗡'], [/距离/g, '🏹'], [/速度/g, '💨'], [/韧性/g, '🪖'],
+  [/(\d+)\s*护甲/g, '$1🛡'], [/护甲/g, '🛡'],
+  [/眩晕/g, '🌀'], [/可选/g, '⭕'], [/瞬移/g, '🛸'],
+  [/初始设置/g, '🕛'], [/投注(?=\s*[：:，,]|$)/g, '🎰'], [/展示/g, '🕑'], [/开始/g, '🕒'],
+  [/前置/g, '🕓'], [/命中/g, '🕔'], [/伤害/g, '🕖'], [/后置/g, '🕗'], [/结束/g, '🕘'], [/循环/g, '🕙'],
+];
+const EMO_ONE = /([❌🛡🪖🗡🏹💨💫🌀❤💔⭕🛸🎰🕛🕑🕒🕓🕔🕖🕗🕘🕙↔⇔→←⇒⇐⮕]\uFE0F?)/g;
+function emoHtml(h) {
+  for (const [re, rep] of EMO_RULES) h = h.replace(re, rep);
+  return h.replace(EMO_ONE, '<span class="emo">$1</span>');
+}
 const RT = {'gy-b':'t-gy','p-b':'t-p','bl-b':'t-bl','r-b':'t-r','o-b':'t-o','g-b':'t-g',
   'b':'t-b','i':'t-i','sb':'t-sbw','i-sb':'t-sb','b-i':'t-bi','s':'t-s',
   'simsun':'t-song','song':'t-song','gray-bg':'t-graybg'};
@@ -362,12 +396,15 @@ const tzc = t => {
 };
 
 // 存储层标签渲染：格式标签转样式（含彩色粗体/斜体/加粗/半粗/删除线），符号标签转符号，其余文本转义
-function rt(s, terms) {
+function rt(s, terms, emo) {
   s = String(s == null ? '' : s);
   const open = [];
   let out = '', i = 0, m;
   const re = /<(\/?)([a-z0-9-]+)>/g;
-  const txt = x => (terms && terms.length) ? hl(x, terms) : esc(x);
+  const txt = x => {
+    let h = (terms && terms.length) ? hl(x, terms) : esc(x);
+    return emo ? emoHtml(h) : h;
+  };
   while ((m = re.exec(s))) {
     out += txt(s.slice(i, m.index));
     const close = m[1] === '/', n = m[2];
@@ -590,6 +627,7 @@ function render() {
 function effBlock(j, terms, opt) {
   const e = j.effects; const out = [];
   const ed = !!(opt && opt.edit), prefix = (opt && opt.prefix) || 'effects';
+  const emo = !!(opt && opt.emo), emoTz = s => (emo ? emoHtml(esc(s)) : esc(s));
   const edAttr = p => (ed && isEditKey(p) ? ' data-edit-key="' + esc(p) + '"' : '');
   // 同一句被判成多条（effect 拆分自同一 text）时只渲染一次，避免详情里重复两遍
   const seen = Object.create(null);
@@ -598,7 +636,7 @@ function effBlock(j, terms, opt) {
     const k = key(o);
     if (seen[k]) return;
     seen[k] = 1;
-    if (typeof o === 'string') { out.push('<div class="eff"><div class="tx"' + edAttr(path) + '>' + rt(o, terms) + '</div></div>'); return; }
+    if (typeof o === 'string') { out.push('<div class="eff"><div class="tx"' + edAttr(path) + '>' + rt(o, terms, emo) + '</div></div>'); return; }
     if (!o || typeof o !== 'object') return;
     const tm = [tz(o.timing), o.condition].filter(Boolean).join('，');
     const bg = BGC[o.background] || '';
@@ -612,12 +650,12 @@ function effBlock(j, terms, opt) {
       || (head && plain.indexOf(head) === 0)
       || (stem && low.indexOf(stem.toLowerCase()) >= 0 && low.indexOf(stem.toLowerCase()) < 16);
     const showTm = tm && !hasHead;
-    out.push('<div class="eff' + (bg ? ' ' + bg : '') + '">' + (showTm ? '<div class="' + tmCls(o.timing) + '">' + esc(tz(o.timing)) + (o.condition ? '，' + rt(o.condition, terms) : '') + '</div>' : '')
-      + '<div class="tx"' + edAttr(path) + '>' + rt(o.text || o.effect || '', terms) + '</div></div>');
+    out.push('<div class="eff' + (bg ? ' ' + bg : '') + '">' + (showTm ? '<div class="' + tmCls(o.timing) + '">' + emoTz(tz(o.timing)) + (o.condition ? '，' + rt(o.condition, terms, emo) : '') + '</div>' : '')
+      + '<div class="tx"' + edAttr(path) + '>' + rt(o.text || o.effect || '', terms, emo) + '</div></div>');
   };
   if (Array.isArray(e)) e.forEach((o, i) => mk(o, prefix + '.' + i + (typeof o === 'string' ? '' : '.text')));
   else if (e && typeof e === 'object') for (const k in e) {
-    out.push('<div class="' + tmCls(k) + '">' + esc(tz(k)) + '</div>');
+    out.push('<div class="' + tmCls(k) + '">' + emoTz(tz(k)) + '</div>');
     const v = e[k];
     Array.isArray(v) ? v.forEach((o, i) => mk(o, prefix + '.' + k + '.' + i + (typeof o === 'string' ? '' : '.text')))
       : mk(v, prefix + '.' + k + (typeof v === 'string' ? '' : '.text'));
@@ -752,6 +790,7 @@ function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
   if(TPL && j.category==='Style') return styleCardHtml(r, terms, zh);
   const ed=EDIT&&zh;
+  const emo=EMO && r.t==='zh' && !ed;   // emoji 模式仅 zh 树、且编辑态下关（避免污染切分偏移）
   const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
   const enName=(zh&&j.name_zh&&j.name)?j.name:'';
   const title=(zh&&j.title_zh)?j.title_zh:j.title;
@@ -781,7 +820,7 @@ function cardHtml(r){
   else if(isFB){ box=(compListHtml(r,terms)||'<div class="flavor">\u2014</div>')
     +'<div class="fighter-center"><div class="fc-name"'+(ed&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+'</div>'
     +(title?'<div class="fc-title"'+(ed?(j.title_zh?' data-edit-key="title_zh"':(j.title?' data-edit-key="title"':'')):'')+'>'+rt(title,terms)+'</div>':'')+'</div>'; }
-  else { box=effBlock(j,terms,{edit:ed,prefix:'effects'}); if(!box) box=j.flavor?('<div class="flavor"'+(ed?' data-edit-key="flavor"':'')+'>'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
+  else { box=effBlock(j,terms,{edit:ed,prefix:'effects',emo:emo}); if(!box) box=j.flavor?('<div class="flavor"'+(ed?' data-edit-key="flavor"':'')+'>'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
   const nameSpan='<span class="card-name"'+(ed&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
   let idrow;
   if(isFB){
@@ -1014,10 +1053,10 @@ function detail(r) {
     + '<div style="margin-bottom:10px">' + ['series', 'category', 'level'].map(k => j[k] ? '<span class="pill">' + esc(j[k]) + '</span>' : '').join('') + '</div>'
     + (kv.length ? '<table class="kv">' + kv.map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
     + (j.stats && Object.keys(j.stats).length ? '<table class="kv">' + Object.entries(j.stats).map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
-    + effBlock(j, terms, {edit: EDIT && r.t === 'zh', prefix: 'effects'})
+    + effBlock(j, terms, {edit: EDIT && r.t === 'zh', prefix: 'effects', emo: EMO && r.t === 'zh' && !EDIT})
     + peers.map(p => '<div class="cmp"><b>' + esc(p.t) + '</b> ' + esc(p.j.name_zh || p.j.name || '') + ' <span style="opacity:.6">' + esc(p.p) + '</span>'
         + (p.j.flavor ? '<div style="margin-top:4px">' + rt(p.j.flavor, terms) + '</div>' : '')
-        + '<div style="margin-top:4px">' + effBlock(p.j, terms) + '</div></div>').join('')
+        + '<div style="margin-top:4px">' + effBlock(p.j, terms, {emo: EMO && p.t === 'zh' && !EDIT}) + '</div></div>').join('')
     + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
   markEditable($('#detail'), r);
   applyWrap($('#detail'), r.t !== 'en');
@@ -1076,9 +1115,22 @@ function syncTplTog(){
   b.title = TPL ? '模板模式：开（Style 卡按 PSD 模板渲染，点击关闭）' : '模板模式：关（沿用旧卡面，点击开启 PSD 模板）';
   b.innerHTML = '&#9638;';
 }
+/* emoji 模式与模板模式互斥：任一开启即关另一（三种形态：都关 / 只模板 / 只 emoji） */
+function persistModes(){ localStorage.setItem('bctpl', TPL ? '1' : '0'); localStorage.setItem('bcemoji', EMO ? '1' : '0'); }
+function syncEmoTog(){
+  const b = $('#emoTog'); if (!b) return;
+  b.classList.toggle('on', EMO);
+  b.title = EMO ? 'emoji 模式：开（zh 规则文本符号化，点击关闭）' : 'emoji 模式：关（点击开启；与模板模式互斥）';
+  b.innerHTML = '&#128512;';
+}
 $('#tplTog').addEventListener('click', () => {
-  TPL = !TPL; localStorage.setItem('bctpl', TPL ? '1' : '0');
-  syncTplTog();
+  TPL = !TPL; if (TPL) EMO = false;
+  persistModes(); syncTplTog(); syncEmoTog();
+  if (sel >= 0 && hits[sel]) detail(hits[sel]);
+});
+$('#emoTog').addEventListener('click', () => {
+  EMO = !EMO; if (EMO) TPL = false;
+  persistModes(); syncTplTog(); syncEmoTog();
   if (sel >= 0 && hits[sel]) detail(hits[sel]);
 });
 $('#q').addEventListener('input', () => { sel = -1; search(); });
@@ -1116,7 +1168,8 @@ document.addEventListener('mouseup', e => {
 document.body.classList.toggle('edit-mode', EDIT);
 $('#editTog').classList.toggle('on', EDIT);
 $('#editTog').innerHTML = EDIT ? '&#10003;' : '&#9998;';
-syncTplTog();
+if (EMO && TPL) { EMO = false; persistModes(); }   // 旧缓存可能两个都开：收敛为模板优先
+syncTplTog(); syncEmoTog();
 
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitStyleText($('#detail')); });
 let _fitTimer = 0;
