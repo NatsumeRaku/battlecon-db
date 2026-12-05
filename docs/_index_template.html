@@ -722,6 +722,8 @@ function fighterName(r){
 // 数值栏顺序与配色：range 蓝 / power 红 / priority 黄 / guard 绿
 // 数值栏：en 全称 / zh 中文全称；range 蓝 / power 红 / priority 黄 / guard 绿
 const STAT_ORD=[['range',['RANGE','距离'],'sc-blue'],['power',['POWER','威力'],'sc-red'],['priority',['PRIORITY','速度'],'sc-gold'],['guard',['GUARD','韧性'],'sc-green']];
+/* emoji 模式：stats 四栏标签同样换图标（仅标准卡片视图，PSD 模板卡面不换） */
+const EMO_STAT={range:'🏹',power:'🗡',priority:'💨',guard:'🪖'};
 /* ===== Style 卡新卡面（zh/en 共用）：正模板 1504×2106 分层定位，cqw 随卡宽缩放 ===== */
 /* crest 颜色取角标 PNG 中央区域平均色（避开深色描边）；用于背景斜纹着色。色卡层名 f2d38a 等是时点文字色 */
 const SC_CREST={
@@ -835,7 +837,8 @@ function cardHtml(r){
   let statHtml='';
   for(const o of STAT_ORD){ const k=o[0]; if(k in st){ used[k]=1;
     const lab=Array.isArray(o[1])?(zh?o[1][1]:o[1][0]):o[1];
-    statHtml+='<div class="st '+o[2]+'"><span class="lab">'+lab+'</span><span class="val">'+rt(String(st[k]),terms)+'</span></div>'; } }
+    const labTxt=(emo&&zh)?(EMO_STAT[k]||lab):lab;
+    statHtml+='<div class="st '+o[2]+'"><span class="lab">'+esc(labTxt)+'</span><span class="val">'+rt(String(st[k]),terms)+'</span></div>'; } }
   const cyc=['sc-blue','sc-red','sc-gold','sc-green']; let ci=0;
   for(const k in st){ if(used[k])continue; const cls=cyc[ci%4]; ci++;
     const lab=String(k).replace(/_/g,' ').toUpperCase();
