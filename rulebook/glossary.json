@@ -4466,6 +4466,431 @@
    ],
    "note": "穿护甲韧性，不穿眩晕免疫",
    "variants": []
+  },
+  {
+   "key": "Opponent",
+   "en": "Opponent",
+   "zh": "对手",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "high",
+   "aliases": [
+    "Opponent",
+    "对手"
+   ],
+   "note": "卡文最高频名词；卡面常作 the Opponent",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Power",
+   "en": "Power",
+   "zh": "威力",
+   "category": "数值",
+   "type": "核心词补录",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "Power",
+    "威力"
+   ],
+   "note": "四栏数值之一；禁「力量」",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Range",
+   "en": "Range",
+   "zh": "距离",
+   "category": "数值",
+   "type": "核心词补录",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "Range",
+    "距离"
+   ],
+   "note": "四栏数值之一",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Space",
+   "en": "Space",
+   "zh": "格",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "Space",
+    "格"
+   ],
+   "note": "场地单位；复数 spaces 同义",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Priority",
+   "en": "Priority",
+   "zh": "速度",
+   "category": "数值",
+   "type": "核心词补录",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "Priority",
+    "速度"
+   ],
+   "note": "四栏数值之一；禁「先攻」",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Ignore",
+   "en": "Ignore",
+   "zh": "无视",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p15",
+   "page_en": "15",
+   "confidence": "high",
+   "aliases": [
+    "Ignore",
+    "无视"
+   ],
+   "note": "Ignore Guard/Ignore Armor 拆读时用",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Beat",
+   "en": "Beat",
+   "zh": "回合",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "high",
+   "aliases": [
+    "Beat",
+    "回合"
+   ],
+   "note": "一回合＝one beat；Next Beat＝下一个回合（既有词条）",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Guard",
+   "en": "Guard",
+   "zh": "韧性",
+   "category": "数值",
+   "type": "核心词补录",
+   "page_zh": "p4",
+   "page_en": "4",
+   "confidence": "high",
+   "aliases": [
+    "Guard",
+    "韧性"
+   ],
+   "note": "四栏数值之一",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Attack",
+   "en": "Attack",
+   "zh": "攻击",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "high",
+   "aliases": [
+    "Attack",
+    "攻击"
+   ],
+   "note": "attack pair＝攻击组合",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Place",
+   "en": "Place",
+   "zh": "放置",
+   "category": "动词",
+   "type": "核心词补录",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "high",
+   "aliases": [
+    "Place",
+    "放置"
+   ],
+   "note": "Place a token/marker",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Adjacent",
+   "en": "Adjacent",
+   "zh": "相邻",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p36",
+   "page_en": "36",
+   "confidence": "high",
+   "aliases": [
+    "Adjacent",
+    "相邻"
+   ],
+   "note": "adjacent space＝相邻格",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Past",
+   "en": "Past",
+   "zh": "越过",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p11",
+   "page_en": "11",
+   "confidence": "high",
+   "aliases": [
+    "Past",
+    "越过"
+   ],
+   "note": "moved past the Opponent＝移动越过对手",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Rest",
+   "en": "Rest",
+   "zh": "其余",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p24",
+   "page_en": "24",
+   "confidence": "high",
+   "aliases": [
+    "Rest",
+    "其余"
+   ],
+   "note": "the rest＝其余",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Hand",
+   "en": "Hand",
+   "zh": "手牌",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p16",
+   "page_en": "16",
+   "confidence": "high",
+   "aliases": [
+    "Hand",
+    "手牌"
+   ],
+   "note": "from your hand＝从手牌",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Choose",
+   "en": "Choose",
+   "zh": "选择",
+   "category": "动词",
+   "type": "核心词补录",
+   "page_zh": "p3",
+   "page_en": "3",
+   "confidence": "high",
+   "aliases": [
+    "Choose",
+    "选择"
+   ],
+   "note": "与 Select 同义，卡文多用 Choose",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Energy",
+   "en": "Energy",
+   "zh": "能量",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "Energy",
+    "能量"
+   ],
+   "note": "资源单位；Force 亦译能量，见 Force 词条",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Target",
+   "en": "Target",
+   "zh": "目标",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p30",
+   "page_en": "30",
+   "confidence": "high",
+   "aliases": [
+    "Target",
+    "目标"
+   ],
+   "note": "target＝指定/目标",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Edge",
+   "en": "Edge",
+   "zh": "边缘",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p26",
+   "page_en": "26",
+   "confidence": "high",
+   "aliases": [
+    "Edge",
+    "边缘"
+   ],
+   "note": "edge of the arena＝场地边缘",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Flip",
+   "en": "Flip",
+   "zh": "翻面",
+   "category": "动词",
+   "type": "核心词补录",
+   "page_zh": "",
+   "page_en": "",
+   "confidence": "medium",
+   "aliases": [
+    "Flip",
+    "翻面"
+   ],
+   "note": "flip a card face-down/face-up（规则书未见该词，页码空）",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Amount",
+   "en": "Amount",
+   "zh": "数量",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "Amount",
+    "数量"
+   ],
+   "note": "any amount＝任意数量",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Bonus",
+   "en": "Bonus",
+   "zh": "强化",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p12",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "Bonus",
+    "强化"
+   ],
+   "note": "bonus/bonuses＝强化（与 penalty 弱化相对）",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Apply",
+   "en": "Apply",
+   "zh": "应用",
+   "category": "动词",
+   "type": "核心词补录",
+   "page_zh": "",
+   "page_en": "",
+   "confidence": "medium",
+   "aliases": [
+    "Apply",
+    "应用"
+   ],
+   "note": "apply the effect＝应用该效果（规则书未见该词，页码空）",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Withdraw",
+   "en": "Withdraw",
+   "zh": "撤回",
+   "category": "动词",
+   "type": "核心词补录",
+   "page_zh": "p14",
+   "page_en": "14",
+   "confidence": "high",
+   "aliases": [
+    "Withdraw",
+    "撤回"
+   ],
+   "note": "withdraw a marker＝撤回标记",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Fate",
+   "en": "Fate",
+   "zh": "命运",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "",
+   "page_en": "",
+   "confidence": "medium",
+   "aliases": [
+    "Fate",
+    "命运"
+   ],
+   "note": "SLO 命运牌（Fate Card）（规则书未见该词，页码空）",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
+  },
+  {
+   "key": "Level",
+   "en": "Level",
+   "zh": "等级",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "",
+   "page_en": "",
+   "confidence": "medium",
+   "aliases": [
+    "Level",
+    "等级"
+   ],
+   "note": "level up／角色等级（规则书未见该词，页码空）",
+   "variants": [],
+   "updatedAt": "2026-12-06T03:07:41+08:00"
   }
  ]
 }
