@@ -1,6 +1,6 @@
 # 生成 docs/index.html（斗士主页）+ docs/browse.html（单文件查询器）+ docs/battlecon.db（SQLite 索引）
 # 用法: python _build_index.py
-import json, os, glob, sqlite3, sys, re
+import json, os, glob, sqlite3, sys, re, subprocess
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(ROOT, 'json-db')
@@ -102,6 +102,86 @@ def slim(j, keys):
     return {k: j[k] for k in keys if j.get(k) not in (None, '', [], {})}
 
 
+def build_sha():
+    """当前提交短 hash；不在 git 环境时返回空串。"""
+    try:
+        out = subprocess.run(['git', '-C', ROOT, 'rev-parse', '--short', 'HEAD'],
+                             capture_output=True, text=True, timeout=15)
+        return out.stdout.strip() if out.returncode == 0 else ''
+    except Exception:
+        return ''
+
+
+def load_suggestions():
+    """读 docs/suggestions.json 并建 target 索引，供页面徽标按 id+field 查。
+
+    状态派生：deployedIn 非空 → deployed；status=accepted 且未部署 → accepted（页面显示「已采纳·待上线」）。
+    """
+    path = os.path.join(OUT, 'suggestions.json')
+    try:
+        # utf-8-sig：PowerShell 的 Set-Content -Encoding utf8 会写 BOM，普通 utf-8 读取会直接失败
+        doc = json.load(open(path, encoding='utf-8-sig'))
+    except FileNotFoundError:
+        doc = {'version': 1, 'suggestions': []}
+    except Exception as e:
+        print('SUGGESTIONS SKIP', e, file=sys.stderr)
+        doc = {'version': 1, 'suggestions': []}
+    items = []
+    by_target = {}
+    by_card = {}
+    for it in (doc.get('suggestions') or []):
+        if not isinstance(it, dict):
+            continue
+        it = dict(it)
+        if it.get('deployedIn'):
+            it['derivedStatus'] = 'deployed'
+        elif it.get('status') == 'accepted':
+            it['derivedStatus'] = 'accepted'
+        else:
+            it['derivedStatus'] = it.get('status') or 'open'
+        items.append(it)
+        tgt = it.get('target') or {}
+        tree = tgt.get('tree') or 'zh'
+        card = str(tgt.get('card') or '')
+        field = str(tgt.get('field') or '')
+        if card:
+            by_card.setdefault(tree + ':' + card, []).append(it.get('sid'))
+            if field:
+                by_target.setdefault(tree + ':' + card + ':' + field, []).append(it.get('sid'))
+    return {
+        'version': 1,
+        'updatedAt': doc.get('updatedAt') or '',
+        'buildSha': build_sha(),
+        'builtAt': __import__('datetime').datetime.now().astimezone().isoformat(timespec='seconds'),
+        'items': items,
+        'byTarget': by_target,
+        'byCard': by_card,
+    }
+
+
+def js_literal(value):
+    """把 Python 值序列化成可安全嵌入 <script> 的 JS 字面量。
+
+    除了闭合标签，还必须转义 U+2028/U+2029——它们在 JS 字符串里是行终止符，
+    ensure_ascii=False 会原样输出，导致整段脚本语法错误、徽标静默失效。
+    """
+    text = json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+    return (text.replace('</', '<\\/')
+                .replace('\u2028', '\\u2028')
+                .replace('\u2029', '\\u2029'))
+
+
+def inject_suggestions(html, sug):
+    """把台账与构建信息作为 window 全局注入页面末尾（不改模板，静态离线可用）。"""
+    script = ('<script>window.__SUG__=' + js_literal(sug)
+              + ';window.__BUILD_SHA__=' + js_literal(sug['buildSha'])
+              + ';window.__BUILD_TIME__=' + js_literal(sug['builtAt']) + ';</script>')
+    idx = html.rfind('</body>')
+    if idx < 0:
+        return html + script
+    return html[:idx] + script + html[idx:]
+
+
 def fighter_pack(recs):
     """每斗士一包：Fighter 摘要 + Tuckbox 全文 + component_list 内卡的精简条目（供 fighter.html 免全库加载）"""
     out = {}
@@ -137,21 +217,23 @@ def main():
     recs = collect()
     os.makedirs(OUT, exist_ok=True)
     db = build_db(recs)
+    sug = load_suggestions()
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
-    browse = tpl.replace('__DATA__', data)
+    browse = inject_suggestions(tpl.replace('__DATA__', data), sug)
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
-    home = home_tpl.replace('__DATA__', data)
+    home = inject_suggestions(home_tpl.replace('__DATA__', data), sug)
     home_out = os.path.join(OUT, 'index.html')
     open(home_out, 'w', encoding='utf-8', newline='\n').write(home)
     # 斗士卡牌总览（每斗士一页，数据按 fighter 分包，不含全库 k 字段）
     fpack = json.dumps(fighter_pack(recs), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     ftpl = open(FIGHTER_TEMPLATE, encoding='utf-8').read()
     fighter_out = os.path.join(OUT, 'fighter.html')
-    open(fighter_out, 'w', encoding='utf-8', newline='\n').write(ftpl.replace('__FDATA__', fpack))
+    open(fighter_out, 'w', encoding='utf-8', newline='\n').write(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug))
     print('records', len(recs))
+    print('suggestions', len(sug['items']), 'build', sug['buildSha'] or '(no git)')
     print('home', home_out, round(os.path.getsize(home_out) / 1048576, 2), 'MB')
     print('fighter', fighter_out, round(os.path.getsize(fighter_out) / 1048576, 2), 'MB')
     print('browse', browse_out, round(os.path.getsize(browse_out) / 1048576, 2), 'MB')

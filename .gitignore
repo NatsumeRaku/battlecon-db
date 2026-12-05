@@ -12,3 +12,4 @@ docs/*
 !docs/fonts/*
 !docs/assets/
 !docs/assets/**
+!docs/suggestions.json
