@@ -25,8 +25,8 @@ import re
 import sys
 from collections import Counter, defaultdict
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REPO = ROOT
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+REPO = os.path.join(ROOT, 'battlecon-diy-zh')
 DB = os.path.join(REPO, 'json-db')
 SCHEMA = os.path.join(REPO, 'convention', 'schema.json')
 
@@ -66,13 +66,20 @@ def validate_file(path, doc, tree, schema, issues):
     idx = {k: i for i, k in enumerate(order)}
 
     # R1
+    exempt = str(schema.get('seriesExemptIdPrefix') or '')
     for key in schema['required']:
+        if key == 'series' and exempt and rid.startswith(exempt):
+            continue        # 公共牌（id 以 00 开头）不带 series
         if doc.get(key) in (None, ''):
             issues['R1 必填键缺失'].append('%s: %s' % (path, key))
     if tree == 'zh':
         for key in schema['zhExtraRequired']:
             if doc.get(key) in (None, ''):
                 issues['R1 必填键缺失'].append('%s: %s' % (path, key))
+    if exempt and rid.startswith(exempt):
+        for k in ('series', 'series_full', 'series_zh', 'series_full_zh'):
+            if doc.get(k) not in (None, ''):
+                issues['R9 公共牌不得带 series'].append('%s: %s=%r' % (path, k, doc.get(k)))
 
     # R2
     cat = doc.get('category')
