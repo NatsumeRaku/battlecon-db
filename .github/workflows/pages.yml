@@ -8,6 +8,8 @@ on:
       - 'json-db/**'
       - '_build_index.py'
       - 'docs/**'
+      - 'scripts/**'
+      - 'convention/schema.json'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -28,6 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate json-db against schema
+        run: python scripts/validate_json.py --strict
       - name: Build index
         run: python _build_index.py
       - uses: actions/configure-pages@v5
