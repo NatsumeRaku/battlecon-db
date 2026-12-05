@@ -78,7 +78,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Dark (max 5, starting 0): when you Evoke a Dark Orb, the Opponent takes Chip X, X = your Dark, then your Dark becomes 0.",
-   "text": "<i-sb>黑暗</i-sb>（至多 5，初始为 0）：当你激发黑暗球时，对手承受 <b>削命 X</b>，X 是你的黑暗数，然后将黑暗归零。"
+   "text": "<i-sb>黑暗</i-sb>（至多 5，初始为 0）：当你激发黑暗球时，对手受到 <b>削命 X</b>，X 是你的黑暗数，然后将黑暗归零。"
   },
   {
    "eid": "e397caf",

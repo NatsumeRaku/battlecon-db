@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Suffer Chip 1; +2 Priority.",
-   "text": "<gy-b>展示：</gy-b>承受 <b>削命 1</b>，<i-sb>+2 速度</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>受到 <b>削命 1</b>，<i-sb>+2 速度</i-sb>。"
   }
  ],
  "source": "DIY"

@@ -2,18 +2,17 @@
 # -*- coding: utf-8 -*-
 """官方用语核查（报告模式，默认不阻断构建）。
 
-数据源：convention/官方搭配表.json
-  - terms[术语] = 允许出现在术语前的动词
-  - forbid[术语] = 硬禁搭配（优先级最高）
-  - specialHeads = 允许以「X：」开头但不是时点词的小标题
+覆盖 en 侧不查，只查 zh 与 zh-diy 两棵树：
+  - zh      官方/半官方文本，用 convention/官方搭配表.json
+  - zh-diy  DIY 文本，额外用 convention/DIY机制登记.json 的小标题白名单
 
 检查项：
   R1 术语搭配：术语前是已知动词但不在允许集合，或命中 forbid
-  R2 时点前缀：effects[].text 以「X：」开头时，X 必须是时点词或 specialHeads
+  R2 时点/机制标题：effect 文本以「X：」开头时，X 须是时点词或已登记标题
+  R3 重复字：文本开头出现叠字（如「当当」）
 
 用法：
-  python scripts/check_terms.py            # 报告，exit 0
-  python scripts/check_terms.py --strict   # 有 forbid 违规时 exit 1
+  python scripts/check_terms.py [--strict]
 """
 import glob
 import io
@@ -24,8 +23,10 @@ import sys
 from collections import Counter, defaultdict
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TREES = [('zh', os.path.join(REPO, 'json-db', 'zh')),
+         ('zh-diy', os.path.join(REPO, 'json-db', 'zh-diy'))]
 TABLE = os.path.join(REPO, 'convention', '官方搭配表.json')
-DB = os.path.join(REPO, 'json-db', 'zh')
+DIY_HEADS = os.path.join(REPO, 'convention', 'DIY机制登记.json')
 
 TIMING = {'命中', '前置', '开始', '展示', '结束', '后置', '伤害', '循环', '投注',
           '翻面', '被实现', '变身', '触发', '急涌', '维持', '移除', '击破', '持续',
@@ -38,19 +39,31 @@ def norm(text):
 
 
 def load_texts():
-    for path in sorted(glob.glob(os.path.join(DB, '**', '*.json'), recursive=True)):
-        try:
-            doc = json.load(io.open(path, encoding='utf-8-sig'))
-        except Exception:
-            continue
-        rid = str(doc.get('id') or '')
-        for key in ('unique_ability_zh', 'special_mechanic_zh', 'flavor'):
-            val = doc.get(key)
-            if isinstance(val, str) and val.strip():
-                yield rid, key, norm(val), False
-        for n, eff in enumerate(doc.get('effects') or []):
-            if isinstance(eff, dict) and isinstance(eff.get('text'), str):
-                yield rid, 'effects.%d.text' % n, norm(eff['text']), True
+    for tree, db in TREES:
+        for path in sorted(glob.glob(os.path.join(db, '**', '*.json'), recursive=True)):
+            try:
+                doc = json.load(io.open(path, encoding='utf-8-sig'))
+            except Exception:
+                continue
+            rid = str(doc.get('id') or '')
+            for key in ('unique_ability_zh', 'special_mechanic_zh', 'flavor'):
+                val = doc.get(key)
+                if isinstance(val, str) and val.strip():
+                    yield tree, rid, key, norm(val), False
+            for n, eff in enumerate(doc.get('effects') or []):
+                if isinstance(eff, dict) and isinstance(eff.get('text'), str):
+                    yield tree, rid, 'effects.%d.text' % n, norm(eff['text']), True
+
+
+def overlaps(occurrences):
+    """取最长匹配，丢弃被覆盖的短术语（避免「攻击伤害」里再报「攻击」）。"""
+    occ = sorted(occurrences, key=lambda x: (x[0], -len(x[1])))
+    kept, end = [], -1
+    for pos, term in occ:
+        if pos >= end:
+            kept.append((pos, term))
+            end = pos + len(term)
+    return kept
 
 
 def main():
@@ -58,6 +71,10 @@ def main():
     terms = table.get('terms') or {}
     forbid = table.get('forbid') or {}
     special = set(table.get('specialHeads') or [])
+    diy_special = set()
+    if os.path.exists(DIY_HEADS):
+        diy_special = set((json.load(io.open(DIY_HEADS, encoding='utf-8-sig')).get('heads') or {}).keys())
+
     verbs = set()
     for allowed in terms.values():
         verbs.update(allowed)
@@ -67,54 +84,56 @@ def main():
 
     issues = defaultdict(list)
     counts = Counter()
-    for rid, field, text, is_effect in load_texts():
+    for tree, rid, field, text, is_effect in load_texts():
         dup = re.match(r'\s*([\u4e00-\u9fff])\1', text)
         if dup:
-            issues['R3 重复字'].append((rid, field, dup.group(0), text[:40]))
+            issues['R3 重复字'].append((tree, rid, field, dup.group(0), text[:40]))
             counts['R3'] += 1
         if is_effect:
             m = re.match(r'\s*[（(]?\s*([^：:，,。]{1,8})[：:]', text)
             if m:
-                head = m.group(1).replace('【','').replace('】','').strip('（(「·* ')
+                head = m.group(1).replace('【', '').replace('】', '').strip('（(「·* ')
                 numeric = re.match(r'^[0-9０-９]+\+?\s*(威胁|点|层|格)?$', head)
-                if head and not numeric and head not in TIMING and head not in special:
-                    issues['R2 时点前缀'].append((rid, field, head, text[:50]))
-                    counts['R2'] += 1
+                allowed_heads = special | (diy_special if tree == 'zh-diy' else set())
+                if head and not numeric and head not in TIMING and head not in allowed_heads:
+                    tag = 'R2b DIY未登记机制' if tree == 'zh-diy' else 'R2 时点前缀'
+                    issues[tag].append((tree, rid, field, head, text[:50]))
+                    counts[tag] += 1
         body = re.sub(r'^\s*[（(]?\s*[^：:，,。]{1,8}[：:]\s*', '', text) if is_effect else text
-        for term, allowed in terms.items():
-            pos = 0
-            while True:
-                pos = body.find(term, pos)
-                if pos < 0:
-                    break
-                head = body[max(0, pos - 12):pos]
-                found = ''
-                for v in verbs:
-                    idx = head.rfind(v)
-                    while idx >= 0:
-                        if GAP.match(head[idx + len(v):]):
-                            found = v
-                            break
-                        idx = head.rfind(v, 0, idx)
-                    if found:
+        occ = [(m.start(), t) for t in terms for m in re.finditer(re.escape(t), body)]
+        termset = set(terms)
+        for pos, term in overlaps(occ):
+            # 复合词后接另一术语（如「攻击伤害」）时，动词属于后者，跳过前者
+            if body[pos + len(term):pos + len(term) + 2] in termset:
+                continue
+            allowed = terms.get(term) or []
+            head = body[max(0, pos - 12):pos]
+            found = ''
+            for v in verbs:
+                idx = head.rfind(v)
+                while idx >= 0:
+                    if GAP.match(head[idx + len(v):]):
+                        found = v
                         break
+                    idx = head.rfind(v, 0, idx)
                 if found:
-                    bad = found in (forbid.get(term) or [])
-                    if bad or found not in allowed:
-                        sev = 'forbid' if bad else 'not_allowed'
-                        issues['R1 术语搭配'].append((rid, field, '%s+%s' % (found, term), sev, text[:60]))
-                        counts[sev] += 1
-                pos += len(term)
+                    break
+            if found and (found in (forbid.get(term) or []) or found not in allowed):
+                sev = 'forbid' if found in (forbid.get(term) or []) else 'not_allowed'
+                issues['R1 术语搭配'].append((tree, rid, field, '%s+%s' % (found, term), sev))
+                counts[sev] += 1
 
-    print('官方用语核查：R1 术语搭配 %d 条（其中 forbid %d）、R2 时点前缀 %d、R3 重复字 %d'
-          % (len(issues['R1 术语搭配']), counts['forbid'], counts['R2'], counts['R3']))
-    for tag, items in issues.items():
+    r1 = len(issues['R1 术语搭配'])
+    print('用语核查：R1 %d（forbid %d）、R2 %d、R2b DIY未登记 %d、R3 %d'
+          % (r1, counts['forbid'], counts['R2 时点前缀'], counts['R2b DIY未登记机制'], counts['R3']))
+    for tag in ('R1 术语搭配', 'R2b DIY未登记机制', 'R2 时点前缀', 'R3 重复字'):
+        items = issues.get(tag) or []
         if not items:
             continue
         print('\n## %s（%d）' % (tag, len(items)))
-        agg = Counter((i[2], i[3]) if len(i) > 3 else (i[2], '') for i in items)
-        for (what, sev), n in agg.most_common(15):
-            print('  %-24s %-12s ×%d' % (what, sev, n))
+        agg = Counter((i[3], i[4]) if len(i) > 4 else (i[3], '') for i in items)
+        for (what, sev), n in agg.most_common(12):
+            print('  %-22s %-10s ×%d' % (what, sev, n))
     if '--strict' in sys.argv and counts['forbid']:
         return 1
     return 0

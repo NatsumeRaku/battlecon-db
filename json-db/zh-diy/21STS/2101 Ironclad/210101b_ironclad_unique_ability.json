@@ -20,7 +20,7 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Suffer Chip 1 to Regain 1 Blood Rage (max 3 per beat).",
-   "text": "<o-b>投注：</o-b>承受 <b>削命 1</b> 来回收 <i-sb>1 血怒</i-sb>（每回合最多 3 次）。",
+   "text": "<o-b>投注：</o-b>受到 <b>削命 1</b> 来回收 <i-sb>1 血怒</i-sb>（每回合最多 3 次）。",
    "background": "Orange Bar"
   },
   {
