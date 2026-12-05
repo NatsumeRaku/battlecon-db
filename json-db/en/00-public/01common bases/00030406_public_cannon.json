@@ -13,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "(Multi-Attack: Hit each fighter inside the range individually.)",
-   "text": "(Multi-Attack: Hit each fighter inside the range individually.)"
+   "text": "(<group-attack>Multi-Attack: Hit each fighter inside the range individually.)"
   },
   {
    "timing": "After",
