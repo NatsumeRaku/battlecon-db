@@ -225,13 +225,19 @@ main.collapsed #listwrap{display:none!important;}
 .sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#111;text-align:center;
   font-size:5.546cqw;line-height:.85;-webkit-text-stroke:.4px rgba(255,255,255,.7)}
 .sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:center;
-  font-size:11.092cqw;line-height:1}
+  font-size:6.6cqw;line-height:1}
+/* 时点文字取色：来自正模板色卡层名（橙背景/橙/蓝/绿/红） */
+.style-card-wrap .t-bl{color:#004a80}
+.style-card-wrap .t-r{color:#801212}
+.style-card-wrap .t-o{color:#a36311}
+.style-card-wrap .t-g{color:#024e15}
+.style-card-wrap .t-b{background:#f2d38a;color:#111;padding:0 .12em;border-radius:.12em}
 .sc-effect{font-family:'BC SourceSerifCN','Songti SC',serif;color:#111;text-align:left;
-  font-size:6.655cqw;line-height:1.28;z-index:7}
+  font-size:5.2cqw;line-height:1.28;z-index:7}
 .sc-eff{margin:0 0 .35em;font-size:calc(1em * var(--sc-k,1))}
 .face-badge-bg{position:absolute;z-index:5;pointer-events:none}
-.sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.329cqw;font-weight:700;
-  text-shadow:0 .3cqw .6cqw rgba(0,0,0,.85);white-space:nowrap}
+.sc-foot{font-family:'BC SimHei',sans-serif;color:#2b2b2b;font-size:2.329cqw;font-weight:700;
+  text-shadow:0 .2cqw .4cqw rgba(255,255,255,.7);white-space:nowrap}
 .sc-foot.fr{text-align:right}
 body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
 
@@ -620,16 +626,21 @@ function fighterName(r){
 // 数值栏：en 全称 / zh 中文全称；range 蓝 / power 红 / priority 黄 / guard 绿
 const STAT_ORD=[['range',['RANGE','距离'],'sc-blue'],['power',['POWER','威力'],'sc-red'],['priority',['PRIORITY','速度'],'sc-gold'],['guard',['GUARD','韧性'],'sc-green']];
 /* ===== Style 卡新卡面（仅 zh）：正模板 1504×2106 分层定位，cqw 随卡宽缩放 ===== */
+/* crest 颜色从角标 PNG 中心像素提取；色卡层名 f2d38a 等是时点文字颜色，不是 crest 色 */
 const SC_CREST={
-  diamond:{i:'diamond.png',c:'#801212'},
-  pentagon:{i:'pentagon.png',c:'#a36311'},
-  hexagon:{i:'hexagon.png',c:'#f2d38a'},
-  circle:{i:'circle.png',c:'#004a80'},
-  'tri-down':{i:'tri-down.png',c:'#024e15'}
+  diamond:{i:'diamond.png',c:'#f9b9a2',wm:'wm-diamond.png'},
+  pentagon:{i:'pentagon.png',c:'#e2a630',wm:'wm-pentagon.png'},
+  hexagon:{i:'hexagon.png',c:'#eaef19',wm:'wm-hexagon.png'},
+  circle:{i:'circle.png',c:'#86c7d0',wm:'circle.png'},
+  'tri-down':{i:'tri-down.png',c:'#75b451',wm:'tri-down.png'},
+  moon:{i:'moon.png',c:'#5b5c5b',wm:'moon.png'},
+  star8:{i:'star8.png',c:'#bebcbc',wm:'star8.png'},
+  star4:{i:'star4.png',c:'#f9f8f8',wm:'star4.png'},
+  star5:{i:'star5.png',c:'#caa6d9',wm:'star5.png'}
 };
 function scCrest(crest){
   const m=String(crest||'').match(/-([a-z-]+)>\s*$/);
-  return SC_CREST[m?m[1]:'']||{i:'diamond.png',c:'#6b7280'};
+  return SC_CREST[m?m[1]:'']||{i:'diamond.png',c:'#6b7280',wm:'wm-diamond.png'};
 }
 const scx=x=>(x/1504*100).toFixed(3)+'%';
 const scy=y=>(y/2106*100).toFixed(3)+'%';
@@ -657,7 +668,8 @@ function styleCardHtml(r, terms){
   // 牌框在 PSD 图层面板最上层：最后叠到卡面之上
   h+=scImg('left-frame.png',0,0,1504,2106,20);
   h+=scImg('fancy-bg.png',0,58,1504,1971,1);
-  h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(476)+';top:'+scy(1308)
+  const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
+  h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:'+scx(476)+';top:'+scy(1308)
     +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251">';
   h+=scImg('title-shadow.png',-1,238,1511,151,3);
   h+=scImg('title-top.png',-43,123,1607,19,4);
@@ -681,7 +693,7 @@ function styleCardHtml(r, terms){
     h+=scBox('sc-lab',s[10],s[11],s[12]-s[10],s[13]-s[11])+esc(s[1])+'</div>';
     h+=scBox('sc-val',s[14],s[15],s[16]-s[14],s[17]-s[15])+rt(String(st[k]),terms)+'</div>';
   }
-  h+='<div class="sc-txt sc-effect" style="left:'+scx(181)+';top:'+scy(1340)+';width:'+scx(1160)+';height:'+scy(560)+'">';
+  h+='<div class="sc-txt sc-effect" style="left:'+scx(110)+';top:'+scy(1330)+';width:'+scx(1280)+';height:'+scy(590)+'">';
   const e=Array.isArray(j.effects)?j.effects:[];
   e.forEach((o,i)=>{
     const text=(typeof o==='string')?o:((o&&(o.text||o.effect))||'');
@@ -913,6 +925,16 @@ function fitStyleText(root) {
       k = Math.max(0.45, k - 0.04);
       box.style.setProperty('--sc-k', k.toFixed(2));
     }
+    // 长数值（+1▲ / N/A / shield）按容器自动缩字号，避免裁切
+    card.querySelectorAll('.sc-val').forEach(v => {
+      v.style.fontSize = '';
+      const base = parseFloat(getComputedStyle(v).fontSize) || 22;
+      let k = 1;
+      for (let i = 0; i < 10 && (v.scrollWidth > v.clientWidth + 2 || v.scrollHeight > v.clientHeight + 2) && k > 0.6; i++) {
+        k -= 0.05;
+        v.style.fontSize = (base * k).toFixed(2) + 'px';
+      }
+    });
   });
 }
 
