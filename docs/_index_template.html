@@ -241,7 +241,9 @@ main.collapsed #listwrap{display:none!important;}
 .sc-effect{font-family:'BC SourceSerifCN','Songti SC',serif;color:#111;text-align:center;
   font-size:5.2cqw;line-height:1.28;z-index:7;display:flex;flex-direction:column;justify-content:center}
 .sc-eff{margin:0 0 .3em;padding:.1em 12%;font-size:calc(1em * var(--sc-k,1));text-align:center}
-.sc-eff.sc-bar-gray{background:rgba(150,160,175,.30)}
+.sc-eff.sc-bar-gray{position:relative;isolation:isolate}
+.sc-eff.sc-bar-gray::before{content:"";position:absolute;left:5%;right:5%;top:0;bottom:0;
+  background:rgba(150,160,175,.30);z-index:-1}
 .face-badge-bg{position:absolute;z-index:5;pointer-events:none}
 .sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.329cqw;font-weight:700;
   -webkit-text-stroke:.6px #777;text-shadow:0 .2cqw .5cqw rgba(0,0,0,.75);white-space:nowrap}
@@ -690,9 +692,9 @@ function styleCardHtml(r, terms){
     h+=scImg('stat-line-'+s[0]+'.png',s[2],s[3],s[4]-s[2],s[5]-s[3],4);
     h+=scImg('stat-box-'+s[0]+'.png',s[6],s[7],s[8]-s[6],s[9]-s[7],4);
   }
-  h+=scImg('textbox-top.png',130,1200,1270,21,4,'','sc-tb-top');
-  h+=scImg('textbox-mid.png',110,1221,1300,650,4,'','sc-tb-mid');
-  h+=scImg('textbox-bottom.png',130,1866,1270,21,4,'','sc-tb-bottom');
+  h+=scImg('textbox-top.png',180,1200,1155,21,4,'','sc-tb-top');
+  h+=scImg('textbox-mid.png',160,1221,1195,650,4,'','sc-tb-mid');
+  h+=scImg('textbox-bottom.png',180,1866,1155,21,4,'','sc-tb-bottom');
   // 灰底不再整块铺：只有 effects[].background === 'Gray Bar' 的段落才加灰条
   // 右下 α/β/1 面标：仅定位占位（用于 finisher），Style 卡不渲染
   h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
