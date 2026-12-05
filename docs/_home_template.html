@@ -53,6 +53,20 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 .lang-zh .hname{font-family:'BC YouShe',sans-serif;font-weight:400;font-style:normal;font-size:25.92px}
 .lang-zh .htitle{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700}
 .lang-zh .mech{font-family:'BC SourceSerifCN','Songti SC',serif}
+/* 手机端：一行两斗士（隐藏机制说明，缩小字号与留白） */
+@media(max-width:640px){
+  main{padding:12px 8px 40px}
+  .group{padding:9px 8px}
+  .group>h3{font-size:11px;margin-bottom:7px}
+  .series>h2{padding:8px 10px;font-size:13.5px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .tile{padding:7px 8px;min-height:62px;gap:6px}
+  .hid{font-size:8.5px}
+  .hname{font-size:15px;line-height:1.22}
+  .lang-zh .hname{font-size:16.5px}
+  .htitle{font-size:10.5px;margin-top:1px;line-height:1.2}
+  .mech{display:none}
+}
 .empty{color:var(--dim);padding:24px;text-align:center}
 [data-theme="light"] .tabs button.on{color:#182230;border-color:var(--acc);background:#dbe8ff}
 [data-theme="light"] .series{background:#fff}
