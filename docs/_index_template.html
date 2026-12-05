@@ -692,9 +692,9 @@ function styleCardHtml(r, terms){
     h+=scImg('stat-line-'+s[0]+'.png',s[2],s[3],s[4]-s[2],s[5]-s[3],4);
     h+=scImg('stat-box-'+s[0]+'.png',s[6],s[7],s[8]-s[6],s[9]-s[7],4);
   }
-  h+=scImg('textbox-top.png',180,1200,1155,21,4,'','sc-tb-top');
-  h+=scImg('textbox-mid.png',160,1221,1195,650,4,'','sc-tb-mid');
-  h+=scImg('textbox-bottom.png',180,1866,1155,21,4,'','sc-tb-bottom');
+  h+=scImg('textbox-top.png',-43,1207,1607,21,4,'','sc-tb-top');
+  h+=scImg('textbox-mid.png',-63,1231,1627,710,4,'','sc-tb-mid');
+  h+=scImg('textbox-bottom.png',-43,1947,1607,21,4,'','sc-tb-bottom');
   // 灰底不再整块铺：只有 effects[].background === 'Gray Bar' 的段落才加灰条
   // 右下 α/β/1 面标：仅定位占位（用于 finisher），Style 卡不渲染
   h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
@@ -706,7 +706,7 @@ function styleCardHtml(r, terms){
     h+=scBox('sc-lab',s[10],s[11],s[12]-s[10],s[13]-s[11])+esc(s[1])+'</div>';
     h+=scBox('sc-val',s[14],s[15],s[16]-s[14],s[17]-s[15])+rt(String(st[k]),terms)+'</div>';
   }
-  h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1250)+';width:'+scx(1312)+';height:'+scy(590)+'">';
+  h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1330)+';width:'+scx(1312)+';height:'+scy(590)+'">';
   const e=Array.isArray(j.effects)?j.effects:[];
   e.forEach((o,i)=>{
     const text=(typeof o==='string')?o:((o&&(o.text||o.effect))||'');
