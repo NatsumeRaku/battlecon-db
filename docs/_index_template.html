@@ -558,13 +558,15 @@ const EMO_ONE = /(❤\uFE0F\u200D🩹)|(❌[🛡🪖]\uFE0F?)|([❌🛡🪖🗡�
 const EMO_TP = [['开始','▶️'],['结束','⏹️'],['前置','⏫'],['后置','⏬'],['循环','🔁'],['命中','🎯'],['伤害','💣']];
 function emoHtml(h) {
   h = h.replace(/能量超载/g, '\u0001');   // 术语整体保留，不被「能量」拆开
+  /* 先跑术语/数值规则：「受到 3+ 伤害」「5 伤害」先变成 🩸，
+     剩下的「伤害：」才是时点位，避免把数量词里的「伤害」当 💣 */
+  for (const [re, rep] of EMO_RULES) h = h.replace(re, rep);
   // 时点位判据：直连冒号、逗号条件后接冒号、或紧贴样式标签收尾。先占位，避免被量化规则吃掉
   const tp = {}; let ti = 0;
   for (const [w, e] of EMO_TP) {
     const re = new RegExp(w + '(?=\\s*[：:]|\\s*[，,][^。；;！？\\n]{0,40}[：:]|\\s*<\\/[a-z0-9-]+>)', 'g');
     h = h.replace(re, () => { const k = String.fromCharCode(0xE000 + ti++); tp[k] = e; return k; });
   }
-  for (const [re, rep] of EMO_RULES) h = h.replace(re, rep);
   h = h.replace(/[\uE000-\uE0FF]/g, m => tp[m] || m);
   h = h.replace(/\u0001/g, '能量超载');
   return h.replace(EMO_ONE, '<span class="emo">$1$2$3</span>');
