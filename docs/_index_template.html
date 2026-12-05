@@ -214,6 +214,27 @@ main.collapsed #listwrap{display:none!important;}
 .cat-se .card-box{margin-top:8px}
 .su-label{font-size:18px;font-weight:700;color:var(--fg);letter-spacing:1px;}
 
+/* ===== Style 卡新卡面：正模板 1504×2106，cqw 随卡宽缩放 ===== */
+.style-card-wrap .card{aspect-ratio:1504/2106!important;min-height:0!important;border:0;border-radius:0;
+  padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
+.style-card-wrap .card::before{display:none}
+.sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
+.sc-txt{position:absolute;z-index:6;line-height:1.06;overflow:hidden;white-space:normal}
+.sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
+  font-size:8.987cqw;letter-spacing:.01em}
+.sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#111;text-align:center;
+  font-size:5.546cqw;line-height:.85;-webkit-text-stroke:.4px rgba(255,255,255,.7)}
+.sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:center;
+  font-size:11.092cqw;line-height:1}
+.sc-effect{font-family:'BC SourceSerifCN','Songti SC',serif;color:#111;text-align:left;
+  font-size:6.655cqw;line-height:1.28;z-index:7}
+.sc-eff{margin:0 0 .35em;font-size:calc(1em * var(--sc-k,1))}
+.face-badge-bg{position:absolute;z-index:5;pointer-events:none}
+.sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.329cqw;font-weight:700;
+  text-shadow:0 .3cqw .6cqw rgba(0,0,0,.85);white-space:nowrap}
+.sc-foot.fr{text-align:right}
+body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
+
 /* ===== 编辑模式：zh 中文层句级修正 / Issue 提交 ===== */
 #editTog.on{color:var(--acc);border-color:var(--acc)}
 body.edit-mode .ed-seg{cursor:text;border-bottom:1px dashed transparent;border-radius:2px}
@@ -598,8 +619,84 @@ function fighterName(r){
 // 数值栏顺序与配色：range 蓝 / power 红 / priority 黄 / guard 绿
 // 数值栏：en 全称 / zh 中文全称；range 蓝 / power 红 / priority 黄 / guard 绿
 const STAT_ORD=[['range',['RANGE','距离'],'sc-blue'],['power',['POWER','威力'],'sc-red'],['priority',['PRIORITY','速度'],'sc-gold'],['guard',['GUARD','韧性'],'sc-green']];
+/* ===== Style 卡新卡面（仅 zh）：正模板 1504×2106 分层定位，cqw 随卡宽缩放 ===== */
+const SC_CREST={
+  diamond:{i:'diamond.png',c:'#801212'},
+  pentagon:{i:'pentagon.png',c:'#a36311'},
+  hexagon:{i:'hexagon.png',c:'#f2d38a'},
+  circle:{i:'circle.png',c:'#004a80'},
+  'tri-down':{i:'tri-down.png',c:'#024e15'}
+};
+function scCrest(crest){
+  const m=String(crest||'').match(/-([a-z-]+)>\s*$/);
+  return SC_CREST[m?m[1]:'']||{i:'diamond.png',c:'#6b7280'};
+}
+const scx=x=>(x/1504*100).toFixed(3)+'%';
+const scy=y=>(y/2106*100).toFixed(3)+'%';
+function scImg(src,x,y,w,h,z,op){
+  return '<img class="sc-ly" src="assets/style/'+src+'" alt="" style="left:'+scx(x)+';top:'+scy(y)
+    +';width:'+scx(w)+';height:'+scy(h)+';z-index:'+z+(op?';opacity:'+op:'')+'">';
+}
+function scBox(cls,x,y,w,h,extra){
+  return '<div class="sc-txt '+cls+'" style="left:'+scx(x)+';top:'+scy(y)+';width:'+scx(w)+';height:'+scy(h)+'"'+(extra||'')+'>';
+}
+const SC_STATS=[
+  ['range','距离',673,280,1528,345,892,356,1510,501,1175,278,1352,353,1013,359,1367,502],
+  ['power','威力',660,513,1528,578,1059,587,1677,732,1182,507,1348,580,1176,600,1370,723],
+  ['priority','速度',660,742,1528,807,1057,819,1675,964,1173,736,1352,814,1176,831,1370,954],
+  ['guard','韧性',673,972,1528,1037,1059,1052,1677,1197,1174,968,1360,1038,1176,1063,1370,1186]
+];
+function styleCardHtml(r, terms){
+  const j=r.j||{}, cr=scCrest(j.crest), fid=String(j.id||'').slice(0,4);
+  const fg=(byId[fid]||[]).find(x=>x.t==='zh');
+  const fighter=(fg&&fg.j&&fg.j.name_zh)||'';
+  const series=j.series_zh||'';
+  const st=j.stats||{}, nm=j.name_zh||j.name||'';
+  let h='<div class="card-wrap lang-zh cat-style style-card-wrap" lang="zh-CN">'
+    +'<div class="card sc-card" style="background:#fff">';
+  // 牌框在 PSD 图层面板最上层：最后叠到卡面之上
+  h+=scImg('left-frame.png',0,0,1504,2106,20);
+  h+=scImg('fancy-bg.png',0,58,1504,1971,1);
+  h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(476)+';top:'+scy(1308)
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251">';
+  h+=scImg('title-shadow.png',-1,238,1511,151,3);
+  h+=scImg('title-top.png',-43,123,1607,19,4);
+  h+=scImg('title-mid.png',-43,146,1607,96,4);
+  h+=scImg('title-bottom.png',-43,247,1607,19,4);
+  for(const s of SC_STATS){
+    h+=scImg('stat-line-'+s[0]+'.png',s[2],s[3],s[4]-s[2],s[5]-s[3],4);
+    h+=scImg('stat-box-'+s[0]+'.png',s[6],s[7],s[8]-s[6],s[9]-s[7],4);
+  }
+  h+=scImg('textbox-top.png',-43,1207,1607,21,4);
+  h+=scImg('textbox-mid.png',-63,1231,1627,710,4);
+  h+=scImg('textbox-bottom.png',-43,1947,1607,21,4);
+  h+=scImg('effect-box.png',-58,1301,1689,284,5);
+  // 右下 α/β/1 面标：仅定位占位（用于 finisher），Style 卡不渲染
+  h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
+  h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(110)+';top:'+scy(108)
+    +';width:'+scx(166)+';height:'+scy(167)+';z-index:8">';
+  h+=scBox('sc-title',1010,120,420,150,' data-edit-key="name_zh"')+rt(nm,terms)+'</div>';
+  for(const s of SC_STATS){
+    const k=s[0]; if(!(k in st)) continue;
+    h+=scBox('sc-lab',s[10],s[11],s[12]-s[10],s[13]-s[11])+esc(s[1])+'</div>';
+    h+=scBox('sc-val',s[14],s[15],s[16]-s[14],s[17]-s[15])+rt(String(st[k]),terms)+'</div>';
+  }
+  h+='<div class="sc-txt sc-effect" style="left:'+scx(181)+';top:'+scy(1340)+';width:'+scx(1160)+';height:'+scy(560)+'">';
+  const e=Array.isArray(j.effects)?j.effects:[];
+  e.forEach((o,i)=>{
+    const text=(typeof o==='string')?o:((o&&(o.text||o.effect))||'');
+    if(!text) return;
+    h+='<div class="sc-eff" data-edit-key="effects.'+i+'.text">'+rt(text,terms)+'</div>';
+  });
+  h+='</div>';
+  h+=scBox('sc-foot',146,1972,400,33)+esc(fighter)+'</div>';
+  h+=scBox('sc-foot fr',1000,1972,346,32)+esc(series?'·'+series:'')+'</div>';
+  return h+'</div></div>';
+}
+
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
+  if(zh && j.category==='Style') return styleCardHtml(r, terms);
   const ed=EDIT&&zh;
   const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
   const enName=(zh&&j.name_zh&&j.name)?j.name:'';
@@ -803,6 +900,22 @@ function fitCardText(root) {
   }
 }
 
+/* Style 新卡面：效果文本按 --sc-k 整体缩放，防止溢出文字框 */
+function fitStyleText(root) {
+  if (!root) return;
+  root.querySelectorAll('.style-card-wrap').forEach(card => {
+    const box = card.querySelector('.sc-effect');
+    if (!box) return;
+    box.style.setProperty('--sc-k', '1');
+    const fits = () => box.scrollHeight <= box.clientHeight + 2;
+    let k = 1;
+    for (let i = 0; i < 24 && !fits() && k > 0.45; i++) {
+      k = Math.max(0.45, k - 0.04);
+      box.style.setProperty('--sc-k', k.toFixed(2));
+    }
+  });
+}
+
 function detail(r) {
   const j = r.j;
   const terms = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -836,6 +949,7 @@ function detail(r) {
   fitFighterNameEn($('#detail'));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitFighterNameEn($('#detail')));
   fitCardText($('#detail'));
+  fitStyleText($('#detail'));
   $('#detail').scrollTop = 0;
   const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
   const nc = $('#nextCard'); if (nc) nc.onclick = () => goCard(1);
@@ -917,9 +1031,9 @@ document.body.classList.toggle('edit-mode', EDIT);
 $('#editTog').classList.toggle('on', EDIT);
 $('#editTog').innerHTML = EDIT ? '&#10003;' : '&#9998;';
 
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitCardText($('#detail')));
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitStyleText($('#detail')); });
 let _fitTimer = 0;
-window.addEventListener('resize', () => { clearTimeout(_fitTimer); _fitTimer = setTimeout(() => fitCardText($('#detail')), 120); });
+window.addEventListener('resize', () => { clearTimeout(_fitTimer); _fitTimer = setTimeout(() => { fitCardText($('#detail')); fitStyleText($('#detail')); }, 120); });
 load();
 </script>
 </body>

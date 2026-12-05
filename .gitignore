@@ -9,3 +9,5 @@ docs/*
 !docs/review.html
 !docs/fonts/
 !docs/fonts/*
+!docs/assets/
+!docs/assets/**
