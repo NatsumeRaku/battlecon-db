@@ -13,6 +13,13 @@
   "priority": 5,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "<r-b>命中：</r-b>推动 1 或拉动 2。",
+   "text": "<r-b>命中：</r-b>推动 1 或拉动 2。"
+  }
+ ],
  "source": "Official Card (Scan)"
 }

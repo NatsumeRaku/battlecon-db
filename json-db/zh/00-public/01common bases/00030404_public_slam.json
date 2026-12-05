@@ -13,6 +13,13 @@
   "priority": 7,
   "guard": 2
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "<r-b>命中：</r-b>推动或拉动 1-2。对与对手相邻的每名其他斗士造成 3 伤害。",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。对与对手相邻的每名其他斗士造成 3 伤害。"
+  }
+ ],
  "source": "Official Card (Scan)"
 }

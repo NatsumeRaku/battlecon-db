@@ -13,6 +13,19 @@
   "priority": 6,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "<r-b>命中：</r-b>推动或拉动 1。",
+   "text": "<r-b>命中：</r-b>推动或拉动 1。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "<bl-b>后置：</bl-b>前进或后退 1。",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1。"
+  }
+ ],
  "source": "Official Card (Scan)"
 }

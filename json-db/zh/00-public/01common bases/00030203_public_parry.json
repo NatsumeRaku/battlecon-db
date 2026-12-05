@@ -13,6 +13,25 @@
   "priority": 5,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<b>护甲 2</b>。",
+   "text": "<b>护甲 2</b>。"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "<gy-b>展示：</gy-b>若你与对手拥有相同的印刷威力，本攻击的距离变为 1~6*。",
+   "text": "<gy-b>展示：</gy-b>若你与对手拥有相同的印刷威力，本攻击的距离变为 1~6*。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "<g-b>结束：</g-b>前进或后退 1-3。",
+   "text": "<g-b>结束：</g-b>前进或后退 1-3。"
+  }
+ ],
  "source": "Official Card (Scan)"
 }

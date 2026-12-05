@@ -13,6 +13,19 @@
   "priority": 1,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "<g-b>开始：</g-b>后退 1-2。",
+   "text": "<g-b>开始：</g-b>后退 1-2。"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "<bl-b>后置：</bl-b>前进或后退 1-2。",
+   "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
+  }
+ ],
  "source": "Official Card (Scan)"
 }

@@ -13,6 +13,19 @@
   "priority": 1,
   "guard": 4
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<b>护甲 1</b>。",
+   "text": "<b>护甲 1</b>。"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "<bl-b>前置：</bl-b>前进 1-2。",
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
+  }
+ ],
  "source": "Official Card (Scan)"
 }

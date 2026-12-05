@@ -13,6 +13,13 @@
   "priority": 2,
   "guard": 3
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "<b>护甲 2</b>。",
+   "text": "<b>护甲 2</b>。"
+  }
+ ],
  "source": "Official Card (Scan)"
 }
