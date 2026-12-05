@@ -11,8 +11,8 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "Close or Retreat 1.",
-  "<i-sb>+1 Priority</i-sb>."
+  "逼近或后退 1。",
+  "<i-sb>+1 速度</i-sb>。"
  ],
  "source": "Official Card (TTS Mod)"
 }

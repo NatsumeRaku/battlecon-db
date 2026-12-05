@@ -11,7 +11,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "Use Divinity (+2 Power, +2 Priority)."
+  "使用<i-sb>神性</i-sb>（<i-sb>+2 威力</i-sb>，<i-sb>+2 速度</i-sb>）。"
  ],
  "source": "Official Card (TTS Mod)"
 }

@@ -11,7 +11,7 @@
  "shape": "Square",
  "count": 1,
  "effects": [
-  "<i-sb>+6 Priority</i-sb>."
+  "<i-sb>+6 速度</i-sb>。"
  ],
  "source": "Official Card (TTS Mod)"
 }

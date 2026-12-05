@@ -11,7 +11,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "<i-sb>+2 Power</i-sb>, \"Hit: <i-sb>+1 Priority</i-sb> next beat.\""
+  "<i-sb>+2 威力</i-sb>，「命中：下回合 <i-sb>+1 速度</i-sb>」。"
  ],
  "source": "Official Card (TTS Mod)"
 }

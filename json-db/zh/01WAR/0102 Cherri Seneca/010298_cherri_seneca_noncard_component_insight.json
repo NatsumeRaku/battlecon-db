@@ -11,7 +11,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "Use Insight (Cause a Clash. <i-sb>+2 Power</i-sb> if you could not.)"
+  "使用 <i-sb>洞察</i-sb>（造成一次激斗。若无法造成，则 <i-sb>+2 威力</i-sb>。）"
  ],
  "source": "Official Card (TTS Mod)"
 }

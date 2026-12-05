@@ -11,7 +11,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "<i-sb>-1~+1 Range</i-sb>."
+  "<i-sb>-1~+1 距离</i-sb>。"
  ],
  "source": "Official Card (TTS Mod)"
 }

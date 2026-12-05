@@ -11,7 +11,7 @@
  "shape": "Round",
  "count": 2,
  "effects": [
-  "<i-sb>Stoneskin</i-sb>: Use a Stoneskin to give yourself or the Opponent <b>Armor 2</b> and \"<b>When</b> this fighter would move for the first time this beat, prevent that movement.\""
+  "石肤：使用 1 个<i-sb>石肤</i-sb>，给自己或对手<b>护甲 2</b>与「当该斗士本回合首次移动时，阻止该移动」。"
  ],
  "source": "Official Card (TTS Mod)"
 }

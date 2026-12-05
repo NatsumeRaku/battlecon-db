@@ -11,7 +11,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "<i-sb>+0~1 Range</i-sb>, \"Hit: <b>Armor 2</b>.\""
+  "<i-sb>+0~1 距离</i-sb>，「命中：<b>护甲 2</b>」。"
  ],
  "source": "Official Card (TTS Mod)"
 }

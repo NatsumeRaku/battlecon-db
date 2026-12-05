@@ -11,7 +11,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "Use Shadowstep (<i-sb>+3 Priority</i-sb>. Teleport to any space adjacent to the Opponent.)"
+  "使用 <i-sb>影步</i-sb>（<i-sb>+3 速度</i-sb>。瞬移至与对手相邻的任意一格。）"
  ],
  "source": "Official Card (TTS Mod)"
 }
