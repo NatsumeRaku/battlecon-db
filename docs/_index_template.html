@@ -1074,7 +1074,7 @@ function syncTplTog(){
   const b = $('#tplTog'); if (!b) return;
   b.classList.toggle('on', TPL);
   b.title = TPL ? '模板模式：开（Style 卡按 PSD 模板渲染，点击关闭）' : '模板模式：关（沿用旧卡面，点击开启 PSD 模板）';
-  b.innerHTML = TPL ? '&#9638;' : '&#9639;';
+  b.innerHTML = '&#9638;';
 }
 $('#tplTog').addEventListener('click', () => {
   TPL = !TPL; localStorage.setItem('bctpl', TPL ? '1' : '0');
