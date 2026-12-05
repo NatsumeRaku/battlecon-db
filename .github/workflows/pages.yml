@@ -34,6 +34,8 @@ jobs:
         run: python scripts/validate_json.py --strict
       - name: Audit official wording (report only)
         run: python scripts/check_terms.py
+      - name: Audit flavor text (report only)
+        run: python scripts/check_flavor.py
       - name: Build index
         run: python _build_index.py
       - uses: actions/configure-pages@v5
