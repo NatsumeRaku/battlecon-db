@@ -100,6 +100,7 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 [data-theme="light"] .tbt,[data-theme="light"] .intro{color:#475467}
 [data-theme="light"] .empty{color:#98a2b3}
 </style>
+<link rel="stylesheet" href="assets/nsrc.css">
 </head>
 <body>
 <header>
@@ -112,6 +113,7 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
   <button id="themeTog" class="theme-tog" type="button" title="切换亮色/暗色">&#9728;</button>
 </header>
 <main id="fm"></main>
+<script src="assets/nsrc.js"></script>
 <script>
 const DATA = __FDATA__;
 const $ = function(s){ return document.querySelector(s); };
@@ -169,12 +171,15 @@ function statsHtml(st){
 function item(j){
   var ck=j.crest?crestKey(j.crest):''; var cc=ck&&CREST[ck];
   var cat=String(j.category||j.cat||'');
-  var cr=cc?'<span class="cr" style="color:'+cc.c+'">'+cc.i+'</span>':'';
-  var mir=(cat==='Finisher'&&cc)?'<span class="cr mir" style="color:'+cc.c+'">'+cc.i+'</span>':'';
+  /* 终结技 A/B 面：A 白、B 灰（与 browse 卡面一致） */
+  var crColor = cc ? cc.c : '';
+  if (cat==='Finisher' && cc) crColor = /b\s*$/i.test(String(j.id||'')) ? '#9aa4b2' : '#f3f5f9';
+  var cr=cc?'<span class="cr" style="color:'+crColor+'">'+cc.i+'</span>':'';
+  var mir=(cat==='Finisher'&&cc)?'<span class="cr mir" style="color:'+crColor+'">'+cc.i+'</span>':'';
   var en=nm2(j);
   var sv=statsHtml(j.stats);
   var tag=catLabel(cat)+(j.kind&&cat==='Noncard Component'?' · '+j.kind:'');
-  return '<a class="item c-'+cat.replace(/\s+/g,'-')+'" href="'+go(j.id)+'" title="'+esc('在卡库中打开 '+nm(j))+'">'
+  return '<a class="item c-'+cat.replace(/\s+/g,'-')+'" data-nid="'+esc(j.id)+'" href="'+go(j.id)+'" title="'+esc('在卡库中打开 '+nm(j))+'">'
     +'<span class="tr">'+cr+'<span class="nm">'+esc(nm(j))+(en?'<span class="en">'+esc(en)+'</span>':'')+'</span>'+mir+'</span>'
     +'<span class="bd">'+(sv||'')+'<span class="tag">'+esc(tag)+'</span></span>'
     +'</a>';
@@ -224,6 +229,8 @@ function render(){
   row(ZH?'年龄':'Age',tb.age);
   row(ZH?'性别':'Gender',tb.gender);
   row(ZH?'种族':'Race',tb.race);
+  var smZh=ZH?(tb.special_mechanic_zh||f.special_mechanic_zh||''):'';
+  if(smZh) meta.push('<dt>'+esc(ZH?'特殊机制':'Special mechanic')+'</dt><dd><span id="smZh">'+esc(smZh)+'</span></dd>');
   row('ID',f.id||tb.id);
   var b1='<div class="tb">'
     +(title?'<div class="tbt">'+esc(title)+(title2&&title2!==title?' · '+esc(title2):'')+'</div>':'')
@@ -251,9 +258,21 @@ function render(){
     +'</div>';
   root.innerHTML=html;
   document.documentElement.className=ZH?'zh':'en';
+  /* 译名来源圆点（有台账条目才出现）：斗士名 / 特殊机制 / 每张卡名 */
+  if (window.BCNSRC) {
+    var fnEl=root.querySelector('.fhead .fn');
+    if(fnEl) BCNSRC.decorate(fnEl, TREE, String(f.id||''), 'name_zh');
+    var smEl=root.querySelector('#smZh');
+    if(smEl) BCNSRC.decorate(smEl, TREE, String(f.id||''), 'special_mechanic_zh');
+    root.querySelectorAll('.item[data-nid]').forEach(function(a){
+      var nmEl=a.querySelector('.nm');
+      if(nmEl) BCNSRC.decorate(nmEl, TREE, a.getAttribute('data-nid'), 'name_zh');
+    });
+  }
   document.title=name+' · BattleCON';
   var c=$('#crumb');
   c.innerHTML='<b>'+esc(name)+'</b>'+(title?' · '+esc(title):'');
+  if (window.BCNSRC) BCNSRC.decorate(c, TREE, String(f.id||''), 'title_zh');
   $('#lnk-browse').href='browse.html?tree='+encodeURIComponent(TREE);
 }
 /* 亮/暗主题：默认暗色，localStorage 记忆 */
@@ -269,7 +288,9 @@ function setTheme(t,persist){
 }
 document.getElementById('themeTog').addEventListener('click',function(){setTheme(THEME==='light'?'dark':'light',true);});
 setTheme(THEME,false);
-render();
+/* __NSRC__ 注入在 </body> 前：首屏渲染延后，来源圆点才有数据 */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render);
+else render();
 </script>
 </body>
 </html>

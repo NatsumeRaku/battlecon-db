@@ -85,6 +85,7 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 [data-theme="light"] .tile:hover{background:#f2f6fc}
 [data-theme="light"] .htitle,[data-theme="light"] .mech{color:#475467}
 </style>
+<link rel="stylesheet" href="assets/nsrc.css">
 </head>
 <body>
 <header>
@@ -94,6 +95,7 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
   <button id="themeTog" class="theme-tog" type="button" title="切换亮色/暗色">&#9728;</button>
 </header>
 <main id="home"></main>
+<script src="assets/nsrc.js"></script>
 <script>
 const RECORDS = __DATA__;
 const CORE = new Set(['Fighter','Style','Finisher','Unique Base','Unique Ability','Status Effect','Noncard Component','Form']);
@@ -134,11 +136,20 @@ function tile(f, byId, zh){
   const name = zh ? (f.name_zh||f.name||'') : (f.name||'');
   const title = zh ? (f.title_zh || (byId.get(id+'00')||{}).title_zh || f.title || '') : (f.title||'');
   const m = mech(f, byId, zh);
-  return '<a class="tile" href="fighter.html?tree='+(zh?'zh':'en')+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌总览"><div class="info">'
+  /* 机制/配件名若只对应一个非卡配件，记下它的 id，供来源圆点关联 */
+  let mid = '';
+  if (zh) {
+    const ncs = (f.component_list||[]).filter(function(cid){
+      const c = byId.get(cid);
+      return c && c.category==='Noncard Component' && (c.kind==='Token'||c.kind==='Marker'||c.kind==='Counter');
+    });
+    if (ncs.length === 1) mid = ncs[0];
+  }
+  return '<a class="tile" data-nid="'+esc(id)+'" href="fighter.html?tree='+(zh?'zh':'en')+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌总览"><div class="info">'
     +'<div class="hid">ID '+esc(id)+'</div>'
     +'<div class="hname">'+esc(name)+'</div>'
     +(title?'<div class="htitle">'+esc(title)+'</div>':'')
-    +'</div>'+(m?'<div class="mech">'+esc(m)+'</div>':'')+'</a>';
+    +'</div>'+(m?'<div class="mech" data-mid="'+esc(mid)+'">'+esc(m)+'</div>':'')+'</a>';
 }
 function groupHtml(title, fighters, byId, zh){
   if(!fighters.length) return '';
@@ -172,6 +183,19 @@ function render(lang){
   const root=$('#home');
   root.className=zh?'lang-zh':'lang-en';
   root.innerHTML=out||'<div class="empty">无数据</div>';
+  /* 译名来源圆点（有台账条目才出现）：斗士名 / 称号 / 机制配件名 */
+  if (window.BCNSRC) {
+    root.querySelectorAll('.tile').forEach(function(a){
+      const id = a.getAttribute('data-nid');
+      const nmEl = a.querySelector('.hname');
+      if (nmEl) BCNSRC.decorate(nmEl, lang, id, 'name_zh');
+      const tEl = a.querySelector('.htitle');
+      if (tEl) BCNSRC.decorate(tEl, lang, id, 'title_zh');
+      const mEl = a.querySelector('.mech');
+      const mid = mEl && mEl.getAttribute('data-mid');
+      if (mEl && mid) BCNSRC.decorate(mEl, lang, mid, 'name_zh');
+    });
+  }
   fitNames();
   document.querySelectorAll('.tabs button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang===lang); });
   try{ localStorage.setItem('bc-home-lang', lang); }catch(e){}
@@ -213,7 +237,9 @@ document.getElementById('themeTog').addEventListener('click',function(){setTheme
 setTheme(THEME,false);
 let initial='zh';
 try{ initial=localStorage.getItem('bc-home-lang')||'zh'; }catch(e){}
-render(initial==='en'?'en':'zh');
+/* __NSRC__ 由构建脚本注入在 </body> 前：首屏渲染延后到 DOMContentLoaded，圆点才有数据 */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ render(initial==='en'?'en':'zh'); });
+else render(initial==='en'?'en':'zh');
 </script>
 </body>
 </html>

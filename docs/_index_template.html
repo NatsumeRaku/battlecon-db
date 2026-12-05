@@ -360,9 +360,9 @@ body.edit-mode .ed-seg .sym{user-select:none}
   background:none;cursor:pointer;vertical-align:middle;touch-action:manipulation;line-height:0}
 .nsrc-dot::before{content:'';position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;
   background:#9aa4b2;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
-.nsrc-dot.src-official::before{background:#2563eb}
-.nsrc-dot.src-owl::before{background:#b07bff}
-.nsrc-dot.src-community::before{background:#3bbd57}
+.nsrc-dot.src-official::before{background:#3bbd57}
+.nsrc-dot.src-owl::before{background:#4a90ff}
+.nsrc-dot.src-community::before{background:#f59e0b}
 .nsrc-dot.src-draft::before{background:#9aa4b2}
 .nsrc-dot.is-stale::before{background:#e0a800;box-shadow:0 0 0 1px rgba(0,0,0,.35),0 0 0 3px rgba(224,168,0,.18)}
 .nsrc-dot:hover::before{transform:scale(1.35)}
@@ -379,9 +379,9 @@ body.edit-mode .ed-seg .sym{user-select:none}
 .nsrc-row .v{flex:1 1 auto;color:var(--fg);word-break:break-word}
 .nsrc-src{display:inline-flex;align-items:center;gap:5px}
 .nsrc-src .sw{width:8px;height:8px;border-radius:50%;display:inline-block;background:#9aa4b2}
-.nsrc-src.src-official .sw{background:#2563eb}
-.nsrc-src.src-owl .sw{background:#b07bff}
-.nsrc-src.src-community .sw{background:#3bbd57}
+.nsrc-src.src-official .sw{background:#3bbd57}
+.nsrc-src.src-owl .sw{background:#4a90ff}
+.nsrc-src.src-community .sw{background:#f59e0b}
 .nsrc-src.src-draft .sw{background:#9aa4b2}
 .nsrc-stale{color:#e0a800}
 #nsrcBack{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45)}
@@ -394,9 +394,9 @@ body.edit-mode .ed-seg .sym{user-select:none}
 #nsrcSheet .nsrc-hd b{font-size:14px}
 .ed-src{margin:2px 0 6px;font-size:11.5px;color:var(--dim)}
 .ed-src .sw{display:inline-block;width:8px;height:8px;border-radius:50%;background:#9aa4b2;margin-right:5px}
-.ed-src.src-official .sw{background:#2563eb}
-.ed-src.src-owl .sw{background:#b07bff}
-.ed-src.src-community .sw{background:#3bbd57}
+.ed-src.src-official .sw{background:#3bbd57}
+.ed-src.src-owl .sw{background:#4a90ff}
+.ed-src.src-community .sw{background:#f59e0b}
 .ed-src.src-draft .sw{background:#9aa4b2}
 #sugTog{width:auto;padding:0 9px;font-size:12px;color:var(--acc);border-color:var(--acc)}
 #directTog{width:auto;padding:0 9px;font-size:12px;white-space:nowrap;color:var(--hit);border-color:var(--hit)}
@@ -1309,6 +1309,12 @@ function makeNsrcDot(e) {
 }
 function decorateNsrc(root, r) {
   if (!root || !r) return;
+  /* 模板模式 / emoji 模式下不显示来源圆点（用户要求） */
+  if (TPL || EMO) {
+    root.querySelectorAll('.nsrc-dot').forEach(function (d) { d.remove(); });
+    hideNsrc();
+    return;
+  }
   const d = nsrcData();
   if (!d.byKey || !Object.keys(d.byKey).length) return;
   hideNsrc();
@@ -1331,7 +1337,10 @@ function decorateNsrc(root, r) {
     const e = nsrcFor(tree, id, k);
     if (!e) return;
     const old = el.querySelector('.nsrc-dot'); if (old) old.remove();
-    el.appendChild(makeNsrcDot(e));
+    /* 名字后面常跟块级英文副名（.en）：插到它前面，圆点才不会掉到下一行 */
+    const en = el.querySelector('.en');
+    if (en) el.insertBefore(makeNsrcDot(e), en);
+    else el.appendChild(makeNsrcDot(e));
   });
 }
 
