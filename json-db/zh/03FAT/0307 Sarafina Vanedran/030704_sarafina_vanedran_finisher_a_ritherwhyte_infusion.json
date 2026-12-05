@@ -26,7 +26,7 @@
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, +0~2 Range and gain \"End: Suffer Chip 1\"",
-   "text": "<bl-b>后置：</bl-b>本场对决余下的时间里，<i-sb>+0~2 距离</i-sb>并获得“<b>结束：</b>承受削命 1”。"
+   "text": "<bl-b>后置：</bl-b>本场对决余下的时间里，<i-sb>+0~2 距离</i-sb>并获得“<b>结束：</b>受到削命 1”。"
   }
  ],
  "linked": {

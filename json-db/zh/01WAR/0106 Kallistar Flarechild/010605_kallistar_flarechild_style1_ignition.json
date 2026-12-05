@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "Elemental",
    "effect": "+3 Power and suffer Chip 2",
-   "text": "<g-b>开始，元素：</g-b> <i-sb>+3 威力</i-sb> 并承受 <b>削命 2</b>。"
+   "text": "<g-b>开始，元素：</g-b> <i-sb>+3 威力</i-sb> 并受到<b>削命 2</b>。"
   },
   {
    "timing": "End",

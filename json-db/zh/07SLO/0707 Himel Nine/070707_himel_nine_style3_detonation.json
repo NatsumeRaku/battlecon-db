@@ -33,7 +33,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Suffer damage equal to your Power if you were hit. Otherwise, suffer Chip 2",
-   "text": "<bl-b>后置：</bl-b>若你被命中，则受到等同于你威力的伤害。否则，受到 <b>削命 2</b>。"
+   "text": "<bl-b>后置：</bl-b>若你被命中，则受到等同于你威力的伤害。否则，受到<b>削命 2</b>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

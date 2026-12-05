@@ -24,7 +24,7 @@
    "timing": "Sustain",
    "condition": "",
    "effect": "You suffer Chip 1",
-   "text": "<b>维持：</b>受到 <b>削命 1</b>。"
+   "text": "<b>维持：</b>受到<b>削命 1</b>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

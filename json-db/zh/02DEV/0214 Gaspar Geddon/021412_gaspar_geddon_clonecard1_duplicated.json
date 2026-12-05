@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "Clone is stunned",
    "effect": "Gaspar becomes stunned and suffers Chip 2",
-   "text": "<p-b>当</p-b><i-sb>克隆</i-sb>被眩晕时，加斯帕被眩晕并承受<i-sb>削命 2</i-sb>。"
+   "text": "<p-b>当</p-b><i-sb>克隆</i-sb>被眩晕时，加斯帕被眩晕并受到<i-sb>削命 2</i-sb>。"
   },
   {
    "timing": "",

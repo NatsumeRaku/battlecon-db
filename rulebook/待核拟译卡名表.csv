@@ -385,3 +385,9 @@
 0310,FAT,Xenitia Zook,血注卡·卡名,Draw 4,血注 4,拟译,同上,2026-12-04
 0310,FAT,Xenitia Zook,血注卡·卡名,Draw 5,血注 5,拟译,同上,2026-12-04
 0715,SLO,Victor,独有招式·卡名,?,？[待核],拟译,卡面卡名即为问号（_work/_crops/071510_title.png 已确认），中文用全角,2026-12-04
+021713,DEV,Iaxus the Shattered,效果措辞,Suffer Chip,受到削命,已改,官方来源：官方规则书/模式指南用词；用户 2026-12-05 指定统一「承受削命」→「受到削命」,2026-12-05
+022309,DEV,Lymn,效果措辞,Suffer Chip,受到削命,已改,同上,2026-12-05
+021412,DEV,Gaspar Geddon,效果措辞,Suffer Chip,受到削命,已改,同上,2026-12-05
+020811,DEV,Clinhyde Eight,效果措辞,Suffer Chip,受到削命,已改,同上（空格统一：受到 <b>削命 1</b>→受到<b>削命 1</b>）,2026-12-05
+020812,DEV,Clinhyde Eight,效果措辞,Suffer Chip,受到削命,已改,同上,2026-12-05
+020813,DEV,Clinhyde Eight,效果措辞,Suffer Chip,受到削命,已改,同上,2026-12-05

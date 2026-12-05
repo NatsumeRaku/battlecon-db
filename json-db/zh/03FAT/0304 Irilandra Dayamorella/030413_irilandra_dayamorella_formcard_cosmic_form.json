@@ -34,7 +34,7 @@
     "timing": "Start",
     "condition": "",
     "effect": "Suffer Chip 1",
-    "text": "<g-b>开始：</g-b>承受<b>削命 1</b>。"
+    "text": "<g-b>开始：</g-b>受到<b>削命 1</b>。"
    }
   ],
   "Stabilize": [

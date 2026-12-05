@@ -15,7 +15,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply your Style's stats and effects again. Suffer Chip 1",
-   "text": "<gy-b>展示：</gy-b>再次应用你风格的数值与效果。承受 <b>削命 1</b>。"
+   "text": "<gy-b>展示：</gy-b>再次应用你风格的数值与效果。受到<b>削命 1</b>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

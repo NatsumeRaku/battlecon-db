@@ -25,7 +25,7 @@
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Suffer Chip 3",
-   "text": "<g-b>开始，Δ≥3：</g-b>承受<i-sb>削命 3</i-sb>。"
+   "text": "<g-b>开始，Δ≥3：</g-b>受到<i-sb>削命 3</i-sb>。"
   },
   {
    "timing": "Before",

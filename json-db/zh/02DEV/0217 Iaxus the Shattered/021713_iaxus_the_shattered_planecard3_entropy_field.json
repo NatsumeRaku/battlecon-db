@@ -14,7 +14,7 @@
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "Chip 1. You suffer Chip 1",
-   "text": "<b>削命 1</b>。你承受 <b>削命 1</b>。"
+   "text": "<b>削命 1</b>。你受到<b>削命 1</b>。"
   },
   {
    "timing": "When",
