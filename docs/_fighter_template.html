@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>斗士卡牌总览</title>
+<style>
+@font-face{font-family:'BC Angry';src:url('fonts/angryblue.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate';src:url('fonts/copperplate.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate Light';src:url('fonts/copperplate-light.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Pangmen';src:url('fonts/pangmen.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC YouShe';src:url('fonts/youshe-biaotihei.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC STLiti';src:url('fonts/stliti.woff2') format('woff2');font-display:swap}
+:root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--tag:#1f2733}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:17px;font-weight:600;letter-spacing:.5px}
+h1 a{color:inherit;text-decoration:none}
+h1 a:hover{text-decoration:underline}
+.crumb{color:var(--dim);font-size:13px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumb b{color:var(--fg);font-weight:600}
+.links{margin-left:auto;display:flex;gap:14px}
+.links a{color:var(--acc);text-decoration:none;font-size:13px}
+.links a:hover{text-decoration:underline}
+main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
+.fhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:2px 0 14px}
+.fhead .fn{font-size:26px;font-weight:700;line-height:1.2}
+.fhead .fe{font-size:15px;color:var(--dim)}
+.fhead .fmeta{font-size:12px;color:var(--dim);letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+.blk{border:1px solid var(--line);border-radius:10px;background:rgba(22,26,33,.62);padding:13px 15px 15px;display:flex;flex-direction:column;min-height:120px}
+.blk.wide{grid-column:1/-1}
+.blk.wide .item{flex:0 1 300px}
+.blk>h2{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--dim);display:flex;align-items:center;gap:8px}
+.blk>h2 .cnt{font-weight:400;color:#5f6875;letter-spacing:0}
+.blk>h2 .rule{flex:1 1 auto;height:1px;background:var(--line)}
+.sub{margin:12px 0 7px;font-size:11px;letter-spacing:.1em;color:#5f6875}
+.sub:first-of-type{margin-top:0}
+.items{display:flex;flex-wrap:wrap;gap:8px}
+.item{flex:1 1 236px;max-width:100%;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;color:inherit;text-decoration:none}
+.item:hover{border-color:var(--acc);background:#19212d}
+.item .tr{display:flex;align-items:center;gap:7px;min-width:0}
+.item .cr{font-size:19px;line-height:1;flex:none;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.item .cr.mir{transform:scaleX(-1);margin-left:auto}
+.item .nm{font-size:17px;font-weight:700;line-height:1.28;word-break:break-word;min-width:0}
+.item .nm .en{display:block;font-size:11.5px;font-weight:400;color:var(--dim);margin-top:1px}
+.item .bd{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.sv{font-size:11.5px;line-height:1.5;border-radius:5px;padding:1px 6px;font-weight:700;background:var(--tag);color:var(--fg);white-space:nowrap}
+.sv i{font-style:normal;font-weight:400;font-size:10px;opacity:.72;margin-right:3px;letter-spacing:0}
+.sv.b{background:#54aef5;color:#0b0d11}
+.sv.r{background:#e8483c;color:#fff}
+.sv.g{background:#e8c33c;color:#0b0d11}
+.sv.gr{background:#3bbd57;color:#fff}
+.tag{font-size:10.5px;letter-spacing:.06em;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.zh .item .nm{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700}
+.en .item .nm{font-family:'BC Copperplate','Times New Roman',serif;font-weight:600}
+/* 第一块：tuckbox 信息 */
+.tb{display:flex;flex-direction:column;gap:10px}
+.tbn{font-size:22px;font-weight:700;line-height:1.2;word-break:break-word}
+.tbn .en{display:block;font-size:13px;font-weight:400;color:var(--dim);margin-top:2px}
+.tbt{font-size:12.5px;color:#c9d4e3;letter-spacing:.02em}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:12px;margin:0}
+.meta dt{color:var(--dim);white-space:nowrap}
+.meta dd{margin:0;color:var(--fg);min-width:0;word-break:break-word}
+.intro{margin:0;font-size:13px;line-height:1.65;color:#c9d4e3}
+.quote{margin:0;padding-left:10px;border-left:2px solid var(--line);font-size:12px;line-height:1.6;color:var(--dim);font-style:italic}
+.kit{display:flex;flex-wrap:wrap;gap:4px}
+.empty{color:#4e5563;font-size:12.5px;padding:6px 0}
+.blk>.empty{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:70px}
+</style>
+</head>
+<body>
+<header>
+  <h1><a href="index.html">BattleCON 斗士总览</a></h1>
+  <span class="crumb" id="crumb"></span>
+  <span class="links">
+    <a href="browse.html" id="lnk-browse">卡库查询 →</a>
+    <a href="review.html">修正审核 →</a>
+  </span>
+</header>
+<main id="fm"></main>
+<script>
+const DATA = __FDATA__;
+const $ = function(s){ return document.querySelector(s); };
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+/* 角标图标：与 browse 卡片标题栏同一套字符与颜色 */
+const CREST={
+  'red-diamond':{i:'\u25C6',c:'#e8483c'},
+  'orange-pentagon':{i:'\u2B1F',c:'#ff8a3d'},
+  'yellow-hexagon':{i:'\u2B22',c:'#f4c430'},
+  'green-tri-down':{i:'\u25BC',c:'#3bbd57'},
+  'blue-circle':{i:'\u25CF',c:'#54aef5'},
+  'purple-diamond':{i:'\u25C6',c:'#b07bff'},
+  'purple-heart':{i:'\u2665',c:'#b07bff'},
+  'purple-star':{i:'\u2605',c:'#b07bff'},
+  'purple-square':{i:'\u25A0',c:'#b07bff'},
+  'green-club':{i:'\u2663',c:'#3bbd57'},
+  'black-spade':{i:'\u2660',c:'#0c0e12'},
+  'gray-moon':{i:'\u263E',c:'#9aa4b2'},
+  'star8-alpha':{i:'\u2733',c:'#6ea8fe'},
+  'star8-beta':{i:'\u2734',c:'#6ea8fe'}
+};
+const crestKey=function(c){ return String(c).replace(/^[<]/,'').replace(/[>]$/,''); };
+/* 数值栏内嵌符号（与 browse 的 SYM 同源） */
+const SYM={'initiative':'\u25B2','stun-shield':'\u{1F6E1}','red-diamond':'\u25C7','orange-pentagon':'\u2B20',
+  'yellow-hexagon':'\u2B21','green-tri-down':'\u25BD','blue-circle':'\u25CB','purple-square':'\u25A1',
+  'purple-diamond':'\u2666','black-spade':'\u2660','purple-heart':'\u2665','gray-moon':'\u263E'};
+const STAT_ORD=[['range','距离','距','b'],['power','威力','威','r'],['priority','速度','速','g'],['guard','韧性','韧','gr']];
+const CAT_ZH={'Unique Base':'招式','Style':'风格','Finisher':'终结技','Unique Ability':'专属能力',
+  'Status Effect':'状态牌','Noncard Component':'非卡配件','Base':'招式','Tuckbox':'斗士盒','Fighter':'斗士'};
+
+const Q=new URLSearchParams(location.search);
+const TREE=Q.get('tree')==='en'?'en':(Q.get('tree')==='zh-diy'?'zh-diy':'zh');
+const ZH=TREE!=='en';
+const LIST=DATA[TREE]||[];
+const WANT=Q.get('id')||'';
+const REC=LIST.filter(function(x){return x.id===WANT;})[0]||LIST[0]||null;
+
+function nm(j){ return ZH?(j.name_zh||j.name||j.id||''):(j.name||j.id||''); }
+function nm2(j){ return ZH?(j.name||''):(j.name_zh||''); }
+function go(id){ return 'browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(id); }
+function catLabel(c){ return ZH?(CAT_ZH[c]||c):c; }
+function statVal(v){
+  return String(v==null?'':v).replace(/<([a-z0-9-]+)>/g,function(m,k){ return SYM[k]||m; });
+}
+function statsHtml(st){
+  if(!st||typeof st!=='object') return '';
+  var h='';
+  for(var i=0;i<STAT_ORD.length;i++){
+    var k=STAT_ORD[i][0];
+    if(!(k in st)) continue;
+    h+='<span class="sv '+STAT_ORD[i][3]+'" title="'+esc(STAT_ORD[i][1])+'"><i>'+esc(STAT_ORD[i][2])+'</i>'+esc(statVal(st[k]))+'</span>';
+  }
+  return h;
+}
+function item(j){
+  var ck=j.crest?crestKey(j.crest):''; var cc=ck&&CREST[ck];
+  var cat=String(j.category||j.cat||'');
+  var cr=cc?'<span class="cr" style="color:'+cc.c+'">'+cc.i+'</span>':'';
+  var mir=(cat==='Finisher'&&cc)?'<span class="cr mir" style="color:'+cc.c+'">'+cc.i+'</span>':'';
+  var en=nm2(j);
+  var sv=statsHtml(j.stats);
+  var tag=catLabel(cat)+(j.kind&&cat==='Noncard Component'?' · '+j.kind:'');
+  return '<a class="item c-'+cat.replace(/\s+/g,'-')+'" href="'+go(j.id)+'" title="'+esc('在卡库中打开 '+nm(j))+'">'
+    +'<span class="tr">'+cr+'<span class="nm">'+esc(nm(j))+(en?'<span class="en">'+esc(en)+'</span>':'')+'</span>'+mir+'</span>'
+    +'<span class="bd">'+(sv||'')+'<span class="tag">'+esc(tag)+'</span></span>'
+    +'</a>';
+}
+function items(arr){
+  if(!arr||!arr.length) return '<div class="empty">—</div>';
+  return '<div class="items">'+arr.map(item).join('')+'</div>';
+}
+function blk(title, extra, body, wide){
+  return '<section class="blk'+(wide?' wide':'')+'"><h2>'+esc(title)+(extra?'<span class="cnt">'+esc(extra)+'</span>':'')
+    +'<span class="rule"></span></h2>'+body+'</section>';
+}
+function render(){
+  var root=$('#fm');
+  if(!REC){ root.innerHTML='<div class="empty">无该斗士数据</div>'; return; }
+  var f=REC.f||{}, tb=REC.tb||{}, cards=REC.cards||[];
+  var orders={Finisher:[],Style:[],Base:[],UA:[],SE:[],NC:[],Stand:[]};
+  var other=[];
+  cards.forEach(function(c){
+    var cat=String(c.category||c.cat||'');
+    if(cat==='Finisher') orders.Finisher.push(c);
+    else if(cat==='Style') orders.Style.push(c);
+    else if(cat==='Unique Base'||cat==='Base') orders.Base.push(c);
+    else if(cat==='Unique Ability') orders.UA.push(c);
+    else if(cat==='Status Effect') orders.SE.push(c);
+    else if(cat==='Noncard Component'){ (c.kind==='Standup'?orders.Stand:orders.NC).push(c); }
+    else if(cat==='Tuckbox'||cat==='Fighter') return;
+    else other.push(c);
+  });
+  // 第一块：斗士信息（tuckbox）
+  var name=ZH?(tb.name_zh||f.name_zh||tb.name||f.name||''):(tb.name||f.name||'');
+  var name2=ZH?(tb.name||f.name||''):(tb.name_zh||f.name_zh||'');
+  var title=ZH?(tb.title_zh||f.title_zh||tb.title||f.title||''):(tb.title||f.title||'');
+  var title2=ZH?(tb.title||f.title||''):(tb.title_zh||f.title_zh||'');
+  var series=ZH?(tb.series_full_zh||tb.series_zh||f.series_full_zh||f.series_zh||''):(tb.series_full||tb.series||f.series_full||f.series||'');
+  var level=ZH?(tb.level_zh||f.level_zh||tb.level||f.level||''):(tb.level||f.level||'');
+  var arch=tb.archetype||f.fighting_styles||'';
+  var introV=ZH?(tb.intro_zh&&tb.intro_zh.length?tb.intro_zh:(tb.intro||[])):(tb.intro||tb.intro_zh||[]);
+  var intro=Array.isArray(introV)?introV.join(''):String(introV||'');
+  var quote=ZH?(tb.quote_on_box_zh||tb.quote_on_box||''):(tb.quote_on_box||tb.quote_on_box_zh||'');
+  var kit=tb.kit_content||[];
+  var meta=[];
+  function row(k,v){ if(v) meta.push('<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>'); }
+  row(ZH?'系列':'Series',series);
+  row(ZH?'等级':'Level',level);
+  row(ZH?'原型':'Archetype',arch);
+  row(ZH?'年龄':'Age',tb.age);
+  row(ZH?'性别':'Gender',tb.gender);
+  row(ZH?'种族':'Race',tb.race);
+  row('ID',f.id||tb.id);
+  var b1='<div class="tb">'
+    +(title?'<div class="tbt">'+esc(title)+(title2&&title2!==title?' · '+esc(title2):'')+'</div>':'')
+    +(meta.length?'<dl class="meta">'+meta.join('')+'</dl>':'')
+    +(intro?'<p class="intro">'+esc(intro)+'</p>':'')
+    +(quote?'<blockquote class="quote">'+esc(quote)+'</blockquote>':'')
+    +(kit.length?'<div class="kit">'+kit.map(function(x){return '<span class="tag">'+esc(x)+'</span>';}).join('')+'</div>':'')
+    +'</div>';
+  if(orders.UA.length) b1+='<div class="sub">'+esc(ZH?'专属能力':'Unique Ability')+'</div>'+items(orders.UA);
+  if(orders.SE.length) b1+='<div class="sub">'+esc(ZH?'状态牌':'Status Effect')+'</div>'+items(orders.SE);
+
+  var html='<div class="fhead"><div class="fn">'+esc(name)+'</div>'
+    +(name2?'<div class="fe">'+esc(name2)+'</div>':'')
+    +'<div class="fmeta">'+esc([f.id,series,level].filter(Boolean).join(' · '))+'</div></div>'
+    +'<div class="grid">'
+    + blk(ZH?'① 斗士信息':'1 Fighter', '', b1)
+    + blk(ZH?'② 终结技':'2 Finishers', orders.Finisher.length+' 张', items(orders.Finisher))
+    + blk(ZH?'③ 风格':'3 Styles', orders.Style.length+' 张', items(orders.Style))
+    + blk(ZH?'④ 招式':'4 Bases', orders.Base.length+' 张', items(orders.Base))
+    + blk(ZH?'⑤ 非卡配件与立像':'5 Tokens & Standups', (orders.NC.length+orders.Stand.length)+' 件',
+        (orders.Stand.length?'<div class="sub">'+esc(ZH?'立像':'Standup')+'</div>'+items(orders.Stand):'')
+        +(orders.NC.length?'<div class="sub">'+esc(ZH?'非卡配件':'Noncard Component')+'</div>'+items(orders.NC):'')
+        +((orders.Stand.length||orders.NC.length)?'':'<div class="empty">—</div>')
+        +(other.length?'<div class="sub">'+esc(ZH?'其他':'Other')+'</div>'+items(other):''), true)
+    +'</div>';
+  root.innerHTML=html;
+  document.documentElement.className=ZH?'zh':'en';
+  document.title=name+' · BattleCON';
+  var c=$('#crumb');
+  c.innerHTML='<b>'+esc(name)+'</b>'+(title?' · '+esc(title):'');
+  $('#lnk-browse').href='browse.html?tree='+encodeURIComponent(TREE);
+}
+render();
+</script>
+</body>
+</html>

@@ -85,6 +85,50 @@ def build_db(recs):
 
 TEMPLATE = os.path.join(OUT, '_index_template.html')
 HOME_TEMPLATE = os.path.join(OUT, '_home_template.html')
+FIGHTER_TEMPLATE = os.path.join(OUT, '_fighter_template.html')
+
+TB_KEYS = ('id', 'name', 'name_zh', 'title', 'title_zh', 'archetype', 'level', 'level_zh',
+           'age', 'gender', 'race', 'intro', 'intro_zh', 'quote_on_box', 'quote_on_box_zh',
+           'kit_content', 'series', 'series_zh', 'series_full', 'series_full_zh')
+FB_KEYS = ('id', 'name', 'name_zh', 'full_name', 'full_name_zh', 'title', 'title_zh',
+           'series', 'series_zh', 'series_full', 'series_full_zh', 'level', 'level_zh',
+           'fighting_styles', 'special_mechanic', 'special_mechanic_zh',
+           'unique_ability', 'unique_ability_zh')
+CB_KEYS = ('id', 'category', 'category_zh', 'name', 'name_zh', 'crest', 'kind', 'stats',
+           'level', 'level_zh')
+
+
+def slim(j, keys):
+    return {k: j[k] for k in keys if j.get(k) not in (None, '', [], {})}
+
+
+def fighter_pack(recs):
+    """每斗士一包：Fighter 摘要 + Tuckbox 全文 + component_list 内卡的精简条目（供 fighter.html 免全库加载）"""
+    out = {}
+    for tree in TREES:
+        rows = [r for r in recs if r['t'] == tree]
+        by_id = {str(r['j'].get('id')): r['j'] for r in rows}
+        arr = []
+        for r in sorted(rows, key=lambda x: str(x['j'].get('id'))):
+            f = r['j']
+            if f.get('category') != 'Fighter':
+                continue
+            fid = str(f.get('id') or '')
+            tb = by_id.get(fid[:4] + '00') if len(fid) == 4 else None
+            cards = []
+            for cid in (f.get('component_list') or []):
+                cj = by_id.get(str(cid))
+                if cj and cj.get('category') != 'Tuckbox':
+                    cards.append(slim(cj, CB_KEYS))
+            arr.append({
+                'id': fid,
+                'f': slim(f, FB_KEYS),
+                'tb': slim(tb, TB_KEYS) if tb else {},
+                'cards': cards,
+            })
+        out[tree] = arr
+    return out
+
 
 
 
@@ -102,8 +146,14 @@ def main():
     home = home_tpl.replace('__DATA__', data)
     home_out = os.path.join(OUT, 'index.html')
     open(home_out, 'w', encoding='utf-8', newline='\n').write(home)
+    # 斗士卡牌总览（每斗士一页，数据按 fighter 分包，不含全库 k 字段）
+    fpack = json.dumps(fighter_pack(recs), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    ftpl = open(FIGHTER_TEMPLATE, encoding='utf-8').read()
+    fighter_out = os.path.join(OUT, 'fighter.html')
+    open(fighter_out, 'w', encoding='utf-8', newline='\n').write(ftpl.replace('__FDATA__', fpack))
     print('records', len(recs))
     print('home', home_out, round(os.path.getsize(home_out) / 1048576, 2), 'MB')
+    print('fighter', fighter_out, round(os.path.getsize(fighter_out) / 1048576, 2), 'MB')
     print('browse', browse_out, round(os.path.getsize(browse_out) / 1048576, 2), 'MB')
     print('db  ', db, round(os.path.getsize(db) / 1048576, 2), 'MB')
 

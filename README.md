@@ -74,7 +74,8 @@ battlecon-diy-zh/
 - 总大小: ~625KB
 
 ## 卡库查询器
-- 生成：`python _build_index.py` → `docs/index.html`（单文件，数据内嵌，双击即用）+ `docs/battlecon.db`（SQLite + FTS5）
+- 生成：`python _build_index.py` → `docs/index.html`（斗士总览）+ `docs/fighter.html`（斗士卡牌总览，`?tree=&id=` 取数）+ `docs/browse.html`（卡库查询）+ `docs/battlecon.db`（SQLite + FTS5）
+- 页面层级：总览页点斗士 → 斗士卡牌总览（五块：斗士信息 / 终结技 / 风格 / 招式 / 非卡配件与立像）→ 点卡进卡库对应 id
 - 覆盖：en / zh / zh-diy 三树全量；同一 id 跨树自动对照
 - 检索：关键词空格分词 AND；树 / 系列 / 类别 / 难度筛选；`?id=021110&tree=zh` 深链
 - 时点着色：按 `convention/时点词表.md`「字色为时点派生样式」派生——初始设置/展示灰、开始/结束绿、前置/后置蓝、命中/伤害红、当/每当紫、投注/限定投注橙、专属时点（变形/稳定/超越等）斜半粗；`background` 的 `Gray Bar`/`Orange Bar` 渲染为灰底/橙底段

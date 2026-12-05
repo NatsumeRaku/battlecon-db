@@ -99,7 +99,7 @@ function tile(f, byId, zh){
   const name = zh ? (f.name_zh||f.name||'') : (f.name||'');
   const title = zh ? (f.title_zh||f.title||'') : (f.title||'');
   const m = mech(f, byId, zh);
-  return '<a class="tile" href="browse.html?tree='+(zh?'zh':'en')+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌"><div class="info">'
+  return '<a class="tile" href="fighter.html?tree='+(zh?'zh':'en')+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌总览"><div class="info">'
     +'<div class="hid">ID '+esc(id)+'</div>'
     +'<div class="hname">'+esc(name)+'</div>'
     +(title?'<div class="htitle">'+esc(title)+'</div>':'')
