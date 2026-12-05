@@ -352,12 +352,18 @@ const emoN = (ch, sign) => (m, n) => {
   if (n >= 4) return sign + ch + n;
   return sign + ch.repeat(Math.max(n, 1));
 };
+/* 保序：仅换术语与符号，数字位置不动（移除/获得类，不重复图标） */
+const emoF = (ch, sign) => (m, n) => sign + (parseInt(n, 10) || 0) + ch;
 const EMO_RULES = [
   [/无视护甲/g, '❌🛡'], [/无视韧性/g, '❌🪖'], [/眩晕免疫/g, '💫'],
   [/受到削命\s*(\d+)/g, emoN('💔', '')],
   [/削命\s*(\d+)/g, emoN('❤️‍🩹', '')],
   [/回复\s*(\d+)\s*生命/g, emoN('❤️', '+')],
+  [/获得\s*(\d+)\s*生命/g, emoF('❤️', '+')],
   [/支付\s*(\d+)\s*能量/g, emoN('⚡', '-')],
+  [/移除\s*(\d+)\s*能量/g, emoF('⚡', '-')],
+  [/获得\s*(\d+)\s*能量/g, emoF('⚡', '+')],
+  [/[Xx]\s*点\s*伤害/g, 'X🩸'],
   [/前进或后退\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '↔$1'],
   [/推动或拉动\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '⇔$1'],
   [/前进\s*(\d+(?:\s*[-~]\s*[\dX]+)?)/g, '→$1'],
@@ -384,7 +390,9 @@ const EMO_RULES = [
 ];
 const EMO_ONE = /(❤\uFE0F\u200D🩹)|([❌🛡🪖🗡🏹💨💫🌀❤💔⭕🛸🎰⚡🩸🕛🕑🕒🕓🕔🕖🕗🕘🕙↔⇔→←⇒⇐⮕]\uFE0F?)/g;
 function emoHtml(h) {
+  h = h.replace(/能量超载/g, '\u0001');   // 术语整体保留，不被「能量」拆开
   for (const [re, rep] of EMO_RULES) h = h.replace(re, rep);
+  h = h.replace(/\u0001/g, '能量超载');
   return h.replace(EMO_ONE, '<span class="emo">$1$2</span>');
 }
 const RT = {'gy-b':'t-gy','p-b':'t-p','bl-b':'t-bl','r-b':'t-r','o-b':'t-o','g-b':'t-g',
