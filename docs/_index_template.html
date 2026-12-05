@@ -558,16 +558,21 @@ function showEdBar(seg, a, b) {
     + '<div class="ed-row"><input class="reason" placeholder="理由 / 说明（可选）"></div>'
     + '<div class="ed-row">标签：<button data-tag="g-b" title="&lt;g-b&gt; 绿粗：开始/结束时点">绿粗</button><button data-tag="p-b" title="&lt;p-b&gt; 紫粗：只包 当/每当/When/Whenever 四词">紫粗</button>'
     + '<button data-tag="bl-b" title="&lt;bl-b&gt; 蓝粗：前置/后置时点">蓝粗</button><button data-tag="r-b" title="&lt;r-b&gt; 红粗：伤害/命中时点">红粗</button>'
-    + '<button data-tag="i-sb" title="&lt;i-sb&gt; 斜体半粗：专名/计数物/修正值">斜半粗</button><button data-tag="b" title="&lt;b&gt; 加粗(Heavy)：关键词">加粗</button><button data-tag="i" title="&lt;i&gt; 斜体：括注">斜体</button></div>'
+    + '<button data-tag="i-sb" title="&lt;i-sb&gt; 斜体半粗：专名/计数物/修正值">斜半粗</button><button data-tag="b" title="&lt;b&gt; 加粗(Heavy)：关键词">加粗</button><button data-tag="i" title="&lt;i&gt; 斜体：括注">斜体</button><button data-tag="br" title="&lt;br&gt; 换行：单标签，在光标处插入">换行</button></div>'
     + '<div class="ed-row"><button id="sugGen" class="primary">生成建议 JSON</button>'
     + '<button id="sugDirect" class="direct" style="margin-left:auto">维护者直接修正</button></div>'
-    + '<div class="ed-note">选中要改的词 → 点标签（未选中则插入空标签对）→ 生成 JSON → 复制发到会话。不会改动卡库数据。</div>';
+    + '<div class="ed-note">选中要改的词 → 点标签（未选中则插入空标签对，换行在光标处插入）→ 生成 JSON → 复制发到会话。不会改动卡库数据。</div>';
   bar.hidden = false;
   const ta = bar.querySelector('textarea'); ta.focus(); ta.setSelectionRange(0, 0);
   $('#edClose').onclick = hideEdBar;
   bar.querySelectorAll('[data-tag]').forEach(btn => btn.onclick = () => {
     const tag = btn.getAttribute('data-tag');
     const a = ta.selectionStart, b = ta.selectionEnd, s = ta.value.slice(a, b);
+    // 换行是单标签：在选区末尾/光标处插入，不包裹
+    if (tag === 'br') {
+      ta.value = ta.value.slice(0, b) + '<br>' + ta.value.slice(b);
+      ta.focus(); ta.setSelectionRange(b + 4, b + 4); return;
+    }
     // 选中词 → 只包选区；未选中 → 插入空标签对，光标落在中间
     if (tag === 'p-b' && s && !/^(当|每当|When|Whenever)$/.test(s)) { alert('<p-b> 只能包 当/每当/When/Whenever 四词之一'); return; }
     const open = '<' + tag + '>', close = '</' + tag + '>';
