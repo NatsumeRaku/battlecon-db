@@ -1,7 +1,7 @@
 {
  "id": "023001b",
  "name": "[blank]",
- "name_zh": "环境[待核]",
+ "name_zh": "生态魔法",
  "category": "Unique Ability",
  "series": "DEV",
  "series_zh": "毁灭",
@@ -12,7 +12,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Environment Markers",
-   "text": "<b>初始设置：</b>你拥有所有环境标记。"
+   "text": "<b>初始设置：</b>你拥有所有<i-sb>环境</i-sb>标记。"
   },
   {
    "timing": "Reveal",
