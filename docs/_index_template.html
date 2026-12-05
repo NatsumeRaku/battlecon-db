@@ -332,7 +332,8 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <div id="detail"></div>
 </main>
 <script>
-const RECORDS = __DATA__;
+/* browse 页隐藏尾号 00/99 的 json（tuckbox/立像），中英树一致 */
+const RECORDS = __DATA__.filter(function(r){ return !/(?:00|99)$/.test(String((r.j && r.j.id) || '')); });
 const byId = {};
 for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).push(r); }
 const $ = s => document.querySelector(s);
