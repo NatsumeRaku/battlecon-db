@@ -18,14 +18,14 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "本回合你无法被命中或受伤。",
-   "text": "本回合你无法被命中或受伤。"
+   "effect": "This beat, prevent the Opponent's attacks from Hitting you, and prevent all damage you would take.",
+   "text": "本回合，防止对手的攻击命中你，并防止所有即将对你造成的伤害。"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "你下回合 -2 威力;回收 1 箭矢。",
-   "text": "你下回合 <i-sb>-2 威力</i-sb>；回收 1 箭矢。"
+   "effect": "Next beat, you have -2 Power.",
+   "text": "<g-b>结束：</g-b>下回合，你拥有 <i-sb>-2 威力</i-sb>。"
   }
  ],
  "linked": {

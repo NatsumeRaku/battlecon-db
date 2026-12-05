@@ -1,7 +1,7 @@
 {
  "id": "210411",
  "name": "Nirvana Stance: Calm",
- "name_zh": "<i-sb>无极姿态</i-sb>·<i-sb>平静</i-sb>",
+ "name_zh": "无极姿态·平静",
  "category": "Form",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -18,8 +18,8 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "No effect.",
-   "text": "无效果。"
+   "effect": "(No effect)",
+   "text": "（无效果）"
   }
  ],
  "linked": {

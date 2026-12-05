@@ -25,13 +25,13 @@
    "timing": "Before",
    "condition": "",
    "effect": "Retreat 1-3.",
-   "text": "后退 1-3。"
+   "text": "<bl-b>前置：</bl-b>后退 1-3。"
   },
   {
    "timing": "End",
    "condition": "your Armor was not fully consumed",
-   "effect": "Start next beat: Armor X; X = your Armor this beat (max 2).",
-   "text": "下回合开始：<b>护甲 X</b>，X=你本回合护甲值<i>(X 至多为 2)</i>"
+   "effect": "Next beat, you have Armor X; X = your Armor this beat (max 2).",
+   "text": "<g-b>结束，护甲未被完全消耗：</g-b>下回合，你拥有 <b>护甲 X</b>，X 是你本回合的护甲值（至多 2）。"
   }
  ],
  "source": "DIY"

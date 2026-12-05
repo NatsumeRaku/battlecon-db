@@ -19,13 +19,13 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 4 (Full Body Cast)",
-   "text": "<b>护甲 4</b><i>(全身浇筑)</i>"
+   "text": "<b>护甲 4</b>（全身浇筑）"
   },
   {
    "timing": "Start",
    "condition": "",
-   "effect": "+2X Power; X = your current Armor (min 2; including this card and Barricade carryover).",
-   "text": "+2X 威力，X=你当前护甲值<i>(不足 2 则改为 2；含本卡护甲+壁垒结转)</i>"
+   "effect": "+2X Power; X = your current Armor (min 2).",
+   "text": "<g-b>开始：</g-b><i-sb>+2X 威力</i-sb>，X 是你当前的护甲值（不足 2 则改为 2）。"
   }
  ],
  "linked": {

@@ -18,14 +18,14 @@
   {
    "timing": "Before",
    "condition": "",
-   "effect": "前进 0-1。",
-   "text": "前进 0-1。"
+   "effect": "Advance 0-1.",
+   "text": "<bl-b>前置：</bl-b>前进 0-1。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "3+剑级:+1 威力。",
-   "text": "3+剑级：<i-sb>+1 威力</i-sb>。"
+   "effect": "+1 Power while you have 3+ Sword Rank.",
+   "text": "你有 <i-sb>3+ 剑级</i-sb> 时，<i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

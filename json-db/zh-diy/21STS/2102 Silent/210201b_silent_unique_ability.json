@@ -1,7 +1,7 @@
 {
  "id": "210201b",
- "name": "致命<i-sb>毒素</i-sb> [待核]",
- "name_zh": "致命<i-sb>毒素</i-sb>",
+ "name": "Deadly Poison",
+ "name_zh": "致命毒素",
  "category": "Unique Ability",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -12,14 +12,14 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "You may have at most 6 Poison counters.",
-   "text": "你至多6毒素计数物。"
+   "effect": "You may have at most 6 Poison.",
+   "text": "你至多拥有 <i-sb>6 毒素</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "The Opponent takes Chip X; X = your Poison; then remove 1 Poison.",
-   "text": "对手受到<b>削命 X</b>，X=你<i-sb>毒素</i-sb>数；然后移除 <i-sb>1 毒素</i-sb>。"
+   "effect": "The Opponent suffers Chip X; X = your Poison; then consume 1 Poison.",
+   "text": "<g-b>结束：</g-b>对手承受 <b>削命 X</b>，X 是你的<i-sb>毒素</i-sb>数；然后消耗 <i-sb>1 毒素</i-sb>。"
   }
  ],
  "source": "DIY",

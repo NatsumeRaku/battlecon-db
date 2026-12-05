@@ -16,6 +16,12 @@
  },
  "effects": [
   {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The Opponent has +2 Power; you have +4 Power.",
+   "text": "<gy-b>展示：</gy-b>对手 <i-sb>+2 威力</i-sb>，你 <i-sb>+4 威力</i-sb>。"
+  },
+  {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
@@ -24,14 +30,8 @@
   {
    "timing": "End",
    "condition": "",
-   "effect": "回收 1 易伤。",
-   "text": "回收 1 易伤。"
-  },
-  {
-   "timing": "Reveal",
-   "condition": "",
-   "effect": "对手 +2 威力,你 +4 威力[与我一战]。",
-   "text": "对手 <i-sb>+2 威力</i-sb>，你 <i-sb>+4 威力</i-sb>[与我一战]。"
+   "effect": "Regain 1 Vulnerable.",
+   "text": "<g-b>结束：</g-b>回收 <i-sb>1 易伤</i-sb>。"
   }
  ],
  "source": "DIY"

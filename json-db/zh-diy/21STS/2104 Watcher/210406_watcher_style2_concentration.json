@@ -18,14 +18,14 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "Enter Calm.",
-   "text": "进入<i-sb>平静</i-sb>。"
+   "effect": "Become Calm.",
+   "text": "<gy-b>展示：</gy-b>变为<i-sb>平静</i-sb>。"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2.",
-   "text": "后退 1-2。"
+   "text": "<g-b>开始：</g-b>后退 1-2。"
   },
   {
    "timing": "Ongoing",

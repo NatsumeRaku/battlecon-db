@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "回收 1 辉星。",
-   "text": "回收 1 辉星。"
+   "effect": "Regain 1 Star.",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 星力</i-sb>。"
   }
  ],
  "source": "DIY"

@@ -18,8 +18,8 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "威力+X,X=箭矢数×2+2,然后箭矢归零[全箭倾泻]。",
-   "text": "威力+X，X=箭矢数×2+2，然后箭矢归零[全箭倾泻]。"
+   "effect": "+X Power; X = twice your Arrows + 2; then your Arrows become 0.",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>箭矢</i-sb>数的两倍 +2；然后将你的箭矢归零。"
   }
  ],
  "linked": {

@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "Push or Pull 1; Evoke 1 Lightning Orb.",
-   "text": "推动或拉动 1；激发 1 闪电球。"
+   "effect": "Push or Pull 1. Evoke 1 Lightning Orb.",
+   "text": "<r-b>命中：</r-b>推动或拉动 1。激发 <i-sb>1 闪电球</i-sb>。"
   }
  ],
  "source": "DIY"

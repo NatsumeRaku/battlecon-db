@@ -12,46 +12,46 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "你至多6灾厄计数物。",
-   "text": "你至多6灾厄计数物。"
+   "effect": "You have up to 6 Doom.",
+   "text": "你至多拥有 <i-sb>6 厄运</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "若你的灾厄数≥对手当前生命,对手直接判负。",
-   "text": "若你的<i-sb>灾厄</i-sb>数≥对手当前生命，对手直接判负。"
+   "effect": "If your Doom is at least the Opponent's current Life, the Opponent is eliminated.",
+   "text": "<g-b>结束：</g-b>若你的<i-sb>厄运</i-sb>数不小于对手当前生命，对手被消灭。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "奥斯提:随从标记。生命至多 4,开局为 4,与你处于同一格。",
-   "text": "奥斯提：随从标记。生命至多 4，开局为 4，与你处于同一格。"
+   "effect": "Ostin is a follower marker with up to 4 Life, starting at 4, in your space.",
+   "text": "<i-sb>奥斯提</i-sb>是随从标记：生命至多 4，初始为 4，与你处于同一格。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "替伤:每回合首次你受到攻击伤害时,改为奥斯提生命 -1。",
-   "text": "替伤：每回合首次你受到攻击伤害时，改为奥斯提生命 -1。"
+   "effect": "Once each beat, the first time you take attack damage, change it to Ostin's Life -1.",
+   "text": "替伤：每回合你首次受到攻击伤害时，改为奥斯提的生命 -1。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "奥斯提生命归零时:休眠:贴你弃牌堆中最早的风格牌;该牌回手时:重置奥斯提(回复 4 生命,置于你所在格)",
-   "text": "奥斯提生命归零时：休眠：贴你弃牌堆中最早的风格牌；该牌回手时：重置奥斯提<i>(回复 4 生命，置于你所在格)</i>"
+   "effect": "At 0 Life, Ostin goes dormant: attach it to the earliest Style in your discard pile. When that card returns to your hand, reset Ostin (restore 4 Life, place it in your space).",
+   "text": "奥斯提生命为 0 时休眠：将其贴在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提（回复 4 生命，置于你所在的格）。"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "奥斯提朝对手转移 1 格(不可越过);随从标记位置变更用转移。",
-   "text": "奥斯提朝对手转移 1 格<i>(不可越过)</i>；随从标记位置变更用转移。"
+   "effect": "Ostin moves 1 space toward the Opponent (it cannot pass through).",
+   "text": "<g-b>结束：</g-b>奥斯提朝对手转移 1 格（不可越过）。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "多人局替伤为每回合首次(全体对手合计);休眠期间不在场上。",
-   "text": "多人局替伤为每回合首次<i>(全体对手合计)</i>；休眠期间不在场上。"
+   "effect": "In multiplayer, the redirection is once each beat in total across all opponents; a dormant Ostin is not on the board.",
+   "text": "多人对局中，替伤为每回合首次（全体对手合计）；休眠期间奥斯提不在场上。"
   }
  ],
  "source": "DIY",
- "mechanic_summary": "Necrobinder has up to 6 Calamity counters. At End, if her Calamity count is at least the Opponent's current Life, the Opponent loses immediately. Ostin (the necrotic hand, officially confirmed to be her own left hand) is a follower with up to 4 Life that starts at 4 in her slot. Once per beat, the first time she takes attack damage, that damage is changed to Ostin's Life -1, without triggering her damage-linked effects. At 0 Life Ostin goes dormant, attached to the earliest Style card in the discard pile, and resets to 4 Life when that card returns to hand. At End, Ostin moves 1 slot toward the Opponent without passing through. Chip does not trigger this redirection."
+ "mechanic_summary": "Necrobinder's Nether Pact: up to 6 Doom; at End, if her Doom is at least the Opponent's current Life, the Opponent is eliminated. Ostin, a follower marker with up to 4 Life starting at 4 in her space, absorbs the first attack damage she takes each beat (Ostin's Life -1). At 0 Life Ostin goes dormant on the earliest Style in her discard pile, resetting when that card returns to hand. At End, Ostin moves 1 space toward the Opponent."
 }

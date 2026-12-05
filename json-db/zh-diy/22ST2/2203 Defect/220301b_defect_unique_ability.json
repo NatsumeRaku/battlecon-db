@@ -12,58 +12,72 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "你有 3 球槽(位置无关,至多同时持有 3 球)与球供应区:闪电×2、冰霜×2、黑暗×2、玻璃×2(每型 2 枚=终身供给,消耗区不可回收;玻璃球碎裂移除游戏同此)。",
-   "text": "你有 3 球槽<i>(位置无关，至多同时持有 3 球)</i>与球供应区：闪电×2、冰霜×2、黑暗×2、玻璃×2<i>(每型 2 枚=终身供给，消耗区不可回收；玻璃球碎裂移除游戏同此)</i>。"
+   "effect": "You have 3 Orb Slots and an Orb supply: 2 Lightning, 2 Frost, 2 Dark, 2 Plasma, 2 Glass. Orbs in the discard zone cannot be regained.",
+   "text": "你拥有 3 个充能球槽，以及充能球供应区：<i-sb>2 闪电球</i-sb>、<i-sb>2 冰霜球</i-sb>、<i-sb>2 黑暗球</i-sb>、<i-sb>2 等离子球</i-sb>、<i-sb>2 玻璃球</i-sb>。消耗区中的充能球不能回收。"
   },
   {
    "timing": "Setup",
    "condition": "",
-   "effect": "将所有球放在供应区。生成 1 闪电球,1 冰霜球。",
-   "text": "将所有球放在供应区。生成 1 闪电球，1 冰霜球。"
+   "effect": "Place all Orbs in your supply; generate 1 Lightning Orb and 1 Frost Orb.",
+   "text": "<b>初始设置：</b>将所有充能球置于你的供应区。生成 <i-sb>1 闪电球</i-sb> 与 <i-sb>1 冰霜球</i-sb>。"
   },
   {
    "timing": "Start",
    "condition": "",
-   "effect": "结算每个球槽中球的效果(顺序无关):闪电球=对手削命 1;冰霜球=护甲 1;黑暗球=黑暗计数物 +1;玻璃球=上述效果翻倍。",
-   "text": "结算每个球槽中球的效果<i>(顺序无关)</i>：闪电球=对手<b>削命 1</b>；冰霜球=<b>护甲 1</b>；黑暗球=黑暗计数物 +1；玻璃球=上述效果翻倍。"
+   "effect": "Resolve the effect of each Orb in each Orb Slot.",
+   "text": "<g-b>开始：</g-b>结算每个充能球槽中充能球的效果。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "生成:将供应区 1 球放入空槽。若无法做到,先激发 1 球。",
-   "text": "生成：将供应区 1 球放入空槽。若无法做到，先激发 1 球。"
+   "effect": "Generate: place 1 Orb from your supply into an Orb Slot. If you cannot, Evoke 1 Orb first.",
+   "text": "生成：将供应区的 <i-sb>1 充能球</i-sb> 放入充能球槽。若无法做到，先激发 <i-sb>1 充能球</i-sb>。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "激发:结算对应效果两次,消耗该球。触发=仅结算对应效果,不消耗(线圈)。",
-   "text": "激发：结算对应效果两次，消耗该球。触发=仅结算对应效果，不消耗<i>(线圈)</i>。"
+   "effect": "Evoke: resolve that Orb's effect twice, then consume it. Trigger: resolve that Orb's effect once, without consuming it.",
+   "text": "激发：结算该充能球的效果两次，然后消耗它。触发：结算该充能球的效果一次，不消耗它。"
+  },
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Evoke 1 Orb.",
+   "text": "<o-b>限定投注：</o-b>激发 <i-sb>1 充能球</i-sb>。",
+   "background": "Orange Bar"
   },
   {
    "timing": "Ante",
    "condition": "",
-   "effect": "你可激发 1 个球(由你选择哪个球)。",
-   "text": "你可激发 1 个球<i>(由你选择哪个球)</i>。"
-  },
-  {
-   "timing": "Ante",
-   "condition": "",
-   "effect": "消耗 1 张手牌中的风格牌:获得 1 能量,或弃牌堆中最早的风格牌提前 1 回合回手。",
-   "text": "消耗 1 张手牌中的风格牌：获得 1 能量，或弃牌堆中最早的风格牌提前 1 回合回手。"
+   "effect": "Discard 1 Style from your hand: gain 1 Energy, or return the earliest Style in your discard pile to your hand 1 beat early.",
+   "text": "<o-b>投注：</o-b>弃置 1 张手牌中的风格牌：获得 1 能量，或使弃牌堆中最早的风格牌提前 1 回合回手。",
+   "background": "Orange Bar"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "集中(至多 3,开局 0):所有球效果数值+集中数;黑暗计数物(至多 5,开局 0):由黑暗球累积;投注激发黑暗球=按当前数量削命后归零。",
-   "text": "集中<i>(至多 3，开局 0)</i>：所有球效果数值+集中数；黑暗计数物<i>(至多 5，开局 0)</i>：由黑暗球累积；投注激发黑暗球=按当前数量削命后归零。"
+   "effect": "Focus (max 3, starting 0): your Orb effects are increased by X, X = your Focus.",
+   "text": "<i-sb>集中</i-sb>（至多 3，初始为 0）：你的充能球效果数值 + 你的集中数。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "玻璃球特性:每个结束阶段或它被激发时碎裂(移除游戏,不可回收)——供给仅 2 枚。",
-   "text": "玻璃球特性：每个结束阶段或它被激发时碎裂<i>(移除游戏，不可回收)</i>——供给仅 2 枚。"
+   "effect": "Lightning Orb: Chip 1. Frost Orb: Armor 2. Plasma Orb: gain 1 Energy. Dark Orb: +1 Dark counter. Glass Orb: double its effect.",
+   "text": "闪电球：<b>削命 1</b>。冰霜球：<b>护甲 2</b>。等离子球：获得 1 能量。黑暗球：<i-sb>黑暗</i-sb> +1。玻璃球：将其效果翻倍。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Dark (max 5, starting 0): when you Evoke a Dark Orb, the Opponent takes Chip X, X = your Dark, then your Dark becomes 0.",
+   "text": "<i-sb>黑暗</i-sb>（至多 5，初始为 0）：当你激发黑暗球时，对手承受 <b>削命 X</b>，X 是你的黑暗数，然后将黑暗归零。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "Glass Orbs shatter at each End and when Evoked: remove them from the game; they cannot be regained.",
+   "text": "玻璃球在每次结束阶段或它被激发时碎裂：将其移出游戏，不能回收。"
   }
  ],
  "source": "DIY",
- "mechanic_summary": "Defect has 3 orb slots and a supply zone (2 Lightning, 2 Frost, 2 Dark, 2 Glass). He starts by generating 1 Lightning and 1 Frost. Orbs resolve at Start (Lightning: the Opponent takes Chip 1; Frost: Armor 1; Dark: +1 counter; Glass: double the above). Generate, evoke and trigger are keywords. Ante to evoke 1 orb plus ante to consume 1 Style card from hand: gain 1 Energy, or return the earliest Style card in the discard pile to hand 1 beat early. Focus max 3; Dark counters max 5; Glass orbs shatter and are removed."
+ "mechanic_summary": "Defect's Fuel Core: 3 Orb Slots and a supply of 2 Lightning, 2 Frost, 2 Dark, 2 Plasma, 2 Glass; spent Orbs cannot be regained. Orb effects: Lightning Chip 1, Frost Armor 2, Plasma 1 Energy, Dark +1 Dark counter, Glass doubles. Generate places an Orb in a slot (Evoke first if none free). Evoke resolves twice then consumes; Trigger resolves once without consuming. Limited Ante: Evoke 1 Orb. Ante: discard a Style for 1 Energy or an earlier Style return. Focus (max 3) boosts all Orb numbers; Dark (max 5) is dealt as Chip when a Dark Orb is Evoked. Glass Orbs shatter at End and on Evoke, removed from the game."
 }

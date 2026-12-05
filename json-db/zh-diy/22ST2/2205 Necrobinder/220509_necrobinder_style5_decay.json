@@ -17,9 +17,9 @@
  "effects": [
   {
    "timing": "Reveal",
-   "condition": "for each <i-sb>1 Calamity</i-sb> you have",
-   "effect": "其 -1 速度(至多 -2)",
-   "text": "其 <i-sb>-1 速度</i-sb><i>(至多 -2)</i>"
+   "condition": "",
+   "effect": "The Opponent has -X Priority, X = your Doom (max -2).",
+   "text": "<gy-b>展示：</gy-b>对手拥有 <i-sb>-X 速度</i-sb>，X 是你的<i-sb>厄运</i-sb>数（至多 -2）。"
   }
  ],
  "source": "DIY"

@@ -18,8 +18,8 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "护甲 X,X=你当前毒素数(至多 3)",
-   "text": "<b>护甲 X</b>，X=你当前<i-sb>毒素</i-sb>数<i>(至多 3)</i>"
+   "effect": "Armor X; X = your Poison (max 3).",
+   "text": "<b>护甲 X</b>，X 是你当前的<i-sb>毒素</i-sb>数（至多 3）。"
   }
  ],
  "source": "DIY"

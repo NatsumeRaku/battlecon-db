@@ -18,8 +18,8 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "本攻击可跨越对手计算距离(弧线箭)",
-   "text": "本攻击可跨越对手计算距离<i>(弧线箭)</i>"
+   "effect": "This attack counts Range by crossing over the Opponent.",
+   "text": "本攻击可跨越对手计算距离。"
   }
  ],
  "source": "DIY"

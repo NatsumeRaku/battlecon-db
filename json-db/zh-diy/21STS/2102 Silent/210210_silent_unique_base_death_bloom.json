@@ -18,8 +18,8 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "Remove any number of Poison: +1 Power per 2 Poison (round up).",
-   "text": "移除任意数量<i-sb>毒素</i-sb>：每有 <i-sb>2 毒素 </i-sb><i-sb>+1 威力</i-sb><i>(向上取整)</i>。"
+   "effect": "Consume any number of Poison: +1 Power per 2 Poison (round up).",
+   "text": "<gy-b>展示：</gy-b>消耗任意数量<i-sb>毒素</i-sb>：每消耗 <i-sb>2 毒素</i-sb> 就 <i-sb>+1 威力</i-sb>（向上取整）。"
   }
  ],
  "source": "DIY"

@@ -11,7 +11,7 @@
  "source": "DIY",
  "unique_ability": "Mirage Poison",
  "unique_ability_zh": "蜃毒",
- "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is the number of Poison counters she has, then remove 1 Poison. She can Limited Ante to remove 2 Poison: the Opponent's attacks deal 2 less damage to her next beat.",
+ "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is her Poison, then she consumes 1 Poison. She can Ante to consume 2 Poison, making the Opponent's attacks deal her 2 less damage next beat. Her Styles and Unique Base gain Poison, and some effects scale with it.",
  "special_mechanic": "Mirage Poison",
  "special_mechanic_zh": "蜃毒",
  "full_name": "The Silent",

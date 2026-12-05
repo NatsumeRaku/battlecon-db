@@ -18,8 +18,8 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "消耗全部余烬,每 1 余烬就 +4 威力(至多 +12 威力);女巫之刻。",
-   "text": "消耗全部余烬，每 1 余烬就 <i-sb>+4 威力</i-sb><i>(至多 +12 威力)</i>；女巫之刻。"
+   "effect": "+X Power; X = 3 × your Ember (max 9); then consume all your Ember.",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>余烬</i-sb>数的三倍（至多 9）；然后消耗你的所有余烬。"
   }
  ],
  "linked": {

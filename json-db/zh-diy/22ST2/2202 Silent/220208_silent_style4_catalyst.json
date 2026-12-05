@@ -1,7 +1,7 @@
 {
  "id": "220208",
  "name": "Catalyst",
- "name_zh": "触媒",
+ "name_zh": "催化剂",
  "category": "Style",
  "series": "ST2",
  "series_zh": "杀戮尖塔2",
@@ -18,8 +18,8 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "本回合结束阶段,你的毒素结算两次(每回合限 1 次)",
-   "text": "本回合结束阶段，你的<i-sb>毒素</i-sb>结算两次<i>(每回合限 1 次)</i>"
+   "effect": "At this beat's End, resolve your Poison twice.",
+   "text": "<gy-b>展示：</gy-b>本回合的结束阶段，你的<i-sb>毒素</i-sb>结算两次。"
   }
  ],
  "source": "DIY"

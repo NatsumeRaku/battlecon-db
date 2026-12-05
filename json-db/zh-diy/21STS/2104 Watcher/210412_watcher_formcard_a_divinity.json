@@ -1,7 +1,7 @@
 {
  "id": "210412",
  "name": "Divinity",
- "name_zh": "<i-sb>神格</i-sb>",
+ "name_zh": "神格",
  "category": "Form",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -18,19 +18,27 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "+2X Power; X is your actual Power.",
-   "text": "+2X 威力，X 是你实际的威力。"
+   "effect": "Nirvana Stance is turned face down and disabled.",
+   "text": "（<i-sb>无极姿态</i-sb>翻面朝下并禁用。）"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "+5 Power.",
+   "text": "<i-sb>+5 威力</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "Become Calm. If you did not Hit this beat: gain 1 Energy.",
-   "text": "变为<i-sb>平静</i-sb>。本回合未命中：获得 1 能量。"
+   "effect": "Turn Nirvana Stance Calm side up.",
+   "text": "<g-b>结束：</g-b>将<i-sb>无极姿态</i-sb>翻回<i-sb>平静</i-sb>面朝上。"
+  },
+  {
+   "timing": "End",
+   "condition": "you did not Hit",
+   "effect": "Gain 1 Energy.",
+   "text": "<g-b>结束，未命中：</g-b>获得 1 能量。"
   }
  ],
- "linked": {
-  "side": "face",
-  "id": "210412b"
- },
  "source": "DIY"
 }

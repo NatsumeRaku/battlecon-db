@@ -1,7 +1,7 @@
 {
  "id": "210104",
  "name": "Reaper",
- "name_zh": "死神",
+ "name_zh": "死亡收割",
  "category": "Finisher",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -18,8 +18,8 @@
   {
    "timing": "Damage",
    "condition": "",
-   "effect": "Restore Life equal to the damage dealt by this attack (not above starting Life).",
-   "text": "你恢复等于本次攻击造成伤害的生命<i>(不超过初始生命)</i>"
+   "effect": "Restore Life equal to the damage dealt by this attack, not above your starting Life.",
+   "text": "<r-b>伤害：</r-b>回复等于本次攻击造成伤害的生命（不超过你的初始生命）。"
   }
  ],
  "linked": {

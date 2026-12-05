@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "Gain 2 Poison; Advance 1-2.",
-   "text": "你获得 <i-sb>2 毒素</i-sb>；前进 1-2。"
+   "effect": "Gain 2 Poison. Advance 1-2.",
+   "text": "<r-b>命中：</r-b>你获得 <i-sb>2 毒素</i-sb>。前进 1-2。"
   }
  ],
  "source": "DIY"

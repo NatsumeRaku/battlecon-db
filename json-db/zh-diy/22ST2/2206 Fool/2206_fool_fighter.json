@@ -11,7 +11,7 @@
  "source": "DIY",
  "unique_ability": "Echo Quiver",
  "unique_ability_zh": "余音箭袋",
- "mechanic_summary": "Fool has up to 3 Arrows and starts with 3. At Hit he consumes 1 Arrow, and he cannot Hit with no Arrows. At Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card is two-sided, Joy and Sorrow; an upright card counts as 1 counter and a sideways card as 2, up to 2 total, and the two sides are mutually exclusive. At Start, if Joy is face up, he gains 1 Energy per Joy counter, then removes them. While Sorrow is face up, 1+ Sorrow reduces his attack's Power by 1 per counter, upright -1 and sideways -2. At End he retreats 0-1 slots.",
+ "mechanic_summary": "Fool has up to 3 Arrows, starting with 3. At Hit he must spend 1 Arrow, and cannot Hit without one. At Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card is two-sided: off the board = none, face up = 1, sideways = 2, max 2, Joy and Sadness mutually exclusive. At Start, Joy gives 1 Energy per Joy and is then removed; Sadness reduces his attacks' Power by 1 per Sadness. At End he retreats 0-1.",
  "special_mechanic": "Echo Quiver",
  "special_mechanic_zh": "余音箭袋",
  "full_name": "The Fool",

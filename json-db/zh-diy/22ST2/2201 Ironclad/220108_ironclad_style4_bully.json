@@ -18,8 +18,8 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "1+易伤:+2 威力。",
-   "text": "1+易伤：<i-sb>+2 威力</i-sb>。"
+   "effect": "+2 Power while you have 1+ Vulnerable.",
+   "text": "你有 <i-sb>1+ 易伤</i-sb> 时，<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "DIY"

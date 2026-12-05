@@ -18,14 +18,20 @@
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "This beat you cannot be Hit or take damage.",
-   "text": "本回合你无法被命中或受到伤害。"
+   "effect": "This beat, prevent the Opponent's attacks from Hitting you, and prevent all incoming damage.",
+   "text": "本回合，防止对手的攻击命中你，并防止所有即将对你造成的伤害。"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "-2 Priority next beat; gain 1 Energy.",
-   "text": "你下回合 <i-sb>-2 速度</i-sb>；获得 1 能量。"
+   "effect": "Next beat, you have -2 Priority.",
+   "text": "<g-b>结束：</g-b>下回合，你拥有 <i-sb>-2 速度</i-sb>。"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Gain 1 Energy.",
+   "text": "<g-b>结束：</g-b>获得 1 能量。"
   }
  ],
  "linked": {

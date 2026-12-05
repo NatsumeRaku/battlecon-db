@@ -1,6 +1,6 @@
 {
  "id": "220101b",
- "name": "Vaku's Pact",
+ "name": "Vakuu's Pact",
  "name_zh": "瓦库之契",
  "category": "Unique Ability",
  "series": "ST2",
@@ -10,31 +10,38 @@
  "flavor": "",
  "effects": [
   {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "You have up to 2 Vulnerable and up to 3 Ember.",
+   "text": "你至多拥有 <i-sb>2 易伤</i-sb> 与 <i-sb>3 余烬</i-sb>。"
+  },
+  {
    "timing": "Setup",
    "condition": "",
-   "effect": "消耗所有易伤。",
-   "text": "消耗所有易伤。"
+   "effect": "Start with 0 Vulnerable and 0 Ember.",
+   "text": "<b>初始设置：</b>你拥有 0 <i-sb>易伤</i-sb> 与 0 <i-sb>余烬</i-sb>。"
   },
   {
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "支付 2 能量,回收 1 易伤。",
-   "text": "支付 2 能量，回收 1 易伤。"
+   "effect": "Spend 2 Energy: Regain 1 Vulnerable.",
+   "text": "<o-b>限定投注：</o-b>支付 2 能量，回收 <i-sb>1 易伤</i-sb>。",
+   "background": "Orange Bar"
   },
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "消耗任意数量易伤:每 1 易伤就+威力 X,X=你攻击的印刷威力的一半(向下取整)",
-   "text": "消耗任意数量易伤：每 1 易伤就+威力 X，X=你攻击的印刷威力的一半<i>(向下取整)</i>",
+   "effect": "Consume any number of Vulnerable: +X Power for each, X = half your attack's printed Power, rounded down.",
+   "text": "<r-b>命中，可选：</r-b>消耗任意数量<i-sb>易伤</i-sb>：每消耗 1 易伤就 <i-sb>+X 威力</i-sb>，X 是你本次攻击印刷威力的一半（向下取整）。",
    "optional": true
   },
   {
    "timing": "Recycle",
-   "condition": "you spent a Style due to an effect this beat",
-   "effect": "回收 1 余烬(至多 3)",
-   "text": "回收 1 余烬<i>(至多 3)</i>"
+   "condition": "you discarded a Style this beat",
+   "effect": "Regain 1 Ember (max 3).",
+   "text": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。"
   }
  ],
  "source": "DIY",
- "mechanic_summary": "Regent has up to 2 Vulnerable counters, starting at 0. Limited Ante: remove 2 Energy to Regain 1 Vulnerable (buying risk from Vaku). At Hit, he may consume any number of Vulnerable: each one gives +X Power, where X is half his attack's printed Power (rounded down). Recycle: if he consumed a Style card by an effect this beat, Regain 1 Ember (max 3)."
+ "mechanic_summary": "Ironclad's Vakuu's Pact: up to 2 Vulnerable and up to 3 Ember, starting empty. Limited Ante: spend 2 Energy to Regain 1 Vulnerable. At Hit, he may consume any number of Vulnerable, each giving +X Power, X = half his attack's printed Power (rounded down). Recycle: if he discarded a Style due to an effect this beat, Regain 1 Ember (max 3)."
 }

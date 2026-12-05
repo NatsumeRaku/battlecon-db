@@ -1,7 +1,7 @@
 {
  "id": "210405",
  "name": "Wrath",
- "name_zh": "暴怒",
+ "name_zh": "愤怒",
  "category": "Style",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -18,14 +18,14 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "Enter Wrath.",
-   "text": "进入<i-sb>愤怒</i-sb>。"
+   "effect": "Become Wrath.",
+   "text": "<gy-b>展示：</gy-b>变为<i-sb>愤怒</i-sb>。"
   },
   {
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-3.",
-   "text": "前进 1-3。"
+   "text": "<bl-b>前置：</bl-b>前进 1-3。"
   }
  ],
  "source": "DIY"

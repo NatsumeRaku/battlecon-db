@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "拉动 0-1;你获得 1 灾厄。",
-   "text": "拉动 0-1；你获得 <i-sb>1 灾厄</i-sb>。"
+   "effect": "Pull 0-1; gain 1 Doom.",
+   "text": "<r-b>命中：</r-b>拉动 0-1；你获得 <i-sb>1 厄运</i-sb>。"
   }
  ],
  "source": "DIY"

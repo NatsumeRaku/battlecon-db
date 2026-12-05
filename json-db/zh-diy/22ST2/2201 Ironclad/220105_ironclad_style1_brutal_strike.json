@@ -1,7 +1,7 @@
 {
  "id": "220105",
  "name": "Brutal Strike",
- "name_zh": "痛击",
+ "name_zh": "残暴打击",
  "category": "Style",
  "series": "ST2",
  "series_zh": "杀戮尖塔2",
@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "回收 1 易伤。",
-   "text": "回收 1 易伤。"
+   "effect": "Regain 1 Vulnerable.",
+   "text": "<r-b>命中：</r-b>回收 <i-sb>1 易伤</i-sb>。"
   }
  ],
  "source": "DIY"

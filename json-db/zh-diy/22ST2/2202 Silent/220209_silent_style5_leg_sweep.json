@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "对手下回合 -2 威力;推动或拉动 1。",
-   "text": "对手下回合 <i-sb>-2 威力</i-sb>；推动或拉动 1。"
+   "effect": "Next beat, the Opponent has -2 Power; Push or Pull 1.",
+   "text": "<r-b>命中：</r-b>下回合，对手拥有 <i-sb>-2 威力</i-sb>；推动或拉动 1。"
   }
  ],
  "source": "DIY"

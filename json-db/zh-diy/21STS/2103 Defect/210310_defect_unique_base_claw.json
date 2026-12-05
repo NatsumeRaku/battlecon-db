@@ -18,8 +18,8 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "Power +X; X = the number of times you have used Claw this game.",
-   "text": "威力+X，X=本局你使用爪击的次数。"
+   "effect": "+X Power; X = the number of times you have used Claw this duel.",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是本场对决中你使用爪击的次数。"
   }
  ],
  "source": "DIY"

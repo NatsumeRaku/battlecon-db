@@ -18,14 +18,14 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "威力+X,X=你毒素数 +2。",
-   "text": "威力+X，X=你<i-sb>毒素</i-sb>数 +2。"
+   "effect": "+X Power; X = your Poison + 2.",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>毒素</i-sb>数 +2。"
   },
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "移除你的全部毒素",
-   "text": "移除你的全部<i-sb>毒素</i-sb>"
+   "effect": "Consume all your Poison.",
+   "text": "<r-b>命中：</r-b>消耗你的所有<i-sb>毒素</i-sb>。"
   }
  ],
  "linked": {

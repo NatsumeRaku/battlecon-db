@@ -18,8 +18,8 @@
   {
    "timing": "End",
    "condition": "",
-   "effect": "Retreat 1-2.",
-   "text": "后退 1-2。"
+   "effect": "Retreat 1-2. If you Retreat, gain 1 Poison.",
+   "text": "<g-b>结束：</g-b>后退 1-2。若你后退，则获得 <i-sb>1 毒素</i-sb>。"
   }
  ],
  "source": "DIY"

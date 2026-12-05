@@ -19,7 +19,7 @@
    "timing": "End",
    "condition": "you took damage this beat",
    "effect": "Regain 1 Blood Rage (once per beat).",
-   "text": "回收 1 血怒[每回合限 1]。"
+   "text": "<g-b>结束，本回合受到伤害：</g-b>回收 <i-sb>1 血怒</i-sb>（每回合限 1 次）。"
   }
  ],
  "source": "DIY"

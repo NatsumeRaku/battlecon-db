@@ -18,14 +18,14 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "你获得 2 灾厄。",
-   "text": "你获得 <i-sb>2 灾厄</i-sb>。"
+   "effect": "Gain 2 Doom.",
+   "text": "<r-b>命中：</r-b>你获得 <i-sb>2 厄运</i-sb>。"
   },
   {
    "timing": "Damage",
    "condition": "",
-   "effect": "你恢复等同本次伤害一半的生命(向上取整)[死灵汲取]。",
-   "text": "你恢复等同本次伤害一半的生命<i>(向上取整)</i>[死灵汲取]。"
+   "effect": "Regain Life equal to half the damage dealt, rounded up.",
+   "text": "<r-b>伤害：</r-b>你回复等同本次伤害一半的生命（向上取整）。"
   }
  ],
  "source": "DIY"

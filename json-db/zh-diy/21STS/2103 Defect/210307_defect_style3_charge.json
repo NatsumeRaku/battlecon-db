@@ -1,7 +1,7 @@
 {
  "id": "210307",
  "name": "Charge",
- "name_zh": "充能",
+ "name_zh": "充电",
  "category": "Style",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -19,7 +19,13 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Generate 1 Lightning Orb.",
-   "text": "生成 1 闪电球。"
+   "text": "<gy-b>展示：</gy-b>生成 <i-sb>1 闪电球</i-sb>。"
+  },
+  {
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "+X Power; X = the number of Lightning Orbs in your Orb Slots.",
+   "text": "<i-sb>+X 威力</i-sb>，X 是你充能球槽中闪电球的数量。"
   }
  ],
  "source": "DIY"

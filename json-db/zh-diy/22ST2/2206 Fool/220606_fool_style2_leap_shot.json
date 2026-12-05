@@ -19,13 +19,13 @@
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2.",
-   "text": "前进或后退 1-2。"
+   "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
   },
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "推动 0-1。",
-   "text": "推动 0-1。"
+   "effect": "Push 0-1.",
+   "text": "<r-b>命中：</r-b>推动 0-1。"
   }
  ],
  "source": "DIY"

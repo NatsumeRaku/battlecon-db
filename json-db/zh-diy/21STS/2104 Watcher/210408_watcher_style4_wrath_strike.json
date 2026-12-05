@@ -17,15 +17,15 @@
  "effects": [
   {
    "timing": "Ongoing",
-   "condition": "you are in <i-sb>Wrath</i-sb>",
+   "condition": "you are in Wrath",
    "effect": "+1 Power.",
-   "text": "<i-sb>+1 威力</i-sb>。"
+   "text": "<i-sb>+1 威力</i-sb>（处于<i-sb>愤怒</i-sb>时）。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Advance 1-2.",
-   "text": "前进 1-2。"
+   "text": "<r-b>命中：</r-b>前进 1-2。"
   }
  ],
  "source": "DIY"

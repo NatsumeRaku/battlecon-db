@@ -17,9 +17,9 @@
  "effects": [
   {
    "timing": "Reveal",
-   "condition": "3+ Sword Rank",
-   "effect": "+3 威力,+0速度[铸成之剑的终审]。",
-   "text": "<i-sb>+3 威力</i-sb>，+0<initiative>速度[铸成之剑的终审]。"
+   "condition": "you have 3+ Sword Rank",
+   "effect": "+3 Power and +0 Priority.",
+   "text": "<gy-b>展示，剑级 3+：</gy-b><i-sb>+3 威力</i-sb>，<i-sb>+0 速度</i-sb>。"
   }
  ],
  "linked": {

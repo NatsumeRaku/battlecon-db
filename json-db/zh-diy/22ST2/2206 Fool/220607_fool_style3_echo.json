@@ -18,8 +18,8 @@
   {
    "timing": "End",
    "condition": "you did not Hit this beat",
-   "effect": "回收 1 箭矢[捡箭保险]。",
-   "text": "回收 1 箭矢[捡箭保险]。"
+   "effect": "Regain 1 Arrow.",
+   "text": "<g-b>结束，本回合未命中：</g-b>回收 <i-sb>1 箭矢</i-sb>。"
   }
  ],
  "source": "DIY"

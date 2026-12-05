@@ -18,8 +18,8 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "生成 1 玻璃球。",
-   "text": "生成 1 玻璃球。"
+   "effect": "Generate 1 Glass Orb.",
+   "text": "<gy-b>展示：</gy-b>生成 <i-sb>1 玻璃球</i-sb>。"
   }
  ],
  "source": "DIY"

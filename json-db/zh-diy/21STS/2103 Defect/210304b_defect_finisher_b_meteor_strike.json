@@ -1,7 +1,7 @@
 {
  "id": "210304b",
  "name": "Meteor Strike",
- "name_zh": "流星撞击",
+ "name_zh": "陨石打击",
  "category": "Finisher",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -19,13 +19,13 @@
    "timing": "End",
    "condition": "",
    "effect": "Gain 2 Energy.",
-   "text": "你获得 2 能量。"
+   "text": "<g-b>结束：</g-b>获得 2 能量。"
   },
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "The Opponent skips the Ante step.",
-   "text": "对手跳过投注阶段。"
+   "effect": "This beat, the Opponent cannot use Limited Ante.",
+   "text": "<gy-b>展示：</gy-b>本回合，对手不能进行<i-sb>限定投注</i-sb>。"
   }
  ],
  "linked": {

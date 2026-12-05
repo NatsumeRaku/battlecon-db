@@ -18,15 +18,14 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "你获得 1 毒素。",
-   "text": "你获得 <i-sb>1 毒素</i-sb>。"
+   "effect": "Gain 1 Poison.",
+   "text": "<r-b>命中：</r-b>你获得 <i-sb>1 毒素</i-sb>。"
   },
   {
    "timing": "End",
    "condition": "you did not Hit this beat",
-   "effect": "将本风格收回手中[每回合限 1]。",
-   "text": "将本风格收回手中[每回合限 1]。",
-   "optional": true
+   "effect": "Return this Style to your hand.",
+   "text": "<g-b>结束，本回合未命中：</g-b>将本风格收回你的手牌。"
   }
  ],
  "source": "DIY"

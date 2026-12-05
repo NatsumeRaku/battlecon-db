@@ -1,7 +1,7 @@
 {
  "id": "210404",
- "name": "Divinity",
- "name_zh": "<i-sb>神格</i-sb>",
+ "name": "Blasphemy",
+ "name_zh": "渎神",
  "category": "Finisher",
  "series": "STS",
  "series_zh": "杀戮尖塔",
@@ -18,8 +18,8 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "Become Divinity (without consuming Miracles).",
-   "text": "变为<i-sb>神格</i-sb><i>(不消耗<i-sb>奇迹</i-sb>)</i>。"
+   "effect": "Become Divinity (without spending Miracles).",
+   "text": "<gy-b>展示：</gy-b>变为<i-sb>神格</i-sb>（不支付奇迹）。"
   }
  ],
  "linked": {

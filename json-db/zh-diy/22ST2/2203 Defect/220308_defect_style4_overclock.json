@@ -18,14 +18,14 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "Regain 1 Focus.",
-   "text": "回收 1 集中。"
+   "effect": "Your Focus +1 (max 3).",
+   "text": "<gy-b>展示：</gy-b>你的<i-sb>集中</i-sb> +1（至多 3）。"
   },
   {
    "timing": "End",
-   "condition": "you did not spend a Style this beat",
-   "effect": "受到削命 2。",
-   "text": "受到<b>削命 2</b>。"
+   "condition": "you did not discard a Style this beat",
+   "effect": "Suffer Chip 2.",
+   "text": "<g-b>结束，本回合未弃置风格牌：</g-b>承受 <b>削命 2</b>。"
   }
  ],
  "source": "DIY"

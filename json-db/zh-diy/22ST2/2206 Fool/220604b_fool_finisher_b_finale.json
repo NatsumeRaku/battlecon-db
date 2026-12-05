@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "每 1 箭矢就 +1 威力;移出情绪卡:喜悦面获得 2 能量,悲伤面每枚 +2 威力[肥料兑现,v 2.2]。",
-   "text": "每 1 箭矢就 <i-sb>+1 威力</i-sb>；移出情绪卡：喜悦面获得 2 能量，悲伤面每枚 <i-sb>+2 威力</i-sb>[肥料兑现，v 2.2]。"
+   "effect": "For each Arrow, +1 Power; remove your Emotion card: gain 2 Energy if Joy is face up, or +2 Power for each Sadness if Sadness is face up.",
+   "text": "<r-b>命中：</r-b>每 1 <i-sb>箭矢</i-sb> 就 <i-sb>+1 威力</i-sb>；将情绪卡移出：若喜悦面朝上则获得 2 能量，若悲伤面朝上则每 1 悲伤就 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "linked": {

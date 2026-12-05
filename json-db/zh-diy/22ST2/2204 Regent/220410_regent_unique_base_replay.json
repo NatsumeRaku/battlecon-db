@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "消耗 1 辉星,重复执行本次攻击的命中效果。",
-   "text": "消耗 1 辉星，重复执行本次攻击的命中效果。",
+   "effect": "Spend 1 Star: repeat the Hit effect of this attack.",
+   "text": "<r-b>命中，可选：</r-b>消耗 <i-sb>1 星力</i-sb>：重复执行本次攻击的命中效果。",
    "optional": true
   }
  ],

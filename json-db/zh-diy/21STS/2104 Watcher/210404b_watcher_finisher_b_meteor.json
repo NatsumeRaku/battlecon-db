@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "The Opponent cannot Retreat next beat.",
-   "text": "对手下回合无法后退。"
+   "effect": "Next beat, the Opponent cannot Retreat.",
+   "text": "<r-b>命中：</r-b>下回合，对手不能后退。"
   }
  ],
  "linked": {

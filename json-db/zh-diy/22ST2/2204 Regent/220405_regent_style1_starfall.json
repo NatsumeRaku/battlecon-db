@@ -17,16 +17,15 @@
  "effects": [
   {
    "timing": "Before",
-   "condition": "for each Starlight spent",
-   "effect": "+1 威力(至多 +3)",
-   "text": "<i-sb>+1 威力</i-sb><i>(至多 +3)</i>",
-   "optional": true
+   "condition": "",
+   "effect": "This beat, +1 Power for each Star you spend (max +3).",
+   "text": "<bl-b>前置：</bl-b>本回合你每消耗 1 <i-sb>星力</i-sb> 就 <i-sb>+1 威力</i-sb>（至多 +3）。"
   },
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "推动 0-1。",
-   "text": "推动 0-1。"
+   "effect": "Push 0-1.",
+   "text": "<r-b>命中：</r-b>推动 0-1。"
   }
  ],
  "source": "DIY"

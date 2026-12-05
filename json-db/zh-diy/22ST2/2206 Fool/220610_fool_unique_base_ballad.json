@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "the Opponent did not move last beat",
-   "effect": "+4 威力且其被自动眩晕[猎手之眼]。",
-   "text": "<i-sb>+4 威力</i-sb>且其被自动眩晕[猎手之眼]。"
+   "effect": "+4 Power and Stun the Opponent.",
+   "text": "<r-b>命中，对手上回合未移动：</r-b><i-sb>+4 威力</i-sb>，且对手被眩晕。"
   }
  ],
  "source": "DIY"

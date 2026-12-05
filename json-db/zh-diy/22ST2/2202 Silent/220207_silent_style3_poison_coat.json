@@ -18,8 +18,8 @@
   {
    "timing": "Damage",
    "condition": "",
-   "effect": "本次攻击未被护甲与韧性减免的伤害,转化为你等量的毒素。",
-   "text": "本次攻击未被护甲与韧性减免的伤害，转化为你等量的<i-sb>毒素</i-sb>。"
+   "effect": "Damage not prevented by Armor or Toughness becomes Poison on you.",
+   "text": "<r-b>伤害：</r-b>本次攻击未被护甲与韧性减免的伤害，转化为等量的<i-sb>毒素</i-sb>。"
   }
  ],
  "source": "DIY"

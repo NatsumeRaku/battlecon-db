@@ -12,50 +12,51 @@
   {
    "timing": "Setup",
    "condition": "",
-   "effect": "Place all Orbs in the supply; generate 1 Lightning Orb and 1 Frost Orb.",
-   "text": "将所有充能球放在供应区。生成 1 闪电球，1 冰霜球。"
+   "effect": "Place all Orbs in your supply; generate 1 Lightning Orb and 1 Frost Orb.",
+   "text": "<b>初始设置：</b>将所有充能球置于你的供应区。生成 <i-sb>1 闪电球</i-sb> 与 <i-sb>1 冰霜球</i-sb>。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "You have 3 Orb Slots and an Orb supply: Lightning x2, Frost x2.",
-   "text": "你有 3 个充能球槽与充能球供应区：闪电×2、冰霜×2<i>(每型 2 枚=该型终身供给，消耗区不可回收)</i>。"
+   "effect": "You have 3 Orb Slots and an Orb supply: 2 Lightning Orbs, 2 Frost Orbs. Orbs in the discard zone cannot be regained.",
+   "text": "你拥有 3 个充能球槽，以及充能球供应区：<i-sb>2 闪电球</i-sb>、<i-sb>2 冰霜球</i-sb>。消耗区中的充能球不能回收。"
   },
   {
    "timing": "Start",
    "condition": "",
    "effect": "Resolve the effect of each Orb in each Orb Slot.",
-   "text": "结算每个充能球槽中充能球的效果。"
+   "text": "<g-b>开始：</g-b>结算每个充能球槽中充能球的效果。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Generate: place 1 Orb from the supply into a Slot; if you cannot, Evoke 1 Orb first.",
-   "text": "生成：将供应区 1 充能球放入充能球槽。若无法做到，先激发 1 充能球。"
+   "effect": "Generate: place 1 Orb from your supply into an Orb Slot. If you cannot, Evoke 1 Orb first.",
+   "text": "生成：将供应区的 <i-sb>1 充能球</i-sb> 放入充能球槽。若无法做到，先激发 <i-sb>1 充能球</i-sb>。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Evoke: resolve the corresponding effect twice and consume the Orb.",
-   "text": "激发：结算对应效果两次，消耗该充能球。"
+   "effect": "Evoke: resolve that Orb's effect twice, then consume it.",
+   "text": "激发：结算该充能球的效果两次，然后消耗它。"
   },
   {
-   "timing": "Ante",
+   "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Evoke 1 Orb.",
-   "text": "激发 1 个球。"
+   "text": "<o-b>限定投注：</o-b>激发 <i-sb>1 充能球</i-sb>。",
+   "background": "Orange Bar"
   },
   {
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Focus (max 3, start 0): Lightning Orbs gain Chip X, Frost Orbs gain Armor X; X = your Focus.",
-   "text": "集中<i>(至多 3，开局 0)</i>：你的闪电球效果获得<b>削命 X</b>，冰霜球效果获得<b>护甲 X</b>，X=你的集中数。"
+   "effect": "Focus (max 3, starting 0): your Lightning Orbs gain Chip X and your Frost Orbs gain Armor X; X = your Focus.",
+   "text": "<i-sb>集中</i-sb>（至多 3，初始为 0）：你的闪电球获得 <b>削命 X</b>，冰霜球获得 <b>护甲 X</b>，X 是你的集中数。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "Lightning Orb: Chip 1. Frost Orb: Armor 2.",
-   "text": "闪电球效果：<b>削命 1</b>。冰霜球效果：<b>护甲 2</b>。"
+   "text": "闪电球：<b>削命 1</b>。冰霜球：<b>护甲 2</b>。"
   }
  ],
  "source": "DIY",

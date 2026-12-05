@@ -18,8 +18,8 @@
   {
    "timing": "End",
    "condition": "you did not Hit",
-   "effect": "Take all Styles from the discard pile.",
-   "text": "拿起弃牌堆中的所有风格。"
+   "effect": "Resolve the effect of each Orb in each Orb Slot.",
+   "text": "<g-b>结束，未命中：</g-b>结算每个充能球槽中充能球的效果。"
   }
  ],
  "source": "DIY"

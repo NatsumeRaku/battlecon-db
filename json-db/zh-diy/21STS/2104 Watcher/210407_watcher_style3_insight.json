@@ -17,9 +17,9 @@
  "effects": [
   {
    "timing": "Reveal",
-   "condition": "you are in <i-sb>Calm</i-sb>",
+   "condition": "you are in Calm",
    "effect": "Gain 1 Energy.",
-   "text": "获得 1 能量。"
+   "text": "<gy-b>展示，处于平静：</gy-b>获得 1 能量。"
   }
  ],
  "source": "DIY"

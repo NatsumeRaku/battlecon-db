@@ -18,8 +18,8 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "依次激发每个球各 1 次(由你选择结算顺序;玻璃球激发=效果翻倍并碎裂)。",
-   "text": "依次激发每个球各 1 次<i>(由你选择结算顺序；玻璃球激发=效果翻倍并碎裂)</i>。"
+   "effect": "Evoke each Orb in each Orb Slot once, one at a time, in any order.",
+   "text": "<g-b>开始：</g-b>按你选择的顺序，依次激发每个充能球槽中的充能球各 1 次。"
   }
  ],
  "linked": {

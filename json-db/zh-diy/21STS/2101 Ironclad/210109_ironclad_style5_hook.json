@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "The Opponent has -2 Power and -1 Priority next beat.",
-   "text": "对手下回合 <i-sb>-2 威力</i-sb>、<i-sb>-1 速度</i-sb>。"
+   "effect": "Next beat, the Opponent has -2 Power and -1 Priority.",
+   "text": "<r-b>命中：</r-b>下回合，对手拥有 <i-sb>-2 威力</i-sb> 与 <i-sb>-1 速度</i-sb>。"
   }
  ],
  "source": "DIY"

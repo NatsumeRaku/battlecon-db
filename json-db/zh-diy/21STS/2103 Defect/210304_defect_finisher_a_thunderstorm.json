@@ -18,8 +18,8 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "Power +X; X = twice the number of Lightning Orbs Evoked this game.",
-   "text": "威力+X。X=本局被激发过的闪电球数×2。"
+   "effect": "+X Power; X = twice the number of Lightning Orbs in your discard zone.",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你消耗区中闪电球数的两倍。"
   }
  ],
  "linked": {

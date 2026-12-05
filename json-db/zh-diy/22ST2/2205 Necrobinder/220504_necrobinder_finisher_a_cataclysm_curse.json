@@ -18,14 +18,14 @@
   {
    "timing": "Start",
    "condition": "",
-   "effect": "威力+X,X=你灾厄数。",
-   "text": "威力+X，X=你<i-sb>灾厄</i-sb>数。"
+   "effect": "+X Power; X = your Doom.",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>厄运</i-sb>数。"
   },
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "移除你的全部灾厄",
-   "text": "移除你的全部<i-sb>灾厄</i-sb>"
+   "effect": "Consume all your Doom.",
+   "text": "<r-b>命中：</r-b>消耗你的所有<i-sb>厄运</i-sb>。"
   }
  ],
  "linked": {

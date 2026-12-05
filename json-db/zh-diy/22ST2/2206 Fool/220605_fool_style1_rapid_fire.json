@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "you have only 1 Arrow",
-   "effect": "+3 威力[最后一箭]。",
-   "text": "<i-sb>+3 威力</i-sb>[最后一箭]。"
+   "effect": "+3 Power.",
+   "text": "<r-b>命中，你只有 1 箭矢：</r-b><i-sb>+3 威力</i-sb>。"
   }
  ],
  "source": "DIY"

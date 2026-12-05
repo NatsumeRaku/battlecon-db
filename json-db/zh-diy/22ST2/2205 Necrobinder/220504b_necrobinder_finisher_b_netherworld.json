@@ -17,9 +17,9 @@
  "effects": [
   {
    "timing": "Reveal",
-   "condition": "you have 3+ <i-sb>Calamity</i-sb>",
-   "effect": "本回合对手无法恢复生命,且其韧性视为 0[判负窗口强制开启]。",
-   "text": "本回合对手无法恢复生命，且其韧性视为 0[判负窗口强制开启]。"
+   "condition": "you have 3+ Doom",
+   "effect": "This beat, the Opponent cannot regain Life, and its Toughness is 0.",
+   "text": "<gy-b>展示，3+ 厄运：</gy-b>本回合，对手不能回复生命，且其韧性视为 0。"
   }
  ],
  "linked": {

@@ -19,13 +19,13 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2.",
-   "text": "前进 1-2。"
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
    "timing": "Ongoing",
    "condition": "",
    "effect": "For each Blood Rage spent on this attack: +1 Power.",
-   "text": "本攻击每消耗 1 血怒：<i-sb>+1 威力</i-sb>。"
+   "text": "本攻击每消耗 <i-sb>1 血怒</i-sb>，就 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

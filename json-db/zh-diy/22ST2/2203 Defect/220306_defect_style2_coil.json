@@ -18,8 +18,8 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "触发你的每个闪电球各 1 次。",
-   "text": "触发你的每个闪电球各 1 次。"
+   "effect": "Trigger each Lightning Orb in your Orb Slots once.",
+   "text": "<r-b>命中：</r-b>触发你每个充能球槽中的闪电球各 1 次。"
   }
  ],
  "source": "DIY"
