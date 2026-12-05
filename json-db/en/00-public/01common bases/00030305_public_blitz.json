@@ -10,6 +10,13 @@
   "priority": 4,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Before: Advance 1-3",
+   "text": "Before: Advance 1-3"
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

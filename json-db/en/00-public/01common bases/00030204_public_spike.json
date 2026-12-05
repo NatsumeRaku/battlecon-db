@@ -10,6 +10,19 @@
   "priority": 4,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard,IgnoreArmor",
+   "text": "Ignore Guard,IgnoreArmor"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Start: AdvanceorRetreat 1.",
+   "text": "Start: AdvanceorRetreat 1."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

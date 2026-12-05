@@ -10,6 +10,19 @@
   "priority": 3,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "ThisattackdoesnothitOpponents.",
+   "text": "ThisattackdoesnothitOpponents."
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Start: AdvanceorRetreat 1-3.If youmovedpasttheOpponent, avoidtheOpponent's attack.",
+   "text": "Start: AdvanceorRetreat 1-3.If youmovedpasttheOpponent, avoidtheOpponent's attack."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

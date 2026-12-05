@@ -10,6 +10,19 @@
   "priority": 2,
   "guard": 2
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "IgnoreGuard",
+   "text": "IgnoreGuard"
+  },
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Start: Advance 1-2",
+   "text": "Start: Advance 1-2"
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

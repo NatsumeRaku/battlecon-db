@@ -10,6 +10,13 @@
   "priority": 2,
   "guard": 4
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Start: Retreat 1-2.",
+   "text": "Start: Retreat 1-2."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

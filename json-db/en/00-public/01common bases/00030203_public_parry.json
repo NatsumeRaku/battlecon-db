@@ -10,6 +10,25 @@
   "priority": 5,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "Armor 2"
+  },
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Reveal: Ifyou and the Opponent have the same printed Power,this attack'sRange becomes 1~6*.",
+   "text": "Reveal: Ifyou and the Opponent have the same printed Power,this attack'sRange becomes 1~6*."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "End: AdvanceorRetreat 1-3.",
+   "text": "End: AdvanceorRetreat 1-3."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

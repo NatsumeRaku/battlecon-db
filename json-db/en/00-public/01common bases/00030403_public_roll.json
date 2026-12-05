@@ -10,6 +10,19 @@
   "priority": 3,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Start",
+   "condition": "",
+   "effect": "Start: Advance orRetreat 1-3.If youmovedpasttheOpponent, avoidtheOpponent'sattack.",
+   "text": "Start: Advance orRetreat 1-3.If youmovedpasttheOpponent, avoidtheOpponent'sattack."
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Before: DiscardaBasefrom yourhand.This card copies itsRangeand Power.",
+   "text": "Before: DiscardaBasefrom yourhand.This card copies itsRangeand Power."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

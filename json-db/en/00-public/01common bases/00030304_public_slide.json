@@ -10,6 +10,13 @@
   "priority": 7,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Before: Advance orRetreat 1-3. IfyoumovedpasttheOpponent, this attack'sRangebecomes 1~6*",
+   "text": "Before: Advance orRetreat 1-3. IfyoumovedpasttheOpponent, this attack'sRangebecomes 1~6*"
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

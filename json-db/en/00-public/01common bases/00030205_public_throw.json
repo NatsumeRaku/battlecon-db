@@ -10,6 +10,13 @@
   "priority": 5,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Hit: Push 1 orPull 2",
+   "text": "Hit: Push 1 orPull 2"
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

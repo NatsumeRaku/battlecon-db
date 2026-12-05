@@ -10,6 +10,19 @@
   "priority": 6,
   "guard": 0
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Hit: Push orPull 1",
+   "text": "Hit: Push orPull 1"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "After: AdvanceorRetreat 1.",
+   "text": "After: AdvanceorRetreat 1."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

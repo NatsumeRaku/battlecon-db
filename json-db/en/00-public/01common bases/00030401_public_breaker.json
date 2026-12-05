@@ -10,6 +10,19 @@
   "priority": 3,
   "guard": "<stun-shield>"
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Stun Immunity",
+   "text": "Stun Immunity"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "After: AdvanceorRetreat 1-2",
+   "text": "After: AdvanceorRetreat 1-2"
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

@@ -10,6 +10,13 @@
   "priority": 7,
   "guard": 2
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Hit: Push orPull 1-2.Inflict 3 damage on each otherfighter adjacent to the Opponent.",
+   "text": "Hit: Push orPull 1-2.Inflict 3 damage on each otherfighter adjacent to the Opponent."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

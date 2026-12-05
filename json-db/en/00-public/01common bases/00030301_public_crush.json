@@ -10,6 +10,13 @@
   "priority": 2,
   "guard": 3
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Armor 2",
+   "text": "Armor 2"
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

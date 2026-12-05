@@ -10,6 +10,13 @@
   "priority": 3,
   "guard": 3
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Before: Retreat 1-2",
+   "text": "Before: Retreat 1-2"
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }

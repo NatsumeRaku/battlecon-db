@@ -10,6 +10,19 @@
   "priority": 4,
   "guard": 3
  },
- "effects": [],
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Multi-Attack: Hitseachfighter insidetherangeindividually.)",
+   "text": "Multi-Attack: Hitseachfighter insidetherangeindividually.)"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "After: Advance orRetreat 1.",
+   "text": "After: Advance orRetreat 1."
+  }
+ ],
  "source": "Official Card (TTS Mod)"
 }
