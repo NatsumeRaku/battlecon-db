@@ -26,7 +26,7 @@
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Spend all Concentration for +2 Power each",
-   "text": "<g-b>可选，开始：</g-b>支付所有<i-sb>专注</i-sb>来<i-sb>+2 威力</i-sb> 每.",
+   "text": "<g-b>开始，可选：</g-b>支付所有<i-sb>专注</i-sb>来<i-sb>+2 威力</i-sb> 每.",
    "optional": true
   }
  ],

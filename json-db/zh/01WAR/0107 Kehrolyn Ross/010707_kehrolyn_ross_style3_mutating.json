@@ -19,13 +19,13 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Morph: Mutated",
-   "text": "<i-sb>形态</i-sb>：<i-sb>变异体</i-sb>。"
+   "text": "<i-sb>变身</i-sb>：<i-sb>变异体</i-sb>。"
   },
   {
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the stats and effects of your active Morph again. Suffer Chip 1",
-   "text": "<gy-b>展示：</gy-b>再次应用你当前激活<i-sb>形态</i-sb>的数值与效果。受到<b>削命 1</b>。"
+   "text": "<gy-b>展示：</gy-b>再次应用你当前激活<i-sb>变身</i-sb>的数值与效果。受到<b>削命 1</b>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

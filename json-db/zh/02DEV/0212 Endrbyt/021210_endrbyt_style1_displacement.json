@@ -19,14 +19,14 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<bl-b>可选，前置：</bl-b>前进或后退 1。",
+   "text": "<bl-b>前置，可选：</bl-b>前进或后退 1。",
    "optional": true
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 2 Energy to Push or Pull 1-2",
-   "text": "<r-b>可选，命中：</r-b>支付<i-sb>2 能量</i-sb>来推动或拉动 1-2。",
+   "text": "<r-b>命中，可选：</r-b>支付<i-sb>2 能量</i-sb>来推动或拉动 1-2。",
    "optional": true
   }
  ],

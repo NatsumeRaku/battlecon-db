@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 1-5 Concentration for Armor 1 each",
-   "text": "<g-b>可选，开始：</g-b> 支付 1-5 <i-sb>专注</i-sb>来<b>护甲 1</b> 每.",
+   "text": "<g-b>开始，可选：</g-b> 支付 1-5 <i-sb>专注</i-sb>来<b>护甲 1</b> 每.",
    "optional": true
   },
   {

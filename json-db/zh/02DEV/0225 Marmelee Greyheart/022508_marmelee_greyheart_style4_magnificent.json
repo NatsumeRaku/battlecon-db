@@ -26,7 +26,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Spend 2 Concentration to Teleport to any space",
-   "text": "<bl-b>可选，后置：</bl-b>支付 <i-sb>2 专注</i-sb>，瞬移至任意格。",
+   "text": "<bl-b>后置，可选：</bl-b>支付 <i-sb>2 专注</i-sb>，瞬移至任意格。",
    "optional": true
   }
  ],

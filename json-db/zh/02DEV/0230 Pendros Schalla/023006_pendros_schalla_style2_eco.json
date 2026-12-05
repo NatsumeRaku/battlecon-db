@@ -19,14 +19,14 @@
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-2",
-   "text": "<r-b>可选，命中：</r-b>推动 1-2。",
+   "text": "<r-b>命中，可选：</r-b>推动 1-2。",
    "optional": true
   },
   {
    "timing": "After",
    "condition": "[blank]",
    "effect": "Advance 1-2. Regain 1 life if you entered an Environment's space",
-   "text": "<bl-b>可选，后置：</bl-b>前进 1-2。若你进入了某个<i>环境</i>的所在格，回复 1 生命。",
+   "text": "<bl-b>后置，可选：</bl-b>前进 1-2。若你进入了某个<i>环境</i>的所在格，回复 1 生命。",
    "optional": true
   }
  ],

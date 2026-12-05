@@ -19,14 +19,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 5 Energy. If you did, the Opponent cannot Advance or Retreat next beat",
-   "text": "<r-b>可选，命中：</r-b>支付<i-sb>5 能量</i-sb>。若如此，对手下回合不能前进或后退。",
+   "text": "<r-b>命中，可选：</r-b>支付<i-sb>5 能量</i-sb>。若如此，对手下回合不能前进或后退。",
    "optional": true
   },
   {
    "timing": "After",
    "condition": "",
    "effect": "Spend 1 Energy to Advance or Retreat 1",
-   "text": "<bl-b>可选，后置：</bl-b>支付<i-sb>1 能量</i-sb>来前进或后退 1。",
+   "text": "<bl-b>后置，可选：</bl-b>支付<i-sb>1 能量</i-sb>来前进或后退 1。",
    "optional": true
   }
  ],

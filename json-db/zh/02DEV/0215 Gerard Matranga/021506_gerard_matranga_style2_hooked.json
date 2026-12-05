@@ -25,7 +25,7 @@
    "timing": "Damage",
    "condition": "",
    "effect": "Pull 1 per damage dealt, as far as possible",
-   "text": "<r-b>伤害：</r-b>每造成 1 伤害就拉动 1。若你无法做到，则尽可能拉动。"
+   "text": "<r-b>伤害：</r-b>每造成 1 伤害就尽可能拉动 1。"
   }
  ],
  "source": "Official Card"

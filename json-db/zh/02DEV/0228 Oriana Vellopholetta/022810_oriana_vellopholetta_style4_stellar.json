@@ -25,7 +25,7 @@
    "timing": "Hit",
    "condition": "2+ <i-sb>Chaos</i-sb>",
    "effect": "Push or Pull 1–6",
-   "text": "<r-b>可选，命中，可选;2+<i-sb>混沌</i-sb>：</r-b>推动或拉动 1–6。",
+   "text": "<r-b>命中，可选，2+ <i-sb>混沌</i-sb>：</r-b>推动或拉动 1–6。",
    "optional": true
   }
  ],

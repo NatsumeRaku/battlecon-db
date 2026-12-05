@@ -31,7 +31,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Place a Wormhole in an unoccupied space within your attack's range",
-   "text": "<bl-b>可选，后置：</bl-b>在你的攻击距离内的一格未占据格放置 1 个<i-sb>虫洞</i-sb>。",
+   "text": "<bl-b>后置，可选：</bl-b>在你的攻击距离内的一格未占据格放置 1 个<i-sb>虫洞</i-sb>。",
    "optional": true
   }
  ],

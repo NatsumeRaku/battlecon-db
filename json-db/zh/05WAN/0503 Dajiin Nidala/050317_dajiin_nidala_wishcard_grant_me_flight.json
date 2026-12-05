@@ -15,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "Gain the following effects: • Before: Teleport to any space. • After: Teleport to any space",
-   "text": "<i-sb>授予：</i-sb>获得以下效果：<br>• <bl-b>前置：</bl-b>瞬移至任意格。<br>• <bl-b>后置：</bl-b>瞬移至任意格。"
+   "text": "<i-sb>被实现：</i-sb>获得以下效果：<br>• <bl-b>前置：</bl-b>瞬移至任意格。<br>• <bl-b>后置：</bl-b>瞬移至任意格。"
   }
  ],
  "source": "Official Card (TTS Mod)"

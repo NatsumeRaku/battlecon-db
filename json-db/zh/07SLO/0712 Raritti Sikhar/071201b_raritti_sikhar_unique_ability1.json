@@ -18,7 +18,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Activate a Fate in your Spread. If you do, perform its Flip Trigger. After this, if 6 Fates are active, shuffle all Fates from your Spread, except the one you just activated, into your Fate Deck. Then, deal 5 new cards in a line into your Spread, in whichever positions you choose. They are inactive",
-   "text": "<g-b>结束：</g-b>激活你牌阵中的 1 个命运。若如此，执行其翻面触发。之后，若有 6 个命运已激活，将你牌阵中除刚激活的那张外的所有命运洗入你的命运牌库。然后，由你选择位置，发出 5 张新牌排成一行放入你的牌阵。它们处于未激活状态。"
+   "text": "<g-b>结束：</g-b>激活你牌阵中的 1 个命运。若如此，执行其翻面触发。随后，若有 6 个命运已激活，将你牌阵中除刚激活的那张外的所有命运洗入你的命运牌库。然后，由你选择位置，发出 5 张新牌排成一行放入你的牌阵。它们处于未激活状态。"
   },
   {
    "timing": "Ongoing",

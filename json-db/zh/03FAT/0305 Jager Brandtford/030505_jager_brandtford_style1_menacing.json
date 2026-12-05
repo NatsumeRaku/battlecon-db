@@ -25,7 +25,7 @@
    "timing": "Start",
    "condition": "the Opponent's Base's name matches a Base name in your Discard Piles",
    "effect": "Become Active Player",
-   "text": "<g-b>开始，对手招式的名称与你弃牌堆中某个招式的名称相同：</g-b>成为<b>主动玩家</b>。"
+   "text": "<g-b>开始，对手招式的名称与你弃牌堆中某个招式的名称相同：</g-b>成为<b>先手玩家</b>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

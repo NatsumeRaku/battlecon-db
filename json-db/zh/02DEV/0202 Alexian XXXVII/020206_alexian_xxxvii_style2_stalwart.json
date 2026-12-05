@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-3. +2 Power if you moved 2 or more spaces this way and did not move past the Opponent",
-   "text": "<bl-b>可选，前置：</bl-b>前进 1-3;若移动 2+格且未越过对手,<i-sb>+2 威力</i-sb>。",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1-3;若移动 2+格且未越过对手,<i-sb>+2 威力</i-sb>。",
    "optional": true
   }
  ],

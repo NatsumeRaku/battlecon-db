@@ -20,7 +20,7 @@
    "timing": "Start",
    "condition": "the Opponent's attack is a Finisher",
    "effect": "Become Active Player",
-   "text": "成为主动玩家。"
+   "text": "成为先手玩家。"
   },
   {
    "timing": "Hit",

@@ -19,13 +19,13 @@
    "timing": "",
    "condition": "",
    "effect": "This attack's Range is 1~5 and is not modified by any other effect or your Style",
-   "text": "距离恒 1~5 且不受风格修正。"
+   "text": "本次攻击的距离恒为 1~5，不受任何其他效果或你的风格修正。"
   },
   {
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
-   "text": "<r-b>可选，命中：</r-b>推动 1 或拉动 1。",
+   "text": "<r-b>命中：</r-b>推动 1 或拉动 1。",
    "optional": true
   }
  ],

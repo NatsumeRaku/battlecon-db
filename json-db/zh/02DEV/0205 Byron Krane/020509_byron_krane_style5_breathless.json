@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Teleport to any space behind the Opponent",
-   "text": "<g-b>可选，开始：</g-b>瞬移至对手身后的任意一格。",
+   "text": "<g-b>开始，可选：</g-b>瞬移至对手身后的任意一格。",
    "optional": true
   },
   {

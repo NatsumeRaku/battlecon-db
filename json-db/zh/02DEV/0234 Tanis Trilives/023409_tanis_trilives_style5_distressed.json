@@ -25,7 +25,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Shift a Puppet 1-6",
-   "text": "<g-b>结束，可选：</g-b> 移动 1 个 <i-sb>木偶</i-sb> 1-6.",
+   "text": "<g-b>结束，可选：</g-b>转移 1 个 <i-sb>木偶</i-sb> 1-6。",
    "optional": true
   }
  ],

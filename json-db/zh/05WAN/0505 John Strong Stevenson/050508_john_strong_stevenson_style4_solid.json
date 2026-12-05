@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "Active Player",
    "effect": "Ignore Armor",
-   "text": "<gy-b>展示，主动玩家：</gy-b><b>无视护甲</b>。"
+   "text": "<gy-b>展示，先手玩家：</gy-b><b>无视护甲</b>。"
   },
   {
    "timing": "Reveal",

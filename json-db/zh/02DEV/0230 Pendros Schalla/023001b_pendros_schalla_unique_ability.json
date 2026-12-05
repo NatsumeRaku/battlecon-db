@@ -24,7 +24,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Place an Environment in a space without another Environment",
-   "text": "<bl-b>可选，前置：</bl-b>在没有其它环境的格放置 1 个环境。",
+   "text": "<bl-b>前置，可选：</bl-b>在没有其它环境的格放置 1 个环境。",
    "optional": true
   }
  ],

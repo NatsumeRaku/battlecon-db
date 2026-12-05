@@ -26,7 +26,7 @@
    "timing": "Hit",
    "condition": "Active Player",
    "effect": "+3 Power",
-   "text": "<r-b>命中，主动玩家：</r-b> <i-sb>+3 威力</i-sb>。"
+   "text": "<r-b>命中，先手玩家：</r-b> <i-sb>+3 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

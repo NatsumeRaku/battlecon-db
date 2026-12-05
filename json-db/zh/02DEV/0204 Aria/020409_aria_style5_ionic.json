@@ -31,7 +31,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Shift a Droid 1",
-   "text": "<bl-b>后置，可选：</bl-b> 移动 1 个 <i-sb>无人机</i-sb> 1.",
+   "text": "<bl-b>后置，可选：</bl-b> 转移 1 个 <i-sb>无人机</i-sb> 1.",
    "optional": true
   }
  ],

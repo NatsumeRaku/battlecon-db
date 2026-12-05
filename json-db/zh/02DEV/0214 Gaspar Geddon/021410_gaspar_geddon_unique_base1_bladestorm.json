@@ -25,7 +25,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Gaspar has +2 Power. Clone has +2 Power",
-   "text": "<bl-b>后置：</bl-b> 拥有 <i-sb>+2 威力</i-sb>。<i-sb>克隆</i-sb>拥有<i-sb>+2 威力</i-sb>。"
+   "text": "<bl-b>后置：</bl-b>加斯帕拥有<i-sb>+2 威力</i-sb>。<i-sb>克隆</i-sb>拥有<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card"

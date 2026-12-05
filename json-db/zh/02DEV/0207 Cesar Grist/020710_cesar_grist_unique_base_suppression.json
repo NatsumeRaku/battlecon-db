@@ -25,7 +25,7 @@
    "timing": "End",
    "condition": "you were hit:",
    "effect": "Advance or Retreat 1-2",
-   "text": "<g-b>可选，结束，你被命中：</g-b>前进或后退 1-2。",
+   "text": "<g-b>结束，可选，你被命中：</g-b>前进或后退 1-2。",
    "optional": true
   }
  ],

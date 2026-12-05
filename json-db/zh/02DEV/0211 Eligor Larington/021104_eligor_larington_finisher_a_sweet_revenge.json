@@ -20,7 +20,7 @@
    "timing": "",
    "condition": "",
    "effect": "Your life cannot fall below 1. (You still take all damage dealt.)",
-   "text": "你的生命不能降至 1 以下。（你仍然承受所有造成的伤害。）"
+   "text": "你的生命不能降至 1 以下。（你仍然受到所有造成的伤害。）"
   },
   {
    "timing": "Start",

@@ -26,7 +26,7 @@
    "timing": "Start",
    "condition": "no Modules in play",
    "effect": "+5 Power",
-   "text": "<g-b>开始， 无 模块 在 ：</g-b> <i-sb>+5 威力</i-sb>。"
+   "text": "<g-b>开始，场上无模块：</g-b><i-sb>+5 威力</i-sb>。"
   }
  ],
  "linked": {

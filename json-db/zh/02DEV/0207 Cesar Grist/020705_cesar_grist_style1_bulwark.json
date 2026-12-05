@@ -31,7 +31,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",
-   "text": "<bl-b>可选，后置：</bl-b>前进或后退 1-2。",
+   "text": "<bl-b>后置，可选：</bl-b>前进或后退 1-2。",
    "optional": true
   }
  ],

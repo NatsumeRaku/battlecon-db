@@ -15,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "Pick up your discard piles and attack pair. Set a new attack pair",
-   "text": "<i-sb>授予：</i-sb>拿起你的弃牌堆和攻击组合。设置新的攻击组合。"
+   "text": "<i-sb>被实现：</i-sb>拿起你的弃牌堆和攻击组合。设置新的攻击组合。"
   }
  ],
  "source": "Official Card (TTS Mod)"

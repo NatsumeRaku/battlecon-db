@@ -18,7 +18,7 @@
    "timing": "End",
    "condition": "you are not stunned",
    "effect": "Shift Jager 1-2",
-   "text": "<g-b>结束，可选，你未被眩晕：</g-b>移动<i-sb>雅格</i-sb> 1-2。",
+   "text": "<g-b>结束，可选，你未被眩晕：</g-b>转移<i-sb>雅格</i-sb> 1-2。",
    "optional": true
   }
  ],

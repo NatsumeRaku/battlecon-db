@@ -25,7 +25,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1",
-   "text": "<g-b>可选，开始：</g-b>后退 1。",
+   "text": "<g-b>开始，可选：</g-b>后退 1。",
    "optional": true
   }
  ],

@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Pull 1-3",
-   "text": "<bl-b>可选，前置，你被命中：</bl-b>拉动 1-3。",
+   "text": "<bl-b>前置，可选，你被命中：</bl-b>拉动 1-3。",
    "optional": true
   }
  ],

@@ -24,7 +24,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood",
-   "text": "<g-b>可选，结束：</g-b>支付任意数量的生命以使你的鲜血增加相同数值。然后激活 1 张鲜血费用等于或低于你鲜血值的使魔。",
+   "text": "<g-b>结束，可选：</g-b>支付任意数量的生命以使你的鲜血增加相同数值。然后激活 1 张鲜血费用等于或低于你鲜血值的使魔。",
    "optional": true
   }
  ],

@@ -26,7 +26,7 @@
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-6",
-   "text": "<r-b>可选，命中：</r-b>推动 1-6。",
+   "text": "<r-b>命中，可选：</r-b>推动 1-6。",
    "optional": true
   }
  ],

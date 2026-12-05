@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 5 Firepower to become Active Player",
-   "text": "<g-b>开始，可选：</g-b>支付 <i-sb>5 火力</i-sb>以成为主动玩家。",
+   "text": "<g-b>开始，可选：</g-b>支付 <i-sb>5 火力</i-sb>以成为先手玩家。",
    "optional": true
   },
   {
