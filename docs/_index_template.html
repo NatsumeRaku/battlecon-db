@@ -272,7 +272,7 @@ main.collapsed #listwrap{display:none!important;}
 body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
 
 /* ===== 编辑模式：zh 中文层句级修正 / Issue 提交 ===== */
-#editTog.on{color:var(--acc);border-color:var(--acc)}
+#editTog.on,#tplTog.on{color:var(--acc);border-color:var(--acc)}
 body.edit-mode .ed-seg{cursor:text;border-bottom:1px dashed transparent;border-radius:2px}
 body.edit-mode .ed-seg:hover{background:rgba(110,168,254,.14);border-bottom-color:var(--acc);border-bottom-style:solid}
 body.edit-mode .ed-seg .sym{user-select:none}
@@ -298,6 +298,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <button id="ltog" class="ltog" title="展开 / 收起列表">&#171;</button>
   <button id="fltTog" class="flt-tog" title="toggle filters">&#8801;</button>
   <button id="editTog" class="ltog" title="编辑模式（仅 zh 中文层）">&#9998;</button>
+  <button id="tplTog" class="ltog" title="模板模式">&#9638;</button>
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
   <a href="review.html" title="查看所有修正与建议" style="font-size:12px;color:var(--dim);text-decoration:none;white-space:nowrap">修正审核</a>
   <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
@@ -320,6 +321,8 @@ for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).
 const $ = s => document.querySelector(s);
 /* ===== 编辑模式：仅 zh 中文层，补丁经 GitHub Issue 提交 ===== */
 let EDIT = localStorage.getItem('bcedit') === '1';
+/* 模板模式：开启时 Style 卡走 PSD 模板渲染；关闭时沿用旧卡面渲染 */
+let TPL = localStorage.getItem('bctpl') !== '0';
 const EDIT_KEYS = ['name_zh', 'full_name_zh', 'title', 'title_zh', 'flavor', 'special_mechanic_zh'];
 const isEditKey = k => EDIT_KEYS.indexOf(k) >= 0 || /^effects(\.|$)/.test(String(k));
 function getPath(o, p) { let x = o; for (const k of String(p).split('.')) { if (x == null) return undefined; x = x[k]; } return x; }
@@ -747,7 +750,7 @@ function styleCardHtml(r, terms, zh){
 
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
-  if(j.category==='Style') return styleCardHtml(r, terms, zh);
+  if(TPL && j.category==='Style') return styleCardHtml(r, terms, zh);
   const ed=EDIT&&zh;
   const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
   const enName=(zh&&j.name_zh&&j.name)?j.name:'';
@@ -1067,6 +1070,17 @@ $('#editTog').addEventListener('click', () => {
   if (!EDIT) hideEdBar();
   if (sel >= 0 && hits[sel]) detail(hits[sel]);
 });
+function syncTplTog(){
+  const b = $('#tplTog'); if (!b) return;
+  b.classList.toggle('on', TPL);
+  b.title = TPL ? '模板模式：开（Style 卡按 PSD 模板渲染，点击关闭）' : '模板模式：关（沿用旧卡面，点击开启 PSD 模板）';
+  b.innerHTML = TPL ? '&#9638;' : '&#9639;';
+}
+$('#tplTog').addEventListener('click', () => {
+  TPL = !TPL; localStorage.setItem('bctpl', TPL ? '1' : '0');
+  syncTplTog();
+  if (sel >= 0 && hits[sel]) detail(hits[sel]);
+});
 $('#q').addEventListener('input', () => { sel = -1; search(); });
 for (const k of ['tree', 'series', 'cat', 'lv']) $('#' + k).addEventListener('change', () => {
   hideEdBar(); sel = -1; search();
@@ -1102,6 +1116,7 @@ document.addEventListener('mouseup', e => {
 document.body.classList.toggle('edit-mode', EDIT);
 $('#editTog').classList.toggle('on', EDIT);
 $('#editTog').innerHTML = EDIT ? '&#10003;' : '&#9998;';
+syncTplTog();
 
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitStyleText($('#detail')); });
 let _fitTimer = 0;
