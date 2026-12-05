@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "eb7704e",
    "timing": "After",
    "condition": "Duplicated inactive, Clone's space unoccupied",
    "effect": "Activate Duplicated and move the Base from this attack to it. Clone becomes an allied fighter that performs the Duplicated Attack Pair after this Attack Step ends",

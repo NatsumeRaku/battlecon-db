@@ -17,6 +17,7 @@
  "flavor": "「你现在只能做一件事：尖叫！为你的生命尖叫！」",
  "effects": [
   {
+   "eid": "ed62c66",
    "timing": "Hit",
    "condition": "",
    "effect": "Put any Suggestions in your Discard Piles into your supply. Then, activate all Suggestions. For the rest of the duel, Suggestions cannot be put into your Discard Piles",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5832ba",
    "timing": "",
    "condition": "the marker's slot has a bullet",
    "effect": "If the marker's slot has a bullet: +2 Power.",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e27b943",
    "timing": "Start",
    "condition": "",
    "effect": "+X Power; X = twice your Stars (max 10); then your Stars become 0.",

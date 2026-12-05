@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eb8c887",
    "timing": "Reveal",
    "condition": "",
    "effect": "本回合对手攻击你时,你可以取消之(每回合限 1 次)",
    "text": "本回合对手攻击你时，你可以取消之<i>(每回合限 1 次)</i>"
   },
   {
+   "eid": "ec55575",
    "timing": "End",
    "condition": "you cancelled the Opponent's attack this beat",
    "effect": "回收 1 酒意。",

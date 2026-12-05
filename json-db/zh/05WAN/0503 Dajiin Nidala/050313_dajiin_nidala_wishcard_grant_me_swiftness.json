@@ -11,6 +11,7 @@
  "flavor": "「如此速度，连风都追不上！」",
  "effects": [
   {
+   "eid": "e44342a",
    "timing": "",
    "condition": "",
    "effect": "+4 Priority",

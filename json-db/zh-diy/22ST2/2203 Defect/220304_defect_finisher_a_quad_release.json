@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e60e5f9",
    "timing": "Start",
    "condition": "",
    "effect": "Evoke each Orb in each Orb Slot once, one at a time, in any order.",

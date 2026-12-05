@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "eaddcb8",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent's Style has +0 Range, +0 Power, +0 Priority, and +0 Guard instead of its printed values",
    "text": "<gy-b>Reveal:</gy-b> The Opponent's <i-sb>Style</i-sb> has <i-sb>+0 Range</i-sb>, <i-sb>+0 Power</i-sb>, <i-sb>+0 Priority</i-sb>, and <i-sb>+0 Guard</i-sb> instead of its printed values."
   },
   {
+   "eid": "e3509c8",
    "timing": "Reveal",
    "condition": "1 Mirror held",
    "effect": "+0 Priority",
    "text": "<gy-b>Reveal, 1 Mirror held:</gy-b> <i-sb>+0 Priority</i-sb>, <b>Ignore Armor</b>."
   },
   {
+   "eid": "e86a45d",
    "timing": "Reveal",
    "condition": "1 Mirror held",
    "effect": "Ignore Armor",

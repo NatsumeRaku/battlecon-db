@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

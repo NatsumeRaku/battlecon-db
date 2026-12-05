@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
@@ -23,12 +24,14 @@
    "optional": true
   },
   {
+   "eid": "e90a38e",
    "timing": "Before",
    "condition": "Range 3+",
    "effect": "This attack does not hit",
    "text": "<bl-b>前置，距离 3+：</bl-b>此攻击不命中。"
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "Level 2+",
    "effect": "Push 1-2",

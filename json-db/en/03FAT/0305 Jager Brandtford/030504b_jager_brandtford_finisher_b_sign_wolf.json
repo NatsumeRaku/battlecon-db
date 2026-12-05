@@ -14,6 +14,7 @@
  "flavor": "I've been looking forward to this!",
  "effects": [
   {
+   "eid": "e82ee20",
    "timing": "Reveal",
    "condition": "",
    "effect": "Recover any Signature Move. Replace this attack with a Signature Move of your choice",

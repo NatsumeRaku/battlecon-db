@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ec65c57",
    "timing": "",
    "condition": "",
    "effect": "X is on or adjacent to the Projection",
    "text": "<i-sb>X</i-sb> is on or adjacent to the <i-sb>Projection</i-sb>."
   },
   {
+   "eid": "e78958f",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Force. The Opponent cannot Advance or Retreat",

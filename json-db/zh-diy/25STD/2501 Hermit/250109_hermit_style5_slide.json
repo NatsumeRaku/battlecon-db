@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ef6a5f9",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2.",

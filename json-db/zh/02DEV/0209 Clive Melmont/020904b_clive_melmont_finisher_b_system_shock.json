@@ -17,12 +17,14 @@
  "flavor": "「嗯……也许该用 B 计划了……」",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>。"
   },
   {
+   "eid": "e18f3e1",
    "timing": "Start",
    "condition": "no Modules in play",
    "effect": "+5 Power",

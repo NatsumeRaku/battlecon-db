@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e649185",
    "timing": "Ongoing",
    "condition": "",
    "effect": "If this attack did not hit, you cannot gain Trance or Level Up",

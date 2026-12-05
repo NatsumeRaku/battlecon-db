@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e1b92b7",
    "timing": "Reveal",
    "condition": "",
    "effect": "Spin the Cylinder: move the bullet marker to a slot of your choice (steady aim).",

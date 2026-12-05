@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "Ignore Guard."
   },
   {
+   "eid": "ee8b029",
    "timing": "Damage",
    "condition": "",
    "effect": "Trash the Opponent's Overload Tiles",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "you moved",
    "effect": "+2 Power",
    "text": "<r-b>Hit, you moved:</r-b> <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

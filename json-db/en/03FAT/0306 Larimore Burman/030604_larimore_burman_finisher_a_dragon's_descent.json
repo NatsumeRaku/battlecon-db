@@ -14,12 +14,14 @@
  "flavor": "Enough games!",
  "effects": [
   {
+   "eid": "e0c47e2",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks from Opponents who have not moved",
    "text": "Avoid attacks from Opponents who have not moved."
   },
   {
+   "eid": "e66a043",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to a space adjacent to the Opponent",

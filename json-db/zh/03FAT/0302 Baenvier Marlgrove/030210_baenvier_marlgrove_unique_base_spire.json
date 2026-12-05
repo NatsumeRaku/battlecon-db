@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eee118c",
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 3~5 and cannot be modified by your Style or other effects.)",
    "text": "（<i>此攻击的距离为 <i-sb>3~5</i-sb>，且不能被你的风格或其它效果改变。</i>）"
   },
   {
+   "eid": "eb05fb1",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to a space adjacent to the Opponent",

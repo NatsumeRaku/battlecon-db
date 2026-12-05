@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e106a18",
    "timing": "Reveal",
    "condition": "",
    "effect": "Generate 1 Lightning Orb.",
    "text": "<gy-b>展示：</gy-b>生成 <i-sb>1 闪电球</i-sb>。"
   },
   {
+   "eid": "e637800",
    "timing": "Ongoing",
    "condition": "",
    "effect": "+X Power; X = the number of Lightning Orbs in your Orb Slots.",

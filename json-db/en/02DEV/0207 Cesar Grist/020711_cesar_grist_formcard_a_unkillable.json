@@ -8,6 +8,7 @@
  "flavor": "\"I will not waver.\"",
  "effects": [
   {
+   "eid": "e86585c",
    "timing": "",
    "condition": "",
    "effect": "If you would be eliminated, you are stunned and your life becomes 1 instead. Become In Danger",

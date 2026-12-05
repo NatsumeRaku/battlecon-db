@@ -13,12 +13,14 @@
  "flavor": "「火之骄子，听我之声，服从我意！」",
  "effects": [
   {
+   "eid": "e9d98ca",
    "timing": "",
    "condition": "",
    "effect": "+1 Power",
    "text": "<i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "e98506a",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for Ignore Guard and Ignore Armor",

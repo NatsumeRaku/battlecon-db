@@ -14,18 +14,21 @@
  "flavor": "“It's just within my reach...”",
  "effects": [
   {
+   "eid": "eee1a6f",
    "timing": "",
    "condition": "1 Tracker",
    "effect": "Advance or Retreat 1",
    "text": "<r-b>Hit:</r-b> Advance or Retreat 1."
   },
   {
+   "eid": "ee92acc",
    "timing": "",
    "condition": "2-3 Tracker",
    "effect": "Advance or Retreat 1 immediately. +0~1 Range",
    "text": "Advance or Retreat 1 immediately. <i-sb>+0~1 Range</i-sb>."
   },
   {
+   "eid": "e53ae31",
    "timing": "",
    "condition": "4+ Tracker",
    "effect": "+0~1 Range, Avoid attacks at Range 1",

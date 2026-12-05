@@ -7,12 +7,14 @@
  "mechanic_summary": "Cionaodh has a Motorcycle Marker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility.",
  "effects": [
   {
+   "eid": "ea39464",
    "timing": "Setup",
    "condition": "",
    "effect": "Place the Motorcycle in your space. Choose an initial Motorcycle direction, either Advance or Retreat",
    "text": "<b>Setup:</b> Place the <i-sb>Motorcycle</i-sb> in your space. Choose an initial <i-sb>Motorcycle</i-sb> direction, either Advance or Retreat."
   },
   {
+   "eid": "e4ac086",
    "timing": "Whenever",
    "condition": "the Motorcycle leaves your space",
    "effect": "Advance or Retreat 0-1 in the same direction it moved",
@@ -20,6 +22,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "edc402e",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Shift the Motorcycle 1-3 in the direction it faces. If it reaches an edge of the arena, it reverses its direction and continues any remaining movement in the opposite direction",

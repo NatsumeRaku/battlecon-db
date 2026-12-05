@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2",

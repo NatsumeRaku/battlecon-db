@@ -14,12 +14,14 @@
  "flavor": "“The world has grown weary. Indines demands rest from the burden of your kind.”",
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>"
   },
   {
+   "eid": "e794280",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, +4 Power and gain “Start: Suffer Chip 2.”",

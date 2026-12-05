@@ -17,12 +17,14 @@
  "flavor": "「比预想的更好，但仍不是我的对手！」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "e103a9a",
    "timing": "Before",
    "condition": "you are on the Staff",
    "effect": "This attack's Range becomes 1~4*",

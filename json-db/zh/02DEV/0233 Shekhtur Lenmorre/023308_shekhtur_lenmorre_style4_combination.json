@@ -16,24 +16,28 @@
  },
  "effects": [
   {
+   "eid": "e22ba7d",
    "timing": "Reveal",
    "condition": "hit the opponent last beat:",
    "effect": "+1 Power",
    "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "hit the opponent last beat:",
    "effect": "+1 Priority",
    "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "e642cb3",
    "timing": "Start",
    "condition": "Priority 7+:",
    "effect": "Ignore Armor",
    "text": "<g-b>开始，速度 7+：</g-b>无视护甲。"
   },
   {
+   "eid": "e7b1552",
    "timing": "Before",
    "condition": "Range 3+:",
    "effect": "This attack does not hit the opponent",

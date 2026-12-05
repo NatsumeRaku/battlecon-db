@@ -14,12 +14,14 @@
  "flavor": "“Are you ready for this?!”",
  "effects": [
   {
+   "eid": "e8d720c",
    "timing": "Before",
    "condition": "",
    "effect": "+3 Power per active Shackle",
    "text": "<bl-b>Before:</bl-b> <i-sb>+3 Power</i-sb> per active Shackle."
   },
   {
+   "eid": "ea1a963",
    "timing": "Damage",
    "condition": "",
    "effect": "Deactivate all Shackles",

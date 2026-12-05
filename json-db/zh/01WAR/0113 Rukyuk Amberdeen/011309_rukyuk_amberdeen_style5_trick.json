@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e754e54",
    "timing": "End",
    "condition": "Range 1",
    "effect": "Retreat 1",

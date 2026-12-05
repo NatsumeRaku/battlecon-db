@@ -14,12 +14,14 @@
  "flavor": "“You have no idea what I'm capable of!”",
  "effects": [
   {
+   "eid": "e3a91f8",
    "timing": "Hit",
    "condition": "5 Fury or 5 Control",
    "effect": "The Opponent discards 2 Bases",
    "text": "<r-b>Hit, 5 <i-sb>Fury</i-sb> or 5 <i-sb>Control</i-sb>:</r-b> The Opponent discards 2 Bases."
   },
   {
+   "eid": "e4d768a",
    "timing": "After",
    "condition": "",
    "effect": "Recover the 2 Fury/Control trashed at the start of the game, set to the side of your choice",

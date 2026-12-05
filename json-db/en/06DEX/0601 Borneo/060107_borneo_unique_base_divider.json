@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
   },
   {
+   "eid": "ebe5c8f",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-3",
@@ -32,6 +35,7 @@
    "optional": true
   },
   {
+   "eid": "eaa8d44",
    "timing": "End",
    "condition": "",
    "effect": "Next beat, the Opponent has +1 Power and +1 Priority",

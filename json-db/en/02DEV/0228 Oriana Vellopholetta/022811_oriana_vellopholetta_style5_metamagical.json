@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2bddcf",
    "timing": "",
    "condition": "",
    "effect": "X is your Chaos",
    "text": "X is your <i-sb>Chaos</i-sb>."
   },
   {
+   "eid": "e8c1f5c",
    "timing": "After",
    "condition": "",
    "effect": "Regain 2 Magic",

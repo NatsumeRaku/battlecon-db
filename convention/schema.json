@@ -59,7 +59,7 @@
   },
   "effects": {
     "conditionedTimings": ["When", "Whenever"],
-    "allowedKeys": ["timing", "condition", "optional", "effect", "text", "background"],
+    "allowedKeys": ["eid", "timing", "condition", "optional", "effect", "text", "background"],
     "requiredKeys": ["timing", "effect", "text"]
   },
   "emptyStringPolicy": {

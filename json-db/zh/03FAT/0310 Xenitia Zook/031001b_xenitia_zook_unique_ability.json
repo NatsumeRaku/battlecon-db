@@ -10,12 +10,14 @@
  "mechanic_summary": "Xenitia has 5 Draw cards. These cards represent how much of her life she is risking to empower her abilities",
  "effects": [
   {
+   "eid": "eea6c5c",
    "timing": "Setup",
    "condition": "",
    "effect": "5 inactive Draws. Activate Draw 1. <draw> represents your current Draw value",
    "text": "<b>初始设置：</b>你拥有 5 个未激活的血注。激活血注 1。<draw> 代表你当前的血注值。"
   },
   {
+   "eid": "e041bfd",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select an inactive Draw then deactivate your current Draw. Activate the selected Draw when you reveal your Attack Pair (keep it hidden until then)",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e3e670b",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend 0-2 Life to gain a Force each",
@@ -30,6 +33,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e3a5755",
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Must spend any combination of life and/or Force equal to your Draw (you may be forced to spend your last life in this way)",

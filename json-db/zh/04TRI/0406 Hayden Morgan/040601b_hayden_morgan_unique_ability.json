@@ -10,18 +10,21 @@
  "mechanic_summary": "Hayden has 7 double sided Fury/Control Counters which she can use to enhance her attacks. Most of her cards give abilities by spending a group of Counters, flipping them over to their opposite side.",
  "effects": [
   {
+   "eid": "ee7b744",
    "timing": "Setup",
    "condition": "",
    "effect": "Gain 2 Fury and 2 Control. Then, gain your choice of 1 Fury or 1 Control. Trash all remaning Fury/Control",
    "text": "<b>初始设置：</b>获得<i-sb>2 狂怒</i-sb>与 2 控制。然后，选择获得<i-sb>1 狂怒</i-sb>或 1 控制。移除所有剩余的<i-sb>狂怒</i-sb>/控制。"
   },
   {
+   "eid": "e8b0aa5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "If you deplete a Fury or Control, also flip it over to its opposite side. (Converting Fury to Control or vice versa.)",
    "text": "若你消耗 1 <i-sb>狂怒</i-sb>或控制，也将其翻面至相反一侧。（将<i-sb>狂怒</i-sb>转为控制，或反之。）"
   },
   {
+   "eid": "ee4db62",
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain all Fury/Control. They remain on their current side",

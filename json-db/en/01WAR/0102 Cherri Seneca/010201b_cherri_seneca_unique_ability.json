@@ -7,12 +7,14 @@
  "mechanic_summary": "Cherri has an Insight Token. She can ante this to force a Clash, allowing her to set up for attacks the Opponent wasn't expecting to play.",
  "effects": [
   {
+   "eid": "e8592f4",
    "timing": "Setup",
    "condition": "",
    "effect": "Insight",
    "text": "<b>Setup:</b> You have <i-sb>Insight</i-sb>."
   },
   {
+   "eid": "e13ad45",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Insight (Cause a Clash. +2 Power if you could not)",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e4b4ee6",
    "timing": "Whenever",
    "condition": "you Clash or extend a Clash",
    "effect": "Chip 1",
@@ -27,6 +30,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "ea34152",
    "timing": "End",
    "condition": "3+ damage taken",
    "effect": "Regain Insight",

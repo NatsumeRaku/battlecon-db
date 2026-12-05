@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e66f75f",
    "timing": "Reveal",
    "condition": "you are in Calm",
    "effect": "Gain 1 Energy.",

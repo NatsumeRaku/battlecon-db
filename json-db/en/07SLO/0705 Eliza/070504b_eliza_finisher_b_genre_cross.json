@@ -14,6 +14,7 @@
  "flavor": "Adventure exists only in the space between triumph and defeat.",
  "effects": [
   {
+   "eid": "e1b1bca",
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate all your Genres for +3 Power per Genre deactivated this way",

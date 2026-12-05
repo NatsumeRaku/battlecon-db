@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e2f8273",
    "timing": "Reveal",
    "condition": "you have 3+ Sword Rank",
    "effect": "+3 Power and +0 Priority.",

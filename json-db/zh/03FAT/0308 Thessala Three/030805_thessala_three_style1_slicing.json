@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e832331",
    "timing": "When",
    "condition": "the Opponent Retreats",
    "effect": "+0~2 Range",

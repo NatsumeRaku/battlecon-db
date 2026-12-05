@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eaf1199",
    "timing": "",
    "condition": "",
    "effect": "X is a space the Motorcycle entered during this beat",
    "text": "X 为本回合<i-sb>摩托</i-sb>进入的 1 格。"
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",

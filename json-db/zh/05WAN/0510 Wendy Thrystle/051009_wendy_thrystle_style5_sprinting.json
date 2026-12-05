@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",
    "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "Opponent on an edge of the arena",
    "effect": "+2 Power",
    "text": "<r-b>命中，对手位于场地边缘：</r-b><i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e1462ae",
    "timing": "After",
    "condition": "",
    "effect": "Shift a Target 1-2",

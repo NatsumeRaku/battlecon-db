@@ -10,12 +10,14 @@
  "mechanic_summary": "Adjenna has 6 Petrify Counters, and these build up while she remains adjacent to the Opponent and avoids stuns. Petrify increases her power over the Opponent as it builds up and can instantly destroy the Opponent.",
  "effects": [
   {
+   "eid": "ee53e47",
    "timing": "Setup",
    "condition": "",
    "effect": "All Petrify is depleted",
    "text": "<b>初始设置：</b>消耗所有<i-sb>晶化</i-sb>。"
   },
   {
+   "eid": "e8a0d4b",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 6 Petrify to eliminate the Opponent",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ecf6990",
    "timing": "Recycle",
    "condition": "Range 1, you are not stunned",
    "effect": "Regain a Petrify",

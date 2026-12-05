@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5c354b",
    "timing": "Hit",
    "condition": "",
    "effect": "拉动 1-3;若因此与对手相邻,+2 威力且对手被自动眩晕。",

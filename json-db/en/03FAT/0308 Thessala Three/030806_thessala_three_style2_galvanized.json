@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>."
   },
   {
+   "eid": "e908a8b",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Tracker, placing it on any Trait",
    "text": "<r-b>Hit:</r-b> Regain a <i-sb>Tracker</i-sb>, placing it on any <b>Trait</b>."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

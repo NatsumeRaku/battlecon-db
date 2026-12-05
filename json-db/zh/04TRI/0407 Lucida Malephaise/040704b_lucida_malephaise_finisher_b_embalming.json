@@ -17,12 +17,14 @@
  "flavor": "「让我帮你减轻负担……」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "you were not hit",
    "effect": "Advance 1-2",

@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>, <b>Armor 2</b>."
   },
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Stun Immunity</b>, <b>Armor 2</b>."
   },
   {
+   "eid": "e52e86c",
    "timing": "Whenever",
    "condition": "you are hit",
    "effect": "Trash a Pact (active or inactive)",

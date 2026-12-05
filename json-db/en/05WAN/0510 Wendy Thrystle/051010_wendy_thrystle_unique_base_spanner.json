@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ef50ee1",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1. The opponent cannot Advance or Retreat",
    "text": "<r-b>Hit:</r-b> Push or Pull 1. The opponent cannot Advance or Retreat."
   },
   {
+   "eid": "eab31b2",
    "timing": "After",
    "condition": "",
    "effect": "Shift a Target 1-6",

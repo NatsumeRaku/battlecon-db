@@ -17,12 +17,14 @@
  "flavor": "「阿文莉娅，请护佑我！」",
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>。"
   },
   {
+   "eid": "e87a853",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Trance for +1 Power each",

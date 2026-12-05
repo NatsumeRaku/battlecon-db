@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e441bd2",
    "timing": "",
    "condition": "",
    "effect": "Armor 1 If a Scouter would be withdrawn, instead it remains on the board (you still gain Armor)",
    "text": "<b>Armor 1</b> If a <i-sb>Scouter</i-sb> would be withdrawn, instead it remains on the board (you still gain <i-sb>Armor</i-sb>)."
   },
   {
+   "eid": "e6e50f0",
    "timing": "End",
    "condition": "",
    "effect": "Place a Scouter in any space",

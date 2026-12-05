@@ -17,6 +17,7 @@
  "flavor": "「看哪！我的意思是，等等，你看不见我，因为我是隐形的！」",
  "effects": [
   {
+   "eid": "e8fe9ac",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 5 Energy to avoid attacks",

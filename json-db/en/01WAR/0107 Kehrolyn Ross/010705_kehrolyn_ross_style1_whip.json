@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb88030",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Morph: Whiplash",
    "text": "<i-sb>Morph</i-sb>: <i-sb>Whiplash</i-sb>."
   },
   {
+   "eid": "ebe8184",
    "timing": "Hit",
    "condition": "",
    "effect": "Ignore Guard if the Opponent is at Range 1. Otherwise, Pull 1",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ebf6d66",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Declare who strikes first this beat; after Reveal, set your Emotion card to Joy if you were right, or to Sadness if you were wrong.",

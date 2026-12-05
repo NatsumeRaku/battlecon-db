@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "you are on Turret",
    "effect": "+2 Power",
    "text": "<gy-b>展示， 你 在 <i-sb></i-sb>：</gy-b> <i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e151d5a",
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1 toward Magnetron. Otherwise, Push or Pull 1-2 if the Opponent is on Magnetron",
    "text": "<g-b>开始：</g-b> 推动 或 拉动 1 朝 <i-sb></i-sb>. 否则， 推动 或 拉动 1-2 若 对手 在 <i-sb></i-sb>。"
   },
   {
+   "eid": "e42c16a",
    "timing": "After",
    "condition": "",
    "effect": "Shift a Droid 1",

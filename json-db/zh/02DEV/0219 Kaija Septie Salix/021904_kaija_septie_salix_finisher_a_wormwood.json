@@ -17,18 +17,21 @@
  "flavor": "「我们是不是让你浑身不自在了？」",
  "effects": [
   {
+   "eid": "ed39974",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 1",
    "text": "<b>回避在距离 1 的攻击。</b>"
   },
   {
+   "eid": "e69e4ae",
    "timing": "Start",
    "condition": "",
    "effect": "Regain any number of Insects for Pull 1 and Chip 1 each",
    "text": "<g-b>开始：</g-b> 回收 任意数量的 <i-sb>飞虫</i-sb> 为 拉动 1 与 <i-sb>削命 1</i-sb> 每."
   },
   {
+   "eid": "ee56151",
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power per depleted Insect",

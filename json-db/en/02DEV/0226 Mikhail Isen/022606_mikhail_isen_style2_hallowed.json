@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e3608c6",
    "timing": "Start",
    "condition": "",
    "effect": "Pull 1",
    "text": "<g-b>Start:</g-b> Pull 1."
   },
   {
+   "eid": "e02aa78",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e1ad6dd",
    "timing": "When",
    "condition": "[blank]",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b> and <b>Armor 2</b>."
   },
   {
+   "eid": "e69e15d",
    "timing": "When",
    "condition": "[blank]",
    "effect": "Armor 2",

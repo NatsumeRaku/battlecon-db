@@ -8,12 +8,14 @@
  "flavor": "\"I predicted this would come in handy!\"",
  "effects": [
   {
+   "eid": "e7ce448",
    "timing": "",
    "condition": "",
    "effect": "The Opponent enters a space adjacent to you",
    "text": "<p-b>Trigger:</p-b> The Opponent enters a space adjacent to you."
   },
   {
+   "eid": "e77afb0",
    "timing": "",
    "condition": "",
    "effect": "Retreat 1-3. Avoid attacks at Range 3+",

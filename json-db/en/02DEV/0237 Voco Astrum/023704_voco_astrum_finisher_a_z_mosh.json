@@ -14,12 +14,14 @@
  "flavor": "“Come on, everybody get in here!”",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>"
   },
   {
+   "eid": "e17e5c6",
    "timing": "Hit",
    "condition": "",
    "effect": "+3 Power per Zombie on or adjacent to the Opponent",

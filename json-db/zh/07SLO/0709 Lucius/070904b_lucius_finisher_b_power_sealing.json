@@ -17,12 +17,14 @@
  "flavor": "「你准备好了吗？！」",
  "effects": [
   {
+   "eid": "e8d720c",
    "timing": "Before",
    "condition": "",
    "effect": "+3 Power per active Shackle",
    "text": "<bl-b>前置：</bl-b>每有 1 个已激活灵铐就 <i-sb>+3 威力</i-sb>。"
   },
   {
+   "eid": "ea1a963",
    "timing": "Damage",
    "condition": "",
    "effect": "Deactivate all Shackles",

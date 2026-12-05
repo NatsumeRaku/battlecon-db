@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ec76783",
    "timing": "Whenever",
    "condition": "you inflict Chip",
    "effect": "+1 Power this Beat and next Beat",
    "text": "<p-b>Whenever</p-b> you inflict Chip, <i-sb>+1 Power</i-sb> this Beat and next Beat."
   },
   {
+   "eid": "e875812",
    "timing": "Hit",
    "condition": "",
    "effect": "Perform the End trigger on your Unique Ability",

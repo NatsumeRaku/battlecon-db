@@ -7,12 +7,14 @@
  "mechanic_summary": "Gar has 7 Unique Bases, which she uses instead of the Standard Bases.",
  "effects": [
   {
+   "eid": "e737697",
    "timing": "Setup",
    "condition": "",
    "effect": "Add your 7 Unique Bases to your hand. You do not have Standard Bases",
    "text": "<b>Setup:</b> Add your 7 Unique Bases to your hand. You do not have Standard Bases."
   },
   {
+   "eid": "e72e46f",
    "timing": "Whenever",
    "condition": "an opponent's effect would check if your Base has the same name as theirs",
    "effect": "Compare color instead. This effect does not apply to your Path unique base",

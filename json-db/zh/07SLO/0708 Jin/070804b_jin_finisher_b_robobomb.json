@@ -17,12 +17,14 @@
  "flavor": "「是时候证明你的价值了！」",
  "effects": [
   {
+   "eid": "e7a4b5e",
    "timing": "",
    "condition": "",
    "effect": "X is all spaces containing or adjacent to a Scouter",
    "text": "X 为所有包含 <i-sb>侦察器</i-sb>或与其相邻的格。"
   },
   {
+   "eid": "e45475d",
    "timing": "After",
    "condition": "",
    "effect": "Withdraw all Scouters",

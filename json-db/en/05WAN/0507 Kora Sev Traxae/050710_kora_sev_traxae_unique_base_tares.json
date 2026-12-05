@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1, Ignore Armor</b>"
   },
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<b>Armor 1, Ignore Armor</b>"
   },
   {
+   "eid": "ec5ae2a",
    "timing": "End",
    "condition": "Range 1~2",
    "effect": "Regain a Thorn",

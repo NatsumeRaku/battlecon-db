@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<i-sb>Ignore Armor</i-sb>"
   },
   {
+   "eid": "e2fc9ab",
    "timing": "After",
    "condition": "",
    "effect": "Advance 1-2",

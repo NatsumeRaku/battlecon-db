@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea137b8",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power and +1 Priority per discard pile containing depleted Insects",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb> per discard pile containing depleted <i-sb>Insects</i-sb>."
   },
   {
+   "eid": "e329cc4",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",

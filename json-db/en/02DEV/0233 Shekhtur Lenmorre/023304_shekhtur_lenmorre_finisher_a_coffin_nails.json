@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "Ignore Guard."
   },
   {
+   "eid": "e616039",
    "timing": "Damage",
    "condition": "",
    "effect": "For the rest of the duel, Ignore Guard and Ignore Armor",

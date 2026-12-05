@@ -11,6 +11,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e2d01cf",
    "timing": "",
    "condition": "",
    "effect": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.",

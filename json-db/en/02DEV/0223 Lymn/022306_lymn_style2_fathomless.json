@@ -13,30 +13,35 @@
  },
  "effects": [
   {
+   "eid": "e05d85c",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "+2 Power",
    "text": "<g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>."
   },
   {
+   "eid": "eca9b82",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "+2 Guard",
    "text": "<g-b>Start, Δ ≥ 3:</g-b> <i-sb>+2 Power</i-sb>, <i-sb>+2 Guard</i-sb>."
   },
   {
+   "eid": "e05d85c21",
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "+2 Power",
    "text": "<g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
   },
   {
+   "eid": "ee237d3",
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "Stun Immunity",
    "text": "<g-b>Start, Δ ≥ 5:</g-b> <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
   },
   {
+   "eid": "e04b5ce",
    "timing": "Start",
    "condition": "Δ ≥ 7",
    "effect": "Become Active Player and Teleport to any space",

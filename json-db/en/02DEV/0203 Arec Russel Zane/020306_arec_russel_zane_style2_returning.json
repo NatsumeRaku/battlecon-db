@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb14454",
    "timing": "Start",
    "condition": "the Opponent's Base have the same name as yours",
    "effect": "+0~5 Range",
    "text": "<g-b>Start, the Opponent's <i-sb>Base</i-sb> have the same name as yours:</g-b> <i-sb>+0~5 Range</i-sb>."
   },
   {
+   "eid": "e205113",
    "timing": "Recycle",
    "condition": "Range not N/A",
    "effect": "Pick up the Base paired with this attack",

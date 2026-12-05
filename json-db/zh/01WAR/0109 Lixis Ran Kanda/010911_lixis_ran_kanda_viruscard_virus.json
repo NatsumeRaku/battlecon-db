@@ -11,6 +11,7 @@
  "flavor": "「我最新的配方如何？」",
  "effects": [
   {
+   "eid": "efc3d4b",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "+3 Priority if the Opponent has 1 life. Otherwise, Chip 2",

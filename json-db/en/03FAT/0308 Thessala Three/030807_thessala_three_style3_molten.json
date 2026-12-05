@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e025f3d",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Deplete any 3 Trackers for +2 Power. (From any combination of Traits.)",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "e712b7a",
    "timing": "End",
    "condition": "damage taken",
    "effect": "Regain a Tracker, placing it on any Trait",

@@ -17,12 +17,14 @@
  "flavor": "「让我用古老的语言给你讲个故事……」",
  "effects": [
   {
+   "eid": "e0a83eb",
    "timing": "Reveal",
    "condition": "Ice",
    "effect": "You are stunned",
    "text": "<gy-b>展示，冰：</gy-b>你被眩晕。"
   },
   {
+   "eid": "e4b666c",
    "timing": "Before",
    "condition": "",
    "effect": "Retreat 1",

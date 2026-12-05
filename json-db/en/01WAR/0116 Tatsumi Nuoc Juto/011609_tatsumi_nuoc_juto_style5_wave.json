@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "edbdf9f",
    "timing": "After",
    "condition": "",
    "effect": "Shift Juto 1-6 towards the edge of the arena behind the Opponent",

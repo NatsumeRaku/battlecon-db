@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
   },
   {
+   "eid": "ee97be2",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "This attack's Range becomes 1~6*",

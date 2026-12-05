@@ -8,6 +8,7 @@
  "flavor": "“Your life will serve a greater purpose in my hands...”",
  "effects": [
   {
+   "eid": "eec821c",
    "timing": "Hit",
    "condition": "",
    "effect": "Chip 1",

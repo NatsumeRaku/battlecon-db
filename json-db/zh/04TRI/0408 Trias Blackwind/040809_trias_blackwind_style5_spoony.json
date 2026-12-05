@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e476122",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Priority penalties from your Unique Ability. The Opponent has +1 Power per active Embellishment",

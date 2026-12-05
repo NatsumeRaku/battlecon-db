@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2",
    "text": "<r-b>Hit:</r-b> <b>Armor 2</b> and regain 1 life."
   },
   {
+   "eid": "e04b8a2",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 1 life",

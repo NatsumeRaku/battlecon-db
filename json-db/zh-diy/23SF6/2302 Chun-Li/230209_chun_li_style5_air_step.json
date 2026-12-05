@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eb811f4",
    "timing": "Ongoing",
    "condition": "",
    "effect": "本攻击可跨越对手计算距离。",
    "text": "本攻击可跨越对手计算距离。"
   },
   {
+   "eid": "e0b9de2",
    "timing": "After",
    "condition": "",
    "effect": "后退 0-1。",

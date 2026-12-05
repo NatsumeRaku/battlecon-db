@@ -14,6 +14,7 @@
  "flavor": "「还没结束呢！」",
  "effects": [
   {
+   "eid": "efc924b",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. You cannot be Pushed or Pulled",

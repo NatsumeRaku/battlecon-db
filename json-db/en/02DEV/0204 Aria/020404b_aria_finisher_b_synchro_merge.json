@@ -14,12 +14,14 @@
  "flavor": "\"Upgrade complete!\"",
  "effects": [
   {
+   "eid": "e3402c1",
    "timing": "",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>Armor 3</b>"
   },
   {
+   "eid": "ea859df",
    "timing": "Start",
    "condition": "",
    "effect": "Trash any number of Droids in the Arena or from your Supply for +1 Power and +1 Guard each for the rest of the duel",

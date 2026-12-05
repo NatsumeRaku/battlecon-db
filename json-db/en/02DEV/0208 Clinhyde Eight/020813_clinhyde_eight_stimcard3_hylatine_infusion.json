@@ -10,12 +10,14 @@
  "flavor": "\"I can't stop here.\"",
  "effects": [
   {
+   "eid": "e4ed44f",
    "timing": "Rush",
    "condition": "",
    "effect": "Armor 2 (in addition to the +2 Guard this active card already provides)",
    "text": "<b>Rush:</b> <b>Armor 2</b> (in addition to the <i-sb>+2 Guard</i-sb> this active card already provides)."
   },
   {
+   "eid": "ef25e38",
    "timing": "Sustain",
    "condition": "",
    "effect": "You suffer Chip 1",

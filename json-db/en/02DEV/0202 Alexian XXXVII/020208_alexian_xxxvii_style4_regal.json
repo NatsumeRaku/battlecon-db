@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e673d74",
    "timing": "Reveal",
    "condition": "Range 1",
    "effect": "The Opponent cannot Retreat",
    "text": "<gy-b>Reveal, Range 1:</gy-b> The Opponent cannot Retreat."
   },
   {
+   "eid": "ed8f98a",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power and Priority bonuses from Chivalry",

@@ -14,12 +14,14 @@
  "flavor": "I'll add yours to my collection...",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>."
   },
   {
+   "eid": "ec922cb",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Mask",

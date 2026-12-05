@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e42c724",
    "timing": "Start",
    "condition": "Elemental",
    "effect": "Ignore Guard",
    "text": "<g-b>Start, Elemental:</g-b> <b>Ignore Guard</b>."
   },
   {
+   "eid": "ea80e19",
    "timing": "Start",
    "condition": "Human",
    "effect": "Armor 2",

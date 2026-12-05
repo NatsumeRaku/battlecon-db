@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7b69f2",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 3. If you Advanced past the Opponent, your Range becomes N/A",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "ebb0c0e",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1-2",

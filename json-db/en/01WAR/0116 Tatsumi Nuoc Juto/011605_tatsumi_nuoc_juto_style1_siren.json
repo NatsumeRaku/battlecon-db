@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e3dfacd",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent has -3 Power",
    "text": "<r-b>Hit:</r-b> The Opponent has <i-sb>-3 Power</i-sb>."
   },
   {
+   "eid": "e447f61",
    "timing": "End",
    "condition": "",
    "effect": "Shift Juto 1-2",

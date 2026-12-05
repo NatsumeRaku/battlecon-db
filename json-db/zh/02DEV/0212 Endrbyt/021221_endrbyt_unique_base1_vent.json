@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e704570",
    "timing": "",
    "condition": "",
    "effect": "X is your Energy",
    "text": "X 等于你的<i-sb>能量</i-sb>。"
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",
@@ -29,6 +31,7 @@
    "optional": true
   },
   {
+   "eid": "e708d1e",
    "timing": "End",
    "condition": "",
    "effect": "Deplete all Energy",

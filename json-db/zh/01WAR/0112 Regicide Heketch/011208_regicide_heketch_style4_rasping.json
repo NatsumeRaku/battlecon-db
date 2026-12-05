@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e9f222b",
    "timing": "Hit",
    "condition": "Range 1",
    "effect": "Spend Shadowstep for +3 Power",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e08e0e2",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain 2 life",

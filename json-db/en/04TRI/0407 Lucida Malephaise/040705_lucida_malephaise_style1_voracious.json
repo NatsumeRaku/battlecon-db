@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e198b2e",
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot Retreat",
    "text": "The Opponent cannot Retreat."
   },
   {
+   "eid": "e329cc4",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",

@@ -15,6 +15,7 @@
  },
  "effects": [
   {
+   "eid": "ebd8c05",
    "timing": "Ongoing",
    "condition": "",
    "effect": "你的攻击 +1 威力。",

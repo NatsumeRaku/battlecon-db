@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ef618d4",
    "timing": "End",
    "condition": "",
    "effect": "You may discard 1 Style from your hand: gain 1 Energy.",

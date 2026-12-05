@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1d26f9",
    "timing": "Whenever",
    "condition": "You are hit",
    "effect": "+3 Power",
    "text": "<p-b>当</p-b>你被命中时，<i-sb>+3 威力</i-sb>。"
   },
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",

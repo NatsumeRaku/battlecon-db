@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e665af8",
    "timing": "Reveal",
    "condition": "",
    "effect": "This Style's Maximum Range, Power, Priority, and Guard each copy the matching stat on the Opponent's Style, if it is higher",
    "text": "<gy-b>Reveal:</gy-b> This Style's Maximum Range, Power, Priority, and Guard each copy the matching stat on the Opponent's Style, if it is higher."
   },
   {
+   "eid": "e5a0682",
    "timing": "Start",
    "condition": "",
    "effect": "Advance or Retreat 1",

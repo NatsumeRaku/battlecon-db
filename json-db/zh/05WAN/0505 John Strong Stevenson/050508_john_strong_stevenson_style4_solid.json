@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e86a45d",
    "timing": "Reveal",
    "condition": "Active Player",
    "effect": "Ignore Armor",
    "text": "<gy-b>展示，先手玩家：</gy-b><b>无视护甲</b>。"
   },
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "Reactive Player",
    "effect": "+2 Power",
    "text": "<gy-b>展示，响应玩家：</gy-b><i-sb>+2 威力</i-sb>与<i-sb>+2 韧性</i-sb>。"
   },
   {
+   "eid": "e67ad63",
    "timing": "Reveal",
    "condition": "Reactive Player",
    "effect": "+2 Guard",

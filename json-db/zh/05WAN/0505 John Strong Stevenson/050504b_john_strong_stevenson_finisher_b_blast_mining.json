@@ -17,12 +17,14 @@
  "flavor": "「朋友，你最好往旁边站一点。」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫，无视护甲</b>"
   },
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",

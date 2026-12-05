@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e29df2a",
    "timing": "Start",
    "condition": "",
    "effect": "Spend any amount of Time for Close 1 each",

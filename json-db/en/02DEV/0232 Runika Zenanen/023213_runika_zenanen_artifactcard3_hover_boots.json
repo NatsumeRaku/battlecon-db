@@ -11,6 +11,7 @@
  "flavor": "“Too fast for you?”",
  "effects": [
   {
+   "eid": "ea03aba",
    "timing": "",
    "condition": "",
    "effect": "Become Active Player",

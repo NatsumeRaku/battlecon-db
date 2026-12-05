@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e108039",
    "timing": "Start",
    "condition": "the Opponent not on the Staff",
    "effect": "Push or Pull 1 towards the Staff",
    "text": "<g-b>开始，对手不在<i-sb>法杖</i-sb>上：</g-b>朝<i-sb>法杖</i-sb>推动或拉动 1。"
   },
   {
+   "eid": "e729f8a",
    "timing": "After",
    "condition": "",
    "effect": "Place the Staff in any space",

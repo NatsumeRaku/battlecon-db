@@ -17,18 +17,21 @@
  "flavor": "「我的任务还没结束……」",
  "effects": [
   {
+   "eid": "e3402c1",
    "timing": "",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>护甲 3</b>"
   },
   {
+   "eid": "e67911e",
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible",
    "text": "<r-b>命中：</r-b>尽可能推动。"
   },
   {
+   "eid": "eb55feb",
    "timing": "After",
    "condition": "",
    "effect": "Close as far as possible",

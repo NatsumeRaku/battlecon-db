@@ -13,12 +13,14 @@
  "flavor": "\"I'll just take that, thank you, bye!\"",
  "effects": [
   {
+   "eid": "e4b86ea",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Energy for +2 Priority",
    "text": "<o-b>Ante:</o-b> Spend <i-sb>3 Energy</i-sb> for <i-sb>+2 Priority</i-sb>."
   },
   {
+   "eid": "e9263a3",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 3 Energy",

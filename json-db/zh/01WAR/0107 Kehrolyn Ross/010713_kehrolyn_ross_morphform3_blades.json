@@ -14,6 +14,7 @@
  "flavor": "「那么，我们之间要开战了？」",
  "effects": [
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power",

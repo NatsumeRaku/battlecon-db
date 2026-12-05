@@ -11,12 +11,14 @@
  "flavor": "「感觉就像什么都没喝！」",
  "effects": [
   {
+   "eid": "e087e0c",
    "timing": "Start",
    "condition": "",
    "effect": "Avoid attacks at range 1",
    "text": "<g-b>开始：</g-b>回避距离 1 的攻击。"
   },
   {
+   "eid": "e26b9b2",
    "timing": "Before",
    "condition": "Range 1",
    "effect": "Your attack does not hit",

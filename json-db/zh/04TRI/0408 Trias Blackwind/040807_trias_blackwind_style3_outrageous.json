@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e2e45ca",
    "timing": "Start",
    "condition": "",
    "effect": "Armor 1 per active Embellishment",
    "text": "<g-b>开始：</g-b>每有 1 个激活<i-sb>饰彩</i-sb>就<b>护甲 1</b>。"
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

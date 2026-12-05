@@ -17,12 +17,14 @@
  "flavor": "「别担心——我总会带上备用方案。」",
  "effects": [
   {
+   "eid": "e27ac82",
    "timing": "",
    "condition": "",
    "effect": "Your Artifacts cannot be deactivated",
    "text": "<i-sb>神器</i-sb>不能被停用。"
   },
   {
+   "eid": "eba8fb2",
    "timing": "Start",
    "condition": "",
    "effect": "Activate 3 Artifacts. Perform the Overcharge trigger on one of these",

@@ -14,12 +14,14 @@
  "flavor": "Judgment flies on golden wings, as the shadow falls, the tempest sings!",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>"
   },
   {
+   "eid": "e72b029",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 0-3",

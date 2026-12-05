@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e43da91",
    "timing": "Before",
    "condition": "3+ Fury (in supply and depletion)",
    "effect": "+2 Power",
    "text": "<bl-b>前置，3+ <i-sb>狂怒</i-sb>（补给区与消耗区中）：</bl-b><i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e2bbde4",
    "timing": "Before",
    "condition": "3+ Control (in supply and depletion)",
    "effect": "+0~2 Range",
    "text": "<bl-b>前置，3+ <i-sb>控制</i-sb>（补给区与消耗区中）：</bl-b><i-sb>+0~2 距离</i-sb>。"
   },
   {
+   "eid": "ed1e81a",
    "timing": "End",
    "condition": "",
    "effect": "Spend any number of Fury and/or Control (for no effect)",

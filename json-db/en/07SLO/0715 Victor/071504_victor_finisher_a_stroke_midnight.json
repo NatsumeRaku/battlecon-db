@@ -14,18 +14,21 @@
  "flavor": "“My, my, Would you look at the time?”",
  "effects": [
   {
+   "eid": "e484d20",
    "timing": "When",
    "condition": "you trash a Suggestion",
    "effect": "Avoid all attacks",
    "text": "<p-b>When</p-b> you trash a <i-sb>Suggestion</i-sb>, avoid all attacks."
   },
   {
+   "eid": "e112404",
    "timing": "",
    "condition": "",
    "effect": "This attack has a tiebreaker",
    "text": "<i-sb>This attack has a tiebreaker.</i-sb>"
   },
   {
+   "eid": "e0c4b3a",
    "timing": "End",
    "condition": "trashed a Suggestion",
    "effect": "Eliminate the Opponent",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e02d4b9",
    "timing": "Start",
    "condition": "",
    "effect": "+X Power; X = 3 × your Ember (max 9); then consume all your Ember.",

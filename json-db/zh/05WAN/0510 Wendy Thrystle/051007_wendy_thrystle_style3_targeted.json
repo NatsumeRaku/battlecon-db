@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e3bfcf0",
    "timing": "Hit",
    "condition": "",
    "effect": "Shift a Target 1. Shift a Target 1. Shift a Target 1",
    "text": "<r-b>命中：</r-b>将 1 个<i-sb>目标</i-sb>转移 1。将 1 个<i-sb>目标</i-sb>转移 1。将 1 个<i-sb>目标</i-sb>转移 1。"
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

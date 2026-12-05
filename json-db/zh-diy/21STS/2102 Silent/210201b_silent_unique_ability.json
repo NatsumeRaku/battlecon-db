@@ -10,12 +10,14 @@
  "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is her Poison, then she removes 1 Poison. Styles and her Unique Base can gain Poison, and some effects scale with her Poison count.",
  "effects": [
   {
+   "eid": "e0e5104",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You may have at most 6 Poison.",
    "text": "你至多拥有 <i-sb>6 毒素</i-sb>。"
   },
   {
+   "eid": "e8ae64d",
    "timing": "End",
    "condition": "",
    "effect": "The Opponent suffers Chip X; X = your Poison; then consume 1 Poison.",

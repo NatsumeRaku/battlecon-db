@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ee595b9",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1~6. If you moved past the Opponent, your Range becomes 1~6*",

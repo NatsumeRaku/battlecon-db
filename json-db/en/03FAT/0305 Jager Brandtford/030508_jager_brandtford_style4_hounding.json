@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e6f5069",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, gain \"Reveal, Signature Move anted: +3 Priority.\"",
    "text": "<r-b>Hit:</r-b> Next beat, gain \"<gy-b>Reveal, Signature Move anted:</gy-b> <i-sb>+3 Priority</i-sb>.\""
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

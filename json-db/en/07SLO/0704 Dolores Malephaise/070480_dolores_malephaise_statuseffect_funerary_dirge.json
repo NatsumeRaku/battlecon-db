@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e5f0a40",
    "timing": "",
    "condition": "",
    "effect": "Whenever the Opponent Advances or Retreats, Chip 1 per space they move.",

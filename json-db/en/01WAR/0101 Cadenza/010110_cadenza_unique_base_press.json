@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e3e707f",
    "timing": "Whenever",
    "condition": "you take damage",
    "effect": "+1 Power per damage taken",

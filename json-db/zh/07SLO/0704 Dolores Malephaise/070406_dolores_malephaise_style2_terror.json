@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e0ed4ea",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard. Ignore Armor",

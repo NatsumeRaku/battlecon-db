@@ -14,12 +14,14 @@
  "flavor": "“Behold, my true form!”",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>Ignore Guard</i-sb>"
   },
   {
+   "eid": "ebfd498",
    "timing": "After",
    "condition": "",
    "effect": "Regain all Magic",

@@ -11,12 +11,14 @@
  "flavor": "「也许现在你明白我的意思了……」",
  "effects": [
   {
+   "eid": "e8ef14d",
    "timing": "",
    "condition": "",
    "effect": "The Opponent enters a space at the edge of the arena",
    "text": "<p-b>触发：</p-b>对手进入竞技场边缘的一格。"
   },
   {
+   "eid": "e612ecc",
    "timing": "",
    "condition": "",
    "effect": "Chip 2",

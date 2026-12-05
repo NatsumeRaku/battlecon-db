@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e86a45d",
    "timing": "Reveal",
    "condition": "Active Player",
    "effect": "Ignore Armor",
    "text": "<gy-b>Reveal, Active Player:</gy-b> <b>Ignore Armor</b>."
   },
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "Reactive Player",
    "effect": "+2 Power",
    "text": "<gy-b>Reveal, Reactive Player:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Guard</i-sb>."
   },
   {
+   "eid": "e67ad63",
    "timing": "Reveal",
    "condition": "Reactive Player",
    "effect": "+2 Guard",

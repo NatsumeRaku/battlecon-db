@@ -14,12 +14,14 @@
  "flavor": "「这一拳可够劲！」",
  "effects": [
   {
+   "eid": "e9986bf",
    "timing": "",
    "condition": "",
    "effect": "+2 Power",
    "text": "<i-sb>威力 +1</i-sb>\n<i-sb>◆过载：</i-sb><i-sb>+2 威力</i-sb>，<i-sb>无视护甲</i-sb>。"
   },
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",

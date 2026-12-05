@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ea8b18f",
    "timing": "After",
    "condition": "",
    "effect": "Become Fluid",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e2680c9",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space",

@@ -14,12 +14,14 @@
  "flavor": "Three degrees left, and fire!",
  "effects": [
   {
+   "eid": "e01b4e9",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, X is a space containing 2 Targets",
    "text": "<b>Stun Immunity</b>, X is a space containing <i-sb>2 Targets</i-sb>."
   },
   {
+   "eid": "e5fd678",
    "timing": "Before",
    "condition": "",
    "effect": "The opponent cannot Advance or Retreat. Shift a Target 0-1",

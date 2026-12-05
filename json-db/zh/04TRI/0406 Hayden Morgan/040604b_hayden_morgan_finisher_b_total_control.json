@@ -17,12 +17,14 @@
  "flavor": "「你根本不知道我能做到什么！」",
  "effects": [
   {
+   "eid": "e3a91f8",
    "timing": "Hit",
    "condition": "5 Fury or 5 Control",
    "effect": "The Opponent discards 2 Bases",
    "text": "<r-b>命中，5 <i-sb>狂怒</i-sb>或 5 <i-sb>控制</i-sb>：</r-b>对手弃置 2 张招式。"
   },
   {
+   "eid": "e4d768a",
    "timing": "After",
    "condition": "",
    "effect": "Recover the 2 Fury/Control trashed at the start of the game, set to the side of your choice",

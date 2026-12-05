@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e3dfacd",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent has -3 Power",
    "text": "<r-b>命中：</r-b>对手拥有 <i-sb>-3 威力</i-sb>。"
   },
   {
+   "eid": "e447f61",
    "timing": "End",
    "condition": "",
    "effect": "Shift Juto 1-2",

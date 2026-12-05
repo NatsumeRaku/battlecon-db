@@ -14,18 +14,21 @@
  "flavor": "\"Come closer... look into my eyes...\"",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
   },
   {
+   "eid": "e6fc7c5",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Petrify",

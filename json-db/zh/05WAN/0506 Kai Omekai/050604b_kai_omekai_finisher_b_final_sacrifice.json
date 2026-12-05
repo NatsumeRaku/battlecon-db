@@ -17,18 +17,21 @@
  "flavor": "「永世封印吧！」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "ebfbfe7",
    "timing": "Reveal",
    "condition": "5 Functions Active",
    "effect": "+15 Power",
    "text": "<gy-b>展示，5 张<i-sb>功能牌</i-sb>激活：</gy-b><i-sb>+15 威力</i-sb>。"
   },
   {
+   "eid": "ea27a7a",
    "timing": "Before",
    "condition": "Perplexed",
    "effect": "+3 Power per Function deactivated during ante",

@@ -17,6 +17,7 @@
  "flavor": "「欢迎来到压轴好戏！」",
  "effects": [
   {
+   "eid": "e653695",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-4. +3 Power each time the Opponent leaves a space containing a Paint",

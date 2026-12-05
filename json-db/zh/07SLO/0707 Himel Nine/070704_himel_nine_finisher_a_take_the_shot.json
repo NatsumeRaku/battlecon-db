@@ -17,6 +17,7 @@
  "flavor": "「喂，塔维娅，这儿能帮个忙吗？谢了。」「说真的？你自己什么都干不了吗？」",
  "effects": [
   {
+   "eid": "e38c9e9",
    "timing": "Before",
    "condition": "the Opponent did not move",
    "effect": "Your Range becomes 1~6*",

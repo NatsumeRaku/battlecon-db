@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb1dc79",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1 Star: repeat the Hit effect of this attack.",

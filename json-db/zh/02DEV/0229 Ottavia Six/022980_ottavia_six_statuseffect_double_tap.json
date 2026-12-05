@@ -11,6 +11,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e3d6249",
    "timing": "",
    "condition": "",
    "effect": "You may specify two consecutive numbers for your Target Lock.",

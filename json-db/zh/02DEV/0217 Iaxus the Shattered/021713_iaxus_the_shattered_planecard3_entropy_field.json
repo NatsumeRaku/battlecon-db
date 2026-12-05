@@ -10,12 +10,14 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e572f32",
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "Chip 1. You suffer Chip 1",
    "text": "<b>削命 1</b>。你受到<b>削命 1</b>。"
   },
   {
+   "eid": "e9b43cd",
    "timing": "When",
    "condition": "Rift, 5+ Growth",
    "effect": "Armor 2. Deplete all Growth. Trash this Plane. Activate a Plane",

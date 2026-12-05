@@ -16,24 +16,28 @@
  },
  "effects": [
   {
+   "eid": "eb46e30",
    "timing": "",
    "condition": "",
    "effect": "If you would Advance, instead you may Pull that amount",
    "text": "<b>若 你 将要 前进， 作为代替 你可以 拉动 该 数量.</b>"
   },
   {
+   "eid": "ed9f0cf",
    "timing": "",
    "condition": "",
    "effect": "If you would Retreat, instead you may Push that amount",
    "text": "<b>若 你 将要 后退， 作为代替 你可以 推动 该 数量.</b>"
   },
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<b>你不能被推动或拉动。</b>"
   },
   {
+   "eid": "eb9a73d",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-3",

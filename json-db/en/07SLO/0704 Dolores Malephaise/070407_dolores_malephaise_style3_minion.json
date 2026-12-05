@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ec91e37",
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 3~4*, regardless of your Base and other effects.) This attack does not hit if your Base's Range is N/A",
    "text": "(This attack's Range is 3~4*, regardless of your Base and other effects.) This attack does not hit if your Base's Range is N/A."
   },
   {
+   "eid": "e5fbd23",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2",

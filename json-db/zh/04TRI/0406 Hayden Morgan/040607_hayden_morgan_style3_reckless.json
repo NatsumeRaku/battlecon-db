@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e4dae1b",
    "timing": "Reveal",
    "condition": "",
    "effect": "Spend 3 Fury for +4 Power if you have more Fury than Control. Otherwise, spend 3 Control for +4 Priority",
    "text": "<gy-b>展示：</gy-b>若你的<i-sb>狂怒</i-sb>多于<i-sb>控制</i-sb>，支付 3 <i-sb>狂怒</i-sb>以获得<i-sb>+4 威力</i-sb>。否则，支付 3 <i-sb>控制</i-sb>以获得<i-sb>+4 速度</i-sb>。"
   },
   {
+   "eid": "ecdb76a",
    "timing": "End",
    "condition": "",
    "effect": "Push or Pull 1",

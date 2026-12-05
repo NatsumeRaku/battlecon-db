@@ -7,18 +7,21 @@
  "mechanic_summary": "Alexian has 3 Chivalry tokens. He accumulates these when he hits opponents, and the opponents can ante them to gain bonuses.",
  "effects": [
   {
+   "eid": "ec8d667",
    "timing": "Setup",
    "condition": "",
    "effect": "1 Chivalry. Deplete all remaining Chivalry",
    "text": "<b>Setup:</b> You have <i-sb>1 Chivalry</i-sb>. Deplete all remaining <i-sb>Chivalry</i-sb>."
   },
   {
+   "eid": "ee7537a",
    "timing": "Ongoing",
    "condition": "",
    "effect": "[Opponent] Ante: Spend one of Alexian's Chivalry for +1 Power and +1 Priority",
    "text": "[Opponent] Ante: Spend one of Alexian's <i-sb>Chivalry</i-sb> for <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "ee4a8c4",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Chivalry",

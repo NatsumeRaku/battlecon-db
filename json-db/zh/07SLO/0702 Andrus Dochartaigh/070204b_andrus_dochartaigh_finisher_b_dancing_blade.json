@@ -17,6 +17,7 @@
  "flavor": "「要陪我转一圈吗？」",
  "effects": [
   {
+   "eid": "e49225a",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1",
@@ -24,6 +25,7 @@
    "optional": true
   },
   {
+   "eid": "ef17bde",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend a Blade for +3 Power",

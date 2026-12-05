@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ef6a5f9",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2.",
    "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
+   "eid": "ebe1336",
    "timing": "Ongoing",
    "condition": "",
    "effect": "For each Blood Rage spent on this attack: +1 Power.",

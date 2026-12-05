@@ -7,12 +7,14 @@
  "mechanic_summary": "Lixis can discard Bases from the Opponent's hand when she hits them, limiting their options on future beats.",
  "effects": [
   {
+   "eid": "e29cf57",
    "timing": "Setup",
    "condition": "",
    "effect": "Virus is inactive",
    "text": "<b>Setup:</b> Virus is inactive."
   },
   {
+   "eid": "eb8223d",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Base. (Discarded cards go into the Discard Pile alongside the Opponent's Attack Pair during recycle.)",

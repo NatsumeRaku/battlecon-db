@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e536c64",
    "timing": "End",
    "condition": "you took damage this beat",
    "effect": "Regain 1 Blood Rage (once per beat).",

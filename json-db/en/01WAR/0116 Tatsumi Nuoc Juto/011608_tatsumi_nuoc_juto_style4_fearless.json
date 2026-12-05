@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e25cead",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Check Range from Juto. (This attack cannot hit if Juto is not in the arena.)",
    "text": "Check Range from <i-sb>Juto</i-sb>. <i>(This attack cannot hit if <i-sb>Juto</i-sb> is not in the arena.)</i>"
   },
   {
+   "eid": "efa70d3",
    "timing": "End",
    "condition": "",
    "effect": "Shift Juto to the edge of the arena behind the Opponent",

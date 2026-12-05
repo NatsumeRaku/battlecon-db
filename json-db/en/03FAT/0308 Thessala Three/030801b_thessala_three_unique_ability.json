@@ -7,12 +7,14 @@
  "mechanic_summary": "Thessala builds up Trackers on four different Traits and may clear one of them for a benefit proportional to the amount of buildup.",
  "effects": [
   {
+   "eid": "e3f1779",
    "timing": "Setup",
    "condition": "",
    "effect": "Put a Tracker on 2 different Traits (1 each Trait). Deplete the rest",
    "text": "<b>Setup:</b> Put a <i-sb>Tracker</i-sb> on 2 different Traits (1 each Trait). Deplete the rest."
   },
   {
+   "eid": "e41be65",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Deplete all Trackers on a Trait. Gain a bonus from that trait based on the number of Trackers depleted this way (bonuses are not cumulative)",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ecf0db1",
    "timing": "End",
    "condition": "",
    "effect": "Choose 2 different Traits. Regain 2 Trackers, placing one on each of them",

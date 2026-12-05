@@ -17,6 +17,7 @@
  "flavor": "「你越是挣扎，它就越快见效……」",
  "effects": [
   {
+   "eid": "ec5141e",
    "timing": "After",
    "condition": "",
    "effect": "Inflict 2 damage per Thorn depleted this beat",

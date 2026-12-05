@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "Desperation",
    "effect": "Armor 2",
    "text": "<r-b>命中，<i-sb>绝境</i-sb>：</r-b><b>护甲 2</b>。"
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

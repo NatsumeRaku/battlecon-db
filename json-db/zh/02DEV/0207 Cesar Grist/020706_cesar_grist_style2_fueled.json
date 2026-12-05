@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e9da54a",
    "timing": "Reveal",
    "condition": "",
    "effect": "Regain a Threat",
    "text": "<gy-b>展示：</gy-b>回收<i-sb>威胁</i-sb>。"
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",

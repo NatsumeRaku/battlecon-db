@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "eb46e30",
    "timing": "",
    "condition": "",
    "effect": "If you would Advance, instead you may Pull that amount",
    "text": "<b>If you would Advance, instead you may Pull that amount.</b>"
   },
   {
+   "eid": "ed9f0cf",
    "timing": "",
    "condition": "",
    "effect": "If you would Retreat, instead you may Push that amount",
    "text": "<b>If you would Retreat, instead you may Push that amount.</b>"
   },
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<b>You cannot be Pushed or Pulled.</b>"
   },
   {
+   "eid": "eb9a73d",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-3",

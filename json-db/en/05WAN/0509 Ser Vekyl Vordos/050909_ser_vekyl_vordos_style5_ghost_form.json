@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2",
    "text": "<r-b>Hit:</r-b> <b>Armor 2</b>."
   },
   {
+   "eid": "e90cb40",
    "timing": "End",
    "condition": "",
    "effect": "Advance 1-2",

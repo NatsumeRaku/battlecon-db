@@ -17,6 +17,7 @@
  "flavor": "「大家一起来，让我们把它搞定！」",
  "effects": [
   {
+   "eid": "edd5396",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-4. +2 Power each time the opponent leaves a space containing a Zombie",

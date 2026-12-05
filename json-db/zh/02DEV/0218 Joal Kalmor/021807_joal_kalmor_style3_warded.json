@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eca9b82",
    "timing": "Start",
    "condition": "Reactive Player",
    "effect": "+2 Guard",
    "text": "<g-b>开始，后手玩家：</g-b><i-sb>+2 韧性</i-sb>，<b>护甲 1</b>。"
   },
   {
+   "eid": "ef7dfc5",
    "timing": "Start",
    "condition": "Reactive Player",
    "effect": "Armor 1",
    "text": "<g-b>开始，后手玩家：</g-b><i-sb>+2 韧性</i-sb>，<b>护甲 1</b>。"
   },
   {
+   "eid": "ee30357",
    "timing": "Hit",
    "condition": "Active Player",
    "effect": "+1 Power. The Opponent Discards a Base",

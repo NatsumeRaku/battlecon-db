@@ -14,12 +14,14 @@
  "flavor": "\"And then, when victory seemed impossible, the patient dragon struck. Just... like... this!\"",
  "effects": [
   {
+   "eid": "e0d2dc9",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 4",
    "text": "<b>Armor 4</b>."
   },
   {
+   "eid": "e0a83eb",
    "timing": "Reveal",
    "condition": "Steam",
    "effect": "You are stunned",

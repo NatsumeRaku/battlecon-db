@@ -17,12 +17,14 @@
  "flavor": "「你以为会这么容易？」",
  "effects": [
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e0e4e3e",
    "timing": "After",
    "condition": "",
    "effect": "Regain 3 life",

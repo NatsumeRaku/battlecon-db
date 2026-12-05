@@ -13,6 +13,7 @@
  "flavor": "「你让这一切不费吹灰之力。」",
  "effects": [
   {
+   "eid": "efa2b61",
    "timing": "After",
    "condition": "Range 3-4",
    "effect": "Chip 1",

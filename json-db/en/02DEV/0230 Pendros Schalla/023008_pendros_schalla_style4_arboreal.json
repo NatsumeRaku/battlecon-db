@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e87cedc",
    "timing": "Reveal",
    "condition": "",
    "effect": "The opponent has +2 Power",
    "text": "<gy-b>Reveal:</gy-b> The opponent has <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e52fd9e",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Advance 1-3",

@@ -14,24 +14,28 @@
  "flavor": "The secret is all in the construction.",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity, Armor 2</b>"
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Stun Immunity, Armor 2</b>"
   },
   {
+   "eid": "e49a67b",
    "timing": "",
    "condition": "",
    "effect": "Functions provide +0-1 Range and +2 Power instead of printed effects",
    "text": "<i-sb>Functions</i-sb> provide <i-sb>+0-1 Range</i-sb> and <i-sb>+2 Power</i-sb> instead of printed effects."
   },
   {
+   "eid": "ec1a5f7",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull the opponent to a space adjacent to you",

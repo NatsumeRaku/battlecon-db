@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e13f2e5",
    "timing": "Reveal",
    "condition": "you have 3+ Doom",
    "effect": "This beat, the Opponent cannot regain Life, and its Toughness is 0.",

@@ -10,36 +10,42 @@
  "mechanic_summary": "Defect's Fuel Core: 3 Orb Slots and a supply of 2 Lightning, 2 Frost, 2 Dark, 2 Plasma, 2 Glass; spent Orbs cannot be regained. Orb effects: Lightning Chip 1, Frost Armor 2, Plasma 1 Energy, Dark +1 Dark counter, Glass doubles. Generate places an Orb in a slot (Evoke first if none free). Evoke resolves twice then consumes; Trigger resolves once without consuming. Limited Ante: Evoke 1 Orb. Ante: discard a Style for 1 Energy or an earlier Style return. Focus (max 3) boosts all Orb numbers; Dark (max 5) is dealt as Chip when a Dark Orb is Evoked. Glass Orbs shatter at End and on Evoke, removed from the game.",
  "effects": [
   {
+   "eid": "e968f48",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have 3 Orb Slots and an Orb supply: 2 Lightning, 2 Frost, 2 Dark, 2 Plasma, 2 Glass. Orbs in the discard zone cannot be regained.",
    "text": "你拥有 3 个充能球槽，以及充能球供应区：<i-sb>2 闪电球</i-sb>、<i-sb>2 冰霜球</i-sb>、<i-sb>2 黑暗球</i-sb>、<i-sb>2 等离子球</i-sb>、<i-sb>2 玻璃球</i-sb>。消耗区中的充能球不能回收。"
   },
   {
+   "eid": "e020f99",
    "timing": "Setup",
    "condition": "",
    "effect": "Place all Orbs in your supply; generate 1 Lightning Orb and 1 Frost Orb.",
    "text": "<b>初始设置：</b>将所有充能球置于你的供应区。生成 <i-sb>1 闪电球</i-sb> 与 <i-sb>1 冰霜球</i-sb>。"
   },
   {
+   "eid": "ece5b48",
    "timing": "Start",
    "condition": "",
    "effect": "Resolve the effect of each Orb in each Orb Slot.",
    "text": "<g-b>开始：</g-b>结算每个充能球槽中充能球的效果。"
   },
   {
+   "eid": "eb0a299",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Generate: place 1 Orb from your supply into an Orb Slot. If you cannot, Evoke 1 Orb first.",
    "text": "生成：将供应区的 <i-sb>1 充能球</i-sb> 放入充能球槽。若无法做到，先激发 <i-sb>1 充能球</i-sb>。"
   },
   {
+   "eid": "e3bd832",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Evoke: resolve that Orb's effect twice, then consume it. Trigger: resolve that Orb's effect once, without consuming it.",
    "text": "激发：结算该充能球的效果两次，然后消耗它。触发：结算该充能球的效果一次，不消耗它。"
   },
   {
+   "eid": "eb5be60",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Evoke 1 Orb.",
@@ -47,6 +53,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ed64e8c",
    "timing": "Ante",
    "condition": "",
    "effect": "Discard 1 Style from your hand: gain 1 Energy, or return the earliest Style in your discard pile to your hand 1 beat early.",
@@ -54,24 +61,28 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e7f1edf",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Focus (max 3, starting 0): your Orb effects are increased by X, X = your Focus.",
    "text": "<i-sb>集中</i-sb>（至多 3，初始为 0）：你的充能球效果数值 + 你的集中数。"
   },
   {
+   "eid": "ecb0a95",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Lightning Orb: Chip 1. Frost Orb: Armor 2. Plasma Orb: gain 1 Energy. Dark Orb: +1 Dark counter. Glass Orb: double its effect.",
    "text": "闪电球：<b>削命 1</b>。冰霜球：<b>护甲 2</b>。等离子球：获得 1 能量。黑暗球：<i-sb>黑暗</i-sb> +1。玻璃球：将其效果翻倍。"
   },
   {
+   "eid": "e15d207",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Dark (max 5, starting 0): when you Evoke a Dark Orb, the Opponent takes Chip X, X = your Dark, then your Dark becomes 0.",
    "text": "<i-sb>黑暗</i-sb>（至多 5，初始为 0）：当你激发黑暗球时，对手承受 <b>削命 X</b>，X 是你的黑暗数，然后将黑暗归零。"
   },
   {
+   "eid": "e397caf",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Glass Orbs shatter at each End and when Evoked: remove them from the game; they cannot be regained.",

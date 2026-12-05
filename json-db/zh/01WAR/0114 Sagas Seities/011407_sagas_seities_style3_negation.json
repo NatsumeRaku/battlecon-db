@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eaddcb8",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent's Style has +0 Range, +0 Power, +0 Priority, and +0 Guard instead of its printed values",
    "text": "<gy-b>展示：</gy-b>对手的<i-sb>风格</i-sb>拥有 <i-sb>+0 距离</i-sb>、<i-sb>+0 威力</i-sb>、<i-sb>+0 速度</i-sb> 与 <i-sb>+0 韧性</i-sb>，而非其印刷值。"
   },
   {
+   "eid": "e3509c8",
    "timing": "Reveal",
    "condition": "1 Mirror held",
    "effect": "+0 Priority",
    "text": "<gy-b>展示，持有 1 镜：</gy-b> <i-sb>+0 速度</i-sb>，<b>无视护甲</b>。"
   },
   {
+   "eid": "e86a45d",
    "timing": "Reveal",
    "condition": "1 Mirror held",
    "effect": "Ignore Armor",

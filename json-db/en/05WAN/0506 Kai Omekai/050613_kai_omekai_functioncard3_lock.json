@@ -8,6 +8,7 @@
  "flavor": "\"There's a good reason for this seal.\"",
  "effects": [
   {
+   "eid": "e7b0649",
    "timing": "Hit",
    "condition": "",
    "effect": "Gain 2 Force",

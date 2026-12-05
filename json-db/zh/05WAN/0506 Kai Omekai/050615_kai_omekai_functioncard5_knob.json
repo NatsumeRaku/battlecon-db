@@ -11,6 +11,7 @@
  "flavor": "「转对一圈，便可改变一切。」",
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

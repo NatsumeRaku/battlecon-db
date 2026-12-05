@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec735ec",
    "timing": "Hit",
    "condition": "",
    "effect": "And the Opponent regain 3 life. Regain a Trance",

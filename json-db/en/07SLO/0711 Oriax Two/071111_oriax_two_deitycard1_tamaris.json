@@ -8,12 +8,14 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ec428ba",
    "timing": "Reveal",
    "condition": "",
    "effect": "Cause a Clash. +2 Power if you could not",
    "text": "<gy-b>Reveal:</gy-b> Cause a Clash. <i-sb>+2 Power</i-sb> if you could not."
   },
   {
+   "eid": "e2f5d82",
    "timing": "Reveal",
    "condition": "Desperation",
    "effect": "The Opponent discards a Base",

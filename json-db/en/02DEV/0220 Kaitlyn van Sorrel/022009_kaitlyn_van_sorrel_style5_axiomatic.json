@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "edceb54",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1. If you Advanced, place a Wormhole in an unoccupied space",

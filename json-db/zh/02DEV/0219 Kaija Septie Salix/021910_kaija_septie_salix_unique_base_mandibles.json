@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>前置：</bl-b>前进 1。"
   },
   {
+   "eid": "ef1f7f0",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1",
    "text": "<r-b>命中：</r-b>拉动 1。"
   },
   {
+   "eid": "ea2f7d9",
    "timing": "After",
    "condition": "",
    "effect": "Advance 1",

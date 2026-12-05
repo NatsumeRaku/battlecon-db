@@ -13,6 +13,7 @@
  "flavor": "\"Here's something with a little extra oomph!\"",
  "effects": [
   {
+   "eid": "eb36949",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1",

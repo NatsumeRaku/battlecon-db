@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e06d6f1",
    "timing": "",
    "condition": "",
    "effect": "If a Talisman would be trashed, it remains in play face-up instead. A Talisman's effect cannot be performed twice during the same beat",
    "text": "若 1 个 <i-sb>护符</i-sb>将被移除，改为让其翻面朝上留在场上。同一回合内，1 个 <i-sb>护符</i-sb>的效果不能执行两次。"
   },
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",

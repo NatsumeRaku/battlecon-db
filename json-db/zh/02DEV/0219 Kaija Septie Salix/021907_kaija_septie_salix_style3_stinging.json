@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e86a45d",
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 1",
    "effect": "Ignore Armor",
    "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 1：</gy-b>无视护甲。"
   },
   {
+   "eid": "ee0eb77",
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 2",
    "effect": "Ignore Guard",
    "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 2：</gy-b>无视韧性。"
   },
   {
+   "eid": "e1bdc7c",
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete an Insect",

@@ -7,12 +7,14 @@
  "mechanic_summary": "Anya switches between Flying and Grounded forms. While Flying, she is more diffcult to hit at range and more mobile, but also becomes more vulnerable to any kind of incoming damage.",
  "effects": [
   {
+   "eid": "eab3b7c",
    "timing": "Setup",
    "condition": "",
    "effect": "Are Grounded",
    "text": "<b>Setup:</b> You are Grounded."
   },
   {
+   "eid": "e406898",
    "timing": "Ante",
    "condition": "Limited Ante",
    "effect": "Become Flying or Grounded. After changing to Grounded, you have -1 Power during this beat",

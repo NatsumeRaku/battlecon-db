@@ -8,6 +8,7 @@
  "flavor": "\"YOU FOOL! I'M LITERALLY INVINCIBLE!\"",
  "effects": [
   {
+   "eid": "eb016dd",
    "timing": "When",
    "condition": "you Advance or Retreat or the Opponent Advances past you",
    "effect": "Become Exposed",
@@ -15,6 +16,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e59424b",
    "timing": "When",
    "condition": "you would take more than 1 damage",
    "effect": "Take 1 damage instead",

@@ -17,18 +17,21 @@
  "flavor": "生命这样浪费掉，太可惜了。",
  "effects": [
   {
+   "eid": "ee08e7c",
    "timing": "",
    "condition": "",
    "effect": "Armor <draw>",
    "text": "<b>护甲 <draw></b>"
   },
   {
+   "eid": "e7f17fa",
    "timing": "Hit",
    "condition": "",
    "effect": "Trash any amount of Force to regain 1 life each",
    "text": "<r-b>命中：</r-b>移除任意数量的能量，每点回收 <i-sb>1</i-sb> 生命。"
   },
   {
+   "eid": "e6556b0",
    "timing": "Damage",
    "condition": "",
    "effect": "Trash up to 5 Force from the Opponent. Regain that much Force",

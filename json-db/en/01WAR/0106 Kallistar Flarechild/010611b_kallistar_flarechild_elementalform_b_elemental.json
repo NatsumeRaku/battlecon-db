@@ -11,6 +11,7 @@
  "flavor": "“So, you want to play with fire, hm?”",
  "effects": [
   {
+   "eid": "edee15a",
    "timing": "Start",
    "condition": "",
    "effect": "Suffer Chip 1",

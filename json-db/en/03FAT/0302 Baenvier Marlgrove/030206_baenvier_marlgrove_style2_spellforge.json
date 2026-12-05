@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "edc0b9a",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent returns their Style to their hand (Its stats and text no longer apply. Any bonuses and penalties gained prior to this still apply)",

@@ -17,6 +17,7 @@
  "flavor": "「你穿红色会很可爱！」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",

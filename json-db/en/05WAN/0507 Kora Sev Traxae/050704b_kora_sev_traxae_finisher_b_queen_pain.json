@@ -14,6 +14,7 @@
  "flavor": "If you struggle, it will only work faster...",
  "effects": [
   {
+   "eid": "ec5141e",
    "timing": "After",
    "condition": "",
    "effect": "Inflict 2 damage per Thorn depleted this beat",

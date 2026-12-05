@@ -10,12 +10,14 @@
  "mechanic_summary": "Alumis has a Shadow Marker. This marker tracks her opponent's movements, always one step behind them. Alumis can play off of its position to manipulate foes and increase her own power.",
  "effects": [
   {
+   "eid": "ece1f7c",
    "timing": "Setup",
    "condition": "",
    "effect": "Place the Shadow in the center of the arena",
    "text": "<b>初始设置：</b>将<i-sb>暗影</i-sb>放置在竞技场中央。"
   },
   {
+   "eid": "e8d8fc2",
    "timing": "Whenever",
    "condition": "the Opponent leaves a space",
    "effect": "If they are not on or adjacent to the Shadow, shift the Shadow towards the Opponent until it is adjacent to them",

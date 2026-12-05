@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1581be",
    "timing": "Start",
    "condition": "Range 1",
    "effect": "Spend any amount of Firepower for Push 1 each",
    "text": "<g-b>开始，距离 1：</g-b>支付任意数量的<i-sb>火力</i-sb>，每点推动 1。"
   },
   {
+   "eid": "e593ea5",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Firepower for Pull 1 each",

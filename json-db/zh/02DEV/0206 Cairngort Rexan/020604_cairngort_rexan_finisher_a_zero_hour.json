@@ -17,12 +17,14 @@
  "flavor": "「我的诅咒会吞噬你！」",
  "effects": [
   {
+   "eid": "ee9c1f7",
    "timing": "Start",
    "condition": "",
    "effect": "Inflict 3 damage per held Curse",
    "text": "<g-b>开始：</g-b>每持有 1 个<i-sb>诅咒</i-sb>就造成 3 伤害。"
   },
   {
+   "eid": "e0c4b3a",
    "timing": "End",
    "condition": "3 held Curses:",
    "effect": "Eliminate the Opponent",

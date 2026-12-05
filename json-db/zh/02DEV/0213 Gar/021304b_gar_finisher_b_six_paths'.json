@@ -17,12 +17,14 @@
  "flavor": "「有时候，后退一步就是前进两步。」",
  "effects": [
   {
+   "eid": "eafb90a",
    "timing": "After",
    "condition": "",
    "effect": "Retreat as far as possible",
    "text": "<bl-b>后置：</bl-b>尽可能后退。"
   },
   {
+   "eid": "e0832ad",
    "timing": "End",
    "condition": "",
    "effect": "Pick up all cards in your Discard Piles",

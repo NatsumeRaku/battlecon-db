@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed30d44",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2. If the opponent is on an edge of the arena, +2 Power",
    "text": "<r-b>命中：</r-b>推动 1-2。若对手位于竞技场边缘，<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "Flying",
    "effect": "Advance or Retreat 1",

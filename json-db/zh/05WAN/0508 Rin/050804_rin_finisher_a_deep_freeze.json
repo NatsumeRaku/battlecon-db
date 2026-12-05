@@ -17,12 +17,14 @@
  "flavor": "「寒水血脉绝技：冻霜牢狱，发动！」",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>"
   },
   {
+   "eid": "e385a14",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Frost",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e521dd8",
    "timing": "Reveal",
    "condition": "",
    "effect": "Trash an active Weapon",
    "text": "<gy-b>Reveal:</gy-b> Trash an active <i-sb>Weapon</i-sb>."
   },
   {
+   "eid": "eca8c15",
    "timing": "End",
    "condition": "no active Weapon",
    "effect": "Activate a Weapon",

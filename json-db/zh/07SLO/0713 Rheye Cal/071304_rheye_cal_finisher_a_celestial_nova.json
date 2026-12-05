@@ -17,24 +17,28 @@
  "flavor": "「诸神将愤怒倾泻于你！」",
  "effects": [
   {
+   "eid": "e121072",
    "timing": "Whenever",
    "condition": "a Talisman is trashed",
    "effect": "+2 Power",
    "text": "<p-b>每当</p-b> 1 个 <i-sb>护符</i-sb>被移除时，获得 <i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>，<b>眩晕免疫</b>"
   },
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>护甲 2</b>，<b>眩晕免疫</b>"
   },
   {
+   "eid": "e67911e",
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible",

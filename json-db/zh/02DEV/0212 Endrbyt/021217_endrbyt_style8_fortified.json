@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
   },
   {
+   "eid": "eba7db0",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 4 Energy for Armor 2",

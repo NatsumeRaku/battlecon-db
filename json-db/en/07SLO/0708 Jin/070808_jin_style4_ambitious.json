@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>Ignore Guard</i-sb>"
   },
   {
+   "eid": "ebb119f",
    "timing": "Start",
    "condition": "",
    "effect": "Shift a Scouter 1~2",

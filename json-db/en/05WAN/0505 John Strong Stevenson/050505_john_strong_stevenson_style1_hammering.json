@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "eaecbe8",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2. +2 Power if you did not move",

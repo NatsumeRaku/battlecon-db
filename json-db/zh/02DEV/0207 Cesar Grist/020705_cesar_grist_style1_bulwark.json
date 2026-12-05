@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "你不能被推动或拉动。"
   },
   {
+   "eid": "eac6698",
    "timing": "Start",
    "condition": "Range 1-2",
    "effect": "Push 1",
    "text": "<g-b>开始，距离 1-2：</g-b>推动 1。"
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

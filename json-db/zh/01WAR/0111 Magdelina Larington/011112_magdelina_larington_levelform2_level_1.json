@@ -15,6 +15,7 @@
  "flavor": "「召唤光明之女引导我的双手……」",
  "effects": [
   {
+   "eid": "e4b9d65",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 2 Trance to Level Up",

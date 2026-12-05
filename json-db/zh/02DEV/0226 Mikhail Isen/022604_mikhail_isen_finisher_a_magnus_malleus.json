@@ -17,6 +17,7 @@
  "flavor": "「凡人无法触及天神之手——也无法触及我。」",
  "effects": [
   {
+   "eid": "e5bf0b6",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any number of Seals for +3 Power each",

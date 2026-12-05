@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e823421",
    "timing": "Start",
    "condition": "",
    "effect": "Trash an inactive Deity for +2 Power",

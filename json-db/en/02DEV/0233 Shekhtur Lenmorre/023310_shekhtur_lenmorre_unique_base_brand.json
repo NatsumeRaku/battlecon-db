@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e42c724",
    "timing": "Start",
    "condition": "",
    "effect": "Ignore Guard",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "ea358ff",
    "timing": "After",
    "condition": "",
    "effect": "The Opponent: Spend 2 or 4 Malice. For every 2 Malice spent, regain 1 life and Chip 1",

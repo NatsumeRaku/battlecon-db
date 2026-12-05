@@ -11,6 +11,7 @@
  "flavor": "「生命与力量，交织相生。」",
  "effects": [
   {
+   "eid": "e7779fd",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 1",

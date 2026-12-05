@@ -17,12 +17,14 @@
  "flavor": "「死亡之女，我前来将又一个灵魂托付于你的伟大奥秘。」",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "无视韧性。"
   },
   {
+   "eid": "e0b8734",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have +4 Priority",

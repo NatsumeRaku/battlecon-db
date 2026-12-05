@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ed91895",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent has -X Priority, X = your Doom (max -2).",

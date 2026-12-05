@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e5d3741",
    "timing": "",
    "condition": "",
    "effect": "If the Opponent would Advance, they Retreat that many spaces instead",
    "text": "若对手将要前进，改为后退相同格数。"
   },
   {
+   "eid": "e264c77",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1",

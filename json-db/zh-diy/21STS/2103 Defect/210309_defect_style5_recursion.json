@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e1791ea",
    "timing": "End",
    "condition": "you did not Hit",
    "effect": "Resolve the effect of each Orb in each Orb Slot.",

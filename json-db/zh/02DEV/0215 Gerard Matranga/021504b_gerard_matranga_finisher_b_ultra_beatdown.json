@@ -17,6 +17,7 @@
  "flavor": "「我到底付你钱是干嘛的？把这个废物赶走！」",
  "effects": [
   {
+   "eid": "ed56a0c",
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate up to 4 Mercenaries for +2 Power each",

@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "eed833f",
    "timing": "Whenever",
    "condition": "You are hit, if the Opponent's Power is <draw> or less",
    "effect": "Are stunned",
    "text": "<p-b>When</p-b> you are hit, if the Opponent's Power is <draw> or less, you are stunned."
   },
   {
+   "eid": "ee08e7c",
    "timing": "",
    "condition": "",
    "effect": "Armor <draw>",
    "text": "<b>Armor <draw></b>."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

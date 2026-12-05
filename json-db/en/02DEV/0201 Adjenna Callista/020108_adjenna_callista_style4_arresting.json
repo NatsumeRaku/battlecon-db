@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "2+ Petrify held",
    "effect": "Armor 2",
    "text": "<gy-b>Reveal, 2+ <i-sb>Petrify</i-sb> held:</gy-b> <b>Armor 2</b>."
   },
   {
+   "eid": "e6e7e28",
    "timing": "Reveal",
    "condition": "4+ Petrify held",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<gy-b>Reveal, 4+ <i-sb>Petrify</i-sb> held:</gy-b> You cannot be Pushed or Pulled."
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e4ab2c2",
    "timing": "Reveal",
    "condition": "",
    "effect": "Cause a Clash. Chip 2 if you could not",
    "text": "<gy-b>Reveal:</gy-b> Cause a Clash. <i-sb>Chip 2</i-sb> if you could not."
   },
   {
+   "eid": "e644490",
    "timing": "End",
    "condition": "Priority greater than the Opponent",
    "effect": "Regain an Evil Element",

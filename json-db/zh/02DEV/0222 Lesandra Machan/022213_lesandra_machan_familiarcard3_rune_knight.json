@@ -11,12 +11,14 @@
  "flavor": "「以死神之血，我在此束缚你！」",
  "effects": [
   {
+   "eid": "e70516b",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Gain 2 Blood",
    "text": "获得2鲜血。"
   },
   {
+   "eid": "e045b59",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for Armor 2",

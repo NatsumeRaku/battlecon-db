@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e20f284",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1-6, without pulling the Opponent past you. This movement is not stopped by the Gate",

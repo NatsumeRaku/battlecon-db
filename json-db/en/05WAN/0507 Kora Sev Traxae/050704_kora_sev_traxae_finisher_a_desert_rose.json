@@ -14,12 +14,14 @@
  "flavor": "Feel the desert's embrace...",
  "effects": [
   {
+   "eid": "e25a686",
    "timing": "Reveal",
    "condition": "",
    "effect": "Avoid attacks with Priority 5+",
    "text": "<gy-b>Reveal:</gy-b> Avoid attacks with <i-sb>Priority 5+</i-sb>."
   },
   {
+   "eid": "e907f29",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain all Thorns",

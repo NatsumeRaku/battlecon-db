@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e935055",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Firepower for +1 Power each",
    "text": "<r-b>命中：</r-b>支付任意数量的<i-sb>火力</i-sb>，每点<i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "e02aa78",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",

@@ -10,6 +10,7 @@
  },
  "effects": [
   {
+   "eid": "e943c57",
    "timing": "",
    "condition": "",
    "effect": "Next beat, +2 Priority.",

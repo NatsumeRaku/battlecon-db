@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e197667",
    "timing": "Reveal",
    "condition": "",
    "effect": "Discard your Base and set a new one from your hand face-up. Continue resolving this attack using the new Base",

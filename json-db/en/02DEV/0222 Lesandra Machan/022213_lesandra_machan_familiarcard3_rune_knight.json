@@ -8,12 +8,14 @@
  "flavor": "By the blood of the dead god do I bind thee!",
  "effects": [
   {
+   "eid": "e70516b",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Gain 2 Blood",
    "text": "When you are hit, gain 2 Blood."
   },
   {
+   "eid": "e045b59",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for Armor 2",

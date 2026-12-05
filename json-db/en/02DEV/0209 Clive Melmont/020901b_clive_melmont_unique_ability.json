@@ -7,12 +7,14 @@
  "mechanic_summary": "Clive has 8 distinct Module Cards. These provide additional stats and triggers to his attacks while they are active. When he is stunned, he loses all active Modules permanently.",
  "effects": [
   {
+   "eid": "e61cee7",
    "timing": "Setup",
    "condition": "",
    "effect": "All Modules are inactive",
    "text": "<b>Setup:</b> All Modules are inactive."
   },
   {
+   "eid": "e1221a6",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Module",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e7b4ddb",
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Modules",

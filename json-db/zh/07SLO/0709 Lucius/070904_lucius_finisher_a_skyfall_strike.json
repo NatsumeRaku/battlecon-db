@@ -17,6 +17,7 @@
  "flavor": "「站住别动，行吗？」",
  "effects": [
   {
+   "eid": "e27af71",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 4",

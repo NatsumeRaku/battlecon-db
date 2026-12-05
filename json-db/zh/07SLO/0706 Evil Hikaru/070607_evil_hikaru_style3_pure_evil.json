@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e884e07",
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power per depleted Evil Element",
    "text": "<r-b>命中：</r-b>每有 1 个已消耗的 <i-sb>邪恶元素</i-sb>就 <i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "e1760de",
    "timing": "End",
    "condition": "Maximum Range greater than the Opponent",
    "effect": "Regain an Evil Element (ignore if their Range is X)",

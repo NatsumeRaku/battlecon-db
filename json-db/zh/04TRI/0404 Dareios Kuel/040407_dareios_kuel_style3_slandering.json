@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea9bd91",
    "timing": "Reveal",
    "condition": "1+ active Drinks",
    "effect": "Avoid attacks at Range X, where X is 1 plus the number of active Drinks",
    "text": "<gy-b>展示，1+ 激活<i-sb>饮品牌</i-sb>：</gy-b>回避距离 X 的攻击，X 为 1 加上激活<i-sb>饮品牌</i-sb>的数量。"
   },
   {
+   "eid": "e098dc7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

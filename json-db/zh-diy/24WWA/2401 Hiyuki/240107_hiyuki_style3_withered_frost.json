@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e2fe605",
    "timing": "Start",
    "condition": "there are 3 <i-sb>Blade Return</i-sb> in your supply",
    "effect": "支付 3 归刃:本攻击+2 威力。",

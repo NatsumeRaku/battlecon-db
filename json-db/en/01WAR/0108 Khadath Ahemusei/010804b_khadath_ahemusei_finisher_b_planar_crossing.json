@@ -14,6 +14,7 @@
  "flavor": "\"You're in my world now.\"",
  "effects": [
   {
+   "eid": "e1c3cf7",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to any space. Push or Pull 0-6. Place the Gate on any space",

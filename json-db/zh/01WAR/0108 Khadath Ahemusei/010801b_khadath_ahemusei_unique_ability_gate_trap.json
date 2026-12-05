@@ -10,12 +10,14 @@
  "mechanic_summary": "Khadath has a Gate Marker. Opponents moving onto the marker stop their movement and grant Khadath an advantage when on or adjacent to it. Position your Gate well to hinder Opponents.",
  "effects": [
   {
+   "eid": "e9f7ff8",
    "timing": "Setup",
    "condition": "",
    "effect": "Put the Gate in your supply (it is not on the arena)",
    "text": "<b>初始设置：</b>将<i-sb>门径</i-sb>放入你的供给区（它不在竞技场上）。"
   },
   {
+   "eid": "e9de45f",
    "timing": "Whenever",
    "condition": "the Opponent enters the Gate's space",
    "effect": "Stop the Opponent's movement",
@@ -23,12 +25,14 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e4f8511",
    "timing": "Reveal",
    "condition": "Opponent on the Gate",
    "effect": "+3 Priority",
    "text": "<gy-b>展示，对手在门径上：</gy-b> <i-sb>+3 速度</i-sb>。"
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "Opponent adjacent to the Gate",
    "effect": "+1 Priority",

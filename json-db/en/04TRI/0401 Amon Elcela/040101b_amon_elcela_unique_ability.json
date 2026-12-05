@@ -7,18 +7,21 @@
  "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits.",
  "effects": [
   {
+   "eid": "eb5a8ff",
    "timing": "Setup",
    "condition": "",
    "effect": "Activate Code White (Lvl 0). Your other Danger Levels are inactive",
    "text": "<b>Setup:</b> Activate Code White (Lvl 0). Your other Danger Levels are inactive."
   },
   {
+   "eid": "e24aac4",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one",
    "text": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one."
   },
   {
+   "eid": "e9bf70c",
    "timing": "End",
    "condition": "",
    "effect": "Raise your Danger Level by activating the next one in this sequence (White → Green > Yellow > Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow > Green > White)",

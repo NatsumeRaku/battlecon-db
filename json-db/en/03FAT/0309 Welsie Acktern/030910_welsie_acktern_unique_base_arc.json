@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<i-sb>Ignore Armor</i-sb>"
   },
   {
+   "eid": "e05d85c",
    "timing": "Start",
    "condition": "this attack was swapped in from your Discard Piles",
    "effect": "+2 Power",
    "text": "<g-b>Start, this attack was swapped in from your Discard Piles:</g-b> <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

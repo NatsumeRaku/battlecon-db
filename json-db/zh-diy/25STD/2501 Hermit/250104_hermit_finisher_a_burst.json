@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb54869",
    "timing": "Reveal",
    "condition": "",
    "effect": "For each bullet: +2 Power; fire all bullets.",

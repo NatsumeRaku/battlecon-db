@@ -7,18 +7,21 @@
  "mechanic_summary": "Anath has 4 Forms, called Aspects. Each one gives her a powerful boon with specific drawbacks.",
  "effects": [
   {
+   "eid": "e29d1a5",
    "timing": "Setup",
    "condition": "",
    "effect": "Activate one of your Aspects. The rest are inactive",
    "text": "<b>Setup:</b> Activate one of your Aspects. The rest are inactive."
   },
   {
+   "eid": "ec27369",
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect",
    "text": "<gy-b>Recycle:</gy-b> Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect."
   },
   {
+   "eid": "ef887f8",
    "timing": "Ongoing",
    "condition": "",
    "effect": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive",

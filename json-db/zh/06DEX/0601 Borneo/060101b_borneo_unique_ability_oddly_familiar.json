@@ -10,6 +10,7 @@
  "mechanic_summary": "Borneo uses 7 Unique Bases from other fighters in Devastation of Indines! Use their strengths to offset your weaker Styles show them who's the baddest familiar in town!",
  "effects": [
   {
+   "eid": "e737697",
    "timing": "Setup",
    "condition": "",
    "effect": "Add your 7 Unique Bases to your hand. You do not have Standard Bases",

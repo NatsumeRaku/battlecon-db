@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e096736",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power for each card returned to your hand this beat.",

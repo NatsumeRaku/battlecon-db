@@ -17,24 +17,28 @@
  "flavor": "“现在没什么能阻止我了！”",
  "effects": [
   {
+   "eid": "e795092",
    "timing": "",
    "condition": "1 Tracker",
    "effect": "+2 Guard",
    "text": "<i-sb>+2 韧性</i-sb>"
   },
   {
+   "eid": "e79509297",
    "timing": "",
    "condition": "2-3 Tracker",
    "effect": "+2 Guard",
    "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 1</b>"
   },
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "2-3 Tracker",
    "effect": "Armor 1",
    "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 1</b>"
   },
   {
+   "eid": "e174768",
    "timing": "",
    "condition": "4+ Tracker",
    "effect": "+2 Guard, Armor 2, you cannot be Pushed or Pulled",

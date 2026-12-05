@@ -17,6 +17,7 @@
  "flavor": "「时候到了。」",
  "effects": [
   {
+   "eid": "e63b377",
    "timing": "Before",
    "condition": "Jager in nearest space behind the Opponent",
    "effect": "+10 Power",

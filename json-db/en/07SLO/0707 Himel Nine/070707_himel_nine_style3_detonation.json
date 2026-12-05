@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "eb0edf3",
    "timing": "Start",
    "condition": "Invincible",
    "effect": "+2 Power and become Exposed",
@@ -20,12 +21,14 @@
    "optional": true
   },
   {
+   "eid": "ede4096",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 3",
    "text": "<r-b>Hit:</r-b> Push 3."
   },
   {
+   "eid": "e47494a",
    "timing": "After",
    "condition": "",
    "effect": "Suffer damage equal to your Power if you were hit. Otherwise, suffer Chip 2",

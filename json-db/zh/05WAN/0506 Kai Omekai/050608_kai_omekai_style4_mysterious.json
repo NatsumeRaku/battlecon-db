@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>，<b>无视护甲</b>。"
   },
   {
+   "eid": "ecc8bed",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<b>无视韧性</b>，<b>无视护甲</b>。"
   },
   {
+   "eid": "e0247b9",
    "timing": "Reveal",
    "condition": "Perplexed",
    "effect": "+3 Guard",

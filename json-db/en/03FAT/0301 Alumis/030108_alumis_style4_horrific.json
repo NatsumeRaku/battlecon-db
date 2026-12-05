@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ef3ea0f",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<i-sb>Ignore Guard</i-sb>, <i-sb>Ignore Armor</i-sb>."
   },
   {
+   "eid": "e89df44",
    "timing": "Start",
    "condition": "The Opponent is not on the Shadow",
    "effect": "Push or Pull 1 towards the Shadow",

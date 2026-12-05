@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>。"
   },
   {
+   "eid": "e690d80",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent's life becomes 7. Your life becomes 7",

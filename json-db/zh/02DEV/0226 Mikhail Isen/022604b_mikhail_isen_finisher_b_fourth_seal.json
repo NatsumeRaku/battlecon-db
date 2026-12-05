@@ -17,6 +17,7 @@
  "flavor": "「……于是苍天被撕裂。」",
  "effects": [
   {
+   "eid": "e507ea3",
    "timing": "Before",
    "condition": "no Seals held",
    "effect": "+7 Power",

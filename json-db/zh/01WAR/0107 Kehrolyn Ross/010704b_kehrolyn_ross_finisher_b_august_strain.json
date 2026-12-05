@@ -17,12 +17,14 @@
  "flavor": "「若我必须化为怪物才能活下去，那就这样吧！」",
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>。"
   },
   {
+   "eid": "ee2726c",
    "timing": "Damage",
    "condition": "",
    "effect": "Trash a Style in your hand and that Style's listed Morph. For the rest of the duel, apply the trashed Morph's stats and effects to your attack",

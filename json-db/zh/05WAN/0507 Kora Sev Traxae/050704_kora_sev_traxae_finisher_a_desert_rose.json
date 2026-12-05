@@ -17,12 +17,14 @@
  "flavor": "「感受沙漠的拥抱……」",
  "effects": [
   {
+   "eid": "e25a686",
    "timing": "Reveal",
    "condition": "",
    "effect": "Avoid attacks with Priority 5+",
    "text": "<gy-b>展示：</gy-b>回避<i-sb>速度 5+</i-sb>的攻击。"
   },
   {
+   "eid": "e907f29",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain all Thorns",

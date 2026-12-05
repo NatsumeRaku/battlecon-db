@@ -14,12 +14,14 @@
  "flavor": "\"Time to go all-out!\"",
  "effects": [
   {
+   "eid": "e105923",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate all bonuses and effects from Ammo",
    "text": "<gy-b>Reveal:</gy-b> Negate all bonuses and effects from <i-sb>Ammo</i-sb>."
   },
   {
+   "eid": "eec39b0",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend all Ammo for +2 Power each",

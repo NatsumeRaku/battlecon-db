@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "Steam",
    "effect": "+1 Priority",
    "text": "<gy-b>展示，<i-sb>蒸汽</i-sb>：</gy-b><i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",

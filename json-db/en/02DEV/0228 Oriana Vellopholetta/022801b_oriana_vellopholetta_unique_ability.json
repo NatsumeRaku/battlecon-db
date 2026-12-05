@@ -7,12 +7,14 @@
  "mechanic_summary": "Oriana has Magic Counters. These have no inherent effect, but using them is a requirement for many triggers on her cards.",
  "effects": [
   {
+   "eid": "e4c040b",
    "timing": "Setup",
    "condition": "",
    "effect": "Place 6 Magic in your supply, and the remaining 4 in depletion",
    "text": "<b>Setup:</b> Place <i-sb>6 Magic</i-sb> in your supply, and the remaining 4 in depletion."
   },
   {
+   "eid": "ead3377",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend any amount of Magic and/or Force. Your Chaos is the amount spent",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e2d7c51",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Magic",

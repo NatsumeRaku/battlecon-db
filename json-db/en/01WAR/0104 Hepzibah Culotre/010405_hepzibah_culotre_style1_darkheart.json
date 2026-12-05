@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e86e0d5",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 life. Hit: Trash 1 Force from the Opponent",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb36949",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1",

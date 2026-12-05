@@ -10,12 +10,14 @@
  "mechanic_summary": "Eustace has 3 Frostflow Tokens, which grant him increased power and defense. These resources are limited, however, and must be used carefully in order to gain the upper hand.",
  "effects": [
   {
+   "eid": "e527755",
    "timing": "Setup",
    "condition": "",
    "effect": "3 Frostflow",
    "text": "<b>初始设置：</b>你拥有 <i-sb>3 霜流</i-sb>。"
   },
   {
+   "eid": "e2d48b2",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Frostflow (+2 Power and Armor 2)",

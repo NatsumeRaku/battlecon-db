@@ -8,12 +8,14 @@
  "flavor": "“Strength for the body, mind, and soul. Mostly the body though.”",
  "effects": [
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "",
    "effect": "+2 Power",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+2 Power</i-sb>"
   },
   {
+   "eid": "e231be4",
    "timing": "Start",
    "condition": "",
    "effect": "The Opponent may choose to Push 1 or Pull 1",

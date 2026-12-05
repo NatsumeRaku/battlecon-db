@@ -17,12 +17,14 @@
  "flavor": "「我不会让这个世界如此轻易地陷落……」",
  "effects": [
   {
+   "eid": "ea1c963",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>护甲 3</b>"
   },
   {
+   "eid": "e579b0f",
    "timing": "Before",
    "condition": "Plane trashed this beat",
    "effect": "+6 Power",

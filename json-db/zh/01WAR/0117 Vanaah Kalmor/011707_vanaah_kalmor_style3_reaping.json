@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e46ea98",
    "timing": "Hit",
    "condition": "",
    "effect": "Chip 2. Perform the Recycle trigger on your Unique Ability",

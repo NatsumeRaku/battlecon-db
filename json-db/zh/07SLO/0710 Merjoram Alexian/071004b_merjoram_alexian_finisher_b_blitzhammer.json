@@ -17,12 +17,14 @@
  "flavor": "「你管这叫挑战？」",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>无视韧性</i-sb>"
   },
   {
+   "eid": "e1424c1",
    "timing": "Hit",
    "condition": "",
    "effect": "+4 Priority next beat",

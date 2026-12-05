@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e2d5e8c",
    "timing": "Before",
    "condition": "",
    "effect": "Move Ostin to your space.",

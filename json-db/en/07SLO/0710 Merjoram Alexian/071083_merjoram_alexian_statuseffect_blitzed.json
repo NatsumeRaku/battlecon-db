@@ -10,6 +10,7 @@
  },
  "effects": [
   {
+   "eid": "ecbbe75",
    "timing": "",
    "condition": "",
    "effect": "You have +4 Priority next beat.",

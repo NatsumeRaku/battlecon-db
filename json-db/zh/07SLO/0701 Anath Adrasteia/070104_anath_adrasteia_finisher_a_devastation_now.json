@@ -17,12 +17,14 @@
  "flavor": "「世界已疲惫不堪。印第尼斯要求你们这类重负得到安息。」",
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
   },
   {
+   "eid": "e794280",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, +4 Power and gain “Start: Suffer Chip 2.”",

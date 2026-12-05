@@ -14,12 +14,14 @@
  "flavor": "\"I will not let this world fall so easily…\"",
  "effects": [
   {
+   "eid": "ea1c963",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>Armor 3</b>"
   },
   {
+   "eid": "e579b0f",
    "timing": "Before",
    "condition": "Plane trashed this beat",
    "effect": "+6 Power",

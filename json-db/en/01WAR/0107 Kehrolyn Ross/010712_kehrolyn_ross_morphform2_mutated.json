@@ -8,6 +8,7 @@
  "flavor": "“I shall become what I must.”",
  "effects": [
   {
+   "eid": "ea35eea",
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply your Style's stats and effects again. Suffer Chip 1",

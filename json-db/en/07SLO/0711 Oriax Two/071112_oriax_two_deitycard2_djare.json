@@ -8,18 +8,21 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ed0c538",
    "timing": "Reveal",
    "condition": "",
    "effect": "-3 Priority",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>-3 Priority</i-sb> and <i-sb>+5 Guard</i-sb>."
   },
   {
+   "eid": "e60ecbc",
    "timing": "Reveal",
    "condition": "",
    "effect": "+5 Guard",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>-3 Priority</i-sb> and <i-sb>+5 Guard</i-sb>."
   },
   {
+   "eid": "e11a278",
    "timing": "Start",
    "condition": "Desperation",
    "effect": "Spend 2 Life to become Active Player",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>无视韧性</i-sb>。"
   },
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "Ice",
    "effect": "Armor 2",

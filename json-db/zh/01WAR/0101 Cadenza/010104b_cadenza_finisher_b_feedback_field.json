@@ -17,12 +17,14 @@
  "flavor": "\"释放奇术电池。\"",
  "effects": [
   {
+   "eid": "e8c31e0",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 5",
    "text": "<b>护甲 5</b>。"
   },
   {
+   "eid": "e1f0417",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power per prevented damage",

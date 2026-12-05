@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec480c8",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2. If you Pulled the Opponent past you, Armor 3",

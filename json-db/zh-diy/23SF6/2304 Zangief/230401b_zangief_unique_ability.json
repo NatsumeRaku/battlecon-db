@@ -10,30 +10,35 @@
  "mechanic_summary": "Zangief has a Giant Body: 24 starting Life, the highest in the game. At Damage at Range 1, the Opponent takes Chip 1 (Giant Strength). Limited Ante: retreat 0-1. Throws: Spiral Piledriver and Whirlwind Neck Lock automatically Stun the Opponent on Hit. He has up to 5 Throw counters: at End, if he Stunned the Opponent this beat, Regain 1 Throw.",
  "effects": [
   {
+   "eid": "e62726c",
    "timing": "Ongoing",
    "condition": "",
    "effect": "怪体:你的初始生命为 24。",
    "text": "怪体：你的初始生命为 24。"
   },
   {
+   "eid": "efbddcc",
    "timing": "Damage",
    "condition": "at Range 1",
    "effect": "对手削命 1。",
    "text": "对手<b>削命 1</b>。"
   },
   {
+   "eid": "eff03f4",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "后退 0-1。",
    "text": "后退 0-1。"
   },
   {
+   "eid": "e3228c3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "摔技:螺旋打桩机与旋风绕颈命中后,对手被自动眩晕。",
    "text": "摔技：螺旋打桩机与旋风绕颈命中后，对手被自动眩晕。"
   },
   {
+   "eid": "ef5491d",
    "timing": "End",
    "condition": "you Stunned the Opponent this beat",
    "effect": "回收 1 摔技(至多 5,开局 0)",

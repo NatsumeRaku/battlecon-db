@@ -17,6 +17,7 @@
  "flavor": "「想象一个你从未存在过的宇宙。现在，我们将使之成真。」",
  "effects": [
   {
+   "eid": "e3b65bb",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 10 Magic. If you did, your Range becomes 2~5*",

@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Advance 1",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "eefb97c",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Gold",

@@ -10,42 +10,49 @@
  "mechanic_summary": "Necrobinder's Nether Pact: up to 6 Doom; at End, if her Doom is at least the Opponent's current Life, the Opponent is eliminated. Ostin, a follower marker with up to 4 Life starting at 4 in her space, absorbs the first attack damage she takes each beat (Ostin's Life -1). At 0 Life Ostin goes dormant on the earliest Style in her discard pile, resetting when that card returns to hand. At End, Ostin moves 1 space toward the Opponent.",
  "effects": [
   {
+   "eid": "e065928",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have up to 6 Doom.",
    "text": "你至多拥有 <i-sb>6 厄运</i-sb>。"
   },
   {
+   "eid": "eddab38",
    "timing": "End",
    "condition": "",
    "effect": "If your Doom is at least the Opponent's current Life, the Opponent is eliminated.",
    "text": "<g-b>结束：</g-b>若你的<i-sb>厄运</i-sb>数不小于对手当前生命，对手被消灭。"
   },
   {
+   "eid": "e643d8e",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ostin is a follower marker with up to 4 Life, starting at 4, in your space.",
    "text": "<i-sb>奥斯提</i-sb>是随从标记：生命至多 4，初始为 4，与你处于同一格。"
   },
   {
+   "eid": "e0c538e",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Once each beat, the first time you take attack damage, change it to Ostin's Life -1.",
    "text": "替伤：每回合你首次受到攻击伤害时，改为奥斯提的生命 -1。"
   },
   {
+   "eid": "e87972c",
    "timing": "Ongoing",
    "condition": "",
    "effect": "At 0 Life, Ostin goes dormant: attach it to the earliest Style in your discard pile. When that card returns to your hand, reset Ostin (restore 4 Life, place it in your space).",
    "text": "奥斯提生命为 0 时休眠：将其贴在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提（回复 4 生命，置于你所在的格）。"
   },
   {
+   "eid": "e9a934b",
    "timing": "End",
    "condition": "",
    "effect": "Ostin moves 1 space toward the Opponent (it cannot pass through).",
    "text": "<g-b>结束：</g-b>奥斯提朝对手转移 1 格（不可越过）。"
   },
   {
+   "eid": "eeb380c",
    "timing": "Ongoing",
    "condition": "",
    "effect": "In multiplayer, the redirection is once each beat in total across all opponents; a dormant Ostin is not on the board.",

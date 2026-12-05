@@ -13,6 +13,7 @@
  "flavor": "“你滚开，我是下一个！让我干掉他们！我已经等好久了！”",
  "effects": [
   {
+   "eid": "efa2b61",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Chip 1",

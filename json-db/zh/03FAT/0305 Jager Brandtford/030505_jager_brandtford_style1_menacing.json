@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e8514b6",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Ignore Guard, Ignore Armor",
    "text": "<b>眩晕免疫</b>，<b>无视韧性</b>，<b>无视护甲</b>"
   },
   {
+   "eid": "e855bf9",
    "timing": "Start",
    "condition": "the Opponent's Base's name matches a Base name in your Discard Piles",
    "effect": "Become Active Player",

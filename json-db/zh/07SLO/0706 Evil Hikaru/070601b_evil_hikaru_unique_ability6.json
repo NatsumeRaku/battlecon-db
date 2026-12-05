@@ -10,12 +10,14 @@
  "mechanic_summary": "Evil Hikaru's Evil Elements provide penalty effects to the Opponent when anted. He gets stronger without these tokens, SO he should balance using them and regaining them.",
  "effects": [
   {
+   "eid": "e3c7319",
    "timing": "Setup",
    "condition": "",
    "effect": "All Evil Elements",
    "text": "<b>初始设置：</b>你拥有所有邪恶元素。"
   },
   {
+   "eid": "eaa0123",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend an Evil Element to apply its effects to the Opponent. You cannot regain that Evil Element this beat",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e2565a3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: -2 Guard (treat negative Guard as 0). Evil Wind: -1 Priority. Evil Fire: -1 Power",

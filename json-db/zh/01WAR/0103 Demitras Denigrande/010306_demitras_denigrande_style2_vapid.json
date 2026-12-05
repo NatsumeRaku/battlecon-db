@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ecdb5e8",
    "timing": "Damage",
    "condition": "the Opponent is not stunned",
    "effect": "Chip 2",
    "text": "<r-b>伤害，对手未被眩晕：</r-b> <b>削命 2</b>。"
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

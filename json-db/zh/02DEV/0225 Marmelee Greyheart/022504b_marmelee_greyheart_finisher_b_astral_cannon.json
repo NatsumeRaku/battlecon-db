@@ -17,12 +17,14 @@
  "flavor": "「我不会让你就这么逃掉！」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "e5061e9",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Spend all Concentration for +2 Power each",

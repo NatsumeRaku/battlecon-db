@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eab4731",
    "timing": "End",
    "condition": "",
    "effect": "Gain 1 Poison; if you have 3+ Poison, gain 2 Poison instead.",
    "text": "<g-b>结束：</g-b>你获得 <i-sb>1 毒素</i-sb>；若你拥有 <i-sb>3+ 毒素</i-sb>，改为获得 <i-sb>2 毒素</i-sb>。"
   },
   {
+   "eid": "e8e5e29",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent may suffer Chip X, X = half your Poison (round up). If they do, you consume all your Poison.",
    "text": "<gy-b>展示：</gy-b>对手可以承受 <b>削命 X</b>，X 是你<i-sb>毒素</i-sb>数的一半（向上取整）。若对手如此做，你消耗所有的<i-sb>毒素</i-sb>。"
   },
   {
+   "eid": "e67aacb",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2.",

@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e59d314",
    "timing": "Reveal",
    "condition": "Eris Possessed",
    "effect": "Cause a Clash. If a Clash could not occur, Chip 2",
    "text": "<b>展示，<i-sb>厄里斯</i-sb>被操控：</b> 1 个 激斗. 若 1 个 激斗 不 ， <b>削命 2</b>。"
   },
   {
+   "eid": "e473b7a",
    "timing": "Before",
    "condition": "Mephisto Possessed",
    "effect": "Your Power becomes the Opponent's Power",
    "text": "<bl-b>前置，<i-sb>梅菲斯特</i-sb>被操控：</bl-b>你的威力变为对手的威力。"
   },
   {
+   "eid": "e053980",
    "timing": "Before",
    "condition": "Loki Possessed",
    "effect": "Your Range becomes the Opponent's Range",

@@ -13,6 +13,7 @@
  "flavor": "「优雅、技艺、卓越——完美。」",
  "effects": [
   {
+   "eid": "ef1f7f0",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1",

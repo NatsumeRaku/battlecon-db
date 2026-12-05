@@ -17,6 +17,7 @@
  "flavor": "「这一次，你无路可逃！」",
  "effects": [
   {
+   "eid": "eced9f6",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 1-2 Time for Advance 1 each",
@@ -24,6 +25,7 @@
    "optional": true
   },
   {
+   "eid": "ebbec15",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Time for +2 Power each",

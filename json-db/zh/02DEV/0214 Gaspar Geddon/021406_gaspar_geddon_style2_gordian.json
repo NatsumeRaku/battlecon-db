@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>前置：</bl-b>前进或后退 1。"
   },
   {
+   "eid": "e30a207",
    "timing": "Hit",
    "condition": "Duplicated active",
    "effect": "Advance or Retreat Clone 1. Clone has +2 Power",

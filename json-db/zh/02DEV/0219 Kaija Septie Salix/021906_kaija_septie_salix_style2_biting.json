@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eb95555",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per discard pile containing depleted Insects",
    "text": "<gy-b>展示：</gy-b> <b>护甲 1</b> 每 弃牌堆 消耗 <i-sb>飞虫</i-sb>。"
   },
   {
+   "eid": "e5c9f9c",
    "timing": "Damage",
    "condition": "",
    "effect": "Pull 1-2",

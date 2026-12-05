@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e83f711",
    "timing": "Before",
    "condition": "trashed a Suggestion this beat",
    "effect": "Advance or Retreat 1-2",
@@ -29,6 +31,7 @@
    "optional": true
   },
   {
+   "eid": "e6cf9f5",
    "timing": "End",
    "condition": "your attack hit",
    "effect": "Activate a Suggestion. It is not discarded this beat",

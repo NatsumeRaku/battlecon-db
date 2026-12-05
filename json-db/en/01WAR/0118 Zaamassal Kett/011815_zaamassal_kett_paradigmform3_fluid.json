@@ -8,6 +8,7 @@
  "flavor": "“I am everywhere, and nowhere.”",
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
@@ -15,6 +16,7 @@
    "optional": true
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1",

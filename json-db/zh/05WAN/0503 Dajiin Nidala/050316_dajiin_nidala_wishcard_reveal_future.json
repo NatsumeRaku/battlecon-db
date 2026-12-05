@@ -11,6 +11,7 @@
  "flavor": "「看啊，未来已显现！」",
  "effects": [
   {
+   "eid": "e1ea246",
    "timing": "",
    "condition": "",
    "effect": "Look at Dajiin's attack pair (do not perform Reveal triggers yet). You may put it into his Discard Pile 1. If you did, Dajiin sets a new attack pair",

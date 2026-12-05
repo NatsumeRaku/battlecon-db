@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e121072",
    "timing": "Whenever",
    "condition": "the Opponent enters a Paint's space",
    "effect": "+2 Power",
    "text": "<p-b>每当</p-b>对手进入<i-sb>颜料</i-sb>所在格时，<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e6f4616",
    "timing": "Hit",
    "condition": "",
    "effect": "Place a Paint in the Opponent's space",

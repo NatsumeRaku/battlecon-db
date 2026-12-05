@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb10f96",
    "timing": "Ongoing",
    "condition": "",
    "effect": "流水时:本攻击距离再 +0~1。",

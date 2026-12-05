@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e048297",
    "timing": "Before",
    "condition": "",
    "effect": "前进 1。",

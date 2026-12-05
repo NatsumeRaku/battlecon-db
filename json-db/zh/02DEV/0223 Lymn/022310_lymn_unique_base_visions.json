@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "Δ ≥ 2",
    "effect": "Advance 1-2",
    "text": "<bl-b>前置，Δ≥2：</bl-b>前进 1-2。"
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "Δ ≥ 4",
    "effect": "+2 Power",
    "text": "<r-b>命中，Δ≥4：</r-b><i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e58edb1",
    "timing": "Damage",
    "condition": "",
    "effect": "Push or Pull 1-2",

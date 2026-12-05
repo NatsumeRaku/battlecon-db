@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea0b75e",
    "timing": "Hit",
    "condition": "",
    "effect": "Perform a triggered effect on a card in the Geas Pile. You cannot Advance past the opponent",
    "text": "<r-b>Hit:</r-b> Perform a triggered effect on a card in the <i-sb>Geas Pile</i-sb>. You cannot Advance past the opponent."
   },
   {
+   "eid": "e1fdec4",
    "timing": "End",
    "condition": "",
    "effect": "Pick up a Base from the Geas Pile. Put a Base into the Geas Pile",

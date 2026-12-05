@@ -14,12 +14,14 @@
  "flavor": "“Come forth, Blackwind!”",
  "effects": [
   {
+   "eid": "ee847db",
    "timing": "Reveal",
    "condition": "",
    "effect": "Deactivate all Embellishments",
    "text": "<gy-b>Reveal:</gy-b> Deactivate all <i-sb>Embellishments</i-sb>."
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1-2",
@@ -27,6 +29,7 @@
    "optional": true
   },
   {
+   "eid": "ea7746e",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Push or Pull 1-2",

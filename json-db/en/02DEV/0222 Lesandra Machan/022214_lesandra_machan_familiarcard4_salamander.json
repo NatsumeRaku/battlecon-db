@@ -10,12 +10,14 @@
  "flavor": "Child of fire, hear my voice and serve my will!",
  "effects": [
   {
+   "eid": "e9d98ca",
    "timing": "",
    "condition": "",
    "effect": "+1 Power",
    "text": "<i-sb>+1 Power</i-sb>."
   },
   {
+   "eid": "e98506a",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for Ignore Guard and Ignore Armor",

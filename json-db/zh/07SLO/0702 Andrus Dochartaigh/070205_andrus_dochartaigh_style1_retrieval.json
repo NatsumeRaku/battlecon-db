@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e718c73",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Blade",
    "text": "<r-b>命中：</r-b>回收 1 把 <i-sb>刀刃</i-sb>。"
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

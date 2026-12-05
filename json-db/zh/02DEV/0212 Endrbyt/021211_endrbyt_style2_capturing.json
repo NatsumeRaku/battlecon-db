@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e0519ab",
    "timing": "Before",
    "condition": "",
    "effect": "Spend 3 Energy to Pull 3",

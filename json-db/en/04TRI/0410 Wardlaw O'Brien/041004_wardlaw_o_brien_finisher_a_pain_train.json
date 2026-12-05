@@ -14,12 +14,14 @@
  "flavor": "“You've got a train to catch!”",
  "effects": [
   {
+   "eid": "ee02058",
    "timing": "Start",
    "condition": "",
    "effect": "Close 5. +2 Power per space moved",
    "text": "<g-b>Start:</g-b> Close 5. <i-sb>+2 Power</i-sb> per space moved."
   },
   {
+   "eid": "e02aa78",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",

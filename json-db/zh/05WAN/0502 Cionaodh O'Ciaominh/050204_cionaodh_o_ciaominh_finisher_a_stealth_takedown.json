@@ -17,12 +17,14 @@
  "flavor": "「他们绝不会料到……」",
  "effects": [
   {
+   "eid": "ef3ea0f",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<b>无视韧性与护甲</b>"
   },
   {
+   "eid": "e2819f1",
    "timing": "Damage",
    "condition": "",
    "effect": "The opponent's Life becomes 2",

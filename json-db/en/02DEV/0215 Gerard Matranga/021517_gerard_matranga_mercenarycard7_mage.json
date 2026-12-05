@@ -10,6 +10,7 @@
  "flavor": "\"That's not nearly enough to cover the meteor spell... how about a buff, poor boy?\"",
  "effects": [
   {
+   "eid": "e6a8a4e",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Gold for +1 Power and +1 Priority",

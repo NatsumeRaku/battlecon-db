@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7539c9",
    "timing": "Reveal",
    "condition": "",
    "effect": "消耗 1 蓄力,+1 威力。",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e0249a2",
    "timing": "Hit",
    "condition": "",
    "effect": "推动 0-1。",

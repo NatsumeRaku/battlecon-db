@@ -7,18 +7,21 @@
  "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning.",
  "effects": [
   {
+   "eid": "eb0c922",
    "timing": "Setup",
    "condition": "",
    "effect": "5 Paint. Place a Paint in front of you",
    "text": "<b>Setup:</b> You have 5 Paint. Place a Paint in front of you."
   },
   {
+   "eid": "e8bbfd7",
    "timing": "Before",
    "condition": "",
    "effect": "Withdraw a Paint to calculate your attack's Range from its space. Otherwise, your attack does not hit",
    "text": "<bl-b>Before:</bl-b> You may withdraw a Paint to calculate your attack's Range from its space. Otherwise, your attack does not hit."
   },
   {
+   "eid": "e20abee",
    "timing": "End",
    "condition": "",
    "effect": "Place a Paint in your current space. (Limit of one Paint per space)",

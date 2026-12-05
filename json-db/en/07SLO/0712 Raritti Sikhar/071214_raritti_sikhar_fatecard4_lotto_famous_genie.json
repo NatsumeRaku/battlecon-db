@@ -8,6 +8,7 @@
  "flavor": "“Wishes? Yeah, I'll think about it...”",
  "effects": [
   {
+   "eid": "eacafd5",
    "timing": "",
    "condition": "",
    "effect": "Activate a Fate in your Spread. If you do, perform its Flip Trigger",

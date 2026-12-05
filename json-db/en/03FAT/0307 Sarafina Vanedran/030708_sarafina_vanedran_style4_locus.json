@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e28090f",
    "timing": "Reveal",
    "condition": "you Advanced past the Opponent",
    "effect": "+4 Priority",
    "text": "<p-b>Reveal, you Advanced past the Opponent:</p-b> <i-sb>+4 Priority</i-sb>."
   },
   {
+   "eid": "e689ce2",
    "timing": "Start",
    "condition": "the Opponent on the Projection",
    "effect": "Regain 2 Force and Pull 1",
    "text": "<g-b>Start, the Opponent on the Projection:</g-b> Regain <i-sb>2 Force</i-sb> and Pull 1."
   },
   {
+   "eid": "ec1d3db",
    "timing": "End",
    "condition": "",
    "effect": "Projection 3",

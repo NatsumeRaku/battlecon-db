@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ee156d5",
    "timing": "Hit",
    "condition": "",
    "effect": "Name a Base in the Opponent's hand. Next beat, you have \"Reveal: If the named Base is not part of the Opponent's attack, Chip 2.\"",
    "text": "<r-b>Hit:</r-b> Name a <i-sb>Base</i-sb> in the Opponent's hand. Next beat, you have \"<gy-b>Reveal: If the named <i-sb>Base</i-sb> is not part of the Opponent's attack,</gy-b> <b>Chip 2</b>.\""
   },
   {
+   "eid": "ed5c7a9",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain an Influence",

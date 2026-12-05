@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "ecb1f77",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, +2 Priority",

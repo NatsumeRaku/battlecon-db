@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e4e9ee2",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend Mirror. If you did, next beat, Ignore Guard",

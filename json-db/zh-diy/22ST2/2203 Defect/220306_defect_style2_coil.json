@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb0c4fe",
    "timing": "Hit",
    "condition": "",
    "effect": "Trigger each Lightning Orb in your Orb Slots once.",

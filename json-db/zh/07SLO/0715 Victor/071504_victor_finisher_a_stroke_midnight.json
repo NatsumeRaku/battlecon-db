@@ -17,18 +17,21 @@
  "flavor": "「哎呀呀，看看现在几点了？」",
  "effects": [
   {
+   "eid": "e484d20",
    "timing": "When",
    "condition": "you trash a Suggestion",
    "effect": "Avoid all attacks",
    "text": "<p-b>当</p-b>你移除 1 张 <i-sb>建议</i-sb>时，回避所有攻击。"
   },
   {
+   "eid": "e112404",
    "timing": "",
    "condition": "",
    "effect": "This attack has a tiebreaker",
    "text": "<i-sb>本次攻击具有决胜标记。</i-sb>"
   },
   {
+   "eid": "e0c4b3a",
    "timing": "End",
    "condition": "trashed a Suggestion",
    "effect": "Eliminate the Opponent",

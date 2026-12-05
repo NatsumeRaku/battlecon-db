@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e550748",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1. Next beat, the Opponent is Vulnerable",

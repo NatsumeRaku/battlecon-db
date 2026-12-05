@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "efb6a09",
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain 2 Vengeance",
@@ -20,12 +21,14 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>"
   },
   {
+   "eid": "ea8dd61",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Close 6",

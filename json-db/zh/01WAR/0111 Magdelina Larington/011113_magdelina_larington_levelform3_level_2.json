@@ -15,6 +15,7 @@
  "flavor": "「……并通过这具容器——你的剑——施行正义。」",
  "effects": [
   {
+   "eid": "ebe83d9",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 3 Trance to Level Up",

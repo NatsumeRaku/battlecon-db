@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e66028c",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent has +2 Power; you have +4 Power.",
    "text": "<gy-b>展示：</gy-b>对手 <i-sb>+2 威力</i-sb>，你 <i-sb>+4 威力</i-sb>。"
   },
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e27a66f",
    "timing": "End",
    "condition": "",
    "effect": "Regain 1 Vulnerable.",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e3d0a6a",
    "timing": "Damage",
    "condition": "",
    "effect": "Damage not prevented by Armor or Toughness becomes Poison on you.",

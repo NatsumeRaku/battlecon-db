@@ -13,12 +13,14 @@
  "flavor": "“From the flame, I am reborn!”",
  "effects": [
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 2",
    "text": "<gy-b>Reveal:</gy-b> <b>Armor 2</b>."
   },
   {
+   "eid": "e0eb6bf",
    "timing": "End",
    "condition": "",
    "effect": "Suffer Chip 2",

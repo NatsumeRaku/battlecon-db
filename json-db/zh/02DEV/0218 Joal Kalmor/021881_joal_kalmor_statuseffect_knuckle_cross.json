@@ -10,6 +10,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e288104",
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent is Vulnerable.",

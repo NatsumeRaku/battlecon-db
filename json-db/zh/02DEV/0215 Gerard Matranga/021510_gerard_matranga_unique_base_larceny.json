@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e62b925",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1. Advance 1. +3 Power if you advanced past the Opponent",
    "text": "<bl-b>前置：</bl-b>拉动 1。前进 1。若你前进越过对手，<i-sb>+3 威力</i-sb>。"
   },
   {
+   "eid": "ef2674b",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain 2 Gold",

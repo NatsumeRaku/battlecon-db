@@ -16,6 +16,7 @@
  "flavor": "「哇哦哇哦哇哦！」",
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",

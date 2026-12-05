@@ -17,6 +17,7 @@
  "flavor": "「我们进入结案陈词。」",
  "effects": [
   {
+   "eid": "ef66db5",
    "timing": "Damage",
    "condition": "",
    "effect": "Pick up any number of Bases from the Geas Pile, then put any number of Bases into the Geas Pile",

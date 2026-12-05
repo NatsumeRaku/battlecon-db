@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "eaf1148",
    "timing": "Hit",
    "condition": "",
    "effect": "Pick up a Base from your Stockpile",

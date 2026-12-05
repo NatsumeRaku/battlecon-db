@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ed94297",
    "timing": "",
    "condition": "",
    "effect": "Push 0~2, as far as possible",
    "text": "Push 0~2, as far as possible."
   },
   {
+   "eid": "ed99e1f",
    "timing": "Hit",
    "condition": "Flying",
    "effect": "Ignore Guard",
    "text": "<r-b>Hit, Flying:</r-b> <b>Ignore Guard</b>."
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "Grounded",
    "effect": "+2 Power",

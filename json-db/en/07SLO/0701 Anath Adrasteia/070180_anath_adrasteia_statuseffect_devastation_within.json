@@ -10,6 +10,7 @@
  },
  "effects": [
   {
+   "eid": "e270a6f",
    "timing": "",
    "condition": "",
    "effect": "+3 Power next beat.",

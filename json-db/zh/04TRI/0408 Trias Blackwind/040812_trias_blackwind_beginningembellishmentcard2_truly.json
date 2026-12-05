@@ -13,6 +13,7 @@
  "flavor": "「你竟敢站在伟大的特里亚斯面前？准备受败吧！」",
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",

@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>"
   },
   {
+   "eid": "e270aa6",
    "timing": "After",
    "condition": "",
    "effect": "Lose all Armor",
    "text": "<bl-b>After:</bl-b> Lose all <i-sb>Armor</i-sb>."
   },
   {
+   "eid": "e90cb40",
    "timing": "End",
    "condition": "",
    "effect": "Advance 1-2",

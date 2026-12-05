@@ -16,12 +16,14 @@
  "flavor": "「这不可能出错……」",
  "effects": [
   {
+   "eid": "ec5df08",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Energy to gain 1 Force",
    "text": "<o-b>投注：</o-b>支付<i-sb>3 能量</i-sb>以获得 1 原力。"
   },
   {
+   "eid": "e18949c",
    "timing": "End",
    "condition": "",
    "effect": "Regain 3 Energy",

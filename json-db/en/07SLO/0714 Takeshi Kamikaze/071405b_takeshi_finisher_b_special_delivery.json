@@ -14,6 +14,7 @@
  "flavor": "“I've been saving this one for a special occasion!”",
  "effects": [
   {
+   "eid": "ec5abe4",
    "timing": "After",
    "condition": "",
    "effect": "Teleport to any space. Recover a trashed Weapon, then activate it",

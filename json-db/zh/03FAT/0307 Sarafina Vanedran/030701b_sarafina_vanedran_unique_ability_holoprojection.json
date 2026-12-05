@@ -10,12 +10,14 @@
  "mechanic_summary": "Sarafina has a Projection Marker. She uses this marker to quickly reposition around the arena during the ante phase, mixing up her positioning to baffle opponents.",
  "effects": [
   {
+   "eid": "ef6ba8a",
    "timing": "Setup",
    "condition": "",
    "effect": "Put the Projection in your supply (it is not on the arena)",
    "text": "<b>初始设置：</b>将<i-sb>投影</i-sb>放入你的补给区（它不在竞技场上）。"
   },
   {
+   "eid": "ef9f97c",
    "timing": "Ante",
    "condition": "",
    "effect": "Teleport to the Projection. Withdraw the Projection",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e89ad96",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Projection X: Place the Projection on a space at Range X (in either direction)",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e890065",
    "timing": "Start",
    "condition": "",
    "effect": "Place a Zombie in your space. If you did, Advance 2",
    "text": "<g-b>Start:</g-b> Place a <i-sb>Zombie</i-sb> in your space. If you did, Advance 2."
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-2",

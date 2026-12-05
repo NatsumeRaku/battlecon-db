@@ -17,6 +17,7 @@
  "flavor": "「一、二、三，搞定。」",
  "effects": [
   {
+   "eid": "e8b5999",
    "timing": "Start",
    "condition": "",
    "effect": "Choose 3 Bases from your hand. This attack gains all triggers and the combined Power of all 3 Bases. (If you choose a Base with Power N/A, your whole attack's Power becomes N/A)",

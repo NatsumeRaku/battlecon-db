@@ -8,12 +8,14 @@
  "flavor": "“Feelin' no pain!”",
  "effects": [
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 2",
    "text": "<gy-b>Reveal:</gy-b> <b>Armor 2</b>."
   },
   {
+   "eid": "e3be167",
    "timing": "Hit",
    "condition": "your Power is less than or equal to the Opponent's Guard",
    "effect": "Your Power becomes 0*",

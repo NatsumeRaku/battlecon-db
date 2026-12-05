@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "efad054",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 0-3, as far as possible. Deactivate this Genre",
@@ -15,6 +16,7 @@
    "optional": true
   },
   {
+   "eid": "ebd22f5",
    "timing": "End",
    "condition": "you are not stunned",
    "effect": "Advance or Retreat 1-2. Deactivate this Genre",

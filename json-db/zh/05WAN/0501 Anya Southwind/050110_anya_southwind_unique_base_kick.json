@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5a0682",
    "timing": "Start",
    "condition": "Flying",
    "effect": "Advance or Retreat 1",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e50a29b",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1. Become Grounded. If you did, +2 Power",
@@ -30,6 +32,7 @@
    "optional": true
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "Flying",
    "effect": "Advance or Retreat 1",

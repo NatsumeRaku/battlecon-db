@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e885d80",
    "timing": "Start",
    "condition": "",
    "effect": "Pull 3 (if you cannot pull all 3 spaces, do not pull at all)",
    "text": "<g-b>Start:</g-b> Pull 3 (<i>if you cannot pull all 3 spaces, do not pull at all</i>)."
   },
   {
+   "eid": "e250127",
    "timing": "Before",
    "condition": "",
    "effect": "+0~1 Range per depleted Insect",

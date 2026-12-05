@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",
    "text": "<r-b>命中：</r-b>推动 1-2。"
   },
   {
+   "eid": "e24e4c0",
    "timing": "Hit",
    "condition": "the Opponent on an edge of the arena",
    "effect": "Chip 2",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eca7bbb",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 4. Your Range becomes 1~6* if you Advanced past the Opponent and your Power is not N/A",

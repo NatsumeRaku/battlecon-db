@@ -13,6 +13,7 @@
  "flavor": "「我能想到一件你会派上用场的事……」",
  "effects": [
   {
+   "eid": "e7a27ff",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for +2 Blood",

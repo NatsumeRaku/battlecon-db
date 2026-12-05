@@ -7,12 +7,14 @@
  "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning.",
  "effects": [
   {
+   "eid": "e127cc9",
    "timing": "Setup",
    "condition": "",
    "effect": "Place Target A on the center of the arena. Place Target B on the far edge of the arena (behind the Opponent). Place Target C in your Depletion Area. It can be placed only by the effect of your Finisher",
    "text": "<b>Setup:</b> Place <i-sb>Target A</i-sb> on the center of the arena. Place <i-sb>Target B</i-sb> on the far edge of the arena (behind the Opponent). Place <i-sb>Target C</i-sb> in your Depletion Area. It can be placed only by the effect of your Finisher."
   },
   {
+   "eid": "e42436f",
    "timing": "Whenever",
    "condition": "a Target enters the Opponent's space",
    "effect": "The Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, Chip 1",
@@ -20,6 +22,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e4d9c27",
    "timing": "End",
    "condition": "",
    "effect": "Shift a Target 1. (Multiple Targets may occupy the same space)",

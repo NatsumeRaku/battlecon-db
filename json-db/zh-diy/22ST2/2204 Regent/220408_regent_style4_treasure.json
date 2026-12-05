@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e670e53",
    "timing": "Reveal",
    "condition": "",
    "effect": "Regain 1 Star; if you have 2+ Stars, instead Regain 1 Sword Rank.",

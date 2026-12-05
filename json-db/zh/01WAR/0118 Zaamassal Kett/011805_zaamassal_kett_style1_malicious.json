@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e4395a9",
    "timing": "After",
    "condition": "",
    "effect": "Become Punishing",

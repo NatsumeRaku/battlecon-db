@@ -11,12 +11,14 @@
  "flavor": "「你打不垮我！」",
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>。"
   },
   {
+   "eid": "e270aa6",
    "timing": "After",
    "condition": "",
    "effect": "Lose all Armor",

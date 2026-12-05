@@ -14,18 +14,21 @@
  "flavor": "“Faster, yes, I need to be faster...”",
  "effects": [
   {
+   "eid": "e6044fb",
    "timing": "",
    "condition": "1 Tracker",
    "effect": "+1 Priority",
    "text": "<i-sb>+1 Priority</i-sb>"
   },
   {
+   "eid": "e3dd55c",
    "timing": "",
    "condition": "2-3 Tracker",
    "effect": "+2 Priority",
    "text": "<i-sb>+2 Priority</i-sb>"
   },
   {
+   "eid": "e44342a",
    "timing": "",
    "condition": "4+ Tracker",
    "effect": "+4 Priority",

@@ -17,24 +17,28 @@
  "flavor": "「值得称道的挑战，不过仍是个蠢货！」",
  "effects": [
   {
+   "eid": "e7da44b",
    "timing": "",
    "condition": "",
    "effect": "Armor 4",
    "text": "<b>护甲 4</b>，<b>眩晕免疫</b>"
   },
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>护甲 4</b>，<b>眩晕免疫</b>"
   },
   {
+   "eid": "ed8f98a",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power and Priority bonuses from Chivalry",
    "text": "<gy-b>展示：</gy-b>取消来自<i-sb>骑士精神</i-sb>的威力与速度强化。"
   },
   {
+   "eid": "e715ee4",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Chivalry",

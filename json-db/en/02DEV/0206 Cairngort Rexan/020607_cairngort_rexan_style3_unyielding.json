@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e17e522",
    "timing": "Reveal",
    "condition": "3 Curses held:",
    "effect": "Avoid attacks",
    "text": "<g-b>Reveal, 3 Curses held:</g-b> Avoid attacks."
   },
   {
+   "eid": "e4db460",
    "timing": "Before",
    "condition": "1+ Curses anted:",
    "effect": "+0~5 Range",
    "text": "<bl-b>Before, <i-sb>1+ Curses</i-sb> anted:</bl-b> <i-sb>+0~5 Range</i-sb> and <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e43da91",
    "timing": "Before",
    "condition": "1+ Curses anted:",
    "effect": "+2 Power",

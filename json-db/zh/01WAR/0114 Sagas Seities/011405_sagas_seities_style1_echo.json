@@ -16,24 +16,28 @@
  },
  "effects": [
   {
+   "eid": "ee237d3",
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "Stun Immunity",
    "text": "<g-b>开始，对手的招式与你的同名：</g-b> <b>眩晕免疫</b>，<i-sb>+2 威力</i-sb>，且对手成为先手玩家。"
   },
   {
+   "eid": "e05d85c",
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "+2 Power",
    "text": "<g-b>开始，对手的招式与你的同名：</g-b> <b>眩晕免疫</b>，<i-sb>+2 威力</i-sb>，且对手成为先手玩家。"
   },
   {
+   "eid": "e87a5d8",
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "Opponent becomes Active Player",
    "text": "<g-b>开始，对手的招式与你的同名：</g-b> <b>眩晕免疫</b>，<i-sb>+2 威力</i-sb>，且对手成为先手玩家。"
   },
   {
+   "eid": "ecbb3ac",
    "timing": "End",
    "condition": "Reactive Player",
    "effect": "Regain Mirror",

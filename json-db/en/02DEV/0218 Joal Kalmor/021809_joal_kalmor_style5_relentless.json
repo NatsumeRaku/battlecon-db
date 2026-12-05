@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e3cc58d",
    "timing": "Whenever",
    "condition": "you would take more than 5 damage",
    "effect": "Take 5 damage instead",
@@ -20,6 +21,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e78dc63",
    "timing": "Before",
    "condition": "5+ damage taken",
    "effect": "+3 Power",

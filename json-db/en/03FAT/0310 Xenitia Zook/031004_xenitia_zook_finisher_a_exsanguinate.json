@@ -14,18 +14,21 @@
  "flavor": "Such a fragile thread that binds us...",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "e7d93c9",
    "timing": "Hit",
    "condition": "",
    "effect": "+4 Power",
    "text": "<r-b>Hit:</r-b> <i-sb>+4 Power</i-sb>."
   },
   {
+   "eid": "e09bfd5",
    "timing": "End",
    "condition": "",
    "effect": "Are eliminated",

@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e5a0682",
    "timing": "Start",
    "condition": "",
    "effect": "Advance or Retreat 1",
@@ -15,6 +16,7 @@
    "optional": true
   },
   {
+   "eid": "e49225a",
    "timing": "Hit",
    "condition": "Desperation",
    "effect": "Advance or Retreat 1",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e9f8e08",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1–2",
    "text": "<bl-b>后置：</bl-b>后退 1–2。"
   },
   {
+   "eid": "ea641eb",
    "timing": "End",
    "condition": "",
    "effect": "Regain 2 Malice. +1 Power next beat",

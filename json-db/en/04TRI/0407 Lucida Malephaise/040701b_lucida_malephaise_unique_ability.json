@@ -7,12 +7,14 @@
  "mechanic_summary": "Lucida has 4 double-sided Rend/Consume Tokens. When she hits the opponent, she gains a Rend Token, which automatically applies its effects next beat. The Rend Token then becomes an Ingest Token, which can be used on a future turn to empower Lucida.",
  "effects": [
   {
+   "eid": "ec92ce6",
    "timing": "Setup",
    "condition": "",
    "effect": "Deplete all Rend/Consume Tokens and place them with their Rend side up",
    "text": "<b>Setup:</b> Deplete all Rend/Consume Tokens and place them with their Rend side up."
   },
   {
+   "eid": "ec0fa80",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Consume Token, and flip it to its Rend side as you deplete it",
@@ -20,12 +22,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ec886b6",
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the effects of all Rend Tokens to the Opponent, then flip those tokens to their Consume side",
    "text": "<gy-b>Reveal:</gy-b> Apply the effects of all Rend Tokens to the Opponent, then flip those tokens to their Consume side."
   },
   {
+   "eid": "e93c57e",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Rend Token",

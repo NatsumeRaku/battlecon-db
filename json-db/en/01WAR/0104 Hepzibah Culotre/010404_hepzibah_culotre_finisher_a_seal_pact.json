@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>."
   },
   {
+   "eid": "eeb6059",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, gain “Ante: Trash 2 Force to activate a Pact.”",

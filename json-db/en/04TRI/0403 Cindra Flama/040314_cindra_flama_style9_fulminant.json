@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e96f60c",
    "timing": "Before",
    "condition": "Range 1",
    "effect": "Push 2",
    "text": "<bl-b>Before, Range 1:</bl-b> Push 2, <b>Chip 2</b>."
   },
   {
+   "eid": "e8b0f45",
    "timing": "Before",
    "condition": "Range 1",
    "effect": "Chip 2",

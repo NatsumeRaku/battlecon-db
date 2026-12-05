@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "ed0712e",
    "timing": "When",
    "condition": "you Spring a Trap",
    "effect": "Your Range becomes 1~6*",

@@ -10,18 +10,21 @@
  "mechanic_summary": "Ironclad's Vakuu's Pact: up to 2 Vulnerable and up to 3 Ember, starting empty. Limited Ante: spend 2 Energy to Regain 1 Vulnerable. At Hit, he may consume any number of Vulnerable, each giving +X Power, X = half his attack's printed Power (rounded down). Recycle: if he discarded a Style due to an effect this beat, Regain 1 Ember (max 3).",
  "effects": [
   {
+   "eid": "ebb3502",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have up to 2 Vulnerable and up to 3 Ember.",
    "text": "你至多拥有 <i-sb>2 易伤</i-sb> 与 <i-sb>3 余烬</i-sb>。"
   },
   {
+   "eid": "e366669",
    "timing": "Setup",
    "condition": "",
    "effect": "Start with 0 Vulnerable and 0 Ember.",
    "text": "<b>初始设置：</b>你拥有 0 <i-sb>易伤</i-sb> 与 0 <i-sb>余烬</i-sb>。"
   },
   {
+   "eid": "e45e889",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend 2 Energy: Regain 1 Vulnerable.",
@@ -29,6 +32,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "efed941",
    "timing": "Hit",
    "condition": "",
    "effect": "Consume any number of Vulnerable: +X Power for each, X = half your attack's printed Power, rounded down.",
@@ -36,6 +40,7 @@
    "optional": true
   },
   {
+   "eid": "e465912",
    "timing": "Recycle",
    "condition": "you discarded a Style this beat",
    "effect": "Regain 1 Ember (max 3).",

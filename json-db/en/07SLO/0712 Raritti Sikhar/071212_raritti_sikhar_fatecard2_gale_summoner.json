@@ -8,6 +8,7 @@
  "flavor": "“The winds move at my command!”",
  "effects": [
   {
+   "eid": "e2304a3",
    "timing": "",
    "condition": "",
    "effect": "+0~1 Range next beat per adjacent active Fate",

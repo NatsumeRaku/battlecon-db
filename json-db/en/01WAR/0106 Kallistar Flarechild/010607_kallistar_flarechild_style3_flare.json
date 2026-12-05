@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea03543",
    "timing": "Reveal",
    "condition": "Human",
    "effect": "+3 Priority and suffer Chip 3",
    "text": "<gy-b>Reveal, Human:</gy-b> <i-sb>+3 Priority</i-sb> and suffer <b>Chip 3</b>."
   },
   {
+   "eid": "ea306c8",
    "timing": "End",
    "condition": "Elemental",
    "effect": "Become Human",

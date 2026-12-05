@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e61dd83",
    "timing": "Start",
    "condition": "",
    "effect": "Teleport to any space",
    "text": "<g-b>Start:</g-b> Teleport to any space."
   },
   {
+   "eid": "edd2913",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 3 Crescendo",
    "text": "<r-b>Hit:</r-b> Regain 3 <i-sb>Crescendo</i-sb>."
   },
   {
+   "eid": "e605132",
    "timing": "After",
    "condition": "",
    "effect": "Teleport to any space",

@@ -17,6 +17,7 @@
  "flavor": "「什么都没来！」",
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
@@ -24,6 +25,7 @@
    "optional": true
   },
   {
+   "eid": "e328532",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Evil Elements. +2 Power per Evil Element regained this way",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e9cdbaf",
    "timing": "Reveal",
    "condition": "Conviction",
    "effect": "+1 Power and +1 Priority",
    "text": "<gy-b>Reveal, Conviction:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "e4e8a45",
    "timing": "Reveal",
    "condition": "no Conviction",
    "effect": "+0~2 Range",

@@ -17,6 +17,7 @@
  "flavor": "「这场战斗只有一种结局！」",
  "effects": [
   {
+   "eid": "eb88a4b",
    "timing": "",
    "condition": "",
    "effect": "X is on the Staff",

@@ -10,12 +10,14 @@
  "mechanic_summary": "Ironclad has up to 5 Blood Rage counters and starts with 2. He can ante to take Chip 1 and Regain 1 Blood Rage (max 3 times per beat), or ante to spend 1 Blood Rage for +1 Power.",
  "effects": [
   {
+   "eid": "eb8222d",
    "timing": "Setup",
    "condition": "",
    "effect": "You have 2 Blood Rage; consume the rest.",
    "text": "<b>初始设置：</b>你拥有 <i-sb>2 血怒</i-sb>，消耗其余。"
   },
   {
+   "eid": "ef65231",
    "timing": "Ante",
    "condition": "",
    "effect": "Suffer Chip 1 to Regain 1 Blood Rage (max 3 per beat).",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "eecb2bf",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 1 Blood Rage: +1 Power.",

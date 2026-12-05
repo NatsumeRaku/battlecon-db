@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ede92b9",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Retreat 1",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>."
   },
   {
+   "eid": "e098dc7",
    "timing": "End",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1-2",

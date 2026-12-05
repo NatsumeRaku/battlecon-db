@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb36949",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1",
    "text": "<r-b>Hit:</r-b> Push 1."
   },
   {
+   "eid": "ecbb3ac",
    "timing": "End",
    "condition": "",
    "effect": "Regain Mirror",

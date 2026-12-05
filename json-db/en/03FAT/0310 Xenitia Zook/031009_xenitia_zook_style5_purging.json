@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ef0bff1",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat <draw>",
    "text": "<bl-b>Before:</bl-b> Advance or Retreat <draw>."
   },
   {
+   "eid": "e0ac256",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat <draw>",

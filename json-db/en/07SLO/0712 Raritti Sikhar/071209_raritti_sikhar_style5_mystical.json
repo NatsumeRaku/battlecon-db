@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ede92b9",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1",
    "text": "<g-b>Start:</g-b> Retreat 1."
   },
   {
+   "eid": "ec6b89e",
    "timing": "After",
    "condition": "",
    "effect": "Switch the positions of 2 Fates in your Spread",

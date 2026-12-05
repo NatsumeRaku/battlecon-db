@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "eeac910",
    "timing": "Before",
    "condition": "",
    "effect": "+0~1 Range per inactive Genre",

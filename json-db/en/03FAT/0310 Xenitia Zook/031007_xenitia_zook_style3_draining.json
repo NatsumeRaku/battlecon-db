@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e08e0e2",
    "timing": "Damage",
    "condition": "Range <draw>",
    "effect": "Regain 2 life",
    "text": "<r-b>Damage, Range <draw>:</r-b> Regain <i-sb>2 life</i-sb> and <b>Chip 2</b>."
   },
   {
+   "eid": "ecdb5e8",
    "timing": "Damage",
    "condition": "Range <draw>",
    "effect": "Chip 2",

@@ -14,12 +14,14 @@
  "flavor": "\"Things are looking grim for our heroes! Whatever shall they do!?\"",
  "effects": [
   {
+   "eid": "ee3fb3f",
    "timing": "When",
    "condition": "you are hit",
    "effect": "The attack's damage is inflicted on both you and the Opponent (instead of just you)",
    "text": "<p-b>When</p-b> you are hit, the attack's damage is inflicted on both you and the Opponent (instead of just you)."
   },
   {
+   "eid": "eec84cf",
    "timing": "",
    "condition": "",
    "effect": "Your life cannot fall below 1. (You still take all damage dealt.)",

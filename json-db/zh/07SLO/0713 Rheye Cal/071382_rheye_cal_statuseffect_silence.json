@@ -10,6 +10,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e082aab",
    "timing": "",
    "condition": "",
    "effect": "Prevent all further triggered effects printed on the Opponent's Styles and Bases.",

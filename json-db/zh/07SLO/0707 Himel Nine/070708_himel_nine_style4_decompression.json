@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e977589",
    "timing": "",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled",
    "text": "你不能被推动或拉动。"
   },
   {
+   "eid": "e878016",
    "timing": "",
    "condition": "",
    "effect": "You cannot avoid attacks",
    "text": "你不能回避攻击。"
   },
   {
+   "eid": "ebea1b3",
    "timing": "After",
    "condition": "",
    "effect": "Regain 1 life and become Invincible",

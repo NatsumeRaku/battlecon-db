@@ -16,30 +16,35 @@
  },
  "effects": [
   {
+   "eid": "e05d85c",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "+2 Power",
    "text": "<g-b>开始，△ ≥ 3：</g-b><i-sb>+2 威力</i-sb>，<i-sb>+2 韧性</i-sb>。"
   },
   {
+   "eid": "eca9b82",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "+2 Guard",
    "text": "<g-b>开始，△ ≥ 3：</g-b><i-sb>+2 威力</i-sb>，<i-sb>+2 韧性</i-sb>。"
   },
   {
+   "eid": "e05d85c21",
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "+2 Power",
    "text": "<g-b>开始，△ ≥ 5：</g-b><i-sb>+2 威力</i-sb>与<b>眩晕免疫</b>。"
   },
   {
+   "eid": "ee237d3",
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "Stun Immunity",
    "text": "<g-b>开始，△ ≥ 5：</g-b><i-sb>+2 威力</i-sb>与<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e04b5ce",
    "timing": "Start",
    "condition": "Δ ≥ 7",
    "effect": "Become Active Player and Teleport to any space",

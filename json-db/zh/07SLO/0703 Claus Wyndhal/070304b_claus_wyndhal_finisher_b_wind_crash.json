@@ -17,12 +17,14 @@
  "flavor": "「让我的风成为你的护盾！」",
  "effects": [
   {
+   "eid": "e1ad0c7",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 3-4. The Opponent cannot Retreat",
    "text": "回避距离 3-4 的攻击。对手不能后退。"
   },
   {
+   "eid": "ecbb309",
    "timing": "Start",
    "condition": "Range 1",
    "effect": "Push 1-2",

@@ -7,12 +7,14 @@
  "mechanic_summary": "Byron has 5 Mask Counters, which alter his current life each beat. He loses one Mask each time he takes damage.",
  "effects": [
   {
+   "eid": "ebd1810",
    "timing": "Setup",
    "condition": "",
    "effect": "A Mask for every 4 life you begin with (round down, use additional counters if necessary). Trash any excess Masks",
    "text": "<b>Setup:</b> You have a <i-sb>Mask</i-sb> for every 4 life you begin with (round down, use additional counters if necessary). Trash any excess <i-sb>Masks</i-sb>."
   },
   {
+   "eid": "e7609cc",
    "timing": "When",
    "condition": "you take damage",
    "effect": "Deplete a Mask",
@@ -20,6 +22,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e5c3a78",
    "timing": "Start",
    "condition": "",
    "effect": "Your life becomes 3 times the number of Masks you hold, to a minimum of 1",

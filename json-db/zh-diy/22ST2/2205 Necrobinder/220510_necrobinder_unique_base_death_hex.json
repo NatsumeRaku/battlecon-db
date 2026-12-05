@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "efe8311",
    "timing": "Hit",
    "condition": "",
    "effect": "Gain 2 Doom.",
    "text": "<r-b>命中：</r-b>你获得 <i-sb>2 厄运</i-sb>。"
   },
   {
+   "eid": "e0a2d96",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain Life equal to half the damage dealt, rounded up.",

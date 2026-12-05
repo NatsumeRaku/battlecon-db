@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>"
   },
   {
+   "eid": "e70ba03",
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2 next beat",

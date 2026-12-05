@@ -17,6 +17,7 @@
  "flavor": "「哦，不好意思啊！」",
  "effects": [
   {
+   "eid": "e58a462",
    "timing": "Start",
    "condition": "",
    "effect": "Spend all Energy for +2 Power each",

@@ -14,18 +14,21 @@
  "flavor": "“I'll run you through!”",
  "effects": [
   {
+   "eid": "e9d98ca",
    "timing": "",
    "condition": "1 Tracker",
    "effect": "+1 Power",
    "text": "<i-sb>+1 Power</i-sb>"
   },
   {
+   "eid": "e9986bf",
    "timing": "",
    "condition": "2-3 Tracker",
    "effect": "+2 Power",
    "text": "<i-sb>+2 Power</i-sb>"
   },
   {
+   "eid": "eed2876",
    "timing": "",
    "condition": "4+ Tracker",
    "effect": "+2 Power and gain \"Damage: Chip 2\".",

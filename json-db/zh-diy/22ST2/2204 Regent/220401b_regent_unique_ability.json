@@ -10,30 +10,35 @@
  "mechanic_summary": "Regent's Sovereign Blade: up to 3 Sword Rank and up to 5 Stars, starting at rank 1 with 0 Stars. Rank 1: attacks +1 Power. Rank 2: +1 Power, +0~1 Range, Armor 1 on the first damage taken each beat. Rank 3: +2 Power, +0~1 Range, +0 Priority, same Armor. Regain 1 Star at End. Limited Ante: spend 2 Stars for 1 Sword Rank; at rank 3, restore 2 Life instead.",
  "effects": [
   {
+   "eid": "e250f30",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have up to 3 Sword Rank and up to 5 Stars.",
    "text": "你至多拥有 <i-sb>3 剑级</i-sb> 与 <i-sb>5 星力</i-sb>。"
   },
   {
+   "eid": "ee2a0a4",
    "timing": "Setup",
    "condition": "",
    "effect": "Start with 1 Sword Rank and 0 Stars.",
    "text": "<b>初始设置：</b>你拥有 <i-sb>1 剑级</i-sb> 与 0 <i-sb>星力</i-sb>。"
   },
   {
+   "eid": "ed39de3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Sword Rank 1: your attacks have +1 Power. Rank 2: +1 Power, +0~1 Range, and Armor 1 the first time you take damage each beat. Rank 3: +2 Power, +0~1 Range, +0 Priority, and Armor 1 the first time you take damage each beat.",
    "text": "剑级 1：你的所有攻击 <i-sb>+1 威力</i-sb>。剑级 2：<i-sb>+1 威力</i-sb>、<i-sb>+0~1 距离</i-sb>，且每回合你首次受到伤害时获得 <b>护甲 1</b>。剑级 3：<i-sb>+2 威力</i-sb>、<i-sb>+0~1 距离</i-sb>、<i-sb>+0 速度</i-sb>，且每回合你首次受到伤害时获得 <b>护甲 1</b>。"
   },
   {
+   "eid": "e9ba0fd",
    "timing": "End",
    "condition": "",
    "effect": "Regain 1 Star.",
    "text": "<g-b>结束：</g-b>回收 <i-sb>1 星力</i-sb>。"
   },
   {
+   "eid": "e0ab52c",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend 2 Stars: Regain 1 Sword Rank. At rank 3, instead restore 2 Life.",

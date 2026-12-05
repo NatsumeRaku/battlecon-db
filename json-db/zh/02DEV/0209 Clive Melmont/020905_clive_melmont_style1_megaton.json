@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ef061f8",
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat as far as possible",

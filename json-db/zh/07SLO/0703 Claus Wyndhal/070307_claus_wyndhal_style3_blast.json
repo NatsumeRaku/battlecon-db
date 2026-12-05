@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e504c9b",
    "timing": "Start",
    "condition": "",
    "effect": "Close 1. Then, if you have not moved this beat, inflict 1 damage to the Opponent",

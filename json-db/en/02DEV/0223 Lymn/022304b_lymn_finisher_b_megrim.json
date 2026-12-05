@@ -14,12 +14,14 @@
  "flavor": "\"Dive with me even deeper than your despair.\"",
  "effects": [
   {
+   "eid": "ee6e73e",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Avoid attacks",
    "text": "<g-b>Start, Δ ≥ 3:</g-b> Avoid attacks."
   },
   {
+   "eid": "e3bdf0a",
    "timing": "End",
    "condition": "",
    "effect": "Chip Δ",

@@ -14,12 +14,14 @@
  "flavor": "And for one moment, everything seems to align so completely.",
  "effects": [
   {
+   "eid": "edce336",
    "timing": "",
    "condition": "",
    "effect": "Triggers on your active Drinks are Optional this beat",
    "text": "Triggers on your active <i-sb>Drinks</i-sb> are <i-sb>Optional</i-sb> this beat."
   },
   {
+   "eid": "e3ea824",
    "timing": "Before",
    "condition": "1+ active <i-sb>Drinks</i-sb>",
    "effect": "Advance or Retreat 1. Perform this effect an additional time for each active Drink",

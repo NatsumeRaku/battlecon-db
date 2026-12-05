@@ -14,12 +14,14 @@
  "flavor": "This blasted curse will not have me yet!",
  "effects": [
   {
+   "eid": "e740e83",
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, Stoneskin provides you Armor 3",
    "text": "<r-b>Hit:</r-b> For the rest of the duel, <i-sb>Stoneskin</i-sb> provides you <b>Armor 3</b>."
   },
   {
+   "eid": "ea3c096",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, Stoneskin provides no Armor to the opponent",

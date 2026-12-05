@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ef6a7ec",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Teleport to any space within Range",

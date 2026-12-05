@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ece3ded",
    "timing": "Hit",
    "condition": "",
    "effect": "Gain 1 Poison.",
    "text": "<r-b>命中：</r-b>你获得 <i-sb>1 毒素</i-sb>。"
   },
   {
+   "eid": "e4ee3a8",
    "timing": "End",
    "condition": "you did not Hit this beat",
    "effect": "Return this Style to your hand.",

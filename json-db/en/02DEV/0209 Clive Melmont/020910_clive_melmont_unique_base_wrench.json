@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "eb7bc54",
    "timing": "Before",
    "condition": "",
    "effect": "+3 active Modules: +2 Power",
    "text": "<bl-b>Before:</bl-b> +3 active Modules: <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e5e973f",
    "timing": "Before",
    "condition": "",
    "effect": "+2 active Modules: +2 Power",
    "text": "<bl-b>Before:</bl-b> +2 active Modules: <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "ed4904b",
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate up to 2 Modules",

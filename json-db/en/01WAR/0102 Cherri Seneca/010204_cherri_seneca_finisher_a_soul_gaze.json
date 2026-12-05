@@ -14,12 +14,14 @@
  "flavor": "Behold the darkness beyond this veil.",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>."
   },
   {
+   "eid": "e465dae",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain Insight",

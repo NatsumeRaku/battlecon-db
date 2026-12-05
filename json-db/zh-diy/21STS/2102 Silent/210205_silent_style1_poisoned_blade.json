@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eabea72",
    "timing": "Hit",
    "condition": "",
    "effect": "Gain 2 Poison. Advance 1-2.",

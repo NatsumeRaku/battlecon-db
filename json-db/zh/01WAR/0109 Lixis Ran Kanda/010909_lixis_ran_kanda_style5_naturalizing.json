@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e342424",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads",

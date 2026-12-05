@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e3b278c",
    "timing": "Start",
    "condition": "",
    "effect": "The Opponent chooses to be Pushed or Pulled 1",
    "text": "<g-b>Start:</g-b> The Opponent chooses to be Pushed or Pulled 1."
   },
   {
+   "eid": "ea7366a",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent chooses to be Pushed or Pulled 1",

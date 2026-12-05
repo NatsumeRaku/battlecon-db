@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
    "text": "<r-b>Hit:</r-b> Push or Pull 1."
   },
   {
+   "eid": "ede636a",
    "timing": "End",
    "condition": "",
    "effect": "Regain a Malice",

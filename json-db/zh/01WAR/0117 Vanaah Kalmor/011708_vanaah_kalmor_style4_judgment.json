@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e15d306",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent cannot Advance past you. The Opponent cannot Retreat",

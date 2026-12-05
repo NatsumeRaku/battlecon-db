@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e718c73",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Blade",
    "text": "<r-b>Hit:</r-b> Regain a <i-sb>Blade</i-sb>."
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

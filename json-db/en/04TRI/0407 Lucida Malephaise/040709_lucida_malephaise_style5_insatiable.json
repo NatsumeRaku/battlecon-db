@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e86944d",
    "timing": "Whenever",
    "condition": "you are hit at Range 1",
    "effect": "Stun Immunity",
    "text": "<p-b>When</p-b> you are hit at Range 1, <b>Stun Immunity</b>."
   },
   {
+   "eid": "efa7b44",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 3",

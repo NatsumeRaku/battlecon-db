@@ -7,12 +7,14 @@
  "mechanic_summary": "Gerard has 10 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel.",
  "effects": [
   {
+   "eid": "e1ff911",
    "timing": "Setup",
    "condition": "",
    "effect": "3 Gold. Deplete all remaining Gold. All Mercenaries are inactive",
    "text": "<b>Setup:</b> You have <i-sb>3 Gold</i-sb>. Deplete all remaining <i-sb>Gold</i-sb>. All Mercenaries are inactive."
   },
   {
+   "eid": "e9229f7",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend Gold equal to a Mercenary's Gold Cost to activate it",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ed07f56",
    "timing": "End",
    "condition": "",
    "effect": "Regain 1 Gold",

@@ -14,18 +14,21 @@
  "flavor": "It's nothing personal, just another job.",
  "effects": [
   {
+   "eid": "eefb4d8",
    "timing": "After",
    "condition": "",
    "effect": "Avoid the opponent's attack",
    "text": "<bl-b>After:</bl-b> Avoid the opponent's attack."
   },
   {
+   "eid": "edab456",
    "timing": "End",
    "condition": "",
    "effect": "Teleport on or adjacent to the Motorcycle",
    "text": "<g-b>End:</g-b> Teleport on or adjacent to the <i-sb>Motorcycle</i-sb>."
   },
   {
+   "eid": "e9e6a36",
    "timing": "End",
    "condition": "",
    "effect": "+3 Power next beat",

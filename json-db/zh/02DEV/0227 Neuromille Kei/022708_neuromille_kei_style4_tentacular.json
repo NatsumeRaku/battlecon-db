@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e1386e8",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2. Withdraw all Gel in the Opponent's space",

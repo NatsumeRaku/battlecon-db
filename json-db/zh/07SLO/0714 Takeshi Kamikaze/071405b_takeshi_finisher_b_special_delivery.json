@@ -17,6 +17,7 @@
  "flavor": "「这一招我一直留着用在特殊场合！」",
  "effects": [
   {
+   "eid": "ec5abe4",
    "timing": "After",
    "condition": "",
    "effect": "Teleport to any space. Recover a trashed Weapon, then activate it",

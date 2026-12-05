@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e02aa78",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",
    "text": "<r-b>伤害：</r-b>每造成 1 点伤害就推动 1，尽可能远。"
   },
   {
+   "eid": "e2ee93f",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space behind the Opponent",

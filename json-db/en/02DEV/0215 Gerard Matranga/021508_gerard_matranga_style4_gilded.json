@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea7f980",
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "If you have more Gold than active Mercenaries, Armor 2. Otherwise, +4 Guard",
    "text": "<gy-b>Reveal:</gy-b> If you have more <i><i-sb>Gold</i-sb></i> than active <i>Mercenaries</i>, <b>Armor 2</b>. Otherwise, <i-sb>+4 Guard</i-sb>."
   },
   {
+   "eid": "e329cc4",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Pull 1",

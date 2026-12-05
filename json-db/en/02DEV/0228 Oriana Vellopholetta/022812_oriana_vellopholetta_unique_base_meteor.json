@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "You cannot be Pushed or Pulled."
   },
   {
+   "eid": "ea9da6e",
    "timing": "Before",
    "condition": "",
    "effect": "+X Range, X is your Chaos. (This increases both your maximum and minimum range.)",
    "text": "<bl-b>Before:</bl-b> +X Range, X is your Chaos. (This increases both your maximum and minimum range.)"
   },
   {
+   "eid": "e8c1f5c",
    "timing": "After",
    "condition": "",
    "effect": "Regain 2 Magic",

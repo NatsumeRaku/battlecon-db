@@ -8,6 +8,7 @@
  "flavor": "\"There's only room for one star in Indines!\"",
  "effects": [
   {
+   "eid": "ee93587",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1. The Opponent discards a Base",

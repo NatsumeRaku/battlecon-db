@@ -14,12 +14,14 @@
  "flavor": "“Give your power to me!”",
  "effects": [
   {
+   "eid": "efc924b",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. You cannot be Pushed or Pulled",
    "text": "<b>Stun Immunity</b>. You cannot be Pushed or Pulled."
   },
   {
+   "eid": "ec830a5",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "This attack's Range becomes 1~3*",

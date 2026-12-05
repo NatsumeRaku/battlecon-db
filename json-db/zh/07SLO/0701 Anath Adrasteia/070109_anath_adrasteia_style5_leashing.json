@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e998144",
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power if you pulled the Opponent past you",

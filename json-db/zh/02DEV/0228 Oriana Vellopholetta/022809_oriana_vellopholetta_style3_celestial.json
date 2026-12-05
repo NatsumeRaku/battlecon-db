@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "ef7dfc5",
    "timing": "Start",
    "condition": "3+ <i-sb>Chaos</i-sb>",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
   },
   {
+   "eid": "ea80e19",
    "timing": "Start",
    "condition": "7+ <i-sb>Chaos</i-sb>",
    "effect": "Armor 2",

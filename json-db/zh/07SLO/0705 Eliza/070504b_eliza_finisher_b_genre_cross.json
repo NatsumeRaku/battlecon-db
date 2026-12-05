@@ -17,6 +17,7 @@
  "flavor": "冒险只存在于胜利与失败之间的空隙。",
  "effects": [
   {
+   "eid": "e1b1bca",
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate all your Genres for +3 Power per Genre deactivated this way",

@@ -14,12 +14,14 @@
  "flavor": "\"Lady of Death, I come now to commend another soul into your Great Mystery.\"",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "Ignore Guard."
   },
   {
+   "eid": "e0b8734",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have +4 Priority",

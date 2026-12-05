@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e49225a",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<r-b>Hit:</r-b> Advance or Retreat 1."
   },
   {
+   "eid": "ef414e2",
    "timing": "Damage",
    "condition": "Range 3+",
    "effect": "Trash this Weapon",

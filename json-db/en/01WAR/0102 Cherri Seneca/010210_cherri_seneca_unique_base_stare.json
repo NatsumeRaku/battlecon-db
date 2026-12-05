@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e014db3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "X is the Opponent's Base's printed Priority",
    "text": "X is the Opponent's Base's printed Priority."
   },
   {
+   "eid": "e465dae",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain Insight",

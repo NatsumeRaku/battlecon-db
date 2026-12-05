@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ee87f5d",
    "timing": "Before",
    "condition": "",
    "effect": "Check range from that Wormhole's space, then withdraw that Wormhole",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e8ded7d",
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power per Wormhole withdrawn",

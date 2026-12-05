@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e45e8be",
    "timing": "Before",
    "condition": "",
    "effect": "Activate an Artifact. The Opponent cannot choose that Artifact to deactivate",

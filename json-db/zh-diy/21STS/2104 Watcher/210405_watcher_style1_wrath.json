@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e205068",
    "timing": "Reveal",
    "condition": "",
    "effect": "Become Wrath.",
    "text": "<gy-b>展示：</gy-b>变为<i-sb>愤怒</i-sb>。"
   },
   {
+   "eid": "e8870c7",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-3.",

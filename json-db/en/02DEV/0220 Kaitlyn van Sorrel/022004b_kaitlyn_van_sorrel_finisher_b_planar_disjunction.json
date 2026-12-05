@@ -14,12 +14,14 @@
  "flavor": "\"Consider your next move very carefully...\"",
  "effects": [
   {
+   "eid": "ed32464",
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Chip 5",
    "text": "<p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>."
   },
   {
+   "eid": "e353baa",
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Armor 3",

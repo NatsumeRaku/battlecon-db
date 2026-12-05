@@ -17,12 +17,14 @@
  "flavor": "「我需要你……就……往那边走一点点……很好，谢谢。」",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>。"
   },
   {
+   "eid": "ef90346",
    "timing": "Start",
    "condition": "",
    "effect": "Spend any amount of Energy for -1 Range each",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "efe7ca2",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1. +1 Power if you Advanced past the Opponent",
    "text": "<r-b>Hit:</r-b> Advance or Retreat 1. <i-sb>+1 Power</i-sb> if you Advanced past the Opponent."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

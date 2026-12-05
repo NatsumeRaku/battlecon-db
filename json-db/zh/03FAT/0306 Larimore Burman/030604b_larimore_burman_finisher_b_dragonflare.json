@@ -17,6 +17,7 @@
  "flavor": "若你不肯让开，我就别无选择。",
  "effects": [
   {
+   "eid": "e661877",
    "timing": "Before",
    "condition": "",
    "effect": "Spend 5 Firepower for +12 Power",

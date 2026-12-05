@@ -17,6 +17,7 @@
  "flavor": "我已经闻到你的气味了……",
  "effects": [
   {
+   "eid": "e99ecbb",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-4. If you Advanced past the Opponent, your Range becomes 1~6*",

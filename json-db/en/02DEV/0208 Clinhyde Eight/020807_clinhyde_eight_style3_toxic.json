@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e978302",
    "timing": "Reveal",
    "condition": "",
    "effect": "Double the stats on active Stims (not their Rush effects)",
    "text": "<gy-b>Reveal:</gy-b> Double the stats on active <i-sb>Stims</i-sb> (not their Rush effects)."
   },
   {
+   "eid": "ef92b69",
    "timing": "Start",
    "condition": "2+ active Stims",
    "effect": "Close 3",

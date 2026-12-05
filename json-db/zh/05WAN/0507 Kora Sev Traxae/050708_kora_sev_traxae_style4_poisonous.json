@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e474ac5",
    "timing": "Reveal",
    "condition": "",
    "effect": "+2 Priority per held Thorn",

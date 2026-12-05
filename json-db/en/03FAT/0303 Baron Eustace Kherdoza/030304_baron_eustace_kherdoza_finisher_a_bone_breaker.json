@@ -14,12 +14,14 @@
  "flavor": "I assure you, it will be more than one.",
  "effects": [
   {
+   "eid": "e622d11",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power and Armor bonuses from Frostflow",
    "text": "<p-b>Reveal:</p-b> Negate <i-sb>Power</i-sb> and <b>Armor</b> bonuses from <i-sb>Frostflow</i-sb>."
   },
   {
+   "eid": "ea1bfaf",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-5",
@@ -27,6 +29,7 @@
    "optional": true
   },
   {
+   "eid": "ea82bed",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-5",

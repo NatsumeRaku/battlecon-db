@@ -13,6 +13,7 @@
  "flavor": "“这钱可不够来一个陨星呢……来个增益怎么样，穷小子？”",
  "effects": [
   {
+   "eid": "e6a8a4e",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Gold for +1 Power and +1 Priority",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb81cb7",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Withdraw Zombies adjacent to the Opponent for Armor 1 each",
    "text": "<p-b>Whenever</p-b> you are hit, withdraw <i-sb>Zombies</i-sb> adjacent to the Opponent for <b>Armor 1</b> each."
   },
   {
+   "eid": "effd048",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1. If you entered a space containing a Zombie, you may then Advance 2",

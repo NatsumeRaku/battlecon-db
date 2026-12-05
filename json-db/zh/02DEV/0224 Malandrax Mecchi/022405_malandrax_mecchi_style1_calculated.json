@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed52b5b",
    "timing": "Damage",
    "condition": "",
    "effect": "Chip 3 if the damage dealt equals your Range to the Opponent",
    "text": "<r-b>伤害：</r-b>若造成的伤害等于你与对手的距离，则削命 3。"
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

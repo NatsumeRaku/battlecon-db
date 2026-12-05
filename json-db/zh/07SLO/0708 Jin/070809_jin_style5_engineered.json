@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e53897f",
    "timing": "",
    "condition": "",
    "effect": "X is all spaces between Jin and a Scouter",
    "text": "X 为金与 1 个 <i-sb>侦察器</i-sb>之间的所有格。"
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "Scouter between you and the Opponent",
    "effect": "+2 Power",

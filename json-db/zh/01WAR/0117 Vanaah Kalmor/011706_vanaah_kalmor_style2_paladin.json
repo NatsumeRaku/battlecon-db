@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec7c92e",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space adjacent to the Opponent",

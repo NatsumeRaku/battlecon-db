@@ -17,6 +17,7 @@
  "flavor": "「连这片大地都会起来反抗你！」",
  "effects": [
   {
+   "eid": "ed0dca5",
    "timing": "Before",
    "condition": "",
    "effect": "Spend any amount of Growth. Regain 1 life and gain +1 Power per Growth spent",

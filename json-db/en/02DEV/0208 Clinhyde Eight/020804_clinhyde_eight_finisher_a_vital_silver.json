@@ -14,12 +14,14 @@
  "flavor": "\"It's only a half-life, but I'll take what I can get!\"",
  "effects": [
   {
+   "eid": "e298301",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Ignore Guard",
    "text": "<b>Stun Immunity</b>, Ignore Guard"
   },
   {
+   "eid": "e0e698b",
    "timing": "After",
    "condition": "",
    "effect": "Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have Armor 3",

@@ -14,18 +14,21 @@
  "flavor": "I'm moving to Code Black.",
  "effects": [
   {
+   "eid": "e7da44b",
    "timing": "",
    "condition": "",
    "effect": "Armor 4",
    "text": "<b>Armor 4</b>"
   },
   {
+   "eid": "e0d2763",
    "timing": "After",
    "condition": "",
    "effect": "Regain 1 Life per prevented damage",
    "text": "<bl-b>After:</bl-b> Regain 1 Life per point of damage prevented by your Armor."
   },
   {
+   "eid": "e9c318a",
    "timing": "End",
    "condition": "",
    "effect": "Activate Code Yellow (Lvl 2)",

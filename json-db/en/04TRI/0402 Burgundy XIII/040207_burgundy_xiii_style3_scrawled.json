@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ec79c02",
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1 toward a Paint the Opponent is not on. Withdraw that Paint",

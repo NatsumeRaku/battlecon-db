@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e5adc05",
    "timing": "Before",
    "condition": "<i-sb>Mephisto</i-sb>'s space unoccupied",
    "effect": "Teleport to Mephisto's space, then shift Mephisto to the space you left",
    "text": "<bl-b>Before, <i-sb>Mephisto</i-sb>'s space unoccupied:</bl-b> Teleport to <i-sb>Mephisto</i-sb>'s space, then shift <i-sb>Mephisto</i-sb> to the space you left."
   },
   {
+   "eid": "e568575",
    "timing": "Hit",
    "condition": "Opponent on a <i-sb>Puppet</i-sb>",
    "effect": "Ignore Armor",

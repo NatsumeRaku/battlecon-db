@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ec72218",
    "timing": "Whenever",
    "condition": "The Opponent Advances or Retreats",
    "effect": "-2 Power",
    "text": "<p-b>When</p-b> the Opponent Advances or Retreats, <i-sb>-2 Power</i-sb> and <i-sb>+0~1 Range</i-sb>."
   },
   {
+   "eid": "ee7b757",
    "timing": "Whenever",
    "condition": "The Opponent Advances or Retreats",
    "effect": "+0~1 Range",

@@ -11,6 +11,7 @@
  "flavor": "「升腾吧，凡人！」",
  "effects": [
   {
+   "eid": "ee62d92",
    "timing": "",
    "condition": "",
    "effect": "Gain the following effects: • Before: Teleport to any space. • After: Teleport to any space",

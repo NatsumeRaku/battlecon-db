@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7adfd2",
    "timing": "Whenever",
    "condition": "you are hit",
    "effect": "+2 Power and look at the face side of an inactive Fate in your Spread",

@@ -14,12 +14,14 @@
  "flavor": "\"Hey now, don't you think we should even up the odds a bit, here?\"",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>."
   },
   {
+   "eid": "ed0f954",
    "timing": "Damage",
    "condition": "",
    "effect": "The Opponent's life becomes equal to your life (after damage is dealt)",

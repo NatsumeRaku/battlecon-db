@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e6de2aa",
    "timing": "Reveal",
    "condition": "Priority 4 or less",
    "effect": "Your Priority becomes 4",
    "text": "<gy-b>Reveal, Priority 4 or less:</gy-b> Your Priority becomes <i-sb>4</i-sb>."
   },
   {
+   "eid": "e26bf7f",
    "timing": "Start",
    "condition": "Perplexed",
    "effect": "Activate a Function",

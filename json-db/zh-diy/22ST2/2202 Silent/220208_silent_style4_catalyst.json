@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e2bf909",
    "timing": "Reveal",
    "condition": "",
    "effect": "At this beat's End, resolve your Poison twice.",

@@ -10,18 +10,21 @@
  "mechanic_summary": "Jamie has up to 4 Drunk counters, starting at 0. Limited Ante: remove 1 Energy to Regain 1 Drunk (drinking in public). At Hit, he may optionally Regain 1 Drunk. At Hit with 0 Drunk: -1 Power. At Hit with 3+ Drunk: +1 Power.",
  "effects": [
   {
+   "eid": "e411106",
    "timing": "Setup",
    "condition": "",
    "effect": "消耗所有酒意。",
    "text": "消耗所有酒意。"
   },
   {
+   "eid": "e2ddfa1",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "支付 1 能量,回收 1 酒意。",
    "text": "支付 1 能量，回收 1 酒意。"
   },
   {
+   "eid": "ec739b5",
    "timing": "Hit",
    "condition": "",
    "effect": "回收 1 酒意。",
@@ -29,12 +32,14 @@
    "optional": true
   },
   {
+   "eid": "e831f15",
    "timing": "Hit",
    "condition": "you have 0 Drunk",
    "effect": "-1 威力",
    "text": "<i-sb>-1 威力</i-sb>"
   },
   {
+   "eid": "e70d76b",
    "timing": "Hit",
    "condition": "you have 3+ Drunk",
    "effect": "+1 威力",

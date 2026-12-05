@@ -17,6 +17,7 @@
  "flavor": "「看来我们可以提前开始试炼了。」",
  "effects": [
   {
+   "eid": "e170791",
    "timing": "Hit",
    "condition": "",
    "effect": "Activate Virus",

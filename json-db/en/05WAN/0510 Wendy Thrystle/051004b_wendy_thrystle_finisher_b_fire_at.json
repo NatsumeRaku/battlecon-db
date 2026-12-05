@@ -14,12 +14,14 @@
  "flavor": "Where's my air support?!",
  "effects": [
   {
+   "eid": "e93df17",
    "timing": "",
    "condition": "",
    "effect": "Armor 2, Targets inflict Chip 2 (instead of the usual Chip 1)",
    "text": "<b>Armor 2</b>, <i-sb>Targets</i-sb> inflict <b>Chip 2</b> (instead of the usual <b>Chip 1</b>)."
   },
   {
+   "eid": "e6fefbc",
    "timing": "Before",
    "condition": "",
    "effect": "Place Target C on you. Shift each Target 1-2",

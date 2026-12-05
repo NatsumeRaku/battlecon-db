@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec27523",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, the Opponent has -2 Power and -1 Priority.",

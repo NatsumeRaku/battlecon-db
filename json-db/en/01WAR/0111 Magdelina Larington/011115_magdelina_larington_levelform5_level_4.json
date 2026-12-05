@@ -12,6 +12,7 @@
  "flavor": "“...and let the will of Ka-Shin shine through you through me.”",
  "effects": [
   {
+   "eid": "e5259f3",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 5 Trance to Level Up",

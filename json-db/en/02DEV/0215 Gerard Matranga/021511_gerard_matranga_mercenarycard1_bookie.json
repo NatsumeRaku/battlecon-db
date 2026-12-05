@@ -10,6 +10,7 @@
  "flavor": "\"Who's ready to make some money?! Come place your bets against the Mercenary King!\"",
  "effects": [
   {
+   "eid": "ed07f56",
    "timing": "End",
    "condition": "[blank]",
    "effect": "Regain 1 Gold",

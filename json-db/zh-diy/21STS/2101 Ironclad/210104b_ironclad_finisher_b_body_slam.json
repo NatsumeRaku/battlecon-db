@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "efb254a",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 4 (Full Body Cast)",
    "text": "<b>护甲 4</b>（全身浇筑）"
   },
   {
+   "eid": "ef710b7",
    "timing": "Start",
    "condition": "",
    "effect": "+2X Power; X = your current Armor (min 2).",

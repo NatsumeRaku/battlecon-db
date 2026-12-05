@@ -11,12 +11,14 @@
  "flavor": "「真是令人震惊的转折……」",
  "effects": [
   {
+   "eid": "e9c045f",
    "timing": "",
    "condition": "",
    "effect": "The Opponent enters the center space of the arena",
    "text": "<p-b>触发：</p-b>对手进入竞技场中央格。"
   },
   {
+   "eid": "efd6532",
    "timing": "",
    "condition": "",
    "effect": "+2 Power. The Opponent has -2 Power",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e66739c",
    "timing": "Reveal",
    "condition": "",
    "effect": "Suffer Chip 1; +2 Priority.",

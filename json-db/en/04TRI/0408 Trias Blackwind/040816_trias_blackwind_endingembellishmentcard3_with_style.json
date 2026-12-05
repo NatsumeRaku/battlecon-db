@@ -8,6 +8,7 @@
  "flavor": "\"Try as you might, try as you may, Trias will always win the day! Ha ha ha!\"",
  "effects": [
   {
+   "eid": "edfbbc7",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled",

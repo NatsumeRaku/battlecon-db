@@ -7,12 +7,14 @@
  "mechanic_summary": "Iri has 3 distinct Facades, which have various bonuses she can apply to her attacks while they're active. By changing Facades, she gains a Transform power. By remaining in one Facade, she can use an alternative Stabilize power.",
  "effects": [
   {
+   "eid": "ee2d44d",
    "timing": "Setup",
    "condition": "",
    "effect": "You are Magical (other Facades remain inactive)",
    "text": "<b>Setup:</b> You are <i-sb>Magical</i-sb> (<i>other Facades remain inactive</i>)."
   },
   {
+   "eid": "e07632a",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Become a Facade of your choice and apply that Facade's Transform (you cannot become your current Facade), or apply your Facade's Stabilize",

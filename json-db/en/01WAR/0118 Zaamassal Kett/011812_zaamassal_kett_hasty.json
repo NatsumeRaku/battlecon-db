@@ -10,6 +10,7 @@
  "flavor": "“You find yourself outmatched, but there's no retreating now!”",
  "effects": [
   {
+   "eid": "e01bb96",
    "timing": "Ongoing",
    "condition": "",
    "effect": "(You have a tiebreaker.)",

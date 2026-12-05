@@ -14,12 +14,14 @@
  "flavor": "\"Dark Master, let the pact be fulfilled and spill your wrath upon this world!\"",
  "effects": [
   {
+   "eid": "e3d7c05",
    "timing": "Start",
    "condition": "",
    "effect": "Your life becomes 1. Trash all active Familiars for Armor 1 each",
    "text": "<g-b>Start:</g-b> Your life becomes 1. Trash all active <i>Familiars</i> for <b>Armor 1</b> each."
   },
   {
+   "eid": "e99ad04",
    "timing": "End",
    "condition": "",
    "effect": "At the end of the next beat, eliminate the Opponent",

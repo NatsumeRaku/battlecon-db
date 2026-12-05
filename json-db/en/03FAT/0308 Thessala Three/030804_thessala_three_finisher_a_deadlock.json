@@ -14,6 +14,7 @@
  "flavor": "I'll show you why I'm the ultimate being!",
  "effects": [
   {
+   "eid": "e1923a1",
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete all Trackers. Regain 8 Trackers, divided among Traits however you choose",

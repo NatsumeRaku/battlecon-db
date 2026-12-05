@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e855bf9",
    "timing": "Start",
    "condition": "Conviction:",
    "effect": "Become Active Player",

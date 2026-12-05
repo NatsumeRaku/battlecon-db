@@ -8,6 +8,7 @@
  "flavor": "\"With this power, none can stop you!\"",
  "effects": [
   {
+   "eid": "ed6ce71",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Armor 3",

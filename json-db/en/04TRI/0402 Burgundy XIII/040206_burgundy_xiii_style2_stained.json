@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e121072",
    "timing": "Whenever",
    "condition": "the Opponent enters a Paint's space",
    "effect": "+2 Power",
    "text": "<p-b>Whenever</p-b> the Opponent enters a <i-sb>Paint</i-sb>'s space, <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e6f4616",
    "timing": "Hit",
    "condition": "",
    "effect": "Place a Paint in the Opponent's space",

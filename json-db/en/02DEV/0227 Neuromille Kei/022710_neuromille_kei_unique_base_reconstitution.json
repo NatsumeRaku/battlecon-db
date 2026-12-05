@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea3397c",
    "timing": "Before",
    "condition": "",
    "effect": "Withdraw all Go on and adjacent to the Opponent. +2 Power if any Go was withdrawn",
    "text": "<bl-b>Before:</bl-b> Withdraw all Go on and adjacent to the Opponent. <i-sb>+2 Power</i-sb> if any Go was withdrawn."
   },
   {
+   "eid": "ef3ec70",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to a space within Range",

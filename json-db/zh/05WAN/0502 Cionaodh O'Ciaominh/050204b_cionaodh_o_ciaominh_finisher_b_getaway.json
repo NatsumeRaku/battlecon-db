@@ -17,18 +17,21 @@
  "flavor": "「无关私怨，只是另一桩活儿。」",
  "effects": [
   {
+   "eid": "eefb4d8",
    "timing": "After",
    "condition": "",
    "effect": "Avoid the opponent's attack",
    "text": "<bl-b>后置：</bl-b>回避对手的攻击。"
   },
   {
+   "eid": "edab456",
    "timing": "End",
    "condition": "",
    "effect": "Teleport on or adjacent to the Motorcycle",
    "text": "<g-b>结束：</g-b>瞬移至<i-sb>摩托</i-sb>所在格或其相邻格。"
   },
   {
+   "eid": "e9e6a36",
    "timing": "End",
    "condition": "",
    "effect": "+3 Power next beat",

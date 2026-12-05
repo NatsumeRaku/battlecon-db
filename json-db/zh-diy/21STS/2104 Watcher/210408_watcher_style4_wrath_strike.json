@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ece2b61",
    "timing": "Ongoing",
    "condition": "you are in Wrath",
    "effect": "+1 Power.",
    "text": "<i-sb>+1 威力</i-sb>（处于<i-sb>愤怒</i-sb>时）。"
   },
   {
+   "eid": "ebd1cb4",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance 1-2.",

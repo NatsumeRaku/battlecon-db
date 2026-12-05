@@ -10,12 +10,14 @@
  "mechanic_summary": "Karin has a Jager Marker. Karin's attacks involve her Jager Marker in various ways such as moving him, attacking from his position, or gaining bonuses based on his position. Players may share Jager's space and cannot attack or damage Jager.",
  "effects": [
   {
+   "eid": "e0ec4c8",
    "timing": "Setup",
    "condition": "",
    "effect": "Place Jager in the center of the arena",
    "text": "<b>初始设置：</b>将<i-sb>雅格</i-sb>放置于竞技场中央。"
   },
   {
+   "eid": "ee7c6f7",
    "timing": "End",
    "condition": "you are not stunned",
    "effect": "Shift Jager 1-2",

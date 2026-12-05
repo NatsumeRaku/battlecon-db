@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e704570",
    "timing": "",
    "condition": "",
    "effect": "X is your Energy",
    "text": "X is your <i-sb>Energy</i-sb>."
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",
@@ -26,6 +28,7 @@
    "optional": true
   },
   {
+   "eid": "e708d1e",
    "timing": "End",
    "condition": "",
    "effect": "Deplete all Energy",

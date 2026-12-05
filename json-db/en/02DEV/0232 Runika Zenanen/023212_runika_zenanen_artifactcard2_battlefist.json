@@ -11,12 +11,14 @@
  "flavor": "“It packs a lot of punch!”",
  "effects": [
   {
+   "eid": "e9986bf",
    "timing": "",
    "condition": "",
    "effect": "+2 Power",
    "text": "<i-sb>POWER +1</i-sb>\n<i-sb>◆Overcharge:</i-sb> <i-sb>+2 Power</i-sb>, <i-sb>Ignore Armor</i-sb>."
   },
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",

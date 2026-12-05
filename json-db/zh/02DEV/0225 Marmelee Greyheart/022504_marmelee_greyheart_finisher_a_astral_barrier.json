@@ -17,12 +17,14 @@
  "flavor": "「专注，玛玫莉，专注！」",
  "effects": [
   {
+   "eid": "ed5314a",
    "timing": "",
    "condition": "",
    "effect": "Armor 2, Ignore Guard",
    "text": "<b>护甲 2</b>，<b>无视韧性</b>。"
   },
   {
+   "eid": "e926616",
    "timing": "After",
    "condition": "",
    "effect": "Regain all Concentration",

@@ -17,12 +17,14 @@
  "flavor": "「生死之主，收下你应得的，并赐我所愿！」",
  "effects": [
   {
+   "eid": "e71b374",
    "timing": "Start",
    "condition": "",
    "effect": "Spend as much life as possible for +1 Power each",
    "text": "<g-b>开始：</g-b> 支付 作为 生命 作为 为 <i-sb>+1 威力</i-sb> 每."
   },
   {
+   "eid": "ebb5997",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain life equal to the damage dealt",

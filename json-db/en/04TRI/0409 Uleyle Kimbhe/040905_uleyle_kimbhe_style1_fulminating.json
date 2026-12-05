@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e946a77",
    "timing": "Before",
    "condition": "",
    "effect": "Shift the Staff 1",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",

@@ -17,6 +17,7 @@
  "flavor": "「心中之火，吞噬我的心！」",
  "effects": [
   {
+   "eid": "e09bfd5",
    "timing": "End",
    "condition": "",
    "effect": "Are eliminated",

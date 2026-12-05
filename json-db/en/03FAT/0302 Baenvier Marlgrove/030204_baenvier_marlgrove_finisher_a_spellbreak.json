@@ -14,18 +14,21 @@
  "flavor": "You'll never understand real power!",
  "effects": [
   {
+   "eid": "e355e98",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, you cannot be Pushed or Pulled",
    "text": "<b>Stun Immunity</b>, you cannot be Pushed or Pulled."
   },
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>Before:</bl-b> Advance 1."
   },
   {
+   "eid": "e109661",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 4 life",

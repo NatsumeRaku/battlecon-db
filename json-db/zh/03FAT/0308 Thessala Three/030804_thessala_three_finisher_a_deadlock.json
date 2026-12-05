@@ -17,6 +17,7 @@
  "flavor": "我会让你见识为何我是究极生命体！",
  "effects": [
   {
+   "eid": "e1923a1",
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete all Trackers. Regain 8 Trackers, divided among Traits however you choose",

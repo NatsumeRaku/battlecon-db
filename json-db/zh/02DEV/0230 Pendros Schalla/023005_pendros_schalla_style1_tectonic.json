@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e84f5a0",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Avoid the attack",
    "text": "每当正面朝上的<i>环境</i>上的对手将要命中你时，回避该攻击。"
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Advance 1-2",

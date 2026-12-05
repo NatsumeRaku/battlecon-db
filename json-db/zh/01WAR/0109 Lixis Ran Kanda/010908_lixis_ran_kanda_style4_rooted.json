@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e46ffd3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2. You cannot be Pushed or Pulled. Triggers on your Base are Optional",

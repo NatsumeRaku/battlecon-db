@@ -7,12 +7,14 @@
  "mechanic_summary": "Dravil has an Ice and a Steam Form, determined by which side of the arena he is on. His attacks change depending on which Form he is in, SO use his mobility to set up the perfect attack!",
  "effects": [
   {
+   "eid": "ef7e5e7",
    "timing": "Setup",
    "condition": "",
    "effect": "Place the Ice Marker on the edge of the arena behind Dravil, and the Steam Marker on the edge of the arena in front of him",
    "text": "<b>Setup:</b> Place the <i-sb>Ice</i-sb> Marker on the edge of the arena behind Dravil, and the <i-sb>Steam</i-sb> Marker on the edge of the arena in front of him."
   },
   {
+   "eid": "e1417b1",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Dravil's Ice triggers activate if he is closer to the Ice Marker than the Opponent. Dravil's Steam triggers activate if he is closer to the Steam Marker than the Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)",

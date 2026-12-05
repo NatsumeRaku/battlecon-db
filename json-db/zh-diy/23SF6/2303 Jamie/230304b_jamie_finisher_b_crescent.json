@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e43aeae",
    "timing": "Start",
    "condition": "",
    "effect": "威力+X,X=你已失去生命的一半(向上取整);若生命≤初始 1/4,X=全部(至多 15)",

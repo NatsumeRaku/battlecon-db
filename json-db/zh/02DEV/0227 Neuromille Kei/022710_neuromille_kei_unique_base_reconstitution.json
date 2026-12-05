@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea3397c",
    "timing": "Before",
    "condition": "",
    "effect": "Withdraw all Go on and adjacent to the Opponent. +2 Power if any Go was withdrawn",
    "text": "<bl-b>前置：</bl-b>撤回所有位于对手身上及相邻格的「前进」。若撤回过任何「前进」，则<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "ef3ec70",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to a space within Range",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ec80e6f",
    "timing": "Start",
    "condition": "",
    "effect": "+2 Guard per Blade anted",
    "text": "<g-b>Start:</g-b> <i-sb>+2 Guard</i-sb> per <i-sb>Blade</i-sb> anted."
   },
   {
+   "eid": "eb5fb7b",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-2",

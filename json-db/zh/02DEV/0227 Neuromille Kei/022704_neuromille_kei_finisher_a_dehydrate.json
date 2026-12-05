@@ -17,6 +17,7 @@
  "flavor": "「我得说，我确实更偏爱精致些的液体，不过我可不是会挑三拣四的人……」",
  "effects": [
   {
+   "eid": "eaf9917",
    "timing": "Hit",
    "condition": "",
    "effect": "Withdraw all Gel for +1 Power each",

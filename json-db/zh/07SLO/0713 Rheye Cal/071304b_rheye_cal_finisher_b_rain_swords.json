@@ -17,6 +17,7 @@
  "flavor": "「恶者无处可逃……」",
  "effects": [
   {
+   "eid": "e31a0ea",
    "timing": "",
    "condition": "",
    "effect": "X is all spaces adjacent to two Talismans",

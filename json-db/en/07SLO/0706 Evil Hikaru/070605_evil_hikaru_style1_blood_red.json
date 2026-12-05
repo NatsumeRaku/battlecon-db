@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ee5dabd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1 per depleted Evil Element",
    "text": "<bl-b>Before:</bl-b> Advance 1 per depleted <i-sb>Evil Element</i-sb>."
   },
   {
+   "eid": "e644f4a",
    "timing": "End",
    "condition": "Power greater than the Opponent",
    "effect": "Regain an Evil Element (N/A is treated as 0)",

@@ -17,6 +17,7 @@
  "flavor": "\"你不配成为我传说的一部分。\"",
  "effects": [
   {
+   "eid": "e4169e3",
    "timing": "Hit",
    "condition": "",
    "effect": "Close 6. The Opponent cannot move next beat",

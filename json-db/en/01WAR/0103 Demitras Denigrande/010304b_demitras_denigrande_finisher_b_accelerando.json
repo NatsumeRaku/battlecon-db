@@ -14,12 +14,14 @@
  "flavor": "\"Now we come to the grand finale...\"",
  "effects": [
   {
+   "eid": "efeaa08",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-6, as far as possible",
    "text": "<r-b>Before:</r-b> Advance 1-6, as far as possible."
   },
   {
+   "eid": "e103e2a",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Crescendo for +2 Power each",

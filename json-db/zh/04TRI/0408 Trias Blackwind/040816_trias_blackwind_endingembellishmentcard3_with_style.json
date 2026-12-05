@@ -11,6 +11,7 @@
  "flavor": "「无论你怎么努力、怎么尝试，特里亚斯终将赢下这一天！哈哈哈！」",
  "effects": [
   {
+   "eid": "edfbbc7",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled",

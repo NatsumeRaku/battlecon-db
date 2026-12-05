@@ -17,6 +17,7 @@
  "flavor": "「让我搭把手……」",
  "effects": [
   {
+   "eid": "ec8c5e8",
    "timing": "Damage",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent has +2 Range",

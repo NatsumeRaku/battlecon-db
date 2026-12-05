@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e19bba3",
    "timing": "Reveal",
    "condition": "",
    "effect": "Shatter all Glass Orbs in your Orb Slots: +2 Power for each (max +4).",

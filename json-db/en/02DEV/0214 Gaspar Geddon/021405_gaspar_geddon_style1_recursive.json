@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e73b725",
    "timing": "When",
    "condition": "Clone hits the Opponent",
    "effect": "Push or Pull 1–2",
    "text": "<p-b>When</p-b> <i-sb>Clone</i-sb> hits the Opponent, Push or Pull 1–2."
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

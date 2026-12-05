@@ -17,6 +17,7 @@
  "flavor": "“无处可逃！”",
  "effects": [
   {
+   "eid": "e16f1c5",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance 1-2",

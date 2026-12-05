@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e777ecc",
    "timing": "Reveal",
    "condition": "2+ Functions active",
    "effect": "Swap your active and inactive Functions",
    "text": "<gy-b>Reveal, 2+ Functions active:</gy-b> Swap your active and inactive <i-sb>Functions</i-sb>."
   },
   {
+   "eid": "e6435ef",
    "timing": "Reveal",
    "condition": "Perplexed",
    "effect": "Your Priority penalties become bonuses instead (all -X Priority becomes +X Priority)",

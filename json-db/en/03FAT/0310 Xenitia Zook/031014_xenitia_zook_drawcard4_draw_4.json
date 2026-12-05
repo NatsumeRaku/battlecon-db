@@ -8,6 +8,7 @@
  "flavor": "\"For great power, a greater sacrifice...\"",
  "effects": [
   {
+   "eid": "e38a8d5",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 4",

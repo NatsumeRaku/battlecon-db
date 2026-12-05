@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e4dbbc4",
    "timing": "Reveal",
    "condition": "",
    "effect": "Double your Poison (max 6).",
    "text": "<gy-b>展示：</gy-b>你的<i-sb>毒素</i-sb>翻倍（至多 6）。"
   },
   {
+   "eid": "e9e7f93",
    "timing": "Before",
    "condition": "",
    "effect": "Discard 1 Style from your hand; gain 1 Energy.",

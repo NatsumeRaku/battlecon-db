@@ -17,6 +17,7 @@
  "flavor": "「我只需要一个破绽。」",
  "effects": [
   {
+   "eid": "e201de3",
    "timing": "Reveal",
    "condition": "Range 1",
    "effect": "The Opponent cannot Advance or Retreat",

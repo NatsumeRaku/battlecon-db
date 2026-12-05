@@ -17,18 +17,21 @@
  "flavor": "「你竟敢违抗我？！」",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e58ee32",
    "timing": "Reveal",
    "condition": "",
    "effect": "Deactivate all active Deities. Ignore their effects this beat",
    "text": "<gy-b>展示：</gy-b>停用所有已激活 <i-sb>神祇</i-sb>。本回合忽略它们的效果。"
   },
   {
+   "eid": "ebdcc54",
    "timing": "End",
    "condition": "1+ damage taken",
    "effect": "Recover a trashed Deity. It is inactive",

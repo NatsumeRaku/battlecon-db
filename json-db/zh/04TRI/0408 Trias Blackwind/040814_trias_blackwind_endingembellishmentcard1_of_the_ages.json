@@ -11,6 +11,7 @@
  "flavor": "「因迪恩斯只容得下一颗明星！」",
  "effects": [
   {
+   "eid": "ee93587",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1. The Opponent discards a Base",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ef47ef7",
    "timing": "Reveal",
    "condition": "",
    "effect": "Generate 1 Glass Orb.",

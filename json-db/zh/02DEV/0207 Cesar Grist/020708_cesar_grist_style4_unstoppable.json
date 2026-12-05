@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>。"
   },
   {
+   "eid": "e09e6eb",
    "timing": "Before",
    "condition": "the Opponent moved",
    "effect": "Close 2",

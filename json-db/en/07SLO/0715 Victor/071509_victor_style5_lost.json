@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e9d9ef8",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1~6. The Opponent's Range becomes 1~6* if their attack does not have Range N/A",
    "text": "<r-b>Hit:</r-b> Push or Pull 1~6. The Opponent's Range becomes <i-sb>1~6*</i-sb> if their attack does not have Range <i-sb>N/A</i-sb>."
   },
   {
+   "eid": "e7d830a",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent gains Stun Immunity",

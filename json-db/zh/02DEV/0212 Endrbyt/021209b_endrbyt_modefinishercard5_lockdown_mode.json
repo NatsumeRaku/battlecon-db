@@ -16,12 +16,14 @@
  "flavor": "「一贯性是我的中间名！」",
  "effects": [
   {
+   "eid": "e7dc0a4",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 5 Energy for +2 Power and Stun Immunity",
    "text": "<o-b>投注：</o-b>支付<i-sb>5 能量</i-sb>以获得<i-sb>+2 威力</i-sb>与<b>眩晕免疫</b>。"
   },
   {
+   "eid": "eb304c9",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain 1 Energy per damage dealt",

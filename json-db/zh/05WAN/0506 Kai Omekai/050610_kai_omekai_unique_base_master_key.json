@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e6de2aa",
    "timing": "Reveal",
    "condition": "Priority 4 or less",
    "effect": "Your Priority becomes 4",
    "text": "<gy-b>展示，速度 4 或更低：</gy-b>你的速度变为<i-sb>4</i-sb>。"
   },
   {
+   "eid": "e26bf7f",
    "timing": "Start",
    "condition": "Perplexed",
    "effect": "Activate a Function",

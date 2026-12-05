@@ -7,12 +7,14 @@
  "mechanic_summary": "Mikhail has 3 Seal Tokens, which are required to use the effects on his Styles. Regain Seals by taking damage.",
  "effects": [
   {
+   "eid": "ef7fd72",
    "timing": "Setup",
    "condition": "",
    "effect": "3 Seals",
    "text": "<b>Setup:</b> You have <i-sb>3 Seals</i-sb>."
   },
   {
+   "eid": "e061aee",
    "timing": "Ante",
    "condition": "",
    "effect": "Use a Seal Token",
@@ -20,12 +22,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e139d02",
    "timing": "Reveal",
    "condition": "no Seal anted",
    "effect": "If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)",
    "text": "<b>Reveal, no Seal anted:</b> If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)."
   },
   {
+   "eid": "e2f6b14",
    "timing": "End",
    "condition": "damage taken",
    "effect": "Regain a Seal",

@@ -17,6 +17,7 @@
  "flavor": "「在黑暗中，众生平等。」",
  "effects": [
   {
+   "eid": "e95e280",
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values",

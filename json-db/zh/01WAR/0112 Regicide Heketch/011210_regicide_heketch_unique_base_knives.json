@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7d830a",
    "timing": "Hit",
    "condition": "Range 1",
    "effect": "The Opponent gains Stun Immunity",

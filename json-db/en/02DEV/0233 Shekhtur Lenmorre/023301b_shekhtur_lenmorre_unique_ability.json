@@ -7,12 +7,14 @@
  "mechanic_summary": "Shekhtur has 5 Malice Tokens, which provide her with increased Priority on attacks when anted. Shekhtur regains these Tokens by dealing damage to opponents.",
  "effects": [
   {
+   "eid": "e40cdae",
    "timing": "Setup",
    "condition": "",
    "effect": "3 Malice. Deplete all remaining Malice",
    "text": "<b>Setup:</b> You have <i-sb>3 Malice</i-sb>. Deplete all remaining <i-sb>Malice</i-sb>."
   },
   {
+   "eid": "e5366de",
    "timing": "Ante",
    "condition": "",
    "effect": "Use a Malice for +1 Priority",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e08b738",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain one Malice per damage dealt",

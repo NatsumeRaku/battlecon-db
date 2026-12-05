@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec0e268",
    "timing": "When",
    "condition": "the opponent enters a Target's space",
    "effect": "Chip 2",
@@ -23,12 +24,14 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "edcdf68",
    "timing": "",
    "condition": "",
    "effect": "Targets do not Chip when shifting or being placed",
    "text": "<i-sb>目标</i-sb>被转移或被放置时不触发<b>削命</b>。"
   },
   {
+   "eid": "e0a3efc",
    "timing": "End",
    "condition": "",
    "effect": "Place a Target",

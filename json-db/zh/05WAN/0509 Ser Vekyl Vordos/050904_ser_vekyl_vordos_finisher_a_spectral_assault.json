@@ -17,12 +17,14 @@
  "flavor": "「时候到了，你也会侍奉……」",
  "effects": [
   {
+   "eid": "e822618",
    "timing": "",
    "condition": "",
    "effect": "X is on a Wisp's space",
    "text": "X 位于<i-sb>魂奴</i-sb>所在格。"
   },
   {
+   "eid": "e64709f",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 0-4. +2 Power per Wisp's space the opponent left during this movement",

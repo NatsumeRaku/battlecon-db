@@ -14,12 +14,14 @@
  "flavor": "Are you afraid?",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>."
   },
   {
+   "eid": "e0ee3e0",
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, gain “End: Regain Shadowstep.”",

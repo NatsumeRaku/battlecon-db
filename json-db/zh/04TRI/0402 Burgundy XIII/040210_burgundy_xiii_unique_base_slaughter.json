@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ef1d89e",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to a Paint's space, then withdraw that Paint",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e781afa",
    "timing": "End",
    "condition": "",
    "effect": "Place a Paint in any space",

@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e3de5cc",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 3 Firepower for Ignore Guard and Ignore Armor",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "eba0245",
    "timing": "Damage",
    "condition": "",
    "effect": "Spend 1~2 Firepower for Push 1 each",

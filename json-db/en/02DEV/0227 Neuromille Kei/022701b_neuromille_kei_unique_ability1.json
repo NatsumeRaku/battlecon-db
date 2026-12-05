@@ -7,18 +7,21 @@
  "mechanic_summary": "Kei has 6 Gel Markers, which it uses to extend its range. It picks up Gel by moving around the board and using its styles.",
  "effects": [
   {
+   "eid": "ecc4834",
    "timing": "Setup",
    "condition": "",
    "effect": "All Gel is in your supply",
    "text": "<b>Setup:</b> All <i-sb>Gel</i-sb> is in your supply."
   },
   {
+   "eid": "e17a867",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Gel: Unlike other Markers, multiple Gel may occupy the same space",
    "text": "<i-sb>Gel</i-sb>: Unlike other Markers, multiple <i-sb>Gel</i-sb> may occupy the same space."
   },
   {
+   "eid": "e34aa61",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place 1-2 Gel into different spaces between you and the Opponent for +0~1 Range each",
@@ -26,6 +29,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "eaf04b7",
    "timing": "Whenever",
    "condition": "you enter a space with Gel",
    "effect": "Withdraw 1 Gel from that space",

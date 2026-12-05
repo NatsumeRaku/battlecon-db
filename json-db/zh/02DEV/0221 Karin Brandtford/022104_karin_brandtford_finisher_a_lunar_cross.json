@@ -17,6 +17,7 @@
  "flavor": "「现在你无处可逃了……」",
  "effects": [
   {
+   "eid": "e3b76d7",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*",

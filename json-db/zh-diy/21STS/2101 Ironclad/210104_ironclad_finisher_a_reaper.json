@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "efbc22e",
    "timing": "Damage",
    "condition": "",
    "effect": "Restore Life equal to the damage dealt by this attack, not above your starting Life.",

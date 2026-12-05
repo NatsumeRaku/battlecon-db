@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea0b75e",
    "timing": "Hit",
    "condition": "",
    "effect": "Perform a triggered effect on a card in the Geas Pile. You cannot Advance past the opponent",
    "text": "<r-b>命中：</r-b>执行<i-sb>缚约区</i-sb>中一张牌的触发效果。你不能前进越过对手。"
   },
   {
+   "eid": "e1fdec4",
    "timing": "End",
    "condition": "",
    "effect": "Pick up a Base from the Geas Pile. Put a Base into the Geas Pile",

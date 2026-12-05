@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e8e4f2f",
    "timing": "Before",
    "condition": "",
    "effect": "This beat, +1 Power for each Star you spend (max +3).",
    "text": "<bl-b>前置：</bl-b>本回合你每消耗 1 <i-sb>星力</i-sb> 就 <i-sb>+1 威力</i-sb>（至多 +3）。"
   },
   {
+   "eid": "e83e1f8",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 0-1.",

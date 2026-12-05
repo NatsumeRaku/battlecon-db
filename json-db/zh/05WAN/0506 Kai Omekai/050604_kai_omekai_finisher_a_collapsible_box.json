@@ -17,24 +17,28 @@
  "flavor": "「秘密全在构造里。」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫，护甲 2</b>"
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>眩晕免疫，护甲 2</b>"
   },
   {
+   "eid": "e49a67b",
    "timing": "",
    "condition": "",
    "effect": "Functions provide +0-1 Range and +2 Power instead of printed effects",
    "text": "<i-sb>功能牌</i-sb>改为提供<i-sb>+0-1 距离</i-sb>与<i-sb>+2 威力</i-sb>，而非牌面印刷的效果。"
   },
   {
+   "eid": "ec1a5f7",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull the opponent to a space adjacent to you",

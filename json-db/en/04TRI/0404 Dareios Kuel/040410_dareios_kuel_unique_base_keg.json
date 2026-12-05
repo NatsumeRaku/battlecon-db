@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e9b4a3e",
    "timing": "",
    "condition": "",
    "effect": "Drinks in your Discard Piles do not cycle",
    "text": "<i-sb>Drinks</i-sb> in your Discard Piles do not cycle."
   },
   {
+   "eid": "e49225a",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<r-b>Hit:</r-b> Advance or Retreat 1."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

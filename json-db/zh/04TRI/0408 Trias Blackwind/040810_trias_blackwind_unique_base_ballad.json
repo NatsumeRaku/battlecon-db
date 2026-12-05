@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ef29ad5",
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1~3 and cannot be modified by other effects, your Style, or your Embellishments.)",
    "text": "（此次攻击的距离为 1~3，且不能被其他效果、你的风格或你的<i-sb>饰彩</i-sb>修改。）"
   },
   {
+   "eid": "e908e36",
    "timing": "Hit",
    "condition": "",
    "effect": "Push up to 3, as far as possible. -1 Power per space pushed",

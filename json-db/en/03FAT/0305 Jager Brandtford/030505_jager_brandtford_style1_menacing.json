@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e8514b6",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Ignore Guard, Ignore Armor",
    "text": "<b>Stun Immunity</b>, <b>Ignore Guard</b>, <b>Ignore Armor</b>"
   },
   {
+   "eid": "e855bf9",
    "timing": "Start",
    "condition": "the Opponent's Base's name matches a Base name in your Discard Piles",
    "effect": "Become Active Player",

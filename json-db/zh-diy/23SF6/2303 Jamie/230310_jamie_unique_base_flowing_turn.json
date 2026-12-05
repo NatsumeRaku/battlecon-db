@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e0ff7c8",
    "timing": "Reveal",
    "condition": "",
    "effect": "消耗任意数量酒意:每 1 酒意就前进 1 并 +2 威力。",

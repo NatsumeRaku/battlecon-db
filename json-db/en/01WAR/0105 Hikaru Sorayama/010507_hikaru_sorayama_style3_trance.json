@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea36cc5",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate bonuses from Elements and return the anted Elements to your supply",
    "text": "<gy-b>Reveal:</gy-b> Negate bonuses from <i-sb>Elements</i-sb> and return the anted <i-sb>Elements</i-sb> to your supply."
   },
   {
+   "eid": "e4ad125",
    "timing": "End",
    "condition": "",
    "effect": "Regain an Element",

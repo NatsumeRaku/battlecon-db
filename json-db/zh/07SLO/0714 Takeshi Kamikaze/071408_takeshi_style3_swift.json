@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

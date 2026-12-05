@@ -11,18 +11,21 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ed0c538",
    "timing": "Reveal",
    "condition": "",
    "effect": "-3 Priority",
    "text": "<gy-b>展示：</gy-b><i-sb>-3 速度</i-sb> 与 <i-sb>+5 韧性</i-sb>。"
   },
   {
+   "eid": "e60ecbc",
    "timing": "Reveal",
    "condition": "",
    "effect": "+5 Guard",
    "text": "<gy-b>展示：</gy-b><i-sb>-3 速度</i-sb> 与 <i-sb>+5 韧性</i-sb>。"
   },
   {
+   "eid": "e11a278",
    "timing": "Start",
    "condition": "Desperation",
    "effect": "Spend 2 Life to become Active Player",

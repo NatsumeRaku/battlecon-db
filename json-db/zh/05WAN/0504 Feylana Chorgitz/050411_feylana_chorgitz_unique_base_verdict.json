@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5c08ce",
    "timing": "Hit",
    "condition": "",
    "effect": "The opponent discards a Base. Pick up any number of Bases from the Geas Pile",

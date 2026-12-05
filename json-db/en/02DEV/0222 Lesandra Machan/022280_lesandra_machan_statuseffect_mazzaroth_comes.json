@@ -7,6 +7,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e95fab0",
    "timing": "",
    "condition": "",
    "effect": "At the end of the next beat, eliminate the Opponent.",

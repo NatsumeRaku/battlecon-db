@@ -13,12 +13,14 @@
  "flavor": "\"Hey bad guys, watch this!\"",
  "effects": [
   {
+   "eid": "ed307c4",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 4 Energy for +1 Power, +1 Priority, and +1 Guard",
    "text": "<o-b>Ante:</o-b> Spend <i-sb>4 Energy</i-sb> for <i-sb>+1 Power</i-sb>, <i-sb>+1 Priority</i-sb>, and <i-sb>+1 Guard</i-sb>."
   },
   {
+   "eid": "e8e81b2",
    "timing": "End",
    "condition": "",
    "effect": "Regain 2 Energy",

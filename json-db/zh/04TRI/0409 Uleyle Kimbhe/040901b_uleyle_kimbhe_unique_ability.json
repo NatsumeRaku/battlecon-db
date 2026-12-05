@@ -10,12 +10,14 @@
  "mechanic_summary": "Kimbhe has a Staff Marker that gives Power to whoever stands on it. Her Styles and Unique Base let her control the Marker, leveraging it to enhance her attacks.",
  "effects": [
   {
+   "eid": "eb0dacd",
    "timing": "Setup",
    "condition": "",
    "effect": "Place the Staff in the center of the board",
    "text": "<b>初始设置：</b>将法杖放在棋盘中央。"
   },
   {
+   "eid": "e979a08",
    "timing": "Whenever",
    "condition": "any fighter hits (after other Hit triggers)",
    "effect": "If that fighter is on the Staff they gain +2 Power",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>前置：</bl-b>前进 1。"
   },
   {
+   "eid": "ef2387d",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 0-X. X is the number of cards in the Geas Pile",

@@ -17,18 +17,21 @@
  "flavor": "「我得承认，我有点口渴了，亲爱的同行……」",
  "effects": [
   {
+   "eid": "e955ff4",
    "timing": "",
    "condition": "",
    "effect": "X is a space containing Gel",
    "text": "X 是 1 个包含<i-sb>凝胶</i-sb>的格。"
   },
   {
+   "eid": "e6fdb5f",
    "timing": "Before",
    "condition": "",
    "effect": "+3 Power per Gel in the Opponent's space",
    "text": "<bl-b>前置：</bl-b>对手所在格每有 <i-sb>1 凝胶</i-sb>就 <i-sb>+3 威力</i-sb>。"
   },
   {
+   "eid": "e4e4f2c",
    "timing": "End",
    "condition": "",
    "effect": "Withdraw all Gel",

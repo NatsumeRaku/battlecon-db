@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",
    "text": "<bl-b>After:</bl-b> Advance or Retreat 1-2."
   },
   {
+   "eid": "e183f89",
    "timing": "End",
    "condition": "",
    "effect": "You may set one additional Trap",

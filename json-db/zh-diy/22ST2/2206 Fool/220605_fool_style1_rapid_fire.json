@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e93c13a",
    "timing": "Hit",
    "condition": "you have only 1 Arrow",
    "effect": "+3 Power.",

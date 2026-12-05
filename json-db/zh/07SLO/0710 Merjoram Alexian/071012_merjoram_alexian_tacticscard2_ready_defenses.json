@@ -12,6 +12,7 @@
  "flavor": "「想阻止我可没那么容易！」",
  "effects": [
   {
+   "eid": "e39519e",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 2 if your printed Power is less than the Opponent",

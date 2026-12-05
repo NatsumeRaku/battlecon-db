@@ -17,12 +17,14 @@
  "flavor": "「向左三度，开火！」",
  "effects": [
   {
+   "eid": "e01b4e9",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, X is a space containing 2 Targets",
    "text": "<b>眩晕免疫</b>，X 为含有<i-sb>2 个目标</i-sb>的 1 格。"
   },
   {
+   "eid": "e5fd678",
    "timing": "Before",
    "condition": "",
    "effect": "The opponent cannot Advance or Retreat. Shift a Target 0-1",

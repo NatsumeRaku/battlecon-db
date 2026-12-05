@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e0824f8",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 0-1.",
    "text": "<bl-b>前置：</bl-b>前进 0-1。"
   },
   {
+   "eid": "e104dd2",
    "timing": "Ongoing",
    "condition": "",
    "effect": "+1 Power while you have 3+ Sword Rank.",

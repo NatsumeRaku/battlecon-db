@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "You cannot be Pushed or Pulled."
   },
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>Before:</bl-b> Advance 1."
   },
   {
+   "eid": "ef38768",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Vengeance",

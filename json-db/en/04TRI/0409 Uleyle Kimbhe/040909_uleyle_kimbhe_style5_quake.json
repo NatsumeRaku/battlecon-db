@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e31b8fa",
    "timing": "Before",
    "condition": "",
    "effect": "Retreat 1-2",
    "text": "<bl-b>Before:</bl-b> Retreat 1-2."
   },
   {
+   "eid": "e5fbd23",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2",

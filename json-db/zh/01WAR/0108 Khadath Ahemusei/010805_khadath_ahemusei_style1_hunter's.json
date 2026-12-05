@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "Opponent on or adjacent to the Gate",
    "effect": "+2 Power",
    "text": "<gy-b>展示，对手在门径上或与其相邻：</gy-b> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。"
   },
   {
+   "eid": "e7285fa",
    "timing": "Reveal",
    "condition": "Opponent on or adjacent to the Gate",
    "effect": "+2 Priority",

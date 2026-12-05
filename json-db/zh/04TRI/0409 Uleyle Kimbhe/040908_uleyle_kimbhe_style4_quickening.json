@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e7285fa",
    "timing": "Reveal",
    "condition": "you are on the Staff",
    "effect": "+2 Priority",
    "text": "<gy-b>展示，你位于<i-sb>法杖</i-sb>上：</gy-b><i-sb>+2 速度</i-sb>。"
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

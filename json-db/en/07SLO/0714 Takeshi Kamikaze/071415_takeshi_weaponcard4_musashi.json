@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e9bb1bb",
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (Opponents ignore your Guard and Armor)",
    "text": "<i-sb>Vulnerable</i-sb> (Opponents ignore your Guard and Armor)"
   },
   {
+   "eid": "e279bf8",
    "timing": "After",
    "condition": "your attack did not hit",
    "effect": "Trash this Weapon",

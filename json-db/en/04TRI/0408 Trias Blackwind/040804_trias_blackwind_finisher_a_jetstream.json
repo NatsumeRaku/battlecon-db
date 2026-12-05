@@ -14,12 +14,14 @@
  "flavor": "“Feeling 'winded'? Hahaha!”",
  "effects": [
   {
+   "eid": "e004e20",
    "timing": "Reveal",
    "condition": "",
    "effect": "Ignore Priority penalties applied by your Unique Ability",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>Ignore</i-sb> Priority penalties applied by your Unique Ability."
   },
   {
+   "eid": "e8134e6",
    "timing": "Before",
    "condition": "",
    "effect": "Trash an Embellishment to Advance 3",
@@ -27,6 +29,7 @@
    "optional": true
   },
   {
+   "eid": "e3d3a6c",
    "timing": "Before",
    "condition": "Range 1~3",
    "effect": "Trash any number of Embellishments for +2 Power each",

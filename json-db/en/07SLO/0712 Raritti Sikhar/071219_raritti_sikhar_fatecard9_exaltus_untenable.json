@@ -9,6 +9,7 @@
  "flavor": "“Prepare yourself for obliteration, mortal!”",
  "effects": [
   {
+   "eid": "ed584b3",
    "timing": "",
    "condition": "",
    "effect": "+5 Power next beat if you have 6 active Fates. Otherwise, +2 Power next beat",

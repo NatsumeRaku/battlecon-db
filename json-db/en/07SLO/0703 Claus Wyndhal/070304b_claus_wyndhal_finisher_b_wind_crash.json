@@ -14,12 +14,14 @@
  "flavor": "“Let my winds be your shield!”",
  "effects": [
   {
+   "eid": "e1ad0c7",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 3-4. The Opponent cannot Retreat",
    "text": "Avoid attacks at Range 3-4. The Opponent cannot Retreat."
   },
   {
+   "eid": "ecbb309",
    "timing": "Start",
    "condition": "Range 1",
    "effect": "Push 1-2",

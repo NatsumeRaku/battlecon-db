@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "e5ef754",
    "timing": "Start",
    "condition": "Δ ≥ 2",
    "effect": "+1 Power",
    "text": "<g-b>Start, Δ ≥ 2:</g-b> <i-sb>+1 Power</i-sb>."
   },
   {
+   "eid": "e05d85c",
    "timing": "Start",
    "condition": "Δ ≥ 4",
    "effect": "+2 Power",
    "text": "<g-b>Start, Δ ≥ 4:</g-b> <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e6af70b",
    "timing": "Start",
    "condition": "Δ ≥ 6",
    "effect": "+3 Power",
    "text": "<g-b>Start, Δ ≥ 6:</g-b> <i-sb>+3 Power</i-sb>."
   },
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",

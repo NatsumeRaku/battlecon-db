@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea58350",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>。"
   },
   {
+   "eid": "ea34152",
    "timing": "End",
    "condition": "you were hit",
    "effect": "Regain Insight",

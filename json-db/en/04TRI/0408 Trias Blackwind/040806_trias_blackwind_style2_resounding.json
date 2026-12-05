@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<i-sb>Ignore Armor</i-sb>"
   },
   {
+   "eid": "ecbb309",
    "timing": "Start",
    "condition": "Range 1",
    "effect": "Push 1-2",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb09ca5",
    "timing": "After",
    "condition": "your attack hit, Range 1~2",
    "effect": "Deactivate all active Deities",

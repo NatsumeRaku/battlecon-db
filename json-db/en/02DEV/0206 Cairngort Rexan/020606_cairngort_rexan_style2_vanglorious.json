@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e90676a",
    "timing": "Whenever",
    "condition": "When you are hit by the Opponent at Range 1:",
    "effect": "Armor 2",
    "text": "<p-b>When</p-b> you are hit by the Opponent at Range 1: <b>Armor 2</b>."
   },
   {
+   "eid": "e329cc4",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ef598f2",
    "timing": "Reveal",
    "condition": "",
    "effect": "本回合对手攻击你时,你可以取消之并拉动 1(每回合限 1 次)",

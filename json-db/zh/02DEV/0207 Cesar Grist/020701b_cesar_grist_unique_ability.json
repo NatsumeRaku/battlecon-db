@@ -10,42 +10,49 @@
  "mechanic_summary": "Cesar has 5 Threat Counters which build up over time and grant bonuses each beat. Gaining too much Threat causes him to break down and lose a beat. The first time each duel that Cesar would be defeated, he survives.",
  "effects": [
   {
+   "eid": "e46bbce",
    "timing": "Setup",
    "condition": "",
    "effect": "1 Threat. Deplete all remaining Threat. You are Unkillable",
    "text": "<b>初始设置：</b>你拥有<i-sb>1 威胁</i-sb>。消耗其余所有<i-sb>威胁</i-sb>。你不可被击杀。"
   },
   {
+   "eid": "e795b97",
    "timing": "Start",
    "condition": "",
    "effect": "Perform an effect based on the amount of Threat you have",
    "text": "<g-b>开始：</g-b>根据你所持<i-sb>威胁</i-sb>的数量执行一项效果。"
   },
   {
+   "eid": "e4ad720",
    "timing": "Ongoing",
    "condition": "",
    "effect": "0 Threat: No benefits",
    "text": "<i-sb>0 威胁</i-sb>：无增益。"
   },
   {
+   "eid": "ed8b17f",
    "timing": "Ongoing",
    "condition": "",
    "effect": "1 Threat: +1 Power, +2 Guard 2 Threat: +2 Power, +4 Guard",
    "text": "<i-sb>1 威胁</i-sb>：<i-sb>+1 威力</i-sb>，<i-sb>+2 韧性</i-sb>。<i-sb>2 威胁</i-sb>：<i-sb>+2 威力</i-sb>，<i-sb>+4 韧性</i-sb>。"
   },
   {
+   "eid": "eb70f86",
    "timing": "Ongoing",
    "condition": "",
    "effect": "3 Threat: +3 Power, Stun Immunity",
    "text": "<i-sb>3 威胁</i-sb>：<i-sb>+3 威力</i-sb>，<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e3f3723",
    "timing": "Ongoing",
    "condition": "",
    "effect": "4+ Threat: You cannot avoid attacks. Become stunned",
    "text": "<i-sb>4+ 威胁</i-sb>：你不能回避攻击。你被眩晕。"
   },
   {
+   "eid": "ed8de21",
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain a Threat. If you have 5 or more Threat, regain 2 life and deplete 5 Threat",

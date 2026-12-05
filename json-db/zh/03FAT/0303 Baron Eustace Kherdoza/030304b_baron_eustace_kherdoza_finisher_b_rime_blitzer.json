@@ -17,18 +17,21 @@
  "flavor": "你的技艺令人钦佩。等你醒来后……务必来喝杯茶。",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>。"
   },
   {
+   "eid": "e622d11",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power and Armor bonuses from Frostflow",
    "text": "<p-b>展示：</p-b>取消<i-sb>霜流</i-sb>提供的<i-sb>威力</i-sb>与<b>护甲</b>加成。"
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",

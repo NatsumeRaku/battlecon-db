@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e5a0682",
    "timing": "Start",
    "condition": "Flying",
    "effect": "Advance or Retreat 1",
    "text": "<g-b>Start, Flying:</g-b> Advance or Retreat 1."
   },
   {
+   "eid": "ee58c33",
    "timing": "Hit",
    "condition": "Grounded",
    "effect": "+2 Power. Become Flying. Advance or Retreat 0-1",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ecfbf33",
    "timing": "Hit",
    "condition": "",
    "effect": "眩晕对手;若生命≤初始 1/4:改为 +4 威力。",

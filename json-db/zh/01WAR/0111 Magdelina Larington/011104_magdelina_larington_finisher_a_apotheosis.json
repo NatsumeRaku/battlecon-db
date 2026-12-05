@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>。"
   },
   {
+   "eid": "e9c53a0",
    "timing": "Hit",
    "condition": "",
    "effect": "Level Up",

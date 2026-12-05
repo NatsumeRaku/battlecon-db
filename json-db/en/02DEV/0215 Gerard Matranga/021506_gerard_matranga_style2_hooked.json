@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ee5e724",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat as far as possible",
    "text": "<g-b>Start:</g-b> Retreat as far as possible."
   },
   {
+   "eid": "e78a73c",
    "timing": "Damage",
    "condition": "",
    "effect": "Pull 1 per damage dealt, as far as possible",

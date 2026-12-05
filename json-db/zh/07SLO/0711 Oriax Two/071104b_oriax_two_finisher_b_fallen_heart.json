@@ -17,6 +17,7 @@
  "flavor": "「你的诸神现在在哪？」",
  "effects": [
   {
+   "eid": "e1fa8ed",
    "timing": "Start",
    "condition": "",
    "effect": "Trash an inactive Deity to stun the Opponent",
@@ -24,6 +25,7 @@
    "optional": true
   },
   {
+   "eid": "e29021b",
    "timing": "End",
    "condition": "Range 1~2",
    "effect": "Trash an inactive Deity for Armor 3 next beat",

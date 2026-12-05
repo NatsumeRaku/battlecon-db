@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e22ba7d",
    "timing": "Reveal",
    "condition": "1+ Thorns depleted this beat",
    "effect": "+1 Power",
    "text": "<gy-b>Reveal, 1+ <i-sb>Thorns</i-sb> depleted this beat:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
   },
   {
+   "eid": "e7285fa",
    "timing": "Reveal",
    "condition": "1+ Thorns depleted this beat",
    "effect": "+2 Priority",
    "text": "<gy-b>Reveal, 1+ <i-sb>Thorns</i-sb> depleted this beat:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
   },
   {
+   "eid": "ead1698",
    "timing": "Hit",
    "condition": "Choose One",
    "effect": "Push 0-2, as far as possible. Regain a Thorn",

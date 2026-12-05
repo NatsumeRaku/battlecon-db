@@ -17,6 +17,7 @@
  "flavor": "「我只需要一记邪恶之拳！」",
  "effects": [
   {
+   "eid": "e165f51",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend all Evil Elements to regain 2 Life for each",

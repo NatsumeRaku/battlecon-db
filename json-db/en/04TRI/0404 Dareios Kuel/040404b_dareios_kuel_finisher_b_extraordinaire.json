@@ -14,12 +14,14 @@
  "flavor": "Who's ready for another round?!",
  "effects": [
   {
+   "eid": "e05c5c7",
    "timing": "Start",
    "condition": "",
    "effect": "Put any number of Drinks from your Discard Piles into your Supply",
    "text": "<g-b>Start:</g-b> Put any number of <i-sb>Drinks</i-sb> from your Discard Piles into your Supply."
   },
   {
+   "eid": "edd0888",
    "timing": "End",
    "condition": "",
    "effect": "Recover 1-2 Drinks (return them from out of play)",

@@ -17,18 +17,21 @@
  "flavor": "你永远无法理解真正的力量！",
  "effects": [
   {
+   "eid": "e355e98",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, you cannot be Pushed or Pulled",
    "text": "<b>眩晕免疫</b>，你不能被推动或拉动。"
   },
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>前置：</bl-b>前进 1。"
   },
   {
+   "eid": "e109661",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 4 life",

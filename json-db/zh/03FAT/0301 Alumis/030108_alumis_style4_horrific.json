@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ef3ea0f",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<i-sb>无视韧性</i-sb>，<i-sb>无视护甲</i-sb>。"
   },
   {
+   "eid": "e89df44",
    "timing": "Start",
    "condition": "The Opponent is not on the Shadow",
    "effect": "Push or Pull 1 towards the Shadow",

@@ -14,18 +14,21 @@
  "flavor": "Be sealed forever more!",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "ebfbfe7",
    "timing": "Reveal",
    "condition": "5 Functions Active",
    "effect": "+15 Power",
    "text": "<gy-b>Reveal, 5 <i-sb>Functions</i-sb> Active:</gy-b> <i-sb>+15 Power</i-sb>."
   },
   {
+   "eid": "ea27a7a",
    "timing": "Before",
    "condition": "Perplexed",
    "effect": "+3 Power per Function deactivated during ante",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e7304a7",
    "timing": "Start",
    "condition": "",
    "effect": "Close 5",
    "text": "<g-b>Start:</g-b> Close 5."
   },
   {
+   "eid": "e02aa78",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",

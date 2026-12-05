@@ -14,12 +14,14 @@
  "flavor": "“You call this a challenge?”",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>Ignore Guard</i-sb>"
   },
   {
+   "eid": "e1424c1",
    "timing": "Hit",
    "condition": "",
    "effect": "+4 Priority next beat",

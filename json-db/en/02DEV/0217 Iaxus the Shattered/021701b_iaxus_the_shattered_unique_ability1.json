@@ -7,18 +7,21 @@
  "mechanic_summary": "Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes.",
  "effects": [
   {
+   "eid": "e2b77d5",
    "timing": "Setup",
    "condition": "",
    "effect": "Activate a Plane. All other Planes are inactive. Place 1 Growth in your supply, and the rest in depletion",
    "text": "<b>Setup:</b> Activate a Plane. All other Planes are inactive. Place <i-sb>1 Growth</i-sb> in your supply, and the rest in depletion."
   },
   {
+   "eid": "e9486ca",
    "timing": "Reveal",
    "condition": "",
    "effect": "Regain 1 Growth and perform your Plane's Rift trigger",
    "text": "<gy-b>Reveal:</gy-b> Regain <i-sb>1 Growth</i-sb> and perform your Plane's Rift trigger."
   },
   {
+   "eid": "e64a505",
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain 1 Growth and perform your active Plane's Rift trigger",
@@ -26,6 +29,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "ebac9e9",
    "timing": "End",
    "condition": "",
    "effect": "If all Planes are trashed, you are defeated",

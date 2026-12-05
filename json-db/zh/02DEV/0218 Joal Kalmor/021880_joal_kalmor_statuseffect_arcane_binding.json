@@ -10,6 +10,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e81c932",
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent cannot Advance.",

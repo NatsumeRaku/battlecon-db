@@ -12,6 +12,7 @@
  "flavor": "“Beckon the Lady of light to guide my hands...”",
  "effects": [
   {
+   "eid": "e4b9d65",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 2 Trance to Level Up",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>前置：</bl-b>前进或后退 1。"
   },
   {
+   "eid": "e6a409b",
    "timing": "Hit",
    "condition": "1+ active Drinks",
    "effect": "Push or Pull 1. Perform this effect an additional time per active Drink",

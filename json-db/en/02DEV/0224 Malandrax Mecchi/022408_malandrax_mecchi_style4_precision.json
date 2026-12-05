@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e7b691c",
    "timing": "Whenever",
    "condition": "the Opponent ends an Advance or Retreat",
    "effect": "Push or Pull 0-1",
@@ -20,12 +21,14 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e9a4808",
    "timing": "",
    "condition": "",
    "effect": "Opponents cannot Advance past you",
    "text": "<b>Opponents cannot Advance past you.</b>"
   },
   {
+   "eid": "e8c2218",
    "timing": "After",
    "condition": "Opponent stunned",
    "effect": "Chip 2",

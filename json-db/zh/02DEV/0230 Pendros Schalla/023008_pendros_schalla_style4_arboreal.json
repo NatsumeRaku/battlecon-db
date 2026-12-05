@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e87cedc",
    "timing": "Reveal",
    "condition": "",
    "effect": "The opponent has +2 Power",
    "text": "<gy-b>展示：</gy-b>对手获得<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e52fd9e",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Advance 1-3",

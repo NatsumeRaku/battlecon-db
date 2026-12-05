@@ -17,12 +17,14 @@
  "flavor": "「现在我们迎来盛大的终曲……」",
  "effects": [
   {
+   "eid": "efeaa08",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-6, as far as possible",
    "text": "<r-b>前置：</r-b>尽可能远地前进 1-6。"
   },
   {
+   "eid": "e103e2a",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Crescendo for +2 Power each",

@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e9b4a3e",
    "timing": "",
    "condition": "",
    "effect": "Drinks in your Discard Piles do not cycle",
    "text": "你弃牌堆中的<i-sb>饮品牌</i-sb>不循环。"
   },
   {
+   "eid": "e49225a",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<r-b>命中：</r-b>前进或后退 1。"
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

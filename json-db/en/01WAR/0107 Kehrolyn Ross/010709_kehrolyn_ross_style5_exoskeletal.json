@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e539e7f",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Morph: Exoskeleton. Armor 2. You cannot be Pushed or Pulled",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "edbe69a",
    "timing": "Hit",
    "condition": "the Opponent did not move last beat",
    "effect": "+4 Power and Stun the Opponent.",

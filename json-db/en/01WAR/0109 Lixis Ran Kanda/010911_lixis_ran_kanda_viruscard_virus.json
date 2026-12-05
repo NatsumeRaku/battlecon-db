@@ -8,6 +8,7 @@
  "flavor": "“How's my latest formula?”",
  "effects": [
   {
+   "eid": "efc3d4b",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "+3 Priority if the Opponent has 1 life. Otherwise, Chip 2",

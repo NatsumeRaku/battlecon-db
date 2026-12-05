@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2ce7fc",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1~2",
    "text": "<g-b>Start:</g-b> Retreat 1~2."
   },
   {
+   "eid": "e5eafda",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to the Shadow's space",

@@ -12,6 +12,7 @@
  "flavor": "“Avenlia, hear my prayer.”",
  "effects": [
   {
+   "eid": "e4b9d65",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 2 Trance to Level Up",

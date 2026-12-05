@@ -14,6 +14,7 @@
  "flavor": "If one is good...",
  "effects": [
   {
+   "eid": "ef881f1",
    "timing": "Hit",
    "condition": "",
    "effect": "Perform 1-2 Hit, Damage, or After Triggers from among Styles and Bases in your Discard Piles",

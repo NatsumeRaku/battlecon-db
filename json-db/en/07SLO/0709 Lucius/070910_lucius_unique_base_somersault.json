@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "eea2aea",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1-2 if you have 2+ active Shackles. Otherwise, Advance or Retreat 1",

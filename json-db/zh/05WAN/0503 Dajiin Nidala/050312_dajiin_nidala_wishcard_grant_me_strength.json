@@ -11,6 +11,7 @@
  "flavor": "「如此力量，足以倾覆帝国！」",
  "effects": [
   {
+   "eid": "efcdd45",
    "timing": "",
    "condition": "",
    "effect": "+4 Power",

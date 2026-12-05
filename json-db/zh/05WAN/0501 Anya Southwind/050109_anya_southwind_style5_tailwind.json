@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "you moved",
    "effect": "+2 Power",
    "text": "<r-b>命中，你已移动：</r-b><i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

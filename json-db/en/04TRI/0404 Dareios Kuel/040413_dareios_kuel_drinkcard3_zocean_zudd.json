@@ -8,18 +8,21 @@
  "flavor": "“Perception is just a matter of perspective.”",
  "effects": [
   {
+   "eid": "e402775",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Range",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Range</i-sb>, <i-sb>+1 Power</i-sb>"
   },
   {
+   "eid": "e22ba7d",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Range</i-sb>, <i-sb>+1 Power</i-sb>"
   },
   {
+   "eid": "ebd3164",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 2",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e5a76b2",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Priority per held Curse",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Priority</i-sb> per held <i-sb>Curse</i-sb>."
   },
   {
+   "eid": "e576b99",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1-3. -1 Power per space pulled",

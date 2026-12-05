@@ -11,6 +11,7 @@
  "flavor": "「我敢吗？我的生命是否已沦为一件武器？」",
  "effects": [
   {
+   "eid": "ee004cb",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 5",

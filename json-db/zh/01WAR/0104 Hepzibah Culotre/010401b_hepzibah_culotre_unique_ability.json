@@ -10,12 +10,14 @@
  "mechanic_summary": "Hepzibah has 5 Pact Cards. She can spend life each turn to gain their benefits. While they are powerful, she must be careful to keep an eye on her life as missing attacks can be costly.",
  "effects": [
   {
+   "eid": "eafbc6d",
    "timing": "Setup",
    "condition": "",
    "effect": "5 inactive Pacts",
    "text": "<b>初始设置：</b>你拥有 5 个未激活的契约。"
   },
   {
+   "eid": "e6e48c6",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 1 life to activate a Pact",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e47b1af",
    "timing": "Recycle",
    "condition": "",
    "effect": "Deactivate all Pacts",

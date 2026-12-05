@@ -12,6 +12,7 @@
  },
  "effects": [
   {
+   "eid": "ea237ed",
    "timing": "Reveal",
    "condition": "",
    "effect": "If your Discard Pile 2 has one or more Recursions, exactly 1 Style, and exactly 1 Base that does not have a Range of N/A, swap your set Attack with that Attack",

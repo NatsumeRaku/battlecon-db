@@ -17,18 +17,21 @@
  "flavor": "「神圣的暮光在召唤你的灵魂！」",
  "effects": [
   {
+   "eid": "ea1c963",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>护甲 3</b>，<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>护甲 3</b>，<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e42960c",
    "timing": "After",
    "condition": "",
    "effect": "Advance 1-6",

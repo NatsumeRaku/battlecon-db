@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ed77e42",
    "timing": "",
    "condition": "",
    "effect": "Next beat, when you set a Trap, you may set one additional Trap.",

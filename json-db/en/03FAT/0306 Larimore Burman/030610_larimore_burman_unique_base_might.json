@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e935055",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Firepower for +1 Power each",
    "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Firepower</i-sb> for <i-sb>+1 Power</i-sb> each."
   },
   {
+   "eid": "e02aa78",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",

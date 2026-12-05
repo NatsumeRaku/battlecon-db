@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e43da91",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "+2 Power",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea83134",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power per Thorn depleted this beat",
    "text": "<gy-b>展示：</gy-b>本回合每消耗 1 个<i-sb>毒刺</i-sb>就<i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "e3608c6",
    "timing": "Start",
    "condition": "",
    "effect": "Pull 1",

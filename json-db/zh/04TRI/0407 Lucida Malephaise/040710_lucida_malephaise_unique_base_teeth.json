@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec9582d",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Rend, then flip it to its Consume side",

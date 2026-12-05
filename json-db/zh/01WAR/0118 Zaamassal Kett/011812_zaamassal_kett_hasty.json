@@ -13,6 +13,7 @@
  "flavor": "「你已处下风，但此刻已无退路！」",
  "effects": [
   {
+   "eid": "e01bb96",
    "timing": "Ongoing",
    "condition": "",
    "effect": "(You have a tiebreaker.)",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eee6582",
    "timing": "Whenever",
    "condition": "the Opponent enters a space adjacent to you",
    "effect": "Chip 2",
    "text": "Whenever the Opponent enters a space adjacent to you, <b>Chip 2</b>."
   },
   {
+   "eid": "ee00b5e",
    "timing": "Hit",
    "condition": "1 Shadowstep held",
    "effect": "Avoid the Opponent's attacks",

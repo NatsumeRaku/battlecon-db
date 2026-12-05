@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e28b896",
    "timing": "Start",
    "condition": "",
    "effect": "Close 6, Advance 1, Retreat 0-1",
    "text": "<g-b>Start:</g-b> Close 6, Advance 1, Retreat 0-1."
   },
   {
+   "eid": "e82ae4f",
    "timing": "Hit",
    "condition": "Ice",
    "effect": "+1 Power",
    "text": "<r-b>Hit, Ice:</r-b> <i-sb>+1 Power</i-sb>."
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "Steam",
    "effect": "Push 1-2",

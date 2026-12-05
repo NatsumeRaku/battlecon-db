@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e144dee",
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (opponents ignore your Guard and Armor)",
    "text": "<i>Vulnerable</i> (opponents ignore your Guard and Armor)"
   },
   {
+   "eid": "e495cfe",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1–3, as far as possible in the chosen direction",

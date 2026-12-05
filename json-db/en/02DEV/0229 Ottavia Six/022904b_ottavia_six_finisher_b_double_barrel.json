@@ -14,12 +14,14 @@
  "flavor": "“Activating T.O. Visor Mod, forward offset at 0.1 seconds.”",
  "effects": [
   {
+   "eid": "e67911e",
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible",
    "text": "<r-b>Hit:</r-b> Push as far as possible."
   },
   {
+   "eid": "edf9862",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, you may specify two consecutive numbers for your Target Lock",

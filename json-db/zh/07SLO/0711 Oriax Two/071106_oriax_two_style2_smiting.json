@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e80db50",
    "timing": "Before",
    "condition": "1+ active Deity",
    "effect": "-2 Power",

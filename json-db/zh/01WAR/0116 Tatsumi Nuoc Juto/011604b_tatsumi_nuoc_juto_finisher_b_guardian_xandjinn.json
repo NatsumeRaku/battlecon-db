@@ -17,12 +17,14 @@
  "flavor": "「自浪中升起吧，赞金！」",
  "effects": [
   {
+   "eid": "e0de8ae",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard, Check Range from Juto (this attack does not hit if Juto is not in the arena)",
    "text": "无视韧性，从<i-sb>朱托</i-sb>处计算距离（若<i-sb>朱托</i-sb>不在竞技场上，此攻击不命中）。"
   },
   {
+   "eid": "e5e2eb9",
    "timing": "Hit",
    "condition": "",
    "effect": "Shift Juto 1-6",

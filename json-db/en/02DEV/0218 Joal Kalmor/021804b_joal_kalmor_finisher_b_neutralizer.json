@@ -14,6 +14,7 @@
  "flavor": "\"I just need an opening.\"",
  "effects": [
   {
+   "eid": "e201de3",
    "timing": "Reveal",
    "condition": "Range 1",
    "effect": "The Opponent cannot Advance or Retreat",

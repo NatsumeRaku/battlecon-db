@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e4c9b66",
    "timing": "Start",
    "condition": "Δ = 0",
    "effect": "The Opponent cannot Advance past you",
    "text": "<g-b>Start, Δ = 0:</g-b> The Opponent cannot Advance past you."
   },
   {
+   "eid": "e3fc798",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Suffer Chip 3",
    "text": "<g-b>Start, Δ ≥ 3:</g-b> Suffer <i-sb>Chip 3</i-sb>."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "Δ ≤ 1",
    "effect": "Advance or Retreat 1",

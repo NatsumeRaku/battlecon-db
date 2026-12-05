@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2",
    "text": "<r-b>Hit:</r-b> <b>Armor 2</b>."
   },
   {
+   "eid": "e7ce5d0",
    "timing": "Damage",
    "condition": "",
    "effect": "Push or Pull 1–2",

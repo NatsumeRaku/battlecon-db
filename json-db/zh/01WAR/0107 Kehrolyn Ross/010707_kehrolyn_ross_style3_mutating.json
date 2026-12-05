@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e36eaa2",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Morph: Mutated",
    "text": "<i-sb>变身</i-sb>：<i-sb>变异体</i-sb>。"
   },
   {
+   "eid": "eb8811f",
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the stats and effects of your active Morph again. Suffer Chip 1",

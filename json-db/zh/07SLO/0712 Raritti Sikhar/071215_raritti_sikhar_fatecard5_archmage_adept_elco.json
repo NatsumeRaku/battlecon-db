@@ -11,6 +11,7 @@
  "flavor": "「看啊！一种更为神秘的力量！」",
  "effects": [
   {
+   "eid": "ea00f32",
    "timing": "",
    "condition": "",
    "effect": "+2 Priority next beat per adjacent active Fate",

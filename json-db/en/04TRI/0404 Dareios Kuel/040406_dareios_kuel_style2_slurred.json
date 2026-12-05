@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
   },
   {
+   "eid": "e6a409b",
    "timing": "Hit",
    "condition": "1+ active Drinks",
    "effect": "Push or Pull 1. Perform this effect an additional time per active Drink",

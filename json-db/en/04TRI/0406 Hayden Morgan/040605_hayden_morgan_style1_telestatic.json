@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e7e0a15",
    "timing": "Before",
    "condition": "",
    "effect": "Spend 2 Control for +1~2 Range",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "ea9af16",
    "timing": "Hit",
    "condition": "Range 1~2",
    "effect": "Spend 2 Fury. If you did, the Opponent discards a Style",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>Before:</bl-b> Advance 1."
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",

@@ -14,12 +14,14 @@
  "flavor": "\"Don't worry about a thing— I always bring a backup.\"",
  "effects": [
   {
+   "eid": "e27ac82",
    "timing": "",
    "condition": "",
    "effect": "Your Artifacts cannot be deactivated",
    "text": "Your <i-sb>Artifacts</i-sb> cannot be deactivated."
   },
   {
+   "eid": "eba8fb2",
    "timing": "Start",
    "condition": "",
    "effect": "Activate 3 Artifacts. Perform the Overcharge trigger on one of these",

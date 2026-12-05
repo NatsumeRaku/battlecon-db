@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e8e7c07",
    "timing": "Ongoing",
    "condition": "",
    "effect": "+1 Power for each Vulnerable.",

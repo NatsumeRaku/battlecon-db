@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e7d830a",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent gains Stun Immunity",
    "text": "<r-b>命中：</r-b>对手获得 <b>眩晕免疫</b>。"
   },
   {
+   "eid": "eb36949",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1",

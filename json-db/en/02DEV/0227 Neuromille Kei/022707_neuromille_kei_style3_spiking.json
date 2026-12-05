@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ee19df0",
    "timing": "Hit",
    "condition": "",
    "effect": "Place 1 or 2 Gel into different spaces behind the Opponent for +1 Power each",

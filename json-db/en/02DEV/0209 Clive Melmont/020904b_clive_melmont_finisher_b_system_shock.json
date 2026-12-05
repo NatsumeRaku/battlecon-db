@@ -14,12 +14,14 @@
  "flavor": "\"Ummm... maybe it's time for Plan B...\"",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>"
   },
   {
+   "eid": "e18f3e1",
    "timing": "Start",
    "condition": "no Modules in play",
    "effect": "+5 Power",

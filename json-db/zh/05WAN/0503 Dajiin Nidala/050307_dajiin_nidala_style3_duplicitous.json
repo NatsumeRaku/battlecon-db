@@ -16,24 +16,28 @@
  },
  "effects": [
   {
+   "eid": "ec6344f",
    "timing": "Reveal",
    "condition": "Wish anted",
    "effect": "Stun Immunity",
    "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b><b>眩晕免疫</b>与<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "Wish anted",
    "effect": "+2 Power",
    "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b><b>眩晕免疫</b>与<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e0247b9",
    "timing": "Reveal",
    "condition": "Powerless",
    "effect": "+3 Guard",
    "text": "<gy-b>展示，<i-sb>无力</i-sb>：</gy-b><i-sb>+3 韧性</i-sb>。"
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

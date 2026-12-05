@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e36d4c5",
    "timing": "Reveal",
    "condition": "Elemental",
    "effect": "+0~1 Range",
    "text": "<gy-b>Reveal, Elemental:</gy-b> <i-sb>+0~1 Range</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "Elemental",
    "effect": "+1 Priority",
    "text": "<gy-b>Reveal, Elemental:</gy-b> <i-sb>+0~1 Range</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "Human",
    "effect": "Advance or Retreat 1-2",

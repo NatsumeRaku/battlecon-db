@@ -14,12 +14,14 @@
  "flavor": "\"Sometimes, one step back is two steps forward.\"",
  "effects": [
   {
+   "eid": "eafb90a",
    "timing": "After",
    "condition": "",
    "effect": "Retreat as far as possible",
    "text": "<bl-b>After:</bl-b> Retreat as far as possible."
   },
   {
+   "eid": "e0832ad",
    "timing": "End",
    "condition": "",
    "effect": "Pick up all cards in your Discard Piles",

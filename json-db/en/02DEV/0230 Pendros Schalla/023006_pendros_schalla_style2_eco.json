@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-2",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "ebc4aa1",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Advance 1-2. Regain 1 life if you entered an Environment's space",

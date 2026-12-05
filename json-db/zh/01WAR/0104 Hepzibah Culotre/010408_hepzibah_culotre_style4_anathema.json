@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e421301",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power and +1 Priority per active Pact (max 3 each)",

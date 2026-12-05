@@ -10,12 +10,14 @@
  "mechanic_summary": "Larimore has 5 Firepower. He accumulates these by recharging during the Ante phase, and spends them later for powerful effects.",
  "effects": [
   {
+   "eid": "e46a12b",
    "timing": "Setup",
    "condition": "",
    "effect": "2 Firepower. Deplete the rest",
    "text": "<b>初始设置：</b>你拥有 <i-sb>2 火力</i-sb>。将其余的耗尽。"
   },
   {
+   "eid": "ed1dc3a",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Choose a number 1, 2, or 3. This number is your Charge",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "eafc2ea",
    "timing": "Reveal",
    "condition": "",
    "effect": "Gain a penalty based on your Charge: 1 Charge: 1 Priority. 2 Charge: -1 Power, -1 Priority. 3 Charge: -2 Power, -4 Priority, you cannot Advance, Retreat, Push, or Pull",
    "text": "<gy-b>展示：</gy-b>根据你的充能获得减值：充能 1：1 速度。充能 2：<i-sb>-1 威力</i-sb>，<i-sb>-1 速度</i-sb>。充能 3：<i-sb>-2 威力</i-sb>，<i-sb>-4 速度</i-sb>，你不能前进、后退、推动或拉动。"
   },
   {
+   "eid": "e2450ba",
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain Firepower equal to your Charge",

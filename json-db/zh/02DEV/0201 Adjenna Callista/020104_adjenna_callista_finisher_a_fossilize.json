@@ -17,18 +17,21 @@
  "flavor": "「加入我的收藏吧，凡人。」",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e0c4353",
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain a Petrify",
    "text": "<p-b>当</p-b>你受到伤害时， 你被命中时， 回收 1 个 <i><i-sb>晶化</i-sb></i>。"
   },
   {
+   "eid": "eb3108f",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power per held Petrify",

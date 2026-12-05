@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2e45ca",
    "timing": "Start",
    "condition": "",
    "effect": "Armor 1 per active Embellishment",
    "text": "<g-b>Start:</g-b> <b>Armor 1</b> per active <i-sb>Embellishment</i-sb>."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

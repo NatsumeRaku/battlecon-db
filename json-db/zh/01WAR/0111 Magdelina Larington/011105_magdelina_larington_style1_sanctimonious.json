@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e3d5a49",
    "timing": "Before",
    "condition": "",
    "effect": "+0~X Range, where X is half the number of held Trance (rounded up)",

@@ -10,12 +10,14 @@
  "mechanic_summary": "Merjoram has 2 distinct Tactics Cards, and she may use one secretly each beat. These cards provide her with benefits if she can predict the opponent's Power.",
  "effects": [
   {
+   "eid": "e9225dc",
    "timing": "Setup",
    "condition": "",
    "effect": "All Tactics in your hand",
    "text": "<b>初始设置：</b>你手牌中拥有所有战术牌。"
   },
   {
+   "eid": "e5774df",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Set one of your Tactics face-down with your attack pair. When revealing your attack, reveal your Tactics and perform its effects",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e67056e",
    "timing": "End",
    "condition": "",
    "effect": "Return any anted Tactics to your hand",
    "text": "<g-b>结束：</g-b>将任何已投注的战术牌返回你的手牌。"
   },
   {
+   "eid": "ec1c529",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Tactics in your hand or face-down Tactics",

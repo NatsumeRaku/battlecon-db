@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ebad135",
    "timing": "Start",
    "condition": "3+ Chaos",
    "effect": "+3 Guard",
    "text": "<g-b>Start, 3+ Chaos:</g-b> <i-sb>+3 Guard</i-sb>."
   },
   {
+   "eid": "e24e4c0",
    "timing": "Hit",
    "condition": "2+ Chaos",
    "effect": "Chip 2",
    "text": "<r-b>Hit, 2+ Chaos:</r-b> <b>Chip 2</b>."
   },
   {
+   "eid": "ed99e1f",
    "timing": "Hit",
    "condition": "5+ Chaos",
    "effect": "Ignore Guard",

@@ -8,6 +8,7 @@
  "flavor": "\"There is a power in this blood.\"",
  "effects": [
   {
+   "eid": "ea1437d",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 3",

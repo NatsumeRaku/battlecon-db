@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "ee62e1d",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Life",

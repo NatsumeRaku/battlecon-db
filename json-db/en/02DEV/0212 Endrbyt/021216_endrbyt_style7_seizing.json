@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e70c0f3",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 5 Energy. If you did, the Opponent cannot Advance or Retreat next beat",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "e96c95c",
    "timing": "After",
    "condition": "",
    "effect": "Spend 1 Energy to Advance or Retreat 1",

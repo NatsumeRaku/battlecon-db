@@ -10,12 +10,14 @@
  "mechanic_summary": "Kehrolyn's Styles have Morph triggers which apply to her next attack, making her attacks much more powerful than other fighters.",
  "effects": [
   {
+   "eid": "e1b9e77",
    "timing": "Setup",
    "condition": "",
    "effect": "After initial Discards are revealed, become the Morph listed on the Style in your Discard Pile 1 if it has a Morph. Otherwise, become Stable (in both cases, other Morphs remain inactive)",
    "text": "<b>初始设置：</b>在初始弃牌展示后，若你的弃牌堆 1 中的风格列有变身，则变为该变身。否则，变为稳定（两种情况下，其它变身保持未激活）。"
   },
   {
+   "eid": "edcfec4",
    "timing": "Recycle",
    "condition": "",
    "effect": "Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable",

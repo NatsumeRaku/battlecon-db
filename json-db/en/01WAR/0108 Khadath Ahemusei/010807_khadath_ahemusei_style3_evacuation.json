@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2034a3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Avoid attacks from Opponents on the Gate",
    "text": "Avoid attacks from Opponents on the <i-sb>Gate</i-sb>."
   },
   {
+   "eid": "ee1ba00",
    "timing": "Start",
    "condition": "",
    "effect": "Place the Gate in your space. Retreat 1",

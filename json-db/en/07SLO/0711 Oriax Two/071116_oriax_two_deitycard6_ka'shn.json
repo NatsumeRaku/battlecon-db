@@ -8,18 +8,21 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e22ba7d",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Priority",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "e40b9b9",
    "timing": "Reveal",
    "condition": "Desperation",
    "effect": "The Opponent discards a Style",

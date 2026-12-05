@@ -11,12 +11,14 @@
  "flavor": "「感觉不到疼痛！」",
  "effects": [
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 2",
    "text": "<gy-b>展示：</gy-b><b>护甲 2</b>。"
   },
   {
+   "eid": "e3be167",
    "timing": "Hit",
    "condition": "your Power is less than or equal to the Opponent's Guard",
    "effect": "Your Power becomes 0*",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e2ce7fc",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1~2",
    "text": "<g-b>开始：</g-b>后退 1~2。"
   },
   {
+   "eid": "e5eafda",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to the Shadow's space",

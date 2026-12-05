@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ea3c9d0",
    "timing": "When",
    "condition": "the opponent enters a space adjacent to you",
    "effect": "Regain a Thorn",
@@ -20,12 +21,14 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>"
   },
   {
+   "eid": "e329cc4",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",

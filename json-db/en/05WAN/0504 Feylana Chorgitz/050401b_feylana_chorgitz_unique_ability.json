@@ -7,12 +7,14 @@
  "mechanic_summary": "Feylana has a Geas Pile that can hold any number of Bases. By locking up her own Bases in this pile, she gains increased power.",
  "effects": [
   {
+   "eid": "e9538c1",
    "timing": "Setup",
    "condition": "",
    "effect": "Both Unique Bases begin in your hand. The Geas Pile is empty",
    "text": "<b>Setup:</b> Both Unique Bases begin in your hand. The <i-sb>Geas Pile</i-sb> is empty."
   },
   {
+   "eid": "ee63c43",
    "timing": "Ante",
    "condition": "Limited Ante",
    "effect": "Put a Base from your hand into the Geas Pile",
@@ -20,18 +22,21 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e19f29c",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Conviction: You have Conviction if the opponent's attack contains copy of a card in your Geas Pile",
    "text": "<i-sb>Conviction</i-sb>: You have <i-sb>Conviction</i-sb> if the opponent's attack contains copy of a card in your <i-sb>Geas Pile</i-sb>."
   },
   {
+   "eid": "e3a5ea5",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power per card in the Geas Pile",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Power</i-sb> per card in the <i-sb>Geas Pile</i-sb>."
   },
   {
+   "eid": "eb1d3a1",
    "timing": "End",
    "condition": "",
    "effect": "Spend 2 life to pick up all cards in the Geas Pile. Return any opponents' cards in your hand to their owners",

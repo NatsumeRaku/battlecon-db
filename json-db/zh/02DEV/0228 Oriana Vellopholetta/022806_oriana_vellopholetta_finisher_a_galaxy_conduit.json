@@ -17,12 +17,14 @@
  "flavor": "「看啊，我真正的形态！」",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>无视韧性</i-sb>"
   },
   {
+   "eid": "ebfd498",
    "timing": "After",
    "condition": "",
    "effect": "Regain all Magic",

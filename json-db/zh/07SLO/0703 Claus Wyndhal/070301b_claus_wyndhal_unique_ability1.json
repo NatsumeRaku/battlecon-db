@@ -10,12 +10,14 @@
  "mechanic_summary": "Claus moves quickly y around the arena, pushed along by his elemental companion Wyndhal. When Claus would move past his opponent, he can slam into them instead, pushing them back and causing damage.",
  "effects": [
   {
+   "eid": "e7fd3a3",
    "timing": "Setup",
    "condition": "",
    "effect": "No special rules",
    "text": "<b>初始设置：</b>无特殊规则。"
   },
   {
+   "eid": "ea60cdf",
    "timing": "Ongoing",
    "condition": "",
    "effect": "If you would Advance past the Opponent, instead you may end your movement adjacent to them (without Advancing past). Push 1 per point of movement you had remaining. Then, Chip 1 per space the Opponent moved due to the Push",

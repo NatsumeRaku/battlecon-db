@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ebb6fda",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Style",
    "text": "<r-b>Hit:</r-b> The Opponent discards a Style."
   },
   {
+   "eid": "ef0e77a",
    "timing": "After",
    "condition": "",
    "effect": "Activate Fates until you have 5 active Fates (do not perform their Flip Triggers)",

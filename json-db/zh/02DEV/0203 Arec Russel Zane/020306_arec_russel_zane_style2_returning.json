@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eb14454",
    "timing": "Start",
    "condition": "the Opponent's Base have the same name as yours",
    "effect": "+0~5 Range",
    "text": "<g-b>开始，对手的<i-sb>招式</i-sb>与你的同名：</g-b><i-sb>+0~5 距离</i-sb>。"
   },
   {
+   "eid": "e205113",
    "timing": "Recycle",
    "condition": "Range not N/A",
    "effect": "Pick up the Base paired with this attack",

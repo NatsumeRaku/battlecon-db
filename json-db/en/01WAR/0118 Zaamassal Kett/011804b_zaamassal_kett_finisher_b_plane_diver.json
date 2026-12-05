@@ -14,18 +14,21 @@
  "flavor": "\"My power is worlds beyond yours.\"",
  "effects": [
   {
+   "eid": "e816129",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to any space",
    "text": "Teleport to any space."
   },
   {
+   "eid": "e88d65e",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to any space. +1 Power per space between you and the Opponent",
    "text": "Teleport to any space. <i-sb>+1 Power</i-sb> per space between you and the Opponent."
   },
   {
+   "eid": "eaeb1b5",
    "timing": "After",
    "condition": "",
    "effect": "Become a Paradigm of your choice",

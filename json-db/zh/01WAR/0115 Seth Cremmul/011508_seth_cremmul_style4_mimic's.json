@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e5ab32c",
    "timing": "Whenever",
    "condition": "the Opponent would Advance",
    "effect": "Retreat the same distance first, as far as possible",
    "text": "每当对手将前进时，先后退相同距离，尽可能远。"
   },
   {
+   "eid": "e8e63ab",
    "timing": "Whenever",
    "condition": "the Opponent Retreats",
    "effect": "Advance the same distance",

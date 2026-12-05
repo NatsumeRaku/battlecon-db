@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e1f0cab",
    "timing": "Before",
    "condition": "",
    "effect": "Retreat 1-3.",
    "text": "<bl-b>前置：</bl-b>后退 1-3。"
   },
   {
+   "eid": "e2da1b0",
    "timing": "End",
    "condition": "your Armor was not fully consumed",
    "effect": "Next beat, you have Armor X; X = your Armor this beat (max 2).",

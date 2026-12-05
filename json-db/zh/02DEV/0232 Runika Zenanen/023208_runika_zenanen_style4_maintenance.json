@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e4765ca",
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "Armor 3",
    "text": "<g-b>展示，2+失效<i-sb>神器</i-sb>：</g-b><b>护甲 3</b>"
   },
   {
+   "eid": "eb5fb7b",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-2",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e27181b",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have +2 Power",
    "text": "<r-b>命中：</r-b>在下个回合中，你拥有 <i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "ed31c9f",
    "timing": "After",
    "condition": "",
    "effect": "Opponent stunned: Regain 2 life",

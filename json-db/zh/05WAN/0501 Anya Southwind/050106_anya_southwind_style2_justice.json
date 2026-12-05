@@ -16,24 +16,28 @@
  },
  "effects": [
   {
+   "eid": "e7285fa",
    "timing": "Reveal",
    "condition": "Flying",
    "effect": "+2 Priority",
    "text": "<p-b>展示，飞行：</p-b><i-sb>+2 速度</i-sb>。"
   },
   {
+   "eid": "e0247b9",
    "timing": "Reveal",
    "condition": "Grounded",
    "effect": "+3 Guard",
    "text": "<p-b>展示，地面：</p-b><i-sb>+3 韧性</i-sb>与<b>护甲 1</b>。"
   },
   {
+   "eid": "e77c453",
    "timing": "Reveal",
    "condition": "Grounded",
    "effect": "Armor 1",
    "text": "<p-b>展示，地面：</p-b><i-sb>+3 韧性</i-sb>与<b>护甲 1</b>。"
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",

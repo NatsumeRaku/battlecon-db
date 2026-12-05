@@ -7,12 +7,14 @@
  "mechanic_summary": "Voco has Zombie Markers. His attacks allow him to place Zombies onto the board, where he uses them to give his attacks increased range and power.",
  "effects": [
   {
+   "eid": "e1a8204",
    "timing": "Setup",
    "condition": "",
    "effect": "All Zombies are in your supply. You are Playing Solo",
    "text": "<b>Setup:</b> All <i-sb>Zombies</i-sb> are in your supply. You are Playing Solo."
   },
   {
+   "eid": "eaf30a9",
    "timing": "Ongoing",
    "condition": "",
    "effect": "(Each space can contain only one Zombie.)",

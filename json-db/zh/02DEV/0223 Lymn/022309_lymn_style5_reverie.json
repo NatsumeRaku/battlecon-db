@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e4c9b66",
    "timing": "Start",
    "condition": "Δ = 0",
    "effect": "The Opponent cannot Advance past you",
    "text": "<g-b>开始，Δ=0：</g-b>对手不能前进越过你。"
   },
   {
+   "eid": "e3fc798",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Suffer Chip 3",
    "text": "<g-b>开始，Δ≥3：</g-b>受到<i-sb>削命 3</i-sb>。"
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "Δ ≤ 1",
    "effect": "Advance or Retreat 1",

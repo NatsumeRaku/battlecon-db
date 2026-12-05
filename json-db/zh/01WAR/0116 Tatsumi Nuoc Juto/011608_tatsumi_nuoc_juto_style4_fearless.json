@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e25cead",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Check Range from Juto. (This attack cannot hit if Juto is not in the arena.)",
    "text": "从<i-sb>朱托</i-sb>处计算距离。<i>（若<i-sb>朱托</i-sb>不在竞技场上，此攻击不能命中。）</i>"
   },
   {
+   "eid": "efa70d3",
    "timing": "End",
    "condition": "",
    "effect": "Shift Juto to the edge of the arena behind the Opponent",

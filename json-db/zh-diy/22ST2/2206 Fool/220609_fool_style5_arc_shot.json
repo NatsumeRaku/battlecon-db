@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e053a81",
    "timing": "Ongoing",
    "condition": "",
    "effect": "This attack counts Range by crossing over the Opponent.",

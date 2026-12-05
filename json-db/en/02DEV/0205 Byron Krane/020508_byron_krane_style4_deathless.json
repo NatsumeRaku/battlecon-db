@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ee44192",
    "timing": "Whenever",
    "condition": "you would take more than 1 damage",
    "effect": "Take 1 damage instead",
@@ -20,6 +21,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "ee831f0",
    "timing": "Hit",
    "condition": "Range 4",
    "effect": "Push or Pull the opponent 1-3",

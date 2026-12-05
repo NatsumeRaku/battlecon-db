@@ -14,6 +14,7 @@
  "flavor": "\"I suppose we can begin the trial early.\"",
  "effects": [
   {
+   "eid": "e170791",
    "timing": "Hit",
    "condition": "",
    "effect": "Activate Virus",

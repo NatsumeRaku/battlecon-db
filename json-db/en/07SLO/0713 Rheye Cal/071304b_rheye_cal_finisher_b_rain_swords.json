@@ -14,6 +14,7 @@
  "flavor": "“No escape for the wicked...”",
  "effects": [
   {
+   "eid": "e31a0ea",
    "timing": "",
    "condition": "",
    "effect": "X is all spaces adjacent to two Talismans",

@@ -10,6 +10,7 @@
  "flavor": "\"Back off, I'm next! Let me at 'em! I've been waiting for this!\"",
  "effects": [
   {
+   "eid": "efa2b61",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Chip 1",

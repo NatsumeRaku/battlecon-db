@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e1e82a5",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 1 Recursion, placing it on Discard Pile 1",
    "text": "<r-b>Hit:</r-b> Regain <i-sb>1 Recursion</i-sb>, placing it on <i-sb>Discard Pile 1</i-sb>."
   },
   {
+   "eid": "e989ff2",
    "timing": "After",
    "condition": "",
    "effect": "Teleport to any space behind Opponent",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e68544d",
    "timing": "Before",
    "condition": "Powerless:",
    "effect": "Push 1",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "ec75c50",
    "timing": "Hit",
    "condition": "",
    "effect": "And the opponent regain 2 life",

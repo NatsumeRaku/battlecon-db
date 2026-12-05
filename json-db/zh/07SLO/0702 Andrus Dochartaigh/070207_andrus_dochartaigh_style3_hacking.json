@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ec80e6f",
    "timing": "Start",
    "condition": "",
    "effect": "+2 Guard per Blade anted",
    "text": "<g-b>开始：</g-b>每投注 1 把 <i-sb>刀刃</i-sb>就 <i-sb>+2 韧性</i-sb>。"
   },
   {
+   "eid": "eb5fb7b",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-2",

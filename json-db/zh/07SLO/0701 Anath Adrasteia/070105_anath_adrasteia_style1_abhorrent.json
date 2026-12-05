@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ece5445",
    "timing": "",
    "condition": "",
    "effect": "If you would be Pushed or Pulled, instead Chip 1 and prevent that movement",
    "text": "若你将被推动或拉动，改为 <i-sb>削命 1</i-sb> 并阻止该移动。"
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

@@ -17,18 +17,21 @@
  "flavor": "「要是哥哥能看到现在的我就好了！」",
  "effects": [
   {
+   "eid": "e22ba7d",
    "timing": "Reveal",
    "condition": "3+ Frost held",
    "effect": "+1 Power",
    "text": "<gy-b>展示，持有 3+ <i-sb>冻霜</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
   },
   {
+   "eid": "e7285fa",
    "timing": "Reveal",
    "condition": "3+ Frost held",
    "effect": "+2 Priority",
    "text": "<gy-b>展示，持有 3+ <i-sb>冻霜</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
   },
   {
+   "eid": "eda62ef",
    "timing": "Before",
    "condition": "",
    "effect": "Advance as far as possible. If you moved past the opponent, your Range becomes 1~6*",

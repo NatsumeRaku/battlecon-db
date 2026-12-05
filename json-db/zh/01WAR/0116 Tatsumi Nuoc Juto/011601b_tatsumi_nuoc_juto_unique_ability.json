@@ -10,18 +10,21 @@
  "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning.",
  "effects": [
   {
+   "eid": "e627e99",
    "timing": "Setup",
    "condition": "",
    "effect": "Place Juto in your space",
    "text": "<b>初始设置：</b>将<i-sb>朱托</i-sb>放置在你所在格。"
   },
   {
+   "eid": "ed5c8ce",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Tatsumi gains stats and effects passively based on Juto's positioning on the arena. · Behind Tatsumi: +0~1 Range, +1 Power. On Tatsumi's space: Armor 3. · Between Tatsumi and Opponent: +4 Guard. On or behind Opponent: +1 Priority",
    "text": "塔丝蜜根据<i-sb>朱托</i-sb>在竞技场上的位置被动获得数值与效果。· 在塔丝蜜后方：<i-sb>+0~1 距离</i-sb>，<i-sb>+1 威力</i-sb>。在塔丝蜜所在格：<b>护甲 3</b>。· 在塔丝蜜与对手之间：<i-sb>+4 韧性</i-sb>。在对手上或其后方：<i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "e7a93b4",
    "timing": "When",
    "condition": "you prevent damage using Armor",
    "effect": "Withdraw Juto",
@@ -29,6 +32,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e41c13a",
    "timing": "Ongoing",
    "condition": "",
    "effect": "(In Multiplayer, it is possible that Juto may provide multiple bonuses simultaneously.)",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ef5f83f",
    "timing": "Start",
    "condition": "Elemental",
    "effect": "+3 Power and suffer Chip 2",
    "text": "<g-b>Start, Elemental:</g-b> <i-sb>+3 Power</i-sb> and suffer <b>Chip 2</b>."
   },
   {
+   "eid": "ea8250e",
    "timing": "End",
    "condition": "Human",
    "effect": "Become Elemental",

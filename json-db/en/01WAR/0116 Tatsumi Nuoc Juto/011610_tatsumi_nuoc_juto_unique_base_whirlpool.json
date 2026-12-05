@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e05f4fc",
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1 towards Juto",
    "text": "<g-b>Start:</g-b> Push or Pull 1 towards <i-sb>Juto</i-sb>."
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",
@@ -26,6 +28,7 @@
    "optional": true
   },
   {
+   "eid": "eec2c81",
    "timing": "After",
    "condition": "",
    "effect": "Shift Juto 1-2",

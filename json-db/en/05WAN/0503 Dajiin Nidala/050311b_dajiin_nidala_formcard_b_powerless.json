@@ -7,12 +7,14 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e3306b0",
    "timing": "",
    "condition": "",
    "effect": "(The opponent cannot ante Wishes.)",
    "text": "(<i>The opponent cannot ante Wishes.</i>)"
   },
   {
+   "eid": "e51ad3e",
    "timing": "End",
    "condition": "",
    "effect": "If you have 4 or more active Wishes, become Empowered",

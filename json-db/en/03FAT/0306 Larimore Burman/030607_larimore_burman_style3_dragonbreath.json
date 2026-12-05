@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ee50a06",
    "timing": "Whenever",
    "condition": "The Opponent Advances",
    "effect": "Spend 2 Firepower to Chip 2",
    "text": "<p-b>When</p-b> the Opponent Advances, you may spend <i-sb>2 Firepower</i-sb> to <b>Chip 2</b>."
   },
   {
+   "eid": "eaff316",
    "timing": "Reveal",
    "condition": "",
    "effect": "-X Guard, where X is your Charge",
    "text": "<gy-b>Reveal:</gy-b> -X Guard, where X is your <i-sb>Charge</i-sb>."
   },
   {
+   "eid": "e8a91ed",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1~2",

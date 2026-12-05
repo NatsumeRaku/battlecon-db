@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e69971d",
    "timing": "After",
    "condition": "",
    "effect": "Opponent stunned: Chip 2",

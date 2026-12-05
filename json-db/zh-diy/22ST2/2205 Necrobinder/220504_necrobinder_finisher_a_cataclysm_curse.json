@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e06a481",
    "timing": "Start",
    "condition": "",
    "effect": "+X Power; X = your Doom.",
    "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>厄运</i-sb>数。"
   },
   {
+   "eid": "e463fac",
    "timing": "Hit",
    "condition": "",
    "effect": "Consume all your Doom.",

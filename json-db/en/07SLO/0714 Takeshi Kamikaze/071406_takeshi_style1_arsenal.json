@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e79a752",
    "timing": "Start",
    "condition": "",
    "effect": "Activate a Weapon (you can have more than one active Weapon)",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "ed5011f",
    "timing": "End",
    "condition": "2+ active Weapons",
    "effect": "Trash an active Weapon",

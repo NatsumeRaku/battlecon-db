@@ -17,12 +17,14 @@
  "flavor": "「是时候兑现了！」",
  "effects": [
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",
    "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
+   "eid": "e81a9f3",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Gold. +1 Power per Gold you have",

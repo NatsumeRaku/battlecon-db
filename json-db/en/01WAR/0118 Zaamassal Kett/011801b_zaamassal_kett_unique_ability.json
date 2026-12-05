@@ -7,12 +7,14 @@
  "mechanic_summary": "Zaamassal has 5 Paradigm Cards. His active Paradigm gives him bonuses, but he loses it if he is stunned.",
  "effects": [
   {
+   "eid": "e0a9b73",
    "timing": "Setup",
    "condition": "",
    "effect": "Are Tranquil (other Paradigms remain inactive). Gate Opened is inactive",
    "text": "<b>Setup:</b> You are Tranquil (other Paradigms remain inactive). <i-sb>Gate</i-sb> Opened is inactive."
   },
   {
+   "eid": "e3c0b68",
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Become Tranquil",

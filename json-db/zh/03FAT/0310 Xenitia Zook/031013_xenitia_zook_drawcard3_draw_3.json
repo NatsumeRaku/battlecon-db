@@ -11,6 +11,7 @@
  "flavor": "「这血中蕴藏着力量。」",
  "effects": [
   {
+   "eid": "ea1437d",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 3",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea7b929",
    "timing": "",
    "condition": "",
    "effect": "This attack's Range is 1~5 and is not modified by any other effect or your Style",
    "text": "This attack's Range is 1~5 and is not modified by any other effect or your Style."
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

@@ -13,6 +13,7 @@
  "flavor": "\"This seems like a great idea!\"",
  "effects": [
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

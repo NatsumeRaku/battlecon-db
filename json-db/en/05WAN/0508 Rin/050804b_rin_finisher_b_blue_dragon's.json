@@ -14,18 +14,21 @@
  "flavor": "If only big brother could see me now!",
  "effects": [
   {
+   "eid": "e22ba7d",
    "timing": "Reveal",
    "condition": "3+ Frost held",
    "effect": "+1 Power",
    "text": "<gy-b>Reveal, 3+ <i-sb>Frost</i-sb> held:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
   },
   {
+   "eid": "e7285fa",
    "timing": "Reveal",
    "condition": "3+ Frost held",
    "effect": "+2 Priority",
    "text": "<gy-b>Reveal, 3+ <i-sb>Frost</i-sb> held:</gy-b> <i-sb>+1 Power</i-sb> and <i-sb>+2 Priority</i-sb>."
   },
   {
+   "eid": "eda62ef",
    "timing": "Before",
    "condition": "",
    "effect": "Advance as far as possible. If you moved past the opponent, your Range becomes 1~6*",

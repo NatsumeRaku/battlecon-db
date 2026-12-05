@@ -10,12 +10,14 @@
  "mechanic_summary": "Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life.",
  "effects": [
   {
+   "eid": "e0e576d",
    "timing": "Setup",
    "condition": "",
    "effect": "All Stims are inactive",
    "text": "<b>初始设置：</b>所有刺激剂处于失效状态。"
   },
   {
+   "eid": "e91dead",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Stim. Perform the Rush trigger on that Stim",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e1d4b48",
    "timing": "End",
    "condition": "",
    "effect": "Perform the Sustain trigger on each active Stim",

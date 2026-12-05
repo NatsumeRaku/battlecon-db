@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ef0abba",
    "timing": "",
    "condition": "",
    "effect": "Next beat, Ignore Guard.",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e43da91",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "+2 Power",
    "text": "<bl-b>前置，对手移动过：</bl-b><i-sb>+2 威力</i-sb>并回复 1 生命。"
   },
   {
+   "eid": "e443612",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Regain 1 life",

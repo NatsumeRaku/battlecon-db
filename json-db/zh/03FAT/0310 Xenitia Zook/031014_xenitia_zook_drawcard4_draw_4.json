@@ -11,6 +11,7 @@
  "flavor": "「欲得大能，须付更大的牺牲……」",
  "effects": [
   {
+   "eid": "e38a8d5",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 4",

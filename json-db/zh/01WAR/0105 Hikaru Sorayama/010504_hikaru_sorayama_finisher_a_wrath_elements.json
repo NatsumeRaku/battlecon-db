@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ea4b27b",
    "timing": "Reveal",
    "condition": "",
    "effect": "Use all Elements",

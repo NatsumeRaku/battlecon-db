@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ebb6fda",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Style",
    "text": "<r-b>命中：</r-b>对手弃掉 1 张风格。"
   },
   {
+   "eid": "ef0e77a",
    "timing": "After",
    "condition": "",
    "effect": "Activate Fates until you have 5 active Fates (do not perform their Flip Triggers)",

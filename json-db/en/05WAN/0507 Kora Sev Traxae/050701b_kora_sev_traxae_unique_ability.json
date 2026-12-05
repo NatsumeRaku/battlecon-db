@@ -7,24 +7,28 @@
  "mechanic_summary": "Kora has 3 Thorn Counters. When she hits an opponent, she gains a Thorn which deals damage over time. The opponent can remove her thorns, but at a cost to their hand.",
  "effects": [
   {
+   "eid": "e808393",
    "timing": "Setup",
    "condition": "",
    "effect": "All Thorns are depleted",
    "text": "<b>Setup:</b> All <i-sb>Thorns</i-sb> are depleted."
   },
   {
+   "eid": "e3f3ac8",
    "timing": "Ongoing",
    "condition": "",
    "effect": "[Opponent] Limited Ante: Deplete all Thorns in Kora's supply. Discard a Style (it goes to your discard pile alongside your attack pair during Recycle)",
    "text": "[Opponent] Limited Ante: Deplete all <i-sb>Thorns</i-sb> in Kora's supply. Discard a Style (it goes to your discard pile alongside your attack pair during Recycle)."
   },
   {
+   "eid": "e97a8f1",
    "timing": "Start",
    "condition": "",
    "effect": "Chip 1 per Thorn in your supply",
    "text": "<g-b>Start:</g-b> <b>Chip 1</b> per <i-sb>Thorn</i-sb> in your supply."
   },
   {
+   "eid": "ee370df",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Thorn",

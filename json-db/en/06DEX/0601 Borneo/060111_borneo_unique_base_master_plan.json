@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>."
   },
   {
+   "eid": "e38c9e9",
    "timing": "Before",
    "condition": "Opponent moved",
    "effect": "Your Range becomes 1~6*",

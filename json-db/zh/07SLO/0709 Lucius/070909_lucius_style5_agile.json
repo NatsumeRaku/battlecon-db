@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e5f4c2a",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 2~3",
    "text": "回避距离 2~3 的攻击。"
   },
   {
+   "eid": "e098dc7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ef92174",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, X is on the Staff",
    "text": "<b>眩晕免疫</b>，X 位于<i-sb>法杖</i-sb>上。"
   },
   {
+   "eid": "ed742b8",
    "timing": "Start",
    "condition": "",
    "effect": "Place the Staff in any space",

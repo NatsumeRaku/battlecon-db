@@ -16,12 +16,14 @@
  "flavor": "「我从火焰中重生！」",
  "effects": [
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 2",
    "text": "<gy-b>展示：</gy-b><b>护甲 2</b>。"
   },
   {
+   "eid": "e0eb6bf",
    "timing": "End",
    "condition": "",
    "effect": "Suffer Chip 2",

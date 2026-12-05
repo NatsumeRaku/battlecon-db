@@ -14,12 +14,14 @@
  "flavor": "Such a frail and ill-considered desire.",
  "effects": [
   {
+   "eid": "e529873",
    "timing": "Reveal",
    "condition": "Wish anted",
    "effect": "Stun Immunity. Your life cannot fall below 1",
    "text": "<p-b>Reveal, Wish anted:</p-b> <b>Stun Immunity</b>. Your life cannot fall below <i-sb>1</i-sb>."
   },
   {
+   "eid": "e28090f",
    "timing": "Reveal",
    "condition": "Powerless",
    "effect": "+4 Priority",

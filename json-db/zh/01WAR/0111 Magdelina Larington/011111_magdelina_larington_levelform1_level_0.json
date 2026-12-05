@@ -15,6 +15,7 @@
  "flavor": "「阿文莉娅，聆听我的祈祷。」",
  "effects": [
   {
+   "eid": "e4b9d65",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 2 Trance to Level Up",

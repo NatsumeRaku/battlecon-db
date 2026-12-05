@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e119bc2",
    "timing": "Hit",
    "condition": "",
    "effect": "Put any cards in the Opponent's Discard Pile 2 into their Discard Pile 1 (they cycle as normal)",
    "text": "<r-b>命中：</r-b>将对手<i-sb>弃牌堆 2</i-sb> 中的任意卡牌放入其<i-sb>弃牌堆 1</i-sb>（它们照常循环）。"
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

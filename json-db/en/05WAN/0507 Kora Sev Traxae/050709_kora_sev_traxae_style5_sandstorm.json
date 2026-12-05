@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e0e9b4d",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per Thorn depleted this beat",
    "text": "<gy-b>Reveal:</gy-b> <b>Armor 1</b> per <i-sb>Thorn</i-sb> depleted this beat."
   },
   {
+   "eid": "e605132",
    "timing": "After",
    "condition": "",
    "effect": "Teleport to any space",

@@ -10,18 +10,21 @@
  "mechanic_summary": "and taking damage, she generates Blood, which is used to summon Familiars.",
  "effects": [
   {
+   "eid": "ef5d4ca",
    "timing": "Setup",
    "condition": "",
    "effect": "Borneo is active. Other Familiars are inactive",
    "text": "<b>初始设置：</b>灵牧生效。其余使魔处于失效状态。"
   },
   {
+   "eid": "e59b0eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Blood: Your Blood is equal to the damage you dealt during this beat (it re sets to 0 after Recycle)",
    "text": "鲜血：你的鲜血等于你本回合造成的伤害（在循环后重置为 0）。"
   },
   {
+   "eid": "eac78c8",
    "timing": "End",
    "condition": "",
    "effect": "Spend any amount of life to increase your Blood by that amount. Then activate a Familiar with a Blood Cost equal to or lower than your Blood",

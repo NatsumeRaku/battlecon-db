@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "ee237d3",
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "Stun Immunity",
    "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <b>Stun Immunity</b>, <i-sb>+2 Power</i-sb>, and the Opponent becomes Active Player."
   },
   {
+   "eid": "e05d85c",
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "+2 Power",
    "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <b>Stun Immunity</b>, <i-sb>+2 Power</i-sb>, and the Opponent becomes Active Player."
   },
   {
+   "eid": "e87a5d8",
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "Opponent becomes Active Player",
    "text": "<g-b>Start, the Opponent's Base has the same name as yours:</g-b> <b>Stun Immunity</b>, <i-sb>+2 Power</i-sb>, and the Opponent becomes Active Player."
   },
   {
+   "eid": "ecbb3ac",
    "timing": "End",
    "condition": "Reactive Player",
    "effect": "Regain Mirror",

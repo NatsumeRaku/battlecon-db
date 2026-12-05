@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "edba6b9",
    "timing": "Ongoing",
    "condition": "",
    "effect": "回避距离 1~2 的攻击。若回避成功:获得 1 归刃。",

@@ -17,12 +17,14 @@
  "flavor": "黄金之翼载正义飞翔，影落之时，风暴高歌！",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>"
   },
   {
+   "eid": "e72b029",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 0-3",

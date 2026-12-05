@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>"
   },
   {
+   "eid": "ed7eda1",
    "timing": "Before",
    "condition": "",
    "effect": "Regain 1 Growth and perform your Plane's Rift trigger",

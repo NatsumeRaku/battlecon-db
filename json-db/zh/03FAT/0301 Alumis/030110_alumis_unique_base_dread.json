@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eeee7d4",
    "timing": "",
    "condition": "",
    "effect": "X is all spaces between you and the Shadow (but not the Shadow's space)",
    "text": "X 是你与<i-sb>暗影</i-sb>之间的所有格子（不含<i-sb>暗影</i-sb>所在格）。"
   },
   {
+   "eid": "e329cc4",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1",

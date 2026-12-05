@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e7285fa",
    "timing": "Reveal",
    "condition": "you are on the Staff",
    "effect": "+2 Priority",
    "text": "<gy-b>Reveal, you are on the <i-sb>Staff</i-sb>:</gy-b> <i-sb>+2 Priority</i-sb>."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

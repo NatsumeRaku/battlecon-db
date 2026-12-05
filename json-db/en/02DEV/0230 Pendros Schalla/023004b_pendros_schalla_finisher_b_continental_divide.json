@@ -14,12 +14,14 @@
  "flavor": "\"Let me break this down for you.\"",
  "effects": [
   {
+   "eid": "e91e016",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at range 1",
    "text": "Avoid attacks at range 1."
   },
   {
+   "eid": "e1629a0",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Push 1-6",

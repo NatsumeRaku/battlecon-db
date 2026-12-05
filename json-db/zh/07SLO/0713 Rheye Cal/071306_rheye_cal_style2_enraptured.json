@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e3608c6",
    "timing": "Start",
    "condition": "",
    "effect": "Pull 1",
    "text": "<g-b>开始：</g-b>拉动 1。"
   },
   {
+   "eid": "ede4096",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 3",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eccb8b4",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Avoid attacks from Opponents on the opposite side of the Gate",
    "text": "Avoid attacks from Opponents on the opposite side of the <i-sb>Gate</i-sb>."
   },
   {
+   "eid": "e5f6388",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space. Shift the Gate 0-6",

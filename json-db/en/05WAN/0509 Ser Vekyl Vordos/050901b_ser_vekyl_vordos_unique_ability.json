@@ -7,12 +7,14 @@
  "mechanic_summary": "Vekyl has 3 Wisps, which begin the duel in his supply. He places these each beat, and they chase down opponents to inflict damage.",
  "effects": [
   {
+   "eid": "eb10dde",
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Wisp on the center of the arena. The remaining Wisps are in your supply",
    "text": "<b>Setup:</b> Place a <i-sb>Wisp</i-sb> on the center of the arena. The remaining <i-sb>Wisps</i-sb> are in your supply."
   },
   {
+   "eid": "e745238",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place a Wisp on or adjacent to you (a space cannot ever contain more than 1 Wisp)",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "eeb0c9b",
    "timing": "End",
    "condition": "",
    "effect": "Withdraw a Wisp on an opponent for Chip 1. Starting with the Wisp nearest to the opponent, shift each Wisp 1 towards the opponent, but not onto another Wisp",

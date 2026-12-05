@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e9da54a",
    "timing": "Reveal",
    "condition": "",
    "effect": "Regain a Threat",
    "text": "<gy-b>Reveal:</gy-b> Regain a <i-sb>Threat</i-sb>."
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",

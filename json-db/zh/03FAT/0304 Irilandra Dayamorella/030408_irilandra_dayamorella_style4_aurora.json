@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e316d2b",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Base",

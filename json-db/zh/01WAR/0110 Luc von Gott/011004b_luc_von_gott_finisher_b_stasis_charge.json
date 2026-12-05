@@ -17,6 +17,7 @@
  "flavor": "「静滞力场，启动！」",
  "effects": [
   {
+   "eid": "ed34595",
    "timing": "Whenever",
    "condition": "the Opponent would perform a trigger",
    "effect": "Prevent that trigger and regain a Time",

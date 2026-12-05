@@ -17,6 +17,7 @@
  "flavor": "「现在你在我的世界里了。」",
  "effects": [
   {
+   "eid": "e1c3cf7",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to any space. Push or Pull 0-6. Place the Gate on any space",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",
    "text": "<r-b>命中：</r-b>推动或拉动 1。"
   },
   {
+   "eid": "eab68e7",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat as far as possible",

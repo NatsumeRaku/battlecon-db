@@ -17,6 +17,7 @@
  "flavor": "「让我们看看 2 号门后面是什么……」",
  "effects": [
   {
+   "eid": "e7ff453",
    "timing": "Whenever",
    "condition": "you Spring a Trap",
    "effect": "Inflict 6 damage and avoid attacks",
@@ -24,6 +25,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e2680c9",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space",

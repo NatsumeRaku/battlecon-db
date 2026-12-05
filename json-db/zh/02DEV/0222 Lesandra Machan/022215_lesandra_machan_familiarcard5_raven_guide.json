@@ -11,12 +11,14 @@
  "flavor": "「我在此召唤你，既是仆从又是秘法之主的向导！」",
  "effects": [
   {
+   "eid": "efa2b61",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Chip 1",
    "text": "<bl-b>后置，距离 1-2：</bl-b>削命 1。"
   },
   {
+   "eid": "e1d9d79",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for +4 Priority",

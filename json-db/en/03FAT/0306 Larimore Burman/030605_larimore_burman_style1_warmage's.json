@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e1581be",
    "timing": "Start",
    "condition": "Range 1",
    "effect": "Spend any amount of Firepower for Push 1 each",
    "text": "<g-b>Start, Range 1:</g-b> Spend any amount of <i-sb>Firepower</i-sb> for Push 1 each."
   },
   {
+   "eid": "e593ea5",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Firepower for Pull 1 each",

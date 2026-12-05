@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e289272",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-3, as far as possible. Next beat, you have \"Before: Advance 1-2.\"",
    "text": "<r-b>Hit:</r-b> Push 1-3, as far as possible. Next beat, you have \"Before: Advance 1-2.\""
   },
   {
+   "eid": "e90cb40",
    "timing": "End",
    "condition": "Range 4+:",
    "effect": "Advance 1-2",

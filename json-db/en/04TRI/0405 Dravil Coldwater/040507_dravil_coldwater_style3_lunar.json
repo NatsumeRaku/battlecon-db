@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e9aea8e",
    "timing": "Whenever",
    "condition": "you Advance past the Opponent",
    "effect": "+1 Power",
    "text": "<p-b>Whenever</p-b> you Advance past the Opponent <i-sb>+1 Power</i-sb> and <b>Armor 1</b>."
   },
   {
+   "eid": "eb2467b",
    "timing": "Whenever",
    "condition": "you Advance past the Opponent",
    "effect": "Armor 1",
    "text": "<p-b>Whenever</p-b> you Advance past the Opponent <i-sb>+1 Power</i-sb> and <b>Armor 1</b>."
   },
   {
+   "eid": "e83f711",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

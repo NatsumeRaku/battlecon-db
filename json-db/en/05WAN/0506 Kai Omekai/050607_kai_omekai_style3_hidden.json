@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ed832c8",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 0-X. X is the number of active Functions, up to 3",

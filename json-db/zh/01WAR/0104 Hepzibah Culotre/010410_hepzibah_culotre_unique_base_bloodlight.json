@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e00d41e",
    "timing": "Hit",
    "condition": "1+ active Pacts",
    "effect": "Regain 2 life",

@@ -11,12 +11,14 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 2",
    "text": "<gy-b>展示：</gy-b><b>护甲 2</b>。"
   },
   {
+   "eid": "ee62e1d",
    "timing": "Hit",
    "condition": "Desperation",
    "effect": "Regain 2 Life",

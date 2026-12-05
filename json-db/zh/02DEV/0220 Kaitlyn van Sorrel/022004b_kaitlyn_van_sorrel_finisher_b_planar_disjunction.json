@@ -17,12 +17,14 @@
  "flavor": "「请极其慎重地考虑你的下一步……」",
  "effects": [
   {
+   "eid": "ed32464",
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Chip 5",
    "text": "<p-b>每当</p-b>1 个<i-sb>虫洞</i-sb>被撤回时，<b>削命 5</b>与<b>护甲 3</b>。"
   },
   {
+   "eid": "e353baa",
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Armor 3",

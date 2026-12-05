@@ -17,12 +17,14 @@
  "flavor": "「别担心，这个我能修！」",
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>。"
   },
   {
+   "eid": "e93e14f",
    "timing": "After",
    "condition": "",
    "effect": "Return all trashed Modules to play. Deactivate all Modules. Activate 2 Modules",

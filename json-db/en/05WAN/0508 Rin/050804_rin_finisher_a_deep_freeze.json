@@ -14,12 +14,14 @@
  "flavor": "Coldwater bloodline secret arts: Frost Prison, Activate!",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>"
   },
   {
+   "eid": "e385a14",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Frost",

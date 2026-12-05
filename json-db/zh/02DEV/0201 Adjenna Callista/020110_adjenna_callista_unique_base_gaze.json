@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "无视韧性"
   },
   {
+   "eid": "e9c300a",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Petrify. You cannot regain additional Petrify during this beat",

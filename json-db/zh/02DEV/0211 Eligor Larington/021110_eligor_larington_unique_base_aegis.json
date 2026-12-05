@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eea2830",
    "timing": "Start",
    "condition": "",
    "effect": "+X Power. X is the printed Power of the Opponent's Style and Base. (It does not copy a Finisher's Power.)",
    "text": "<g-b>开始：</g-b> +X 威力。X 为对手的风格与招式的印刷威力值。（它不复制终结技的威力。）"
   },
   {
+   "eid": "e52c3b0",
    "timing": "Start",
    "condition": "",
    "effect": "Armor 1 per Vengeance anted",

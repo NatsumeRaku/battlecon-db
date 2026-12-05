@@ -11,6 +11,7 @@
  "flavor": "「心跳之下，生机涌现。」",
  "effects": [
   {
+   "eid": "e9d8f3f",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 2",

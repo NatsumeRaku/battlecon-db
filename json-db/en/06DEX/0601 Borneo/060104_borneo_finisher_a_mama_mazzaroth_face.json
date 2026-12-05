@@ -14,12 +14,14 @@
  "flavor": "\"Bwark!\"",
  "effects": [
   {
+   "eid": "e409b20",
    "timing": "Start",
    "condition": "",
    "effect": "Trash Force from the Force Counter Pile until only 4 Force remains (do not trash if there is 4 or less Force)",
    "text": "Start: Trash Force from the Force Counter Pile until only 4 Force remains (do not trash if there is 4 or less Force)."
   },
   {
+   "eid": "ec07e1c",
    "timing": "After",
    "condition": "",
    "effect": "Regain 4 life",

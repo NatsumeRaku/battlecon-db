@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e8870c7",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-3.",
    "text": "前进 1-3。"
   },
   {
+   "eid": "e5a75bd",
    "timing": "Hit",
    "condition": "",
    "effect": "拉动 0-1。",

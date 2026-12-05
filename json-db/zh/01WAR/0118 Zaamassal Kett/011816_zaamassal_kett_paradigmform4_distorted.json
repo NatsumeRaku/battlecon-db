@@ -11,12 +11,14 @@
  "flavor": "「正中我手……」",
  "effects": [
   {
+   "eid": "e2e0efd",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Avoid attacks at Range 4+",
    "text": "回避距离 4+ 的攻击。"
   },
   {
+   "eid": "e7b8d14",
    "timing": "Before",
    "condition": "this attack's Range is not N/A",
    "effect": "This attack's Range becomes 3*",

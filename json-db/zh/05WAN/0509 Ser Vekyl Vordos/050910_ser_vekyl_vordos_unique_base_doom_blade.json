@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
   },
   {
+   "eid": "ed58234",
    "timing": "Hit",
    "condition": "",
    "effect": "Place a Wisp in the nearest space behind the opponent. If the opponent is on an edge of the arena, Chip 2",

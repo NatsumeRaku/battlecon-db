@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e319242",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Control for Pull 1 each.• Spend any amount of Fury for Push 1 each",

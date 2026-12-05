@@ -10,18 +10,21 @@
  "mechanic_summary": "Alexian has 3 Chivalry tokens. He accumulates these when he hits opponents, and the opponents can ante them to gain bonuses.",
  "effects": [
   {
+   "eid": "ec8d667",
    "timing": "Setup",
    "condition": "",
    "effect": "1 Chivalry. Deplete all remaining Chivalry",
    "text": "<b>初始设置：</b>你拥有<i-sb>1 骑士精神</i-sb>。消耗其余所有<i-sb>骑士精神</i-sb>。"
   },
   {
+   "eid": "ee7537a",
    "timing": "Ongoing",
    "condition": "",
    "effect": "[Opponent] Ante: Spend one of Alexian's Chivalry for +1 Power and +1 Priority",
    "text": "<o-b>【对手】投注：</o-b>支付亚历克希安的 <i-sb>1 骑士精神</i-sb>,获得 <i-sb>+1 威力</i-sb>与 <i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "ee4a8c4",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Chivalry",

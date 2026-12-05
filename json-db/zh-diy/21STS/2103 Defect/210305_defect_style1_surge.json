@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb4a2a0",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1. Evoke 1 Lightning Orb.",

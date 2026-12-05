@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e1d539c",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain an Element",

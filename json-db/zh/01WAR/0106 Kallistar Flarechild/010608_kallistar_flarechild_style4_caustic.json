@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e42c724",
    "timing": "Start",
    "condition": "Elemental",
    "effect": "Ignore Guard",
    "text": "<g-b>开始，元素：</g-b> <b>无视韧性</b>。"
   },
   {
+   "eid": "ea80e19",
    "timing": "Start",
    "condition": "Human",
    "effect": "Armor 2",

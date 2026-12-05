@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ecc8bed",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<b>无视护甲</b>。"
   },
   {
+   "eid": "e00d41e",
    "timing": "Hit",
    "condition": "1 or fewer Crescendo held",
    "effect": "Regain 2 life",

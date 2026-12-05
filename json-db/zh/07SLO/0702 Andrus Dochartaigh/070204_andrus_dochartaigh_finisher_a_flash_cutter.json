@@ -17,12 +17,14 @@
  "flavor": "「一眨眼，你就死了。」",
  "effects": [
   {
+   "eid": "ef3e008",
    "timing": "After",
    "condition": "",
    "effect": "Regain all Blades",
    "text": "<bl-b>后置：</bl-b>回收所有 <i-sb>刀刃</i-sb>。"
   },
   {
+   "eid": "e098dc7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

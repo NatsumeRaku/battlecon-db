@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e35bc1b",
    "timing": "Reveal",
    "condition": "",
    "effect": "Become Calm.",
    "text": "<gy-b>展示：</gy-b>变为<i-sb>平静</i-sb>。"
   },
   {
+   "eid": "eb7d3d6",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2.",
    "text": "<g-b>开始：</g-b>后退 1-2。"
   },
   {
+   "eid": "ea58350",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 1",

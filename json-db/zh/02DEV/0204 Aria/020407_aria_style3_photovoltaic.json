@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7dac33",
    "timing": "Hit",
    "condition": "",
    "effect": "Withdraw any number of Droids for +1 Power each",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e8a6229",
    "timing": "End",
    "condition": "",
    "effect": "Place a Droid in your space",

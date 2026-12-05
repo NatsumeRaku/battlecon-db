@@ -14,12 +14,14 @@
  "flavor": "Face me with your own strength!",
  "effects": [
   {
+   "eid": "ed32232",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent discards their set Style. (Its stats and text no longer apply. Status effects still apply.)",
    "text": "<p-b>Reveal:</p-b> The Opponent discards their set Style. (<i>Its stats and text no longer apply. Status effects still apply.</i>)"
   },
   {
+   "eid": "e82a1fb",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-3",
@@ -27,6 +29,7 @@
    "optional": true
   },
   {
+   "eid": "e984580",
    "timing": "After",
    "condition": "",
    "effect": "Push or Pull 1",

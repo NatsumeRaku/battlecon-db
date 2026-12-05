@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e8f3781",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 3+. (If you cannot move at least 3 spaces, don't move at all.)",
    "text": "<bl-b>前置：</bl-b> 前进 或 后退 3+. <i>(若你无法做到 在 最少 3 格， 在 所有.)</i>"
   },
   {
+   "eid": "ed99e1f",
    "timing": "Hit",
    "condition": "Range 1",
    "effect": "Ignore Guard",

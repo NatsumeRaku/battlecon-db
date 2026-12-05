@@ -7,12 +7,14 @@
  "mechanic_summary": "Rukyuk has 6 Ammo Tokens that give him different benefits on his attacks. He must use Ammo to hit with his attacks, so he must be careful when he uses which Ammo.",
  "effects": [
   {
+   "eid": "ea78d33",
    "timing": "Setup",
    "condition": "",
    "effect": "6 Ammo",
    "text": "<b>Setup:</b> You have <i-sb>6 Ammo</i-sb>."
   },
   {
+   "eid": "e21750b",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use an Ammo. · Explosive: +2 Power · Longshot: -1~ +1 Range · AP: Ignore Armor· Swift: +2 Priority · Flash: Ignore Guard· Impact: Hit: Push 2",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e90a38e",
    "timing": "Before",
    "condition": "Ammo not anted",
    "effect": "This attack does not hit",

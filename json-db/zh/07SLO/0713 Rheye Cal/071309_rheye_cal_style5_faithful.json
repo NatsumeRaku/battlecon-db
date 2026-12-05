@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e10bbf1",
    "timing": "Whenever",
    "condition": "a Talisman is trashed",
    "effect": "Armor 1. You cannot Advance or Retreat. You cannot be Pushed or Pulled",

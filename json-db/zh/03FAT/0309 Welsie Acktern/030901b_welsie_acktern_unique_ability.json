@@ -10,12 +10,14 @@
  "mechanic_summary": "Welsie can use Recursion Counters to repeat attacks used on previous beats as long as those attacks were successful.",
  "effects": [
   {
+   "eid": "ea32c7a",
    "timing": "Setup",
    "condition": "",
    "effect": "Add 1 Recursion to each Discard Pile. Deplete the rest. You have 3 inactive Decisions, which are hidden",
    "text": "<b>初始设置：</b>向每个弃牌堆各加入 <i-sb>1 递归</i-sb>。将其余的耗尽。你拥有 3 个未激活的决策，处于隐藏状态。"
   },
   {
+   "eid": "ee6272e",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select a Decision and set it face down. Activate it when the Ante Phase ends",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e43bd8b",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Recursion, placing it on your Attack",
    "text": "<r-b>命中：</r-b>回收 1 个<i-sb>递归</i-sb>，放在你的攻击上。"
   },
   {
+   "eid": "e572264",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Recursion: P Recursion cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your Decisions, Recursions on that pair follow the cards",

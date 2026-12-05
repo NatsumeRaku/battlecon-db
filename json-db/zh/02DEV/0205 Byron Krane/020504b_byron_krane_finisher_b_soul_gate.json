@@ -17,12 +17,14 @@
  "flavor": "灵魂之井在呼唤你！",
  "effects": [
   {
+   "eid": "e4f8511",
    "timing": "Reveal",
    "condition": "4+ Masks depleted",
    "effect": "+3 Priority",
    "text": "<gy-b>展示，4+ 假面被消耗：</gy-b><i-sb>+3 速度</i-sb>。"
   },
   {
+   "eid": "e673d74",
    "timing": "Reveal",
    "condition": "all Masks depleted",
    "effect": "The Opponent cannot Retreat",

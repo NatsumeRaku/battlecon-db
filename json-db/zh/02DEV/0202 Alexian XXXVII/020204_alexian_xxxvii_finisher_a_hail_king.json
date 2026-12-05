@@ -17,12 +17,14 @@
  "flavor": "「绝不后退！现在就带着荣耀去死吧！」",
  "effects": [
   {
+   "eid": "ef33149",
    "timing": "",
    "condition": "",
    "effect": "Armor 6",
    "text": "<b>护甲 6</b>"
   },
   {
+   "eid": "e8bad4a",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-5. +1 Power per space moved. +1 Power per damage prevented by your Armor",

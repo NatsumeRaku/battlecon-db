@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e70ba03",
    "timing": "Hit",
    "condition": "",
    "effect": "Armor 2 next beat",
    "text": "<r-b>命中：</r-b>下回合获得 <b>护甲 2</b>。"
   },
   {
+   "eid": "e6b19ff",
    "timing": "After",
    "condition": "",
    "effect": "+1 Power next beat",

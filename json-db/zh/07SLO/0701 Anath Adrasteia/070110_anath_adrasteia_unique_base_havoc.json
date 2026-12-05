@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "efa7b44",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 3",
    "text": "<g-b>开始：</g-b>前进 3。"
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

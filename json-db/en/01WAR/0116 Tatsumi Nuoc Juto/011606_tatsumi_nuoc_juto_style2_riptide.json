@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ef4b980",
    "timing": "Whenever",
    "condition": "you are hit, if the Opponent is behind Juto",
    "effect": "The Opponent has -2 Power",
    "text": "When you are hit, if the Opponent is behind <i-sb>Juto</i-sb>, the Opponent has <i-sb>-2 Power</i-sb>."
   },
   {
+   "eid": "e306c24",
    "timing": "End",
    "condition": "",
    "effect": "Shift Juto 1-6 towards you",

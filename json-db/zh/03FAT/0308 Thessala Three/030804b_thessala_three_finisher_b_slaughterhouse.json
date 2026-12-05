@@ -17,6 +17,7 @@
  "flavor": "孱弱的生物，你正合我意！",
  "effects": [
   {
+   "eid": "e234db3",
    "timing": "Reveal",
    "condition": "",
    "effect": "Deplete all Trackers on a Trait. Gain its 4+ Tracker bonus (regardless of how many Trackers were depleted)",

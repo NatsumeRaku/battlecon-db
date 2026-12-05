@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e4b4ee6",
    "timing": "Whenever",
    "condition": "the Opponent Advances (regardless of how many spaces moved)",
    "effect": "Chip 1",

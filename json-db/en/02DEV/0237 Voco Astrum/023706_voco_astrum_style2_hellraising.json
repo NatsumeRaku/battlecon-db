@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea228a1",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2. Armor 2 if you are on a Zombie after this movement",
    "text": "<g-b>Start:</g-b> Retreat 1-2. <b>Armor 2</b> if you are on a <i-sb>Zombie</i-sb> after this movement."
   },
   {
+   "eid": "e43f914",
    "timing": "End",
    "condition": "",
    "effect": "Place a Zombie in any space",

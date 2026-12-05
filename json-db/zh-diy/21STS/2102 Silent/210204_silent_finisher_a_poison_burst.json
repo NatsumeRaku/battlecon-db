@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e7d0b07",
    "timing": "Start",
    "condition": "",
    "effect": "+X Power; X = twice your Poison.",
    "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你<i-sb>毒素</i-sb>数的两倍。"
   },
   {
+   "eid": "e28dc8e",
    "timing": "Hit",
    "condition": "",
    "effect": "Consume all your Poison.",

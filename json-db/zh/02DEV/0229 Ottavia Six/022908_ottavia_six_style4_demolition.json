@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed99e1f",
    "timing": "Hit",
    "condition": "<i-sb>Locked On</i-sb>",
    "effect": "Ignore Guard",
    "text": "<r-b>命中，<i-sb>锁定目标</i-sb>：</r-b><b>无视韧性</b>"
   },
   {
+   "eid": "ee34335",
    "timing": "After",
    "condition": "",
    "effect": "Advance 3–4. (If you cannot advance 3 or 4 spaces, do not move at all.)",

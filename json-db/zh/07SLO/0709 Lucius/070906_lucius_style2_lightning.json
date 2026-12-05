@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e0d2785",
    "timing": "Reveal",
    "condition": "",
    "effect": "+0~1 Range per active Shackle",
    "text": "<gy-b>展示：</gy-b>每有 1 个已激活 <i-sb>灵铐</i-sb>就 <i-sb>+0~1 距离</i-sb>。"
   },
   {
+   "eid": "e7094ec",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to any space behind the Opponent",

@@ -14,12 +14,14 @@
  "flavor": "“Alright then, no more holding back!”",
  "effects": [
   {
+   "eid": "edd2222",
    "timing": "Reveal",
    "condition": "",
    "effect": "+2 Power per held Fury",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+2 Power</i-sb> per held <i-sb>Fury</i-sb>."
   },
   {
+   "eid": "ee7b487",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 2 per held Control",

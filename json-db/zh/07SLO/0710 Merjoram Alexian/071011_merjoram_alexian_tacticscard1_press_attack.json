@@ -12,6 +12,7 @@
  "flavor": "「我还没结束！」",
  "effects": [
   {
+   "eid": "e2967e8",
    "timing": "Reveal",
    "condition": "",
    "effect": "+2 Power if your printed Power is greater than the Opponent",

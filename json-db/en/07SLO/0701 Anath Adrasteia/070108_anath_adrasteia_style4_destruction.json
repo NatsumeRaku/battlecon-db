@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e4b4ee6",
    "timing": "Whenever",
    "condition": "the Opponent enters a space adjacent to you",
    "effect": "Chip 1",
    "text": "<p-b>Whenever</p-b> the Opponent enters a space adjacent to you, <i-sb>Chip 1</i-sb>."
   },
   {
+   "eid": "e6db617",
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat 1-2",

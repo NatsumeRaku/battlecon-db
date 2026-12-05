@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e0dcbd3",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Armor 2 if Jager is between Karin and the Opponent",
    "text": "When you are hit, <b>Armor 2</b> if <i-sb>Jager</i-sb> is between Karin and the Opponent."
   },
   {
+   "eid": "e06f13f",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Teleport to Jager. If you did, place Jager in the space you left",
@@ -26,6 +28,7 @@
    "optional": true
   },
   {
+   "eid": "e40cf9f",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power if Jager is behind the Opponent",

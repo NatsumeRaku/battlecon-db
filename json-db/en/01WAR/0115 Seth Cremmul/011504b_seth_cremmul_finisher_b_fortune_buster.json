@@ -14,12 +14,14 @@
  "flavor": "\"There's just one fate for you...\"",
  "effects": [
   {
+   "eid": "e855bf9",
    "timing": "Start",
    "condition": "the Opponent's attack is a Finisher",
    "effect": "Become Active Player",
    "text": "Become Active Player."
   },
   {
+   "eid": "ed399fc",
    "timing": "Hit",
    "condition": "the Opponent's attack is a Finisher",
    "effect": "The Opponent is eliminated",

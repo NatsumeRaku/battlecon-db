@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e2f3514",
    "timing": "Ongoing",
    "condition": "",
    "effect": "1+酒意:本攻击可跨越对手计算距离。",
    "text": "1+酒意：本攻击可跨越对手计算距离。"
   },
   {
+   "eid": "e90d94c",
    "timing": "Hit",
    "condition": "",
    "effect": "对手下回合 -1 速度;推动 0-1。",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e335270",
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "Stun the Opponent",
    "text": "<g-b>Start, the Opponent's <i-sb>Base</i-sb> has the same name as yours:</g-b> Stun the Opponent."
   },
   {
+   "eid": "e82a1fb",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Advance 1-3",

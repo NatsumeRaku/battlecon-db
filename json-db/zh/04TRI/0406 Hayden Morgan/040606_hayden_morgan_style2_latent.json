@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
   },
   {
+   "eid": "e1388ec",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Spend all Fury and Control for +1 Power per Fury spent and Close 1 per Control spent",

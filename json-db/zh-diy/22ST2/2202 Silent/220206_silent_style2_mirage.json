@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7b090b",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor X; X = your Poison (max 3).",

@@ -10,24 +10,28 @@
  "mechanic_summary": "Eliza has 4 distinct Genre Cards. These have various triggers on them. Each time Eliza activates one of these triggers, she deactivates the Genre, and must reactivate it again before she can make use of its effects.",
  "effects": [
   {
+   "eid": "e207835",
    "timing": "Setup",
    "condition": "",
    "effect": "All of your Genres are active",
    "text": "<b>初始设置：</b>你的所有<i-sb>流派</i-sb>均已激活。"
   },
   {
+   "eid": "e593b53",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Cannot activate a Genre that was deactivated this beat",
    "text": "你不能激活本回合已停用的<i-sb>流派</i-sb>。"
   },
   {
+   "eid": "e97f0af",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Your attacks have the triggers on your active Genres",
    "text": "你的攻击拥有你已激活<i-sb>流派</i-sb>上的触发。"
   },
   {
+   "eid": "ed5279e",
    "timing": "End",
    "condition": "you were not hit",
    "effect": "Activate a Genre",

@@ -14,12 +14,14 @@
  "flavor": "\"Rise from the waves, Xandjinn!\"",
  "effects": [
   {
+   "eid": "e0de8ae",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard, Check Range from Juto (this attack does not hit if Juto is not in the arena)",
    "text": "Ignore Guard, Check Range from <i-sb>Juto</i-sb> (this attack does not hit if <i-sb>Juto</i-sb> is not in the arena)."
   },
   {
+   "eid": "e5e2eb9",
    "timing": "Hit",
    "condition": "",
    "effect": "Shift Juto 1-6",

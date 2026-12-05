@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea228a1",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2. Armor 2 if you are on a Zombie after this movement",
    "text": "<g-b>开始：</g-b>后退 1-2。<b>护甲 2</b> 若 你 在 1 个 <i-sb>1 丧尸</i-sb> 之后 本 ."
   },
   {
+   "eid": "e43f914",
    "timing": "End",
    "condition": "",
    "effect": "Place a Zombie in any space",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eedd8f6",
    "timing": "",
    "condition": "",
    "effect": "Armor 1. You cannot be Pushed or Pulled",
    "text": "<b>Armor 1</b>. You cannot be Pushed or Pulled."
   },
   {
+   "eid": "ec965d9",
    "timing": "Reveal",
    "condition": "Wish anted",
    "effect": "The opponent cannot Advance or Retreat",

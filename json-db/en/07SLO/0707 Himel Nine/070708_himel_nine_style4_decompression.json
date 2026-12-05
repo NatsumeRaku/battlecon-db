@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e977589",
    "timing": "",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled",
    "text": "You cannot be Pushed or Pulled."
   },
   {
+   "eid": "e878016",
    "timing": "",
    "condition": "",
    "effect": "You cannot avoid attacks",
    "text": "You cannot avoid attacks."
   },
   {
+   "eid": "ebea1b3",
    "timing": "After",
    "condition": "",
    "effect": "Regain 1 life and become Invincible",

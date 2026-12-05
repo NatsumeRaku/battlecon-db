@@ -8,12 +8,14 @@
  "flavor": "I call ye now, guide who art both servant and master to the arcane!",
  "effects": [
   {
+   "eid": "efa2b61",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Chip 1",
    "text": "<bl-b>After, Range 1-2:</bl-b> Chip 1."
   },
   {
+   "eid": "e1d9d79",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for +4 Priority",

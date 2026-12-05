@@ -17,6 +17,7 @@
  "flavor": "「看看谁先烧尽！」",
  "effects": [
   {
+   "eid": "ecc8bed",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Armor",

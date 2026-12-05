@@ -14,12 +14,14 @@
  "flavor": "You might want to stand a little to the side there, friend.",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity, Ignore Armor</b>"
   },
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",

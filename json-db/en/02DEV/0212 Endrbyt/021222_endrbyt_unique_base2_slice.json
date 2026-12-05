@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ee9ae37",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2",
    "text": "<g-b>Start:</g-b> Retreat 1-2."
   },
   {
+   "eid": "e2f6715",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to any space behind the Opponent",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e8107ee",
    "timing": "Reveal",
    "condition": "",
    "effect": "Become Divinity (without spending Miracles).",

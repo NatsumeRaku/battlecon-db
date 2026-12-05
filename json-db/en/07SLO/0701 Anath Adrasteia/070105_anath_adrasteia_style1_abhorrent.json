@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ece5445",
    "timing": "",
    "condition": "",
    "effect": "If you would be Pushed or Pulled, instead Chip 1 and prevent that movement",
    "text": "If you would be Pushed or Pulled, instead <i-sb>Chip 1</i-sb> and prevent that movement."
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

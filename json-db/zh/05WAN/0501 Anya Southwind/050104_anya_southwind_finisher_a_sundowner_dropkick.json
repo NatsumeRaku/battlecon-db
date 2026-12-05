@@ -17,6 +17,7 @@
  "flavor": "「任何恶徒都逃不过正义之影！」",
  "effects": [
   {
+   "eid": "ed4f373",
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible. Close as far as possible",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e69702e",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "For each active Module you may spend 3 Force instead of trashing that Module",
    "text": "<o-b>当你被眩晕时，</o-b> 为 每 生效 <i>模块</i> 你可以 支付 3 <i-sb>能量</i-sb> 作为代替 的 该 <i>模块</i>。"
   },
   {
+   "eid": "e47e9bd",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Trash an active Module for +2 Power",

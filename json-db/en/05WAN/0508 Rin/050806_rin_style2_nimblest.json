@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e09e6eb",
    "timing": "Before",
    "condition": "",
    "effect": "Close 2",
    "text": "<bl-b>Before:</bl-b> Close 2."
   },
   {
+   "eid": "e1c871e",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 0-2 Frost for +1 Power each",
    "text": "<r-b>Hit:</r-b> Spend <i-sb>0-2</i-sb> <i-sb>Frost</i-sb> for <i-sb>+1 Power</i-sb> each."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

@@ -14,6 +14,7 @@
  "flavor": "\"Well excu~se me!\"",
  "effects": [
   {
+   "eid": "e58a462",
    "timing": "Start",
    "condition": "",
    "effect": "Spend all Energy for +2 Power each",

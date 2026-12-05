@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e86944d",
    "timing": "Whenever",
    "condition": "you are hit at Range 1",
    "effect": "Stun Immunity",
    "text": "<p-b>当</p-b>你在距离 1 被命中时，<b>眩晕免疫</b>。"
   },
   {
+   "eid": "efa7b44",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 3",

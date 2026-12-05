@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e182bfd",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 3 Concentration to become Active Player",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "ed2e51c",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 2 Concentration for Ignore Guard",

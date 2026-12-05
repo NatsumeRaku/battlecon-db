@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e6f5069",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, gain \"Reveal, Signature Move anted: +3 Priority.\"",
    "text": "<r-b>命中：</r-b>下个回合，获得“<gy-b>展示，已投注招牌招式：</gy-b> <i-sb>+3 速度</i-sb>。”"
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

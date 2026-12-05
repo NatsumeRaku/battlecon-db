@@ -17,18 +17,21 @@
  "flavor": "联结我们的这根线，何其脆弱……",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "e7d93c9",
    "timing": "Hit",
    "condition": "",
    "effect": "+4 Power",
    "text": "<r-b>命中：</r-b> <i-sb>+4 威力</i-sb>。"
   },
   {
+   "eid": "e09bfd5",
    "timing": "End",
    "condition": "",
    "effect": "Are eliminated",

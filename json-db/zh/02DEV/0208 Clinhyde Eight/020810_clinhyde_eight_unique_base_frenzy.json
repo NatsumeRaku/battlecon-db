@@ -16,24 +16,28 @@
  },
  "effects": [
   {
+   "eid": "e264c77",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1",
    "text": "<g-b>开始：</g-b>前进 1。"
   },
   {
+   "eid": "e9986bf",
    "timing": "",
    "condition": "",
    "effect": "+2 Power",
    "text": "2 种以上生效刺激剂：<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e75e5a3",
    "timing": "Before",
    "condition": "",
    "effect": "+2 active Stims: +2 Power",
    "text": "<bl-b>前置：</bl-b>2 种以上生效刺激剂：<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e3539c3",
    "timing": "After",
    "condition": "",
    "effect": "Deactivate any number of Stims",

@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e270aa6",
    "timing": "After",
    "condition": "",
    "effect": "Lose all Armor",
    "text": "<bl-b>后置：</bl-b>失去所有 <i-sb>护甲</i-sb>。"
   },
   {
+   "eid": "e90cb40",
    "timing": "End",
    "condition": "",
    "effect": "Advance 1-2",

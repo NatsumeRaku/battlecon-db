@@ -17,6 +17,7 @@
  "flavor": "「一次漂亮的斩击，理应再来一次。」",
  "effects": [
   {
+   "eid": "e5c61cb",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

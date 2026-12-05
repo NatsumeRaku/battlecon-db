@@ -8,6 +8,7 @@
  "flavor": "“Behold! A power even more mysterious!”",
  "effects": [
   {
+   "eid": "ea00f32",
    "timing": "",
    "condition": "",
    "effect": "+2 Priority next beat per adjacent active Fate",

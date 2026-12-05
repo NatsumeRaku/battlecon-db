@@ -17,12 +17,14 @@
  "flavor": "「即便死亡之中，也有新生。」",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>。"
   },
   {
+   "eid": "e98742d",
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete all Insects. Place half the Insects depleted this way (round up) in your Discard 1",

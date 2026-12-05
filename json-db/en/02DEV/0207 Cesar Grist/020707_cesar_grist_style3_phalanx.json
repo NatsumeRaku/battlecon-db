@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e82a1fb",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Advance 1-3",

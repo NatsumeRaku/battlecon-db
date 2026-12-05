@@ -17,6 +17,7 @@
  "flavor": "「我将你的命运掷于牌上！」",
  "effects": [
   {
+   "eid": "e78a8c4",
    "timing": "Before",
    "condition": "",
    "effect": "Name a Fate and reveal a Fate in your Fate Deck. If the card you named was revealed, this attack's Range becomes 1~4*",

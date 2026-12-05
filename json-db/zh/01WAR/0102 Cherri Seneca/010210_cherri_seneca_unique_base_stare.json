@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e014db3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "X is the Opponent's Base's printed Priority",
    "text": "X 为对手招式的印刷速度。"
   },
   {
+   "eid": "e465dae",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain Insight",

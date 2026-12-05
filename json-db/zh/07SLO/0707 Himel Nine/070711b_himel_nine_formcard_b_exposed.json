@@ -11,6 +11,7 @@
  "flavor": "「什么！？……但这不可能！！！」",
  "effects": [
   {
+   "eid": "e3efa58",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 1 Life to become Invincible",

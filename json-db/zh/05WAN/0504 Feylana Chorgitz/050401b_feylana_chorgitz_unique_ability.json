@@ -10,12 +10,14 @@
  "mechanic_summary": "Feylana has a Geas Pile that can hold any number of Bases. By locking up her own Bases in this pile, she gains increased power.",
  "effects": [
   {
+   "eid": "e9538c1",
    "timing": "Setup",
    "condition": "",
    "effect": "Both Unique Bases begin in your hand. The Geas Pile is empty",
    "text": "<b>初始设置：</b>两个专属招式起手置于你手中。<i-sb>缚约区</i-sb>为空。"
   },
   {
+   "eid": "ee63c43",
    "timing": "Ante",
    "condition": "Limited Ante",
    "effect": "Put a Base from your hand into the Geas Pile",
@@ -23,18 +25,21 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e19f29c",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Conviction: You have Conviction if the opponent's attack contains copy of a card in your Geas Pile",
    "text": "<i-sb>信念</i-sb>：若对手的攻击中包含你<i-sb>缚约区</i-sb>中某张牌的副本，你拥有<i-sb>信念</i-sb>。"
   },
   {
+   "eid": "e3a5ea5",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power per card in the Geas Pile",
    "text": "<gy-b>展示：</gy-b><i-sb>缚约区</i-sb>中每有 1 张牌就<i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "eb1d3a1",
    "timing": "End",
    "condition": "",
    "effect": "Spend 2 life to pick up all cards in the Geas Pile. Return any opponents' cards in your hand to their owners",

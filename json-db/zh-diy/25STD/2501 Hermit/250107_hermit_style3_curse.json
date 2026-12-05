@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e8b525c",
    "timing": "End",
    "condition": "",
    "effect": "Take Chip 1; Load 1 (buying ammo from the dark side).",

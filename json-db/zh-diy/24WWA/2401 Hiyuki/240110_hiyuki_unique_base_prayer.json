@@ -15,6 +15,7 @@
  },
  "effects": [
   {
+   "eid": "e502bda",
    "timing": "Reveal",
    "condition": "",
    "effect": "切换形态。",

@@ -8,6 +8,7 @@
  "flavor": "SO GOOD.",
  "effects": [
   {
+   "eid": "e067b67",
    "timing": "Setup",
    "condition": "",
    "effect": "You are Invincible",

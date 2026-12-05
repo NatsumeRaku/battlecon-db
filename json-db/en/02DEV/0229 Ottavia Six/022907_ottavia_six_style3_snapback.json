@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e929d57",
    "timing": "Start",
    "condition": "<i-sb>Locked On</i-sb>",
    "effect": "The opponent cannot Advance or Retreat",
    "text": "<g-b>Start, <i-sb>Locked On</i-sb>:</g-b> The opponent cannot Advance or Retreat."
   },
   {
+   "eid": "e9f8e08",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1–2",

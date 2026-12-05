@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e301284",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 2-3. If you Advanced past the Opponent, this attack's Range becomes 1~6*",
    "text": "<bl-b>Before:</bl-b> Advance 2-3. If you Advanced past the Opponent, this attack's Range becomes 1~6*."
   },
   {
+   "eid": "e5c9f9c",
    "timing": "Damage",
    "condition": "",
    "effect": "Pull 1-2",

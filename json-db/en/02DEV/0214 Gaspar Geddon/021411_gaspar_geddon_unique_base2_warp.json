@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ee78b76",
    "timing": "Start",
    "condition": "",
    "effect": "Duplicated (inactive): Teleport to Clone's space. If you did, place Clone in the space you left. If you moved past the Opponent, avoid attacks",
    "text": "<g-b>Start:</g-b> Duplicated (inactive): Teleport to <i-sb>Clone</i-sb>'s space. If you did, place <i-sb>Clone</i-sb> in the space you left. If you moved past the Opponent, avoid attacks."
   },
   {
+   "eid": "e3cb39f",
    "timing": "Before",
    "condition": "",
    "effect": "Duplicated (active): Advance or Retreat Gaspar 1~2. Advance or Retreat Clone 1~2",

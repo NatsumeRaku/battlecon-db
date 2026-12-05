@@ -8,6 +8,7 @@
  "flavor": "\"Such a speed, to outmatch even the wind!\"",
  "effects": [
   {
+   "eid": "e44342a",
    "timing": "",
    "condition": "",
    "effect": "+4 Priority",

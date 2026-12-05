@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea6c752",
    "timing": "Whenever",
    "condition": "the Opponent would Advance or Retreat",
    "effect": "They do the other instead",
    "text": "<p-b>Whenever</p-b> the Opponent would Advance or Retreat, they do the other instead."
   },
   {
+   "eid": "e1ff729",
    "timing": "End",
    "condition": "",
    "effect": "Place a Wormhole in your space. Retreat 1",

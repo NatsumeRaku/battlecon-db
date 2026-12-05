@@ -10,12 +10,14 @@
  "flavor": "\"Um... Mr. Gerard... are you sure that's a good ideaaaaa—\"",
  "effects": [
   {
+   "eid": "e8c31e0",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 5",
    "text": "<b>Armor 5</b>"
   },
   {
+   "eid": "ed69ba1",
    "timing": "End",
    "condition": "",
    "effect": "Trash this card",

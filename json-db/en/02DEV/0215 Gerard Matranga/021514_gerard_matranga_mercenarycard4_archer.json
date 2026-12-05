@@ -10,6 +10,7 @@
  "flavor": "\"You almost make this too easy.\"",
  "effects": [
   {
+   "eid": "efa2b61",
    "timing": "After",
    "condition": "Range 3-4",
    "effect": "Chip 1",

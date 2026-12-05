@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e8c19e1",
    "timing": "Hit",
    "condition": "",
    "effect": "Ignore Armor. Deactivate this Genre",
@@ -15,6 +16,7 @@
    "optional": true
   },
   {
+   "eid": "ea17499",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-2. Deactivate this Genre",

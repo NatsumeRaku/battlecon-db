@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e8127d5",
    "timing": "Start",
    "condition": "",
    "effect": "+1 Power and Chip 1 for each time you Clashed",
    "text": "<g-b>Start:</g-b> <i-sb>+1 Power</i-sb> and <b>Chip 1</b> for each time you Clashed."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

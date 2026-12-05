@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e61fdc8",
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the effects of all Rend tokens applied to the Opponent again",

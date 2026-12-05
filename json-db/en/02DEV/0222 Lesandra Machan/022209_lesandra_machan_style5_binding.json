@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e43da91",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "+2 Power",
    "text": "<bl-b>Before, Opponent moved:</bl-b> <i-sb>+2 Power</i-sb> and regain 1 life."
   },
   {
+   "eid": "e443612",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "Regain 1 life",

@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e17e522",
    "timing": "Reveal",
    "condition": "3 Curses held:",
    "effect": "Avoid attacks",
    "text": "<g-b>展示，持有 3 个诅咒：</g-b>回避攻击。"
   },
   {
+   "eid": "e4db460",
    "timing": "Before",
    "condition": "1+ Curses anted:",
    "effect": "+0~5 Range",
    "text": "<bl-b>前置，已投注<i-sb>1+ 诅咒</i-sb>：</bl-b><i-sb>+0~5 距离</i-sb>与<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e43da91",
    "timing": "Before",
    "condition": "1+ Curses anted:",
    "effect": "+2 Power",

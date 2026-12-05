@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e0a523f",
    "timing": "After",
    "condition": "",
    "effect": "Activate Virus",

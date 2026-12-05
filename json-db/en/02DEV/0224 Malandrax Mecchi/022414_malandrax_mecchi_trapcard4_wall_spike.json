@@ -8,12 +8,14 @@
  "flavor": "\"Perhaps now you see my point...\"",
  "effects": [
   {
+   "eid": "e8ef14d",
    "timing": "",
    "condition": "",
    "effect": "The Opponent enters a space at the edge of the arena",
    "text": "<p-b>Trigger:</p-b> The Opponent enters a space at the edge of the arena."
   },
   {
+   "eid": "e612ecc",
    "timing": "",
    "condition": "",
    "effect": "Chip 2",

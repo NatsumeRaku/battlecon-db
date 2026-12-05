@@ -16,12 +16,14 @@
  "flavor": "「那我就拿走啦，谢谢，再见！」",
  "effects": [
   {
+   "eid": "e4b86ea",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Energy for +2 Priority",
    "text": "<o-b>投注：</o-b>支付<i-sb>3 能量</i-sb>以获得<i-sb>+2 速度</i-sb>。"
   },
   {
+   "eid": "e9263a3",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 3 Energy",

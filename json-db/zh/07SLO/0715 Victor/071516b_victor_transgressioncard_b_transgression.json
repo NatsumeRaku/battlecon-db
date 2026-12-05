@@ -12,6 +12,7 @@
  "flavor": "「我真希望你没那么做……」",
  "effects": [
   {
+   "eid": "e73be3a",
    "timing": "",
    "condition": "",
    "effect": "Advance or Retreat 1.\n2. Reveal: +0* Priority.\n3. Reveal: Armor 1.\n4. Reveal: +1 Power and +1 Priority.\n5. Reveal: Your Range becomes 1~6*",

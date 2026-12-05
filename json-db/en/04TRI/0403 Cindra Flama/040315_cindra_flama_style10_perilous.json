@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eee6582",
    "timing": "Whenever",
    "condition": "the Opponent Advances past you",
    "effect": "Chip 2",
    "text": "<p-b>When</p-b> the Opponent Advances past you, <b>Chip 2</b>."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

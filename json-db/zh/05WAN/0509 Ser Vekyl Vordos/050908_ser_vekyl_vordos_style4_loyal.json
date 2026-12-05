@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ec76783",
    "timing": "Whenever",
    "condition": "you inflict Chip",
    "effect": "+1 Power this Beat and next Beat",
    "text": "<p-b>每当</p-b>你造成削命，本回合和下回合<i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "e875812",
    "timing": "Hit",
    "condition": "",
    "effect": "Perform the End trigger on your Unique Ability",

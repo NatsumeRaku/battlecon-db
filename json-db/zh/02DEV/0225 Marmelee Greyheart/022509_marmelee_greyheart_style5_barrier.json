@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e3511b7",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 3 Concentration for Stun Immunity",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",

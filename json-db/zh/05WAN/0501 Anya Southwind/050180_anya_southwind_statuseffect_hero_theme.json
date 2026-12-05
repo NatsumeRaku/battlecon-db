@@ -11,6 +11,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ed51743",
    "timing": "",
    "condition": "",
    "effect": "Whenever you become Grounded or Flying, Advance or Retreat 0-3.",

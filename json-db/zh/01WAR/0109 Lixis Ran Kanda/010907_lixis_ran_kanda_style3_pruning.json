@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ee6c9e7",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power and +1 Priority per Base in the Opponent's Discard Piles",
    "text": "<gy-b>展示：</gy-b>对手各弃牌堆中每有 1 张招式，就 <i-sb>+1 威力</i-sb> 与 <i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "e316d2b",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Base",

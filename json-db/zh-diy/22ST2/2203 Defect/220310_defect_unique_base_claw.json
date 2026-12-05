@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec86bdc",
    "timing": "Start",
    "condition": "",
    "effect": "+X Power; X = the number of times you have used Claw this duel.",

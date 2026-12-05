@@ -10,12 +10,14 @@
  "mechanic_summary": "Rheye has 8 Talisman Markers which she sets face-down in order to place traps for her opponent. When the opponent moves onto one of her Talismans, it is flipped over and its effect takes place immediately.",
  "effects": [
   {
+   "eid": "efb67ad",
    "timing": "Setup",
    "condition": "",
    "effect": "8 Talisman Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, Talismans are considered Markers)",
    "text": "<b>初始设置：</b>你的供给区中有 <i-sb>8 个护符</i-sb>指示物（报应、寂静、锁链与威力各 2 个）。（虽然它们采用小卡的形式，但 <i-sb>护符</i-sb>被视为指示物。）"
   },
   {
+   "eid": "e0971b1",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place a Talisman face-down in a space with no Talisman",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e54ee69",
    "timing": "Ongoing",
    "condition": "",
    "effect": "If an Opponent enters a Talisman's space, turn it face-up, perform its effect, then trash it",
    "text": "若对手进入 1 个 <i-sb>护符</i-sb>所在格，将其翻面朝上，执行其效果，然后移除它。"
   },
   {
+   "eid": "e536547",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Talismans in your supply or face-down Talismans on the board",

@@ -14,18 +14,21 @@
  "flavor": "“How dare you defy me?!”",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>"
   },
   {
+   "eid": "e58ee32",
    "timing": "Reveal",
    "condition": "",
    "effect": "Deactivate all active Deities. Ignore their effects this beat",
    "text": "<gy-b>Reveal:</gy-b> Deactivate all active <i-sb>Deities</i-sb>. Ignore their effects this beat."
   },
   {
+   "eid": "ebdcc54",
    "timing": "End",
    "condition": "1+ damage taken",
    "effect": "Recover a trashed Deity. It is inactive",

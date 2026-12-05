@@ -17,6 +17,7 @@
  "flavor": "准备好迎接整个宇宙的痛苦吧！",
  "effects": [
   {
+   "eid": "e1ba29d",
    "timing": "Reveal",
    "condition": "",
    "effect": "Gain bonuses based on your active Facade",

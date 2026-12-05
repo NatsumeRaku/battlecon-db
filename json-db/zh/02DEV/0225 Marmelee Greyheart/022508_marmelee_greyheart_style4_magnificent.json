@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e1475ca",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1-5 Concentration for +1 Power each",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e57c7dd",
    "timing": "After",
    "condition": "",
    "effect": "Spend 2 Concentration to Teleport to any space",

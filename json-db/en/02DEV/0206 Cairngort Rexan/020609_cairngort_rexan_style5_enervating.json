@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>."
   },
   {
+   "eid": "e5991c5",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per held Curse",
    "text": "<g-b>Reveal:</g-b> <b>Armor 1</b> per held <i-sb>Curse</i-sb>."
   },
   {
+   "eid": "e4af15c",
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power per held Curse",

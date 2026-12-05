@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ea74c50",
    "timing": "Hit",
    "condition": "",
    "effect": "Withdraw a Wormhole adjacent to the Opponent for +1 Power and Push or Pull 2",

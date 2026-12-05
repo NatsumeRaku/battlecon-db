@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e510393",
    "timing": "Before",
    "condition": "",
    "effect": "Spend any amount of Vengeance for Pull 1 each",

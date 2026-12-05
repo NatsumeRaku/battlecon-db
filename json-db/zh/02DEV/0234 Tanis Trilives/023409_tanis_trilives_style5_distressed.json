@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "efe2dcb",
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1-2 towards Eris. If the Opponent is on Eris, Push or Pull 1-2 instead",
    "text": "<g-b>开始：</g-b>朝<i-sb>厄里斯</i-sb>推动或拉动 1-2。若对手位于<i-sb>厄里斯</i-sb>的所在格，则改为推动或拉动 1-2。"
   },
   {
+   "eid": "e1fa804",
    "timing": "End",
    "condition": "",
    "effect": "Shift a Puppet 1-6",

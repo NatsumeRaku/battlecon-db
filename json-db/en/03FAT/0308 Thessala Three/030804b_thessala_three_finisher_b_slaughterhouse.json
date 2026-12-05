@@ -14,6 +14,7 @@
  "flavor": "Feeble creature, you've played right into my hands!",
  "effects": [
   {
+   "eid": "e234db3",
    "timing": "Reveal",
    "condition": "",
    "effect": "Deplete all Trackers on a Trait. Gain its 4+ Tracker bonus (regardless of how many Trackers were depleted)",

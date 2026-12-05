@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e5b1c00",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Priority per card in the Geas Pile, up to +3",
    "text": "<gy-b>展示：</gy-b><i-sb>缚约区</i-sb>中每有 1 张牌就 <i-sb>+1 速度</i-sb>，至多 <i-sb>+3</i-sb>。"
   },
   {
+   "eid": "e90cb40",
    "timing": "End",
    "condition": "",
    "effect": "Advance 1-2",

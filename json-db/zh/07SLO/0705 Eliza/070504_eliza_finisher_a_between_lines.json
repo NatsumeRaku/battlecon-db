@@ -17,6 +17,7 @@
  "flavor": "「踏入你自己缔造的传说。」",
  "effects": [
   {
+   "eid": "e9aea8e",
    "timing": "Whenever",
    "condition": "you deactivate a Genre",
    "effect": "+1 Power",

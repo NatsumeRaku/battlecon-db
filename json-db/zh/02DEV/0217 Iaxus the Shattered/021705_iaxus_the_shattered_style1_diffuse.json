@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5fbd23",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e01d85f",
    "timing": "Reveal",
    "condition": "",
    "effect": "You may discard any number of Style cards from your hand (max 2); +2 Power for each.",

@@ -10,12 +10,14 @@
  "mechanic_summary": "Kai has 5 distinct Functions, which provide him with various bonuses. By outwitting his opponent, Kai can activate multiple functions to customize his attacks.",
  "effects": [
   {
+   "eid": "e8b7a23",
    "timing": "Setup",
    "condition": "",
    "effect": "All Functions are deactivated",
    "text": "<b>初始设置：</b>所有功能牌均未激活。"
   },
   {
+   "eid": "e8b7432",
    "timing": "Ante",
    "condition": "",
    "effect": "Select a Function secretly, then the opponent must guess its name. If the opponent is correct, Kai is Perplexed. Otherwise, activate the Function",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ee795a3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Perplexed: -1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat",
    "text": "困惑：每有 1 张激活的功能牌就<i-sb>-1 速度</i-sb>，然后停用所有功能牌。本回合你不能再为功能牌投注。"
   },
   {
+   "eid": "e36e310",
    "timing": "End",
    "condition": "",
    "effect": "Deactivate all Functions",

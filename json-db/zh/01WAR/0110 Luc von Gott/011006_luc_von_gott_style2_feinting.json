@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ede92b9",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1",
    "text": "<g-b>开始：</g-b>后退 1。"
   },
   {
+   "eid": "e90cb40",
    "timing": "End",
    "condition": "",
    "effect": "Advance 1-2",

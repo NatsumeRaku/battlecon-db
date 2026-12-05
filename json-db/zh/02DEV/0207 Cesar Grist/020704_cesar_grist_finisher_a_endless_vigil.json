@@ -17,12 +17,14 @@
  "flavor": "「恶人不得安歇……我也不得安歇。」",
  "effects": [
   {
+   "eid": "e7da44b",
    "timing": "",
    "condition": "",
    "effect": "Armor 4",
    "text": "<b>护甲 4</b>。"
   },
   {
+   "eid": "e209ffa",
    "timing": "End",
    "condition": "",
    "effect": "Deplete all Threat. For the rest of the duel, double Threat Bonuses from your UA. The next time you have 4+ Threat, you are eliminated",

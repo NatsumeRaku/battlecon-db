@@ -17,12 +17,14 @@
  "flavor": "「灵能强化……这可是我的最后手段。」",
  "effects": [
   {
+   "eid": "e298301",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Ignore Guard",
    "text": "<b>眩晕免疫，无视韧性</b>。"
   },
   {
+   "eid": "e46bc7d",
    "timing": "After",
    "condition": "",
    "effect": "Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have +0~2 Range",

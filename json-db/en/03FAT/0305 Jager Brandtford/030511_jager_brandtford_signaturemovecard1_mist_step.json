@@ -14,12 +14,14 @@
  "flavor": "“Nothing personal.”",
  "effects": [
   {
+   "eid": "e55c196",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 5+",
    "text": "Avoid attacks at Range <i-sb>5+</i-sb>."
   },
   {
+   "eid": "e66a043",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to a space adjacent to the Opponent",

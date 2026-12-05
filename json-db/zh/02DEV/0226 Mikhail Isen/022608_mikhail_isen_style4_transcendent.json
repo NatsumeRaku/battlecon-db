@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e78dc63",
    "timing": "Before",
    "condition": "3+ damage taken:",
    "effect": "+3 Power",

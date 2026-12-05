@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "edcd934",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 0-1; gain 1 Doom.",

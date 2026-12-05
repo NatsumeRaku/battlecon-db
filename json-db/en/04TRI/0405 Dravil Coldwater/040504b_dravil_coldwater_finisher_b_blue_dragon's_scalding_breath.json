@@ -14,12 +14,14 @@
  "flavor": "\"Let me tell you a story in the old tongue...\"",
  "effects": [
   {
+   "eid": "e0a83eb",
    "timing": "Reveal",
    "condition": "Ice",
    "effect": "You are stunned",
    "text": "<gy-b>Reveal, Ice:</gy-b> You are stunned."
   },
   {
+   "eid": "e4b666c",
    "timing": "Before",
    "condition": "",
    "effect": "Retreat 1",

@@ -14,12 +14,14 @@
  "flavor": "\"Psionics boost... this one's my last resort.\"",
  "effects": [
   {
+   "eid": "e298301",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Ignore Guard",
    "text": "<b>Stun Immunity</b>, Ignore Guard"
   },
   {
+   "eid": "e46bc7d",
    "timing": "After",
    "condition": "",
    "effect": "Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have +0~2 Range",

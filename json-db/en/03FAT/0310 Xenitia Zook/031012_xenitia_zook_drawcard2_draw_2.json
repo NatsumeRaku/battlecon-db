@@ -8,6 +8,7 @@
  "flavor": "\"As the heart beats, life springs forth.\"",
  "effects": [
   {
+   "eid": "e9d8f3f",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 2",

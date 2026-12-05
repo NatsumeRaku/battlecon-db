@@ -17,12 +17,14 @@
  "flavor": "「当精巧不够用时，就该动用过量的力量了！」",
  "effects": [
   {
+   "eid": "e5328dc",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate all bonuses and effects from Ammo. This attack can hit even if you did not ante Ammo",
    "text": "<gy-b>展示：</gy-b>取消<i-sb>弹药</i-sb>带来的所有强化与效果。即使你未投注<i-sb>弹药</i-sb>，此攻击仍可命中。"
   },
   {
+   "eid": "e1629a0",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-6",
@@ -30,6 +32,7 @@
    "optional": true
   },
   {
+   "eid": "e41065f",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-5",

@@ -14,6 +14,7 @@
  "flavor": "\"YO 'TAVIA, A LITTLE HELP HERE? THX.\" \"Seriously? Can you not do anything yourself?\"",
  "effects": [
   {
+   "eid": "e38c9e9",
    "timing": "Before",
    "condition": "the Opponent did not move",
    "effect": "Your Range becomes 1~6*",

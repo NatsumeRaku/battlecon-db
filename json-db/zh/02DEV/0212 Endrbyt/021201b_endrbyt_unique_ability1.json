@@ -10,6 +10,7 @@
  "mechanic_summary": "Endrbyt has additional Styles, Bases, and Mode cards to customize his kit, as well as 5 Energy Counters. Build the perfect loadout to adapt to the situation!",
  "effects": [
   {
+   "eid": "e489b1b",
    "timing": "Setup",
    "condition": "",
    "effect": "Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy",

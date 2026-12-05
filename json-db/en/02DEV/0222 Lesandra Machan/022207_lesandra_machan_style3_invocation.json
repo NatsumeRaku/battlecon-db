@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e7bab35",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Deactivate a Familiar for Armor 2",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "e80db50",
    "timing": "Before",
    "condition": "[blank]",
    "effect": "-2 Power",

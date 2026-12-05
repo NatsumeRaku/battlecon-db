@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ede7779",
    "timing": "Hit",
    "condition": "",
    "effect": "For each Arrow, +1 Power; remove your Emotion card: gain 2 Energy if Joy is face up, or +2 Power for each Sadness if Sadness is face up.",

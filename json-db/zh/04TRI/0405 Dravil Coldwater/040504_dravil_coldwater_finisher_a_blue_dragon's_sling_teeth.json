@@ -17,12 +17,14 @@
  "flavor": "「就在胜利看似无望之际，那条耐心的龙出手了。就像……这样！」",
  "effects": [
   {
+   "eid": "e0d2dc9",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 4",
    "text": "<b>护甲 4</b>。"
   },
   {
+   "eid": "e0a83eb",
    "timing": "Reveal",
    "condition": "Steam",
    "effect": "You are stunned",

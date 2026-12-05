@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ed52b5b",
    "timing": "Damage",
    "condition": "",
    "effect": "Chip 3 if the damage dealt equals your Range to the Opponent",
    "text": "<r-b>Damage:</r-b> Chip 3 if the damage dealt equals your Range to the Opponent."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

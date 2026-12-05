@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed79539",
    "timing": "Hit",
    "condition": "",
    "effect": "对手下回合 -1 速度。",
    "text": "对手下回合 <i-sb>-1 速度</i-sb>。"
   },
   {
+   "eid": "e4c5d6a",
    "timing": "Ongoing",
    "condition": "",
    "effect": "2+蓄力:距离再 +1。",

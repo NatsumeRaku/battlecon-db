@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e52c10d",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 2",
    "text": "<b>Avoid attacks at Range 2.</b>"
   },
   {
+   "eid": "ec835d4",
    "timing": "End",
    "condition": "",
    "effect": "Next beat, as a Limited Ante, you may Teleport to the nearest space behind the Opponent",

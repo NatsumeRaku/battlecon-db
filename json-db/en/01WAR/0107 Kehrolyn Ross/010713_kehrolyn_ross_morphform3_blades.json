@@ -11,6 +11,7 @@
  "flavor": "“So then, it is to be war between us?”",
  "effects": [
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power",

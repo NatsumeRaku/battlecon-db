@@ -14,6 +14,7 @@
  "flavor": "“There is only one thing you can do now: Scream! Scream for your life!”",
  "effects": [
   {
+   "eid": "ed62c66",
    "timing": "Hit",
    "condition": "",
    "effect": "Put any Suggestions in your Discard Piles into your supply. Then, activate all Suggestions. For the rest of the duel, Suggestions cannot be put into your Discard Piles",

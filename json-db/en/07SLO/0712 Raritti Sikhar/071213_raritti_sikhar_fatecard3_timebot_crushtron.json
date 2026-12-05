@@ -8,6 +8,7 @@
  "flavor": "“It's crushin' time... AGAIN!”",
  "effects": [
   {
+   "eid": "e218407",
    "timing": "",
    "condition": "",
    "effect": "Perform the Flip Trigger of an adjacent active Fate",

@@ -17,12 +17,14 @@
  "flavor": "「觉得『喘不过气』？哈哈哈！」",
  "effects": [
   {
+   "eid": "e004e20",
    "timing": "Reveal",
    "condition": "",
    "effect": "Ignore Priority penalties applied by your Unique Ability",
    "text": "<gy-b>展示：</gy-b><i-sb>无视</i-sb>你的特技施加的速度惩罚。"
   },
   {
+   "eid": "e8134e6",
    "timing": "Before",
    "condition": "",
    "effect": "Trash an Embellishment to Advance 3",
@@ -30,6 +32,7 @@
    "optional": true
   },
   {
+   "eid": "e3d3a6c",
    "timing": "Before",
    "condition": "Range 1~3",
    "effect": "Trash any number of Embellishments for +2 Power each",

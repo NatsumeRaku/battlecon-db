@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eb7bc54",
    "timing": "Before",
    "condition": "",
    "effect": "+3 active Modules: +2 Power",
    "text": "<bl-b>前置：</bl-b>+3 生效模块：<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e5e973f",
    "timing": "Before",
    "condition": "",
    "effect": "+2 active Modules: +2 Power",
    "text": "<bl-b>前置：</bl-b><i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "ed4904b",
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate up to 2 Modules",

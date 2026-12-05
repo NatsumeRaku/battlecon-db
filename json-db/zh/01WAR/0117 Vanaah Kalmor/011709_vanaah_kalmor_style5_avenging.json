@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec10869",
    "timing": "Hit",
    "condition": "Reactive Player",
    "effect": "+3 Power",

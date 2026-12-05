@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eaf1199",
    "timing": "",
    "condition": "",
    "effect": "X is a space the Motorcycle entered during this beat",
    "text": "X is a space the <i-sb>Motorcycle</i-sb> entered during this beat."
   },
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",

@@ -17,6 +17,7 @@
  "flavor": "「在你的未来，失败的阴影正在逼近……」",
  "effects": [
   {
+   "eid": "e6a05ae",
    "timing": "Before",
    "condition": "",
    "effect": "Name a card. Then, activate a Fate in your Spread (do not perform its Flip Trigger). If the named card was activated, +3 Power. If you have 4 or less active Fates, repeat this triggered effect",

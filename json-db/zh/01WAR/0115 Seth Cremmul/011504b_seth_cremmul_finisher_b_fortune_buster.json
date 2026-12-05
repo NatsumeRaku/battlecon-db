@@ -17,12 +17,14 @@
  "flavor": "「你的命运只有一个……」",
  "effects": [
   {
+   "eid": "e855bf9",
    "timing": "Start",
    "condition": "the Opponent's attack is a Finisher",
    "effect": "Become Active Player",
    "text": "成为先手玩家。"
   },
   {
+   "eid": "ed399fc",
    "timing": "Hit",
    "condition": "the Opponent's attack is a Finisher",
    "effect": "The Opponent is eliminated",

@@ -10,6 +10,7 @@
  },
  "effects": [
   {
+   "eid": "e1dfd11",
    "timing": "",
    "condition": "",
    "effect": "Next beat, +2 Power.",

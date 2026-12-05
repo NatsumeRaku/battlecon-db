@@ -17,12 +17,14 @@
  "flavor": "我向你保证，绝不止一根。",
  "effects": [
   {
+   "eid": "e622d11",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power and Armor bonuses from Frostflow",
    "text": "<p-b>展示：</p-b>取消<i-sb>霜流</i-sb>提供的<i-sb>威力</i-sb>与<b>护甲</b>加成。"
   },
   {
+   "eid": "ea1bfaf",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-5",
@@ -30,6 +32,7 @@
    "optional": true
   },
   {
+   "eid": "ea82bed",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-5",

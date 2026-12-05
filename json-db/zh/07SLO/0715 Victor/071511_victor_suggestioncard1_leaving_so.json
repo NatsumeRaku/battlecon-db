@@ -11,6 +11,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e5fd490",
    "timing": "Whenever",
    "condition": "The Opponent Retreats",
    "effect": "Trash this Suggestion",

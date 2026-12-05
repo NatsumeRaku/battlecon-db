@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7d2c2e",
    "timing": "Start",
    "condition": "",
    "effect": "威力+X,X=流转数 +2(至多 8)",

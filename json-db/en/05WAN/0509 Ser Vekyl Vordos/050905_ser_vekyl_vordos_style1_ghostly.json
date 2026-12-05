@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e03e53f",
    "timing": "Before",
    "condition": "",
    "effect": "Pull 1-2 if the opponent is on a Wisp. Pull 1 if the opponent is adjacent to a Wisp",

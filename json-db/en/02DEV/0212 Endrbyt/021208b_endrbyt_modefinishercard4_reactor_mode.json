@@ -13,12 +13,14 @@
  "flavor": "\"This couldn't possibly go wrong...\"",
  "effects": [
   {
+   "eid": "ec5df08",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Energy to gain 1 Force",
    "text": "<o-b>Ante:</o-b> Spend <i-sb>3 Energy</i-sb> to gain 1 Force."
   },
   {
+   "eid": "e18949c",
    "timing": "End",
    "condition": "",
    "effect": "Regain 3 Energy",

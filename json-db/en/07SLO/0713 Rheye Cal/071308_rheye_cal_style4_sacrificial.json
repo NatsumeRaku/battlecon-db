@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb6cfbf",
    "timing": "Start",
    "condition": "",
    "effect": "Choose a placed Talisman. Turn it face-up, perform its effect, then trash it",
    "text": "<g-b>Start:</g-b> Choose a placed <i-sb>Talisman</i-sb>. Turn it face-up, perform its effect, then trash it."
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

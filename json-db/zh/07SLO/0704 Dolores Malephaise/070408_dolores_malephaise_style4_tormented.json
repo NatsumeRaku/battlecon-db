@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e43fbd6",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 2 Life for +1 Power and regain Wings",

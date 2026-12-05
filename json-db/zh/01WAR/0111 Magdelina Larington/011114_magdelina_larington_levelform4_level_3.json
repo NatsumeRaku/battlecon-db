@@ -15,6 +15,7 @@
  "flavor": "「占据你这卑微的仆人……」",
  "effects": [
   {
+   "eid": "ec045aa",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 4 Trance to Level Up",

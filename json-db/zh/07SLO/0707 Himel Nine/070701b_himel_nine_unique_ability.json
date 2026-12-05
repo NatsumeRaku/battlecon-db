@@ -11,6 +11,7 @@
  "flavor": "「太棒了。」",
  "effects": [
   {
+   "eid": "e067b67",
    "timing": "Setup",
    "condition": "",
    "effect": "You are Invincible",

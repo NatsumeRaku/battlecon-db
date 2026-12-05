@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e02aa78",
    "timing": "Damage",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",
    "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible."
   },
   {
+   "eid": "e2ee93f",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to any space behind the Opponent",

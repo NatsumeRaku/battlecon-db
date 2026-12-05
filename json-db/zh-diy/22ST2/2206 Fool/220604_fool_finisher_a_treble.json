@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e7a9e03",
    "timing": "Start",
    "condition": "",
    "effect": "+X Power; X = twice your Arrows + 2; then your Arrows become 0.",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ebad6aa",
    "timing": "Start",
    "condition": "",
    "effect": "Choose an active Artifact and perform its Overcharge trigger",
    "text": "<g-b>Start:</g-b> Choose an active <i-sb>Artifact</i-sb> and perform its Overcharge trigger."
   },
   {
+   "eid": "e3c855e",
    "timing": "End",
    "condition": "",
    "effect": "Trash the Overcharged Artifact",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e2b306a",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Chip 2, Armor 1, and stop the Opponent's movement",

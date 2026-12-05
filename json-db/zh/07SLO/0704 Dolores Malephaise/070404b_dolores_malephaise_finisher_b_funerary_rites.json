@@ -17,6 +17,7 @@
  "flavor": "你的时日无多了。",
  "effects": [
   {
+   "eid": "e5db21c",
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, gain “Whenever the Opponent Advances or Retreats, Chip 1 per space they move.”",

@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "e3402c1",
    "timing": "",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>Armor 3</b>"
   },
   {
+   "eid": "e7d830a",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent gains Stun Immunity",
    "text": "<r-b>Hit:</r-b> The Opponent gains <b>Stun Immunity</b>."
   },
   {
+   "eid": "e270aa6",
    "timing": "After",
    "condition": "",
    "effect": "Lose all Armor",
    "text": "<bl-b>After:</bl-b> Lose all Armor."
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1",

@@ -17,12 +17,14 @@
  "flavor": "「有那么一瞬间，一切似乎都完美契合。」",
  "effects": [
   {
+   "eid": "edce336",
    "timing": "",
    "condition": "",
    "effect": "Triggers on your active Drinks are Optional this beat",
    "text": "本回合你的激活<i-sb>饮品牌</i-sb>触发为<i-sb>可选</i-sb>。"
   },
   {
+   "eid": "e3ea824",
    "timing": "Before",
    "condition": "1+ active <i-sb>Drinks</i-sb>",
    "effect": "Advance or Retreat 1. Perform this effect an additional time for each active Drink",

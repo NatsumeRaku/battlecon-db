@@ -8,6 +8,7 @@
  "flavor": "\"Such strength, to level empires!\"",
  "effects": [
   {
+   "eid": "efcdd45",
    "timing": "",
    "condition": "",
    "effect": "+4 Power",

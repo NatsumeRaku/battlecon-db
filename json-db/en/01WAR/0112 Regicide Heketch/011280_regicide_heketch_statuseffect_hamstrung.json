@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ed2143f",
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent cannot Advance or Retreat.",

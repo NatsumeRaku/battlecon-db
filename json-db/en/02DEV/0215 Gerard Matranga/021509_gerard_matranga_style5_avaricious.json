@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e1fb864",
    "timing": "Reveal",
    "condition": "",
    "effect": "If you have more Gold than active Mercenaries, +1 Power. Otherwise, +1 Priority",
    "text": "<gy-b>Reveal:</gy-b> If you have more <i-sb>Gold</i-sb> than active <i-sb>Mercenaries</i-sb>, <i-sb>+1 Power</i-sb>. Otherwise, <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "e264c77",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1",
    "text": "<g-b>Start:</g-b> Advance 1."
   },
   {
+   "eid": "eefb97c",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Gold",

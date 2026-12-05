@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e6fd4fd",
    "timing": "Reveal",
    "condition": "2+ Petrify held",
    "effect": "Armor 2",
    "text": "<gy-b>展示，2+<i-sb>晶化</i-sb>：</gy-b><b>护甲 2</b>"
   },
   {
+   "eid": "e6e7e28",
    "timing": "Reveal",
    "condition": "4+ Petrify held",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<gy-b>展示，4+<i-sb>晶化</i-sb>：</gy-b>你不能被推动或拉动。"
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",

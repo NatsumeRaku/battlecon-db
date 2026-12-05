@@ -7,12 +7,14 @@
  "mechanic_summary": "Trias has 6 Embellishment Cards, 3 Beginnings and 3 Endings. He can use these to enhance his attacks' powers and names. The longer his attack however, the slower he will be!",
  "effects": [
   {
+   "eid": "e37b5e0",
    "timing": "Setup",
    "condition": "",
    "effect": "6 inactive Embellishments (3 Beginnings and 3 Endings). Embellishments in your supply are always hidden from Opponents",
    "text": "<b>Setup:</b> You have 6 inactive Embellishments (3 Beginnings and 3 Endings). Embellishments in your supply are always hidden from Opponents."
   },
   {
+   "eid": "ed888be",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select 3 Beginning. It is activated when you reveal your Attack Pair",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e2eab2f",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select an Ending. It is activated when you reveal your Attack Pair",
@@ -27,12 +30,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e60448d",
    "timing": "Reveal",
    "condition": "1+ active Embellishments",
    "effect": "-3 Priority if. you have 2 active Embellishments. Otherwise, -1 Priority. Revealed Embellishments are applied to your attack",
    "text": "<gy-b>Reveal, 1+ active Embellishments:</gy-b> <i-sb>-3 Priority</i-sb> if. you have 2 active Embellishments. Otherwise, <i-sb>-1 Priority</i-sb>. Revealed Embellishments are applied to your attack."
   },
   {
+   "eid": "e4080c8",
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1",

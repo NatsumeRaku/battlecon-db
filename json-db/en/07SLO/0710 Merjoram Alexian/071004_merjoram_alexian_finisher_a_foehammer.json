@@ -14,18 +14,21 @@
  "flavor": "“My quest is not yet over...”",
  "effects": [
   {
+   "eid": "e3402c1",
    "timing": "",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>Armor 3</b>"
   },
   {
+   "eid": "e67911e",
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible",
    "text": "<r-b>Hit:</r-b> Push as far as possible."
   },
   {
+   "eid": "eb55feb",
    "timing": "After",
    "condition": "",
    "effect": "Close as far as possible",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "无视韧性。"
   },
   {
+   "eid": "e264c77",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1",

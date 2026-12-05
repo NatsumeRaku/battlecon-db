@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e816129",
    "timing": "Before",
    "condition": "5+ <i-sb>Chaos</i-sb>",
    "effect": "Teleport to any space",
    "text": "<bl-b>前置，5+<i-sb>混沌</i-sb>：</bl-b>瞬移至任意格。"
   },
   {
+   "eid": "ecff0b6",
    "timing": "Hit",
    "condition": "2+ <i-sb>Chaos</i-sb>",
    "effect": "Push or Pull 1–6",

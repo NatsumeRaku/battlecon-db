@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e079607",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to any space if you are on an edge of the arena. Otherwise, Advance or Retreat 1",

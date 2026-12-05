@@ -17,12 +17,14 @@
  "flavor": "「出来吧，黑风！」",
  "effects": [
   {
+   "eid": "ee847db",
    "timing": "Reveal",
    "condition": "",
    "effect": "Deactivate all Embellishments",
    "text": "<gy-b>展示：</gy-b>停用所有<i-sb>饰彩</i-sb>。"
   },
   {
+   "eid": "eb70190",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1-2",
@@ -30,6 +32,7 @@
    "optional": true
   },
   {
+   "eid": "ea7746e",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Push or Pull 1-2",

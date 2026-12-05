@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e9536bf",
    "timing": "Damage",
    "condition": "",
    "effect": "The Opponent must choose and discard a Base",

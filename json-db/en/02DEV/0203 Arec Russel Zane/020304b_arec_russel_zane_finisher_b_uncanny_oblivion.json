@@ -14,12 +14,14 @@
  "flavor": "\"You won't forget this one—oh, wait...\"",
  "effects": [
   {
+   "eid": "efc2d5f",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard. You and the Opponent ignore the effects of Influence",
    "text": "<b>Ignore Guard</b>. You and the Opponent ignore the effects of <i-sb>Influence</i-sb>."
   },
   {
+   "eid": "ece22b7",
    "timing": "Recycle",
    "condition": "hit the Opponent",
    "effect": "Trash the Opponent's attack pair. The Opponent skips cycling their Discard Piles",

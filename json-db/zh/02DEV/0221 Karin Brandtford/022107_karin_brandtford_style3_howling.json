@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e60ac5e",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. Check range from Jager",
    "text": "<b>眩晕免疫</b>。从<i-sb>雅格</i-sb>处检查距离。"
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "+2 Power",

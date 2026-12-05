@@ -10,24 +10,28 @@
  "mechanic_summary": "Tanis has 3 distinct Puppet Markers. She possesses these puppets to fight, jumping between them each beat.",
  "effects": [
   {
+   "eid": "e04d790",
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Puppet in each space adjacent to your Standup. The third Puppet remains in your supply",
    "text": "<b>初始设置：</b>在你的立像相邻的每一格放置 1 个木偶。第三个木偶留在你的供应区。"
   },
   {
+   "eid": "ea32ee1",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Possessed: The Puppet in your supply is considered Possessed",
    "text": "附身：你供应区中的木偶被视为已附身。"
   },
   {
+   "eid": "e99a588",
    "timing": "Recycle",
    "condition": "",
    "effect": "Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left",
    "text": "<gy-b>循环：</gy-b>撤回 1 个位于未被占据格的木偶，以瞬移至其所在格。若你移动了，则将供应区中的另一个木偶放入你离开前的所在格。"
   },
   {
+   "eid": "e642e3e",
    "timing": "Ongoing",
    "condition": "",
    "effect": "E",

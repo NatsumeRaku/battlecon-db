@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e1c693a",
    "timing": "Whenever",
    "condition": "an Opponent enters a Talisman's space",
    "effect": "Your Range becomes 1~6*",
    "text": "<p-b>When</p-b> an Opponent enters a <i-sb>Talisman</i-sb>'s space, your Range becomes 1~6*."
   },
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "ecfe608",
    "timing": "End",
    "condition": "",
    "effect": "Recover a Talisman",

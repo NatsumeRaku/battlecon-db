@@ -17,6 +17,7 @@
  "flavor": "你会成为我的新傀儡！",
  "effects": [
   {
+   "eid": "e089085",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent may not leave spaces adjacent to the Shadow, except to enter the Shadow's space",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ed7b1d8",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 2 Energy to Close 2",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e73930e",
    "timing": "After",
    "condition": "",
    "effect": "Spend 1 Energy to Retreat 1-2",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e321c8d",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 5 Firepower to become Active Player",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "ebb0749",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 2 Firepower for +0~2 Range",

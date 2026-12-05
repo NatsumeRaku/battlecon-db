@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ebd3dce",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Curse",
    "text": "<r-b>命中：</r-b>回收<i-sb>诅咒</i-sb>。"
   },
   {
+   "eid": "ebc9eb4",
    "timing": "",
    "condition": "",
    "effect": "This beat, whenever you would take more than 3 damage, take 3 damage instead",
    "text": "本回合， 每当 你将要受到 更多 比 3 伤害， 3 伤害 作为代替."
   },
   {
+   "eid": "e5e5632",
    "timing": "End",
    "condition": "",
    "effect": "Pull 0-1 per held Curse",

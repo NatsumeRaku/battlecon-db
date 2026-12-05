@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e3d4dee",
    "timing": "Start",
    "condition": "",
    "effect": "Spend 3 Control to Retreat 1",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e5f0db5",
    "timing": "Before",
    "condition": "",
    "effect": "Spend 3 Fury to Advance 3",

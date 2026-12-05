@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "e84f90d",
    "timing": "Ongoing",
    "condition": "",
    "effect": "The Opponent cannot Advance past you",
    "text": "The Opponent cannot Advance past you."
   },
   {
+   "eid": "e61cb23",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have Armor 2",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e271723",
    "timing": "Ongoing",
    "condition": "",
    "effect": "This beat, prevent the Opponent's attacks from Hitting you, and prevent all damage you would take.",
    "text": "本回合，防止对手的攻击命中你，并防止所有即将对你造成的伤害。"
   },
   {
+   "eid": "e788a30",
    "timing": "End",
    "condition": "",
    "effect": "Next beat, you have -2 Power.",

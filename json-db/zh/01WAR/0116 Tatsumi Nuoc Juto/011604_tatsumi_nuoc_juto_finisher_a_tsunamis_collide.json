@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea8788e",
    "timing": "Ongoing",
    "condition": "",
    "effect": "This attack does not hit Opponents Adjacent to Juto",
    "text": "此攻击不命中与<i-sb>朱托</i-sb>相邻的对手。"
   },
   {
+   "eid": "ec31ec0",
    "timing": "Reveal",
    "condition": "the Opponent between Tatsumi and Juto",
    "effect": "+3 Power and +2 Priority per space between you and Juto",

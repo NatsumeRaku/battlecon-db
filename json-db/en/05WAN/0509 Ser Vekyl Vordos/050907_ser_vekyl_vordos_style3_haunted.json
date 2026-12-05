@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e934b00",
    "timing": "Before",
    "condition": "Choose One",
    "effect": "Teleport to a Wisp, withdraw it, and gain +1 Power. Retreat 1",

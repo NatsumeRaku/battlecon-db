@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>无视韧性</i-sb>"
   },
   {
+   "eid": "e959b9b",
    "timing": "Hit",
    "condition": "",
    "effect": "Look at the face side of an inactive Fate in your Spread",

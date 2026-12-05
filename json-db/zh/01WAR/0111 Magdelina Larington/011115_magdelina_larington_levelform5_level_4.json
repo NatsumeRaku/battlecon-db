@@ -15,6 +15,7 @@
  "flavor": "「……让卡辛的意志透过你、透过我而闪耀。」",
  "effects": [
   {
+   "eid": "e5259f3",
    "timing": "Recycle",
    "condition": "",
    "effect": "Spend 5 Trance to Level Up",

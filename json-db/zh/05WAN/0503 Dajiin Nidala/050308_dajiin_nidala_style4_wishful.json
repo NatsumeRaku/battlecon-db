@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e488dd9",
    "timing": "Hit",
    "condition": "",
    "effect": "Activate a Wish (flip it back to its active side, it is not Granted)",
    "text": "<r-b>命中：</r-b>激活 1 个<i-sb>愿望</i-sb>（将其翻回激活面，它不是<i-sb>已被实现</i-sb>）。"
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1",

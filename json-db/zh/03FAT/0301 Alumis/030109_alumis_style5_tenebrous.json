@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5f94eb",
    "timing": "When",
    "condition": "the Opponent enters the Shadow's space",
    "effect": "Chip 2 and stop the Opponent's movement",

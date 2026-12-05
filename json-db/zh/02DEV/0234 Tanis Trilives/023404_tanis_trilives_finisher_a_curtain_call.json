@@ -17,6 +17,7 @@
  "flavor": "「女士们先生们，感谢各位，代表我们全体剧组——尤其是我们尊敬的演员们！」",
  "effects": [
   {
+   "eid": "e170345",
    "timing": "Before",
    "condition": "",
    "effect": "+4 Power per adjacent Puppet",

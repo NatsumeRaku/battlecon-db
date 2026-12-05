@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "Desperation",
    "effect": "Armor 2",
    "text": "<r-b>Hit, <i-sb>Desperation</i-sb>:</r-b> <b>Armor 2</b>."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

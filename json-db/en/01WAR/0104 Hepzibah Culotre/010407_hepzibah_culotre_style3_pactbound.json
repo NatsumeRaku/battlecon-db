@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2666ed",
    "timing": "Start",
    "condition": "2+ active Pacts",
    "effect": "Regain 2 life",
    "text": "<g-b>Start, 2+ active Pacts:</g-b> Regain 2 life."
   },
   {
+   "eid": "e2c699f",
    "timing": "End",
    "condition": "",
    "effect": "Choose an active Pact. It cannot be deactivated this beat",

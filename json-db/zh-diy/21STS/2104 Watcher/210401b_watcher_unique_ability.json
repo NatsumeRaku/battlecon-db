@@ -10,24 +10,28 @@
  "mechanic_summary": "Watcher's Deva Form is a two-sided Form card (Calm/Wrath) that starts Calm-side up, with Miracle (max 3, starting at 1). Calm: no effect; at Reveal, leaving Calm gains her 1 Energy; at End, while Calm, she Regains 1 Miracle (max 3). Wrath: +2 Power and damage she takes is doubled. Ante: spend 3 Miracle to become Divinity (a single-sided Form card: +5 Power; at End she returns to Calm, gaining 1 extra Energy if she did not Hit). Her Finisher alpha may become Divinity without spending Miracle.",
  "effects": [
   {
+   "eid": "ee28737",
    "timing": "Setup",
    "condition": "",
    "effect": "You have 1 Miracle; consume the rest. Nirvana Stance begins Calm side up.",
    "text": "<b>初始设置：</b>你拥有 <i-sb>1 奇迹</i-sb>，消耗其余。将<i-sb>无极姿态</i-sb>的<i-sb>平静</i-sb>面朝上。"
   },
   {
+   "eid": "e66f75f",
    "timing": "Reveal",
    "condition": "you left Calm",
    "effect": "Gain 1 Energy.",
    "text": "<gy-b>展示，离开平静：</gy-b>获得 1 能量。"
   },
   {
+   "eid": "e5c152d",
    "timing": "End",
    "condition": "you are in Calm",
    "effect": "Regain 1 Miracle (max 3).",
    "text": "<g-b>结束，处于平静：</g-b>回收 <i-sb>1 奇迹</i-sb>（至多 3）。"
   },
   {
+   "eid": "e6d7b6f",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Miracles: become Divinity.",

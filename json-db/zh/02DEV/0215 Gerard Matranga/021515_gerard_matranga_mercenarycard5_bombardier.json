@@ -13,6 +13,7 @@
  "flavor": "「听说你想搞出点动静……」",
  "effects": [
   {
+   "eid": "efa2b61",
    "timing": "After",
    "condition": "[blank]",
    "effect": "Chip 1",

@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ee0e974",
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "+4 Power",
    "text": "<gy-b>Reveal, 3+ <i>Modules</i> active:</gy-b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>."
   },
   {
+   "eid": "e4274a3",
    "timing": "Reveal",
    "condition": "[blank]",
    "effect": "-4 Priority",
    "text": "<gy-b>Reveal, 3+ <i>Modules</i> active:</gy-b> <i-sb>+4 Power</i-sb> and <i-sb>-4 Priority</i-sb>."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

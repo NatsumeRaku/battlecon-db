@@ -17,6 +17,7 @@
  "flavor": "「窒息检测警告！」",
  "effects": [
   {
+   "eid": "e275fda",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers",

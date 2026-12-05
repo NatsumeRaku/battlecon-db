@@ -17,12 +17,14 @@
  "flavor": "「嘿，坏蛋们，不觉得该让胜算公平点时吗？」",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>。"
   },
   {
+   "eid": "ed0f954",
    "timing": "Damage",
    "condition": "",
    "effect": "The Opponent's life becomes equal to your life (after damage is dealt)",

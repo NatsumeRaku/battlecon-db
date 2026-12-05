@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "3+ Petrify held",
    "effect": "+2 Power",
    "text": "<gy-b>展示，持有 3+ <i-sb>晶化</i-sb>：</gy-b><i-sb>+2 威力</i-sb>与<i-sb>+2 韧性</i-sb>。"
   },
   {
+   "eid": "e67ad63",
    "timing": "Reveal",
    "condition": "3+ Petrify held",
    "effect": "+2 Guard",
    "text": "<gy-b>展示，持有 3+ <i-sb>晶化</i-sb>：</gy-b><i-sb>+2 威力</i-sb>与<i-sb>+2 韧性</i-sb>。"
   },
   {
+   "eid": "eb36f8f",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1-3",

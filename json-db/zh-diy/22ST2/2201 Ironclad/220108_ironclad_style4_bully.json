@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e535cfa",
    "timing": "Ongoing",
    "condition": "",
    "effect": "+2 Power while you have 1+ Vulnerable.",

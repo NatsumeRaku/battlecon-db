@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e360d3d",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity. X is on the Gate",

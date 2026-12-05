@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e7711cf",
    "timing": "",
    "condition": "",
    "effect": "This attack's Range is 1~6 and cannot be modified by any other effect or your Style",
    "text": "This attack's Range is 1~6 and cannot be modified by any other effect or your Style."
   },
   {
+   "eid": "e7d830a",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent gains Stun Immunity",
    "text": "<r-b>Hit:</r-b> the Opponent gains <b>Stun Immunity</b>."
   },
   {
+   "eid": "e1de559",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1. Regain an Influence",

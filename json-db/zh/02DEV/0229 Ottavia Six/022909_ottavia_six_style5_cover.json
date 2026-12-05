@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e8fdf83",
    "timing": "After",
    "condition": "",
    "effect": "Armor 2",

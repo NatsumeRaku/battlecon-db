@@ -10,12 +10,14 @@
  "mechanic_summary": "Oriax has 6 distinct Deity Cards. These provide him with varied benefits, but are trashed after use. His final 3 Deities provide more powerful effects.",
  "effects": [
   {
+   "eid": "ea33488",
    "timing": "Setup",
    "condition": "",
    "effect": "All of your Deities are inactive",
    "text": "<b>初始设置：</b>你的所有神祇处于未激活状态。"
   },
   {
+   "eid": "e315bdc",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Deity",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e72b438",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play",
    "text": "绝境：若你在场上的神祇（无论已激活或未激活）为 3 个或更少，你就处于绝境。"
   },
   {
+   "eid": "e162111",
    "timing": "End",
    "condition": "",
    "effect": "Trash all active Deities",

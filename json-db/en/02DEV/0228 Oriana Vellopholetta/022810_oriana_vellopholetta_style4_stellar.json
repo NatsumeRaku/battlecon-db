@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e816129",
    "timing": "Before",
    "condition": "5+ <i-sb>Chaos</i-sb>",
    "effect": "Teleport to any space",
    "text": "<bl-b>Before, 5+ <i-sb>Chaos</i-sb>:</bl-b> Teleport to any space."
   },
   {
+   "eid": "ecff0b6",
    "timing": "Hit",
    "condition": "2+ <i-sb>Chaos</i-sb>",
    "effect": "Push or Pull 1–6",

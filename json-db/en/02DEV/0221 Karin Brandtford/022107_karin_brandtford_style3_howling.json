@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e60ac5e",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. Check range from Jager",
    "text": "<b>Stun Immunity</b>. Check range from <i-sb>Jager</i-sb>."
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "+2 Power",

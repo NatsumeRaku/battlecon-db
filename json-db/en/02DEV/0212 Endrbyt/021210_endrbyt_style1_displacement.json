@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "e5760a2",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 2 Energy to Push or Pull 1-2",

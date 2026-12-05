@@ -14,6 +14,7 @@
  "flavor": "Kneel before the master's voice!",
  "effects": [
   {
+   "eid": "e887897",
    "timing": "Before",
    "condition": "",
    "effect": "+0~2 Range and +3 Power per Wisp between you and the opponent",

@@ -8,6 +8,7 @@
  "flavor": "“???”",
  "effects": [
   {
+   "eid": "e8bf086",
    "timing": "",
    "condition": "",
    "effect": "+1 Guard next beat per adjacent active Fate",

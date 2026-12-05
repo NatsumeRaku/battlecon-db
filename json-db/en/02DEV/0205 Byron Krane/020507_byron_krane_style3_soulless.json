@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "ea3c272",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. Prevent all incoming damage",
    "text": "<b>Stun Immunity</b>. Prevent all incoming damage."
   },
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "Range 1",
    "effect": "+2 Power",
    "text": "<gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>."
   },
   {
+   "eid": "ec3c70c",
    "timing": "Reveal",
    "condition": "Range 1",
    "effect": "Chip 2",
    "text": "<gy-b>Reveal, Range 1:</gy-b> <i-sb>+2 Power</i-sb>, <b>Chip 2</b>."
   },
   {
+   "eid": "e8eaa5e",
    "timing": "End",
    "condition": "",
    "effect": "Deplete a Mask. You are eliminated if you could not",

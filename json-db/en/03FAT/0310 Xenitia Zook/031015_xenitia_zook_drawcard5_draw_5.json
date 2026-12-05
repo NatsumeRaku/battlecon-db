@@ -8,6 +8,7 @@
  "flavor": "\"Do I dare it? Has my life become merely a weapon?\"",
  "effects": [
   {
+   "eid": "ee004cb",
    "timing": "",
    "condition": "",
    "effect": "<draw> = 5",

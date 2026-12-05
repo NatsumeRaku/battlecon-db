@@ -7,12 +7,14 @@
  "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases.",
  "effects": [
   {
+   "eid": "e7b3cc0",
    "timing": "Setup",
    "condition": "",
    "effect": "Select one Weapon and activate it. The rest are inactive",
    "text": "<b>Setup:</b> Select one Weapon and activate it. The rest are inactive."
   },
   {
+   "eid": "e602c5d",
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat)",

@@ -7,12 +7,14 @@
  "mechanic_summary": "Heketch has a Shadowstep Token. He can ante this to teleport near the opponent and gain a Priority bonus. Use this at the right time to catch the Opponent off guard.",
  "effects": [
   {
+   "eid": "e318d75",
    "timing": "Setup",
    "condition": "",
    "effect": "Shadowstep",
    "text": "<b>Setup:</b> You have <i-sb>Shadowstep</i-sb>."
   },
   {
+   "eid": "ec7bf3d",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Shadowstep (+3 Priority. Teleport to any space adjacent to the Opponent)",
@@ -20,6 +22,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ec48b09",
    "timing": "End",
    "condition": "Range 3+",
    "effect": "Regain Shadowstep",

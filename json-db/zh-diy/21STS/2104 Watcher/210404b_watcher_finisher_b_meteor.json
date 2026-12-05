@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5e638e",
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, the Opponent cannot Retreat.",

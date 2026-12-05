@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e395a03",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 2~3. Ignore Guard",

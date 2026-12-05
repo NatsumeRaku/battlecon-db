@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ec10869",
    "timing": "Hit",
    "condition": "3+ Petrify held",
    "effect": "+3 Power",

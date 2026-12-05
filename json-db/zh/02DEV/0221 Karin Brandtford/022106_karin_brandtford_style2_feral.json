@@ -16,24 +16,28 @@
  },
  "effects": [
   {
+   "eid": "eb23c4f",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-2",
    "text": "<g-b>开始：</g-b>前进 1-2。"
   },
   {
+   "eid": "e49de62",
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat 2",
    "text": "<r-b>命中：</r-b>后退 2。"
   },
   {
+   "eid": "eeb4ac3",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Stun the Opponent",
    "text": "<r-b>命中，对手位于雅格所在格：</r-b>眩晕对手。"
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e5fefe9",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-3. Shift a Scouter 1 per space Retreated this way",
    "text": "<g-b>Start:</g-b> Retreat 1-3. Shift a <i-sb>Scouter</i-sb> 1 per space Retreated this way."
   },
   {
+   "eid": "e27af71",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 4",

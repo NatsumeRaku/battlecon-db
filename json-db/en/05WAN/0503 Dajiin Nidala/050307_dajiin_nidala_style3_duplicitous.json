@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "ec6344f",
    "timing": "Reveal",
    "condition": "Wish anted",
    "effect": "Stun Immunity",
    "text": "<gy-b>Reveal, <i-sb>Wish anted</i-sb>:</gy-b> <b>Stun Immunity</b> and <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "Wish anted",
    "effect": "+2 Power",
    "text": "<gy-b>Reveal, <i-sb>Wish anted</i-sb>:</gy-b> <b>Stun Immunity</b> and <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e0247b9",
    "timing": "Reveal",
    "condition": "Powerless",
    "effect": "+3 Guard",
    "text": "<gy-b>Reveal, <i-sb>Powerless</i-sb>:</gy-b> <i-sb>+3 Guard</i-sb>."
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

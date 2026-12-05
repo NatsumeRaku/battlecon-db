@@ -14,12 +14,14 @@
  "flavor": "\"Did you think it was going to be that easy?\"",
  "effects": [
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>."
   },
   {
+   "eid": "e0e4e3e",
    "timing": "After",
    "condition": "",
    "effect": "Regain 3 life",

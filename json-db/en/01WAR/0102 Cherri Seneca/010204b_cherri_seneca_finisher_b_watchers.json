@@ -14,12 +14,14 @@
  "flavor": "For us, there are no more secrets.",
  "effects": [
   {
+   "eid": "e07a9b1",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to any space. Push or Pull 1-6",
    "text": "<r-b>Hit:</r-b> Teleport to any space. Push or Pull 1-6."
   },
   {
+   "eid": "e90ca48",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, gain “End: Regain Insight.”",

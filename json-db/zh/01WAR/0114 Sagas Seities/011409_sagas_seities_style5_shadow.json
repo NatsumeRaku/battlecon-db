@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e8d34e2",
    "timing": "Start",
    "condition": "",
    "effect": "Teleport to any space if you are on an edge of the arena. Otherwise, Advance 1",
    "text": "<g-b>开始：</g-b>若你位于竞技场边缘，瞬移至任意一格。否则，前进 1。"
   },
   {
+   "eid": "ed6dedc",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 0-3 if the Opponent is on an edge of the arena. Otherwise, Push 1",
    "text": "<r-b>命中：</r-b>若对手位于竞技场边缘，拉动 0-3。否则，推动 1。"
   },
   {
+   "eid": "e4d5641",
    "timing": "Hit",
    "condition": "Range 3",
    "effect": "Spend Mirror for +2 Power",

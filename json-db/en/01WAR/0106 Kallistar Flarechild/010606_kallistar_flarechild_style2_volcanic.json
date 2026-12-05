@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb79e1d",
    "timing": "Hit",
    "condition": "Elemental",
    "effect": "Next beat, +1 Power",
    "text": "<r-b>Hit, Elemental:</r-b> Next beat, <i-sb>+1 Power</i-sb>."
   },
   {
+   "eid": "e2680c9",
    "timing": "End",
    "condition": "Human",
    "effect": "Teleport to any space",

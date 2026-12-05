@@ -14,12 +14,14 @@
  "flavor": "The Well of Souls calls for you!",
  "effects": [
   {
+   "eid": "e4f8511",
    "timing": "Reveal",
    "condition": "4+ Masks depleted",
    "effect": "+3 Priority",
    "text": "<gy-b>Reveal, 4+ Masks depleted:</gy-b> <i-sb>+3 Priority</i-sb>."
   },
   {
+   "eid": "e673d74",
    "timing": "Reveal",
    "condition": "all Masks depleted",
    "effect": "The Opponent cannot Retreat",

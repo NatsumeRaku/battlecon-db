@@ -10,6 +10,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ecf2ed7",
    "timing": "Before",
    "condition": "",
    "effect": "Activate the Chorus",
@@ -17,6 +18,7 @@
    "optional": true
   },
   {
+   "eid": "e0e8eaa",
    "timing": "After",
    "condition": "",
    "effect": "Place a Zombie in each space in your attack's Range that doesn't contain one. (Range is only counted towards the Opponent)",

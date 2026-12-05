@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ef94771",
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat 1-5",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "e7a868d",
    "timing": "Hit",
    "condition": "Range 1",
    "effect": "Spend Shadowstep. If you did, next beat, the Opponent cannot Advance or Retreat",

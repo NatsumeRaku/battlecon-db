@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>前置：</bl-b>前进 1。"
   },
   {
+   "eid": "e03b154",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 2",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec53b18",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 0-3, as far as possible. -1 Power per space pushed",

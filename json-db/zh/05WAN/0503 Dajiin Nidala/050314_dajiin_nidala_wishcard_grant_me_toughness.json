@@ -11,6 +11,7 @@
  "flavor": "「有此力量，无人能阻挡你！」",
  "effects": [
   {
+   "eid": "ed6ce71",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Armor 3",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e3bfcf0",
    "timing": "Hit",
    "condition": "",
    "effect": "Shift a Target 1. Shift a Target 1. Shift a Target 1",
    "text": "<r-b>Hit:</r-b> Shift a <i-sb>Target</i-sb> 1. Shift a <i-sb>Target</i-sb> 1. Shift a <i-sb>Target</i-sb> 1."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

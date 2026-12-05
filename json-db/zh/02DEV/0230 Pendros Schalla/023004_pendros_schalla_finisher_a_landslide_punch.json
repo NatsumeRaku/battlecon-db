@@ -17,6 +17,7 @@
  "flavor": "「准备好吃土了吗！？」",
  "effects": [
   {
+   "eid": "eca25ff",
    "timing": "Hit",
    "condition": "",
    "effect": "Close 6. Push as far as possible",

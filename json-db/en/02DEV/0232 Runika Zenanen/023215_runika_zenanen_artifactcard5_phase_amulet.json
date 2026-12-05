@@ -11,6 +11,7 @@
  "flavor": "“Victory is within my reach!”",
  "effects": [
   {
+   "eid": "e93e76e",
    "timing": "",
    "condition": "",
    "effect": "+0~2 Range, Ignore Guard",

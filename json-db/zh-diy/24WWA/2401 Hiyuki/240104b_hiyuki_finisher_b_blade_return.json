@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5b9365",
    "timing": "Start",
    "condition": "",
    "effect": "威力+X。X=归刃区数量×2(至多 6);支付全部归刃,退出预求身。",

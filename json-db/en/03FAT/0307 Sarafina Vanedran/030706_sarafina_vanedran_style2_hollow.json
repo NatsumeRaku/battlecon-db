@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "Range 3",
    "effect": "+2 Power",
    "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb> and <i-sb>Ignore Armor</i-sb>."
   },
   {
+   "eid": "e568575",
    "timing": "Hit",
    "condition": "Range 3",
    "effect": "Ignore Armor",
    "text": "<r-b>Hit, Range 3:</r-b> <i-sb>+2 Power</i-sb> and <i-sb>Ignore Armor</i-sb>."
   },
   {
+   "eid": "e291bd4",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain a Force",
    "text": "<r-b>Damage:</r-b> Regain a <i-sb>Force</i-sb>."
   },
   {
+   "eid": "ee61367",
    "timing": "End",
    "condition": "",
    "effect": "Projection 2",

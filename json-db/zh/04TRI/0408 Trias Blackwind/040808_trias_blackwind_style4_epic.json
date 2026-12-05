@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e737639",
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the stats and effects of all active Embellishments again",
    "text": "<gy-b>展示：</gy-b>再次应用所有激活<i-sb>饰彩</i-sb>的数值与效果。"
   },
   {
+   "eid": "ede92b9",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1",

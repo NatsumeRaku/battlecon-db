@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eee43e2",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Recursion cannot be placed on this attack. This effect still works while it is in your Discard Piles",
    "text": "<b>眩晕免疫</b>，<i-sb>递归</i-sb>不能被放置在此攻击上。此效果在其位于你的弃牌堆时仍然生效。"
   },
   {
+   "eid": "e1e82a5",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 1 Recursion, placing it on Discard Pile 1",
    "text": "<r-b>命中：</r-b>回收 <i-sb>1 递归</i-sb>，放在<i-sb>弃牌堆 1</i-sb> 上。"
   },
   {
+   "eid": "efb2b3d",
    "timing": "End",
    "condition": "",
    "effect": "Move a Recursion from Discard Pile 2 into Discard Pile 1",

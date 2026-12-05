@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "eb443ee",
    "timing": "Whenever",
    "condition": "The Opponent Advances",
    "effect": "+3 Guard",
    "text": "<p-b>When</p-b> the Opponent Advances, <i-sb>+3 Guard</i-sb>."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "The Opponent Retreated",
    "effect": "Advance or Retreat 1",

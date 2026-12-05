@@ -13,6 +13,7 @@
  "flavor": "「战斗还没结束。别想跑，渣滓。」",
  "effects": [
   {
+   "eid": "ea978ef",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Gold to prevent the Opponent from Advancing past you",

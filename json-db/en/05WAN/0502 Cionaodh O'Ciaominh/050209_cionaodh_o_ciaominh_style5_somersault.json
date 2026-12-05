@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e2ff172",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1-2 towards the Motorcycle. If you are on the Motorcycle, Advance or Retreat 1 instead",

@@ -10,6 +10,7 @@
  },
  "effects": [
   {
+   "eid": "e2d57e7",
    "timing": "",
    "condition": "",
    "effect": "You cannot Advance, Retreat, Push, or Pull.",

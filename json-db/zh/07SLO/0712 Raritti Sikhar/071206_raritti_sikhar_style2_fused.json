@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e758467",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1 per active Fate",
    "text": "<bl-b>前置：</bl-b>每有 1 个已激活 <i-sb>命运</i-sb>就前进 1。"
   },
   {
+   "eid": "e57f098",
    "timing": "End",
    "condition": "this attack hit, 4 or fewer active Fates",
    "effect": "Activate a Fate (do not perform its Flip Trigger)",

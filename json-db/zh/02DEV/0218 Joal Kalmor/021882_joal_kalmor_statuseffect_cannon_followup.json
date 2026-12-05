@@ -10,6 +10,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e919130",
    "timing": "",
    "condition": "",
    "effect": "Next beat, you have \"Before: Advance 1-2.\"",

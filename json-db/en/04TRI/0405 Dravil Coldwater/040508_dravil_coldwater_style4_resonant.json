@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ebf64de",
    "timing": "Reveal",
    "condition": "Ice",
    "effect": "+1 Power per space between you and the Opponent",
    "text": "<gy-b>Reveal, <i-sb>Ice</i-sb>:</gy-b> <i-sb>+1 Power</i-sb> per space between you and the Opponent."
   },
   {
+   "eid": "e363bd3",
    "timing": "Reveal",
    "condition": "Steam",
    "effect": "+1 Priority per space between you and the Opponent",
    "text": "<gy-b>Reveal, <i-sb>Steam</i-sb>:</gy-b> <i-sb>+1 Priority</i-sb> per space between you and the Opponent."
   },
   {
+   "eid": "e3275b6",
    "timing": "Hit",
    "condition": "",
    "effect": "Swap the positions of your Ice and Steam Markers",

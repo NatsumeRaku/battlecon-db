@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "efe7ca2",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance or Retreat 1. +1 Power if you Advanced past the Opponent",
    "text": "<r-b>命中：</r-b>前进或后退 1。若你前进越过了对手，<i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

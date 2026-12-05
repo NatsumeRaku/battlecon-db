@@ -10,42 +10,49 @@
  "mechanic_summary": "Fool's Echo Quiver: up to 3 Arrows, starting with 3. At Hit he must spend 1 Arrow and cannot Hit without one; at Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card counts Joy or Sadness (face up 1, sideways 2, max 2); at Start Joy pays 1 Energy each and is removed, while Sadness gives his attacks -1 Power each. At End he retreats 0-1.",
  "effects": [
   {
+   "eid": "e978759",
    "timing": "Setup",
    "condition": "",
    "effect": "You have 3 Arrows.",
    "text": "<b>初始设置：</b>你拥有 <i-sb>3 箭矢</i-sb>。"
   },
   {
+   "eid": "e39fd10",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have up to 3 Arrows.",
    "text": "你至多拥有 <i-sb>3 箭矢</i-sb>。"
   },
   {
+   "eid": "eb3e3ad",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1 Arrow; you cannot Hit with no Arrows.",
    "text": "<r-b>命中：</r-b>支付 <i-sb>1 箭矢</i-sb>；若你没有箭矢，则不能命中。"
   },
   {
+   "eid": "e213e7b",
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain 1 Arrow; if you Hit last beat, Regain 1 more.",
    "text": "<gy-b>循环：</gy-b>回收 <i-sb>1 箭矢</i-sb>；若你上回合命中过，额外回收 <i-sb>1 箭矢</i-sb>。"
   },
   {
+   "eid": "ebc7fab",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Your Emotion card is two-sided (Joy/Sadness): off the board = no Emotion; face up = 1; sideways = 2 (max 2). Joy and Sadness are mutually exclusive.",
    "text": "情绪卡双面（<i-sb>喜悦</i-sb>/<i-sb>悲伤</i-sb>）：不在场＝无情绪；正面朝上＝1；横置＝2（至多 2）。喜悦与悲伤互斥。"
   },
   {
+   "eid": "ec3b3fa",
    "timing": "Start",
    "condition": "",
    "effect": "If Joy is face up: gain 1 Energy per Joy, then remove the Emotion card. If Sadness is face up: your attacks have -X Power, X = your Sadness.",
    "text": "<g-b>开始：</g-b>若喜悦面朝上：你每有 <i-sb>1 喜悦</i-sb> 就获得 1 能量，然后将情绪卡移出。若悲伤面朝上：你的攻击 <i-sb>-X 威力</i-sb>，X 是你的<i-sb>悲伤</i-sb>数。"
   },
   {
+   "eid": "ec123e9",
    "timing": "End",
    "condition": "",
    "effect": "Retreat 0-1.",

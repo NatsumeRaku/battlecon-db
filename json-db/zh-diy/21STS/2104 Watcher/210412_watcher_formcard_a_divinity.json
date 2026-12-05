@@ -15,24 +15,28 @@
  },
  "effects": [
   {
+   "eid": "e785dd9",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Nirvana Stance is turned face down and disabled.",
    "text": "（<i-sb>无极姿态</i-sb>翻面朝下并禁用。）"
   },
   {
+   "eid": "e0edcea",
    "timing": "Ongoing",
    "condition": "",
    "effect": "+5 Power.",
    "text": "<i-sb>+5 威力</i-sb>。"
   },
   {
+   "eid": "e646ffe",
    "timing": "End",
    "condition": "",
    "effect": "Turn Nirvana Stance Calm side up.",
    "text": "<g-b>结束：</g-b>将<i-sb>无极姿态</i-sb>翻回<i-sb>平静</i-sb>面朝上。"
   },
   {
+   "eid": "eeed962",
    "timing": "End",
    "condition": "you did not Hit",
    "effect": "Gain 1 Energy.",

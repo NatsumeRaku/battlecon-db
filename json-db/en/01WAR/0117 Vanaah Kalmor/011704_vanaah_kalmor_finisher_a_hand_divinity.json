@@ -14,18 +14,21 @@
  "flavor": "\"The divine twilight calls for your soul!\"",
  "effects": [
   {
+   "eid": "ea1c963",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>Armor 3</b>, <b>Stun Immunity</b>."
   },
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Armor 3</b>, <b>Stun Immunity</b>."
   },
   {
+   "eid": "e42960c",
    "timing": "After",
    "condition": "",
    "effect": "Advance 1-6",

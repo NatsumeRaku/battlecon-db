@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e8b2d48",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<b>无视韧性</b>，<b>无视护甲</b>。"
   },
   {
+   "eid": "ea25398",
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat",

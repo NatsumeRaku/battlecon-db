@@ -17,12 +17,14 @@
  "flavor": "「快来，大家都进来！」",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>。"
   },
   {
+   "eid": "e17e5c6",
    "timing": "Hit",
    "condition": "",
    "effect": "+3 Power per Zombie on or adjacent to the Opponent",

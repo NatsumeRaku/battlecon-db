@@ -8,6 +8,7 @@
  "flavor": "\"WHAT!?... BUT THAT'S IMPOSSIBLE!!!\"",
  "effects": [
   {
+   "eid": "e3efa58",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 1 Life to become Invincible",

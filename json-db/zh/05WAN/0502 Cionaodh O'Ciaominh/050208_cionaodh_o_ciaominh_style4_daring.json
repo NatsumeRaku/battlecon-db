@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e5a8b3e",
    "timing": "After",
    "condition": "",
    "effect": "Your opponent chooses a Style in your hand. If you reveal that Style next beat, +2 Power and +1 Priority",

@@ -11,6 +11,7 @@
  "flavor": "「生与死不过是力量——是可被我们意志弯折的工具。」",
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",

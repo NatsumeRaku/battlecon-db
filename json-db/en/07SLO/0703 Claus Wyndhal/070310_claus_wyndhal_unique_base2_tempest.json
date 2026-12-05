@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>"
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "the Opponent is on an edge of the arena",
    "effect": "+2 Power",
    "text": "<r-b>Hit, the Opponent is on an edge of the arena:</r-b> <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e6f3899",
    "timing": "After",
    "condition": "",
    "effect": "Advance 1-3",

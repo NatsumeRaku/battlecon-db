@@ -14,12 +14,14 @@
  "flavor": "\"There will be no retreat! Now die with honor!\"",
  "effects": [
   {
+   "eid": "ef33149",
    "timing": "",
    "condition": "",
    "effect": "Armor 6",
    "text": "<b>Armor 6</b>"
   },
   {
+   "eid": "e8bad4a",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-5. +1 Power per space moved. +1 Power per damage prevented by your Armor",

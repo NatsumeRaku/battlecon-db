@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>"
   },
   {
+   "eid": "e03b154",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 2",
    "text": "<bl-b>After:</bl-b> Retreat 2."
   },
   {
+   "eid": "e07b5c0",
    "timing": "End",
    "condition": "Range 1",
    "effect": "Chip 1",

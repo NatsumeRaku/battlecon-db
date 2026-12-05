@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb36f8f",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1-3",

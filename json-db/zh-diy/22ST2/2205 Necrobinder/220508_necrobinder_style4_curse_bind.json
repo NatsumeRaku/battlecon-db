@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e0fcb90",
    "timing": "Ongoing",
    "condition": "",
    "effect": "For each 2 Doom you have, +1 Power.",

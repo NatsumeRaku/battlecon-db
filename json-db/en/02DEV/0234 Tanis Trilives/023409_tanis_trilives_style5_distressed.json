@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "efe2dcb",
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1-2 towards Eris. If the Opponent is on Eris, Push or Pull 1-2 instead",
    "text": "<g-b>Start:</g-b> Push or Pull 1-2 towards <i-sb>Eris</i-sb>. If the Opponent is on <i-sb>Eris</i-sb>, Push or Pull 1-2 instead."
   },
   {
+   "eid": "e1fa804",
    "timing": "End",
    "condition": "",
    "effect": "Shift a Puppet 1-6",

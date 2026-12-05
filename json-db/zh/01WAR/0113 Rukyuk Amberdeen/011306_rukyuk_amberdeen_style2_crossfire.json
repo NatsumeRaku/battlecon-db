@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>。"
   },
   {
+   "eid": "eb39d1a",
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1 Ammo for +2 Power",

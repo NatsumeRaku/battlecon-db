@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2663c5",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Priority per Frost in your supply",
    "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Priority</i-sb> per <i-sb>Frost</i-sb> in your supply."
   },
   {
+   "eid": "e575cec",
    "timing": "Hit",
    "condition": "3+ Frost held",
    "effect": "Spend all Frost for +3 Power. Do not regain Frost this beat",

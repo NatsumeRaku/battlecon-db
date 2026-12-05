@@ -11,6 +11,7 @@
  "flavor": "「愿望？嗯，我考虑考虑……」",
  "effects": [
   {
+   "eid": "eacafd5",
    "timing": "",
    "condition": "",
    "effect": "Activate a Fate in your Spread. If you do, perform its Flip Trigger",

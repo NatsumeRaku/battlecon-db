@@ -14,12 +14,14 @@
  "flavor": "“Better than expected, but still no match for me!”",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "e103a9a",
    "timing": "Before",
    "condition": "you are on the Staff",
    "effect": "This attack's Range becomes 1~4*",

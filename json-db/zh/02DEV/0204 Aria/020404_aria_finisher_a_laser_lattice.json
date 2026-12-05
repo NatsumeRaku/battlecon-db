@@ -17,6 +17,7 @@
  "flavor": "「结果证明，它们也都有镭射！」",
  "effects": [
   {
+   "eid": "e4ae51f",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-3. +2 Power each time the opponent leaves a Droid's space",

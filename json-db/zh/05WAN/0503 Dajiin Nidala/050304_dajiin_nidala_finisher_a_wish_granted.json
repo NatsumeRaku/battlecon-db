@@ -17,12 +17,14 @@
  "flavor": "「多么脆弱又欠考虑的愿望。」",
  "effects": [
   {
+   "eid": "e529873",
    "timing": "Reveal",
    "condition": "Wish anted",
    "effect": "Stun Immunity. Your life cannot fall below 1",
    "text": "<p-b>展示，愿望已投注：</p-b><b>眩晕免疫</b>。你的生命不能降至 <i-sb>1</i-sb> 以下。"
   },
   {
+   "eid": "e28090f",
    "timing": "Reveal",
    "condition": "Powerless",
    "effect": "+4 Priority",

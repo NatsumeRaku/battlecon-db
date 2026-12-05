@@ -13,12 +13,14 @@
  "flavor": "\"Consistency is my middle name!\"",
  "effects": [
   {
+   "eid": "e7dc0a4",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 5 Energy for +2 Power and Stun Immunity",
    "text": "<o-b>Ante:</o-b> Spend <i-sb>5 Energy</i-sb> for <i-sb>+2 Power</i-sb> and <b>Stun Immunity</b>."
   },
   {
+   "eid": "eb304c9",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain 1 Energy per damage dealt",

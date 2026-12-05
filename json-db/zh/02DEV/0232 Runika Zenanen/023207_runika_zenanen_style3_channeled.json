@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e800f22",
    "timing": "",
    "condition": "",
    "effect": "You choose which Artifact to deactivate instead of the opponent",
    "text": "当 你被命中时， 你 选择 <i-sb>1 神器</i-sb> 停用 作为代替 的 对手."
   },
   {
+   "eid": "e580fa2",
    "timing": "Start",
    "condition": "",
    "effect": "Activate an Artifact",
    "text": "<g-b>开始：</g-b>激活 <i-sb>1 神器</i-sb>。"
   },
   {
+   "eid": "eb2a5f6",
    "timing": "End",
    "condition": "",
    "effect": "Deactivate an Artifact",

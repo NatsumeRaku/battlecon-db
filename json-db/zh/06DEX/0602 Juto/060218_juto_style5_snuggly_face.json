@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e00d41e",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 life",

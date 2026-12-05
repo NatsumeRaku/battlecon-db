@@ -17,6 +17,7 @@
  "flavor": "你害怕自己的影子吗？",
  "effects": [
   {
+   "eid": "e5a3417",
    "timing": "Before",
    "condition": "Opponent on the Shadow",
    "effect": "Your Range becomes N/A",

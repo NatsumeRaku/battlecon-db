@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e08cfca",
    "timing": "",
    "condition": "",
    "effect": "Check range from any Droid or your standup",
    "text": "<b>Check range from any <i-sb>Droid</i-sb> or your standup.</b>"
   },
   {
+   "eid": "e4e70cd",
    "timing": "End",
    "condition": "Opponent at Range 3 from Turret",
    "effect": "Chip 3",

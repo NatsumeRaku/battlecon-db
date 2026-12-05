@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e758467",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1 per active Fate",
    "text": "<bl-b>Before:</bl-b> Advance 1 per active <i-sb>Fate</i-sb>."
   },
   {
+   "eid": "e57f098",
    "timing": "End",
    "condition": "this attack hit, 4 or fewer active Fates",
    "effect": "Activate a Fate (do not perform its Flip Trigger)",

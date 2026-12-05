@@ -13,12 +13,14 @@
  "flavor": "「我还不能在这里倒下。」",
  "effects": [
   {
+   "eid": "e4ed44f",
    "timing": "Rush",
    "condition": "",
    "effect": "Armor 2 (in addition to the +2 Guard this active card already provides)",
    "text": "<b>急涌：</b><b>护甲 2</b>（在这张生效卡牌已提供的 <i-sb>+2 韧性</i-sb> 基础上）。"
   },
   {
+   "eid": "ef25e38",
    "timing": "Sustain",
    "condition": "",
    "effect": "You suffer Chip 1",

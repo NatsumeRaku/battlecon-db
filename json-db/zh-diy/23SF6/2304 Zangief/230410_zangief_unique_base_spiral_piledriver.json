@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ef86ef9",
    "timing": "Hit",
    "condition": "",
    "effect": "对手被自动眩晕。",

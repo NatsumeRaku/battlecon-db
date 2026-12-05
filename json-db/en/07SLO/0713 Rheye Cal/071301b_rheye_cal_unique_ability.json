@@ -7,12 +7,14 @@
  "mechanic_summary": "Rheye has 8 Talisman Markers which she sets face-down in order to place traps for her opponent. When the opponent moves onto one of her Talismans, it is flipped over and its effect takes place immediately.",
  "effects": [
   {
+   "eid": "efb67ad",
    "timing": "Setup",
    "condition": "",
    "effect": "8 Talisman Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, Talismans are considered Markers)",
    "text": "<b>Setup:</b> You have <i-sb>8 Talisman</i-sb> Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, <i-sb>Talismans</i-sb> are considered Markers)."
   },
   {
+   "eid": "e0971b1",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place a Talisman face-down in a space with no Talisman",
@@ -20,12 +22,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e54ee69",
    "timing": "Ongoing",
    "condition": "",
    "effect": "If an Opponent enters a Talisman's space, turn it face-up, perform its effect, then trash it",
    "text": "If an Opponent enters a <i-sb>Talisman</i-sb>'s space, turn it face-up, perform its effect, then trash it."
   },
   {
+   "eid": "e536547",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Talismans in your supply or face-down Talismans on the board",

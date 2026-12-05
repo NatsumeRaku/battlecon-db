@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "the Opponent is on a Paint",
    "effect": "+2 Power",
    "text": "<r-b>Hit, the Opponent is on a <i-sb>Paint</i-sb>:</r-b> <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "eaa1e3b",
    "timing": "Damage",
    "condition": "",
    "effect": "Place a Paint in each space adjacent to the Opponent",

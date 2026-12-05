@@ -7,12 +7,14 @@
  "mechanic_summary": "inactive. When he hits an opponent, he can activate these shackles to gain increased power.",
  "effects": [
   {
+   "eid": "ef17ada",
    "timing": "Setup",
    "condition": "",
    "effect": "All Shackles are inactive",
    "text": "<b>Setup:</b> All Shackles are inactive."
   },
   {
+   "eid": "ead0f57",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Deactivate an active Shackle to gain its Bind effect",
@@ -20,12 +22,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "efc61d0",
    "timing": "Reveal",
    "condition": "",
    "effect": "Gain the bonuses on any active Shackles",
    "text": "<gy-b>Reveal:</gy-b> Gain the bonuses on any active Shackles."
   },
   {
+   "eid": "e7e132e",
    "timing": "End",
    "condition": "your attack hit",
    "effect": "Activate a Shackle that was not anted this beat",

@@ -10,12 +10,14 @@
  "mechanic_summary": "Dareios has 5 Drink Cards that give him both a bonus and a penalty. They remain active until they leave his Discard Piles and then are gone for good, so careful use of his intoxicants is key.",
  "effects": [
   {
+   "eid": "e507382",
    "timing": "Setup",
    "condition": "",
    "effect": "Your Drinks are inactive",
    "text": "<b>初始设置：</b>你的饮品牌未激活。"
   },
   {
+   "eid": "eb86370",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Drink",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ed65e38",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles",
    "text": "饮品牌：饮品牌保持激活并适用于攻击，即使位于弃牌堆中。"
   },
   {
+   "eid": "e41e5e3",
    "timing": "Recycle",
    "condition": "",
    "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put any active Drinks into Discard Pile 1",

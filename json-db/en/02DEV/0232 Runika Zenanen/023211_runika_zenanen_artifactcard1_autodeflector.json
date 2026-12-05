@@ -9,6 +9,7 @@
  "flavor": "“Get through this!”",
  "effects": [
   {
+   "eid": "ef3c5da",
    "timing": "",
    "condition": "",
    "effect": "Regain 2 life.\n◆Overcharge: Armor 4, and prevent incoming Chip",

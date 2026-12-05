@@ -14,12 +14,14 @@
  "flavor": "My conviction won't waiver!",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "e18f3e1",
    "timing": "Start",
    "condition": "Conviction",
    "effect": "+5 Power",

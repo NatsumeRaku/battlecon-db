@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ee3b646",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1. Perform this effect an additional time per damage taken",

@@ -17,18 +17,21 @@
  "flavor": "「我的力量远超你的世界。」",
  "effects": [
   {
+   "eid": "e816129",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to any space",
    "text": "瞬移至任意一格。"
   },
   {
+   "eid": "e88d65e",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to any space. +1 Power per space between you and the Opponent",
    "text": "瞬移至任意一格。你与对手之间每有 1 格就 <i-sb>+1 威力</i-sb>。"
   },
   {
+   "eid": "eaeb1b5",
    "timing": "After",
    "condition": "",
    "effect": "Become a Paradigm of your choice",

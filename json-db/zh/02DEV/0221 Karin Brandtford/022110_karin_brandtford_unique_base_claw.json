@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",
    "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
+   "eid": "e841fc5",
    "timing": "Hit",
    "condition": "",
    "effect": "Shift Jager 1. +2 Power if Jager left the Opponent's space",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ed89872",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",

@@ -17,12 +17,14 @@
  "flavor": "「你的野心太弱，无法驾驭这样的力量！」",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e7ae3a3",
    "timing": "After",
    "condition": "",
    "effect": "Chip 2 per inactive Wish. Activate all Wishes (flip them to the active side, they are not Granted)",

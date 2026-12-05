@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e3b9168",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power next beat. Deactivate this Genre",
@@ -15,6 +16,7 @@
    "optional": true
   },
   {
+   "eid": "e17ca60",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Priority next beat. Deactivate this Genre",

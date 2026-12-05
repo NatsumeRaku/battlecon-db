@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e36d4c5",
    "timing": "Reveal",
    "condition": "Wish not anted",
    "effect": "+0~1 Range",
    "text": "<gy-b>Reveal, <i-sb>Wish not anted</i-sb>:</gy-b> <i-sb>+0~1 Range</i-sb>, <i-sb>+2 Power</i-sb>, and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "Wish not anted",
    "effect": "+2 Power",
    "text": "<gy-b>Reveal, <i-sb>Wish not anted</i-sb>:</gy-b> <i-sb>+0~1 Range</i-sb>, <i-sb>+2 Power</i-sb>, and <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "Wish not anted",
    "effect": "+1 Priority",

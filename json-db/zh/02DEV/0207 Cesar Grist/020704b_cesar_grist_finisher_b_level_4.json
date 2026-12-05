@@ -17,6 +17,7 @@
  "flavor": "「别小看我，孩子。」",
  "effects": [
   {
+   "eid": "ee8af91",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity (You can't be stunned, even by the Start trigger on your UA.)",

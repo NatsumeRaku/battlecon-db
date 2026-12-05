@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ecdb5e8",
    "timing": "Damage",
    "condition": "the Opponent is not stunned",
    "effect": "Chip 2",
    "text": "<r-b>Damage, the Opponent is not stunned:</r-b> <b>Chip 2</b>."
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

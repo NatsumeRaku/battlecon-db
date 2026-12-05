@@ -17,12 +17,14 @@
  "flavor": "游戏到此为止！",
  "effects": [
   {
+   "eid": "e0c47e2",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks from Opponents who have not moved",
    "text": "回避未移动过的对手的攻击。"
   },
   {
+   "eid": "e66a043",
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to a space adjacent to the Opponent",

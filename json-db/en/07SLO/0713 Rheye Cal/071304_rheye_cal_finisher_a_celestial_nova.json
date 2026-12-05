@@ -14,24 +14,28 @@
  "flavor": "“The divines pour their wrath upon you!”",
  "effects": [
   {
+   "eid": "e121072",
    "timing": "Whenever",
    "condition": "a Talisman is trashed",
    "effect": "+2 Power",
    "text": "<p-b>Whenever</p-b> a <i-sb>Talisman</i-sb> is trashed, <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>, <b>Stun Immunity</b>"
   },
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Armor 2</b>, <b>Stun Immunity</b>"
   },
   {
+   "eid": "e67911e",
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible",

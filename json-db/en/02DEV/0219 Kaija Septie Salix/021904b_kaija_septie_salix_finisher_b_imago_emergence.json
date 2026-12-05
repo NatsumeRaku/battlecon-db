@@ -14,12 +14,14 @@
  "flavor": "\"Even in death, there is new life.\"",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard.</b>"
   },
   {
+   "eid": "e98742d",
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete all Insects. Place half the Insects depleted this way (round up) in your Discard 1",

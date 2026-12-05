@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ea9bd91",
    "timing": "Reveal",
    "condition": "1+ active Drinks",
    "effect": "Avoid attacks at Range X, where X is 1 plus the number of active Drinks",
    "text": "<gy-b>Reveal, 1+ active <i-sb>Drinks</i-sb>:</gy-b> Avoid attacks at Range X, where X is 1 plus the number of active <i-sb>Drinks</i-sb>."
   },
   {
+   "eid": "e098dc7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

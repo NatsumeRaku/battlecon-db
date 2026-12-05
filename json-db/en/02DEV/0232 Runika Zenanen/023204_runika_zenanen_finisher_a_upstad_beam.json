@@ -14,12 +14,14 @@
  "flavor": "\"Let's see how you stand up against my latest invention!\"",
  "effects": [
   {
+   "eid": "e6395f4",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Artifacts do not apply to this attack",
    "text": "<b>Stun Immunity</b>, <i-sb>Artifacts</i-sb> do not apply to this attack."
   },
   {
+   "eid": "ee9ae37",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Retreat 1-2",

@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e67aacb",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1-2.",
    "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
   },
   {
+   "eid": "e83e1f8",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 0-1.",

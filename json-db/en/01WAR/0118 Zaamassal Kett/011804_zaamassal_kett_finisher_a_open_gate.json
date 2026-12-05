@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>."
   },
   {
+   "eid": "ec6b507",
    "timing": "Hit",
    "condition": "",
    "effect": "Become a Paradigm of your choice. Trash 1-2 inactive Paradigms and activate Gate Opened",

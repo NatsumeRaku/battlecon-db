@@ -8,12 +8,14 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e673d74",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent cannot Retreat",
    "text": "<gy-b>Reveal:</gy-b> The Opponent cannot Retreat."
   },
   {
+   "eid": "e0e19df",
    "timing": "Reveal",
    "condition": "Desperation",
    "effect": "The Opponent cannot Advance",

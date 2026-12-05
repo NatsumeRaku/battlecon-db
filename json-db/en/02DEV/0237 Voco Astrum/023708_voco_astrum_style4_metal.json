@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e3c9b3a",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Place a Zombie in that space",
    "text": "<p-b>Whenever</p-b> you leave a space that does not contain a <i-sb>Zombie</i-sb>, place a <i-sb>Zombie</i-sb> in that space."
   },
   {
+   "eid": "ebd3164",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 2",

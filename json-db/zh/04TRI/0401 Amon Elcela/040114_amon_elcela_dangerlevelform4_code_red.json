@@ -14,12 +14,14 @@
  "flavor": "「场地突破！启动应急响应。」",
  "effects": [
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "你不能被推动或拉动。"
   },
   {
+   "eid": "e502ffe",
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent has +3 Power",

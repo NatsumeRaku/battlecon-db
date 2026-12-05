@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e38c9e9",
    "timing": "Before",
    "condition": "Opponent moved",
    "effect": "Your Range becomes 1~6*",

@@ -10,12 +10,14 @@
  "mechanic_summary": "Joal has s Unique Bases, and builds his hand of Bases before a duel begins. He can gain additional Bases from his Stockpile during a duel.",
  "effects": [
   {
+   "eid": "ebef6bf",
    "timing": "Setup",
    "condition": "",
    "effect": "All of your Unique Bases. Select 7 Bases to form your initial hand. The remaining Bases are put into your Stockpile",
    "text": "<b>初始设置：</b>你拥有所有独有招式。选择 7 张招式组成初始手牌。其余招式放入你的储备区。"
   },
   {
+   "eid": "ec0d233",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles",

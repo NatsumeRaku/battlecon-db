@@ -10,12 +10,14 @@
  "mechanic_summary": "Luke has up to 3 Charge counters, starting at 0. At Reveal, he may charge: his attacks have -2 Priority this beat. At End, Regain 1 Charge. Limited Ante: spend 1 Charge for +2 Power. With 2+ Charge, Sand Blast gains +1 Range.",
  "effects": [
   {
+   "eid": "e911343",
    "timing": "Setup",
    "condition": "",
    "effect": "消耗所有蓄力。",
    "text": "消耗所有蓄力。"
   },
   {
+   "eid": "ed1b8e8",
    "timing": "Reveal",
    "condition": "",
    "effect": "蓄力:本回合你的攻击 -2 速度。",
@@ -23,12 +25,14 @@
    "optional": true
   },
   {
+   "eid": "ed11c78",
    "timing": "End",
    "condition": "",
    "effect": "回收 1 蓄力。",
    "text": "回收 1 蓄力。"
   },
   {
+   "eid": "e8c3214",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "支付 1 蓄力:+2 威力。",

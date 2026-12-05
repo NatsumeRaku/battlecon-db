@@ -17,12 +17,14 @@
  "flavor": "「对我们而言，已再无秘密。」",
  "effects": [
   {
+   "eid": "e07a9b1",
    "timing": "Hit",
    "condition": "",
    "effect": "Teleport to any space. Push or Pull 1-6",
    "text": "<r-b>命中：</r-b>瞬移至任意一格。推动或拉动 1-6。"
   },
   {
+   "eid": "e90ca48",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, gain “End: Regain Insight.”",

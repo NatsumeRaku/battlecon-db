@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2cf7a6",
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (The Opponent ignores your Guard and Armor)",
    "text": "<i-sb>Vulnerable</i-sb> (The Opponent ignores your Guard and Armor)."
   },
   {
+   "eid": "e10cb90",
    "timing": "Damage",
    "condition": "",
    "effect": "Chip <draw>",

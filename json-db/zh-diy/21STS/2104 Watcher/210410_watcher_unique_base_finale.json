@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ed3ee79",
    "timing": "End",
    "condition": "",
    "effect": "Become Calm.",

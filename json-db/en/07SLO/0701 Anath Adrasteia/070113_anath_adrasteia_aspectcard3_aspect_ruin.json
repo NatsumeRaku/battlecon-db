@@ -14,12 +14,14 @@
  "flavor": "“I will bring you to ruin!”",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>"
   },
   {
+   "eid": "e90a38e",
    "timing": "Before",
    "condition": "Range 3+",
    "effect": "This attack does not hit",

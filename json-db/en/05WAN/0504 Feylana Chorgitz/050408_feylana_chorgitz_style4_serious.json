@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e4f0a07",
    "timing": "After",
    "condition": "",
    "effect": "The opponent chooses a Base from your hand. Put that Base into the Geas Pile. You cannot pick up Bases from the Geas Pile this beat",

@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e944925",
    "timing": "Reveal",
    "condition": "",
    "effect": "本回合你的酒意视为 4。",

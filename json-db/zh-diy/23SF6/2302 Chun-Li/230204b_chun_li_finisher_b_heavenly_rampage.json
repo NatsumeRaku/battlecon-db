@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e44e8e9",
    "timing": "Hit",
    "condition": "",
    "effect": "眩晕对手。",

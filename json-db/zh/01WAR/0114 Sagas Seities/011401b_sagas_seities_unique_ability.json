@@ -10,12 +10,14 @@
  "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks.",
  "effects": [
   {
+   "eid": "eda2dac",
    "timing": "Setup",
    "condition": "",
    "effect": "Mirror",
    "text": "<b>初始设置：</b>你拥有<i-sb>镜</i-sb>。"
   },
   {
+   "eid": "ef8e215",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Mirror (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing Mirror)",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ecbb3ac",
    "timing": "End",
    "condition": "a Base in the Opponent's Discard Pile 1 has the same name as your attack's Base",
    "effect": "Regain Mirror",

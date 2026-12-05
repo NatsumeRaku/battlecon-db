@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eb6cfbf",
    "timing": "Start",
    "condition": "",
    "effect": "Choose a placed Talisman. Turn it face-up, perform its effect, then trash it",
    "text": "<g-b>开始：</g-b>选择 1 个已放置的 <i-sb>护符</i-sb>。将其翻面朝上，执行其效果，然后移除它。"
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

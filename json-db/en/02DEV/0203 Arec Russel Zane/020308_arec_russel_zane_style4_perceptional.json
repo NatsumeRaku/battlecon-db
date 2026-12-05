@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ec12779",
    "timing": "Start",
    "condition": "",
    "effect": "Use an Influence (even if you anted another Influence this beat). The used Influence cannot be regained this beat",
@@ -20,6 +21,7 @@
    "optional": true
   },
   {
+   "eid": "ef1f7f0",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1",

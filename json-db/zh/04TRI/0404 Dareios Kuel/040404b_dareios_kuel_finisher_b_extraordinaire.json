@@ -17,12 +17,14 @@
  "flavor": "「谁准备好再来一轮了？！」",
  "effects": [
   {
+   "eid": "e05c5c7",
    "timing": "Start",
    "condition": "",
    "effect": "Put any number of Drinks from your Discard Piles into your Supply",
    "text": "<g-b>开始：</g-b>将任意数量的<i-sb>饮品牌</i-sb>从你的弃牌堆放入补给区。"
   },
   {
+   "eid": "edd0888",
    "timing": "End",
    "condition": "",
    "effect": "Recover 1-2 Drinks (return them from out of play)",

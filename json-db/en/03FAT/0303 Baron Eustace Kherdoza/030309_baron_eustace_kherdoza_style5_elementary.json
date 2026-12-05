@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e129925",
    "timing": "Reveal",
    "condition": "Frostflow anted",
    "effect": "Negate Power and Armor bonuses from Frostflow. Regain a Frostflow",
    "text": "<p-b>Reveal, <i-sb>Frostflow</i-sb> anted:</p-b> Negate Power and Armor bonuses from <i-sb>Frostflow</i-sb>. Regain a <i-sb>Frostflow</i-sb>."
   },
   {
+   "eid": "ede92b9",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1",

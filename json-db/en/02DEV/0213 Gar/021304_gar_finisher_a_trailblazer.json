@@ -14,12 +14,14 @@
  "flavor": "\"Time to step it up!\"",
  "effects": [
   {
+   "eid": "ee9ae37",
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2",
    "text": "<g-b>Start:</g-b> Retreat 1-2."
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

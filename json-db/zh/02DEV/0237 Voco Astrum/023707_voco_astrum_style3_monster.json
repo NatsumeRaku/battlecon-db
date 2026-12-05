@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "eb81cb7",
    "timing": "Whenever",
    "condition": "[blank]",
    "effect": "Withdraw Zombies adjacent to the Opponent for Armor 1 each",
    "text": "<p-b>每当</p-b> 你被命中时， 撤回 <i-sb>僵尸</i-sb>以获得<b>护甲 1</b> 每."
   },
   {
+   "eid": "effd048",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1. If you entered a space containing a Zombie, you may then Advance 2",

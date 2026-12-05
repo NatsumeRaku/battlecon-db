@@ -17,12 +17,14 @@
  "flavor": "「啾啾！」",
  "effects": [
   {
+   "eid": "e8fdfcd",
    "timing": "Hit",
    "condition": "",
    "effect": "Trash a Base from your hand face-down. The Opponent must guess that Base's name. Afterwards, reveal it. +4 Power if they guessed wrong",
    "text": "命中：从你的手牌中面朝下移除 1 张招式。对手必须猜出该招式的名称。随后展示它。若猜错，<i-sb>+4 威力</i-sb>。"
   },
   {
+   "eid": "e333e75",
    "timing": "After",
    "condition": "",
    "effect": "Recover all trashed Bases",

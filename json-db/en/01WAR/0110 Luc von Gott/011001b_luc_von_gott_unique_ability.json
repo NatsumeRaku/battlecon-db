@@ -7,12 +7,14 @@
  "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend these to activate his Temporal Battery's power. The more Time he uses, the better the effects become.",
  "effects": [
   {
+   "eid": "eede8db",
    "timing": "Setup",
    "condition": "",
    "effect": "2 Time. Deplete the rest",
    "text": "<b>Setup:</b> You have <i-sb>2 Time</i-sb>. Deplete the rest."
   },
   {
+   "eid": "e161fd1",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend any amount of Time for no effect (your Unique Ability's triggers are affected by how much Time is spent using this ante)",
@@ -20,12 +22,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "1-2 Time anted",
    "effect": "+1 Priority",
    "text": "<g-b>Reveal, 1-2 Time anted:</g-b> <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "eb23c4f",
    "timing": "Start",
    "condition": "3-4 Time anted",
    "effect": "Advance 1-2",
@@ -33,12 +37,14 @@
    "optional": true
   },
   {
+   "eid": "e855bf9",
    "timing": "Start",
    "condition": "5 Time anted",
    "effect": "Become Active Player",
    "text": "<g-b>Start, 5 Time anted:</g-b> Become Active Player."
   },
   {
+   "eid": "e1f6325",
    "timing": "End",
    "condition": "",
    "effect": "Regain 1 Time",

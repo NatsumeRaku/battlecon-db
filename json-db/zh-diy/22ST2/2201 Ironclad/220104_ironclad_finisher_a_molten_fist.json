@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e60ddc3",
    "timing": "Reveal",
    "condition": "",
    "effect": "+2 Power for each Vulnerable; then consume all Vulnerable.",

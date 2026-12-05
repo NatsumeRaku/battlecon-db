@@ -10,6 +10,7 @@
  "flavor": "“A statue, unbreakable and strong.”",
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",

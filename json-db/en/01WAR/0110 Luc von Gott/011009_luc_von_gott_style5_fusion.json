@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e290e25",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2",
    "text": "<r-b>Hit:</r-b> Push 1-2."
   },
   {
+   "eid": "e24e4c0",
    "timing": "Hit",
    "condition": "the Opponent on an edge of the arena",
    "effect": "Chip 2",

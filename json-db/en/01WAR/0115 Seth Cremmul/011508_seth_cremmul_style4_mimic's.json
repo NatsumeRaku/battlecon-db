@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e5ab32c",
    "timing": "Whenever",
    "condition": "the Opponent would Advance",
    "effect": "Retreat the same distance first, as far as possible",
    "text": "Whenever the Opponent would Advance, Retreat the same distance first, as far as possible."
   },
   {
+   "eid": "e8e63ab",
    "timing": "Whenever",
    "condition": "the Opponent Retreats",
    "effect": "Advance the same distance",

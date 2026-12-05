@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e57c122",
    "timing": "",
    "condition": "",
    "effect": "This attack's damage does not stun the Opponent",
    "text": "本次攻击的伤害不会使对手眩晕。"
   },
   {
+   "eid": "e000dd9",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 3. +2 Power if a Wormhole was withdrawn due to this movement",

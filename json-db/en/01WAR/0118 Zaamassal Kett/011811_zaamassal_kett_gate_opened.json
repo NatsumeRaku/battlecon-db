@@ -8,12 +8,14 @@
  "flavor": "“Lend me your power, origin of all!”",
  "effects": [
   {
+   "eid": "e30727a",
    "timing": "Whenever",
    "condition": "you are stunned or become a Paradigm",
    "effect": "Recover all trashed Paradigms and deactivate this card",
    "text": "When you are stunned or become a <i-sb>Paradigm</i-sb>, recover all trashed <i-sb>Paradigms</i-sb> and deactivate this card."
   },
   {
+   "eid": "ec2dc14",
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the stats and effects of all trashed Paradigms to your attack",

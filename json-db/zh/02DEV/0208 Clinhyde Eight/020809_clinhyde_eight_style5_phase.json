@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ed70981",
    "timing": "When",
    "condition": "the Opponent moves",
    "effect": "Avoid attacks",
@@ -23,6 +24,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e5a3417",
    "timing": "Before",
    "condition": "the Opponent did not move",
    "effect": "Your Range becomes N/A",

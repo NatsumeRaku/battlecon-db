@@ -10,6 +10,7 @@
  "flavor": "\"Fight's not over. No running away, scrub.\"",
  "effects": [
   {
+   "eid": "ea978ef",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 3 Gold to prevent the Opponent from Advancing past you",

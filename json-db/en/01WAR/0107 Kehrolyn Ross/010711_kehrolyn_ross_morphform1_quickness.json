@@ -10,6 +10,7 @@
  "flavor": "“Let us dance, then.”",
  "effects": [
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

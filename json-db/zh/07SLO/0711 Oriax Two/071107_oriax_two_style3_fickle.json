@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e24d1fa",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor Vulnerable (Opponents ignore your Guard and Armor)",

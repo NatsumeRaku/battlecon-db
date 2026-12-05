@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e711a83",
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot Advance past you",
    "text": "The Opponent cannot Advance past you."
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2",
    "text": "<bl-b>Before:</bl-b> Advance 1-2."
   },
   {
+   "eid": "e38c3fd",
    "timing": "End",
    "condition": "",
    "effect": "Pull 1-2",

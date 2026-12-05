@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e5a0682",
    "timing": "Start",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<g-b>Start:</g-b> Advance or Retreat 1."
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>Before:</bl-b> Advance or Retreat 1."
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

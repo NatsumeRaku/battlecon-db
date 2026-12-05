@@ -14,18 +14,21 @@
  "flavor": "\"Everything can be replaced.\"",
  "effects": [
   {
+   "eid": "e8b2d48",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "Ignore Guard, Ignore Armor."
   },
   {
+   "eid": "e0eba29",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain Mirror",
    "text": "Regain <i-sb>Mirror</i-sb>."
   },
   {
+   "eid": "e2fbeec",
    "timing": "Recycle",
    "condition": "this attack hit",
    "effect": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat",

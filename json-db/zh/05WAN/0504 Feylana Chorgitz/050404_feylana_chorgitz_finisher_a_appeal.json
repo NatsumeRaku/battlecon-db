@@ -17,12 +17,14 @@
  "flavor": "「我的信念不会动摇！」",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
+   "eid": "e18f3e1",
    "timing": "Start",
    "condition": "Conviction",
    "effect": "+5 Power",

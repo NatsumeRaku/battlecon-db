@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e291f30",
    "timing": "Start",
    "condition": "",
    "effect": "Spend a Seal for Armor 3",

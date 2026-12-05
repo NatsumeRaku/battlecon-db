@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ecb858a",
    "timing": "",
    "condition": "",
    "effect": "+4 Priority next beat.",

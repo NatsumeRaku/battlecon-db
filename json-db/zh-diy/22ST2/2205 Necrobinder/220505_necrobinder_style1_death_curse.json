@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e10d58f",
    "timing": "Hit",
    "condition": "",
    "effect": "Gain 1 Doom.",

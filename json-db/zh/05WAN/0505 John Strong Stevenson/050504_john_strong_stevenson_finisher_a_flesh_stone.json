@@ -17,12 +17,14 @@
  "flavor": "「这该死的诅咒还拿不住我！」",
  "effects": [
   {
+   "eid": "e740e83",
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, Stoneskin provides you Armor 3",
    "text": "<r-b>命中：</r-b>此后整场决斗，<i-sb>石肤</i-sb>为你提供<b>护甲 3</b>。"
   },
   {
+   "eid": "ea3c096",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, Stoneskin provides no Armor to the opponent",

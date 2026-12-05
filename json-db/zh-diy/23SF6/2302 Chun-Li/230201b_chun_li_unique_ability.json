@@ -10,12 +10,14 @@
  "mechanic_summary": "Chun-Li's Flowing Cloud Stream is a two-sided Form card (Cloud/Water), starting Water-side up. Cloud: attacks +1 Power. Water: attacks +1 Priority and Range +0~1. At Reveal, she may switch stance (once per beat), gaining 1 Flow (max 6) when she does.",
  "effects": [
   {
+   "eid": "e1a0953",
    "timing": "Setup",
    "condition": "",
    "effect": "行云流水流水面朝上。",
    "text": "行云流水流水面朝上。"
   },
   {
+   "eid": "e690051",
    "timing": "Reveal",
    "condition": "",
    "effect": "切换形态(每回合至多 1 次);切换时获得 1 流转(至多 6)。",

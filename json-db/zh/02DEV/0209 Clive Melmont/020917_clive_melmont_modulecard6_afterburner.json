@@ -16,6 +16,7 @@
  "flavor": "“这似乎是个好主意！”",
  "effects": [
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

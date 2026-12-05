@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e121072",
    "timing": "Whenever",
    "condition": "the Opponent is Pushed or Pulled",
    "effect": "+2 Power",
    "text": "<p-b>When</p-b> the Opponent is Pushed or Pulled, <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e2328f8",
    "timing": "Whenever",
    "condition": "the Opponent Advances or Retreats",
    "effect": "Chip 1 (regardless of how many spaces moved)",

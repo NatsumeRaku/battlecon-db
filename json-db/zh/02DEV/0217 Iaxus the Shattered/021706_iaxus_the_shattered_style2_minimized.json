@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1ad6dd",
    "timing": "When",
    "condition": "[blank]",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>与<b>护甲 2</b>。"
   },
   {
+   "eid": "e69e15d",
    "timing": "When",
    "condition": "[blank]",
    "effect": "Armor 2",

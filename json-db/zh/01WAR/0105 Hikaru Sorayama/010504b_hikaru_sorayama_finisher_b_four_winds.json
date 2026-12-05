@@ -17,12 +17,14 @@
  "flavor": "「管他呢，拼了！」",
  "effects": [
   {
+   "eid": "e547012",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate bonuses from Elements",
    "text": "取消元素带来的强化。"
   },
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",
@@ -30,6 +32,7 @@
    "optional": true
   },
   {
+   "eid": "e426117",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Elements. +2 Power per Element regained",

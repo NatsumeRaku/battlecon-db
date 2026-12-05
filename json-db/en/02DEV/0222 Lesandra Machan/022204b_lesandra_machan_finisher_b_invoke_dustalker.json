@@ -14,12 +14,14 @@
  "flavor": "\"Master of life and death, take your due and grant my desire!\"",
  "effects": [
   {
+   "eid": "e71b374",
    "timing": "Start",
    "condition": "",
    "effect": "Spend as much life as possible for +1 Power each",
    "text": "<g-b>Start:</g-b> Spend as much life as possible for <i-sb>+1 Power</i-sb> each."
   },
   {
+   "eid": "ebb5997",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain life equal to the damage dealt",

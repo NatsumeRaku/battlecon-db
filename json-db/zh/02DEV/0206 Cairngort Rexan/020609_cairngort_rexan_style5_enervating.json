@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
   },
   {
+   "eid": "e5991c5",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per held Curse",
    "text": "<g-b>展示：</g-b> <b>护甲 1</b>就<i-sb>诅咒</i-sb>。"
   },
   {
+   "eid": "e4af15c",
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power per held Curse",

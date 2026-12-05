@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1e82a5",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 1 Recursion, placing it on Discard Pile 1",
    "text": "<r-b>命中：</r-b>回收 <i-sb>1 递归</i-sb>，放在<i-sb>弃牌堆 1</i-sb> 上。"
   },
   {
+   "eid": "e989ff2",
    "timing": "After",
    "condition": "",
    "effect": "Teleport to any space behind Opponent",

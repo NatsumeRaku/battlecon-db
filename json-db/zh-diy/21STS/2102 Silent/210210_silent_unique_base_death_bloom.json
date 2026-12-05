@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e2f204c",
    "timing": "Reveal",
    "condition": "",
    "effect": "Consume any number of Poison: +1 Power per 2 Poison (round up).",

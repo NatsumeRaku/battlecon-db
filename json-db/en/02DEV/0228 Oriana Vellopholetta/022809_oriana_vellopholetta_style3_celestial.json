@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "ef7dfc5",
    "timing": "Start",
    "condition": "3+ <i-sb>Chaos</i-sb>",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>."
   },
   {
+   "eid": "ea80e19",
    "timing": "Start",
    "condition": "7+ <i-sb>Chaos</i-sb>",
    "effect": "Armor 2",

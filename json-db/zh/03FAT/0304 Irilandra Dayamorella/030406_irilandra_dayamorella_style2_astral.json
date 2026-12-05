@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e06a0f3",
    "timing": "Whenever",
    "condition": "you take damage",
    "effect": "+1 Power per damage taken (max 5)",
@@ -23,6 +24,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1",

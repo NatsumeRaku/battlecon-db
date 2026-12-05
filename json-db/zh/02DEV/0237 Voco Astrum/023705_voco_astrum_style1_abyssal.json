@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ea9ba0e",
    "timing": "After",
    "condition": "",
    "effect": "Place a Zombie in your space. Place a Zombie in any space behind you",
    "text": "<bl-b>后置：</bl-b>将 <i-sb>1 丧尸</i-sb>放置到你的所在格。将 <i-sb>1 丧尸</i-sb>放置到你身后的任意格。"
   },
   {
+   "eid": "e295bb9",
    "timing": "End",
    "condition": "",
    "effect": "Push 1",

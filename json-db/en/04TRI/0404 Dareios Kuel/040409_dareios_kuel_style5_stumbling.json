@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "e03c6f0",
    "timing": "Before",
    "condition": "1+ active Drinks",
    "effect": "Advance or Retreat X, where X is the number of active Drinks",

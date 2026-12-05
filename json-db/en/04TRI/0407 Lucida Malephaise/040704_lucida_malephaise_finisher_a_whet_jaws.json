@@ -14,12 +14,14 @@
  "flavor": "Such a delicate morsel...",
  "effects": [
   {
+   "eid": "ec8ecde",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 2",
    "text": "<g-b>Start:</g-b> Advance 2."
   },
   {
+   "eid": "ea82faa",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Rend",

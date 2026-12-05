@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e3608c6",
    "timing": "Start",
    "condition": "[blank]",
    "effect": "Pull 1",
    "text": "<g-b>Start:</g-b> Pull 1."
   },
   {
+   "eid": "e6c7117",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Deactivate an Artifact for +2 Power",

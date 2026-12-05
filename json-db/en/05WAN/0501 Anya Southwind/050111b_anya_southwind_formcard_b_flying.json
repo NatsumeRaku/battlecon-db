@@ -7,6 +7,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "ee2a3ed",
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Become Grounded",
@@ -14,12 +15,14 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "eaf2e37",
    "timing": "",
    "condition": "",
    "effect": "The opponent has -1 Maximum Range (maximum range cannot be reduced below minimum range)",
    "text": "The opponent has <b>-1 Maximum Range</b> (maximum range cannot be reduced below minimum range)."
   },
   {
+   "eid": "e144dee",
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (opponents ignore your Guard and Armor)",

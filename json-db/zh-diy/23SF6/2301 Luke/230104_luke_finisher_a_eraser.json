@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e6085c4",
    "timing": "Ongoing",
    "condition": "",
    "effect": "本回合你无法被命中。",
    "text": "本回合你无法被命中。"
   },
   {
+   "eid": "ec1fa56",
    "timing": "Reveal",
    "condition": "",
    "effect": "消耗 1 蓄力,+2 威力。",

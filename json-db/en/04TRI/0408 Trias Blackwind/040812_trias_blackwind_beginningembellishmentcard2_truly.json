@@ -10,6 +10,7 @@
  "flavor": "“You dare stand before the great Trias? Prepare for defeat!”",
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",

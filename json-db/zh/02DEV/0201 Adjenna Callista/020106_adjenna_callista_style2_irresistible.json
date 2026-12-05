@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ee9acf8",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "Pull 1-3",

@@ -11,6 +11,7 @@
  "flavor": "「一切如我所料！」",
  "effects": [
   {
+   "eid": "ecd7173",
    "timing": "End",
    "condition": "damage taken",
    "effect": "Advance or Retreat 0-1 per damage taken this beat",

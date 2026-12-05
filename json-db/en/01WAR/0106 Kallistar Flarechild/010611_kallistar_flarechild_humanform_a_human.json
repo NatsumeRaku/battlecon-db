@@ -8,6 +8,7 @@
  "flavor": "“You don't want to see me lose my cool!”",
  "effects": [
   {
+   "eid": "ea58350",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 1",

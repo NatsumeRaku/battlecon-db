@@ -17,6 +17,7 @@
  "flavor": "「你已经死了。」",
  "effects": [
   {
+   "eid": "e38c9e9",
    "timing": "Before",
    "condition": "Locked On",
    "effect": "Your Range becomes 1~6*",

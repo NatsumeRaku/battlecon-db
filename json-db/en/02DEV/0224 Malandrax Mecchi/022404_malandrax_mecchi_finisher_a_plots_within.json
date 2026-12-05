@@ -14,6 +14,7 @@
  "flavor": "\"You're just playing into my hands!\"",
  "effects": [
   {
+   "eid": "e758300",
    "timing": "Whenever",
    "condition": "you Spring a Trap",
    "effect": "Chip 3 and avoid attacks",
@@ -21,6 +22,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e880690",
    "timing": "After",
    "condition": "",
    "effect": "You may set one additional Trap",

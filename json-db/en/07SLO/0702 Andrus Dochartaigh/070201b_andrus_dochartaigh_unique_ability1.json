@@ -7,12 +7,14 @@
  "mechanic_summary": "Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair.",
  "effects": [
   {
+   "eid": "eae5899",
    "timing": "Setup",
    "condition": "",
    "effect": "Both Blades",
    "text": "<b>Setup:</b> You have both Blades."
   },
   {
+   "eid": "e90581c",
    "timing": "Ante",
    "condition": "",
    "effect": "Use a Blade",
@@ -20,12 +22,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e62c4a1",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Rimehazard: +0~1 Range and \"Hit: Armor 2.\" · Demonclaw: +2 Power and \"Hit: You have +1 Priority next beat.\"",
    "text": "· <i-sb>Rimehazard</i-sb>: <i-sb>+0~1 Range</i-sb> and \"Hit: <b>Armor 2</b>.\" · <i-sb>Demonclaw</i-sb>: <i-sb>+2 Power</i-sb> and \"Hit: You have <i-sb>+1 Priority</i-sb> next beat.\""
   },
   {
+   "eid": "e1c5dc5",
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1",

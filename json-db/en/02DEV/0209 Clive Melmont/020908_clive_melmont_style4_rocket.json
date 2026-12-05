@@ -13,6 +13,7 @@
  "flavor": "\"Woah woah woah!\"",
  "effects": [
   {
+   "eid": "e290898",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1",

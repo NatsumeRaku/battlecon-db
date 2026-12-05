@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ec5950f",
    "timing": "Hit",
    "condition": "Elemental",
    "effect": "Pull 1-2",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "Human",
    "effect": "Armor 2",

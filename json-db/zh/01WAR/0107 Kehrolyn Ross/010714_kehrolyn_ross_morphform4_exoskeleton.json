@@ -13,6 +13,7 @@
  "flavor": "「一尊雕像，坚不可摧，强大无匹。」",
  "effects": [
   {
+   "eid": "ed66792",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 2",

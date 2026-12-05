@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "你不能被推动或拉动。"
   },
   {
+   "eid": "ea9da6e",
    "timing": "Before",
    "condition": "",
    "effect": "+X Range, X is your Chaos. (This increases both your maximum and minimum range.)",
    "text": "<bl-b>前置：</bl-b> + 距离， 你的 . (本 你的 与 距离.)"
   },
   {
+   "eid": "e8c1f5c",
    "timing": "After",
    "condition": "",
    "effect": "Regain 2 Magic",

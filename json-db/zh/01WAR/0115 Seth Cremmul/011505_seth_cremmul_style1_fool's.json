@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e1e79c4",
    "timing": "Start",
    "condition": "",
    "effect": "The Opponent has -1 Range (maximum and minimum Range)",

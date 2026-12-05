@@ -8,6 +8,7 @@
  "flavor": "“Nature cannot be stopped!”",
  "effects": [
   {
+   "eid": "e32e34b",
    "timing": "",
    "condition": "",
    "effect": "Armor 1 next beat per adjacent active Fate",

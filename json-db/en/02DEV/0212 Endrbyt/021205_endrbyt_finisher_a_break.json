@@ -14,12 +14,14 @@
  "flavor": "\"I need you to just... yeah, could you step a little bit that way... great, thanks.\"",
  "effects": [
   {
+   "eid": "e7af2d5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>."
   },
   {
+   "eid": "ef90346",
    "timing": "Start",
    "condition": "",
    "effect": "Spend any amount of Energy for -1 Range each",

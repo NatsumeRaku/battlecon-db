@@ -13,24 +13,28 @@
  },
  "effects": [
   {
+   "eid": "eb23c4f",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 1-2",
    "text": "<g-b>Start:</g-b> Advance 1-2."
   },
   {
+   "eid": "e49de62",
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat 2",
    "text": "<r-b>Hit:</r-b> Retreat 2."
   },
   {
+   "eid": "eeb4ac3",
    "timing": "Hit",
    "condition": "[blank]",
    "effect": "Stun the Opponent",
    "text": "<r-b>Hit, Opponent on Jager:</r-b> Stun the Opponent."
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "[blank]",
    "effect": "Advance or Retreat 1",

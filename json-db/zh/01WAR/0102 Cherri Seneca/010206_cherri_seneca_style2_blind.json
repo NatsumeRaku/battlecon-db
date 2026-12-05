@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ee9e818",
    "timing": "After",
    "condition": "the Opponent's printed Priority is 3 or less",
    "effect": "Avoid the Opponent's attacks",

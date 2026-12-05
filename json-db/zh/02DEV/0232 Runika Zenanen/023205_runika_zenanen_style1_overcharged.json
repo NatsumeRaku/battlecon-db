@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ebad6aa",
    "timing": "Start",
    "condition": "",
    "effect": "Choose an active Artifact and perform its Overcharge trigger",
    "text": "<g-b>开始：</g-b>选择 1 生效<i-sb>神器</i-sb>执行它的过载触发。"
   },
   {
+   "eid": "e3c855e",
    "timing": "End",
    "condition": "",
    "effect": "Trash the Overcharged Artifact",

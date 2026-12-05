@@ -12,18 +12,21 @@
  },
  "effects": [
   {
+   "eid": "e9c84bf",
    "timing": "When",
    "condition": "Clone is stunned",
    "effect": "Gaspar becomes stunned and suffers Chip 2",
    "text": "<p-b>When</p-b> <i-sb>Clone</i-sb> is stunned, Gaspar becomes stunned and suffers <i-sb>Chip 2</i-sb>."
   },
   {
+   "eid": "ea7b8c0",
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (any damage taken by Clone will stun it, unless it has Stun Immunity)",
    "text": "<b>Vulnerable</b> (any damage taken by <i-sb>Clone</i-sb> will stun it, unless it has <b>Stun Immunity</b>)"
   },
   {
+   "eid": "efd2a2d",
    "timing": "Before",
    "condition": "Gaspar stunned",
    "effect": "Your range becomes N/A",

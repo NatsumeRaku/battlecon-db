@@ -17,12 +17,14 @@
  "flavor": "「抱歉，那个要放进储物柜。」",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>"
   },
   {
+   "eid": "e8d5e76",
    "timing": "Hit",
    "condition": "",
    "effect": "Choose and trash a Style or Base in the Opponent's hand or Discard Pile",

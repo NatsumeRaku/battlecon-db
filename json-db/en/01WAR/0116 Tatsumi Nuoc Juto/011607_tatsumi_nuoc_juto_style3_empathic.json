@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e9f2121",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Preventing damage with Armor does not cause Juto to be withdrawn",
    "text": "Preventing damage with Armor does not cause <i-sb>Juto</i-sb> to be withdrawn."
   },
   {
+   "eid": "e945c35",
    "timing": "Start",
    "condition": "",
    "effect": "Teleport to Juto. If you did, place Juto on the space you left",

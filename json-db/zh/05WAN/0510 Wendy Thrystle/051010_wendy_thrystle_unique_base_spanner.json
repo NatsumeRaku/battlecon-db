@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ef50ee1",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1. The opponent cannot Advance or Retreat",
    "text": "<r-b>命中：</r-b>推动或拉动 1。对手不能前进或后退。"
   },
   {
+   "eid": "eab31b2",
    "timing": "After",
    "condition": "",
    "effect": "Shift a Target 1-6",

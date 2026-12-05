@@ -16,12 +16,14 @@
  "flavor": "「嘿，坏蛋们，看这个！」",
  "effects": [
   {
+   "eid": "ed307c4",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 4 Energy for +1 Power, +1 Priority, and +1 Guard",
    "text": "<o-b>投注：</o-b>支付<i-sb>4 能量</i-sb>以获得<i-sb>+1 威力</i-sb>、<i-sb>+1 速度</i-sb>与<i-sb>+1 韧性</i-sb>。"
   },
   {
+   "eid": "e8e81b2",
    "timing": "End",
    "condition": "",
    "effect": "Regain 2 Energy",

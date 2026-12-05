@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb29b95",
    "timing": "Ongoing",
    "condition": "",
    "effect": "若对手攻击速度比你快:+1 威力,+0速度。",

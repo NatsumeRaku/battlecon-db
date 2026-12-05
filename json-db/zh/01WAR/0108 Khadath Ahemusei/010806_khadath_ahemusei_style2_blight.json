@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eaaa524",
    "timing": "Start",
    "condition": "",
    "effect": "Place the Gate in an unoccupied space in this attack's Range",

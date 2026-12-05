@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e01405f",
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 1",
    "effect": "Avoid attacks at Range 1",
    "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 1：</gy-b>回避在距离 1 的攻击。"
   },
   {
+   "eid": "ee26423",
    "timing": "Reveal",
    "condition": "1+ Insects in Discard Pile 2",
    "effect": "Avoid attacks at Range 2",
    "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 2：</gy-b>回避距离 2 的攻击。"
   },
   {
+   "eid": "e657187",
    "timing": "End",
    "condition": "Range 1",
    "effect": "Deplete an Insect",

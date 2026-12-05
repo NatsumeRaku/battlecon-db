@@ -17,12 +17,14 @@
  "flavor": "「你将被真神的愤怒抹去。」",
  "effects": [
   {
+   "eid": "e8d4695",
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1 and is not modified by any other effect, your Style or your Aspect.)",
    "text": "（本次攻击的距离为 1，不受任何其他效果、你的风格或你的面相影响。）"
   },
   {
+   "eid": "e3907b6",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent's Life cannot fall below 1 this beat. Push as far as possible (they still take full damage)",

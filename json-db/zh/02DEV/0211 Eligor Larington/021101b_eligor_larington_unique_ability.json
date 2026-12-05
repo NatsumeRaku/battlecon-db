@@ -10,12 +10,14 @@
  "mechanic_summary": "Eligor has 5 Vengeance Tokens. He gains these tokens when taking damage, and uses them to increase his Guard. Retaliate effectively to recharge Vengeance while landing powerful attacks against the opponent.",
  "effects": [
   {
+   "eid": "e6f8435",
    "timing": "Setup",
    "condition": "",
    "effect": "2 Vengeance. Deplete all remaining Vengeance",
    "text": "<b>初始设置：</b>你拥有 <i-sb>2 报仇</i-sb>。消耗所有剩余的<i-sb>报仇</i-sb>。"
   },
   {
+   "eid": "e095f3c",
    "timing": "Ante",
    "condition": "",
    "effect": "Use a Vengeance for +2 Guard. If you have used 5 Vengeance this beat, Stun Immunity",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "e5f9c5b",
    "timing": "Whenever",
    "condition": "you take damage",
    "effect": "Regain 1 Vengeance per damage taken",

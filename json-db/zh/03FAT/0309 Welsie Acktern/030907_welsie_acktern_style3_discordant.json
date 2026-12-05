@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<i-sb>无视韧性</i-sb>。"
   },
   {
+   "eid": "e244dc9",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power and -1 Priority per Recursion on this attack",

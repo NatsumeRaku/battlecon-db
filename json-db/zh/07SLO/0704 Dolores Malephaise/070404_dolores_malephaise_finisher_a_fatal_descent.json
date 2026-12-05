@@ -17,6 +17,7 @@
  "flavor": "灵魂之井在向你召唤！",
  "effects": [
   {
+   "eid": "e26c1eb",
    "timing": "Start",
    "condition": "Range 5",
    "effect": "The Opponent cannot Advance or Retreat",

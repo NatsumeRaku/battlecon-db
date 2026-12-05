@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ed39974",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 1",
    "text": "回避距离 <i-sb>1</i-sb> 的攻击。"
   },
   {
+   "eid": "ec5950f",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1-2",
    "text": "<r-b>命中：</r-b>拉动 1-2。"
   },
   {
+   "eid": "e2a18ff",
    "timing": "End",
    "condition": "",
    "effect": "Projection 4",

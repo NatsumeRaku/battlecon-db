@@ -7,12 +7,14 @@
  "mechanic_summary": "ARIA has 3 Droid Markers which assist her in combat in various ways. Multiple Droid Markers may occupy the same space, and their effects activate when the opponent is near them.",
  "effects": [
   {
+   "eid": "e818ae5",
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Droid Marker in your space. The remaining Droids are in your supply",
    "text": "<b>Setup:</b> Place a Droid Marker in your space. The remaining Droids are in your supply."
   },
   {
+   "eid": "e133324",
    "timing": "When",
    "condition": "you are hit",
    "effect": "If the Opponent is on or adjacent to the Dampener, Armor 1",
@@ -20,12 +22,14 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "Opponent on or adjacent to Magnetron",
    "effect": "+1 Priority",
    "text": "<gy-b>Reveal, Opponent on or adjacent to <i-sb>Magnetron</i-sb>:</gy-b> <i-sb>+1 Priority</i-sb>."
   },
   {
+   "eid": "eec821c",
    "timing": "Hit",
    "condition": "",
    "effect": "Chip 1",

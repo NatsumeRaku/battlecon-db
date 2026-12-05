@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ecfcfa2",
    "timing": "Start",
    "condition": "",
    "effect": "Power +X. X = bullets in the Cylinder x3 (max 6); fire all bullets and reset the marker to slot 1.",

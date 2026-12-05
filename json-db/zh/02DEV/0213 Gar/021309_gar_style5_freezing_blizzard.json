@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ea67690",
    "timing": "Start",
    "condition": "",
    "effect": "Advance or Retreat 1. If you Advanced past the Opponent, the Opponent cannot Advance or Retreat",

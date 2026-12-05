@@ -14,12 +14,14 @@
  "flavor": "\"Cheep cheep!\"",
  "effects": [
   {
+   "eid": "e8fdfcd",
    "timing": "Hit",
    "condition": "",
    "effect": "Trash a Base from your hand face-down. The Opponent must guess that Base's name. Afterwards, reveal it. +4 Power if they guessed wrong",
    "text": "Hit: Trash a Base from your hand face-down. The Opponent must guess that Base's name. Afterwards, reveal it. <i-sb>+4 Power</i-sb> if they guessed wrong."
   },
   {
+   "eid": "e333e75",
    "timing": "After",
    "condition": "",
    "effect": "Recover all trashed Bases",

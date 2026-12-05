@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "eed833f",
    "timing": "Whenever",
    "condition": "You are hit, if the Opponent's Power is <draw> or less",
    "effect": "Are stunned",
    "text": "<p-b>当</p-b>你被命中时，若对手的威力为 <draw> 或更低，你被眩晕。"
   },
   {
+   "eid": "ee08e7c",
    "timing": "",
    "condition": "",
    "effect": "Armor <draw>",
    "text": "<b>护甲 <draw></b>。"
   },
   {
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 1",

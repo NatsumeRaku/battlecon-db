@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "ee156d5",
    "timing": "Hit",
    "condition": "",
    "effect": "Name a Base in the Opponent's hand. Next beat, you have \"Reveal: If the named Base is not part of the Opponent's attack, Chip 2.\"",
    "text": "<r-b>命中：</r-b>说出对手手牌中的 1 张<i-sb>招式</i-sb>。下回合，你拥有「<gy-b>展示：若所说的<i-sb>招式</i-sb>不属于对手的攻击，</gy-b><b>削命 2</b>。」"
   },
   {
+   "eid": "ed5c7a9",
    "timing": "Damage",
    "condition": "",
    "effect": "Regain an Influence",

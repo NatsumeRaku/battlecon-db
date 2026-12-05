@@ -10,6 +10,7 @@
  "flavor": "\"I can think of one thing you'll be useful for...\"",
  "effects": [
   {
+   "eid": "e7a27ff",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for +2 Blood",

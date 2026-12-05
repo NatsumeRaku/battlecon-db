@@ -17,12 +17,14 @@
  "flavor": "这比输掉要愉快些，但也有限。",
  "effects": [
   {
+   "eid": "e00d41e",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 life",
    "text": "<r-b>命中：</r-b>回收 <i-sb>2</i-sb> 生命。"
   },
   {
+   "eid": "e9dd856",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, +0~2 Range and gain \"End: Suffer Chip 1\"",

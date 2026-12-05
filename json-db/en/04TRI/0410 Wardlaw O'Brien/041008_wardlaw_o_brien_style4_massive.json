@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "You cannot be Pushed or Pulled."
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "Range 2",
    "effect": "+2 Power",

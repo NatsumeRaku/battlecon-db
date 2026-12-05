@@ -11,18 +11,21 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e22ba7d",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power",
    "text": "<gy-b>展示：</gy-b><i-sb>+1 威力</i-sb> 与 <i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "e5d0c20",
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Priority",
    "text": "<gy-b>展示：</gy-b><i-sb>+1 威力</i-sb> 与 <i-sb>+1 速度</i-sb>。"
   },
   {
+   "eid": "e40b9b9",
    "timing": "Reveal",
    "condition": "Desperation",
    "effect": "The Opponent discards a Style",

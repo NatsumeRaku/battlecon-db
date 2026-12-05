@@ -10,12 +10,14 @@
  "mechanic_summary": "Jin has 2 Scouter Markers. These will block damage for him but are easily destroyed. He can also use them to set up ranges for his attacks and to increase his mobility.",
  "effects": [
   {
+   "eid": "ed73325",
    "timing": "Setup",
    "condition": "",
    "effect": "Place your Scouters on the two opposite edge spaces of the arena",
    "text": "<b>初始设置：</b>将你的 <i-sb>侦察器</i-sb>放置在场地上两个相对的边缘格。"
   },
   {
+   "eid": "e43eb89",
    "timing": "When",
    "condition": "you are hit by an Opponent",
    "effect": "Withdraw each Scouter between you and that Opponent. Armor 2 per Scouter withdrawn this way",

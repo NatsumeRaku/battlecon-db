@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e4bbf27",
    "timing": "Start",
    "condition": "",
    "effect": "Your Power becomes Δ. The Opponent's Power becomes Δ",
    "text": "<g-b>Start:</g-b> Your Power becomes Δ. The Opponent's Power becomes Δ."
   },
   {
+   "eid": "ea80e19",
    "timing": "Start",
    "condition": "Δ ≥ 3",
    "effect": "Armor 2",
    "text": "<g-b>Start, Δ ≥ 3:</g-b> <b>Armor 2</b>."
   },
   {
+   "eid": "e1afe68",
    "timing": "Start",
    "condition": "Δ ≥ 5",
    "effect": "Armor 3",

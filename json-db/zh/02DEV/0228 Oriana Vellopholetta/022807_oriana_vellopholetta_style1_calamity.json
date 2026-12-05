@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ebad135",
    "timing": "Start",
    "condition": "3+ Chaos",
    "effect": "+3 Guard",
    "text": "<g-b>开始，3+ 混沌：</g-b><i-sb>+3 韧性</i-sb>。"
   },
   {
+   "eid": "e24e4c0",
    "timing": "Hit",
    "condition": "2+ Chaos",
    "effect": "Chip 2",
    "text": "<r-b>命中，2+ 混沌：</r-b><b>削命 2</b>。"
   },
   {
+   "eid": "ed99e1f",
    "timing": "Hit",
    "condition": "5+ Chaos",
    "effect": "Ignore Guard",

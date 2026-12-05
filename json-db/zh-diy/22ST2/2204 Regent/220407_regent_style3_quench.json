@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e785de9",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 1 Star.",

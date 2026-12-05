@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "eb90cfa",
    "timing": "Reveal",
    "condition": "you are on Turret",
    "effect": "+2 Power",
    "text": "<gy-b>Reveal, you are on <i-sb>Turret</i-sb>:</gy-b> <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e151d5a",
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1 toward Magnetron. Otherwise, Push or Pull 1-2 if the Opponent is on Magnetron",
    "text": "<g-b>Start:</g-b> Push or Pull 1 toward <i-sb>Magnetron</i-sb>. Otherwise, Push or Pull 1-2 if the Opponent is on <i-sb>Magnetron</i-sb>."
   },
   {
+   "eid": "e42c16a",
    "timing": "After",
    "condition": "",
    "effect": "Shift a Droid 1",

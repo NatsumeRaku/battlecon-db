@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e4de0a2",
    "timing": "",
    "condition": "",
    "effect": "Ignore your Style's printed Range",
    "text": "无视你的风格的印刷距离。"
   },
   {
+   "eid": "e73f239",
    "timing": "Hit",
    "condition": "",
    "effect": "Advance 3. Push or Pull 1-2",

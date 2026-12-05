@@ -8,6 +8,7 @@
  "stats": {},
  "effects": [
   {
+   "eid": "e796023",
    "timing": "",
    "condition": "",
    "effect": "Next beat, you have \"Reveal: If the named Base is not part of the Opponent's attack, Chip 2.\"",

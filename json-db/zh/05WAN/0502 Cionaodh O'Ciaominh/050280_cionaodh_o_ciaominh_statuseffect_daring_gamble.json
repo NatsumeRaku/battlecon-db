@@ -14,6 +14,7 @@
  },
  "effects": [
   {
+   "eid": "e328850",
    "timing": "",
    "condition": "",
    "effect": "If you reveal the named Style next beat, you have +2 Power and +1 Priority",

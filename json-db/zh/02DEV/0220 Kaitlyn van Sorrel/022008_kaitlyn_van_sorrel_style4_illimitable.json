@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e8fe5d4",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "+2 Power, Advance or Retreat 1–2, and Ignore Armor",
    "text": "<bl-b>前置，你被命中：</bl-b><i-sb>+2 威力</i-sb>，前进或后退 1–2，且<b>无视护甲</b>。"
   },
   {
+   "eid": "ea4b081",
    "timing": "End",
    "condition": "Choose One",
    "effect": "Advance 1. Next beat, +2 Priority. / Retreat 1. Next beat, +2 Power",

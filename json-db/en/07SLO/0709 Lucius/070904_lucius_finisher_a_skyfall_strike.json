@@ -14,6 +14,7 @@
  "flavor": "“Stand still, will ya?”",
  "effects": [
   {
+   "eid": "e27af71",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 4",

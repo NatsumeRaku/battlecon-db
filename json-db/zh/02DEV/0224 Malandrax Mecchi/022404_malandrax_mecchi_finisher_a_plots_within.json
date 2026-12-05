@@ -17,6 +17,7 @@
  "flavor": "「你这是在正中我下怀！」",
  "effects": [
   {
+   "eid": "e758300",
    "timing": "Whenever",
    "condition": "you Spring a Trap",
    "effect": "Chip 3 and avoid attacks",
@@ -24,6 +25,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e880690",
    "timing": "After",
    "condition": "",
    "effect": "You may set one additional Trap",

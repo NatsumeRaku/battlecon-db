@@ -14,6 +14,7 @@
  "flavor": "\"Fire within, consume my heart!\"",
  "effects": [
   {
+   "eid": "e09bfd5",
    "timing": "End",
    "condition": "",
    "effect": "Are eliminated",

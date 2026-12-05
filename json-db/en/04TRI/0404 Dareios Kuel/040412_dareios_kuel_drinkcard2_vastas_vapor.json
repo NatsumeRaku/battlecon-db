@@ -8,12 +8,14 @@
  "flavor": "“Feels like you're drinking nothing at all!”",
  "effects": [
   {
+   "eid": "e087e0c",
    "timing": "Start",
    "condition": "",
    "effect": "Avoid attacks at range 1",
    "text": "<g-b>Start:</g-b> Avoid attacks at range 1."
   },
   {
+   "eid": "e26b9b2",
    "timing": "Before",
    "condition": "Range 1",
    "effect": "Your attack does not hit",

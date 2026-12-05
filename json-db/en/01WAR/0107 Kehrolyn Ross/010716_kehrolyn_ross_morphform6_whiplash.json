@@ -10,6 +10,7 @@
  "flavor": "“Grace, skill, excellence—perfection.”",
  "effects": [
   {
+   "eid": "ef1f7f0",
    "timing": "Hit",
    "condition": "",
    "effect": "Pull 1",

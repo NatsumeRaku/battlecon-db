@@ -7,24 +7,28 @@
  "mechanic_summary": "Wardlaw gains various bonuses from the edge of the Arena, flinging opponents around and using the wall to enhance his Priority.",
  "effects": [
   {
+   "eid": "ea8616d",
    "timing": "Setup",
    "condition": "",
    "effect": "Laugh raucously and insult the Opponent",
    "text": "<b>Setup:</b> Laugh raucously and insult the Opponent."
   },
   {
+   "eid": "e852187",
    "timing": "Ongoing",
    "condition": "",
    "effect": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, Chip 2",
    "text": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, <b>Chip 2</b>."
   },
   {
+   "eid": "e324717",
    "timing": "Ongoing",
    "condition": "",
    "effect": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead Chip 2",
    "text": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead <b>Chip 2</b>."
   },
   {
+   "eid": "e4c9437",
    "timing": "Reveal",
    "condition": "you are on n an e edge of the arena",
    "effect": "+2 Priority and \"Before: Advance 1\"",

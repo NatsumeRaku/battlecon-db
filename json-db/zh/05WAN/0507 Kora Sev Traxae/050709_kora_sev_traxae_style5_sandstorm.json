@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e0e9b4d",
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per Thorn depleted this beat",
    "text": "<gy-b>展示：</gy-b>本回合每消耗 1 个<i-sb>毒刺</i-sb>就<b>护甲 1</b>。"
   },
   {
+   "eid": "e605132",
    "timing": "After",
    "condition": "",
    "effect": "Teleport to any space",

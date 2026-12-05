@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e05d85c",
    "timing": "Start",
    "condition": "5+ Zombies in the arena",
    "effect": "+2 Power",
    "text": "<g-b>开始，<i-sb>5+ 丧尸</i-sb>在战场中：</g-b><i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "eaab7ac",
    "timing": "End",
    "condition": "",
    "effect": "Place 3 Zombies in 3 different spaces",

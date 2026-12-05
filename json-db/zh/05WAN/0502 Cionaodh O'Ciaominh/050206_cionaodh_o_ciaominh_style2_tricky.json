@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb320bc",
    "timing": "Hit",
    "condition": "",
    "effect": "The opponent discards a Base to Discard Pile 1. The opponent loses Guard, Armor, and Stun Immunity. The opponent gains any of those effects on the discarded Base",

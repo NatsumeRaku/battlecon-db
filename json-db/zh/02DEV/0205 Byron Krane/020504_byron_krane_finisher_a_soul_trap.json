@@ -17,12 +17,14 @@
  "flavor": "我会把你的也收进收藏……",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>。"
   },
   {
+   "eid": "ec922cb",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Mask",

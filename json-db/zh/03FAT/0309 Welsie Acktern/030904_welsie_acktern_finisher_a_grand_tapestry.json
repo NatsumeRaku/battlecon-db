@@ -17,12 +17,14 @@
  "flavor": "旧习难改。",
  "effects": [
   {
+   "eid": "e36afa6",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>无视韧性</b>"
   },
   {
+   "eid": "e4f8b8e",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards all Styles and Bases from their hand",

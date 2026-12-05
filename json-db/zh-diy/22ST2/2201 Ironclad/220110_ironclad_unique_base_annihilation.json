@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e3781d2",
    "timing": "Hit",
    "condition": "",
    "effect": "Discard 1 Style from your hand: +2 Power and Regain 1 Vulnerable.",

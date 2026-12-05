@@ -17,18 +17,21 @@
  "flavor": "\"启动火箭推进器。\"",
  "effects": [
   {
+   "eid": "ea1c963",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Armor 3",
    "text": "<b>护甲 3</b>，<b>眩晕免疫</b>"
   },
   {
+   "eid": "e1ef6eb",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>护甲 3</b>，<b>眩晕免疫</b>"
   },
   {
+   "eid": "e907e1c",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 2-6",

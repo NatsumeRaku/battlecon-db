@@ -14,12 +14,14 @@
  "flavor": "Let's lighten your load...",
  "effects": [
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>"
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "you were not hit",
    "effect": "Advance 1-2",

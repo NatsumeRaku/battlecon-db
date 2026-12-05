@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e93f06c",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 1 Vulnerable.",

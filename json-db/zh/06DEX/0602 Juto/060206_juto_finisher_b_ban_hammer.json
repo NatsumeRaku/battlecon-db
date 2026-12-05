@@ -17,6 +17,7 @@
  "flavor": "「布鲁-哔普！」",
  "effects": [
   {
+   "eid": "ea444a4",
    "timing": "Hit",
    "condition": "",
    "effect": "Name a Base and a Style in the Opponent's hand. The Opponent trashes those cards",

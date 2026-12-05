@@ -17,6 +17,7 @@
  "flavor": "「是的……再来一次……」",
  "effects": [
   {
+   "eid": "e280a44",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Power per space between you and the Opponent. Close 3",

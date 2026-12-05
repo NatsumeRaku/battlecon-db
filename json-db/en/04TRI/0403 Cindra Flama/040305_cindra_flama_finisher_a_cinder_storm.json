@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ef3ea0f",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<i-sb>Ignore Guard</i-sb>, <i-sb>Ignore Armor</i-sb>"
   },
   {
+   "eid": "e6ebe84",
    "timing": "Hit",
    "condition": "",
    "effect": "+2 Priority and Armor 2 next beat",

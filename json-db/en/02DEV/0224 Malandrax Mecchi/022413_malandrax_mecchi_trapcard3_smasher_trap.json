@@ -8,12 +8,14 @@
  "flavor": "\"I promise you this one's a real hit!\"",
  "effects": [
   {
+   "eid": "e8fb40f",
    "timing": "",
    "condition": "",
    "effect": "The Opponent concludes their attack, having not moved this beat",
    "text": "<p-b>Trigger:</p-b> The Opponent concludes their attack, having not moved this beat."
   },
   {
+   "eid": "eee24c4",
    "timing": "",
    "condition": "",
    "effect": "Inflict 2 damage",

@@ -10,18 +10,21 @@
  "mechanic_summary": "Rexan has 3 Curse Tokens. He regains these as he is hit, and opponents must ante them and suffer their ill effects, or risk empowering Rexan's attacks.",
  "effects": [
   {
+   "eid": "e570d46",
    "timing": "Setup",
    "condition": "",
    "effect": "All Curses are depleted",
    "text": "<b>初始设置：</b>所有<i-sb>诅咒</i-sb>处于消耗状态。"
   },
   {
+   "eid": "e3a447d",
    "timing": "Ongoing",
    "condition": "",
    "effect": "[Opponent] Ante: Use a Curse to give Rexan +1 Priority and Armor 1",
    "text": "【对手】投注：使用 1 个<i-sb>诅咒</i-sb>使雷克森获得<i-sb>+1 速度</i-sb>与<b>护甲 1</b>。"
   },
   {
+   "eid": "e2855c5",
    "timing": "When",
    "condition": "you are hit",
    "effect": "If no Curses were anted, regain a Curse. If you could not (due to having all Curses already), Chip 2",
@@ -29,6 +32,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e7a7039",
    "timing": "Recycle",
    "condition": "you were not hit and you did not hit any Opponent",
    "effect": "Regain all anted Curses",

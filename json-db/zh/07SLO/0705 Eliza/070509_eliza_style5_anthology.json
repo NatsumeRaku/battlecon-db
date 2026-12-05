@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e54a3a8",
    "timing": "Whenever",
    "condition": "you are hit",
    "effect": "The Opponent chooses and deactivates a Genre",
    "text": "<p-b>当</p-b>你被命中时，对手选择并停用 1 个 <i-sb>流派</i-sb>。"
   },
   {
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity",

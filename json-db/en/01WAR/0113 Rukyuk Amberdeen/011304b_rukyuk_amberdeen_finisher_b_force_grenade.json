@@ -14,12 +14,14 @@
  "flavor": "\"When finesse won't do, it's time to use excessive force!\"",
  "effects": [
   {
+   "eid": "e5328dc",
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate all bonuses and effects from Ammo. This attack can hit even if you did not ante Ammo",
    "text": "<gy-b>Reveal:</gy-b> Negate all bonuses and effects from <i-sb>Ammo</i-sb>. This attack can hit even if you did not ante <i-sb>Ammo</i-sb>."
   },
   {
+   "eid": "e1629a0",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-6",
@@ -27,6 +29,7 @@
    "optional": true
   },
   {
+   "eid": "e41065f",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-5",

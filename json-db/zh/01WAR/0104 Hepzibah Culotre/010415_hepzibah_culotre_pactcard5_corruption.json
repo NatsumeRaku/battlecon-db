@@ -11,6 +11,7 @@
  "flavor": "「你的生命在我手中将成就更伟大的用途……」",
  "effects": [
   {
+   "eid": "eec821c",
    "timing": "Hit",
    "condition": "",
    "effect": "Chip 1",

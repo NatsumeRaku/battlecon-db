@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e103e2a",
    "timing": "Hit",
    "condition": "Range 1",
    "effect": "Spend any amount of Crescendo for +2 Power each",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "e4b533a",
    "timing": "After",
    "condition": "this attack hit",
    "effect": "Regain a Crescendo",

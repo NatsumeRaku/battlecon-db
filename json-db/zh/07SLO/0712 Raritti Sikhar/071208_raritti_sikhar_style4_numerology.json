@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e27dfba",
    "timing": "",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<i-sb>无视护甲</i-sb>"
   },
   {
+   "eid": "e69d38e",
    "timing": "Start",
    "condition": "",
    "effect": "Perform the Flip Trigger of an active Fate",

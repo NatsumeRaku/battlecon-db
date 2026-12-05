@@ -17,12 +17,14 @@
  "flavor": "「我要将你化为废墟！」",
  "effects": [
   {
+   "eid": "e26b207",
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>护甲 2</b>"
   },
   {
+   "eid": "e90a38e",
    "timing": "Before",
    "condition": "Range 3+",
    "effect": "This attack does not hit",

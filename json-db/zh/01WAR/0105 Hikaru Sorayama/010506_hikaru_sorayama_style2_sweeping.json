@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e1ea7c9",
    "timing": "Start",
    "condition": "",
    "effect": "The Opponent has +2 Power",
    "text": "<g-b>开始：</g-b>对手拥有 <i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "ef60a6e",
    "timing": "Damage",
    "condition": "",
    "effect": "Advance 1-2",

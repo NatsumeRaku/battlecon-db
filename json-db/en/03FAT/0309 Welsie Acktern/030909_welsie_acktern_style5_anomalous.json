@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e119bc2",
    "timing": "Hit",
    "condition": "",
    "effect": "Put any cards in the Opponent's Discard Pile 2 into their Discard Pile 1 (they cycle as normal)",
    "text": "<r-b>Hit:</r-b> Put any cards in the Opponent's <i-sb>Discard Pile 2</i-sb> into their <i-sb>Discard Pile 1</i-sb> (they cycle as normal)."
   },
   {
+   "eid": "ee65b27",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1",

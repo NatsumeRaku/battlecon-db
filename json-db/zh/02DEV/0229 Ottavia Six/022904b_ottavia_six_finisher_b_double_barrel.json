@@ -17,12 +17,14 @@
  "flavor": "「启动 T.O. 目镜模组，前置偏移 0.1 秒。」",
  "effects": [
   {
+   "eid": "e67911e",
    "timing": "Hit",
    "condition": "",
    "effect": "Push as far as possible",
    "text": "<r-b>命中：</r-b>尽可能推动。"
   },
   {
+   "eid": "edf9862",
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, you may specify two consecutive numbers for your Target Lock",

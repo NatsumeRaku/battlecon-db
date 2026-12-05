@@ -10,12 +10,14 @@
  "mechanic_summary": "Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discards and then return. Kajid's attacks become stronger while Insects remain depleted.",
  "effects": [
   {
+   "eid": "e269c16",
    "timing": "Setup",
    "condition": "",
    "effect": "All Insects",
    "text": "<b>初始设置：</b>你拥有所有<i-sb>飞虫</i-sb>。"
   },
   {
+   "eid": "ef29c4a",
    "timing": "Whenever",
    "condition": "the Opponent Advances or is Pulled past you",
    "effect": "Deplete an Insect",
@@ -23,6 +25,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e78ab93",
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain all Insects in your Discard Pile 2. Chip 1 per Insect regained this way. Move all Insects in Discard 1 into Discard Pile 2. Place all Insects depleted this beat into Discard Pile 1",

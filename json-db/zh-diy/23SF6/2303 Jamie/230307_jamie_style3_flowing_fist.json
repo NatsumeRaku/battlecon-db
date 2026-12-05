@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e5409db",
    "timing": "Hit",
    "condition": "",
    "effect": "前进 1;若因此与对手相邻,+2 威力。",
    "text": "前进 1；若因此与对手相邻，<i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e70d76b",
    "timing": "Hit",
    "condition": "you have 2+ Drunk",
    "effect": "+1 威力",

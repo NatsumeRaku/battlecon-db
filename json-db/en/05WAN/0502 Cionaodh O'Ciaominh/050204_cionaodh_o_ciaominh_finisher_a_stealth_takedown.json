@@ -14,12 +14,14 @@
  "flavor": "They'll never see it coming...",
  "effects": [
   {
+   "eid": "ef3ea0f",
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<b>Ignore Guard, Ignore Armor</b>"
   },
   {
+   "eid": "e2819f1",
    "timing": "Damage",
    "condition": "",
    "effect": "The opponent's Life becomes 2",

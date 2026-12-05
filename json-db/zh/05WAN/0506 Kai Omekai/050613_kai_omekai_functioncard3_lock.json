@@ -11,6 +11,7 @@
  "flavor": "「这道封印是有充分理由的。」",
  "effects": [
   {
+   "eid": "e7b0649",
    "timing": "Hit",
    "condition": "",
    "effect": "Gain 2 Force",

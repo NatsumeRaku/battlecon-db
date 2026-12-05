@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ed30d44",
    "timing": "Hit",
    "condition": "",
    "effect": "Push 1-2. If the opponent is on an edge of the arena, +2 Power",
    "text": "<r-b>Hit:</r-b> Push 1-2. If the opponent is on an edge of the arena, <i-sb>+2 Power</i-sb>."
   },
   {
+   "eid": "e9c73e7",
    "timing": "End",
    "condition": "Flying",
    "effect": "Advance or Retreat 1",

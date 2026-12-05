@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "efeec28",
    "timing": "End",
    "condition": "you did not Hit this beat",
    "effect": "Regain 1 Arrow.",

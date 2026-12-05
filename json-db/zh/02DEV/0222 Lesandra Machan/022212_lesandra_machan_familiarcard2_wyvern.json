@@ -11,12 +11,14 @@
  "flavor": "「风之仆从，听我号令，展翅高飞！」",
  "effects": [
   {
+   "eid": "e405f42",
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 4",
    "text": "回避在距离4的攻击。"
   },
   {
+   "eid": "e72a793",
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this to Advance or Retreat 1-2",

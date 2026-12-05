@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb5fb7b",
    "timing": "After",
    "condition": "",
    "effect": "Retreat 1-2",

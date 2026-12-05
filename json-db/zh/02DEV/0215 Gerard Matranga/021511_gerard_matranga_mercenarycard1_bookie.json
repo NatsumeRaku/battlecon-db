@@ -13,6 +13,7 @@
  "flavor": "「谁准备好赚钱了？！快来向佣兵之王下注吧！」",
  "effects": [
   {
+   "eid": "ed07f56",
    "timing": "End",
    "condition": "[blank]",
    "effect": "Regain 1 Gold",

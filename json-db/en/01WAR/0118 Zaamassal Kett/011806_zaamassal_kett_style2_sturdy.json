@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e578931",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stun Immunity. You cannot be Pushed or Pulled. Triggers on your Base are Optional",
    "text": "<b>Stun Immunity</b>. You cannot be Pushed or Pulled. Triggers on your <b>Base</b> are Optional."
   },
   {
+   "eid": "ea9646f",
    "timing": "After",
    "condition": "",
    "effect": "Become Resilient",

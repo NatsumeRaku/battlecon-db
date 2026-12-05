@@ -17,6 +17,7 @@
  "flavor": "「我本不想用这招，但……好吧，被你说中了，其实我一直挺期待的！」",
  "effects": [
   {
+   "eid": "e01a534",
    "timing": "After",
    "condition": "",
    "effect": "Are eliminated",

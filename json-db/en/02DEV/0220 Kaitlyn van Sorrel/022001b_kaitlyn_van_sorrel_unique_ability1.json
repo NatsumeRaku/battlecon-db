@@ -7,18 +7,21 @@
  "mechanic_summary": "Kaitlyn has 3 Wormhole Markers. These increase the distance between herself and her opponents, without impeding her own ranges.",
  "effects": [
   {
+   "eid": "e6e940c",
    "timing": "Setup",
    "condition": "",
    "effect": "All Wormholes are in your supply",
    "text": "<b>Setup:</b> All <i-sb>Wormholes</i-sb> are in your supply."
   },
   {
+   "eid": "e0ba2a9",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Wormhole: You and the Opponent have -1 Range per Wormhole between them and you. You may ignore any amount of this penalty when checking your range",
    "text": "<i-sb>Wormhole</i-sb>: You and the Opponent have <i-sb>-1 Range</i-sb> per <i-sb>Wormhole</i-sb> between them and you. You may ignore any amount of this penalty when checking your range."
   },
   {
+   "eid": "edf7051",
    "timing": "Whenever",
    "condition": "the Opponent enters a Wormhole's space",
    "effect": "Withdraw the Wormhole and Armor 1",
@@ -26,6 +29,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e5fe5f3",
    "timing": "After",
    "condition": "",
    "effect": "Place a Wormhole in an unoccupied space within your attack's range",

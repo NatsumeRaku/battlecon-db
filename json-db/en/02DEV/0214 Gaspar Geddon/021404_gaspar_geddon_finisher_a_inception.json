@@ -14,12 +14,14 @@
  "flavor": "\"You were once one with us, you will be one with us again.\"",
  "effects": [
   {
+   "eid": "e6d9981",
    "timing": "Reveal",
    "condition": "Duplicated active",
    "effect": "Clone copies this attack instead of performing its attack pair",
    "text": "<gy-b>Reveal, Duplicated active:</gy-b> <i-sb>Clone</i-sb> copies this attack instead of performing its attack pair."
   },
   {
+   "eid": "e5fbd23",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1-2",

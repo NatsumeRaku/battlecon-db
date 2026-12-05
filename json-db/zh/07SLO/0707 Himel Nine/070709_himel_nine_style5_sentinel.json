@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e711a83",
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot Advance past you",
    "text": "对手不能前进越过你。"
   },
   {
+   "eid": "ea2f7d9",
    "timing": "After",
    "condition": "",
    "effect": "Advance 1",

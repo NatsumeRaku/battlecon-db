@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ed5279e",
    "timing": "End",
    "condition": "Opponent stunned",
    "effect": "Activate a Genre",

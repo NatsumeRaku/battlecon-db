@@ -10,18 +10,21 @@
  "mechanic_summary": "Silent's Mirage Poison: up to 6 Poison counters. At End, the Opponent takes Chip X, X = her Poison, then she consumes 1 Poison. Ante: consume 2 Poison to reduce the damage of the Opponent's attacks against her by 2 next beat.",
  "effects": [
   {
+   "eid": "ed446ab",
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have up to 6 Poison.",
    "text": "你至多拥有 <i-sb>6 毒素</i-sb>。"
   },
   {
+   "eid": "e5eff6a",
    "timing": "End",
    "condition": "",
    "effect": "The Opponent takes Chip X, X = your Poison; then consume 1 Poison.",
    "text": "<g-b>结束：</g-b>对手承受 <b>削命 X</b>，X 是你的<i-sb>毒素</i-sb>数；然后消耗 <i-sb>1 毒素</i-sb>。"
   },
   {
+   "eid": "e0f5298",
    "timing": "Ante",
    "condition": "",
    "effect": "Consume 2 Poison: next beat, attacks against you deal 2 less damage.",

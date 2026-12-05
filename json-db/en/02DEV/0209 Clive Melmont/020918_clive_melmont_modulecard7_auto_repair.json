@@ -13,6 +13,7 @@
  "flavor": "\"I'll be right as rain in no time at all!\"",
  "effects": [
   {
+   "eid": "ef4f6d6",
    "timing": "End",
    "condition": "",
    "effect": "Regain 1 life. Deactivate this",

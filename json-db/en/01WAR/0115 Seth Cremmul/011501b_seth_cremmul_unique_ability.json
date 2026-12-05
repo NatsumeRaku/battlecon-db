@@ -7,6 +7,7 @@
  "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly.",
  "effects": [
   {
+   "eid": "ef03106",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Name a Base",
@@ -14,12 +15,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "eaf5437",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight",
    "text": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight."
   },
   {
+   "eid": "e7f9b9c",
    "timing": "Reveal",
    "condition": "Foresight",
    "effect": "+2 Power and +2 Priority. Lose these bonuses if the Opponent's attack is replaced with a Finisher",

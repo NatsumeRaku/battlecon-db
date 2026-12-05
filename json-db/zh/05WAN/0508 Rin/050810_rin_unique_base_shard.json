@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ebf4d31",
    "timing": "Hit",
    "condition": "Choose One",
    "effect": "Chip 2 if you have 2+ Frost. Regain a Frost",

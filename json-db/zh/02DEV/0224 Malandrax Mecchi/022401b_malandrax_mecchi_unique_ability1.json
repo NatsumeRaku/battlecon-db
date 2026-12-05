@@ -10,12 +10,14 @@
  "mechanic_summary": "Malandrax has 4 distinct Trap Cards. These are set face-down, to punish specific actions by the opponent. When the condition on a Trap is fulflle, Malandax can spring the trap to utilize its effects.",
  "effects": [
   {
+   "eid": "e4562fb",
    "timing": "Setup",
    "condition": "",
    "effect": "Your Traps are all in your hand",
    "text": "<b>初始设置：</b>你的所有陷阱牌在你的手牌中。"
   },
   {
+   "eid": "e7f2b54",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select and set a Trap face-down with your attack pair",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "eb68a1d",
    "timing": "Whenever",
    "condition": "the opponent fulfills the Trigger condition on a set Trap Card",
    "effect": "Reveal it and perform its Spring effect, then pick it up",
@@ -30,6 +33,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e39f19b",
    "timing": "End",
    "condition": "",
    "effect": "Pick up any Traps which are still set",

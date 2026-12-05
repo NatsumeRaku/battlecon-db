@@ -14,18 +14,21 @@
  "flavor": "A life is a terrible thing to waste.",
  "effects": [
   {
+   "eid": "ee08e7c",
    "timing": "",
    "condition": "",
    "effect": "Armor <draw>",
    "text": "<b>Armor <draw></b>"
   },
   {
+   "eid": "e7f17fa",
    "timing": "Hit",
    "condition": "",
    "effect": "Trash any amount of Force to regain 1 life each",
    "text": "<r-b>Hit:</r-b> Trash any amount of Force to regain <i-sb>1</i-sb> life each."
   },
   {
+   "eid": "e6556b0",
    "timing": "Damage",
    "condition": "",
    "effect": "Trash up to 5 Force from the Opponent. Regain that much Force",

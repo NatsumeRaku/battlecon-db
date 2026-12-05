@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e74e7f1",
    "timing": "Start",
    "condition": "",
    "effect": "Teleport to the nearest space behind the opponent",
    "text": "<g-b>开始：</g-b>瞬移至对手身后最近的 1 格。"
   },
   {
+   "eid": "e6db617",
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat 1-2",
@@ -29,6 +31,7 @@
    "optional": true
   },
   {
+   "eid": "e572aec",
    "timing": "Hit",
    "condition": "Frost 2+",
    "effect": "Armor 2",

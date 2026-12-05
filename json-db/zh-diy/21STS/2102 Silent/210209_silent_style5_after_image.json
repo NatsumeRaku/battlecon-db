@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e1e5199",
    "timing": "End",
    "condition": "",
    "effect": "Retreat 1-2. If you Retreat, gain 1 Poison.",

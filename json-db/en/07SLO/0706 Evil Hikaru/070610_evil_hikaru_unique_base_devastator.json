@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e008680",
    "timing": "Whenever",
    "condition": "the Opponent Advances past you",
    "effect": "This attack does not hit",
    "text": "<p-b>When</p-b> the Opponent Advances past you, this attack does not hit."
   },
   {
+   "eid": "ef9b95f",
    "timing": "",
    "condition": "",
    "effect": "Cannot Advance or Retreat. You cannot be Pushed or Pulled. This attack's Range includes Range 4",

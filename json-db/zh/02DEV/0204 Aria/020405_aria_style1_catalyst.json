@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "ecfc676",
    "timing": "When",
    "condition": "you are hit, if the Dampening Droid is between you and the Opponent",
    "effect": "Armor 3",
@@ -23,6 +24,7 @@
    "background": "Gray Bar"
   },
   {
+   "eid": "e28090f",
    "timing": "Reveal",
    "condition": "you are on Magnetron Droid",
    "effect": "+4 Priority",

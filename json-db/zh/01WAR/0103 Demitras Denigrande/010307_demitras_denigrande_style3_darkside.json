@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e2e0efd",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Avoid attacks at Range 4+",
    "text": "回避距离 4+ 的攻击。"
   },
   {
+   "eid": "ef94771",
    "timing": "Hit",
    "condition": "",
    "effect": "Retreat 1-5",
    "text": "<r-b>命中：</r-b>后退 1-5。"
   },
   {
+   "eid": "e4e82e1",
    "timing": "Hit",
    "condition": "no Crescendo held",
    "effect": "Regain a Crescendo",

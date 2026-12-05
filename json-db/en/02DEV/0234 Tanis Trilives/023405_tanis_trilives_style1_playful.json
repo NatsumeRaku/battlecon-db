@@ -13,18 +13,21 @@
  },
  "effects": [
   {
+   "eid": "e59d314",
    "timing": "Reveal",
    "condition": "Eris Possessed",
    "effect": "Cause a Clash. If a Clash could not occur, Chip 2",
    "text": "<b>Reveal, <i-sb>Eris</i-sb> Possessed:</b> Cause a Clash. If a Clash could not occur, <b>Chip 2</b>."
   },
   {
+   "eid": "e473b7a",
    "timing": "Before",
    "condition": "Mephisto Possessed",
    "effect": "Your Power becomes the Opponent's Power",
    "text": "<bl-b>Before, <i-sb>Mephisto</i-sb> Possessed:</bl-b> Your Power becomes the Opponent's Power."
   },
   {
+   "eid": "e053980",
    "timing": "Before",
    "condition": "Loki Possessed",
    "effect": "Your Range becomes the Opponent's Range",

@@ -14,12 +14,14 @@
  "flavor": "“One blink, and you're dead.”",
  "effects": [
   {
+   "eid": "ef3e008",
    "timing": "After",
    "condition": "",
    "effect": "Regain all Blades",
    "text": "<bl-b>After:</bl-b> Regain all <i-sb>Blades</i-sb>."
   },
   {
+   "eid": "e098dc7",
    "timing": "End",
    "condition": "",
    "effect": "Advance or Retreat 1-2",

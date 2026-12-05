@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e327a65",
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1~5 and cannot be modified by any other effect or your Style.)",
    "text": "（<i>本次攻击的距离为 <i-sb>1~5</i-sb>，不能被任何其他效果或你的风格改变。</i>）"
   },
   {
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1",

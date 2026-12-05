@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e0617c8",
    "timing": "Hit",
    "condition": "",
    "effect": "Trash 2 Force for +1 Power",
@@ -23,6 +24,7 @@
    "optional": true
   },
   {
+   "eid": "ed57869",
    "timing": "End",
    "condition": "you are not stunned",
    "effect": "Place the Projection on either edge of the arena",

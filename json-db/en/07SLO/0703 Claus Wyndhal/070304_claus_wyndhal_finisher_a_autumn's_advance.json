@@ -14,12 +14,14 @@
  "flavor": "“Wait! Wyndhal! I'm not so sure about—”",
  "effects": [
   {
+   "eid": "e72458c",
    "timing": "Before",
    "condition": "",
    "effect": "Close 3. +2 Power per space moved",
    "text": "<bl-b>Before:</bl-b> Close 3. <i-sb>+2 Power</i-sb> per space moved."
   },
   {
+   "eid": "e9315b4",
    "timing": "Hit",
    "condition": "the Opponent is on an edge of the arena",
    "effect": "+2 Power",

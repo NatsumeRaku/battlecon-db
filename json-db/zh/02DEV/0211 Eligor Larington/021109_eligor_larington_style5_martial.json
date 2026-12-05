@@ -16,12 +16,14 @@
  },
  "effects": [
   {
+   "eid": "e43da91",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "+2 Power",
    "text": "<bl-b>前置，你被命中：</bl-b> <i-sb>+2 威力</i-sb>。"
   },
   {
+   "eid": "e43da911b",
    "timing": "Before",
    "condition": "5 Vengeance",
    "effect": "+2 Power",

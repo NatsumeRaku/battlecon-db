@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "e7711cf",
    "timing": "",
    "condition": "",
    "effect": "This attack's Range is 1~6 and cannot be modified by any other effect or your Style",
    "text": "本攻击的距离为 1~6，且不会被其它任何效果或你的风格改变。"
   },
   {
+   "eid": "e7d830a",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent gains Stun Immunity",
    "text": "<r-b>命中：</r-b>对手获得<b>眩晕免疫</b>。"
   },
   {
+   "eid": "e1de559",
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1. Regain an Influence",

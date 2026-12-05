@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "e44e8e9",
    "timing": "Hit",
    "condition": "you have 3+ Drunk",
    "effect": "眩晕对手。",

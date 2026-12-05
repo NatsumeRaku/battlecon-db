@@ -17,12 +17,14 @@
  "flavor": "「把你的力量交给我！」",
  "effects": [
   {
+   "eid": "efc924b",
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity. You cannot be Pushed or Pulled",
    "text": "<b>眩晕免疫</b>。你不能被推动或拉动。"
   },
   {
+   "eid": "ec830a5",
    "timing": "Before",
    "condition": "you were hit",
    "effect": "This attack's Range becomes 1~3*",

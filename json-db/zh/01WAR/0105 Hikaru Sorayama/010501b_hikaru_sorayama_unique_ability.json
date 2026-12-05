@@ -10,12 +10,14 @@
  "mechanic_summary": "Hikaru has 4 distinct Element Tokens. He can use these for different effects and gain them back over the course of the duel. Use them to power up his attacks at the right time.",
  "effects": [
   {
+   "eid": "ec64507",
    "timing": "Setup",
    "condition": "",
    "effect": "4 Elements",
    "text": "<b>初始设置：</b>你拥有 4 个元素。"
   },
   {
+   "eid": "ee6dd6e",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use an Element. The used Element cannot be regained this beat",
@@ -23,6 +25,7 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "eced93a",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Fire: +3 Power. Earth: Armor 3 · Water: -1~+1 Range. Wind: +2 Priority",

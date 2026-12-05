@@ -7,18 +7,21 @@
  "mechanic_summary": "Magdelina gains Trance Counters over time. She can spend Trance to Level Up, growing permanently more powerful.",
  "effects": [
   {
+   "eid": "e199c95",
    "timing": "Setup",
    "condition": "",
    "effect": "Activate Level 0. Your other Levels are inactive. Deplete all Trance",
    "text": "<b>Setup:</b> Activate Level 0. Your other Levels are inactive. Deplete all <i-sb>Trance</i-sb>."
   },
   {
+   "eid": "e11b54d",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Level Up: Level Up by activating g the next Level in sequence (o → 1 > 2 →3 > 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one",
    "text": "Level Up: Level Up by activating g the next Level in sequence (o → 1 > 2 →3 > 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one."
   },
   {
+   "eid": "e6ab770",
    "timing": "End",
    "condition": "",
    "effect": "Regain a Trance",

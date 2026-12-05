@@ -16,18 +16,21 @@
  },
  "effects": [
   {
+   "eid": "ed71265",
    "timing": "",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>。"
   },
   {
+   "eid": "e908a8b",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Tracker, placing it on any Trait",
    "text": "<r-b>命中：</r-b>回收 1 个<i-sb>追踪器</i-sb>，放在任意<b>特性</b>上。"
   },
   {
+   "eid": "e61c666",
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",

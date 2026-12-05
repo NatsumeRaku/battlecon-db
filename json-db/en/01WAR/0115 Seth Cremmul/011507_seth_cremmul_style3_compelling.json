@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "ee9df44",
    "timing": "Before",
    "condition": "",
    "effect": "Push or Pull 1",
    "text": "<bl-b>Before:</bl-b> Push or Pull 1."
   },
   {
+   "eid": "e984580",
    "timing": "After",
    "condition": "",
    "effect": "Push or Pull 1",

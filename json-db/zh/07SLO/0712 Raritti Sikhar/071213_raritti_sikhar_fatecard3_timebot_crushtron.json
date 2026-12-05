@@ -11,6 +11,7 @@
  "flavor": "「碾碎时间到了……再来一次！」",
  "effects": [
   {
+   "eid": "e218407",
    "timing": "",
    "condition": "",
    "effect": "Perform the Flip Trigger of an adjacent active Fate",

@@ -7,6 +7,7 @@
  "mechanic_summary": "Kallistar switches between Human and Elemental Form. In Human form she is more defensive and in Elemental form she is faster and more offensive, but loses life.",
  "effects": [
   {
+   "eid": "e44a3aa",
    "timing": "Setup",
    "condition": "",
    "effect": "Are Human",

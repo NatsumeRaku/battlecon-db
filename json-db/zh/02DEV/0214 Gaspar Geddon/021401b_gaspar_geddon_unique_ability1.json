@@ -10,12 +10,14 @@
  "mechanic_summary": "Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.",
  "effects": [
   {
+   "eid": "e23aef4",
    "timing": "Setup",
    "condition": "",
    "effect": "Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar's kit does not include a Dodge Base.)",
    "text": "<b>初始设置：</b>将<i-sb>克隆</i-sb>放置于竞技场最远的一格。二重处于失效状态。（加斯帕的套件不含闪避招式。）"
   },
   {
+   "eid": "e11a987",
    "timing": "Ante",
    "condition": "",
    "effect": "Activate Duplicated and place a Base from your hand on it face-up",
@@ -23,12 +25,14 @@
    "background": "Orange Bar"
   },
   {
+   "eid": "ed56432",
    "timing": "Reveal",
    "condition": "Clone in an unoccupied space, Duplicated",
    "effect": "Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information",
    "text": "<gy-b>展示，克隆位于未被占据的一格，二重：</gy-b><i-sb>克隆</i-sb>成为友方斗士，执行你二重卡上的攻击组合。当<i-sb>克隆</i-sb>为斗士时，对手移动时将其视作立像，并可用攻击指定它。它可被眩晕，但没有生命且不能被消灭。详见多人模式规则。"
   },
   {
+   "eid": "e18c9fc",
    "timing": "Recycle",
    "condition": "Duplicated",
    "effect": "Discard the Base on Duplicated and deactivate it",

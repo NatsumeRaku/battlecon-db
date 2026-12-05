@@ -16,6 +16,7 @@
  },
  "effects": [
   {
+   "eid": "eb41bf8",
    "timing": "Hit",
    "condition": "",
    "effect": "Chip 1 per space the Opponent has moved",

@@ -17,12 +17,14 @@
  "flavor": "「多么精致的一口……」",
  "effects": [
   {
+   "eid": "ec8ecde",
    "timing": "Start",
    "condition": "",
    "effect": "Advance 2",
    "text": "<g-b>开始：</g-b>前进 2。"
   },
   {
+   "eid": "ea82faa",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain all Rend",

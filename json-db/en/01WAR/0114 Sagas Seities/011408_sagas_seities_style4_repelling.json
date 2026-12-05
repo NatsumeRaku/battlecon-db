@@ -13,6 +13,7 @@
  },
  "effects": [
   {
+   "eid": "ea51138",
    "timing": "Start",
    "condition": "",
    "effect": "Spend Mirror for Push 1 and the Opponent cannot enter spaces adjacent to you",

@@ -13,12 +13,14 @@
  },
  "effects": [
   {
+   "eid": "e2054cf",
    "timing": "Before",
    "condition": "the Opponent has 4 or less Priority",
    "effect": "The Opponent may Retreat 1-3 (they choose how far to retreat)",
    "text": "<bl-b>Before, the Opponent has 4 or less <i-sb>Priority</i-sb>:</bl-b> The Opponent may Retreat 1-3 (they choose how far to retreat)."
   },
   {
+   "eid": "ef53e44",
    "timing": "Before",
    "condition": "the Opponent has 5+ Priority",
    "effect": "Advance 1-2",
