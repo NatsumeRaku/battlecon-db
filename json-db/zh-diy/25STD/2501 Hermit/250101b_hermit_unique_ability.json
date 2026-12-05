@@ -4,7 +4,6 @@
  "name_zh": "弹巢",
  "category": "Unique Ability",
  "series": "STD",
- "series_zh": "崩坠",
  "series_full": "Slay the Spire: Downfall",
  "series_full_zh": "杀戮尖塔：崩坠",
  "mechanic_summary": "The Hermit has a 6-slot Cylinder (slots 1-6, placed openly) and up to 2 live bullets. The bullet marker starts in slot 1 (public) and advances 1 slot at End, looping 6 to 1. When his attack resolves, if the marker's slot holds a bullet, +3 Power and remove that bullet (fired); an empty slot gives no modifier. Load: a card effect places 1 bullet into a slot of your choice (max 2 in the Cylinder; cannot load when full).",

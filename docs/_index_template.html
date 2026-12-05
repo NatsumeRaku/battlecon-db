@@ -1560,7 +1560,7 @@ function styleCardHtml(r, terms, zh){
   const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
   const fj=(fg&&fg.j)||null;
   const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):'';
-  const series=zh?(j.series_zh||''):(j.series||'');
+  const series=zh?(j.series_zh||j.series_full_zh||j.series||''):(j.series||'');
   const st=j.stats||{}, nm=zh?(j.name_zh||j.name||''):(j.name||'');
   let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-style style-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card sc-card" style="background:#fff">';
@@ -1665,7 +1665,7 @@ function cardHtml(r){
   }
   const upCls='card-up'+(isUB?' flip':'');
   const boxCls='card-box'+(isUA?' left':'');
-  const series=(zh&&j.series_zh)?j.series_zh:(j.series||'');
+  const series=(zh&&(j.series_zh||j.series_full_zh))?(j.series_zh||j.series_full_zh):(j.series||'');
   return '<div class="'+rootCls+(statHtml?' has-stats':'')+'" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card-outid">ID '+esc(j.id||'')+'</div>'
     +'<div class="card">'
