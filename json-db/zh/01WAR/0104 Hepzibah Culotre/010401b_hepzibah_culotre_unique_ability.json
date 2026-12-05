@@ -21,7 +21,7 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 1 life to activate a Pact",
-   "text": "<o-b>投注：</o-b>支付 1 生命来激活 1 个契约。",
+   "text": "<o-b>投注：</o-b>支付 1 生命来激活 1 <i-sb>契约</i-sb>。",
    "background": "Orange Bar"
   },
   {
