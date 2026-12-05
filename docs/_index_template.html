@@ -81,9 +81,8 @@ mark{background:rgba(255,204,64,.26);color:inherit;border-radius:2px;padding:0 1
 .t-i{font-style:italic}.t-sbw{font-weight:600}.t-s{text-decoration:line-through;opacity:.7}
 .t-song{font-family:SimSun,NSimSun,serif}
 .t-graybg{background:rgba(150,160,175,.22);border-radius:2px;padding:0 2px}
-.sym{color:var(--acc);font-weight:700;padding:0 1px}
-/* 数值栏符号（◆ 群体攻击等）跟随数值文字色：彩条底上强调色会与本条背景同色而看不见 */
-.st .sym{color:inherit}
+/* 符号（◆ 群体攻击、🛡、▲ 等）一律跟随所在文字色：深浅主题、彩条数值栏都不会与背景同色 */
+.sym{color:inherit;font-weight:700;padding:0 1px}
 pre{background:var(--input);border:1px solid var(--line);border-radius:6px;padding:10px;overflow:auto;font-size:12px;line-height:1.45}
 .cmp{border-left:2px solid var(--line);padding-left:10px;margin-top:10px;color:var(--dim);font-size:12.5px;white-space:pre-wrap}
 .pill{display:inline-block;background:var(--tag);border-radius:10px;padding:1px 8px;font-size:11px;color:var(--dim);margin-right:4px}
