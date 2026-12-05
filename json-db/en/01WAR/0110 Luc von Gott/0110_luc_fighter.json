@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Temporal Battery",
- "mechanic_summary": "",
- "special_mechanic": "Time",
  "full_name": "Luc von Gott",
  "title": "Royal Historian",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Time",
+ "unique_ability": "Temporal Battery",
  "component_list": [
   "011001b",
   "011004",
@@ -24,5 +20,6 @@
   "011010",
   "011098",
   "011099"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

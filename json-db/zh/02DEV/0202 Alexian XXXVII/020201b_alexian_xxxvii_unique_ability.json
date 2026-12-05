@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Alexian has 3 Chivalry tokens. He accumulates these when he hits opponents, and the opponents can ante them to gain bonuses.",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "<r-b>命中：</r-b>回收 <i-sb>1 骑士精神</i-sb>。"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Alexian has 3 Chivalry tokens. He accumulates these when he hits opponents, and the opponents can ante them to gain bonuses."
+ "source": "Official Card (Scan)"
 }

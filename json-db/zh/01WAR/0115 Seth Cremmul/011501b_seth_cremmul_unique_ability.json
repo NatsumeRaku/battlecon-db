@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly.",
  "effects": [
   {
    "timing": "Ante (Limited)",
@@ -29,6 +29,5 @@
    "text": "<gy-b>展示，预知：</gy-b> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。若对手的攻击被替换为终结技，则失去这些强化。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly."
+ "source": "Official Card (TTS Mod)"
 }

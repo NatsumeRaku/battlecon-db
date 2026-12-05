@@ -8,7 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "origin_crest": "<star8-alpha>",
- "produced_by": "070204",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（对手必须随机弃掉其手牌中的 1 张牌。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "070204",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

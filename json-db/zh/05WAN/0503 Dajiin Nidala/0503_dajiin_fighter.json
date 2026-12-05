@@ -8,15 +8,14 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "WISHFUL THINKING",
- "unique_ability_zh": "痴心妄想",
- "special_mechanic": "Wish/Granted/Powerless/Empowered",
- "special_mechanic_zh": "愿望/被实现/无力/强化",
  "full_name": "Dajiin Nidala",
  "full_name_zh": "达金·妮达拉",
  "title": "Unbound Genie",
  "title_zh": "不羁灵仆",
+ "special_mechanic": "Wish/Granted/Powerless/Empowered",
+ "special_mechanic_zh": "愿望/被实现/无力/强化",
+ "unique_ability": "WISHFUL THINKING",
+ "unique_ability_zh": "痴心妄想",
  "component_list": [
   "050301b",
   "050304",
@@ -36,5 +35,6 @@
   "050316",
   "050317",
   "050399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

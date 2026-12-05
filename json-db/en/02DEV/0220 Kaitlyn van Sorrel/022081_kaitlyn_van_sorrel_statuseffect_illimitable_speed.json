@@ -5,7 +5,6 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "origin_crest": "<green-tri-down>",
- "produced_by": "022008",
  "stats": {
   "priority": "+2"
  },
@@ -17,7 +16,8 @@
    "text": "(Next beat, +2 Priority.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "022008",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

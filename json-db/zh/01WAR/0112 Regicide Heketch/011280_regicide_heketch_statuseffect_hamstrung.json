@@ -8,7 +8,6 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "origin_crest": "<blue-circle>",
- "produced_by": "011209",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（下回合，对手不能前进或后退。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "011209",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

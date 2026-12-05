@@ -7,6 +7,7 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
+ "mechanic_summary": "Merjoram has 2 distinct Tactics Cards, and she may use one secretly each beat. These cards provide her with benefits if she can predict the opponent's Power.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "对手不能查看你手牌中的战术牌或面朝下的战术牌。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Merjoram has 2 distinct Tactics Cards, and she may use one secretly each beat. These cards provide her with benefits if she can predict the opponent's Power."
+ "source": "Official Card (TTS Mod)"
 }

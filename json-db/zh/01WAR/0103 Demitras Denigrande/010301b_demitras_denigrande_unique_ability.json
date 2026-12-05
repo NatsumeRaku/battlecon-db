@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Demitras has 4 Crescendo Tokens. He has more Priority while he holds them, but can also ante them for Power. Choose between speed and offense at the right moment to gain the upper hand.",
  "effects": [
   {
    "timing": "Setup",
@@ -42,6 +42,5 @@
    "text": "<r-b>命中：</r-b>回收 <i-sb>1 渐强</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Demitras has 4 Crescendo Tokens. He has more Priority while he holds them, but can also ante them for Power. Choose between speed and offense at the right moment to gain the upper hand."
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,16 +8,14 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Official Card (Scan)",
- "unique_ability": "Artifice",
- "mechanic_summary": "",
- "special_mechanic": "Artifact/Overcharge",
  "full_name": "Runika Zenanen",
  "title": "Artificer Extraordinaire",
  "title_zh": "非凡神匠",
- "fighting_styles": "Tinkerer",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Artifact/Overcharge",
+ "unique_ability": "Artifice",
  "component_list": [
   "023201b",
   "023204",
@@ -34,5 +32,6 @@
   "023214",
   "023215",
   "023299"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

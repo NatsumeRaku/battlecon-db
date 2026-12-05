@@ -8,7 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "origin_crest": "<star8-beta>",
- "produced_by": "071004b",
  "stats": {
   "priority": "+4"
  },
@@ -20,7 +19,8 @@
    "text": "（下回合你获得 +4 速度。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071004b",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

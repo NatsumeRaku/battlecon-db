@@ -4,13 +4,10 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shendrassa's Embrace",
- "special_mechanic": "Frostflow",
  "title": "The Frozen Baron",
+ "stats": {},
+ "special_mechanic": "Frostflow",
+ "unique_ability": "Shendrassa's Embrace",
  "component_list": [
   "030301b",
   "030304",
@@ -23,5 +20,7 @@
   "030310",
   "030398",
   "030399"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

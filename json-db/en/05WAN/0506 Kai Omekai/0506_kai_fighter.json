@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "PUZZLING BOX",
- "special_mechanic": "Functions/Perplexed",
  "full_name": "Kai Omekai",
  "title": "Puzzle Box Maker",
+ "special_mechanic": "Functions/Perplexed",
+ "unique_ability": "PUZZLING BOX",
  "component_list": [
   "050601b",
   "050604",
@@ -25,5 +24,6 @@
   "050614",
   "050615",
   "050699"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

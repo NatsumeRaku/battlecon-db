@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-05T23:15:00+08:00",
+  "trees": ["en", "zh", "zh-diy"],
+  "required": ["id", "name", "category", "series", "source"],
+  "zhExtraRequired": ["name_zh"],
+  "keyOrder": [
+    "id", "name", "name_zh",
+    "category", "category_zh",
+    "series", "series_zh", "series_full", "series_full_zh",
+    "fighter", "full_name", "full_name_zh", "title", "title_zh",
+    "crest", "origin_crest", "kind", "shape", "count", "stats",
+    "level", "level_zh", "archetype", "age", "gender", "race",
+    "fighting_styles", "special_mechanic", "special_mechanic_zh",
+    "unique_ability", "unique_ability_zh", "mechanic_summary",
+    "flavor", "intro", "intro_zh", "quote_on_box", "quote_on_box_zh",
+    "kit_content", "component_list", "effects", "linked",
+    "source"
+  ],
+  "allowedKeys": [
+    "id", "name", "name_zh", "category", "category_zh",
+    "series", "series_zh", "series_full", "series_full_zh",
+    "fighter", "full_name", "full_name_zh", "title", "title_zh",
+    "crest", "origin_crest", "kind", "shape", "count", "stats",
+    "level", "level_zh", "archetype", "age", "gender", "race",
+    "fighting_styles", "special_mechanic", "special_mechanic_zh",
+    "unique_ability", "unique_ability_zh", "mechanic_summary",
+    "flavor", "intro", "intro_zh", "quote_on_box", "quote_on_box_zh",
+    "kit_content", "component_list", "effects", "linked", "source"
+  ],
+  "enums": {
+    "category": [
+      "Fighter", "Tuckbox", "Style", "Unique Base", "Unique Ability", "Finisher",
+      "Status Effect", "Noncard Component", "Form", "Stim Card", "Module Card",
+      "Clone Card", "Mercenary Card", "Plane Card", "Familiar Card", "Trap Card",
+      "Artifact Card", "Signature Move Card", "Trait Card", "Decision Card",
+      "Draw Card", "Drink Card", "Embellishment Card", "Wish Card", "Function Card",
+      "Aspect Card", "Genre Card", "Shackle Card", "Tactics Card", "Deity Card",
+      "Fate Card", "Weapon Card", "Suggestion Card", "Transgression Card",
+      "Active_Reactive Cards"
+    ],
+    "source": [
+      "Official Card (TTS Mod)", "Official Card (Scan)", "Official Card",
+      "Official Rules", "DIY", "Pending Verification"
+    ],
+    "timing": [
+      "Setup", "Reveal", "Start", "Before", "Hit", "Damage", "After", "End",
+      "Recycle", "Ante", "Ante (Limited)", "Ongoing", "When", "Whenever",
+      "Rush", "Sustain"
+    ],
+    "background": ["Gray Bar", "Orange Bar"],
+    "crest": [
+      "<red-diamond>", "<orange-pentagon>", "<yellow-hexagon>", "<green-tri-down>",
+      "<blue-circle>", "<purple-square>", "<green-club>", "<purple-diamond>",
+      "<purple-heart>", "<black-spade>", "<gray-moon>", "<star8-alpha>",
+      "<star8-beta>", "<purple-star>", "<special-spade>"
+    ],
+    "statsKeys": ["range", "power", "priority", "guard", "gold_cost", "Transform", "Stabilize", "Exceed"]
+  },
+  "effects": {
+    "conditionedTimings": ["When", "Whenever"],
+    "allowedKeys": ["timing", "condition", "optional", "effect", "text", "background"],
+    "requiredKeys": ["timing", "effect", "text"]
+  },
+  "emptyStringPolicy": {
+    "allowAlways": ["condition"],
+    "allowWithBlank": ["name_zh", "title", "title_zh", "intro", "intro_zh"]
+  }
+}

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Kei has 6 Gel Markers, which it uses to extend its range. It picks up Gel by moving around the board and using its styles.",
  "effects": [
   {
    "timing": "Setup",
@@ -32,6 +33,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kei has 6 Gel Markers, which it uses to extend its range. It picks up Gel by moving around the board and using its styles."
+ "source": "Official Card (TTS Mod)"
 }

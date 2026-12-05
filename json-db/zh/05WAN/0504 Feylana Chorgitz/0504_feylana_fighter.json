@@ -8,15 +8,14 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "REGULATION LIMITER",
- "unique_ability_zh": "规则限制器",
- "special_mechanic": "Geas/Conviction",
- "special_mechanic_zh": "缚约/信念",
  "full_name": "Feylana Chorgitz",
  "full_name_zh": "菲拉娜·乔吉茨",
  "title": "Regulamancer",
  "title_zh": "律法师",
+ "special_mechanic": "Geas/Conviction",
+ "special_mechanic_zh": "缚约/信念",
+ "unique_ability": "REGULATION LIMITER",
+ "unique_ability_zh": "规则限制器",
  "component_list": [
   "050401b",
   "050404",
@@ -30,5 +29,6 @@
   "050411",
   "050498",
   "050499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

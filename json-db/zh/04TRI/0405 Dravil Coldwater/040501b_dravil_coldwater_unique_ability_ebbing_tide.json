@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Dravil has an Ice and a Steam Form, determined by which side of the arena he is on. His attacks change depending on which Form he is in, SO use his mobility to set up the perfect attack!",
  "effects": [
   {
    "timing": "Setup",
@@ -21,6 +22,5 @@
    "text": "若德拉维尔比对手更接近<i-sb>冰</i-sb>标记，则德拉维尔的<i-sb>冰</i-sb>触发生效。若他比对手更接近<i-sb>蒸汽</i-sb>标记，则德拉维尔的<i-sb>蒸汽</i-sb>触发生效。（若德拉维尔两侧都有对手，则两种触发都激活。）"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Dravil has an Ice and a Steam Form, determined by which side of the arena he is on. His attacks change depending on which Form he is in, SO use his mobility to set up the perfect attack!"
+ "source": "Official Card (TTS Mod)"
 }

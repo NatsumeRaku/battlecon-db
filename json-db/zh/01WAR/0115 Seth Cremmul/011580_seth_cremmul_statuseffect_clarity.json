@@ -8,7 +8,6 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "origin_crest": "<star8-alpha>",
- "produced_by": "011504",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（本场对决剩余时间内，对手必须在你于本回合选择并设置攻击之前，正面朝上设置其风格。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "011504",
  "target": "opponent",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

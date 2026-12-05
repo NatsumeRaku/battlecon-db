@@ -8,7 +8,6 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<star8-alpha>",
- "produced_by": "020304",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（下回合，你为对手选择攻击组合并替其决定一切。）"
   }
  ],
+ "source": "Official Card (Scan)",
+ "produced_by": "020304",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (Scan)"
+ "duration": "next_beat"
 }

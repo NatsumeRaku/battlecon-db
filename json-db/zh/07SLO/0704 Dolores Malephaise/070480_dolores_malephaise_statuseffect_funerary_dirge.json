@@ -8,7 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "origin_crest": "<star8-alpha>",
- "produced_by": "070404",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（每当对手前进或后退，每移动 1 格就削命 1。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "070404",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Dolores uses her Wings of Malephaise to manipulate priority and positioning. Disrupt your foes' plans and appear where they least expect it!",
  "effects": [
   {
    "timing": "Setup",
@@ -37,6 +38,5 @@
    "text": "Spend 3 Force to regain your <i-sb>Wings</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Dolores uses her Wings of Malephaise to manipulate priority and positioning. Disrupt your foes' plans and appear where they least expect it!"
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,18 +8,14 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "ARCHMAGE'S STAFF",
- "unique_ability_zh": "大法师之杖",
- "special_mechanic": "Staff",
- "special_mechanic_zh": "法杖",
  "full_name": "Uleyle Kimbhe",
  "full_name_zh": "优莱尔·金碧",
- "title": "",
  "title_zh": "雷勒库尔大法师",
+ "stats": {},
+ "special_mechanic": "Staff",
+ "special_mechanic_zh": "法杖",
+ "unique_ability": "ARCHMAGE'S STAFF",
+ "unique_ability_zh": "大法师之杖",
  "component_list": [
   "040901b",
   "040904",
@@ -32,5 +28,7 @@
   "040910",
   "040998",
   "040999"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

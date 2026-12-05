@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Khadath has a Gate Marker. Opponents moving onto the marker stop their movement and grant Khadath an advantage when on or adjacent to it. Position your Gate well to hinder Opponents.",
  "effects": [
   {
    "timing": "Setup",
@@ -35,6 +35,5 @@
    "text": "<gy-b>展示，对手与门径相邻：</gy-b> <i-sb>+1 速度</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Khadath has a Gate Marker. Opponents moving onto the marker stop their movement and grant Khadath an advantage when on or adjacent to it. Position your Gate well to hinder Opponents."
+ "source": "Official Card (TTS Mod)"
 }

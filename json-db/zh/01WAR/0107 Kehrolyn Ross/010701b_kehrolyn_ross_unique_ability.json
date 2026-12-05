@@ -7,6 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
+ "mechanic_summary": "Kehrolyn's Styles have Morph triggers which apply to her next attack, making her attacks much more powerful than other fighters.",
  "effects": [
   {
    "timing": "Setup",
@@ -21,6 +22,5 @@
    "text": "<gy-b>循环：</gy-b>若你的风格列有变身，则变为该变身。否则，变为稳定。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kehrolyn's Styles have Morph triggers which apply to her next attack, making her attacks much more powerful than other fighters."
+ "source": "Official Card (TTS Mod)"
 }

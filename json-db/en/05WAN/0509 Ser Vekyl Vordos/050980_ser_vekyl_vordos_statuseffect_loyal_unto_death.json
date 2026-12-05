@@ -5,12 +5,12 @@
  "series": "WAN",
  "series_full": "Wanderers of Indines",
  "origin_crest": "<green-tri-down>",
- "produced_by": "050908",
  "stats": {
   "power": "+1"
  },
  "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "050908",
  "target": "self",
- "duration": "this_and_next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "this_and_next_beat"
 }

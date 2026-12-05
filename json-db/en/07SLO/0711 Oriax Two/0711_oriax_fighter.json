@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Godlike Power",
- "special_mechanic": "Deity/Desperation",
  "full_name": "Oriax Two",
  "title": "Godhacker",
+ "special_mechanic": "Deity/Desperation",
+ "unique_ability": "Godlike Power",
  "component_list": [
   "071101b",
   "071104",
@@ -28,5 +26,6 @@
   "071116",
   "071180",
   "071199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,15 +4,13 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "\"I'll add yours to my collection...\"",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Soulbound Mask",
- "mechanic_summary": "",
- "special_mechanic": "Mask",
  "full_name": "Byron Krane",
  "title": "The Immortal Bound",
- "fighting_styles": "Mage",
  "level": "Intermediate",
+ "fighting_styles": "Mage",
+ "special_mechanic": "Mask",
+ "unique_ability": "Soulbound Mask",
+ "flavor": "\"I'll add yours to my collection...\"",
  "component_list": [
   "020501b",
   "020504",
@@ -26,5 +24,6 @@
   "020580",
   "020598",
   "020599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "mechanic_summary": "Vekyl has 3 Wisps, which begin the duel in his supply. He places these each beat, and they chase down opponents to inflict damage.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<g-b>End:</g-b> Withdraw a <i-sb>Wisp</i-sb> on an opponent for <b>Chip 1</b>. Starting with the <i-sb>Wisp</i-sb> nearest to the opponent, shift each <i-sb>Wisp</i-sb> 1 towards the opponent, but not onto another <i-sb>Wisp</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Vekyl has 3 Wisps, which begin the duel in his supply. He places these each beat, and they chase down opponents to inflict damage."
+ "source": "Official Card (TTS Mod)"
 }

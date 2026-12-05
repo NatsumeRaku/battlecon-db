@@ -7,9 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "crest": "",
  "stats": {},
- "blood_cost": 9,
  "flavor": "「我在此召唤你，既是仆从又是秘法之主的向导！」",
  "effects": [
   {
@@ -25,5 +23,6 @@
    "text": "<o-b>投注：</o-b>移除本卡以获得<i-sb>+4 速度</i-sb>。"
   }
  ],
- "source": "Official Card (Scan)"
+ "source": "Official Card (Scan)",
+ "blood_cost": 9
 }

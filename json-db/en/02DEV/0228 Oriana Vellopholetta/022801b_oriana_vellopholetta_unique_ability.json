@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Oriana has Magic Counters. These have no inherent effect, but using them is a requirement for many triggers on her cards.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<r-b>Hit:</r-b> Regain <i-sb>2 Magic</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Oriana has Magic Counters. These have no inherent effect, but using them is a requirement for many triggers on her cards."
+ "source": "Official Card (TTS Mod)"
 }

@@ -5,12 +5,12 @@
  "series": "WAR",
  "series_full": "War of Indines",
  "origin_crest": "<star8-beta>",
- "produced_by": "011704b",
  "stats": {
   "priority": "+4"
  },
  "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "011704b",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

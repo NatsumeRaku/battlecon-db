@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Sacred Seal",
- "special_mechanic": "Talisman",
  "full_name": "Rheye Cal",
  "title": "Celestial Sojourner",
+ "stats": {},
+ "special_mechanic": "Talisman",
+ "unique_ability": "Sacred Seal",
  "component_list": [
   "071301b",
   "071304",
@@ -28,5 +25,7 @@
   "071383",
   "071398",
   "071399"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Alexian has 3 Chivalry tokens. He accumulates these when he hits opponents, and the opponents can ante them to gain bonuses.",
  "effects": [
   {
    "timing": "Setup",
@@ -24,6 +25,5 @@
    "text": "<r-b>Hit:</r-b> Regain a <i-sb>Chivalry</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Alexian has 3 Chivalry tokens. He accumulates these when he hits opponents, and the opponents can ante them to gain bonuses."
+ "source": "Official Card (TTS Mod)"
 }

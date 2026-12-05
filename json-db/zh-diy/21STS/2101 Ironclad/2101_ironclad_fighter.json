@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "source": "DIY",
- "unique_ability": "Burning Blood",
- "unique_ability_zh": "燃血之躯",
- "mechanic_summary": "Ironclad has up to 5 Blood Rage counters and starts with 2. He can ante to take Chip 1 and Regain 1 Blood Rage, up to 3 times per beat, or ante to spend 1 Blood Rage for +1 Power.",
- "special_mechanic": "Blood Rage",
- "special_mechanic_zh": "血怒",
  "full_name": "The Ancient Ironclad",
  "full_name_zh": "先古·铁甲战士",
  "title": "Burning Attack",
  "title_zh": "灼热攻击",
- "fighting_styles": "Slugger",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Blood Rage",
+ "special_mechanic_zh": "血怒",
+ "unique_ability": "Burning Blood",
+ "unique_ability_zh": "燃血之躯",
+ "mechanic_summary": "Ironclad has up to 5 Blood Rage counters and starts with 2. He can ante to take Chip 1 and Regain 1 Blood Rage, up to 3 times per beat, or ante to spend 1 Blood Rage for +1 Power.",
  "component_list": [
   "210101b",
   "210104",
@@ -31,5 +30,6 @@
   "210108",
   "210109",
   "210110"
- ]
+ ],
+ "source": "DIY"
 }

@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<gy-b>循环，二重：</gy-b>弃置<i-sb>二重</i-sb>上的招式并使其失效。"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them."
+ "source": "Official Card (Scan)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "TRI",
  "series_full": "Trials of Indines",
+ "mechanic_summary": "Trias has 6 Embellishment Cards, 3 Beginnings and 3 Endings. He can use these to enhance his attacks' powers and names. The longer his attack however, the slower he will be!",
  "effects": [
   {
    "timing": "Setup",
@@ -38,6 +39,5 @@
    "text": "<gy-b>Recycle:</gy-b> Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Trias has 6 Embellishment Cards, 3 Beginnings and 3 Endings. He can use these to enhance his attacks' powers and names. The longer his attack however, the slower he will be!"
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "FAT",
  "series_full": "Fate of Indines",
+ "mechanic_summary": "Welsie can use Recursion Counters to repeat attacks used on previous beats as long as those attacks were successful.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<i-sb>Recursion</i-sb>: P <i-sb>Recursion</i-sb> cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your Decisions, <i-sb>Recursions</i-sb> on that pair follow the cards."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Welsie can use Recursion Counters to repeat attacks used on previous beats as long as those attacks were successful."
+ "source": "Official Card (TTS Mod)"
 }

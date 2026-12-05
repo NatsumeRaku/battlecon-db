@@ -7,7 +7,6 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
  "stats": {
   "range": "N/A",
   "power": "N/A",
@@ -29,9 +28,9 @@
    "text": "<g-b>结束：</g-b><b>受到削命 2</b>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
  "linked": {
   "side": "back",
   "id": "040317"
- }
+ },
+ "source": "Official Card (TTS Mod)"
 }

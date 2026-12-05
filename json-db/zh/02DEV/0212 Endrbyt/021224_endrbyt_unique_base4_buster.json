@@ -14,7 +14,6 @@
   "priority": 4,
   "guard": 0
  },
- "flavor": "",
  "effects": [
   {
    "timing": "Before",

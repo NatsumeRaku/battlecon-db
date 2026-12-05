@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "TRI",
  "series_full": "Trials of Indines",
+ "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits.",
  "effects": [
   {
    "timing": "Setup",
@@ -24,6 +25,5 @@
    "text": "<g-b>End:</g-b> Raise your Danger Level by activating the next one in this sequence (White → Green > Yellow > Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow > Green > White)."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits."
+ "source": "Official Card (TTS Mod)"
 }

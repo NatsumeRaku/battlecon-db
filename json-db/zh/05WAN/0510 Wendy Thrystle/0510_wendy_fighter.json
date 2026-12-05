@@ -8,13 +8,12 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "AIR SUPPORT",
- "unique_ability_zh": "空中支援",
- "special_mechanic": "Target",
- "special_mechanic_zh": "目标",
  "full_name": "Wendy Thrystle",
  "full_name_zh": "温蒂·瑟斯特",
+ "special_mechanic": "Target",
+ "special_mechanic_zh": "目标",
+ "unique_ability": "AIR SUPPORT",
+ "unique_ability_zh": "空中支援",
  "component_list": [
   "051001b",
   "051004",
@@ -29,5 +28,6 @@
   "051097",
   "051098",
   "051099"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

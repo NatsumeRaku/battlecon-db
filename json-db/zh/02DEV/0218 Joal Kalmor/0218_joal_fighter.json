@@ -8,17 +8,16 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "[空白]",
- "source": "Official Card (Scan)",
- "unique_ability": "Weapon Master",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Stockpile",
  "full_name": "Joal Kalmor",
  "title": "[blank]",
  "title_zh": "传奇猎手",
- "fighting_styles": "Brawler",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Stockpile",
+ "unique_ability": "Weapon Master",
+ "mechanic_summary": "[blank]",
+ "flavor": "[空白]",
  "component_list": [
   "021801b",
   "021804",
@@ -39,5 +38,6 @@
   "021883",
   "021884",
   "021899"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

@@ -7,6 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
+ "mechanic_summary": "Heketch has a Shadowstep Token. He can ante this to teleport near the opponent and gain a Priority bonus. Use this at the right time to catch the Opponent off guard.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +29,5 @@
    "text": "<g-b>结束，距离 3+：</g-b>回收<i-sb>影步</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Heketch has a Shadowstep Token. He can ante this to teleport near the opponent and gain a Priority bonus. Use this at the right time to catch the Opponent off guard."
+ "source": "Official Card (TTS Mod)"
 }

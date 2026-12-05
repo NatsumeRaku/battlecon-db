@@ -8,16 +8,13 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shendrassa's Embrace",
- "unique_ability_zh": "申德拉萨之拥",
- "special_mechanic": "Frostflow",
- "special_mechanic_zh": "霜流",
  "title": "The Frozen Baron",
  "title_zh": "冰封男爵",
+ "stats": {},
+ "special_mechanic": "Frostflow",
+ "special_mechanic_zh": "霜流",
+ "unique_ability": "Shendrassa's Embrace",
+ "unique_ability_zh": "申德拉萨之拥",
  "component_list": [
   "030301b",
   "030304",
@@ -30,5 +27,7 @@
   "030310",
   "030398",
   "030399"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Vile Rage of the Ultimate Darkness",
- "special_mechanic": "Evil Elements/Water/Earth/Wind/Fire",
  "full_name": "Evil Hikaru",
  "title": "Bizarre Reflection",
+ "special_mechanic": "Evil Elements/Water/Earth/Wind/Fire",
+ "unique_ability": "Vile Rage of the Ultimate Darkness",
  "component_list": [
   "070601b",
   "070604",
@@ -25,5 +23,6 @@
   "070697",
   "070698",
   "070699"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

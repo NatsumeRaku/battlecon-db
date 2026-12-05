@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Hepzibah has 5 Pact Cards. She can spend life each turn to gain their benefits. While they are powerful, she must be careful to keep an eye on her life as missing attacks can be costly.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +26,5 @@
    "text": "<gy-b>Recycle:</gy-b> Deactivate all Pacts."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Hepzibah has 5 Pact Cards. She can spend life each turn to gain their benefits. While they are powerful, she must be careful to keep an eye on her life as missing attacks can be costly."
+ "source": "Official Card (TTS Mod)"
 }

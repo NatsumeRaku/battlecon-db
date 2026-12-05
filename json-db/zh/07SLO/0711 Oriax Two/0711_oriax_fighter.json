@@ -8,16 +8,14 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Godlike Power",
- "unique_ability_zh": "神威",
- "special_mechanic": "Deity/Desperation",
- "special_mechanic_zh": "神祇/绝境",
  "full_name": "Oriax Two",
  "full_name_zh": "奥瑞亚克斯二世",
  "title": "Godhacker",
  "title_zh": "弑神骇客",
+ "special_mechanic": "Deity/Desperation",
+ "special_mechanic_zh": "神祇/绝境",
+ "unique_ability": "Godlike Power",
+ "unique_ability_zh": "神威",
  "component_list": [
   "071101b",
   "071104",
@@ -36,5 +34,6 @@
   "071116",
   "071180",
   "071199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Gate Trap",
- "mechanic_summary": "",
- "special_mechanic": "Gate",
  "full_name": "Khadath Ahemusei",
  "title": "Dimensional Ranger",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Gate",
+ "unique_ability": "Gate Trap",
  "component_list": [
   "010801b",
   "010804",
@@ -24,5 +20,6 @@
   "010810",
   "010898",
   "010899"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -7,8 +7,6 @@
  "series_zh": "鸣潮",
  "series_full": "Wuthering Waves",
  "series_full_zh": "鸣潮",
- "origin_crest": "",
- "produced_by": "240101b",
  "stats": {
   "range": "N/A",
   "power": "N/A",
@@ -29,7 +27,8 @@
    "text": "伤害 +1，然后移除此状态牌。"
   }
  ],
+ "source": "DIY",
+ "produced_by": "240101b",
  "target": "opponent",
- "duration": "until removed",
- "source": "DIY"
+ "duration": "until removed"
 }

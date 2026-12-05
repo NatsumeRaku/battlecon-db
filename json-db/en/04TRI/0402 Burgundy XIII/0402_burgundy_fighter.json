@@ -4,13 +4,10 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "COLOR BURN",
- "special_mechanic": "Paint",
  "title": "The Color Out of Space",
+ "stats": {},
+ "special_mechanic": "Paint",
+ "unique_ability": "COLOR BURN",
  "component_list": [
   "040201b",
   "040204",
@@ -23,5 +20,7 @@
   "040210",
   "040298",
   "040299"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

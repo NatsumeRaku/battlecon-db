@@ -7,8 +7,6 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "origin_crest": "",
- "produced_by": "021810",
  "stats": {},
  "effects": [
   {
@@ -18,7 +16,8 @@
    "text": "(下回合， 你拥有 \"之前： 前进 1-2.\")"
   }
  ],
+ "source": "Official Card (Scan)",
+ "produced_by": "021810",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (Scan)"
+ "duration": "next_beat"
 }

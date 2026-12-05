@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "TRI",
  "series_full": "Trials of Indines",
+ "mechanic_summary": "Cindra has a Human and Phoenix Form. She starts in her safer Human form, then changes to her dangerous Phoenix Form at half life. Each Form has its own set of Styles.",
  "effects": [
   {
    "timing": "Setup",
@@ -18,6 +19,5 @@
    "text": "<gy-b>Recycle, 10 or less life:</gy-b> Your life becomes 10. Become Phoenix."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Cindra has a Human and Phoenix Form. She starts in her safer Human form, then changes to her dangerous Phoenix Form at half life. Each Form has its own set of Styles."
+ "source": "Official Card (TTS Mod)"
 }

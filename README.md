@@ -30,8 +30,6 @@ battlecon-diy-zh/
 │   └── 卡面印刷规范.md
 ├── rulebook/                # 规则书中译abc + 模式指南（4个文件）
 ├── bases/                   # 通用招式库
-├── 鉴别登记/                # 【只读区登记册】manifest.json（时间戳+全文件sha256）/ INDEX.md / README.md
-├── _verify_dir.py           # 鉴别登记校验脚本（mark / check / status / list / unmark）
 └── *.py                     # 引擎文件×4
 ```
 

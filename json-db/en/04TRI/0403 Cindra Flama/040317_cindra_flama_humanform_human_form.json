@@ -4,7 +4,6 @@
  "category": "Form",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "crest": "",
  "stats": {
   "range": "N/A",
   "power": "N/A",
@@ -20,9 +19,9 @@
    "text": "Recycle, 10 or less life: Set your life to 10. Replace your Styles them with the matching-colored Phoenix Styles, wherever they are (your original Styles are trashed). Become <i-sb>Phoenix</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
  "linked": {
   "side": "face",
   "id": "040317b"
- }
+ },
+ "source": "Official Card (TTS Mod)"
 }

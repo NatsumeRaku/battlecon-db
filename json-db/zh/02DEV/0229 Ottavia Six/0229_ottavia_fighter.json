@@ -8,16 +8,15 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Pending Verification",
- "unique_ability": "Target Lock",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Locked On/Target Lock",
  "full_name": "Ottavia Six",
  "title": "Cybernetic Sniper",
  "title_zh": "赛博狙击手",
- "fighting_styles": "Brawler",
  "level": "Novice",
  "level_zh": "初级",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Locked On/Target Lock",
+ "unique_ability": "Target Lock",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "022901b",
   "022904",
@@ -30,5 +29,6 @@
   "022910",
   "022980",
   "022999"
- ]
+ ],
+ "source": "Pending Verification"
 }

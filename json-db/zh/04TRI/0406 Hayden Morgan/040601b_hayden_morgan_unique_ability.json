@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Hayden has 7 double sided Fury/Control Counters which she can use to enhance her attacks. Most of her cards give abilities by spending a group of Counters, flipping them over to their opposite side.",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "<gy-b>循环：</gy-b>回收所有<i-sb>狂怒</i-sb>/控制。它们保持当前所在面。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Hayden has 7 double sided Fury/Control Counters which she can use to enhance her attacks. Most of her cards give abilities by spending a group of Counters, flipping them over to their opposite side."
+ "source": "Official Card (TTS Mod)"
 }

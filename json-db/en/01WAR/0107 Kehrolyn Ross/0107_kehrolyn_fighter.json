@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shapeshifting",
- "mechanic_summary": "",
- "special_mechanic": "Morph/Whiplash/Mutated/Blades/Exoskeleton/Switch",
  "full_name": "Kehrolyn Ross",
  "title": "Shapeshifter",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Morph/Whiplash/Mutated/Blades/Exoskeleton/Switch",
+ "unique_ability": "Shapeshifting",
  "component_list": [
   "010701b",
   "010704",
@@ -30,5 +26,6 @@
   "010716",
   "010780",
   "010799"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

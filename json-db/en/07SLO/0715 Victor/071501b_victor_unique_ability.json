@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Victor has 5 Suggestion Cards, each of which has a condition. af the Opponent breaks the condition on the card, it becomes a Transgression instead and gives Victor permanent bonuses for the rest of the duel.",
  "effects": [
   {
    "timing": "Setup",
@@ -24,6 +25,5 @@
    "text": "While a Suggestion is in your discard piles, it is inactive and cannot be activated. Suggestions put into your supply are inactive."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Victor has 5 Suggestion Cards, each of which has a condition. af the Opponent breaks the condition on the card, it becomes a Transgression instead and gives Victor permanent bonuses for the rest of the duel."
+ "source": "Official Card (TTS Mod)"
 }

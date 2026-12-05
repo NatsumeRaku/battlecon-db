@@ -4,14 +4,12 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "[blank]",
- "mechanic_summary": "",
- "special_mechanic": "Malice",
  "full_name": "Shekhtur Lenmorre",
  "title": "Cursed Heroine",
- "fighting_styles": "Disruptor",
  "level": "Novice",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Malice",
+ "unique_ability": "[blank]",
  "component_list": [
   "023301b",
   "023304",
@@ -26,5 +24,6 @@
   "023381",
   "023398",
   "023399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

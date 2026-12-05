@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "source": "DIY",
- "unique_ability": "Nether Pact",
- "unique_ability_zh": "殁境契约",
- "mechanic_summary": "Necrobinder has up to 6 Doom; at End, if her Doom is at least the Opponent's current Life, the Opponent is eliminated. Ostin is a follower marker with up to 4 Life, starting at 4 in her space. Once each beat, the first attack damage she takes is changed to Ostin's Life -1. At 0 Life Ostin goes dormant on the earliest Style in her discard pile and resets when that card returns to hand. At End, Ostin moves 1 space toward the Opponent.",
- "special_mechanic": "Nether Pact",
- "special_mechanic_zh": "殁境契约",
  "full_name": "The Necrobinder",
  "full_name_zh": "亡灵契约师",
  "title": "Death Form",
  "title_zh": "死神形态",
- "fighting_styles": "Disruptor",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Nether Pact",
+ "special_mechanic_zh": "殁境契约",
+ "unique_ability": "Nether Pact",
+ "unique_ability_zh": "殁境契约",
+ "mechanic_summary": "Necrobinder has up to 6 Doom; at End, if her Doom is at least the Opponent's current Life, the Opponent is eliminated. Ostin is a follower marker with up to 4 Life, starting at 4 in her space. Once each beat, the first attack damage she takes is changed to Ostin's Life -1. At 0 Life Ostin goes dormant on the earliest Style in her discard pile and resets when that card returns to hand. At End, Ostin moves 1 space toward the Opponent.",
  "component_list": [
   "220501b",
   "220504",
@@ -32,5 +31,6 @@
   "220509",
   "220510",
   "220598"
- ]
+ ],
+ "source": "DIY"
 }

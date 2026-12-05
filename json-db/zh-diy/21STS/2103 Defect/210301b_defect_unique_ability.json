@@ -7,7 +7,7 @@
  "series_zh": "杀戮尖塔",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "flavor": "",
+ "mechanic_summary": "Defect has 3 orb slots and a supply zone (2 Lightning, 2 Frost; consumed orbs cannot be recovered). He starts with every orb in supply and generates 1 Lightning and 1 Frost. Orbs resolve at Start. Generate places an orb into a slot (evoke first when no slot is free); evoke resolves that orb's effect twice and consumes it. Limited Ante: evoke 1 orb. Focus (max 3): Lightning orbs gain Chip X and Frost orbs gain Armor X, where X is his Focus. Lightning orb: Chip 1; Frost orb: Armor 2.",
  "effects": [
   {
    "timing": "Setup",
@@ -59,6 +59,5 @@
    "text": "闪电球：<b>削命 1</b>。冰霜球：<b>护甲 2</b>。"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Defect has 3 orb slots and a supply zone (2 Lightning, 2 Frost; consumed orbs cannot be recovered). He starts with every orb in supply and generates 1 Lightning and 1 Frost. Orbs resolve at Start. Generate places an orb into a slot (evoke first when no slot is free); evoke resolves that orb's effect twice and consumes it. Limited Ante: evoke 1 orb. Focus (max 3): Lightning orbs gain Chip X and Frost orbs gain Armor X, where X is his Focus. Lightning orb: Chip 1; Frost orb: Armor 2."
+ "source": "DIY"
 }

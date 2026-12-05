@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "origin_crest": "",
- "produced_by": "071301b",
  "stats": {
   "power": "+3"
  },
@@ -17,7 +15,8 @@
    "text": "+3 Power"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071301b",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

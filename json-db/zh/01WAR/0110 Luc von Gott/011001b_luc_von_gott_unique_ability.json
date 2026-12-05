@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend these to activate his Temporal Battery's power. The more Time he uses, the better the effects become.",
  "effects": [
   {
    "timing": "Setup",
@@ -48,6 +48,5 @@
    "text": "<g-b>结束：</g-b>回收 <i-sb>1 时间</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend these to activate his Temporal Battery's power. The more Time he uses, the better the effects become."
+ "source": "Official Card (TTS Mod)"
 }

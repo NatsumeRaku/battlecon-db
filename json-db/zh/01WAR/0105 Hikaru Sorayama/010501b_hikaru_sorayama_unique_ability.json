@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Hikaru has 4 distinct Element Tokens. He can use these for different effects and gain them back over the course of the duel. Use them to power up his attacks at the right time.",
  "effects": [
   {
    "timing": "Setup",
@@ -29,6 +29,5 @@
    "text": "· 火：<i-sb>+3 威力</i-sb>。土：<b>护甲 3</b> · 水：<i-sb>-1~+1 距离</i-sb>。风：<i-sb>+2 速度</i-sb>"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Hikaru has 4 distinct Element Tokens. He can use these for different effects and gain them back over the course of the duel. Use them to power up his attacks at the right time."
+ "source": "Official Card (TTS Mod)"
 }

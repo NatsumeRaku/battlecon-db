@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "TRI",
  "series_full": "Trials of Indines",
+ "mechanic_summary": "Dravil has an Ice and a Steam Form, determined by which side of the arena he is on. His attacks change depending on which Form he is in, SO use his mobility to set up the perfect attack!",
  "effects": [
   {
    "timing": "Setup",
@@ -18,6 +19,5 @@
    "text": "Dravil's <i-sb>Ice</i-sb> triggers activate if he is closer to the <i-sb>Ice</i-sb> Marker than the Opponent. Dravil's <i-sb>Steam</i-sb> triggers activate if he is closer to the <i-sb>Steam</i-sb> Marker than the Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Dravil has an Ice and a Steam Form, determined by which side of the arena he is on. His attacks change depending on which Form he is in, SO use his mobility to set up the perfect attack!"
+ "source": "Official Card (TTS Mod)"
 }

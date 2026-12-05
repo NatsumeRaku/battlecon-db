@@ -7,6 +7,7 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
+ "mechanic_summary": "Kai has 5 distinct Functions, which provide him with various bonuses. By outwitting his opponent, Kai can activate multiple functions to customize his attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<g-b>结束：</g-b>停用所有功能牌。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kai has 5 distinct Functions, which provide him with various bonuses. By outwitting his opponent, Kai can activate multiple functions to customize his attacks."
+ "source": "Official Card (TTS Mod)"
 }

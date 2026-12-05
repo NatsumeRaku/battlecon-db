@@ -8,16 +8,14 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Official Card (Scan)",
- "unique_ability": "Spatial Manipulation",
- "mechanic_summary": "",
- "special_mechanic": "Wormhole",
  "full_name": "Kaitlyn van Sorrel",
  "title": "Grand Marshal of the Planestalkers",
  "title_zh": "位面行者大元帅",
- "fighting_styles": "Disruptor",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Wormhole",
+ "unique_ability": "Spatial Manipulation",
  "component_list": [
   "022001b",
   "022004",
@@ -33,5 +31,6 @@
   "022082",
   "022098",
   "022099"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

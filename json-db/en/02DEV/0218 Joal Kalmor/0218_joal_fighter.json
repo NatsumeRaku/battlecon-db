@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "[blank]",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Weapon Master",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Stockpile",
  "full_name": "Joal Kalmor",
  "title": "[blank]",
- "fighting_styles": "Brawler",
  "level": "Intermediate",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Stockpile",
+ "unique_ability": "Weapon Master",
+ "mechanic_summary": "[blank]",
+ "flavor": "[blank]",
  "component_list": [
   "021801b",
   "021804",
@@ -33,5 +32,6 @@
   "021883",
   "021884",
   "021899"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

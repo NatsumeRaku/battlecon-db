@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Joal has s Unique Bases, and builds his hand of Bases before a duel begins. He can gain additional Bases from his Stockpile during a duel.",
  "effects": [
   {
    "timing": "Setup",
@@ -18,6 +19,5 @@
    "text": "Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Joal has s Unique Bases, and builds his hand of Bases before a duel begins. He can gain additional Bases from his Stockpile during a duel."
+ "source": "Official Card (TTS Mod)"
 }

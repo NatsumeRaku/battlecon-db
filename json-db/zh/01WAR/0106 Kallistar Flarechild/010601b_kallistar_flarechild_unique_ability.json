@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Kallistar switches between Human and Elemental Form. In Human form she is more defensive and in Elemental form she is faster and more offensive, but loses life.",
  "effects": [
   {
    "timing": "Setup",
@@ -16,6 +16,5 @@
    "text": "<b>初始设置：</b>你是人形。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kallistar switches between Human and Elemental Form. In Human form she is more defensive and in Elemental form she is faster and more offensive, but loses life."
+ "source": "Official Card (TTS Mod)"
 }

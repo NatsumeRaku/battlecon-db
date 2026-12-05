@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Ottavia can guess the opponent's Priority. If correct, she gains a huge boost to speed.",
  "effects": [
   {
    "timing": "Ante",
@@ -34,6 +35,5 @@
    "text": "（若发生一次或多次激斗，奥塔维亚可尝试在随后每次展示步骤中锁定对手所展示的每个速度。）"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Ottavia can guess the opponent's Priority. If correct, she gains a huge boost to speed."
+ "source": "Official Card (Scan)"
 }

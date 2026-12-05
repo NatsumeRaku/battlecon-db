@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Voco has Zombie Markers. His attacks allow him to place Zombies onto the board, where he uses them to give his attacks increased range and power.",
  "effects": [
   {
    "timing": "Setup",
@@ -21,6 +22,5 @@
    "text": "（每格只能容纳 1 个<i-sb>僵尸</i-sb>。）"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Voco has Zombie Markers. His attacks allow him to place Zombies onto the board, where he uses them to give his attacks increased range and power."
+ "source": "Official Card (Scan)"
 }

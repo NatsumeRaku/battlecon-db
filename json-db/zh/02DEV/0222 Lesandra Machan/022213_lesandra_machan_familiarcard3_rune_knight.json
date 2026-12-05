@@ -7,9 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "crest": "",
  "stats": {},
- "blood_cost": 5,
  "flavor": "「以死神之血，我在此束缚你！」",
  "effects": [
   {
@@ -25,5 +23,6 @@
    "text": "<o-b>投注：</o-b>弃置此牌,<b>护甲 2</b>。"
   }
  ],
- "source": "Official Card (Scan)"
+ "source": "Official Card (Scan)",
+ "blood_cost": 5
 }

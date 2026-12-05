@@ -7,7 +7,6 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "style_class": "style_switch",
  "crest": "<purple-star>",
  "stats": {
   "range": "+0",
@@ -29,5 +28,6 @@
    "text": "<g-b>结束：</g-b>回收<i-sb>1 原力</i-sb>。你可以翻转你的<i-sb>终结技</i-sb>与<i-sb>模式</i-sb>至背面。"
   }
  ],
- "source": "Official Card (Scan)"
+ "source": "Official Card (Scan)",
+ "style_class": "style_switch"
 }

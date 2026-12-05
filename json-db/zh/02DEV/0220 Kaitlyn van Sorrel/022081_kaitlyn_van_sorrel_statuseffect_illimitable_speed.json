@@ -8,7 +8,6 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<green-tri-down>",
- "produced_by": "022008",
  "stats": {
   "priority": "+2"
  },
@@ -20,7 +19,8 @@
    "text": "（下回合，+2 速度。）"
   }
  ],
+ "source": "Official Card (Scan)",
+ "produced_by": "022008",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (Scan)"
+ "duration": "next_beat"
 }

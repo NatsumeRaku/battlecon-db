@@ -8,19 +8,18 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Iron Body",
- "unique_ability_zh": "钢铁之躯",
- "mechanic_summary": "Cadenza has 3 Shield Tokens he can use to gain 99 Guard or Stun Immunity. Use these along with his already great defenses to strike back at the Opponent with overwhelming force.",
- "special_mechanic": "Shield/Iron Body",
- "special_mechanic_zh": "护盾/钢铁之躯",
  "full_name": "Cadenza",
  "full_name_zh": "华彩乐段",
  "title": "Clockwork Knight",
  "title_zh": "发条骑士",
- "fighting_styles": "Slugger",
  "level": "Novice",
  "level_zh": "初级",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Shield/Iron Body",
+ "special_mechanic_zh": "护盾/钢铁之躯",
+ "unique_ability": "Iron Body",
+ "unique_ability_zh": "钢铁之躯",
+ "mechanic_summary": "Cadenza has 3 Shield Tokens he can use to gain 99 Guard or Stun Immunity. Use these along with his already great defenses to strike back at the Opponent with overwhelming force.",
  "component_list": [
   "010101b",
   "010104",
@@ -34,5 +33,6 @@
   "010180",
   "010198",
   "010199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

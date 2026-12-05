@@ -8,19 +8,14 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Geomantic Assault",
- "unique_ability_zh": "地占袭击",
- "mechanic_summary": "",
- "special_mechanic": "Element",
- "special_mechanic_zh": "元素",
  "full_name": "Hikaru Sorayama",
  "full_name_zh": "空山光",
  "title": "Geomancer",
  "title_zh": "风水师",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Element",
+ "special_mechanic_zh": "元素",
+ "unique_ability": "Geomantic Assault",
+ "unique_ability_zh": "地占袭击",
  "component_list": [
   "010501b",
   "010504",
@@ -36,5 +31,6 @@
   "010597",
   "010598",
   "010599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

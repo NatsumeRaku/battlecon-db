@@ -7,7 +7,7 @@
  "series_zh": "杀戮尖塔",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "flavor": "",
+ "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is her Poison, then she removes 1 Poison. Styles and her Unique Base can gain Poison, and some effects scale with her Poison count.",
  "effects": [
   {
    "timing": "Ongoing",
@@ -22,6 +22,5 @@
    "text": "<g-b>结束：</g-b>对手承受 <b>削命 X</b>，X 是你的<i-sb>毒素</i-sb>数；然后消耗 <i-sb>1 毒素</i-sb>。"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is her Poison, then she removes 1 Poison. Styles and her Unique Base can gain Poison, and some effects scale with her Poison count."
+ "source": "DIY"
 }

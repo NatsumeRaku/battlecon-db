@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Rexan has 3 Curse Tokens. He regains these as he is hit, and opponents must ante them and suffer their ill effects, or risk empowering Rexan's attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<gy-b>循环，你未被命中且未命中任何对手：</gy-b>回收所有已投注的<i-sb>诅咒</i-sb>。"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Rexan has 3 Curse Tokens. He regains these as he is hit, and opponents must ante them and suffer their ill effects, or risk empowering Rexan's attacks."
+ "source": "Official Card (Scan)"
 }

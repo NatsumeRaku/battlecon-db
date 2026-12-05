@@ -8,18 +8,15 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Holoprojection",
- "unique_ability_zh": "全息投射",
- "special_mechanic": "Projection",
- "special_mechanic_zh": "投影",
  "full_name": "Sarafina Vanedran",
  "full_name_zh": "萨拉菲娜·范娜德兰",
  "title": "Magister",
  "title_zh": "大魔导师",
+ "stats": {},
+ "special_mechanic": "Projection",
+ "special_mechanic_zh": "投影",
+ "unique_ability": "Holoprojection",
+ "unique_ability_zh": "全息投射",
  "component_list": [
   "030701b",
   "030704",
@@ -33,5 +30,7 @@
   "030780",
   "030798",
   "030799"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

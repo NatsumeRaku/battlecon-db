@@ -8,19 +8,14 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Withering Touch",
- "unique_ability_zh": "凋零之触",
- "mechanic_summary": "",
- "special_mechanic": "Virus",
- "special_mechanic_zh": "病毒",
  "full_name": "Lixis Ran Kanda",
  "full_name_zh": "莉克希斯·兰·坎达",
  "title": "Biomancer",
  "title_zh": "生术师",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Virus",
+ "special_mechanic_zh": "病毒",
+ "unique_ability": "Withering Touch",
+ "unique_ability_zh": "凋零之触",
  "component_list": [
   "010901b",
   "010904",
@@ -33,5 +28,6 @@
   "010910",
   "010911",
   "010999"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

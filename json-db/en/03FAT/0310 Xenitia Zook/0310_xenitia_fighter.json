@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Life Tap",
- "special_mechanic": "Draw",
  "full_name": "Xenitia Zook",
  "title": "Blood Mage",
+ "stats": {},
+ "special_mechanic": "Draw",
+ "unique_ability": "Life Tap",
  "component_list": [
   "031001b",
   "031004",
@@ -28,5 +25,7 @@
   "031014",
   "031015",
   "031099"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

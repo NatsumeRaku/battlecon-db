@@ -7,7 +7,7 @@
  "series_zh": "杀戮尖塔",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "flavor": "",
+ "mechanic_summary": "Watcher's Deva Form is a two-sided Form card (Calm/Wrath) that starts Calm-side up, with Miracle (max 3, starting at 1). Calm: no effect; at Reveal, leaving Calm gains her 1 Energy; at End, while Calm, she Regains 1 Miracle (max 3). Wrath: +2 Power and damage she takes is doubled. Ante: spend 3 Miracle to become Divinity (a single-sided Form card: +5 Power; at End she returns to Calm, gaining 1 extra Energy if she did not Hit). Her Finisher alpha may become Divinity without spending Miracle.",
  "effects": [
   {
    "timing": "Setup",
@@ -35,6 +35,5 @@
    "background": "Orange Bar"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Watcher's Deva Form is a two-sided Form card (Calm/Wrath) that starts Calm-side up, with Miracle (max 3, starting at 1). Calm: no effect; at Reveal, leaving Calm gains her 1 Energy; at End, while Calm, she Regains 1 Miracle (max 3). Wrath: +2 Power and damage she takes is doubled. Ante: spend 3 Miracle to become Divinity (a single-sided Form card: +5 Power; at End she returns to Calm, gaining 1 extra Energy if she did not Hit). Her Finisher alpha may become Divinity without spending Miracle."
+ "source": "DIY"
 }

@@ -5,7 +5,6 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "origin_crest": "<blue-circle>",
- "produced_by": "020309",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(Limited Ante: Teleport to the nearest space behind the Opponent.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "020309",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

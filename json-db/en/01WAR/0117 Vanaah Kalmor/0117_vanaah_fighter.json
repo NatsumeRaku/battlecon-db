@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Divine Rush",
- "mechanic_summary": "",
- "special_mechanic": "Divinity",
  "full_name": "Vanaah Kalmor",
  "title": "Desert Paladin",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Divinity",
+ "unique_ability": "Divine Rush",
  "component_list": [
   "011701b",
   "011704",
@@ -25,5 +21,6 @@
   "011780",
   "011798",
   "011799"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

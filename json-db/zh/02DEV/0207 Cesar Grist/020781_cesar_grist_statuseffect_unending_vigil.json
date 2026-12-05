@@ -8,7 +8,6 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<star8-alpha>",
- "produced_by": "020704",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（你的 特技 的威胁加成翻倍。当你拥有 4+ 威胁时，你被消灭。）"
   }
  ],
+ "source": "Official Card (Scan)",
+ "produced_by": "020704",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (Scan)"
+ "duration": "next_beat"
 }

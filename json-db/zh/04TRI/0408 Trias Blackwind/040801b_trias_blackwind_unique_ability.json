@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Trias has 6 Embellishment Cards, 3 Beginnings and 3 Endings. He can use these to enhance his attacks' powers and names. The longer his attack however, the slower he will be!",
  "effects": [
   {
    "timing": "Setup",
@@ -41,6 +42,5 @@
    "text": "<gy-b>循环：</gy-b>将弃牌堆 2 中的所有饰彩放入你的补给区。将弃牌堆 1 中的所有饰彩放入弃牌堆 2。将所有激活的饰彩放入弃牌堆 1。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Trias has 6 Embellishment Cards, 3 Beginnings and 3 Endings. He can use these to enhance his attacks' powers and names. The longer his attack however, the slower he will be!"
+ "source": "Official Card (TTS Mod)"
 }

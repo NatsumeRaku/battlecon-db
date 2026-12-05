@@ -4,9 +4,8 @@
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "ETERNAL SERVITUDE",
  "special_mechanic": "Wisps",
+ "unique_ability": "ETERNAL SERVITUDE",
  "component_list": [
   "050901b",
   "050904",
@@ -20,5 +19,6 @@
   "050980",
   "050998",
   "050999"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

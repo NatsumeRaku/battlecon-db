@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Anath has 4 Forms, called Aspects. Each one gives her a powerful boon with specific drawbacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -24,6 +25,5 @@
    "text": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Anath has 4 Forms, called Aspects. Each one gives her a powerful boon with specific drawbacks."
+ "source": "Official Card (TTS Mod)"
 }

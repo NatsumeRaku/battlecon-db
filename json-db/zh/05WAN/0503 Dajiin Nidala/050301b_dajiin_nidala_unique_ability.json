@@ -7,6 +7,7 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
+ "mechanic_summary": "Dajiin has 6 distinct Wish Cards. Opponents may use these Wishes to gain powerful effects. S. Until the opponent makes 3 wishes, Dajin is Empowered with bonus Power and Priority.",
  "effects": [
   {
    "timing": "Setup",
@@ -15,6 +16,5 @@
    "text": "<b>初始设置：</b>所有愿望均为激活。达金处于强化状态。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Dajiin has 6 distinct Wish Cards. Opponents may use these Wishes to gain powerful effects. S. Until the opponent makes 3 wishes, Dajin is Empowered with bonus Power and Priority."
+ "source": "Official Card (TTS Mod)"
 }

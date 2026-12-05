@@ -7,6 +7,7 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
+ "mechanic_summary": "Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<gy-b>循环：</gy-b>回收弃牌堆 2 中的任何刀刃。将弃牌堆 1 中的任何刀刃放入弃牌堆 2。将消耗区中的任何刀刃放入弃牌堆 1。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair."
+ "source": "Official Card (TTS Mod)"
 }

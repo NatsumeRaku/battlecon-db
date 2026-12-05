@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "source": "DIY",
- "unique_ability": "Fuel Core",
- "unique_ability_zh": "燃料核心",
- "mechanic_summary": "Defect has 3 Orb Slots and a supply of 2 Lightning, 2 Frost, 2 Dark, 2 Plasma and 2 Glass Orbs; consumed Orbs cannot be regained. He starts with 1 Lightning and 1 Frost Orb. At Start he resolves each Orb: Lightning deals Chip 1, Frost gives Armor 2, Plasma gives 1 Energy, Dark adds 1 Dark counter, and Glass doubles its effect. Generate places an Orb into a slot, Evoking first when none is free; Evoke resolves twice and consumes the Orb; Trigger resolves once without consuming. He can Limited Ante to Evoke 1 Orb, or Ante to discard a Style for 1 Energy or an earlier Style return. Focus (max 3) raises every Orb effect; Dark (max 5) is cashed in when a Dark Orb is Evoked. Glass Orbs shatter at each End and when Evoked, and are removed from the game.",
- "special_mechanic": "Fuel Core",
- "special_mechanic_zh": "燃料核心",
  "full_name": "The Defect",
  "full_name_zh": "故障机器人",
  "title": "Echo Form",
  "title_zh": "回响形态",
- "fighting_styles": "Mage",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Mage",
+ "special_mechanic": "Fuel Core",
+ "special_mechanic_zh": "燃料核心",
+ "unique_ability": "Fuel Core",
+ "unique_ability_zh": "燃料核心",
+ "mechanic_summary": "Defect has 3 Orb Slots and a supply of 2 Lightning, 2 Frost, 2 Dark, 2 Plasma and 2 Glass Orbs; consumed Orbs cannot be regained. He starts with 1 Lightning and 1 Frost Orb. At Start he resolves each Orb: Lightning deals Chip 1, Frost gives Armor 2, Plasma gives 1 Energy, Dark adds 1 Dark counter, and Glass doubles its effect. Generate places an Orb into a slot, Evoking first when none is free; Evoke resolves twice and consumes the Orb; Trigger resolves once without consuming. He can Limited Ante to Evoke 1 Orb, or Ante to discard a Style for 1 Energy or an earlier Style return. Focus (max 3) raises every Orb effect; Dark (max 5) is cashed in when a Dark Orb is Evoked. Glass Orbs shatter at each End and when Evoked, and are removed from the game.",
  "component_list": [
   "220301b",
   "220304",
@@ -32,5 +31,6 @@
   "220309",
   "220310",
   "220398"
- ]
+ ],
+ "source": "DIY"
 }

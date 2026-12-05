@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "origin_crest": "",
- "produced_by": "020804b",
  "stats": {
   "range": "+0~2"
  },
@@ -17,7 +15,8 @@
    "text": "(+0~2 Range for the rest of the duel.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "020804b",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

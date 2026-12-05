@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Dareios has 5 Drink Cards that give him both a bonus and a penalty. They remain active until they leave his Discard Piles and then are gone for good, so careful use of his intoxicants is key.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<gy-b>循环：</gy-b>移除弃牌堆 2 中的所有饮品牌。将弃牌堆 1 中的所有饮品牌放入弃牌堆 2。将所有激活的饮品牌放入弃牌堆 1。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Dareios has 5 Drink Cards that give him both a bonus and a penalty. They remain active until they leave his Discard Piles and then are gone for good, so careful use of his intoxicants is key."
+ "source": "Official Card (TTS Mod)"
 }

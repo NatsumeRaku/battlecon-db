@@ -8,18 +8,15 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "JAWS OF MALEPHAISE",
- "unique_ability_zh": "玛勒菲斯之颚",
- "special_mechanic": "Rend/Consume",
- "special_mechanic_zh": "撕裂/吞噬",
  "full_name": "Lucida Malephaise",
  "full_name_zh": "露西达·玛勒菲斯",
  "title": "The Devourer",
  "title_zh": "吞噬者",
+ "stats": {},
+ "special_mechanic": "Rend/Consume",
+ "special_mechanic_zh": "撕裂/吞噬",
+ "unique_ability": "JAWS OF MALEPHAISE",
+ "unique_ability_zh": "玛勒菲斯之颚",
  "component_list": [
   "040701b",
   "040704",
@@ -35,5 +32,7 @@
   "040797",
   "040798",
   "040799"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Dark Pact",
- "mechanic_summary": "",
- "special_mechanic": "Pact",
  "full_name": "Hepzibah Culotre",
  "title": "Vivimancer",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Pact",
+ "unique_ability": "Dark Pact",
  "component_list": [
   "010401b",
   "010404",
@@ -29,5 +25,6 @@
   "010415",
   "010480",
   "010499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

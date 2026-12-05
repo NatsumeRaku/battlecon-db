@@ -4,14 +4,12 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Cairngort's Curse",
- "mechanic_summary": "",
- "special_mechanic": "Curse",
  "full_name": "Cairngort Rexan",
  "title": "Overlord of Gesselheim",
- "fighting_styles": "Slugger",
  "level": "Novice",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Curse",
+ "unique_ability": "Cairngort's Curse",
  "component_list": [
   "020601b",
   "020604",
@@ -25,5 +23,6 @@
   "020680",
   "020698",
   "020699"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

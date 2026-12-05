@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Aspect of Devastation",
- "special_mechanic": "Aspects",
  "full_name": "Anath Adrasteia",
  "title": "Avatar of Havoc",
+ "special_mechanic": "Aspects",
+ "unique_ability": "Aspect of Devastation",
  "component_list": [
   "070101b",
   "070104",
@@ -26,5 +24,6 @@
   "070114",
   "070180",
   "070199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

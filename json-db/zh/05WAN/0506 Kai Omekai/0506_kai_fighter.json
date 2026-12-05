@@ -8,15 +8,14 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "PUZZLING BOX",
- "unique_ability_zh": "谜盒",
- "special_mechanic": "Functions/Perplexed",
- "special_mechanic_zh": "功能牌/困惑",
  "full_name": "Kai Omekai",
  "full_name_zh": "凯·欧梅凯",
  "title": "Puzzle Box Maker",
  "title_zh": "谜盒匠人",
+ "special_mechanic": "Functions/Perplexed",
+ "special_mechanic_zh": "功能牌/困惑",
+ "unique_ability": "PUZZLING BOX",
+ "unique_ability_zh": "谜盒",
  "component_list": [
   "050601b",
   "050604",
@@ -33,5 +32,6 @@
   "050614",
   "050615",
   "050699"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

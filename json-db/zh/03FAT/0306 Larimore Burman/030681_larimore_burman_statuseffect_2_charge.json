@@ -7,14 +7,13 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "origin_crest": "",
- "produced_by": "030601b",
  "stats": {
   "power": "-1",
   "priority": "-1"
  },
  "effects": [],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "030601b",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

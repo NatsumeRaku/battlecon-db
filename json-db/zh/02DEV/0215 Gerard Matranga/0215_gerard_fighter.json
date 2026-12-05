@@ -8,22 +8,15 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (Scan)",
- "unique_ability": "Band of Brigands",
- "unique_ability_zh": "",
- "mechanic_summary": "",
- "special_mechanic": "Gold/Mercenary",
- "special_mechanic_zh": "",
  "full_name": "Gerard Matranga",
- "full_name_zh": "",
  "title": "The Mercenary King",
  "title_zh": "佣兵之王",
- "fighting_styles": "Tinkerer",
+ "stats": {},
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Gold/Mercenary",
+ "unique_ability": "Band of Brigands",
  "component_list": [
   "021501b",
   "021504",
@@ -45,5 +38,7 @@
   "021597",
   "021598",
   "021599"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (Scan)"
 }

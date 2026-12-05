@@ -5,7 +5,6 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "origin_crest": "<yellow-hexagon>",
- "produced_by": "023307",
  "stats": {
   "power": "+1"
  },
@@ -17,7 +16,8 @@
    "text": "(+1 Power next beat.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "023307",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

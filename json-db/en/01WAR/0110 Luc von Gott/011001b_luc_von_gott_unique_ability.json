@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend these to activate his Temporal Battery's power. The more Time he uses, the better the effects become.",
  "effects": [
   {
    "timing": "Setup",
@@ -45,6 +45,5 @@
    "text": "<g-b>End:</g-b> Regain <i-sb>1 Time</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend these to activate his Temporal Battery's power. The more Time he uses, the better the effects become."
+ "source": "Official Card (TTS Mod)"
 }

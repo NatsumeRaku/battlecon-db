@@ -4,14 +4,12 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "[blank]",
- "mechanic_summary": "",
- "special_mechanic": "Energy",
  "full_name": "Endrbyt",
  "title": "The Collector",
- "fighting_styles": "Tinkerer",
  "level": "Advanced",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Energy",
+ "unique_ability": "[blank]",
  "component_list": [
   "021201b",
   "021205",
@@ -42,5 +40,6 @@
   "021280",
   "021298",
   "021299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

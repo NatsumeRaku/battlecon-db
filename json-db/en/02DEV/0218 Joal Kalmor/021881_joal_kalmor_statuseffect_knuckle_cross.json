@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "origin_crest": "",
- "produced_by": "021813",
  "stats": {},
  "effects": [
   {
@@ -15,7 +13,8 @@
    "text": "(Next beat, the Opponent is Vulnerable.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "021813",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

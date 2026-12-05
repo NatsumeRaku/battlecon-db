@@ -8,13 +8,12 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "「结果证明，它们也都有镭射！」",
- "source": "Official Card (Scan)",
- "unique_ability": "Support Droids",
- "special_mechanic": "Droid/Dampener/Magnetron/Turret/Dampening Droid",
  "full_name": "Aria",
  "title": "Prototype Planestalker",
  "title_zh": "机械位面行者原型",
+ "special_mechanic": "Droid/Dampener/Magnetron/Turret/Dampening Droid",
+ "unique_ability": "Support Droids",
+ "flavor": "「结果证明，它们也都有镭射！」",
  "component_list": [
   "020401b",
   "020404",
@@ -30,5 +29,6 @@
   "020497",
   "020498",
   "020499"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

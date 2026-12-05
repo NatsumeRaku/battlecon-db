@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "source": "DIY",
- "unique_ability": "Echo Quiver",
- "unique_ability_zh": "余音箭袋",
- "mechanic_summary": "Fool has up to 3 Arrows, starting with 3. At Hit he must spend 1 Arrow, and cannot Hit without one. At Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card is two-sided: off the board = none, face up = 1, sideways = 2, max 2, Joy and Sadness mutually exclusive. At Start, Joy gives 1 Energy per Joy and is then removed; Sadness reduces his attacks' Power by 1 per Sadness. At End he retreats 0-1.",
- "special_mechanic": "Echo Quiver",
- "special_mechanic_zh": "余音箭袋",
  "full_name": "The Fool",
  "full_name_zh": "愚者",
  "title": "Myth Form",
  "title_zh": "神话形态",
- "fighting_styles": "Disruptor",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Echo Quiver",
+ "special_mechanic_zh": "余音箭袋",
+ "unique_ability": "Echo Quiver",
+ "unique_ability_zh": "余音箭袋",
+ "mechanic_summary": "Fool has up to 3 Arrows, starting with 3. At Hit he must spend 1 Arrow, and cannot Hit without one. At Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card is two-sided: off the board = none, face up = 1, sideways = 2, max 2, Joy and Sadness mutually exclusive. At Start, Joy gives 1 Energy per Joy and is then removed; Sadness reduces his attacks' Power by 1 per Sadness. At End he retreats 0-1.",
  "component_list": [
   "220601b",
   "220604",
@@ -31,5 +30,6 @@
   "220608",
   "220609",
   "220610"
- ]
+ ],
+ "source": "DIY"
 }

@@ -7,8 +7,6 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "origin_crest": "",
- "produced_by": "020804b",
  "stats": {
   "range": "+0~2"
  },
@@ -20,7 +18,8 @@
    "text": "(+0~2 距离 本场对决剩余时间内.)"
   }
  ],
+ "source": "Official Card (Scan)",
+ "produced_by": "020804b",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (Scan)"
+ "duration": "duel"
 }

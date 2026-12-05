@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Mikhail has 3 Seal Tokens, which are required to use the effects on his Styles. Regain Seals by taking damage.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<g-b>End, damage taken:</g-b> Regain a <i-sb>Seal</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Mikhail has 3 Seal Tokens, which are required to use the effects on his Styles. Regain Seals by taking damage."
+ "source": "Official Card (TTS Mod)"
 }

@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning.",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "<g-b>结束：</g-b>在你当前所在格放置 1 颜料。（每格至多 1 颜料。）"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning."
+ "source": "Official Card (TTS Mod)"
 }

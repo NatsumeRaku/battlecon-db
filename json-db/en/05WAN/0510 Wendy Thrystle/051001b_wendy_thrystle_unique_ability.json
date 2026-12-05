@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<g-b>End:</g-b> Shift a Target 1. (Multiple Targets may occupy the same space)"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning."
+ "source": "Official Card (TTS Mod)"
 }

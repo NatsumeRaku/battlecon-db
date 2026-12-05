@@ -8,19 +8,14 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Gate Trap",
- "unique_ability_zh": "门径陷阱",
- "mechanic_summary": "",
- "special_mechanic": "Gate",
- "special_mechanic_zh": "门径",
  "full_name": "Khadath Ahemusei",
  "full_name_zh": "卡达斯·阿赫姆塞",
  "title": "Dimensional Ranger",
  "title_zh": "次元游侠",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Gate",
+ "special_mechanic_zh": "门径",
+ "unique_ability": "Gate Trap",
+ "unique_ability_zh": "门径陷阱",
  "component_list": [
   "010801b",
   "010804",
@@ -33,5 +28,6 @@
   "010810",
   "010898",
   "010899"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

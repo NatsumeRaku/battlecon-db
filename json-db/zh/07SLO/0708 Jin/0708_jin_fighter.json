@@ -8,16 +8,14 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Tactical Warfare",
- "unique_ability_zh": "战术战",
- "special_mechanic": "Scouter",
- "special_mechanic_zh": "侦察器",
  "full_name": "Jin",
  "full_name_zh": "金",
  "title": "The Dark King",
  "title_zh": "暗黑之王",
+ "special_mechanic": "Scouter",
+ "special_mechanic_zh": "侦察器",
+ "unique_ability": "Tactical Warfare",
+ "unique_ability_zh": "战术战",
  "component_list": [
   "070801b",
   "070804",
@@ -30,5 +28,6 @@
   "070810",
   "070898",
   "070899"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

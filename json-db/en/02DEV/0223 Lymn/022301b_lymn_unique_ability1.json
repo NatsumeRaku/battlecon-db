@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Lymn has a value called Disparity, which is represented as △. As Disparity changes, Lymn's attacks take on new properties.",
  "effects": [
   {
    "timing": "When",
@@ -20,6 +21,5 @@
    "background": "Orange Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Lymn has a value called Disparity, which is represented as △. As Disparity changes, Lymn's attacks take on new properties."
+ "source": "Official Card (TTS Mod)"
 }

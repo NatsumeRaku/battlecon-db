@@ -8,21 +8,18 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Twin Blades",
- "unique_ability_zh": "双刃",
- "special_mechanic": "Blade/Rimehazard/Demonclaw",
- "special_mechanic_zh": "刃/霜险/魔爪",
  "full_name": "Andrus Dochartaigh",
  "full_name_zh": "安德鲁斯·多尔卡泰",
  "title": "Royal Bodyguard",
  "title_zh": "王家护卫",
- "fighting_styles": "Brawler",
+ "stats": {},
  "level": "Novice",
  "level_zh": "初级",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Blade/Rimehazard/Demonclaw",
+ "special_mechanic_zh": "刃/霜险/魔爪",
+ "unique_ability": "Twin Blades",
+ "unique_ability_zh": "双刃",
  "component_list": [
   "070201b",
   "070204",
@@ -37,5 +34,7 @@
   "070297",
   "070298",
   "070299"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

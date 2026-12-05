@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Starlight Change!",
- "special_mechanic": "Facades/Magical/Transform/Stabilize/Knight/Cosmic",
  "full_name": "Irilandra Dayamorella",
  "title": "Magical Star Knight",
+ "stats": {},
+ "special_mechanic": "Facades/Magical/Transform/Stabilize/Knight/Cosmic",
+ "unique_ability": "Starlight Change!",
  "component_list": [
   "030401b",
   "030404",
@@ -26,5 +23,7 @@
   "030412",
   "030413",
   "030480"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

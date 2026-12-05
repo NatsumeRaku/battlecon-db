@@ -8,19 +8,12 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (Scan)",
- "unique_ability": "Planar Overlay",
- "mechanic_summary": "",
- "special_mechanic": "Plane/Growth/Rift",
  "full_name": "Iaxus the Shattered",
  "title": "The Ancient of the Gate",
  "title_zh": "门之古者",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "stats": {},
+ "special_mechanic": "Plane/Growth/Rift",
+ "unique_ability": "Planar Overlay",
  "component_list": [
   "021701b",
   "021704",
@@ -38,5 +31,7 @@
   "021715",
   "021798",
   "021799"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (Scan)"
 }

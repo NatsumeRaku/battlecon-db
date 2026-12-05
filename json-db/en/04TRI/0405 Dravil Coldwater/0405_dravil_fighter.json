@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "EBBING TIDE",
- "special_mechanic": "Ice/Steam",
  "full_name": "Dravil Coldwater",
  "title": "Chronicler from the North",
+ "special_mechanic": "Ice/Steam",
+ "unique_ability": "EBBING TIDE",
  "component_list": [
   "040501b",
   "040504",
@@ -22,5 +21,6 @@
   "040597",
   "040598",
   "040599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

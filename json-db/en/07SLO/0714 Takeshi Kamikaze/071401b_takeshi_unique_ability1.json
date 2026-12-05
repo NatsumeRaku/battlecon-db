@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases.",
  "effects": [
   {
    "timing": "Setup",
@@ -19,6 +20,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases."
+ "source": "Official Card (TTS Mod)"
 }

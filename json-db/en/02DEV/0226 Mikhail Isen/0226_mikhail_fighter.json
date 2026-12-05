@@ -4,14 +4,12 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Sealed Power",
- "mechanic_summary": "",
- "special_mechanic": "Seal",
  "full_name": "Mikhail Isen",
  "title": "Hand of Divinity",
- "fighting_styles": "Slugger",
  "level": "Novice",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Seal",
+ "unique_ability": "Sealed Power",
  "component_list": [
   "022601b",
   "022604",
@@ -24,5 +22,6 @@
   "022610",
   "022698",
   "022699"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

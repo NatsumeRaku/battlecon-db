@@ -5,7 +5,6 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "origin_crest": "<blue-circle>",
- "produced_by": "020709",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(Armor 2)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "020709",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

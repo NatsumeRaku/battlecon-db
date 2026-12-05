@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Holoprojection",
- "special_mechanic": "Projection",
  "full_name": "Sarafina Vanedran",
  "title": "Magister",
+ "stats": {},
+ "special_mechanic": "Projection",
+ "unique_ability": "Holoprojection",
  "component_list": [
   "030701b",
   "030704",
@@ -25,5 +22,7 @@
   "030780",
   "030798",
   "030799"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

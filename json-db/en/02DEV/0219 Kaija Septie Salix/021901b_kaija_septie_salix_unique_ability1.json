@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discards and then return. Kajid's attacks become stronger while Insects remain depleted.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<gy-b>Recycle:</gy-b> Regain all <i-sb>Insects</i-sb> in your Discard Pile 2. <b>Chip 1</b> per <i-sb>Insect</i-sb> regained this way. Move all <i-sb>Insects</i-sb> in Discard 1 into Discard Pile 2. Place all <i-sb>Insects</i-sb> depleted this beat into Discard Pile 1."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discards and then return. Kajid's attacks become stronger while Insects remain depleted."
+ "source": "Official Card (TTS Mod)"
 }

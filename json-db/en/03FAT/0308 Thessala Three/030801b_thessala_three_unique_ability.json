@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "flavor": "",
+ "mechanic_summary": "Thessala builds up Trackers on four different Traits and may clear one of them for a benefit proportional to the amount of buildup.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +26,5 @@
    "text": "<g-b>End:</g-b> Choose 2 different Traits. Regain <i-sb>2 Trackers</i-sb>, placing one on each of them."
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Thessala builds up Trackers on four different Traits and may clear one of them for a benefit proportional to the amount of buildup."
+ "source": "Pending Verification"
 }

@@ -8,18 +8,15 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Firepower",
- "unique_ability_zh": "火力",
- "special_mechanic": "Firepower/Charge",
- "special_mechanic_zh": "火力/充能",
  "full_name": "Larimore Burman",
  "full_name_zh": "拉里莫尔·伯尔曼",
  "title": "Warmage",
  "title_zh": "战斗法师",
+ "stats": {},
+ "special_mechanic": "Firepower/Charge",
+ "special_mechanic_zh": "火力/充能",
+ "unique_ability": "Firepower",
+ "unique_ability_zh": "火力",
  "component_list": [
   "030601b",
   "030604",
@@ -35,5 +32,7 @@
   "030682",
   "030698",
   "030699"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

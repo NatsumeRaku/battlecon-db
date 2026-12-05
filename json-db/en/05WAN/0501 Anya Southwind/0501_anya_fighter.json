@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "TAKE FLIGHT",
- "special_mechanic": "Grounded/Flying",
  "full_name": "Anya Southwind",
  "title": "Defender of Justice",
+ "special_mechanic": "Grounded/Flying",
+ "unique_ability": "TAKE FLIGHT",
  "component_list": [
   "050101b",
   "050104",
@@ -23,5 +22,6 @@
   "050111b",
   "050180",
   "050199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "JAWS OF MALEPHAISE",
- "special_mechanic": "Rend/Consume",
  "full_name": "Lucida Malephaise",
  "title": "The Devourer",
+ "stats": {},
+ "special_mechanic": "Rend/Consume",
+ "unique_ability": "JAWS OF MALEPHAISE",
  "component_list": [
   "040701b",
   "040704",
@@ -27,5 +24,7 @@
   "040797",
   "040798",
   "040799"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

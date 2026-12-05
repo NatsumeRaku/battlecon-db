@@ -5,7 +5,6 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "origin_crest": "<red-diamond>",
- "produced_by": "071005",
  "stats": {
   "power": "+2"
  },
@@ -17,7 +16,8 @@
    "text": "(The Opponent has +2 Power next beat.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071005",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "RIDE OF A LIFETIME",
- "special_mechanic": "Motorcycle",
  "full_name": "Cionaodh O'Ciaominh",
  "title": "Phantom Thief",
+ "special_mechanic": "Motorcycle",
+ "unique_ability": "RIDE OF A LIFETIME",
  "component_list": [
   "050201b",
   "050204",
@@ -23,5 +22,6 @@
   "050281",
   "050298",
   "050299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

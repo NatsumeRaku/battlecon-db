@@ -8,18 +8,15 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Starlight Change!",
- "unique_ability_zh": "星光变幻！",
- "special_mechanic": "Facades/Magical/Transform/Stabilize/Knight/Cosmic",
- "special_mechanic_zh": "表相/魔法/转化/稳定/骑士/宇宙",
  "full_name": "Irilandra Dayamorella",
  "full_name_zh": "伊莉兰德拉·达亚莫蕾拉",
  "title": "Magical Star Knight",
  "title_zh": "魔法星骑士",
+ "stats": {},
+ "special_mechanic": "Facades/Magical/Transform/Stabilize/Knight/Cosmic",
+ "special_mechanic_zh": "表相/魔法/转化/稳定/骑士/宇宙",
+ "unique_ability": "Starlight Change!",
+ "unique_ability_zh": "星光变幻！",
  "component_list": [
   "030401b",
   "030404",
@@ -34,5 +31,7 @@
   "030412",
   "030413",
   "030480"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

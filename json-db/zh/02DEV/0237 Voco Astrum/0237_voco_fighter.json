@@ -8,17 +8,16 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "[空白]",
- "source": "Official Card (Scan)",
- "unique_ability": "Everyone Together Now!",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Zombie/Chorus/Playing Solo",
  "full_name": "Voco Astrum",
  "title": "Evil Overlord?",
  "title_zh": "邪恶帝王？",
- "fighting_styles": "Tactician",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Tactician",
+ "special_mechanic": "Zombie/Chorus/Playing Solo",
+ "unique_ability": "Everyone Together Now!",
+ "mechanic_summary": "[blank]",
+ "flavor": "[空白]",
  "component_list": [
   "023701b",
   "023704",
@@ -33,5 +32,6 @@
   "023711b",
   "023798",
   "023799"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

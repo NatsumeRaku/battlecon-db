@@ -4,15 +4,13 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "\"I will have my revenge...\"",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "[blank]",
- "mechanic_summary": "",
- "special_mechanic": "Vengeance",
  "full_name": "Eligor Larington",
  "title": "Successor to Saint Kelbran",
- "fighting_styles": "Slugger",
  "level": "Novice",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Vengeance",
+ "unique_ability": "[blank]",
+ "flavor": "\"I will have my revenge...\"",
  "component_list": [
   "021101b",
   "021104",
@@ -26,5 +24,6 @@
   "021180",
   "021198",
   "021199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

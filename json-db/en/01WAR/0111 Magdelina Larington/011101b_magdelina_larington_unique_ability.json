@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Magdelina gains Trance Counters over time. She can spend Trance to Level Up, growing permanently more powerful.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +25,5 @@
    "text": "<g-b>End:</g-b> Regain a <i-sb>Trance</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Magdelina gains Trance Counters over time. She can spend Trance to Level Up, growing permanently more powerful."
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,17 +8,16 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "[空白]",
- "source": "Official Card (Scan)",
- "unique_ability": "Gelatinous Form",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Gel",
  "full_name": "Neuromille Kei",
  "title": "[blank]",
  "title_zh": "不定形的策划者",
- "fighting_styles": "Brawler",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Gel",
+ "unique_ability": "Gelatinous Form",
+ "mechanic_summary": "[blank]",
+ "flavor": "[空白]",
  "component_list": [
   "022701b",
   "022704",
@@ -31,5 +30,6 @@
   "022710",
   "022798",
   "022799"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

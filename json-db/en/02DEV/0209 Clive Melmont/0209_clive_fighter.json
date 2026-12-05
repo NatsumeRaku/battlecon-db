@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "I can fix that!",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Modular Systems",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Module",
  "full_name": "Clive Melmont",
  "title": "The Hero's Apprentice",
- "fighting_styles": "Tinkerer",
  "level": "Advanced",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Module",
+ "unique_ability": "Modular Systems",
+ "mechanic_summary": "[blank]",
+ "flavor": "I can fix that!",
  "component_list": [
   "020901b",
   "020904",
@@ -32,5 +31,6 @@
   "020917",
   "020918",
   "020999"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

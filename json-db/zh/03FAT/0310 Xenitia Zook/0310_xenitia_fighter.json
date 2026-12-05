@@ -8,18 +8,15 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Life Tap",
- "unique_ability_zh": "生命汲取",
- "special_mechanic": "Draw",
- "special_mechanic_zh": "血注",
  "full_name": "Xenitia Zook",
  "full_name_zh": "泽妮提娅·祖克",
  "title": "Blood Mage",
  "title_zh": "血法师",
+ "stats": {},
+ "special_mechanic": "Draw",
+ "special_mechanic_zh": "血注",
+ "unique_ability": "Life Tap",
+ "unique_ability_zh": "生命汲取",
  "component_list": [
   "031001b",
   "031004",
@@ -36,5 +33,7 @@
   "031014",
   "031015",
   "031099"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

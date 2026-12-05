@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Realm Bound",
- "special_mechanic": "Genre",
  "full_name": "Eliza",
  "title": "Storyteller",
+ "special_mechanic": "Genre",
+ "unique_ability": "Realm Bound",
  "component_list": [
   "070501b",
   "070504",
@@ -27,5 +25,6 @@
   "070580",
   "070581",
   "070599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

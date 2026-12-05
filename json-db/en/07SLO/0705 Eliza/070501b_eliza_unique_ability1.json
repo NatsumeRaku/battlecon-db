@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "flavor": "",
+ "mechanic_summary": "Eliza has 4 distinct Genre Cards. These have various triggers on them. Each time Eliza activates one of these triggers, she deactivates the Genre, and must reactivate it again before she can make use of its effects.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +31,5 @@
    "text": "<g-b>End, you were not hit:</g-b> Activate a Genre."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Eliza has 4 distinct Genre Cards. These have various triggers on them. Each time Eliza activates one of these triggers, she deactivates the Genre, and must reactivate it again before she can make use of its effects."
+ "source": "Official Card (TTS Mod)"
 }

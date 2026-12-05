@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Lixis can discard Bases from the Opponent's hand when she hits them, limiting their options on future beats.",
  "effects": [
   {
    "timing": "Setup",
@@ -19,6 +19,5 @@
    "text": "<r-b>Hit:</r-b> The Opponent discards a Base. (Discarded cards go into the Discard Pile alongside the Opponent's Attack Pair during recycle.)"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Lixis can discard Bases from the Opponent's hand when she hits them, limiting their options on future beats."
+ "source": "Official Card (TTS Mod)"
 }

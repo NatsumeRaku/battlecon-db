@@ -8,18 +8,15 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Sacred Seal",
- "unique_ability_zh": "圣印",
- "special_mechanic": "Talisman",
- "special_mechanic_zh": "护符",
  "full_name": "Rheye Cal",
  "full_name_zh": "瑞伊·卡尔",
  "title": "Celestial Sojourner",
  "title_zh": "天界旅人",
+ "stats": {},
+ "special_mechanic": "Talisman",
+ "special_mechanic_zh": "护符",
+ "unique_ability": "Sacred Seal",
+ "unique_ability_zh": "圣印",
  "component_list": [
   "071301b",
   "071304",
@@ -36,5 +33,7 @@
   "071383",
   "071398",
   "071399"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

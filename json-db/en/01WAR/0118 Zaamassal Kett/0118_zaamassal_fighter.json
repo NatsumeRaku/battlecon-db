@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Subjective Reality",
- "mechanic_summary": "",
- "special_mechanic": "Paradigm/Gate Opened/Punishing/Resilient/Hasty/Fluid/Distorted",
  "full_name": "Zaamassal Kett",
  "title": "Corrupted Planestalker",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Paradigm/Gate Opened/Punishing/Resilient/Hasty/Fluid/Distorted",
+ "unique_ability": "Subjective Reality",
  "component_list": [
   "011801b",
   "011804",
@@ -30,5 +26,6 @@
   "011816",
   "011817",
   "011899"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (Scan)",
- "unique_ability": "[blank]",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Platform/Foundation/Break/Area-Attack/Unbreakable/Boss Armor/Spirit Platform/Unbound Platform/Unbound Spirit",
  "title": "Harbinger",
  "fighting_styles": "Boss",
- "level": "",
+ "special_mechanic": "Platform/Foundation/Break/Area-Attack/Unbreakable/Boss Armor/Spirit Platform/Unbound Platform/Unbound Spirit",
+ "unique_ability": "[blank]",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "023598",
   "023599"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

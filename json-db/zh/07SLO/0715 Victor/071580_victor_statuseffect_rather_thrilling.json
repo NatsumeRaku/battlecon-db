@@ -8,7 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "origin_crest": "<star8-beta>",
- "produced_by": "071504b",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（激活所有建议。本场对决剩余时间内，建议不能被放入你的弃牌堆。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071504b",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

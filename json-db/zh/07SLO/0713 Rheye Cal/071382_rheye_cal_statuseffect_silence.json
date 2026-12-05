@@ -7,8 +7,6 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "origin_crest": "",
- "produced_by": "071301b",
  "stats": {},
  "effects": [
   {
@@ -18,7 +16,8 @@
    "text": "阻止对手的风格与招式上印刷的所有后续触发效果。"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071301b",
  "target": "opponent",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

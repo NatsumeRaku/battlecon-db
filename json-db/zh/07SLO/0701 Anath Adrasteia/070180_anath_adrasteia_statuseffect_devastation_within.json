@@ -8,7 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "origin_crest": "<star8-alpha>",
- "produced_by": "070104",
  "stats": {
   "power": "+3"
  },
@@ -20,7 +19,8 @@
    "text": "（下回合 +3 威力。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "070104",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

@@ -8,17 +8,15 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "「加入我的收藏吧，凡人……」",
- "source": "Official Card (Scan)",
- "unique_ability": "Crystal Gaze",
- "mechanic_summary": "",
- "special_mechanic": "Petrify",
  "full_name": "Adjenna Callista",
  "title": "Queen of the Dragons",
  "title_zh": "龙族女王",
- "fighting_styles": "Mage",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Mage",
+ "special_mechanic": "Petrify",
+ "unique_ability": "Crystal Gaze",
+ "flavor": "「加入我的收藏吧，凡人……」",
  "component_list": [
   "020101b",
   "020104",
@@ -31,5 +29,6 @@
   "020110",
   "020198",
   "020199"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

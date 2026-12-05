@@ -5,7 +5,6 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "origin_crest": "<star8-beta>",
- "produced_by": "021104b",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(The Opponent cannot move next beat.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "021104b",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

@@ -5,7 +5,6 @@
  "series": "WAN",
  "series_full": "Wanderers of Indines",
  "origin_crest": "<star8-alpha>",
- "produced_by": "050504",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(Stoneskin provides the opponent with no Armor, instead of the usual 2)."
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "050504",
  "target": "opponent",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

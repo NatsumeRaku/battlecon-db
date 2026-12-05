@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "source": "DIY",
- "unique_ability": "Sovereign Blade",
- "unique_ability_zh": "君主之刃",
- "mechanic_summary": "Regent has up to 3 Sword Rank and up to 5 Stars. He starts at rank 1 with 0 Stars. Rank 1 gives his attacks +1 Power; rank 2 adds +0~1 Range and Armor 1 the first time he takes damage each beat; rank 3 adds +2 Power, +0 Priority and the same Armor. He Regains 1 Star at End. Limited Ante: spend 2 Stars to Regain 1 Sword Rank, or to restore 2 Life once at rank 3.",
- "special_mechanic": "Sovereign Blade",
- "special_mechanic_zh": "君主之刃",
  "full_name": "The Regent",
  "full_name_zh": "储君",
  "title": "Void Form",
  "title_zh": "虚空形态",
- "fighting_styles": "Mage",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Mage",
+ "special_mechanic": "Sovereign Blade",
+ "special_mechanic_zh": "君主之刃",
+ "unique_ability": "Sovereign Blade",
+ "unique_ability_zh": "君主之刃",
+ "mechanic_summary": "Regent has up to 3 Sword Rank and up to 5 Stars. He starts at rank 1 with 0 Stars. Rank 1 gives his attacks +1 Power; rank 2 adds +0~1 Range and Armor 1 the first time he takes damage each beat; rank 3 adds +2 Power, +0 Priority and the same Armor. He Regains 1 Star at End. Limited Ante: spend 2 Stars to Regain 1 Sword Rank, or to restore 2 Life once at rank 3.",
  "component_list": [
   "220401b",
   "220404",
@@ -31,5 +30,6 @@
   "220408",
   "220409",
   "220410"
- ]
+ ],
+ "source": "DIY"
 }

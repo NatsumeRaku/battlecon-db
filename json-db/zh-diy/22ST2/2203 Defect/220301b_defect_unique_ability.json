@@ -7,7 +7,7 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "flavor": "",
+ "mechanic_summary": "Defect's Fuel Core: 3 Orb Slots and a supply of 2 Lightning, 2 Frost, 2 Dark, 2 Plasma, 2 Glass; spent Orbs cannot be regained. Orb effects: Lightning Chip 1, Frost Armor 2, Plasma 1 Energy, Dark +1 Dark counter, Glass doubles. Generate places an Orb in a slot (Evoke first if none free). Evoke resolves twice then consumes; Trigger resolves once without consuming. Limited Ante: Evoke 1 Orb. Ante: discard a Style for 1 Energy or an earlier Style return. Focus (max 3) boosts all Orb numbers; Dark (max 5) is dealt as Chip when a Dark Orb is Evoked. Glass Orbs shatter at End and on Evoke, removed from the game.",
  "effects": [
   {
    "timing": "Ongoing",
@@ -78,6 +78,5 @@
    "text": "玻璃球在每次结束阶段或它被激发时碎裂：将其移出游戏，不能回收。"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Defect's Fuel Core: 3 Orb Slots and a supply of 2 Lightning, 2 Frost, 2 Dark, 2 Plasma, 2 Glass; spent Orbs cannot be regained. Orb effects: Lightning Chip 1, Frost Armor 2, Plasma 1 Energy, Dark +1 Dark counter, Glass doubles. Generate places an Orb in a slot (Evoke first if none free). Evoke resolves twice then consumes; Trigger resolves once without consuming. Limited Ante: Evoke 1 Orb. Ante: discard a Style for 1 Energy or an earlier Style return. Focus (max 3) boosts all Orb numbers; Dark (max 5) is dealt as Chip when a Dark Orb is Evoked. Glass Orbs shatter at End and on Evoke, removed from the game."
+ "source": "DIY"
 }

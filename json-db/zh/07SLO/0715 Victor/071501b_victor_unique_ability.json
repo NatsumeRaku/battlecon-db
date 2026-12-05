@@ -7,6 +7,7 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
+ "mechanic_summary": "Victor has 5 Suggestion Cards, each of which has a condition. af the Opponent breaks the condition on the card, it becomes a Transgression instead and gives Victor permanent bonuses for the rest of the duel.",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "当建议位于你的弃牌堆中时，它处于未激活状态且无法被激活。放入供给区的建议处于未激活状态。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Victor has 5 Suggestion Cards, each of which has a condition. af the Opponent breaks the condition on the card, it becomes a Transgression instead and gives Victor permanent bonuses for the rest of the duel."
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "origin_crest": "",
- "produced_by": "071301b",
  "stats": {},
  "effects": [
   {
@@ -15,7 +13,8 @@
    "text": "Push or Pull 1 (after the Opponent stops moving)."
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071301b",
  "target": "opponent",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

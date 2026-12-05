@@ -7,6 +7,7 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
+ "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +29,5 @@
    "text": "<g-b>结束：</g-b>将 1 个目标转移 1 格。（多个目标可占据同一格。）"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning."
+ "source": "Official Card (TTS Mod)"
 }

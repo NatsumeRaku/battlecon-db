@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "WISHFUL THINKING",
- "special_mechanic": "Wish/Granted/Powerless/Empowered",
  "full_name": "Dajiin Nidala",
  "title": "Unbound Genie",
+ "special_mechanic": "Wish/Granted/Powerless/Empowered",
+ "unique_ability": "WISHFUL THINKING",
  "component_list": [
   "050301b",
   "050304",
@@ -28,5 +27,6 @@
   "050316",
   "050317",
   "050399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

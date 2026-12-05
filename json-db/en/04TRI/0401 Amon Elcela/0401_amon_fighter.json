@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "DAMAGE CONTROL",
- "special_mechanic": "Danger Level/Code Yellow",
  "full_name": "Amon Elcela",
  "title": "Containment Specialist",
+ "stats": {},
+ "special_mechanic": "Danger Level/Code Yellow",
+ "unique_ability": "DAMAGE CONTROL",
  "component_list": [
   "040101b",
   "040104",
@@ -27,5 +24,7 @@
   "040113",
   "040114",
   "040199"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

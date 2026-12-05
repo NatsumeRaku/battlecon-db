@@ -5,8 +5,6 @@
  "series": "DEX",
  "series_full": "Devastation Expansion",
  "crest": "<star8-alpha>",
- "alpha": "<star8-alpha>",
- "beta": "<star8-beta>",
  "stats": {
   "range": "1~4",
   "power": 2,
@@ -32,5 +30,7 @@
   "side": "face",
   "id": "060206"
  },
- "source": "Official Card (TTS Mod)"
+ "source": "Official Card (TTS Mod)",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>"
 }

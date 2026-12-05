@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "origin_crest": "",
- "produced_by": "021810",
  "stats": {},
  "effects": [
   {
@@ -15,7 +13,8 @@
    "text": "(Next beat, you have \"Before: Advance 1-2.\")"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "021810",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

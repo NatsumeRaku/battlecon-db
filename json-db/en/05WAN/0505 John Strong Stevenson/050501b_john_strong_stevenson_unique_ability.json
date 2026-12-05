@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "mechanic_summary": "John has Stoneskin Tokens, which he uses to grant Armor and prevent movement. He uses these Tokens creatively to restrict opponents' movement and to protect himself from their attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<g-b>End, you moved:</g-b> Regain a <i-sb>Stoneskin</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "John has Stoneskin Tokens, which he uses to grant Armor and prevent movement. He uses these Tokens creatively to restrict opponents' movement and to protect himself from their attacks."
+ "source": "Official Card (TTS Mod)"
 }

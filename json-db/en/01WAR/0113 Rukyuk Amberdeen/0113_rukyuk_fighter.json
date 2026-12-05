@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Custom Ammunition",
- "mechanic_summary": "",
- "special_mechanic": "Ammo",
  "full_name": "Rukyuk Amberdeen",
  "title": "Wandering Sharpshooter",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Ammo",
+ "unique_ability": "Custom Ammunition",
  "component_list": [
   "011301b",
   "011304",
@@ -29,5 +25,6 @@
   "011397",
   "011398",
   "011399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

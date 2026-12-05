@@ -8,20 +8,16 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "I can fix that!",
- "source": "Official Card (Scan)",
- "unique_ability": "Modular Systems",
- "unique_ability_zh": "",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Module",
- "special_mechanic_zh": "",
  "full_name": "Clive Melmont",
- "full_name_zh": "",
  "title": "The Hero's Apprentice",
  "title_zh": "英雄的学徒",
- "fighting_styles": "Tinkerer",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Module",
+ "unique_ability": "Modular Systems",
+ "mechanic_summary": "[blank]",
+ "flavor": "I can fix that!",
  "component_list": [
   "020901b",
   "020904",
@@ -41,5 +37,6 @@
   "020917",
   "020918",
   "020999"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

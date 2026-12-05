@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "source": "DIY",
- "unique_ability": "Deadly Poison",
- "unique_ability_zh": "致命毒素",
- "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is the number of Poison counters she has, then remove 1 Poison. Her Styles and Unique Base can give her Poison, and some effects scale with the amount of Poison she has.",
- "special_mechanic": "Deadly Poison",
- "special_mechanic_zh": "致命毒素",
  "full_name": "The Ancient Silent",
  "full_name_zh": "先古·静默猎手",
  "title": "Deadly Poison",
  "title_zh": "致命毒素",
- "fighting_styles": "Disruptor",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Deadly Poison",
+ "special_mechanic_zh": "致命毒素",
+ "unique_ability": "Deadly Poison",
+ "unique_ability_zh": "致命毒素",
+ "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is the number of Poison counters she has, then remove 1 Poison. Her Styles and Unique Base can give her Poison, and some effects scale with the amount of Poison she has.",
  "component_list": [
   "210201b",
   "210204",
@@ -32,5 +31,6 @@
   "210209",
   "210210",
   "210298"
- ]
+ ],
+ "source": "DIY"
 }

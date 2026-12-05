@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Raritti's Fate Cards introduce a random element to gameplay. Use her styles to mitigate the unpredictable nature of the random Fate Deck!",
  "effects": [
   {
    "timing": "Setup",
@@ -24,6 +25,5 @@
    "text": "Raritti and Opponents cannot look at the face sides of her inactive Fates or the cards remaining in her Fate Deck unless told to do so. Raritti cannot rearrange her Fates unless told to do so."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Raritti's Fate Cards introduce a random element to gameplay. Use her styles to mitigate the unpredictable nature of the random Fate Deck!"
+ "source": "Official Card (TTS Mod)"
 }

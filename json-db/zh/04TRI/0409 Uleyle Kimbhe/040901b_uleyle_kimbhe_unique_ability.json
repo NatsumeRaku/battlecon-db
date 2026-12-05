@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Kimbhe has a Staff Marker that gives Power to whoever stands on it. Her Styles and Unique Base let her control the Marker, leveraging it to enhance her attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -22,6 +23,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kimbhe has a Staff Marker that gives Power to whoever stands on it. Her Styles and Unique Base let her control the Marker, leveraging it to enhance her attacks."
+ "source": "Official Card (TTS Mod)"
 }

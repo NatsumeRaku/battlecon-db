@@ -8,17 +8,12 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "「你就要被投票赶下台了！」",
- "source": "Official Card (Scan)",
- "unique_ability": "Subtle Influence",
- "mechanic_summary": "",
- "special_mechanic": "Influence/Fear/Hesitation/Mercy/Determination",
  "full_name": "Arec Russel Zane",
  "title": "Prodigal Sorcerer",
  "title_zh": "浪子术士",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Influence/Fear/Hesitation/Mercy/Determination",
+ "unique_ability": "Subtle Influence",
+ "flavor": "「你就要被投票赶下台了！」",
  "component_list": [
   "020301b",
   "020304",
@@ -37,5 +32,6 @@
   "020397",
   "020398",
   "020399"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

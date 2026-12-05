@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Beyond Eyes",
- "mechanic_summary": "",
- "special_mechanic": "Foresight",
  "full_name": "Seth Cremmul",
  "title": "Oracle",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Foresight",
+ "unique_ability": "Beyond Eyes",
  "component_list": [
   "011501b",
   "011504",
@@ -24,5 +20,6 @@
   "011510",
   "011580",
   "011599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

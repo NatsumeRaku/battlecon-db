@@ -8,7 +8,6 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "origin_crest": "<star8-beta>",
- "produced_by": "010704b",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（本场对决剩余时间内，将被移除的变身的数值与效果应用至你的攻击。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "010704b",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

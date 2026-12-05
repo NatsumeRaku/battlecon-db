@@ -7,7 +7,7 @@
  "series_zh": "街霸6",
  "series_full": "Street Fighter 6",
  "series_full_zh": "街头霸王6",
- "flavor": "",
+ "mechanic_summary": "Luke has up to 3 Charge counters, starting at 0. At Reveal, he may charge: his attacks have -2 Priority this beat. At End, Regain 1 Charge. Limited Ante: spend 1 Charge for +2 Power. With 2+ Charge, Sand Blast gains +1 Range.",
  "effects": [
   {
    "timing": "Setup",
@@ -35,6 +35,5 @@
    "text": "支付 1 蓄力：<i-sb>+2 威力</i-sb>。"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Luke has up to 3 Charge counters, starting at 0. At Reveal, he may charge: his attacks have -2 Priority this beat. At End, Regain 1 Charge. Limited Ante: spend 1 Charge for +2 Power. With 2+ Charge, Sand Blast gains +1 Range."
+ "source": "DIY"
 }

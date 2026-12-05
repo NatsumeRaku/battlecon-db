@@ -7,6 +7,7 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
+ "mechanic_summary": "Anath has 4 Forms, called Aspects. Each one gives her a powerful boon with specific drawbacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "当面相位于你的弃牌堆中时，它处于未激活状态且无法被激活。放入供给区的面相处于未激活状态。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Anath has 4 Forms, called Aspects. Each one gives her a powerful boon with specific drawbacks."
+ "source": "Official Card (TTS Mod)"
 }

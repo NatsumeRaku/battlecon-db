@@ -8,18 +8,15 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "DAMAGE CONTROL",
- "unique_ability_zh": "损害管制",
- "special_mechanic": "Danger Level/Code Yellow",
- "special_mechanic_zh": "危险等级/黄色代码",
  "full_name": "Amon Elcela",
  "full_name_zh": "阿蒙·埃尔塞拉",
  "title": "Containment Specialist",
  "title_zh": "遏制专家",
+ "stats": {},
+ "special_mechanic": "Danger Level/Code Yellow",
+ "special_mechanic_zh": "危险等级/黄色代码",
+ "unique_ability": "DAMAGE CONTROL",
+ "unique_ability_zh": "损害管制",
  "component_list": [
   "040101b",
   "040104",
@@ -35,5 +32,7 @@
   "040113",
   "040114",
   "040199"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

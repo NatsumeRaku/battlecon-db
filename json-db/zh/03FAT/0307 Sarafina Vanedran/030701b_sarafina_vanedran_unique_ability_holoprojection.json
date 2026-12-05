@@ -7,7 +7,7 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "flavor": "",
+ "mechanic_summary": "Sarafina has a Projection Marker. She uses this marker to quickly reposition around the arena during the ante phase, mixing up her positioning to baffle opponents.",
  "effects": [
   {
    "timing": "Setup",
@@ -29,6 +29,5 @@
    "text": "<i-sb>投影</i-sb> X：将<i-sb>投影</i-sb>放置在距离 X 的一格（任一方向）。"
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Sarafina has a Projection Marker. She uses this marker to quickly reposition around the arena during the ante phase, mixing up her positioning to baffle opponents."
+ "source": "Pending Verification"
 }

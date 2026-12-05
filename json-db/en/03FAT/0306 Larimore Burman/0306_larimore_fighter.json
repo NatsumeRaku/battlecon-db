@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Firepower",
- "special_mechanic": "Firepower/Charge",
  "full_name": "Larimore Burman",
  "title": "Warmage",
+ "stats": {},
+ "special_mechanic": "Firepower/Charge",
+ "unique_ability": "Firepower",
  "component_list": [
   "030601b",
   "030604",
@@ -27,5 +24,7 @@
   "030682",
   "030698",
   "030699"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

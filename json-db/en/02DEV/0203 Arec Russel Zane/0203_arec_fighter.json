@@ -4,15 +4,11 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "\"You're about to be out-voted!\"",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Subtle Influence",
- "mechanic_summary": "",
- "special_mechanic": "Influence/Fear/Hesitation/Mercy/Determination",
  "full_name": "Arec Russel Zane",
  "title": "Prodigal Sorcerer",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Influence/Fear/Hesitation/Mercy/Determination",
+ "unique_ability": "Subtle Influence",
+ "flavor": "\"You're about to be out-voted!\"",
  "component_list": [
   "020301b",
   "020304",
@@ -31,5 +27,6 @@
   "020397",
   "020398",
   "020399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

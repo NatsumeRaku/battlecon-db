@@ -8,16 +8,14 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Gale Force",
- "unique_ability_zh": "疾风",
- "special_mechanic": "Wyndhal",
- "special_mechanic_zh": "温德尔",
  "full_name": "Claus & Wyndhal",
  "full_name_zh": "克劳斯与温德尔",
  "title": "Guardians of Autumn",
  "title_zh": "秋之守护者",
+ "special_mechanic": "Wyndhal",
+ "special_mechanic_zh": "温德尔",
+ "unique_ability": "Gale Force",
+ "unique_ability_zh": "疾风",
  "component_list": [
   "070301b",
   "070304",
@@ -29,5 +27,6 @@
   "070309",
   "070310",
   "070399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

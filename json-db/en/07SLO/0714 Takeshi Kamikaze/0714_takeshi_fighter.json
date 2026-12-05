@@ -4,14 +4,12 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "ARMED TO THE TEETH",
- "special_mechanic": "Weapon",
  "full_name": "Takeshi Kamikaze",
  "title": "Weapon Summoner",
- "fighting_styles": "Tinkerer",
  "level": "Intermediate",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Weapon",
+ "unique_ability": "ARMED TO THE TEETH",
  "component_list": [
   "071401b",
   "071405",
@@ -32,5 +30,6 @@
   "071419",
   "071480",
   "071499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

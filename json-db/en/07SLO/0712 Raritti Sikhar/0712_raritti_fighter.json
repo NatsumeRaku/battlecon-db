@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Heart of the Cards",
- "special_mechanic": "Fate/Flip Trigger",
  "full_name": "Raritti Sikhar",
  "title": "Cartomancer",
+ "special_mechanic": "Fate/Flip Trigger",
+ "unique_ability": "Heart of the Cards",
  "component_list": [
   "071201b",
   "071204",
@@ -31,5 +29,6 @@
   "071219",
   "071220",
   "071299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

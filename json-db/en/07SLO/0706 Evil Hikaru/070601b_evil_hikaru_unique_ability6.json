@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Evil Hikaru's Evil Elements provide penalty effects to the Opponent when anted. He gets stronger without these tokens, SO he should balance using them and regaining them.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<i-sb>Evil Water</i-sb>: Gain \"Start: Advance 1.\" <i-sb>Evil Earth</i-sb>: <i-sb>-2 Guard</i-sb> (treat negative Guard as 0). <i-sb>Evil Wind</i-sb>: <i-sb>-1 Priority</i-sb>. <i-sb>Evil Fire</i-sb>: <i-sb>-1 Power</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Evil Hikaru's Evil Elements provide penalty effects to the Opponent when anted. He gets stronger without these tokens, SO he should balance using them and regaining them."
+ "source": "Official Card (TTS Mod)"
 }

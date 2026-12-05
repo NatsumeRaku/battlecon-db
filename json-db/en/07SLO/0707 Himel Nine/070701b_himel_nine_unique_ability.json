@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Himel has powerful armor which reduces incoming damage. In order to target his weak points, opponents must wait for Himel to move, or must maneuver behind him.",
  "flavor": "SO GOOD.",
  "effects": [
   {
@@ -13,6 +14,5 @@
    "text": "<b>Setup:</b> You are <i-sb>Invincible</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Himel has powerful armor which reduces incoming damage. In order to target his weak points, opponents must wait for Himel to move, or must maneuver behind him."
+ "source": "Official Card (TTS Mod)"
 }

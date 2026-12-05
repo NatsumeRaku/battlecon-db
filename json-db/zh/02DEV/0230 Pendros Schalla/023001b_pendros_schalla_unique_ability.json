@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +29,5 @@
    "optional": true
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step."
+ "source": "Pending Verification"
 }

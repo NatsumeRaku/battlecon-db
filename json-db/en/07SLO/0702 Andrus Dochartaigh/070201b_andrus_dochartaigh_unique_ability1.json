@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<gy-b>Recycle:</gy-b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair."
+ "source": "Official Card (TTS Mod)"
 }

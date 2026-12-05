@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Hikaru has 4 distinct Element Tokens. He can use these for different effects and gain them back over the course of the duel. Use them to power up his attacks at the right time.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +26,5 @@
    "text": "· Fire: <i-sb>+3 Power</i-sb>. Earth: <b>Armor 3</b> · Water: <i-sb>-1~+1 Range</i-sb>. Wind: <i-sb>+2 Priority</i-sb>"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Hikaru has 4 distinct Element Tokens. He can use these for different effects and gain them back over the course of the duel. Use them to power up his attacks at the right time."
+ "source": "Official Card (TTS Mod)"
 }

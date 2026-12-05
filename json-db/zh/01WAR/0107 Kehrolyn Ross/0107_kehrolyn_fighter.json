@@ -8,19 +8,14 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shapeshifting",
- "unique_ability_zh": "变形",
- "mechanic_summary": "",
- "special_mechanic": "Morph/Whiplash/Mutated/Blades/Exoskeleton/Switch",
- "special_mechanic_zh": "变身/鞭笞/变异体/利刃/重铠/变招",
  "full_name": "Kehrolyn Ross",
  "full_name_zh": "凯罗琳·罗斯",
  "title": "Shapeshifter",
  "title_zh": "变形者",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Morph/Whiplash/Mutated/Blades/Exoskeleton/Switch",
+ "special_mechanic_zh": "变身/鞭笞/变异体/利刃/重铠/变招",
+ "unique_ability": "Shapeshifting",
+ "unique_ability_zh": "变形",
  "component_list": [
   "010701b",
   "010704",
@@ -39,5 +34,6 @@
   "010716",
   "010780",
   "010799"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Gerard has 10 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<g-b>End:</g-b> Regain <i-sb>1 Gold</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Gerard has 10 Gold Counters and 8 distinct Mercenary Cards. He gains Gold throughout the duel, and can spend it to hire these Mercenaries. Each one provides additional effects for the rest of the duel."
+ "source": "Official Card (TTS Mod)"
 }

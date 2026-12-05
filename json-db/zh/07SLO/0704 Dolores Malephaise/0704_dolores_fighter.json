@@ -8,16 +8,14 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Unfurl the Wings",
- "unique_ability_zh": "解缚之翼",
- "special_mechanic": "Wings/Depleted",
- "special_mechanic_zh": "翼/耗尽",
  "full_name": "Dolores Malephaise",
  "full_name_zh": "多洛蕾丝·玛勒菲斯",
  "title": "Mother of Monsters",
  "title_zh": "群魔之母",
+ "special_mechanic": "Wings/Depleted",
+ "special_mechanic_zh": "翼/耗尽",
+ "unique_ability": "Unfurl the Wings",
+ "unique_ability_zh": "解缚之翼",
  "component_list": [
   "070401b",
   "070404",
@@ -31,5 +29,6 @@
   "070480",
   "070498",
   "070499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

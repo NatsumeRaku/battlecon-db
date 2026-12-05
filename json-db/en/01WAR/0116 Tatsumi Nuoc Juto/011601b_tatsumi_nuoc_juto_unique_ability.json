@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning.",
  "effects": [
   {
    "timing": "Setup",
@@ -32,6 +32,5 @@
    "text": "(In Multiplayer, it is possible that <i-sb>Juto</i-sb> may provide multiple bonuses simultaneously.)"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning."
+ "source": "Official Card (TTS Mod)"
 }

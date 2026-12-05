@@ -8,17 +8,16 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "「我绝不动摇。」",
- "source": "Official Card (Scan)",
- "unique_ability": "Threat Level",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Threat",
  "full_name": "Cesar Grist",
  "title": "Reliquary Hunter",
  "title_zh": "圣柜猎人",
- "fighting_styles": "Slugger",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Threat",
+ "unique_ability": "Threat Level",
+ "mechanic_summary": "[blank]",
+ "flavor": "「我绝不动摇。」",
  "component_list": [
   "020701b",
   "020704",
@@ -35,5 +34,6 @@
   "020781",
   "020798",
   "020799"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

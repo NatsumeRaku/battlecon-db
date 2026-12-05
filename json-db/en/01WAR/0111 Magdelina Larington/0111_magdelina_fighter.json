@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Divine Conduit",
- "mechanic_summary": "",
- "special_mechanic": "Trance",
  "full_name": "Magdelina Larington",
  "title": "Battle Channeler",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Trance",
+ "unique_ability": "Divine Conduit",
  "component_list": [
   "011101b",
   "011104",
@@ -30,5 +26,6 @@
   "011116",
   "011198",
   "011199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

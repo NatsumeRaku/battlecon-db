@@ -7,7 +7,7 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "flavor": "",
+ "mechanic_summary": "Jager has 4 Signature Moves. 2 These powerful attacks are represented by a single card each. Each can be used once per duel.",
  "effects": [
   {
    "timing": "Setup",
@@ -29,6 +29,5 @@
    "text": "<gy-b>循环：</gy-b>若你打出过招牌招式，将其移除，并如同正常打出一般面朝上循环你的攻击组合。"
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Jager has 4 Signature Moves. 2 These powerful attacks are represented by a single card each. Each can be used once per duel."
+ "source": "Pending Verification"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "mechanic_summary": "Cionaodh has a Motorcycle Marker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +27,5 @@
    "background": "Orange Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Cionaodh has a Motorcycle Marker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility."
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "mechanic_summary": "Kora has 3 Thorn Counters. When she hits an opponent, she gains a Thorn which deals damage over time. The opponent can remove her thorns, but at a cost to their hand.",
  "effects": [
   {
    "timing": "Setup",
@@ -30,6 +31,5 @@
    "text": "<r-b>Hit:</r-b> Regain a <i-sb>Thorn</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kora has 3 Thorn Counters. When she hits an opponent, she gains a Thorn which deals damage over time. The opponent can remove her thorns, but at a cost to their hand."
+ "source": "Official Card (TTS Mod)"
 }

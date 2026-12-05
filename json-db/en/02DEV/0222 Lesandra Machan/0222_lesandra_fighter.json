@@ -4,17 +4,11 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Blood Pact",
- "mechanic_summary": "",
- "special_mechanic": "Familiars/Blood",
  "full_name": "Lesandra Machan",
  "title": "Apprentice Summoner",
- "fighting_styles": "",
- "level": "",
+ "stats": {},
+ "special_mechanic": "Familiars/Blood",
+ "unique_ability": "Blood Pact",
  "component_list": [
   "022201b",
   "022204",
@@ -32,5 +26,7 @@
   "022215",
   "022280",
   "022299"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

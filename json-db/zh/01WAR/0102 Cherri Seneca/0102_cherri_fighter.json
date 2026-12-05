@@ -8,19 +8,18 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Nightmarish Visions",
- "unique_ability_zh": "梦魇幻景",
- "mechanic_summary": "Cherri has an Insight Token. She can ante it to force a Clash; she regains it by clashing or taking 3+ damage in a beat.",
- "special_mechanic": "Insight",
- "special_mechanic_zh": "洞察",
  "full_name": "Cherri Seneca",
  "full_name_zh": "雪莉·塞内卡",
  "title": "Dreamwalker",
  "title_zh": "梦行者",
- "fighting_styles": "Disruptor",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Insight",
+ "special_mechanic_zh": "洞察",
+ "unique_ability": "Nightmarish Visions",
+ "unique_ability_zh": "梦魇幻景",
+ "mechanic_summary": "Cherri has an Insight Token. She can ante it to force a Clash; she regains it by clashing or taking 3+ damage in a beat.",
  "component_list": [
   "010201b",
   "010204",
@@ -34,5 +33,6 @@
   "010280",
   "010298",
   "010299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

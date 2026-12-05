@@ -8,15 +8,14 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "EBBING TIDE",
- "unique_ability_zh": "退潮",
- "special_mechanic": "Ice/Steam",
- "special_mechanic_zh": "冰/蒸汽",
  "full_name": "Dravil Coldwater",
  "full_name_zh": "德拉维尔·寒水",
  "title": "Chronicler from the North",
  "title_zh": "北方编年史家",
+ "special_mechanic": "Ice/Steam",
+ "special_mechanic_zh": "冰/蒸汽",
+ "unique_ability": "EBBING TIDE",
+ "unique_ability_zh": "退潮",
  "component_list": [
   "040501b",
   "040504",
@@ -30,5 +29,6 @@
   "040597",
   "040598",
   "040599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

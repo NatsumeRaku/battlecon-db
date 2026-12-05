@@ -4,17 +4,13 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Band of Brigands",
- "mechanic_summary": "",
- "special_mechanic": "Gold/Mercenary",
  "full_name": "Gerard Matranga",
  "title": "The Mercenary King",
- "fighting_styles": "Tinkerer",
+ "stats": {},
  "level": "Intermediate",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Gold/Mercenary",
+ "unique_ability": "Band of Brigands",
  "component_list": [
   "021501b",
   "021504",
@@ -36,5 +32,7 @@
   "021597",
   "021598",
   "021599"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

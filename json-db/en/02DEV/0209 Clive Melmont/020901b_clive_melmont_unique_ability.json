@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Clive has 8 distinct Module Cards. These provide additional stats and triggers to his attacks while they are active. When he is stunned, he loses all active Modules permanently.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +27,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Clive has 8 distinct Module Cards. These provide additional stats and triggers to his attacks while they are active. When he is stunned, he loses all active Modules permanently."
+ "source": "Official Card (TTS Mod)"
 }

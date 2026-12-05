@@ -8,17 +8,15 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Official Card (Scan)",
- "unique_ability": "[blank]",
- "mechanic_summary": "",
- "special_mechanic": "Energy",
  "full_name": "Endrbyt",
  "full_name_zh": "安德伯特",
  "title": "The Collector",
  "title_zh": "收藏家",
- "fighting_styles": "Tinkerer",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Energy",
+ "unique_ability": "[blank]",
  "component_list": [
   "021201b",
   "021205",
@@ -49,5 +47,6 @@
   "021280",
   "021298",
   "021299"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

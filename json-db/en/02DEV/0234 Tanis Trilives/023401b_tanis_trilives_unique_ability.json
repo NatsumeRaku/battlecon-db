@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "",
+ "mechanic_summary": "Tanis has 3 distinct Puppet Markers. She possesses these puppets to fight, jumping between them each beat.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +31,5 @@
    "text": "E"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Tanis has 3 distinct Puppet Markers. She possesses these puppets to fight, jumping between them each beat."
+ "source": "Official Card (TTS Mod)"
 }

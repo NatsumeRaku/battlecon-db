@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Lucida has 4 double-sided Rend/Consume Tokens. When she hits the opponent, she gains a Rend Token, which automatically applies its effects next beat. The Rend Token then becomes an Ingest Token, which can be used on a future turn to empower Lucida.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<r-b>命中：</r-b>回收 1 个撕裂指示物。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Lucida has 4 double-sided Rend/Consume Tokens. When she hits the opponent, she gains a Rend Token, which automatically applies its effects next beat. The Rend Token then becomes an Ingest Token, which can be used on a future turn to empower Lucida."
+ "source": "Official Card (TTS Mod)"
 }

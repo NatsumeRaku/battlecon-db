@@ -7,6 +7,7 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
+ "mechanic_summary": "Iri has 3 distinct Facades, which have various bonuses she can apply to her attacks while they're active. By changing Facades, she gains a Transform power. By remaining in one Facade, she can use an alternative Stabilize power.",
  "effects": [
   {
    "timing": "Setup",
@@ -21,6 +22,5 @@
    "text": "<o-b>限定投注：</o-b>选择一项：<br>• 变为你选择的 1 种<i-sb>表相</i-sb>，并应用该<i-sb>表相</i-sb>的<i-sb>转化</i-sb>（<i>你不能变为当前<i-sb>表相</i-sb></i>）。<br>• 应用你的<i-sb>表相</i-sb>的<i-sb>稳定</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Iri has 3 distinct Facades, which have various bonuses she can apply to her attacks while they're active. By changing Facades, she gains a Transform power. By remaining in one Facade, she can use an alternative Stabilize power."
+ "source": "Official Card (TTS Mod)"
 }

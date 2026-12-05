@@ -8,8 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "crest": "<star8-beta>",
- "alpha": "<star8-alpha>",
- "beta": "<star8-beta>",
  "stats": {
   "range": 3,
   "power": 1,
@@ -29,5 +27,7 @@
   "side": "back",
   "id": "070404"
  },
- "source": "Official Card (TTS Mod)"
+ "source": "Official Card (TTS Mod)",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>"
 }

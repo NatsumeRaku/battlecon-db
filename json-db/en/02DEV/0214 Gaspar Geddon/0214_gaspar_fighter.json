@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Realities Lost",
- "mechanic_summary": "",
- "special_mechanic": "Duplicated/Clone",
  "full_name": "Gaspar Geddon",
- "title": "",
- "fighting_styles": "Disruptor",
  "level": "Advanced",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Duplicated/Clone",
+ "unique_ability": "Realities Lost",
  "component_list": [
   "021401b",
   "021404",
@@ -26,5 +23,6 @@
   "021412",
   "021498",
   "021499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

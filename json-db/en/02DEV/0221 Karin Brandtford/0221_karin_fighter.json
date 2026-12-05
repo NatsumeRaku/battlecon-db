@@ -4,17 +4,11 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Hunting Pack",
- "mechanic_summary": "",
- "special_mechanic": "Jager",
  "full_name": "Karin Brandtford",
  "title": "Werewolf & Twin",
- "fighting_styles": "",
- "level": "",
+ "stats": {},
+ "special_mechanic": "Jager",
+ "unique_ability": "Hunting Pack",
  "component_list": [
   "022101b",
   "022104",
@@ -27,5 +21,7 @@
   "022110",
   "022198",
   "022199"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

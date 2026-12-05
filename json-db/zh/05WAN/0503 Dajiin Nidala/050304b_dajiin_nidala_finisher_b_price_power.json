@@ -8,8 +8,6 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "crest": "<star8-beta>",
- "alpha": "<star8-alpha>",
- "beta": "<star8-beta>",
  "stats": {
   "range": "N/A",
   "power": "N/A",
@@ -35,5 +33,7 @@
   "side": "back",
   "id": "050304"
  },
- "source": "Official Card (TTS Mod)"
+ "source": "Official Card (TTS Mod)",
+ "alpha": "<star8-alpha>",
+ "beta": "<star8-beta>"
 }

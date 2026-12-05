@@ -8,15 +8,14 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "DIPSOMANIA",
- "unique_ability_zh": "酗酒癖",
- "special_mechanic": "Drink",
- "special_mechanic_zh": "饮料牌",
  "full_name": "Dareios Kuel",
  "full_name_zh": "达雷俄斯·库尔",
  "title": "Wandering Brewmaster",
  "title_zh": "流浪酿酒大师",
+ "special_mechanic": "Drink",
+ "special_mechanic_zh": "饮料牌",
+ "unique_ability": "DIPSOMANIA",
+ "unique_ability_zh": "酗酒癖",
  "component_list": [
   "040401b",
   "040404",
@@ -33,5 +32,6 @@
   "040414",
   "040415",
   "040499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

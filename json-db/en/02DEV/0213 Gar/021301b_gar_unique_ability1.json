@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Gar has 7 Unique Bases, which she uses instead of the Standard Bases.",
  "effects": [
   {
    "timing": "Setup",
@@ -19,6 +20,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Gar has 7 Unique Bases, which she uses instead of the Standard Bases."
+ "source": "Official Card (TTS Mod)"
 }

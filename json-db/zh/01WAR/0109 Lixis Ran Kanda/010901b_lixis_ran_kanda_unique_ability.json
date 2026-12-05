@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Lixis can discard Bases from the Opponent's hand when she hits them, limiting their options on future beats.",
  "effects": [
   {
    "timing": "Setup",
@@ -22,6 +22,5 @@
    "text": "<r-b>命中：</r-b>对手弃置 1 张招式。（被弃置的牌在循环时与对手的攻击组合一同进入弃牌堆。）"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Lixis can discard Bases from the Opponent's hand when she hits them, limiting their options on future beats."
+ "source": "Official Card (TTS Mod)"
 }

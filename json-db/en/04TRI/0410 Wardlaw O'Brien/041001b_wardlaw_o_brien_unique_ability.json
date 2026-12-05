@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "TRI",
  "series_full": "Trials of Indines",
+ "mechanic_summary": "Wardlaw gains various bonuses from the edge of the Arena, flinging opponents around and using the wall to enhance his Priority.",
  "effects": [
   {
    "timing": "Setup",
@@ -30,6 +31,5 @@
    "text": "<gy-b>Reveal, you are on n an e edge of the arena:</gy-b> <i-sb>+2 Priority</i-sb> and \"Before: Advance 1\"."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Wardlaw gains various bonuses from the edge of the Arena, flinging opponents around and using the wall to enhance his Priority."
+ "source": "Official Card (TTS Mod)"
 }

@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -29,6 +29,5 @@
    "text": "<g-b>结束，对手弃牌堆 1 中的 1 张招式与你攻击的招式同名：</g-b>回收<i-sb>镜</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks."
+ "source": "Official Card (TTS Mod)"
 }

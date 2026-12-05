@@ -7,9 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "crest": "",
  "stats": {},
- "blood_cost": 4,
  "flavor": "「风之仆从，听我号令，展翅高飞！」",
  "effects": [
   {
@@ -25,5 +23,6 @@
    "text": "<o-b>投注：</o-b>弃置此牌,前进或后退 1-2。"
   }
  ],
- "source": "Official Card (Scan)"
+ "source": "Official Card (Scan)",
+ "blood_cost": 4
 }

@@ -4,9 +4,7 @@
  "category": "Familiar Card",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "crest": "",
  "stats": {},
- "blood_cost": 4,
  "flavor": "Servant of the winds, take wing at my command!",
  "effects": [
   {
@@ -22,5 +20,6 @@
    "text": "<o-b>Ante:</o-b> Trash this to Advance or Retreat 1-2."
   }
  ],
- "source": "Official Card (TTS Mod)"
+ "source": "Official Card (TTS Mod)",
+ "blood_cost": 4
 }

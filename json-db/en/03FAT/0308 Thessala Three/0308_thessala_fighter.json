@@ -4,13 +4,10 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Continuous Evolution",
- "special_mechanic": "Tracker/Traits",
  "title": "Special Operative",
+ "stats": {},
+ "special_mechanic": "Tracker/Traits",
+ "unique_ability": "Continuous Evolution",
  "component_list": [
   "030801b",
   "030804",
@@ -27,5 +24,7 @@
   "030814",
   "030898",
   "030899"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,7 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "origin_crest": "<yellow-hexagon>",
- "produced_by": "071007",
  "stats": {
   "power": "+1"
  },
@@ -20,7 +19,8 @@
    "text": "（下回合你获得 +1 威力。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071007",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

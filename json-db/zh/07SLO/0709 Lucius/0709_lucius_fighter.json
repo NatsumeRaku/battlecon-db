@@ -8,16 +8,14 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Chained Strength",
- "unique_ability_zh": "锁链之力",
- "special_mechanic": "Shackle",
- "special_mechanic_zh": "灵铐",
  "full_name": "Lucius",
  "full_name_zh": "卢修斯",
  "title": "The Trickster",
  "title_zh": "诡术师",
+ "special_mechanic": "Shackle",
+ "special_mechanic_zh": "灵铐",
+ "unique_ability": "Chained Strength",
+ "unique_ability_zh": "锁链之力",
  "component_list": [
   "070901b",
   "070904",
@@ -32,5 +30,6 @@
   "070912",
   "070913",
   "070999"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

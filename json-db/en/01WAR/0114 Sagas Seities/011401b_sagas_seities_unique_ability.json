@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +26,5 @@
    "text": "<g-b>End, a Base in the Opponent's Discard Pile 1 has the same name as your attack's Base:</g-b> Regain <i-sb>Mirror</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks."
+ "source": "Official Card (TTS Mod)"
 }

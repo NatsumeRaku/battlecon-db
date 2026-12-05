@@ -4,17 +4,11 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Planar Overlay",
- "mechanic_summary": "",
- "special_mechanic": "Plane/Growth/Rift",
  "full_name": "Iaxus the Shattered",
  "title": "The Ancient of the Gate",
- "fighting_styles": "",
- "level": "",
+ "stats": {},
+ "special_mechanic": "Plane/Growth/Rift",
+ "unique_ability": "Planar Overlay",
  "component_list": [
   "021701b",
   "021704",
@@ -32,5 +26,7 @@
   "021715",
   "021798",
   "021799"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

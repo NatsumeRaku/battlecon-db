@@ -5,7 +5,6 @@
  "series": "WAN",
  "series_full": "Wanderers of Indines",
  "origin_crest": "<green-tri-down>",
- "produced_by": "050208",
  "stats": {
   "power": "+2",
   "priority": "+1"
@@ -18,7 +17,8 @@
    "text": "(If you reveal the named Style next beat, you have +2 Power and +1 Priority)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "050208",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

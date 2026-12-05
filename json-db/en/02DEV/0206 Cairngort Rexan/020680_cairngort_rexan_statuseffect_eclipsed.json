@@ -5,7 +5,6 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "origin_crest": "<star8-beta>",
- "produced_by": "020604b",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "020604b",
  "target": "opponent",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

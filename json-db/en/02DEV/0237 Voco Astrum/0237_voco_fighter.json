@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "[blank]",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Everyone Together Now!",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Zombie/Chorus/Playing Solo",
  "full_name": "Voco Astrum",
  "title": "Evil Overlord?",
- "fighting_styles": "Tactician",
  "level": "Intermediate",
+ "fighting_styles": "Tactician",
+ "special_mechanic": "Zombie/Chorus/Playing Solo",
+ "unique_ability": "Everyone Together Now!",
+ "mechanic_summary": "[blank]",
+ "flavor": "[blank]",
  "component_list": [
   "023701b",
   "023704",
@@ -27,5 +26,6 @@
   "023711b",
   "023798",
   "023799"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

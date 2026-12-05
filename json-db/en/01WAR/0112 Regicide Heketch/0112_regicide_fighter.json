@@ -4,14 +4,13 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shadowstep",
- "mechanic_summary": "Heketch has a Shadowstep Token. He can ante it for +3 Priority and a teleport adjacent to the Opponent; he regains it at End while at Range 3+.",
- "special_mechanic": "Shadowstep",
  "full_name": "Regicide Heketch",
  "title": "Imperial Assassin",
- "fighting_styles": "Disruptor",
  "level": "Intermediate",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Shadowstep",
+ "unique_ability": "Shadowstep",
+ "mechanic_summary": "Heketch has a Shadowstep Token. He can ante it for +3 Priority and a teleport adjacent to the Opponent; he regains it at End while at Range 3+.",
  "component_list": [
   "011201b",
   "011204",
@@ -26,5 +25,6 @@
   "011281",
   "011298",
   "011299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

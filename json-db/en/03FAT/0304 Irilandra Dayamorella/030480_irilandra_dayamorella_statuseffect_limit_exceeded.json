@@ -5,7 +5,6 @@
  "series": "FAT",
  "series_full": "Fate of Indines",
  "origin_crest": "<star8-alpha>",
- "produced_by": "030404",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(For the rest of the duel, gain \"Reveal: Apply your Facade's Exceed to your attack.\")"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "030404",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

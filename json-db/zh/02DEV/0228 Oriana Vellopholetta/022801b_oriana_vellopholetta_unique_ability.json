@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Oriana has Magic Counters. These have no inherent effect, but using them is a requirement for many triggers on her cards.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +29,5 @@
    "text": "<r-b>命中：</r-b>回收<i-sb>2 魔力</i-sb>。"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Oriana has Magic Counters. These have no inherent effect, but using them is a requirement for many triggers on her cards."
+ "source": "Official Card (Scan)"
 }

@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "REGULATION LIMITER",
- "special_mechanic": "Geas/Conviction",
  "full_name": "Feylana Chorgitz",
  "title": "Regulamancer",
+ "special_mechanic": "Geas/Conviction",
+ "unique_ability": "REGULATION LIMITER",
  "component_list": [
   "050401b",
   "050404",
@@ -22,5 +21,6 @@
   "050411",
   "050498",
   "050499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits.",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "<g-b>结束：</g-b>若你受到伤害，通过激活此顺序中的下一个等级来提升你的危险等级（白色 → 绿色 > 黄色 > 红色）。否则，通过激活此顺序中的下一个等级来降低你的危险等级（红色 → 黄色 > 绿色 > 白色）。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits."
+ "source": "Official Card (TTS Mod)"
 }

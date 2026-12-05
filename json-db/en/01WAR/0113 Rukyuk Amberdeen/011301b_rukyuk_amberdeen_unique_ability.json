@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Rukyuk has 6 Ammo Tokens that give him different benefits on his attacks. He must use Ammo to hit with his attacks, so he must be careful when he uses which Ammo.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +26,5 @@
    "text": "<bl-b>Before, Ammo not anted:</bl-b> This attack does not hit."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Rukyuk has 6 Ammo Tokens that give him different benefits on his attacks. He must use Ammo to hit with his attacks, so he must be careful when he uses which Ammo."
+ "source": "Official Card (TTS Mod)"
 }

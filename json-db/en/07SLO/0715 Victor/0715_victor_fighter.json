@@ -4,13 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Inner Fears",
- "special_mechanic": "Suggestion",
  "title": "Master of Terror",
+ "stats": {},
+ "special_mechanic": "Suggestion",
+ "unique_ability": "Inner Fears",
  "component_list": [
   "071501b",
   "071504",
@@ -29,5 +26,7 @@
   "071516b",
   "071580",
   "071599"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

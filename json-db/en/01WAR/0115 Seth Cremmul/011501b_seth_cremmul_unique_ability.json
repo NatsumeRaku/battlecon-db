@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly.",
  "effects": [
   {
    "timing": "Ante (Limited)",
@@ -26,6 +26,5 @@
    "text": "<gy-b>Reveal, Foresight:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>. Lose these bonuses if the Opponent's attack is replaced with a Finisher."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly."
+ "source": "Official Card (TTS Mod)"
 }

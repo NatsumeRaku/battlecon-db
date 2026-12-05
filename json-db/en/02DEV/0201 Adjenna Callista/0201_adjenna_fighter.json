@@ -4,15 +4,13 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "\"Join my collection, mortal...\"",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Crystal Gaze",
- "mechanic_summary": "",
- "special_mechanic": "Petrify",
  "full_name": "Adjenna Callista",
  "title": "Queen of the Dragons",
- "fighting_styles": "Mage",
  "level": "Intermediate",
+ "fighting_styles": "Mage",
+ "special_mechanic": "Petrify",
+ "unique_ability": "Crystal Gaze",
+ "flavor": "\"Join my collection, mortal...\"",
  "component_list": [
   "020101b",
   "020104",
@@ -25,5 +23,6 @@
   "020110",
   "020198",
   "020199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

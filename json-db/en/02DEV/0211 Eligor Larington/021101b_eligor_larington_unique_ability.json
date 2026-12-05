@@ -1,9 +1,10 @@
 {
  "id": "021101b",
- "name": "",
+ "name": "[blank]",
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Eligor has 5 Vengeance Tokens. He gains these tokens when taking damage, and uses them to increase his Guard. Retaliate effectively to recharge Vengeance while landing powerful attacks against the opponent.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +27,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Eligor has 5 Vengeance Tokens. He gains these tokens when taking damage, and uses them to increase his Guard. Retaliate effectively to recharge Vengeance while landing powerful attacks against the opponent."
+ "source": "Pending Verification"
 }

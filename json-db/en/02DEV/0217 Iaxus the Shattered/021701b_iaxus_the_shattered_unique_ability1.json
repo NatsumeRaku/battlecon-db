@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<g-b>End:</g-b> If all Planes are trashed, you are defeated."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes."
+ "source": "Official Card (TTS Mod)"
 }

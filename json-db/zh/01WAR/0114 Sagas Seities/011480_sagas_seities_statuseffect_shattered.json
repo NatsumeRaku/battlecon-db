@@ -8,7 +8,6 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "origin_crest": "<yellow-hexagon>",
- "produced_by": "011407",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（下回合，无视韧性。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "011407",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

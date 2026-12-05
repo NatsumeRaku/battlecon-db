@@ -4,14 +4,13 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Pending Verification",
- "unique_ability": "Chaos Magic",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Magic/Chaos",
  "full_name": "Oriana Vellopholetta",
  "title": "Astral Conqueror",
- "fighting_styles": "Mage",
  "level": "Novice",
+ "fighting_styles": "Mage",
+ "special_mechanic": "Magic/Chaos",
+ "unique_ability": "Chaos Magic",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "022801b",
   "022806",
@@ -25,5 +24,6 @@
   "022897",
   "022898",
   "022899"
- ]
+ ],
+ "source": "Pending Verification"
 }

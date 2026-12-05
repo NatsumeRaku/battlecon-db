@@ -8,19 +8,18 @@
  "series_zh": "街霸6",
  "series_full": "Street Fighter 6",
  "series_full_zh": "街头霸王6",
- "source": "DIY",
- "unique_ability": "Charged Fist",
- "unique_ability_zh": "蓄拳",
- "mechanic_summary": "Luke has up to 3 Charge counters and starts with 0. At Reveal, he can gain 1 Charge: his attacks have -2 Priority this beat. At End, he Regains 1 Charge. He can Limited Ante to spend 1 Charge for +2 Power. With 2+ Charge, Sand Blast gains +1 Range.",
- "special_mechanic": "Charge",
- "special_mechanic_zh": "蓄拳",
  "full_name": "Luke",
  "full_name_zh": "卢克",
  "title": "Hot-Blooded Instructor",
  "title_zh": "热血教官",
- "fighting_styles": "Slugger",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Charge",
+ "special_mechanic_zh": "蓄拳",
+ "unique_ability": "Charged Fist",
+ "unique_ability_zh": "蓄拳",
+ "mechanic_summary": "Luke has up to 3 Charge counters and starts with 0. At Reveal, he can gain 1 Charge: his attacks have -2 Priority this beat. At End, he Regains 1 Charge. He can Limited Ante to spend 1 Charge for +2 Power. With 2+ Charge, Sand Blast gains +1 Range.",
  "component_list": [
   "230101b",
   "230104",
@@ -31,5 +30,6 @@
   "230108",
   "230109",
   "230110"
- ]
+ ],
+ "source": "DIY"
 }

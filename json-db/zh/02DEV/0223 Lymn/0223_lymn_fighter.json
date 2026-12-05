@@ -8,19 +8,15 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Official Card (Scan)",
- "unique_ability": "Dreamscape Madness",
- "unique_ability_zh": "疯梦狂域",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Disparity",
- "special_mechanic_zh": "差异",
  "full_name": "Lymn",
  "full_name_zh": "灵牧",
  "title": "Dream Within a Dream",
  "title_zh": "梦中之梦",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Disparity",
+ "special_mechanic_zh": "差异",
+ "unique_ability": "Dreamscape Madness",
+ "unique_ability_zh": "疯梦狂域",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "022301b",
   "022304",
@@ -33,5 +29,6 @@
   "022310",
   "022380",
   "022399"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

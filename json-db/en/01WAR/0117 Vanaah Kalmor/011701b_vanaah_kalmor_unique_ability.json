@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Vanaah has a Divinity Token she can use to gain extra Power and Priority. This Token returns periodically, and can be used many times throughout a duel.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +26,5 @@
    "text": "<gy-b>Recycle:</gy-b> Regain any <i-sb>Divinity</i-sb> in Discard Pile 2. Put any <i-sb>Divinity</i-sb> in Discard Pile 1 into Discard Pile 2. Put any <i-sb>Divinity</i-sb> depleted this beat into Discard Pile 1."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Vanaah has a Divinity Token she can use to gain extra Power and Priority. This Token returns periodically, and can be used many times throughout a duel."
+ "source": "Official Card (TTS Mod)"
 }

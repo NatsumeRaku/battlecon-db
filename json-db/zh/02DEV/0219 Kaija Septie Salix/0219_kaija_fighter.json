@@ -8,16 +8,15 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Official Card (Scan)",
- "unique_ability": "Infestation",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Insect",
  "full_name": "Kaija Septie Salix",
  "title": "Forest Guardian",
  "title_zh": "森之卫士",
- "fighting_styles": "Brawler",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Insect",
+ "unique_ability": "Infestation",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "021901b",
   "021904",
@@ -30,5 +29,6 @@
   "021910",
   "021998",
   "021999"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

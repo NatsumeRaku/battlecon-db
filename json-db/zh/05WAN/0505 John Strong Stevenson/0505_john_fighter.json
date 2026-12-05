@@ -8,15 +8,14 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "MARRIJANI CURSE",
- "unique_ability_zh": "马里亚尼诅咒",
- "special_mechanic": "Stoneskin",
- "special_mechanic_zh": "石肤",
  "full_name": "John Strong Stevenson",
  "full_name_zh": "约翰·斯特朗·史蒂文森",
  "title": "Adventurer, Explorer, Scholar",
  "title_zh": "冒险家、探险家、学者",
+ "special_mechanic": "Stoneskin",
+ "special_mechanic_zh": "石肤",
+ "unique_ability": "MARRIJANI CURSE",
+ "unique_ability_zh": "马里亚尼诅咒",
  "component_list": [
   "050501b",
   "050504",
@@ -31,5 +30,6 @@
   "050581",
   "050598",
   "050599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

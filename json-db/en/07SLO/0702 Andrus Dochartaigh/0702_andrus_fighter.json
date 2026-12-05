@@ -4,16 +4,13 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Twin Blades",
- "special_mechanic": "Blade/Rimehazard/Demonclaw",
  "full_name": "Andrus Dochartaigh",
  "title": "Royal Bodyguard",
- "fighting_styles": "Brawler",
+ "stats": {},
  "level": "Novice",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Blade/Rimehazard/Demonclaw",
+ "unique_ability": "Twin Blades",
  "component_list": [
   "070201b",
   "070204",
@@ -28,5 +25,7 @@
   "070297",
   "070298",
   "070299"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,20 +8,16 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "\"I can't stop here.\"",
- "source": "Official Card (Scan)",
- "unique_ability": "Powersuit",
- "unique_ability_zh": "",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Stim/Rush/Sustain",
- "special_mechanic_zh": "",
  "full_name": "Clinhyde Eight",
- "full_name_zh": "",
  "title": "Special Operative",
  "title_zh": "特工",
- "fighting_styles": "Disruptor",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Stim/Rush/Sustain",
+ "unique_ability": "Powersuit",
+ "mechanic_summary": "[blank]",
+ "flavor": "\"I can't stop here.\"",
  "component_list": [
   "020801b",
   "020804",
@@ -38,5 +34,6 @@
   "020880",
   "020881",
   "020899"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

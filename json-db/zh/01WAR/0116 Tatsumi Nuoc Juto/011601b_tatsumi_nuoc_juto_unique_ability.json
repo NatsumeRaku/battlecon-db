@@ -7,7 +7,7 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "flavor": "",
+ "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning.",
  "effects": [
   {
    "timing": "Setup",
@@ -35,6 +35,5 @@
    "text": "（在多人模式中，<i-sb>朱托</i-sb>可能同时提供多项强化。）"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning."
+ "source": "Official Card (TTS Mod)"
 }

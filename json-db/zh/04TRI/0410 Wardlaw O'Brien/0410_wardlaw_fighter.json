@@ -8,19 +8,18 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Beatdown",
- "unique_ability_zh": "痛殴",
- "mechanic_summary": "Gains bonuses at arena edge; movement effects that move Opponent to edge Chip 2; can Chip 2 again if Opponent already at edge; Reveal at edge: +2 Priority and Before: Advance 1",
- "special_mechanic": "Arena Edge",
- "special_mechanic_zh": "场地边缘",
  "full_name": "Wardlaw O'Brien",
  "full_name_zh": "沃德劳·奥布莱恩",
  "title": "Self-Styled Villain",
  "title_zh": "自封恶棍",
- "fighting_styles": "Slugger",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Arena Edge",
+ "special_mechanic_zh": "场地边缘",
+ "unique_ability": "Beatdown",
+ "unique_ability_zh": "痛殴",
+ "mechanic_summary": "Gains bonuses at arena edge; movement effects that move Opponent to edge Chip 2; can Chip 2 again if Opponent already at edge; Reveal at edge: +2 Priority and Before: Advance 1",
  "component_list": [
   "041001b",
   "041004",
@@ -32,5 +31,6 @@
   "041009",
   "041010",
   "041099"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

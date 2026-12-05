@@ -7,6 +7,7 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
+ "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases.",
  "effects": [
   {
    "timing": "Setup",
@@ -22,6 +23,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases."
+ "source": "Official Card (TTS Mod)"
 }

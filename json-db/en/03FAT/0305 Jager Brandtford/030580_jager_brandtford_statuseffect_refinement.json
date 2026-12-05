@@ -5,7 +5,6 @@
  "series": "FAT",
  "series_full": "Fate of Indines",
  "origin_crest": "<yellow-hexagon>",
- "produced_by": "030507",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(Next beat, gain \"Reveal, Signature Move anted: +1 Power and +1 Priority.\")"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "030507",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

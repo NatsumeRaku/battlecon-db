@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<g-b>End:</g-b> Perform the Sustain trigger on each active Stim."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life."
+ "source": "Official Card (TTS Mod)"
 }

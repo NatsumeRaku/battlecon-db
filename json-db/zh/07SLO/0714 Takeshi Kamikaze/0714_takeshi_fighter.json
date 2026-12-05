@@ -8,19 +8,17 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "ARMED TO THE TEETH",
- "unique_ability_zh": "武装到牙齿",
- "special_mechanic": "Weapon",
- "special_mechanic_zh": "武器",
  "full_name": "Takeshi Kamikaze",
  "full_name_zh": "神风武",
  "title": "Weapon Summoner",
  "title_zh": "兵刃召唤师",
- "fighting_styles": "Tinkerer",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Tinkerer",
+ "special_mechanic": "Weapon",
+ "special_mechanic_zh": "武器",
+ "unique_ability": "ARMED TO THE TEETH",
+ "unique_ability_zh": "武装到牙齿",
  "component_list": [
   "071401b",
   "071405",
@@ -41,5 +39,6 @@
   "071419",
   "071480",
   "071499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

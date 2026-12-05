@@ -5,7 +5,6 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "origin_crest": "<star8-alpha>",
- "produced_by": "070204",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(The Opponent must discard a card from their hand at random.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "070204",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

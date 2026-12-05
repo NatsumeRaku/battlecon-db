@@ -8,7 +8,6 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "origin_crest": "<red-diamond>",
- "produced_by": "071005",
  "stats": {
   "power": "+2"
  },
@@ -20,7 +19,8 @@
    "text": "（下回合对手获得 +2 威力。）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071005",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

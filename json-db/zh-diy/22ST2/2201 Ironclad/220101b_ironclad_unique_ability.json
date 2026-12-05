@@ -7,7 +7,7 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "flavor": "",
+ "mechanic_summary": "Ironclad's Vakuu's Pact: up to 2 Vulnerable and up to 3 Ember, starting empty. Limited Ante: spend 2 Energy to Regain 1 Vulnerable. At Hit, he may consume any number of Vulnerable, each giving +X Power, X = half his attack's printed Power (rounded down). Recycle: if he discarded a Style due to an effect this beat, Regain 1 Ember (max 3).",
  "effects": [
   {
    "timing": "Ongoing",
@@ -42,6 +42,5 @@
    "text": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Ironclad's Vakuu's Pact: up to 2 Vulnerable and up to 3 Ember, starting empty. Limited Ante: spend 2 Energy to Regain 1 Vulnerable. At Hit, he may consume any number of Vulnerable, each giving +X Power, X = half his attack's printed Power (rounded down). Recycle: if he discarded a Style due to an effect this beat, Regain 1 Ember (max 3)."
+ "source": "DIY"
 }

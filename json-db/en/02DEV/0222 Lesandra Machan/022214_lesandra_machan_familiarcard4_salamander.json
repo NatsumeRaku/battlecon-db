@@ -4,11 +4,9 @@
  "category": "Familiar Card",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "crest": "",
  "stats": {
   "power": "+1"
  },
- "blood_cost": 7,
  "flavor": "Child of fire, hear my voice and serve my will!",
  "effects": [
   {
@@ -24,5 +22,6 @@
    "text": "<o-b>Ante:</o-b> Trash this for Ignore Guard and Ignore Armor."
   }
  ],
- "source": "Official Card (TTS Mod)"
+ "source": "Official Card (TTS Mod)",
+ "blood_cost": 7
 }

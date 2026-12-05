@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "\"I will not waver.\"",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Threat Level",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Threat",
  "full_name": "Cesar Grist",
  "title": "Reliquary Hunter",
- "fighting_styles": "Slugger",
  "level": "Intermediate",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Threat",
+ "unique_ability": "Threat Level",
+ "mechanic_summary": "[blank]",
+ "flavor": "\"I will not waver.\"",
  "component_list": [
   "020701b",
   "020704",
@@ -29,5 +28,6 @@
   "020781",
   "020798",
   "020799"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

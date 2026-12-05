@@ -1,9 +1,10 @@
 {
  "id": "023301b",
- "name": "",
+ "name": "[blank]",
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Shekhtur has 5 Malice Tokens, which provide her with increased Priority on attacks when anted. Shekhtur regains these Tokens by dealing damage to opponents.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<r-b>Damage:</r-b> Regain one <i-sb>Malice</i-sb> per damage dealt."
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Shekhtur has 5 Malice Tokens, which provide her with increased Priority on attacks when anted. Shekhtur regains these Tokens by dealing damage to opponents."
+ "source": "Pending Verification"
 }

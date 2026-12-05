@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +29,5 @@
    "text": "<g-b>结束：</g-b>对每种生效的刺激剂执行其维持触发。"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Clinhyde has 3 distinct Stim Cards, which provide immediate and continuous bonuses at the cost of life."
+ "source": "Official Card (Scan)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<gy-b>Recycle, Duplicated:</gy-b> Discard the Base on <i-sb>Duplicated</i-sb> and deactivate it."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them."
+ "source": "Official Card (TTS Mod)"
 }

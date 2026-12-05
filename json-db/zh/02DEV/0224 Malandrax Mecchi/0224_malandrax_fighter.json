@@ -8,11 +8,10 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Official Card (Scan)",
- "unique_ability": "Perfect Planning",
- "special_mechanic": "Trap/Spring",
  "full_name": "Malandrax Mecchi",
  "full_name_zh": "Malandrax",
+ "special_mechanic": "Trap/Spring",
+ "unique_ability": "Perfect Planning",
  "component_list": [
   "022401b",
   "022404",
@@ -30,5 +29,6 @@
   "022480",
   "022481",
   "022499"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

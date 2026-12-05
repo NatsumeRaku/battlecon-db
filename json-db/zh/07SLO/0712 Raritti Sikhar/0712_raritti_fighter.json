@@ -8,16 +8,14 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Heart of the Cards",
- "unique_ability_zh": "牌之心",
- "special_mechanic": "Fate/Flip Trigger",
- "special_mechanic_zh": "命运/翻面触发",
  "full_name": "Raritti Sikhar",
  "full_name_zh": "拉丽蒂·西卡尔",
  "title": "Cartomancer",
  "title_zh": "牌术师",
+ "special_mechanic": "Fate/Flip Trigger",
+ "special_mechanic_zh": "命运/翻面触发",
+ "unique_ability": "Heart of the Cards",
+ "unique_ability_zh": "牌之心",
  "component_list": [
   "071201b",
   "071204",
@@ -39,5 +37,6 @@
   "071219",
   "071220",
   "071299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

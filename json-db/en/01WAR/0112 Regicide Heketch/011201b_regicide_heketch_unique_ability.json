@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
+ "mechanic_summary": "Heketch has a Shadowstep Token. He can ante this to teleport near the opponent and gain a Priority bonus. Use this at the right time to catch the Opponent off guard.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<g-b>End, Range 3+:</g-b> Regain <i-sb>Shadowstep</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Heketch has a Shadowstep Token. He can ante this to teleport near the opponent and gain a Priority bonus. Use this at the right time to catch the Opponent off guard."
+ "source": "Official Card (TTS Mod)"
 }

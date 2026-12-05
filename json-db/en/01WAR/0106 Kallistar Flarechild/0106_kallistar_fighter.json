@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Form of Disaster",
- "mechanic_summary": "",
- "special_mechanic": "Elemental/Human",
  "full_name": "Kallistar Flarechild",
  "title": "Fire Elemental",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Elemental/Human",
+ "unique_ability": "Form of Disaster",
  "component_list": [
   "010601b",
   "010604",
@@ -26,5 +22,6 @@
   "010611b",
   "010680",
   "010699"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

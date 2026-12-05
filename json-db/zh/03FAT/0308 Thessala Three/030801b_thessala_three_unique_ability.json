@@ -7,7 +7,7 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "flavor": "",
+ "mechanic_summary": "Thessala builds up Trackers on four different Traits and may clear one of them for a benefit proportional to the amount of buildup.",
  "effects": [
   {
    "timing": "Setup",
@@ -29,6 +29,5 @@
    "text": "<g-b>结束：</g-b>选择 2 个不同的特性。回收 <i-sb>2 追踪器</i-sb>，每个特性各放 1 个。"
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Thessala builds up Trackers on four different Traits and may clear one of them for a benefit proportional to the amount of buildup."
+ "source": "Pending Verification"
 }

@@ -7,11 +7,9 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "crest": "",
  "stats": {
   "power": "+1"
  },
- "blood_cost": 7,
  "flavor": "「火之骄子，听我之声，服从我意！」",
  "effects": [
   {
@@ -27,5 +25,6 @@
    "text": "<o-b>投注：</o-b>弃置此牌,无视韧性且无视护甲。"
   }
  ],
- "source": "Official Card (Scan)"
+ "source": "Official Card (Scan)",
+ "blood_cost": 7
 }

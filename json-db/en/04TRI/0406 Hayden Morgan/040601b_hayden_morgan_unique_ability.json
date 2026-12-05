@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "TRI",
  "series_full": "Trials of Indines",
+ "mechanic_summary": "Hayden has 7 double sided Fury/Control Counters which she can use to enhance her attacks. Most of her cards give abilities by spending a group of Counters, flipping them over to their opposite side.",
  "effects": [
   {
    "timing": "Setup",
@@ -24,6 +25,5 @@
    "text": "<gy-b>Recycle:</gy-b> Regain all <i-sb>Fury</i-sb>/Control. They remain on their current side."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Hayden has 7 double sided Fury/Control Counters which she can use to enhance her attacks. Most of her cards give abilities by spending a group of Counters, flipping them over to their opposite side."
+ "source": "Official Card (TTS Mod)"
 }

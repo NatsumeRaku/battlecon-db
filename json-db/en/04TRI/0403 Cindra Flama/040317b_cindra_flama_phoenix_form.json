@@ -4,7 +4,6 @@
  "category": "Form",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "crest": "",
  "stats": {
   "range": "N/A",
   "power": "N/A",
@@ -26,9 +25,9 @@
    "text": "<g-b>End:</g-b> <b>Suffer Chip 2</b>."
   }
  ],
- "source": "Official Card (TTS Mod)",
  "linked": {
   "side": "back",
   "id": "040317"
- }
+ },
+ "source": "Official Card (TTS Mod)"
 }

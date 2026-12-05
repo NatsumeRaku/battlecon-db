@@ -8,19 +8,14 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Custom Ammunition",
- "unique_ability_zh": "定制弹药",
- "mechanic_summary": "",
- "special_mechanic": "Ammo",
- "special_mechanic_zh": "弹药",
  "full_name": "Rukyuk Amberdeen",
  "full_name_zh": "路基客·安伯丁",
  "title": "Wandering Sharpshooter",
  "title_zh": "流浪神射手",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Ammo",
+ "special_mechanic_zh": "弹药",
+ "unique_ability": "Custom Ammunition",
+ "unique_ability_zh": "定制弹药",
  "component_list": [
   "011301b",
   "011304",
@@ -38,5 +33,6 @@
   "011397",
   "011398",
   "011399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

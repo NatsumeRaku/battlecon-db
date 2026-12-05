@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shadow Mirror",
- "mechanic_summary": "",
- "special_mechanic": "Mirror",
  "full_name": "Sagas Seities",
  "title": "Doppelganger",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Mirror",
+ "unique_ability": "Shadow Mirror",
  "component_list": [
   "011401b",
   "011404",
@@ -25,5 +21,6 @@
   "011480",
   "011498",
   "011499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

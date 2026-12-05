@@ -8,19 +8,13 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "source": "Official Card (Scan)",
- "unique_ability": "Realities Lost",
- "unique_ability_zh": "",
- "mechanic_summary": "",
- "special_mechanic": "Duplicated/Clone",
- "special_mechanic_zh": "",
  "full_name": "Gaspar Geddon",
- "full_name_zh": "",
- "title": "",
  "title_zh": "终零之信徒",
- "fighting_styles": "Disruptor",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Duplicated/Clone",
+ "unique_ability": "Realities Lost",
  "component_list": [
   "021401b",
   "021404",
@@ -35,5 +29,6 @@
   "021412",
   "021498",
   "021499"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

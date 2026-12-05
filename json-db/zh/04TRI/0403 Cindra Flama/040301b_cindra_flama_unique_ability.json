@@ -7,6 +7,7 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
+ "mechanic_summary": "Cindra has a Human and Phoenix Form. She starts in her safer Human form, then changes to her dangerous Phoenix Form at half life. Each Form has its own set of Styles.",
  "effects": [
   {
    "timing": "Setup",
@@ -21,6 +22,5 @@
    "text": "<gy-b>循环，生命 10 或更少：</gy-b>你的生命变为 10。变身为凤凰。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Cindra has a Human and Phoenix Form. She starts in her safer Human form, then changes to her dangerous Phoenix Form at half life. Each Form has its own set of Styles."
+ "source": "Official Card (TTS Mod)"
 }

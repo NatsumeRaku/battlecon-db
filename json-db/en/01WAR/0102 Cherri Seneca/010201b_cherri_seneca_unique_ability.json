@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
+ "mechanic_summary": "Cherri has an Insight Token. She can ante this to force a Clash, allowing her to set up for attacks the Opponent wasn't expecting to play.",
  "effects": [
   {
    "timing": "Setup",
@@ -32,6 +33,5 @@
    "text": "<g-b>End, 3+ damage taken:</g-b> Regain <i-sb>Insight</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Cherri has an Insight Token. She can ante this to force a Clash, allowing her to set up for attacks the Opponent wasn't expecting to play."
+ "source": "Official Card (TTS Mod)"
 }

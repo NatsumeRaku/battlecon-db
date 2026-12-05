@@ -8,18 +8,15 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Time Loop",
- "unique_ability_zh": "时间循环",
- "special_mechanic": "Recursion",
- "special_mechanic_zh": "递归",
  "full_name": "Welsie Acktern",
  "full_name_zh": "薇尔西·阿克特恩",
  "title": "Time Traveler",
  "title_zh": "时间旅行者",
+ "stats": {},
+ "special_mechanic": "Recursion",
+ "special_mechanic_zh": "递归",
+ "unique_ability": "Time Loop",
+ "unique_ability_zh": "时间循环",
  "component_list": [
   "030901b",
   "030904",
@@ -35,5 +32,7 @@
   "030913",
   "030998",
   "030999"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

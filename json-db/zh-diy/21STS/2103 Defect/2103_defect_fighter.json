@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "source": "DIY",
- "unique_ability": "Orb Slot",
- "unique_ability_zh": "充能球槽",
- "mechanic_summary": "Defect has 3 Orb slots and a supply zone of 2 Lightning and 2 Frost Orbs, with a discard zone that cannot be recycled. He starts with his full supply zone and generates 1 Lightning and 1 Frost Orb. At Start, he resolves each Orb. Generating puts an Orb into a slot, Evoking first if none are free; Evoking resolves the Orb's effect twice and consumes it. He can Limited Ante to Evoke 1 Orb. Focus, up to 3, makes Lightning Orbs deal Chip X and Frost Orbs give Armor X, where X is his Focus. A Lightning Orb deals Chip 1 and a Frost Orb gives 2 Armor.",
- "special_mechanic": "Orb Slot",
- "special_mechanic_zh": "充能球槽",
  "full_name": "The Ancient Defect",
  "full_name_zh": "先古·故障机器人",
  "title": "Biased Cognition",
  "title_zh": "偏差认知",
- "fighting_styles": "Mage",
  "level": "Intermediate",
  "level_zh": "中级",
+ "fighting_styles": "Mage",
+ "special_mechanic": "Orb Slot",
+ "special_mechanic_zh": "充能球槽",
+ "unique_ability": "Orb Slot",
+ "unique_ability_zh": "充能球槽",
+ "mechanic_summary": "Defect has 3 Orb slots and a supply zone of 2 Lightning and 2 Frost Orbs, with a discard zone that cannot be recycled. He starts with his full supply zone and generates 1 Lightning and 1 Frost Orb. At Start, he resolves each Orb. Generating puts an Orb into a slot, Evoking first if none are free; Evoking resolves the Orb's effect twice and consumes it. He can Limited Ante to Evoke 1 Orb. Focus, up to 3, makes Lightning Orbs deal Chip X and Frost Orbs give Armor X, where X is his Focus. A Lightning Orb deals Chip 1 and a Frost Orb gives 2 Armor.",
  "component_list": [
   "210301b",
   "210304",
@@ -31,5 +30,6 @@
   "210308",
   "210309",
   "210310"
- ]
+ ],
+ "source": "DIY"
 }

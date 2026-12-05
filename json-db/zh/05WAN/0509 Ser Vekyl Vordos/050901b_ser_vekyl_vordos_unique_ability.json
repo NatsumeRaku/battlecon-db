@@ -7,6 +7,7 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
+ "mechanic_summary": "Vekyl has 3 Wisps, which begin the duel in his supply. He places these each beat, and they chase down opponents to inflict damage.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +29,5 @@
    "text": "<g-b>结束：</g-b>收回对手身上的 1 个<i-sb>魂奴</i-sb>以<b>削命 1</b>。从最接近对手的<i-sb>魂奴</i-sb>开始，将每个<i-sb>魂奴</i-sb>朝对手移动 1 格，但不得移至另一个<i-sb>魂奴</i-sb>之上。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Vekyl has 3 Wisps, which begin the duel in his supply. He places these each beat, and they chase down opponents to inflict damage."
+ "source": "Official Card (TTS Mod)"
 }

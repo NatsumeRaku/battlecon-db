@@ -4,14 +4,13 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Pending Verification",
- "unique_ability": "Target Lock",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Locked On/Target Lock",
  "full_name": "Ottavia Six",
  "title": "Cybernetic Sniper",
- "fighting_styles": "Brawler",
  "level": "Novice",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Locked On/Target Lock",
+ "unique_ability": "Target Lock",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "022901b",
   "022904",
@@ -24,5 +23,6 @@
   "022910",
   "022980",
   "022999"
- ]
+ ],
+ "source": "Pending Verification"
 }

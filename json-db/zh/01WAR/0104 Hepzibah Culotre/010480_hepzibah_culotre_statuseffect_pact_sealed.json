@@ -8,7 +8,6 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "origin_crest": "<star8-alpha>",
- "produced_by": "010404",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（本场对决剩余时间内，获得「投注：移除 2 能量来激活 1 个契约。」）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "010404",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

@@ -8,19 +8,14 @@
  "series_zh": "纷争",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Crescendo",
- "unique_ability_zh": "渐强",
- "mechanic_summary": "",
- "special_mechanic": "Crescendo",
- "special_mechanic_zh": "渐强",
  "full_name": "Demitras Denigrande",
  "full_name_zh": "德米特拉斯·丹尼格兰德",
  "title": "Vault Knight",
  "title_zh": "拱顶骑士",
- "fighting_styles": "",
- "level": "",
- "level_zh": "",
+ "special_mechanic": "Crescendo",
+ "special_mechanic_zh": "渐强",
+ "unique_ability": "Crescendo",
+ "unique_ability_zh": "渐强",
  "component_list": [
   "010301b",
   "010304",
@@ -33,5 +28,6 @@
   "010310",
   "010398",
   "010399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

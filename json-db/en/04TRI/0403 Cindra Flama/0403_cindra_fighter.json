@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "REBIRTH",
- "special_mechanic": "Human/Phoenix",
  "full_name": "Cindra Flama",
  "title": "Risen from the Ashes",
+ "stats": {},
+ "special_mechanic": "Human/Phoenix",
+ "unique_ability": "REBIRTH",
  "component_list": [
   "040301b",
   "040305",
@@ -31,5 +28,7 @@
   "040317b",
   "040380",
   "040399"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

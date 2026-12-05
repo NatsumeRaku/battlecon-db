@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Time Loop",
- "special_mechanic": "Recursion",
  "full_name": "Welsie Acktern",
  "title": "Time Traveler",
+ "stats": {},
+ "special_mechanic": "Recursion",
+ "unique_ability": "Time Loop",
  "component_list": [
   "030901b",
   "030904",
@@ -27,5 +24,7 @@
   "030913",
   "030998",
   "030999"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

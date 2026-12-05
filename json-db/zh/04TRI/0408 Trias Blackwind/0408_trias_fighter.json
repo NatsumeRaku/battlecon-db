@@ -8,18 +8,15 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "EMBELLISH",
- "unique_ability_zh": "饰彩",
- "special_mechanic": "Embellishment",
- "special_mechanic_zh": "饰品",
  "full_name": "Trias Blackwind",
  "full_name_zh": "特里亚斯·黑风",
  "title": "The One and Only",
  "title_zh": "举世无双",
+ "stats": {},
+ "special_mechanic": "Embellishment",
+ "special_mechanic_zh": "饰品",
+ "unique_ability": "EMBELLISH",
+ "unique_ability_zh": "饰彩",
  "component_list": [
   "040801b",
   "040804",
@@ -37,5 +34,7 @@
   "040815",
   "040816",
   "040899"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

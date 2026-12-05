@@ -7,8 +7,6 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "origin_crest": "",
- "produced_by": "071301b",
  "stats": {},
  "effects": [
   {
@@ -18,7 +16,8 @@
    "text": "推动或拉动 1（在对手停止移动后）。"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071301b",
  "target": "opponent",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

@@ -1,9 +1,10 @@
 {
  "id": "022501b",
- "name": "",
+ "name": "[blank]",
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Marmelee has 5 Concentration Counters. Marmelee's Styles, Finishers, and Unique Base allow her to spend Concentration for various bonuses. When she is stunned, she loses some of her Concentration.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "text": "<gy-b>Recycle:</gy-b> Regain a <i-sb>Concentration</i-sb>."
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Marmelee has 5 Concentration Counters. Marmelee's Styles, Finishers, and Unique Base allow her to spend Concentration for various bonuses. When she is stunned, she loses some of her Concentration."
+ "source": "Pending Verification"
 }

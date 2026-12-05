@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "TRI",
  "series_full": "Trials of Indines",
+ "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning.",
  "effects": [
   {
    "timing": "Setup",
@@ -24,6 +25,5 @@
    "text": "<g-b>End:</g-b> Place a Paint in your current space. (Limit of one Paint per space)."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning."
+ "source": "Official Card (TTS Mod)"
 }

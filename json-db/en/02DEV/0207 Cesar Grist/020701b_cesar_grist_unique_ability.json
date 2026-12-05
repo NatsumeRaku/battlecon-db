@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Cesar has 5 Threat Counters which build up over time and grant bonuses each beat. Gaining too much Threat causes him to break down and lose a beat. The first time each duel that Cesar would be defeated, he survives.",
  "effects": [
   {
    "timing": "Setup",
@@ -48,6 +49,5 @@
    "text": "<gy-b>Recycle:</gy-b> Regain a <i-sb>Threat</i-sb>. If you have 5 or more <i-sb>Threat</i-sb>, regain 2 life and deplete <i-sb>5 Threat</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Cesar has 5 Threat Counters which build up over time and grant bonuses each beat. Gaining too much Threat causes him to break down and lose a beat. The first time each duel that Cesar would be defeated, he survives."
+ "source": "Official Card (TTS Mod)"
 }

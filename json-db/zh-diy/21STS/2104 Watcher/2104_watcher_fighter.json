@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "source": "DIY",
- "unique_ability": "Nirvana Stance",
- "unique_ability_zh": "无极姿态",
- "mechanic_summary": "Watcher has Nirvana Stance, a two-sided Form card with Calm and Wrath sides, starting Calm face up, and up to 3 Miracle counters, starting with 1. Calm has no effect: at Reveal, if she leaves Calm, she gains 1 Energy, and at End, while in Calm, she Regains 1 Miracle, up to 3. Wrath gives +2 Power, but she takes double damage. She can ante 3 Miracle to enter Divinity, a single-sided Form card: +5 Power, and at End she returns to Calm, gaining 1 extra Energy if she did not Hit. Her Finisher's alpha side can enter Divinity without spending Miracle.",
- "special_mechanic": "Nirvana Stance",
- "special_mechanic_zh": "无极姿态",
  "full_name": "The Ancient Watcher",
  "full_name_zh": "先古·观者",
  "title": "Flowing Cloud Sleeves",
  "title_zh": "流云飞袖",
- "fighting_styles": "Brawler",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Nirvana Stance",
+ "special_mechanic_zh": "无极姿态",
+ "unique_ability": "Nirvana Stance",
+ "unique_ability_zh": "无极姿态",
+ "mechanic_summary": "Watcher has Nirvana Stance, a two-sided Form card with Calm and Wrath sides, starting Calm face up, and up to 3 Miracle counters, starting with 1. Calm has no effect: at Reveal, if she leaves Calm, she gains 1 Energy, and at End, while in Calm, she Regains 1 Miracle, up to 3. Wrath gives +2 Power, but she takes double damage. She can ante 3 Miracle to enter Divinity, a single-sided Form card: +5 Power, and at End she returns to Calm, gaining 1 extra Energy if she did not Hit. Her Finisher's alpha side can enter Divinity without spending Miracle.",
  "component_list": [
   "210401b",
   "210404",
@@ -34,5 +33,6 @@
   "210411",
   "210411b",
   "210412"
- ]
+ ],
+ "source": "DIY"
 }

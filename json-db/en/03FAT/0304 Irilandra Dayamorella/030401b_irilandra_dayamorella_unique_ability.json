@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "FAT",
  "series_full": "Fate of Indines",
+ "mechanic_summary": "Iri has 3 distinct Facades, which have various bonuses she can apply to her attacks while they're active. By changing Facades, she gains a Transform power. By remaining in one Facade, she can use an alternative Stabilize power.",
  "effects": [
   {
    "timing": "Setup",
@@ -18,6 +19,5 @@
    "text": "<o-b>Limited Ante:</o-b> Choose one:<br>• Become a <i-sb>Facade</i-sb> of your choice and apply that <i-sb>Facade</i-sb>'s <i-sb>Transform</i-sb> (<i>you cannot become your current <i-sb>Facade</i-sb></i>).<br>• Apply your <i-sb>Facade</i-sb>'s <i-sb>Stabilize</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Iri has 3 distinct Facades, which have various bonuses she can apply to her attacks while they're active. By changing Facades, she gains a Transform power. By remaining in one Facade, she can use an alternative Stabilize power."
+ "source": "Official Card (TTS Mod)"
 }

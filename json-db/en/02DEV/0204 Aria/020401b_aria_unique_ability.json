@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "ARIA has 3 Droid Markers which assist her in combat in various ways. Multiple Droid Markers may occupy the same space, and their effects activate when the opponent is near them.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<r-b>Hit, Opponent on or adjacent to <i-sb>Turret</i-sb>:</r-b> <b>Chip 1</b>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "ARIA has 3 Droid Markers which assist her in combat in various ways. Multiple Droid Markers may occupy the same space, and their effects activate when the opponent is near them."
+ "source": "Official Card (TTS Mod)"
 }

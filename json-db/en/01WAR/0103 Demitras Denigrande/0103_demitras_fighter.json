@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Crescendo",
- "mechanic_summary": "",
- "special_mechanic": "Crescendo",
  "full_name": "Demitras Denigrande",
  "title": "Vault Knight",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Crescendo",
+ "unique_ability": "Crescendo",
  "component_list": [
   "010301b",
   "010304",
@@ -24,5 +20,6 @@
   "010310",
   "010398",
   "010399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

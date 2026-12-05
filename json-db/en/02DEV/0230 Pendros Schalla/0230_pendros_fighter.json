@@ -4,14 +4,12 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "[blank]",
- "mechanic_summary": "",
- "special_mechanic": "Environment",
  "full_name": "Pendros Schalla",
  "title": "Wandering Druid",
- "fighting_styles": "Grappler",
  "level": "Novice",
+ "fighting_styles": "Grappler",
+ "special_mechanic": "Environment",
+ "unique_ability": "[blank]",
  "component_list": [
   "023001b",
   "023004",
@@ -27,5 +25,6 @@
   "023097",
   "023098",
   "023099"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,7 +8,6 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "origin_crest": "<star8-alpha>",
- "produced_by": "030404",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（本场对决剩余时间内，获得「展示：对你的攻击应用你的表相的超越。」）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "030404",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

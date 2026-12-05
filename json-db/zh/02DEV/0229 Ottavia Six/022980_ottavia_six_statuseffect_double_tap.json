@@ -8,7 +8,6 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<star8-beta>",
- "produced_by": "022904b",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "(你可以 2 为 你的 .)"
   }
  ],
+ "source": "Official Card (Scan)",
+ "produced_by": "022904b",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (Scan)"
+ "duration": "next_beat"
 }

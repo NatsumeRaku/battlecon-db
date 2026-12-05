@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "origin_crest": "",
- "produced_by": "022301b",
  "stats": {
   "priority": "+1"
  },
@@ -17,7 +15,8 @@
    "text": "(+1 Priority)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "022301b",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

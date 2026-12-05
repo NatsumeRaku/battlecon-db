@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Malandrax has 4 distinct Trap Cards. These are set face-down, to punish specific actions by the opponent. When the condition on a Trap is fulflle, Malandax can spring the trap to utilize its effects.",
  "effects": [
   {
    "timing": "Setup",
@@ -32,6 +33,5 @@
    "text": "<g-b>End:</g-b> Pick up any Traps which are still set."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Malandrax has 4 distinct Trap Cards. These are set face-down, to punish specific actions by the opponent. When the condition on a Trap is fulflle, Malandax can spring the trap to utilize its effects."
+ "source": "Official Card (TTS Mod)"
 }

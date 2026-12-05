@@ -7,6 +7,7 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
+ "mechanic_summary": "Claus moves quickly y around the arena, pushed along by his elemental companion Wyndhal. When Claus would move past his opponent, he can slam into them instead, pushing them back and causing damage.",
  "effects": [
   {
    "timing": "Setup",
@@ -21,6 +22,5 @@
    "text": "若你将越过对手，你可以改为在其相邻位置结束移动（不越过）。你每剩余 1 点移动力就推动 1。然后，对手因此次推动每移动 1 格就 <b>削命 1</b>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Claus moves quickly y around the arena, pushed along by his elemental companion Wyndhal. When Claus would move past his opponent, he can slam into them instead, pushing them back and causing damage."
+ "source": "Official Card (TTS Mod)"
 }

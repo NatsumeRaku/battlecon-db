@@ -7,7 +7,7 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "flavor": "",
+ "mechanic_summary": "Fool's Echo Quiver: up to 3 Arrows, starting with 3. At Hit he must spend 1 Arrow and cannot Hit without one; at Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card counts Joy or Sadness (face up 1, sideways 2, max 2); at Start Joy pays 1 Energy each and is removed, while Sadness gives his attacks -1 Power each. At End he retreats 0-1.",
  "effects": [
   {
    "timing": "Setup",
@@ -52,6 +52,5 @@
    "text": "<g-b>结束：</g-b>后退 0-1。"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Fool's Echo Quiver: up to 3 Arrows, starting with 3. At Hit he must spend 1 Arrow and cannot Hit without one; at Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card counts Joy or Sadness (face up 1, sideways 2, max 2); at Start Joy pays 1 Energy each and is removed, while Sadness gives his attacks -1 Power each. At End he retreats 0-1."
+ "source": "DIY"
 }

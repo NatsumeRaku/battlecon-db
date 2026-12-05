@@ -3,12 +3,10 @@
  "name": "Knob",
  "name_zh": "旋钮",
  "category": "Function Card",
- "category_zh": "",
  "series": "WAN",
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "crest": "",
  "stats": {},
  "flavor": "「转对一圈，便可改变一切。」",
  "effects": [

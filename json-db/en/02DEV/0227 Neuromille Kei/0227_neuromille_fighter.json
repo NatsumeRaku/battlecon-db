@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "[blank]",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Gelatinous Form",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Gel",
  "full_name": "Neuromille Kei",
  "title": "[blank]",
- "fighting_styles": "Brawler",
  "level": "Intermediate",
+ "fighting_styles": "Brawler",
+ "special_mechanic": "Gel",
+ "unique_ability": "Gelatinous Form",
+ "mechanic_summary": "[blank]",
+ "flavor": "[blank]",
  "component_list": [
   "022701b",
   "022704",
@@ -25,5 +24,6 @@
   "022710",
   "022798",
   "022799"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

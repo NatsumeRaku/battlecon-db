@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
+ "mechanic_summary": "Kehrolyn's Styles have Morph triggers which apply to her next attack, making her attacks much more powerful than other fighters.",
  "effects": [
   {
    "timing": "Setup",
@@ -18,6 +19,5 @@
    "text": "<gy-b>Recycle:</gy-b> Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kehrolyn's Styles have Morph triggers which apply to her next attack, making her attacks much more powerful than other fighters."
+ "source": "Official Card (TTS Mod)"
 }

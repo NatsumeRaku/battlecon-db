@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<g-b>结束：</g-b>若所有位面均被移除，你被击败。"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Iaxus has 5 distinct Plane Cards and Growth Counters. As he takes damage and as time passes, these planes eventually collapse, making way for new Planes."
+ "source": "Official Card (Scan)"
 }

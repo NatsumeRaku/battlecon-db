@@ -7,6 +7,7 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
+ "mechanic_summary": "Cionaodh has a Motorcycle Marker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility.",
  "effects": [
   {
    "timing": "Setup",
@@ -29,6 +30,5 @@
    "background": "Orange Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Cionaodh has a Motorcycle Marker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility."
+ "source": "Official Card (TTS Mod)"
 }

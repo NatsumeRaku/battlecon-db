@@ -8,19 +8,18 @@
  "series_zh": "杀戮尖塔2",
  "series_full": "Slay the Spire 2",
  "series_full_zh": "杀戮尖塔2",
- "source": "DIY",
- "unique_ability": "Vakuu's Pact",
- "unique_ability_zh": "瓦库之契",
- "mechanic_summary": "Ironclad has up to 2 Vulnerable and up to 3 Ember, starting with none. His Limited Ante spends 2 Energy to Regain 1 Vulnerable. At Hit he may consume any number of Vulnerable: for each one, +X Power, where X is half his attack's printed Power, rounded down. At Recycle, if he discarded a Style due to an effect this beat, he Regains 1 Ember (max 3). Ember is cashed in by his Finisher's beta side.",
- "special_mechanic": "Vaku's Pact",
- "special_mechanic_zh": "瓦库之契",
  "full_name": "The Ironclad",
  "full_name_zh": "铁甲战士",
  "title": "Demon Form",
  "title_zh": "恶魔形态",
- "fighting_styles": "Slugger",
  "level": "Advanced",
  "level_zh": "高级",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Vaku's Pact",
+ "special_mechanic_zh": "瓦库之契",
+ "unique_ability": "Vakuu's Pact",
+ "unique_ability_zh": "瓦库之契",
+ "mechanic_summary": "Ironclad has up to 2 Vulnerable and up to 3 Ember, starting with none. His Limited Ante spends 2 Energy to Regain 1 Vulnerable. At Hit he may consume any number of Vulnerable: for each one, +X Power, where X is half his attack's printed Power, rounded down. At Recycle, if he discarded a Style due to an effect this beat, he Regains 1 Ember (max 3). Ember is cashed in by his Finisher's beta side.",
  "component_list": [
   "220101b",
   "220104",
@@ -31,5 +30,6 @@
   "220108",
   "220109",
   "220110"
- ]
+ ],
+ "source": "DIY"
 }

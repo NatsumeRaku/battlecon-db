@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "DIPSOMANIA",
- "special_mechanic": "Drink",
  "full_name": "Dareios Kuel",
  "title": "Wandering Brewmaster",
+ "special_mechanic": "Drink",
+ "unique_ability": "DIPSOMANIA",
  "component_list": [
   "040401b",
   "040404",
@@ -25,5 +24,6 @@
   "040414",
   "040415",
   "040499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,7 +8,6 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "origin_crest": "<yellow-hexagon>",
- "produced_by": "023307",
  "stats": {
   "power": "+1"
  },
@@ -20,7 +19,8 @@
    "text": "(+1 威力 下回合.)"
   }
  ],
+ "source": "Official Card (Scan)",
+ "produced_by": "023307",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (Scan)"
+ "duration": "next_beat"
 }

@@ -8,18 +8,15 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "BREAKING POINT",
- "unique_ability_zh": "临界点",
- "special_mechanic": "Fury/Control",
- "special_mechanic_zh": "狂怒/控制",
  "full_name": "Hayden Morgan",
  "full_name_zh": "海登·摩根",
  "title": "Latent Psionic",
  "title_zh": "潜伏灵能者",
+ "stats": {},
+ "special_mechanic": "Fury/Control",
+ "special_mechanic_zh": "狂怒/控制",
+ "unique_ability": "BREAKING POINT",
+ "unique_ability_zh": "临界点",
  "component_list": [
   "040601b",
   "040604",
@@ -32,5 +29,7 @@
   "040610",
   "040698",
   "040699"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

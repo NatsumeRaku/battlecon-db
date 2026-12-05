@@ -7,7 +7,7 @@
  "series_zh": "鸣潮",
  "series_full": "Wuthering Waves",
  "series_full_zh": "鸣潮",
- "flavor": "",
+ "mechanic_summary": "Hiyuki has 3 Blade Return counters (consuming all Blade Return starts her at 0, max 3; she gains 1 on Hit; spend 3 Blade Return to trigger Frostbite or gain +2 Power; her Finisher beta spends all Blade Return in a burst). Frostbite is a Status Effect card (the Opponent has -1 Priority and takes +1 damage, then it is removed). Eternal Form/Prayer Form is a two-sided Form card; Prayer Form gives attacks +1 Power, and her Unique Base Prayer switches stance.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +28,5 @@
    "text": "支付 <i-sb>3 归刃</i-sb>：将霜冻状态牌放到对手面前。"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Hiyuki has 3 Blade Return counters (consuming all Blade Return starts her at 0, max 3; she gains 1 on Hit; spend 3 Blade Return to trigger Frostbite or gain +2 Power; her Finisher beta spends all Blade Return in a burst). Frostbite is a Status Effect card (the Opponent has -1 Priority and takes +1 damage, then it is removed). Eternal Form/Prayer Form is a two-sided Form card; Prayer Form gives attacks +1 Power, and her Unique Base Prayer switches stance."
+ "source": "DIY"
 }

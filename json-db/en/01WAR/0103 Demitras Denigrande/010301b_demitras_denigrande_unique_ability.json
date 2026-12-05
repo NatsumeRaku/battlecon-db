@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Demitras has 4 Crescendo Tokens. He has more Priority while he holds them, but can also ante them for Power. Choose between speed and offense at the right moment to gain the upper hand.",
  "effects": [
   {
    "timing": "Setup",
@@ -39,6 +39,5 @@
    "text": "<r-b>Hit:</r-b> Regain a <i-sb>Crescendo</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Demitras has 4 Crescendo Tokens. He has more Priority while he holds them, but can also ante them for Power. Choose between speed and offense at the right moment to gain the upper hand."
+ "source": "Official Card (TTS Mod)"
 }

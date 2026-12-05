@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Signature Move",
- "special_mechanic": "Signature",
  "full_name": "Jager Brandtford",
  "title": "Pack Hunter / Werewolf Twin",
+ "stats": {},
+ "special_mechanic": "Signature",
+ "unique_ability": "Signature Move",
  "component_list": [
   "030501b",
   "030504",
@@ -29,5 +26,7 @@
   "030580",
   "030581",
   "030599"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

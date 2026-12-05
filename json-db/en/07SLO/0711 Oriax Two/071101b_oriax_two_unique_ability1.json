@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Oriax has 6 distinct Deity Cards. These provide him with varied benefits, but are trashed after use. His final 3 Deities provide more powerful effects.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<g-b>End:</g-b> Trash all active Deities."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Oriax has 6 distinct Deity Cards. These provide him with varied benefits, but are trashed after use. His final 3 Deities provide more powerful effects."
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Rexan has 3 Curse Tokens. He regains these as he is hit, and opponents must ante them and suffer their ill effects, or risk empowering Rexan's attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<gy-b>Recycle, you were not hit and you did not hit any Opponent:</gy-b> Regain all anted <i-sb>Curses</i-sb>."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Rexan has 3 Curse Tokens. He regains these as he is hit, and opponents must ante them and suffer their ill effects, or risk empowering Rexan's attacks."
+ "source": "Official Card (TTS Mod)"
 }

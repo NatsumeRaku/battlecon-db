@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Voco has Zombie Markers. His attacks allow him to place Zombies onto the board, where he uses them to give his attacks increased range and power.",
  "effects": [
   {
    "timing": "Setup",
@@ -18,6 +19,5 @@
    "text": "(Each space can contain only one <i-sb>Zombie</i-sb>.)"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Voco has Zombie Markers. His attacks allow him to place Zombies onto the board, where he uses them to give his attacks increased range and power."
+ "source": "Official Card (TTS Mod)"
 }

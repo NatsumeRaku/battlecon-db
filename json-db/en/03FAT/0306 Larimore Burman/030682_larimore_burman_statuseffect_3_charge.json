@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "origin_crest": "",
- "produced_by": "030601b",
  "stats": {
   "power": "-2",
   "priority": "-4"
@@ -18,7 +16,8 @@
    "text": "(You cannot Advance, Retreat, Push, or Pull.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "030601b",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

@@ -5,7 +5,6 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "origin_crest": "<star8-alpha>",
- "produced_by": "021209",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "021209",
  "target": "opponent",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

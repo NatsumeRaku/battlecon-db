@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Dreamscape Madness",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Disparity",
  "full_name": "Lymn",
  "title": "Dream Within a Dream",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Disparity",
+ "unique_ability": "Dreamscape Madness",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "022301b",
   "022304",
@@ -24,5 +21,6 @@
   "022310",
   "022380",
   "022399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

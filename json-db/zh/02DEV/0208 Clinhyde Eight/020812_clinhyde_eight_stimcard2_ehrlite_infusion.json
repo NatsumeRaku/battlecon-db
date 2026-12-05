@@ -3,12 +3,10 @@
  "name": "Ehrlite Infusion",
  "name_zh": "欧莱特注射",
  "category": "Stim Card",
- "category_zh": "",
  "series": "DEV",
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "crest": "",
  "stats": {
   "priority": "+1"
  },

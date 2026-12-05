@@ -7,7 +7,7 @@
  "series_zh": "街霸6",
  "series_full": "Street Fighter 6",
  "series_full_zh": "街头霸王6",
- "flavor": "",
+ "mechanic_summary": "Jamie has up to 4 Drunk counters, starting at 0. Limited Ante: remove 1 Energy to Regain 1 Drunk (drinking in public). At Hit, he may optionally Regain 1 Drunk. At Hit with 0 Drunk: -1 Power. At Hit with 3+ Drunk: +1 Power.",
  "effects": [
   {
    "timing": "Setup",
@@ -41,6 +41,5 @@
    "text": "<i-sb>+1 威力</i-sb>"
   }
  ],
- "source": "DIY",
- "mechanic_summary": "Jamie has up to 4 Drunk counters, starting at 0. Limited Ante: remove 1 Energy to Regain 1 Drunk (drinking in public). At Hit, he may optionally Regain 1 Drunk. At Hit with 0 Drunk: -1 Power. At Hit with 3+ Drunk: +1 Power."
+ "source": "DIY"
 }

@@ -5,7 +5,6 @@
  "series": "WAR",
  "series_full": "War of Indines",
  "origin_crest": "<star8-beta>",
- "produced_by": "011204b",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(For the rest of the duel, gain \"End: Regain Shadowstep.\")"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "011204b",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

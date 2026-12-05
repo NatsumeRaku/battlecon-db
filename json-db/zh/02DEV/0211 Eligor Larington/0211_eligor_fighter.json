@@ -8,19 +8,17 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "flavor": "\"我将报仇……\"",
- "source": "Official Card (Scan)",
- "unique_ability": "[blank]",
- "unique_ability_zh": "[blank]",
- "mechanic_summary": "",
- "special_mechanic": "Vengeance",
  "full_name": "Eligor Larington",
  "full_name_zh": "埃力格·拉灵顿",
  "title": "Successor to Saint Kelbran",
  "title_zh": "圣凯尔布兰的继任者",
- "fighting_styles": "Slugger",
  "level": "Novice",
  "level_zh": "初级",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Vengeance",
+ "unique_ability": "[blank]",
+ "unique_ability_zh": "[blank]",
+ "flavor": "\"我将报仇……\"",
  "component_list": [
   "021101b",
   "021104",
@@ -34,5 +32,6 @@
   "021180",
   "021198",
   "021199"
- ]
+ ],
+ "source": "Official Card (Scan)"
 }

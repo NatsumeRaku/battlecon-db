@@ -7,6 +7,7 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
+ "mechanic_summary": "Rin has 5 Frost Counters. Rin's attacks build up p Frost, and future attacks are enhanced based on the amount of Frost she holds. If Rin fails to hit an opponent, she starts to lose Frost.",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "<g-b>结束，未命中对手：</g-b>消耗 <i-sb>1 冻霜</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Rin has 5 Frost Counters. Rin's attacks build up p Frost, and future attacks are enhanced based on the amount of Frost she holds. If Rin fails to hit an opponent, she starts to lose Frost."
+ "source": "Official Card (TTS Mod)"
 }

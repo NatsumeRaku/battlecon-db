@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "mechanic_summary": "Kai has 5 distinct Functions, which provide him with various bonuses. By outwitting his opponent, Kai can activate multiple functions to customize his attacks.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<g-b>End:</g-b> Deactivate all Functions."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kai has 5 distinct Functions, which provide him with various bonuses. By outwitting his opponent, Kai can activate multiple functions to customize his attacks."
+ "source": "Official Card (TTS Mod)"
 }

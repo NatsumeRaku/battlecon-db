@@ -4,13 +4,10 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shadow Manipulation",
- "special_mechanic": "Shadow",
  "title": "Shadow Puppeteer",
+ "stats": {},
+ "special_mechanic": "Shadow",
+ "unique_ability": "Shadow Manipulation",
  "component_list": [
   "030101b",
   "030104",
@@ -23,5 +20,7 @@
   "030110",
   "030198",
   "030199"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

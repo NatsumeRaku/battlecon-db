@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Kaitlyn has 3 Wormhole Markers. These increase the distance between herself and her opponents, without impeding her own ranges.",
  "effects": [
   {
    "timing": "Setup",
@@ -32,6 +33,5 @@
    "optional": true
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kaitlyn has 3 Wormhole Markers. These increase the distance between herself and her opponents, without impeding her own ranges."
+ "source": "Official Card (TTS Mod)"
 }

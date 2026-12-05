@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "flavor": "",
+ "mechanic_summary": "Jager has 4 Signature Moves. 2 These powerful attacks are represented by a single card each. Each can be used once per duel.",
  "effects": [
   {
    "timing": "Setup",
@@ -26,6 +26,5 @@
    "text": "<gy-b>Recycle:</gy-b> If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally."
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Jager has 4 Signature Moves. 2 These powerful attacks are represented by a single card each. Each can be used once per duel."
+ "source": "Pending Verification"
 }

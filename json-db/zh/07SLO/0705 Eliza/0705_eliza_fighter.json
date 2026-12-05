@@ -8,16 +8,14 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Realm Bound",
- "unique_ability_zh": "境界束缚",
- "special_mechanic": "Genre",
- "special_mechanic_zh": "流派",
  "full_name": "Eliza",
  "full_name_zh": "伊丽莎",
  "title": "Storyteller",
  "title_zh": "说书人",
+ "special_mechanic": "Genre",
+ "special_mechanic_zh": "流派",
+ "unique_ability": "Realm Bound",
+ "unique_ability_zh": "境界束缚",
  "component_list": [
   "070501b",
   "070504",
@@ -35,5 +33,6 @@
   "070580",
   "070581",
   "070599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

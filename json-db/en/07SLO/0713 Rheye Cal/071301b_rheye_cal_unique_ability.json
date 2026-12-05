@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Rheye has 8 Talisman Markers which she sets face-down in order to place traps for her opponent. When the opponent moves onto one of her Talismans, it is flipped over and its effect takes place immediately.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "Opponents cannot look at <i-sb>Talismans</i-sb> in your supply or face-down <i-sb>Talismans</i-sb> on the board."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Rheye has 8 Talisman Markers which she sets face-down in order to place traps for her opponent. When the opponent moves onto one of her Talismans, it is flipped over and its effect takes place immediately."
+ "source": "Official Card (TTS Mod)"
 }

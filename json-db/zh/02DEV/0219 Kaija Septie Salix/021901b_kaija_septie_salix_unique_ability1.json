@@ -7,6 +7,7 @@
  "series_zh": "毁灭",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "mechanic_summary": "Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discards and then return. Kajid's attacks become stronger while Insects remain depleted.",
  "effects": [
   {
    "timing": "Setup",
@@ -28,6 +29,5 @@
    "text": "<gy-b>循环：</gy-b>回收所有<i-sb>飞虫</i-sb> 在 你的 弃牌堆 2. <b>削命 1</b>就<i-sb>1 飞虫</i-sb> 本 . 所有 <i-sb>飞虫</i-sb> 在 弃置 1 进入 弃牌堆 2. 放置 所有 <i-sb>飞虫</i-sb>放入弃牌堆 1。"
   }
  ],
- "source": "Official Card (Scan)",
- "mechanic_summary": "Kajia has 7 Insect Counters which she depletes when moving Opponents past her. Insects cycle through her discards and then return. Kajid's attacks become stronger while Insects remain depleted."
+ "source": "Official Card (Scan)"
 }

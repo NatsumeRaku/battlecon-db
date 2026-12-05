@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Gale Force",
- "special_mechanic": "Wyndhal",
  "full_name": "Claus & Wyndhal",
  "title": "Guardians of Autumn",
+ "special_mechanic": "Wyndhal",
+ "unique_ability": "Gale Force",
  "component_list": [
   "070301b",
   "070304",
@@ -21,5 +19,6 @@
   "070309",
   "070310",
   "070399"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

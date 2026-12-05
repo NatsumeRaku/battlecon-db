@@ -8,7 +8,6 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "origin_crest": "<yellow-hexagon>",
- "produced_by": "030507",
  "stats": {},
  "effects": [
   {
@@ -18,7 +17,8 @@
    "text": "（下个回合，获得「展示，已投注招牌招式：+1 威力和 +1 速度。」）"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "030507",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

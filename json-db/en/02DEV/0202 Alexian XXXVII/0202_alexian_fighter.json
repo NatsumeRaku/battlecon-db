@@ -4,15 +4,13 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "\"There will be no retreat! Now is our time!\"",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Chivalry",
- "mechanic_summary": "",
- "special_mechanic": "Chivalry",
  "full_name": "Alexian XXXVII",
  "title": "Dynastic King of Jeffreys",
- "fighting_styles": "Slugger",
  "level": "Novice",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Chivalry",
+ "unique_ability": "Chivalry",
+ "flavor": "\"There will be no retreat! Now is our time!\"",
  "component_list": [
   "020201b",
   "020204",
@@ -25,5 +23,6 @@
   "020210",
   "020298",
   "020299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Runika has 5 distinct Artifact Cards. Active Artifacts provide bonuses. The Artifacts can be overcharged for additional power by her styles, and they become damaged when she is hit, losing their powers unless repaired.",
  "effects": [
   {
    "timing": "Setup",
@@ -19,6 +20,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Runika has 5 distinct Artifact Cards. Active Artifacts provide bonuses. The Artifacts can be overcharged for additional power by her styles, and they become damaged when she is hit, losing their powers unless repaired."
+ "source": "Official Card (TTS Mod)"
 }

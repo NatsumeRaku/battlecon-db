@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
+ "mechanic_summary": "Jin has 2 Scouter Markers. These will block damage for him but are easily destroyed. He can also use them to set up ranges for his attacks and to increase his mobility.",
  "effects": [
   {
    "timing": "Setup",
@@ -19,6 +20,5 @@
    "background": "Gray Bar"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Jin has 2 Scouter Markers. These will block damage for him but are easily destroyed. He can also use them to set up ranges for his attacks and to increase his mobility."
+ "source": "Official Card (TTS Mod)"
 }

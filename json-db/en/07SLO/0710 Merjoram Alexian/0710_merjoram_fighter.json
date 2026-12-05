@@ -4,13 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Battlefield Tactics",
- "special_mechanic": "Tactics",
  "full_name": "Merjoram Alexian",
+ "stats": {},
+ "special_mechanic": "Tactics",
+ "unique_ability": "Battlefield Tactics",
  "component_list": [
   "071001b",
   "071004",
@@ -28,5 +25,7 @@
   "071082",
   "071083",
   "071099"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

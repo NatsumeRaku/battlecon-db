@@ -4,11 +4,10 @@
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "MARRIJANI CURSE",
- "special_mechanic": "Stoneskin",
  "full_name": "John Strong Stevenson",
  "title": "Adventurer, Explorer, Scholar",
+ "special_mechanic": "Stoneskin",
+ "unique_ability": "MARRIJANI CURSE",
  "component_list": [
   "050501b",
   "050504",
@@ -23,5 +22,6 @@
   "050581",
   "050598",
   "050599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

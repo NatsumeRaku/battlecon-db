@@ -5,7 +5,6 @@
  "series": "WAN",
  "series_full": "Wanderers of Indines",
  "origin_crest": "<star8-beta>",
- "produced_by": "050104b",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(Whenever you become Grounded or Flying, Advance or Retreat 0-3.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "050104b",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

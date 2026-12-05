@@ -8,18 +8,15 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "REBIRTH",
- "unique_ability_zh": "重生",
- "special_mechanic": "Human/Phoenix",
- "special_mechanic_zh": "人形/凤凰",
  "full_name": "Cindra Flama",
  "full_name_zh": "辛德拉·弗拉马",
  "title": "Risen from the Ashes",
  "title_zh": "灰烬重生",
+ "stats": {},
+ "special_mechanic": "Human/Phoenix",
+ "special_mechanic_zh": "人形/凤凰",
+ "unique_ability": "REBIRTH",
+ "unique_ability_zh": "重生",
  "component_list": [
   "040301b",
   "040305",
@@ -39,5 +36,7 @@
   "040317b",
   "040380",
   "040399"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

@@ -5,7 +5,6 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "origin_crest": "<star8-beta>",
- "produced_by": "071504b",
  "stats": {},
  "effects": [
   {
@@ -15,7 +14,8 @@
    "text": "(Activate all Suggestions. For the rest of the Duel, Suggestions cannot be put into your Discard Piles.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "071504b",
  "target": "self",
- "duration": "duel",
- "source": "Official Card (TTS Mod)"
+ "duration": "duel"
 }

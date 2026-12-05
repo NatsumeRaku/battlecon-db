@@ -8,16 +8,13 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "COLOR BURN",
- "unique_ability_zh": "色彩灼烧",
- "special_mechanic": "Paint",
- "special_mechanic_zh": "颜料",
  "title": "The Color Out of Space",
  "title_zh": "星之彩",
+ "stats": {},
+ "special_mechanic": "Paint",
+ "special_mechanic_zh": "颜料",
+ "unique_ability": "COLOR BURN",
+ "unique_ability_zh": "色彩灼烧",
  "component_list": [
   "040201b",
   "040204",
@@ -30,5 +27,7 @@
   "040210",
   "040298",
   "040299"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

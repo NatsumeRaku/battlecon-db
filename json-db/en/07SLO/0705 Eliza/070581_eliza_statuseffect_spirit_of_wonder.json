@@ -4,8 +4,6 @@
  "category": "Status Effect",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "origin_crest": "",
- "produced_by": "070514",
  "stats": {
   "priority": "+2"
  },
@@ -17,7 +15,8 @@
    "text": "(You have +2 Priority next beat.)"
   }
  ],
+ "source": "Official Card (TTS Mod)",
+ "produced_by": "070514",
  "target": "self",
- "duration": "next_beat",
- "source": "Official Card (TTS Mod)"
+ "duration": "next_beat"
 }

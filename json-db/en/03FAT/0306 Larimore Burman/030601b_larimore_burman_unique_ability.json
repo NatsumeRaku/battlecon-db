@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "FAT",
  "series_full": "Fate of Indines",
+ "mechanic_summary": "Larimore has 5 Firepower. He accumulates these by recharging during the Ante phase, and spends them later for powerful effects.",
  "effects": [
   {
    "timing": "Setup",
@@ -31,6 +32,5 @@
    "text": "<gy-b>Recycle:</gy-b> Regain <i-sb>Firepower</i-sb> equal to your Charge."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Larimore has 5 Firepower. He accumulates these by recharging during the Ante phase, and spends them later for powerful effects."
+ "source": "Official Card (TTS Mod)"
 }

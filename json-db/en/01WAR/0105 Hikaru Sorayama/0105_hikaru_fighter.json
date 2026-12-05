@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Geomantic Assault",
- "mechanic_summary": "",
- "special_mechanic": "Element",
  "full_name": "Hikaru Sorayama",
  "title": "Geomancer",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Element",
+ "unique_ability": "Geomantic Assault",
  "component_list": [
   "010501b",
   "010504",
@@ -27,5 +23,6 @@
   "010597",
   "010598",
   "010599"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

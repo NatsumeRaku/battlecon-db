@@ -8,15 +8,14 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "RIDE OF A LIFETIME",
- "unique_ability_zh": "一生座驾",
- "special_mechanic": "Motorcycle",
- "special_mechanic_zh": "摩托",
  "full_name": "Cionaodh O'Ciaominh",
  "full_name_zh": "齐奥瑙·奥齐奥明",
  "title": "Phantom Thief",
  "title_zh": "幻影神偷",
+ "special_mechanic": "Motorcycle",
+ "special_mechanic_zh": "摩托",
+ "unique_ability": "RIDE OF A LIFETIME",
+ "unique_ability_zh": "一生座驾",
  "component_list": [
   "050201b",
   "050204",
@@ -31,5 +30,6 @@
   "050281",
   "050298",
   "050299"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

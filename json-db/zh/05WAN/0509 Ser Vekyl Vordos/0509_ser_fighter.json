@@ -8,11 +8,10 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "ETERNAL SERVITUDE",
- "unique_ability_zh": "永恒侍奉",
  "special_mechanic": "Wisps",
  "special_mechanic_zh": "魂奴",
+ "unique_ability": "ETERNAL SERVITUDE",
+ "unique_ability_zh": "永恒侍奉",
  "component_list": [
   "050901b",
   "050904",
@@ -26,5 +25,6 @@
   "050980",
   "050998",
   "050999"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "ARCHMAGE'S STAFF",
- "special_mechanic": "Staff",
  "full_name": "Uleyle Kimbhe",
- "title": "",
+ "stats": {},
+ "special_mechanic": "Staff",
+ "unique_ability": "ARCHMAGE'S STAFF",
  "component_list": [
   "040901b",
   "040904",
@@ -24,5 +20,7 @@
   "040910",
   "040998",
   "040999"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

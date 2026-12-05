@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Withering Touch",
- "mechanic_summary": "",
- "special_mechanic": "Virus",
  "full_name": "Lixis Ran Kanda",
  "title": "Biomancer",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Virus",
+ "unique_ability": "Withering Touch",
  "component_list": [
   "010901b",
   "010904",
@@ -24,5 +20,6 @@
   "010910",
   "010911",
   "010999"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -7,6 +7,7 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
+ "mechanic_summary": "Welsie can use Recursion Counters to repeat attacks used on previous beats as long as those attacks were successful.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<i-sb>递归</i-sb>：P 张<i-sb>递归</i-sb>随你的弃牌堆循环。当它们从弃牌堆循环出去时，将其耗尽。当你用决策交换攻击组合时，该攻击组合上的<i-sb>递归</i-sb>随卡牌一同移动。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Welsie can use Recursion Counters to repeat attacks used on previous beats as long as those attacks were successful."
+ "source": "Official Card (TTS Mod)"
 }

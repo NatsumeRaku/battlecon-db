@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "and taking damage, she generates Blood, which is used to summon Familiars.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "optional": true
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "and taking damage, she generates Blood, which is used to summon Familiars."
+ "source": "Official Card (TTS Mod)"
 }

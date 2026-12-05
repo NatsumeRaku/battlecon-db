@@ -4,12 +4,11 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "unique_ability": "[blank]",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Platform/Foundation/Break/Area-Attack/Unbreakable/Boss Armor/attacks cannot be avoided",
  "title": "Dragonslayer",
  "fighting_styles": "Boss",
- "level": "",
+ "special_mechanic": "Platform/Foundation/Break/Area-Attack/Unbreakable/Boss Armor/attacks cannot be avoided",
+ "unique_ability": "[blank]",
+ "mechanic_summary": "[blank]",
  "component_list": [
   "023699"
  ],

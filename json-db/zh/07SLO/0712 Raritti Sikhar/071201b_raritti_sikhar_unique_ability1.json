@@ -7,6 +7,7 @@
  "series_zh": "独立",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
+ "mechanic_summary": "Raritti's Fate Cards introduce a random element to gameplay. Use her styles to mitigate the unpredictable nature of the random Fate Deck!",
  "effects": [
   {
    "timing": "Setup",
@@ -27,6 +28,5 @@
    "text": "除非被明确允许，拉丽蒂与对手均不能查看她未激活命运的正面或她命运牌库中剩余的牌。除非被明确允许，拉丽蒂不能重排她的命运。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Raritti's Fate Cards introduce a random element to gameplay. Use her styles to mitigate the unpredictable nature of the random Fate Deck!"
+ "source": "Official Card (TTS Mod)"
 }

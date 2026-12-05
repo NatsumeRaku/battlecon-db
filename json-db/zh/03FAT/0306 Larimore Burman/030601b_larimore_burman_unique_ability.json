@@ -7,6 +7,7 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
+ "mechanic_summary": "Larimore has 5 Firepower. He accumulates these by recharging during the Ante phase, and spends them later for powerful effects.",
  "effects": [
   {
    "timing": "Setup",
@@ -34,6 +35,5 @@
    "text": "<gy-b>循环：</gy-b>回收等同于你充能值的<i-sb>火力</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Larimore has 5 Firepower. He accumulates these by recharging during the Ante phase, and spends them later for powerful effects."
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Tactical Warfare",
- "special_mechanic": "Scouter",
  "full_name": "Jin",
  "title": "The Dark King",
+ "special_mechanic": "Scouter",
+ "unique_ability": "Tactical Warfare",
  "component_list": [
   "070801b",
   "070804",
@@ -22,5 +20,6 @@
   "070810",
   "070898",
   "070899"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

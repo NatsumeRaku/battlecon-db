@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "\"I can't stop here.\"",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Powersuit",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Stim/Rush/Sustain",
  "full_name": "Clinhyde Eight",
  "title": "Special Operative",
- "fighting_styles": "Disruptor",
  "level": "Intermediate",
+ "fighting_styles": "Disruptor",
+ "special_mechanic": "Stim/Rush/Sustain",
+ "unique_ability": "Powersuit",
+ "mechanic_summary": "[blank]",
+ "flavor": "\"I can't stop here.\"",
  "component_list": [
   "020801b",
   "020804",
@@ -29,5 +28,6 @@
   "020880",
   "020881",
   "020899"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

@@ -4,10 +4,9 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Perfect Planning",
- "special_mechanic": "Trap/Spring",
  "full_name": "Malandrax Mecchi",
+ "special_mechanic": "Trap/Spring",
+ "unique_ability": "Perfect Planning",
  "component_list": [
   "022401b",
   "022404",
@@ -25,5 +24,6 @@
   "022480",
   "022481",
   "022499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

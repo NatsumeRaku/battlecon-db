@@ -4,14 +4,11 @@
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Spellbreaker",
- "special_mechanic": "Spellbreakers",
  "full_name": "Baenvier Marlgrove",
  "title": "Knight Commander",
+ "stats": {},
+ "special_mechanic": "Spellbreakers",
+ "unique_ability": "Spellbreaker",
  "component_list": [
   "030201b",
   "030204",
@@ -24,5 +21,7 @@
   "030210",
   "030298",
   "030299"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

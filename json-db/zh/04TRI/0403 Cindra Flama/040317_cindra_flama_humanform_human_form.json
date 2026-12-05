@@ -7,7 +7,6 @@
  "series_zh": "试炼",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "crest": "",
  "stats": {
   "range": "N/A",
   "power": "N/A",
@@ -23,9 +22,9 @@
    "text": "循环，生命 10 或更少：将你的生命设为 10。将你的风格替换为对应颜色的凤凰风格，无论它们位于何处（你的原风格被移除）。变身为<i-sb>凤凰</i-sb>。"
   }
  ],
- "source": "Official Card (TTS Mod)",
  "linked": {
   "side": "face",
   "id": "040317b"
- }
+ },
+ "source": "Official Card (TTS Mod)"
 }

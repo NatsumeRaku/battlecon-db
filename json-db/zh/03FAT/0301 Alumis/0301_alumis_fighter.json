@@ -8,16 +8,13 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Shadow Manipulation",
- "unique_ability_zh": "暗影操控",
- "special_mechanic": "Shadow",
- "special_mechanic_zh": "暗影",
  "title": "Shadow Puppeteer",
  "title_zh": "影偶师",
+ "stats": {},
+ "special_mechanic": "Shadow",
+ "special_mechanic_zh": "暗影",
+ "unique_ability": "Shadow Manipulation",
+ "unique_ability_zh": "暗影操控",
  "component_list": [
   "030101b",
   "030104",
@@ -30,5 +27,7 @@
   "030110",
   "030198",
   "030199"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

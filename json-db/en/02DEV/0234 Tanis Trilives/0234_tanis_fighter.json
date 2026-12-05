@@ -4,15 +4,14 @@
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "flavor": "[blank]",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Grand Play",
- "mechanic_summary": "[blank]",
- "special_mechanic": "Puppet/Eris/Mephistopheles/Loki",
  "full_name": "Tanis Trilives",
  "title": "Ghostly Puppeteer",
- "fighting_styles": "Tactician",
  "level": "Advanced",
+ "fighting_styles": "Tactician",
+ "special_mechanic": "Puppet/Eris/Mephistopheles/Loki",
+ "unique_ability": "Grand Play",
+ "mechanic_summary": "[blank]",
+ "flavor": "[blank]",
  "component_list": [
   "023401b",
   "023404",
@@ -27,5 +26,6 @@
   "023497",
   "023498",
   "023499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

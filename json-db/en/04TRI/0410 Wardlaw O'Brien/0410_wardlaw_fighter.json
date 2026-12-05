@@ -4,14 +4,13 @@
  "category": "Fighter",
  "series": "TRI",
  "series_full": "Trials of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Beatdown",
- "mechanic_summary": "Gains bonuses at arena edge; movement effects that move Opponent to edge Chip 2; can Chip 2 again if Opponent already at edge; Reveal at edge: +2 Priority and Before: Advance 1",
- "special_mechanic": "Arena Edge",
  "full_name": "Wardlaw O'Brien",
  "title": "Self-Styled Villain",
- "fighting_styles": "Slugger",
  "level": "Intermediate",
+ "fighting_styles": "Slugger",
+ "special_mechanic": "Arena Edge",
+ "unique_ability": "Beatdown",
+ "mechanic_summary": "Gains bonuses at arena edge; movement effects that move Opponent to edge Chip 2; can Chip 2 again if Opponent already at edge; Reveal at edge: +2 Priority and Before: Advance 1",
  "component_list": [
   "041001b",
   "041004",
@@ -23,5 +22,6 @@
   "041009",
   "041010",
   "041099"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

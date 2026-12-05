@@ -8,18 +8,15 @@
  "series_zh": "命运",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "crest": "",
- "stats": {},
- "effects": [],
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Spellbreaker",
- "unique_ability_zh": "破咒者",
- "special_mechanic": "Spellbreakers",
- "special_mechanic_zh": "破咒者",
  "full_name": "Baenvier Marlgrove",
  "full_name_zh": "贝恩维尔·玛尔森园",
  "title": "Knight Commander",
  "title_zh": "骑士指挥官",
+ "stats": {},
+ "special_mechanic": "Spellbreakers",
+ "special_mechanic_zh": "破咒者",
+ "unique_ability": "Spellbreaker",
+ "unique_ability_zh": "破咒者",
  "component_list": [
   "030201b",
   "030204",
@@ -32,5 +29,7 @@
   "030210",
   "030298",
   "030299"
- ]
+ ],
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
 }

@@ -8,15 +8,14 @@
  "series_zh": "浪客",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "TAKE FLIGHT",
- "unique_ability_zh": "展翼",
- "special_mechanic": "Grounded/Flying",
- "special_mechanic_zh": "地面/飞行",
  "full_name": "Anya Southwind",
  "full_name_zh": "安雅·南风",
  "title": "Defender of Justice",
  "title_zh": "正义守护者",
+ "special_mechanic": "Grounded/Flying",
+ "special_mechanic_zh": "地面/飞行",
+ "unique_ability": "TAKE FLIGHT",
+ "unique_ability_zh": "展翼",
  "component_list": [
   "050101b",
   "050104",
@@ -31,5 +30,6 @@
   "050111b",
   "050180",
   "050199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

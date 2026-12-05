@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "flavor": "",
+ "mechanic_summary": "inactive. When he hits an opponent, he can activate these shackles to gain increased power.",
  "effects": [
   {
    "timing": "Setup",
@@ -32,6 +32,5 @@
    "text": "<g-b>End, your attack hit:</g-b> Activate a Shackle that was not anted this beat."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "inactive. When he hits an opponent, he can activate these shackles to gain increased power."
+ "source": "Official Card (TTS Mod)"
 }

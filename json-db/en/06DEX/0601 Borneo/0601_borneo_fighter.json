@@ -4,13 +4,12 @@
  "category": "Fighter",
  "series": "DEX",
  "series_full": "Devastation Expansion",
- "source": "Official Card (TTS Mod)",
+ "title": "Team Mascot",
+ "level": "Novice",
+ "fighting_styles": "Brawler/Novice",
+ "special_mechanic": "Borrowed Bases",
  "unique_ability": "Oddly Familiar",
  "mechanic_summary": "Uses 7 Unique Bases from other fighters in Devastation of Indines; added to hand at setup, no Standard Bases.",
- "special_mechanic": "Borrowed Bases",
- "title": "Team Mascot",
- "fighting_styles": "Brawler/Novice",
- "level": "Novice",
  "component_list": [
   "060101b",
   "060104",
@@ -28,5 +27,6 @@
   "060117",
   "060118",
   "060199"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

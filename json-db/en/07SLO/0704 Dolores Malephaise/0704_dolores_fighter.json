@@ -4,12 +4,10 @@
  "category": "Fighter",
  "series": "SLO",
  "series_full": "Solo / Standalone",
- "crest": "",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Unfurl the Wings",
- "special_mechanic": "Wings/Depleted",
  "full_name": "Dolores Malephaise",
  "title": "Mother of Monsters",
+ "special_mechanic": "Wings/Depleted",
+ "unique_ability": "Unfurl the Wings",
  "component_list": [
   "070401b",
   "070404",
@@ -23,5 +21,6 @@
   "070480",
   "070498",
   "070499"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }

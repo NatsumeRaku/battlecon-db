@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "flavor": "",
+ "mechanic_summary": "Kallistar switches between Human and Elemental Form. In Human form she is more defensive and in Elemental form she is faster and more offensive, but loses life.",
  "effects": [
   {
    "timing": "Setup",
@@ -13,6 +13,5 @@
    "text": "<b>Setup:</b> You are Human."
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Kallistar switches between Human and Elemental Form. In Human form she is more defensive and in Elemental form she is faster and more offensive, but loses life."
+ "source": "Official Card (TTS Mod)"
 }

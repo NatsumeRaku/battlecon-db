@@ -4,7 +4,6 @@
  "category": "Style",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "style_class": "style_switch",
  "crest": "<purple-star>",
  "stats": {
   "range": "+0",
@@ -26,5 +25,6 @@
    "text": "<g-b>End:</g-b> Regain a <i-sb>Force</i-sb>. You may flip both your <i-sb>Finisher</i-sb> and <i-sb>Mode</i-sb> to their reverse sides."
   }
  ],
- "source": "Official Card (TTS Mod)"
+ "source": "Official Card (TTS Mod)",
+ "style_class": "style_switch"
 }

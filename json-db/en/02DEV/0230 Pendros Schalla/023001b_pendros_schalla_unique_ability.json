@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "mechanic_summary": "Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step.",
  "effects": [
   {
    "timing": "Setup",
@@ -25,6 +26,5 @@
    "optional": true
   }
  ],
- "source": "Pending Verification",
- "mechanic_summary": "Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step."
+ "source": "Pending Verification"
 }

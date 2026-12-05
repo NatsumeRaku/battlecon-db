@@ -4,6 +4,7 @@
  "category": "Unique Ability",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "mechanic_summary": "Feylana has a Geas Pile that can hold any number of Bases. By locking up her own Bases in this pile, she gains increased power.",
  "effects": [
   {
    "timing": "Setup",
@@ -38,6 +39,5 @@
    "optional": true
   }
  ],
- "source": "Official Card (TTS Mod)",
- "mechanic_summary": "Feylana has a Geas Pile that can hold any number of Bases. By locking up her own Bases in this pile, she gains increased power."
+ "source": "Official Card (TTS Mod)"
 }

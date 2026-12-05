@@ -4,14 +4,10 @@
  "category": "Fighter",
  "series": "WAR",
  "series_full": "War of Indines",
- "source": "Official Card (TTS Mod)",
- "unique_ability": "Tidal Bond",
- "mechanic_summary": "",
- "special_mechanic": "Juto",
  "full_name": "Tatsumi Nuoc & Juto",
  "title": "Water Mystic & Familiar",
- "fighting_styles": "",
- "level": "",
+ "special_mechanic": "Juto",
+ "unique_ability": "Tidal Bond",
  "component_list": [
   "011601b",
   "011604",
@@ -24,5 +20,6 @@
   "011610",
   "011698",
   "011699"
- ]
+ ],
+ "source": "Official Card (TTS Mod)"
 }
