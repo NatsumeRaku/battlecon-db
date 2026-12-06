@@ -1,0 +1,35 @@
+{
+ "id": "000502",
+ "name": "Ultra",
+ "name_zh": "终极",
+ "category": "Reference Card",
+ "fighter": "通用",
+ "stats": {
+  "range": "N/A",
+  "power": "+3",
+  "priority": "+2",
+  "guard": "+4"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "你拥有 40 生命和 8 能量。你的能量上限为 20。",
+   "text": "你拥有 40 生命和 8 能量。你的能量上限为 20。",
+   "eid": "e190efd"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "护甲 2，在同一个回合中，你可以为每个超载投注 3 次。",
+   "text": "护甲 2，在同一个回合中，你可以为每个超载投注 3 次。"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "<b>循环：</b>生命 21+：获得 4 能量。生命 11-20：获得 5 能量。生命 10 或更少：获得 6 能量。",
+   "text": "<b>循环：</b>生命 21+：获得 4 能量。生命 11-20：获得 5 能量。生命 10 或更少：获得 6 能量。"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "000503",
+ "name": "Revenge",
+ "category": "Reference Card",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Your team gains 2 additional Force at the end of the beat.",
+   "text": "Your team gains 2 additional Force at the end of the beat."
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Each surviving team member has +1 Power, +0<initiative> Priority (a tiebreaker) on all attacks.",
+   "text": "Each surviving team member has +1 Power, +0<initiative> Priority (a tiebreaker) on all attacks."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

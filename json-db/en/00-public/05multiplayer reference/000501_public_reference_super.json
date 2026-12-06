@@ -1,0 +1,34 @@
+{
+ "id": "000501",
+ "name": "Super",
+ "category": "Reference Card",
+ "fighter": "通用",
+ "stats": {
+  "range": "N/A",
+  "power": "+2",
+  "priority": "+1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "You have 30 Life and 5 Force. Your maximum Force is 20.",
+   "text": "You have 30 Life and 5 Force. Your maximum Force is 20.",
+   "eid": "e284cf6"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You can ante each Overload 2 times in one beat.",
+   "text": "You can ante each Overload 2 times in one beat."
+  },
+  {
+   "timing": "Recycle",
+   "condition": "",
+   "effect": "<b>Recycle:</b> 16+ Life: Gain 2 Force. 8-15 Life: Gain 3 Force. 7 or less Life: Gain 4 Force.",
+   "text": "<b>Recycle:</b> 16+ Life: Gain 2 Force. 8-15 Life: Gain 3 Force. 7 or less Life: Gain 4 Force."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
