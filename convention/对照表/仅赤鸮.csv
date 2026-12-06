@@ -1,13 +1,29 @@
 ﻿id,系列,字段,英文,中文,来源,状态,依据
+0101,WAR,name_zh,Cadenza,华彩乐段,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010100,WAR,name_zh,Cadenza,华彩乐段,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010110,WAR,name_zh,Press,冲压,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010199,WAR,name_zh,Cadenza,华彩乐段,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010504,WAR,name_zh,Wrath of the Elements,元素之怒,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 011005,WAR,name_zh,Eternal,不朽,赤鸮,,台账：WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对
+011210,WAR,name_zh,Knives,小刀,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 011805,WAR,name_zh,Malicious,恶意,赤鸮,,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对
 020605,DEV,name_zh,Overlord's,帝王的,赤鸮,,2026-12-04 用户裁定卡名读作 Overlord's 无误（去[待核]）；中文取赤鸮用词库官方斗士卡表（斗士-浩劫 v2.xls）风格「帝王的」
 023598,DEV,name_zh,Bound Guardians,束缚圣卫,赤鸮,待核,赤鸮《斗士-BOSS》玛格莉娜行「Bound Guardians / 束缚圣卫」；官方卡面中文名缺（原 [blank]）
-0301,FAT,name_zh,Alumis,阿露米丝,赤鸮,,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟
-030205,FAT,name_zh,Curse,诅咒,赤鸮,,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟
-030514,FAT,name_zh,Red Moon Rage,血月狂怒,赤鸮,,赤鸮用词库对照_已覆盖.csv「Red Moon Rage」→「血月狂怒」
+0301,FAT,name_zh,Alumis,阿露米丝,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030100,FAT,name_zh,Alumis,阿露米丝,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030199,FAT,name_zh,Alumis,阿露米丝,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030205,FAT,name_zh,Curse,诅咒,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030210,FAT,name_zh,Spire,尖峰,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+0305,FAT,name_zh,Jager,雅格,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030514,FAT,name_zh,Red Moon Rage,血月狂怒,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030599,FAT,name_zh,Jager,雅格,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030604b,FAT,name_zh,Dragonflare,龙焰,赤鸮,,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟
+030606,FAT,name_zh,Dire,暴虐,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030704,FAT,name_zh,Ritherwhyte Infusion,瑞泽怀特注射,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+0308,FAT,name_zh,Thessala Three,赛萨拉·三,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030800,FAT,name_zh,Thessala Three,赛萨拉·三,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030814,FAT,name_zh,Morphing,变形,赤鸮,,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟
+030899,FAT,name_zh,Thessala Three,赛萨拉·三,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 0405,TRI,full_name_zh,Dravil Coldwater,德拉维尔·寒水,赤鸮,,chronicler=编年史家（赤鸮用词库）
 0405,TRI,name_zh,Dravil,德拉维尔,赤鸮,,chronicler=编年史家（赤鸮用词库）
 0405,TRI,title_zh,Chronicler from the North,北方编年史家,赤鸮,,chronicler=编年史家（赤鸮用词库）
@@ -22,3 +38,15 @@
 0504,WAN,title_zh,Regulamancer,律法师,赤鸮,,regulamancer=律法师（赤鸮用词库，regular+mancer）
 0508,WAN,full_name_zh,Rin Coldwater,凛·寒水,赤鸮,,赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一
 0508,WAN,name_zh,Rin,凛,赤鸮,,赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一
+0601,DEX,name_zh,Borneo,婆罗,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+060110,DEX,name_zh,Scene Shift,转场,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+060199,DEX,name_zh,Borneo,婆罗,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+060204b,DEX,name_zh,Press,冲压,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+070110,SLO,name_zh,Havoc,浩劫,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+0703,SLO,name_zh,Claus,克劳斯,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+070399,SLO,name_zh,Claus,克劳斯,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+0705,SLO,name_zh,Eliza,伊丽莎,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+070599,SLO,name_zh,Eliza,伊丽莎,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+071112,SLO,name_zh,Djare,珈芮,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+071113,SLO,name_zh,Sanghalia,桑格哈丽娅,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+071115,SLO,name_zh,Gan'tzurn,甘祖恩,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）

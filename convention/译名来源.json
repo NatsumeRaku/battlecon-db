@@ -1,200 +1,8 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-07T00:58:51+08:00",
+  "updatedAt": "2026-12-07T01:06:51+08:00",
   "note": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
   "entries": {
-    "zh:00030101:name_zh": {
-      "value": "强袭",
-      "hash": "864a87b74faacf34067121c490891a8805cebaa4",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030102:name_zh": {
-      "value": "猛冲",
-      "hash": "6aaa7b99d0d62083f5bc5ede70ea7dc2b0abb0eb",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030103:name_zh": {
-      "value": "闪避",
-      "hash": "44dfb0ea348b6c06003aa8416a1ce7f96767f802",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030104:name_zh": {
-      "value": "抓投",
-      "hash": "0bd8679b0018dba6908fb782ead8d52aae5d2202",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030105:name_zh": {
-      "value": "轰击",
-      "hash": "e324e79c6886a694ab0679f9379667c0b5268408",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030106:name_zh": {
-      "value": "射击",
-      "hash": "877481078034235bd00c16fbbd98982163614134",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030201:name_zh": {
-      "value": "还击",
-      "hash": "7f4133ebf489be077c440fc4dcbdadfaa17485df",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030202:name_zh": {
-      "value": "强打",
-      "hash": "5689a074540ba2130b5ad6f78d0eb75839be15bc",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030203:name_zh": {
-      "value": "格挡",
-      "hash": "02055b442fdcb0a0627b2c91201e7dea4292089a",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030204:name_zh": {
-      "value": "刺击",
-      "hash": "df9c1c58250731cb88d1f4602e1d9359c4b79152",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030205:name_zh": {
-      "value": "掷投",
-      "hash": "2d4e20d06ba9101c9de0a6c9253b791764bebdeb",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030206:name_zh": {
-      "value": "发波",
-      "hash": "156264061046a56e532c2c8a1f07bdee72e16789",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030301:name_zh": {
-      "value": "碎击",
-      "hash": "0757735e937b704920279f3e2fd1cf2d8445ec6b",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030302:name_zh": {
-      "value": "攫取",
-      "hash": "5b3108abbc2be28fab952467387808505d9c88e7",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030303:name_zh": {
-      "value": "回击",
-      "hash": "180442b98432e5ea173cbba92018868b9a0243ad",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030304:name_zh": {
-      "value": "滑步",
-      "hash": "fcfbe69b8f2567edc2153a368b6e6eb732a78ca6",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030305:name_zh": {
-      "value": "闪击",
-      "hash": "3488bbe17aa76c74f1e54ac35a2a263f539aed7d",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030306:name_zh": {
-      "value": "魔弹",
-      "hash": "912e09abeab835f4d613790771da372002f11307",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030401:name_zh": {
-      "value": "崩击",
-      "hash": "d6fff46df39d13b041f5bfd827644e5f07e1a4ef",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030402:name_zh": {
-      "value": "奔袭",
-      "hash": "aef956d5075232b7036c09c4ee4b9c2063b78828",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030403:name_zh": {
-      "value": "翻滚",
-      "hash": "676f262ddcf438f9b11d489a5127a79f2681850e",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030404:name_zh": {
-      "value": "投撞",
-      "hash": "79b6fc4113c4a6b8dd79546cd86f857793097f6b",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030405:name_zh": {
-      "value": "暴击",
-      "hash": "5e5427d6751f582f0bb53c812a6cebd5d74046f6",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
-    "zh:00030406:name_zh": {
-      "value": "炮轰",
-      "hash": "87723ee2133b946cc35c9b22ea6a0bba1727c730",
-      "source": "官方",
-      "status": "已确认",
-      "note": "实卡录入官方译名（用户 2026-12-06 确认）",
-      "updatedAt": "2026-12-06T01:54:48+08:00"
-    },
     "zh:011805:name_zh": {
       "value": "恶意",
       "hash": "f9a474bf2d6515bbcc8cfa004929d2ac5fd5193a",
@@ -239,25 +47,25 @@
       "value": "阿露米丝",
       "hash": "2eeb57c392bce28cd74312fce1986b6f528f9504",
       "source": "赤鸮",
-      "status": "",
-      "note": "FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟",
-      "updatedAt": "2026-12-06T01:42:16+08:00"
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
     },
     "zh:030205:name_zh": {
       "value": "诅咒",
       "hash": "cdeb2e9e8983c694eb6baea335670e62f0936543",
       "source": "赤鸮",
-      "status": "",
-      "note": "FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟",
-      "updatedAt": "2026-12-06T01:42:16+08:00"
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
     },
     "zh:030514:name_zh": {
       "value": "血月狂怒",
       "hash": "bd81d5f1421ec456d227bd7e3836803a0d25d6f8",
       "source": "赤鸮",
-      "status": "",
-      "note": "赤鸮用词库对照_已覆盖.csv「Red Moon Rage」→「血月狂怒」",
-      "updatedAt": "2026-12-06T01:42:16+08:00"
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
     },
     "zh:030604b:name_zh": {
       "value": "龙焰",
@@ -850,6 +658,230 @@
       "status": "已确认",
       "note": "实卡逐字段核验（2026-12-07 照片）",
       "updatedAt": "2026-12-07T00:58:51+08:00"
+    },
+    "zh:010100:name_zh": {
+      "value": "华彩乐段",
+      "hash": "a2abd85b6db9675c224686dc8bb3dfb5dfe30413",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:010110:name_zh": {
+      "value": "冲压",
+      "hash": "7d75d7032d1b438cbb67bebbb956b0efadf727c6",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:010199:name_zh": {
+      "value": "华彩乐段",
+      "hash": "a2abd85b6db9675c224686dc8bb3dfb5dfe30413",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:0101:name_zh": {
+      "value": "华彩乐段",
+      "hash": "a2abd85b6db9675c224686dc8bb3dfb5dfe30413",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:010504:name_zh": {
+      "value": "元素之怒",
+      "hash": "88ee2e5eb1e1245f5cde3ec1aa7574385154cd0e",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:011210:name_zh": {
+      "value": "小刀",
+      "hash": "7e78f3b921dfc1b8446f8c7a4ada06b647504f01",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030100:name_zh": {
+      "value": "阿露米丝",
+      "hash": "2eeb57c392bce28cd74312fce1986b6f528f9504",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030199:name_zh": {
+      "value": "阿露米丝",
+      "hash": "2eeb57c392bce28cd74312fce1986b6f528f9504",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030210:name_zh": {
+      "value": "尖峰",
+      "hash": "0d5ca45180c79c582948d579bdc2bd6fb22e1537",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030599:name_zh": {
+      "value": "雅格",
+      "hash": "9b4837f22f4799b90156a44d641a3994f45f9dfb",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:0305:name_zh": {
+      "value": "雅格",
+      "hash": "9b4837f22f4799b90156a44d641a3994f45f9dfb",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030606:name_zh": {
+      "value": "暴虐",
+      "hash": "5655cc61141a5ef51b5b5dabf2187d688fdd0a11",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030704:name_zh": {
+      "value": "瑞泽怀特注射",
+      "hash": "6d99ce481bda274ca9c96929814bf7bc6366db28",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030800:name_zh": {
+      "value": "赛萨拉·三",
+      "hash": "504b42c8442adbc8436310cc971a906e35f4c1c4",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:030899:name_zh": {
+      "value": "赛萨拉·三",
+      "hash": "504b42c8442adbc8436310cc971a906e35f4c1c4",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:0308:name_zh": {
+      "value": "赛萨拉·三",
+      "hash": "504b42c8442adbc8436310cc971a906e35f4c1c4",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:060110:name_zh": {
+      "value": "转场",
+      "hash": "82b64f9960a85811c2cfc365b0a016ce3a00e8cb",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:060199:name_zh": {
+      "value": "婆罗",
+      "hash": "6a99d147a1bc710a669c20beb76b1dd7610668b5",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:0601:name_zh": {
+      "value": "婆罗",
+      "hash": "6a99d147a1bc710a669c20beb76b1dd7610668b5",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:060204b:name_zh": {
+      "value": "冲压",
+      "hash": "7d75d7032d1b438cbb67bebbb956b0efadf727c6",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:070110:name_zh": {
+      "value": "浩劫",
+      "hash": "a171978c075aa8b7a2069a4eb940ada4cbbf99c5",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:070399:name_zh": {
+      "value": "克劳斯",
+      "hash": "673721fd2e1c12ee320dba67010c01e1be5d5d3d",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:0703:name_zh": {
+      "value": "克劳斯",
+      "hash": "673721fd2e1c12ee320dba67010c01e1be5d5d3d",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:070599:name_zh": {
+      "value": "伊丽莎",
+      "hash": "86110a661a79c7f3fb01cb1bfe9f2d597756e4d4",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:0705:name_zh": {
+      "value": "伊丽莎",
+      "hash": "86110a661a79c7f3fb01cb1bfe9f2d597756e4d4",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:071112:name_zh": {
+      "value": "珈芮",
+      "hash": "58629cbfe329a5777b99663ceed593669df399d0",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:071113:name_zh": {
+      "value": "桑格哈丽娅",
+      "hash": "1c42bc985188cb5c4c31da21397660c64721047d",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
+    },
+    "zh:071115:name_zh": {
+      "value": "甘祖恩",
+      "hash": "8639e6c40fa0eaa2605fab16c0928ae183a2749f",
+      "source": "赤鸮",
+      "status": "待核",
+      "note": "与赤鸮词库一致（BC用词库 v3）",
+      "updatedAt": "2026-12-07T01:06:51+08:00"
     }
   }
 }
