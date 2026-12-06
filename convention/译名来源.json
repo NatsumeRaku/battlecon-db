@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-07T01:12:43+08:00",
+  "updatedAt": "2026-12-07T01:14:01+08:00",
   "note": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
   "entries": {
     "zh:011805:name_zh": {
@@ -1418,6 +1418,670 @@
       "status": "待核",
       "note": "赤鸮把 Retribution 与 Vengeance 混作「报复」；021105 已用「报复」，此处保留「报应」（2026-12-07）",
       "updatedAt": "2026-12-07T01:12:43+08:00"
+    },
+    "zh:010101b:name_zh": {
+      "value": "钢铁之躯",
+      "hash": "7942a1084448c21aef1bb211ffd82f6d3c6b29c7",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010104b:name_zh": {
+      "value": "反馈力场",
+      "hash": "d3930c7601c29e5bbcc30fdd7746962e7d12b965",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010104:name_zh": {
+      "value": "火箭冲压",
+      "hash": "9d3a4a8d8c1df4c4c3c623acb3d7a3f28f88bbbc",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010105:name_zh": {
+      "value": "液压",
+      "hash": "b7501e3f29d1e525d53e581b51d012cd3143eb0e",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010108:name_zh": {
+      "value": "发条",
+      "hash": "57971d68563d791e5fd6e85e4915a45f55815678",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010308:name_zh": {
+      "value": "放血",
+      "hash": "5f54f20759626fad7062086b2bcd022d74fe9db7",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010408:name_zh": {
+      "value": "咒逐",
+      "hash": "abe4ba5b304acc13d8b1c1fd33eddd2ff7461bee",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010410:name_zh": {
+      "value": "血光",
+      "hash": "224fdc5931c0bfaa0bd1138cfd57b6688a73e88c",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010412:name_zh": {
+      "value": "不朽",
+      "hash": "2a3d461e916906d7adf04f3bf655cda900e149ef",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010414:name_zh": {
+      "value": "无尽",
+      "hash": "fb68101a77f8dd9261da6bd37f4b55bba7c16214",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010415:name_zh": {
+      "value": "腐化",
+      "hash": "5eb5133fd33da702dd55482205126bcb7e06fd5a",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010506:name_zh": {
+      "value": "横扫",
+      "hash": "ff10422b459f8cc17badc171e1d64d313d2afb8f",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010604:name_zh": {
+      "value": "超新星",
+      "hash": "17ae81079ba0aa07131267e6c5671fee6a5f116c",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010801b:name_zh": {
+      "value": "门径陷阱",
+      "hash": "6528b0a13d78521bdce8c3e5170de9859a64e2d6",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010805:name_zh": {
+      "value": "猎人的",
+      "hash": "d029e0dd2f1c5ffd5ad33866ebcad4ee35702fb4",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010810:name_zh": {
+      "value": "陷阱",
+      "hash": "63fdacd99c40264639c4211c860c1420ccfa6daa",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010905:name_zh": {
+      "value": "剧毒",
+      "hash": "92a837c35ddc8f62223891c3deb7bd2c7add3e86",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010907:name_zh": {
+      "value": "修剪",
+      "hash": "5aabed4d092e91b1559ad8041ba387d1aaf98761",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:010908:name_zh": {
+      "value": "扎根",
+      "hash": "fdde1719256d4091176fe04639b779988ab3eb43",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011008:name_zh": {
+      "value": "纪念",
+      "hash": "09849581e4462e56973671d4e5b17ea0f6a86f4e",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011104:name_zh": {
+      "value": "化神",
+      "hash": "85759cbda231ae5066e4aad308617abdfe6daf9d",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011110:name_zh": {
+      "value": "祝福",
+      "hash": "fb9233d53d2ae2c5eaa810ddc0e833c3844b34a9",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011305:name_zh": {
+      "value": "狙击",
+      "hash": "9be4f4151131ea78bf2f916faaea0322de443655",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011510:name_zh": {
+      "value": "预兆",
+      "hash": "17b335020695988af7bf855a394e0e5196f0fbda",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011605:name_zh": {
+      "value": "塞壬",
+      "hash": "cfad681cc08bdb0c8547d457034747781b88e34f",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011606:name_zh": {
+      "value": "激流",
+      "hash": "a7424fda5847960183a84e9bb1f0126965e08a65",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011608:name_zh": {
+      "value": "无畏",
+      "hash": "104ce4bdf8be855f9744ea73a4523eea64efae1d",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011610:name_zh": {
+      "value": "漩涡",
+      "hash": "32eedf8fe32d704909da16b626992894133d77cd",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011705:name_zh": {
+      "value": "荣耀",
+      "hash": "ea9c57eedaa7e3a43da7fc25fcf0544e63c4d171",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:011707:name_zh": {
+      "value": "收割",
+      "hash": "0615793daf107ff861f7b644819aae04b8eda5fe",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030204:name_zh": {
+      "value": "断咒",
+      "hash": "1ef271c3183ed7bfa9b3d417b09c9bd70169116f",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030207:name_zh": {
+      "value": "符文",
+      "hash": "52bd5ee23b8db4bdaa88593fb63011a547539ecd",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030208:name_zh": {
+      "value": "毁灭",
+      "hash": "49e6197ac51a94df3a9b8d601d2f92aa6fbcc336",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030209:name_zh": {
+      "value": "新月",
+      "hash": "d2f58bdbbb787d9e4852962486930817d2225895",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030304:name_zh": {
+      "value": "碎骨者",
+      "hash": "8f819479b48042bd86313e66e45a84ed8aa6aa33",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030305:name_zh": {
+      "value": "严寒",
+      "hash": "e1f926a673e67c2eb531601c6e02391b19a6e306",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030307:name_zh": {
+      "value": "男爵的",
+      "hash": "c5f1746dd447b51f5ef2820bd4203e2e487ef3eb",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030309:name_zh": {
+      "value": "元素",
+      "hash": "74f529b607aafbf5841c91c38eb57a41b8be30c6",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030405:name_zh": {
+      "value": "彗星",
+      "hash": "88d45e3a398357368bd64a05b17c59b0ee173d9c",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030407:name_zh": {
+      "value": "银河",
+      "hash": "760cfba51d956bf49a19f1e508d918f033b3de41",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030408:name_zh": {
+      "value": "极光",
+      "hash": "ef4ed95b844ed04e0b9984a026a476b10936a461",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030409:name_zh": {
+      "value": "魔法",
+      "hash": "53ce4fd2b0ed8831b721a5c71032c91303ee157e",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030411:name_zh": {
+      "value": "魔法形态",
+      "hash": "bae693ef4070ef826ab4b8ab2433f2c93798e639",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030412:name_zh": {
+      "value": "骑士形态",
+      "hash": "25ca6e170af70ed0e3a6d2c76918717262046278",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030413:name_zh": {
+      "value": "宇宙形态",
+      "hash": "45a1d946cc924b21db4fed79706ff7ed39aafa72",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030509:name_zh": {
+      "value": "血月",
+      "hash": "80460761ae9985b34d39af7016653b884e30ef3c",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030607:name_zh": {
+      "value": "龙息",
+      "hash": "deddd0db84e0e6ceef05ba883e9a503f031b4d85",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030710:name_zh": {
+      "value": "力场",
+      "hash": "64dde1aa27209a3e6938c7d4b5119c080ceb867b",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030901b:name_zh": {
+      "value": "时间循环",
+      "hash": "7055142fe09dcb5a18ce31e1adfb2e1ce0fb02f3",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030905:name_zh": {
+      "value": "视差",
+      "hash": "364f9d52a2afa737aebb7d2029b0cd4f97cdedcc",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030911:name_zh": {
+      "value": "未来",
+      "hash": "48595908a409cc0ab0bd5173e8f22a392385ea38",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:030912:name_zh": {
+      "value": "现在",
+      "hash": "a511e8442ff2ce982c0b6193e9ce76783831420c",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:031006:name_zh": {
+      "value": "撕裂",
+      "hash": "0a80a81c87581a1f42e6f7eec56203c114df1873",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040106:name_zh": {
+      "value": "规章",
+      "hash": "f332f75e7390de821688c39c4e0055dd056f9c22",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040207:name_zh": {
+      "value": "潦草",
+      "hash": "331f4aaa41c90a42746a92f023b1b6fbb93c9b1b",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040310:name_zh": {
+      "value": "凤凰",
+      "hash": "3d0d02ec28ccadda1631d70c69a01aee97f47023",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040313:name_zh": {
+      "value": "阴燃",
+      "hash": "2ccd70f66b4f0e8edf9232cf3d9b6e4d0d49d3c9",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040317b:name_zh": {
+      "value": "凤凰形态",
+      "hash": "4944f6826bddaf02baea741fcf752b9eef7db1ad",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040405:name_zh": {
+      "value": "踉跄",
+      "hash": "5cd205706f8b2d8d5c7e82d996cb7583f0a5b03e",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040410:name_zh": {
+      "value": "酒桶",
+      "hash": "2c06cc81edf8d0094674e05b650f457a0dd9570d",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040510:name_zh": {
+      "value": "风暴",
+      "hash": "452980d9cb777120e8b504bfa87c3d3b4a104fba",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040604b:name_zh": {
+      "value": "完全控制",
+      "hash": "eedd67bbb1a9871601bbda9d97ca2834674d6244",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040607:name_zh": {
+      "value": "鲁莽",
+      "hash": "9336568e51962cd5f88137a71e2e362f613040d2",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040705:name_zh": {
+      "value": "贪食",
+      "hash": "cffe7dc6c8beb6f05d0e81af399650639ff97cbc",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040707:name_zh": {
+      "value": "吞噬",
+      "hash": "46ba428a5b100fc923f97a0478e672ef74aae91d",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040710:name_zh": {
+      "value": "獠牙",
+      "hash": "6b1fdf152b7a116ab42a4dab191eeeb287555fb3",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040804b:name_zh": {
+      "value": "黑风",
+      "hash": "d222ae312a5aa1bdacaf69a12fb43f3e83290693",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040904b:name_zh": {
+      "value": "大法师的野心",
+      "hash": "96b69bf40e74822403efd28aa3a39ddef6c4d1e8",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040906:name_zh": {
+      "value": "半影",
+      "hash": "4c2f847f29abfbd52db85c038c1984baa437946c",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:040908:name_zh": {
+      "value": "加速",
+      "hash": "1580a79480b2a86fc081e3c7f032e79e0b6f2fe1",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:041008:name_zh": {
+      "value": "沉重",
+      "hash": "4a2df749f5f2ea2421c55427d8e0d279b0809477",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:050104:name_zh": {
+      "value": "落日飞身踢",
+      "hash": "6044d0ade9ee424fe77a70ee1798f15fccf10704",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:050106:name_zh": {
+      "value": "正义",
+      "hash": "838ce80f0e0be703b456e88ddf2fe524a3817f5d",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:060208:name_zh": {
+      "value": "漩涡",
+      "hash": "32eedf8fe32d704909da16b626992894133d77cd",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:070106:name_zh": {
+      "value": "灾变",
+      "hash": "ee67306ae3ecbb47d44afd77c0815fcdff3f0804",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:070108:name_zh": {
+      "value": "毁灭",
+      "hash": "49e6197ac51a94df3a9b8d601d2f92aa6fbcc336",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:070498:name_zh": {
+      "value": "双翼",
+      "hash": "2b3e5010113a52ade2fe3d1fcce2d9386143b3c4",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:070605:name_zh": {
+      "value": "血红",
+      "hash": "76ed09c85c033520136086c9b0becf6262b438e2",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:071007:name_zh": {
+      "value": "求索",
+      "hash": "a4e74dd7f8fa322458b730250cd3df6892541116",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:071009:name_zh": {
+      "value": "王冠",
+      "hash": "2602f9e563bfc27713b91f17e86ffcf1409e2239",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:071010:name_zh": {
+      "value": "战锤",
+      "hash": "52ac396b38867269d4c1f2feaad71979672487b6",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:071207:name_zh": {
+      "value": "重洗",
+      "hash": "608da96fb97df25e3f1405f75bd4e178713cbbf6",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
+    },
+    "zh:071217:name_zh": {
+      "value": "洋葱骑士",
+      "hash": "4a5ace51fbb3c2d5322ef68b903872a929c00739",
+      "source": "社区",
+      "status": "待核",
+      "note": "与知乎译文一致（zhuanlan 角色合集）",
+      "updatedAt": "2026-12-07T01:14:01+08:00"
     }
   }
 }

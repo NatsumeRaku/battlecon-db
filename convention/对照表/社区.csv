@@ -1,1 +1,84 @@
 ﻿id,系列,字段,英文,中文,来源,状态,依据
+010101b,WAR,name_zh,Iron Body,钢铁之躯,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010104,WAR,name_zh,Rocket Press,火箭冲压,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010104b,WAR,name_zh,Feedback Field,反馈力场,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010105,WAR,name_zh,Hydraulic,液压,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010108,WAR,name_zh,Clockwork,发条,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010308,WAR,name_zh,Bloodletting,放血,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010408,WAR,name_zh,Anathema,咒逐,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010410,WAR,name_zh,Bloodlight,血光,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010412,WAR,name_zh,Immortality,不朽,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010414,WAR,name_zh,Endless,无尽,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010415,WAR,name_zh,Corruption,腐化,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010506,WAR,name_zh,Sweeping,横扫,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010604,WAR,name_zh,Supernova,超新星,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010801b,WAR,name_zh,Gate Trap,门径陷阱,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010805,WAR,name_zh,Hunter's,猎人的,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010810,WAR,name_zh,Snare,陷阱,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010905,WAR,name_zh,Venomous,剧毒,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010907,WAR,name_zh,Pruning,修剪,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+010908,WAR,name_zh,Rooted,扎根,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011008,WAR,name_zh,Memento,纪念,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011104,WAR,name_zh,Apotheosis,化神,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011110,WAR,name_zh,Blessing,祝福,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011305,WAR,name_zh,Sniper,狙击,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011510,WAR,name_zh,Omen,预兆,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011605,WAR,name_zh,Siren,塞壬,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011606,WAR,name_zh,Riptide,激流,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011608,WAR,name_zh,Fearless,无畏,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011610,WAR,name_zh,Whirlpool,漩涡,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011705,WAR,name_zh,Glorious,荣耀,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+011707,WAR,name_zh,Reaping,收割,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030204,FAT,name_zh,Spellbreak,断咒,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030207,FAT,name_zh,Runic,符文,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030208,FAT,name_zh,Destruction,毁灭,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030209,FAT,name_zh,Crescent,新月,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030304,FAT,name_zh,Bone Breaker,碎骨者,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030305,FAT,name_zh,Frigid,严寒,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030307,FAT,name_zh,Baron's,男爵的,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030309,FAT,name_zh,Elementary,元素,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030405,FAT,name_zh,Comet,彗星,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030407,FAT,name_zh,Galactic,银河,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030408,FAT,name_zh,Aurora,极光,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030409,FAT,name_zh,Magical,魔法,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030411,FAT,name_zh,Magical Form,魔法形态,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030412,FAT,name_zh,Knight Form,骑士形态,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030413,FAT,name_zh,Cosmic Form,宇宙形态,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030509,FAT,name_zh,Blood Moon,血月,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030607,FAT,name_zh,Dragonbreath,龙息,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030710,FAT,name_zh,Field,力场,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030901b,FAT,name_zh,Time Loop,时间循环,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030905,FAT,name_zh,Parallax,视差,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030911,FAT,name_zh,Future,未来,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+030912,FAT,name_zh,Present,现在,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+031006,FAT,name_zh,Rending,撕裂,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040106,TRI,name_zh,Regulation,规章,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040207,TRI,name_zh,Scrawled,潦草,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040310,TRI,name_zh,Phoenix,凤凰,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040313,TRI,name_zh,Smoldering,阴燃,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040317b,TRI,name_zh,Phoenix Form,凤凰形态,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040405,TRI,name_zh,Shuffling,踉跄,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040410,TRI,name_zh,Keg,酒桶,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040510,TRI,name_zh,Storm,风暴,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040604b,TRI,name_zh,TOTAL CONTROL,完全控制,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040607,TRI,name_zh,Reckless,鲁莽,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040705,TRI,name_zh,Voracious,贪食,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040707,TRI,name_zh,Devouring,吞噬,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040710,TRI,name_zh,Teeth,獠牙,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040804b,TRI,name_zh,THE BLACK WIND,黑风,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040904b,TRI,name_zh,ARCHMAGE'S AMBITION,大法师的野心,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040906,TRI,name_zh,Penumbral,半影,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+040908,TRI,name_zh,Quickening,加速,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+041008,TRI,name_zh,Massive,沉重,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+050104,WAN,name_zh,Sundowner Dropkick,落日飞身踢,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+050106,WAN,name_zh,Justice,正义,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+060208,DEX,name_zh,Whirlpool,漩涡,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+070106,SLO,name_zh,Cataclysmic,灾变,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+070108,SLO,name_zh,Destruction,毁灭,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+070498,SLO,name_zh,Wings,双翼,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+070605,SLO,name_zh,Blood Red,血红,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+071007,SLO,name_zh,Questing,求索,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+071009,SLO,name_zh,Crown,王冠,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+071010,SLO,name_zh,Warhammer,战锤,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+071207,SLO,name_zh,Reshuffled,重洗,社区,待核,与知乎译文一致（zhuanlan 角色合集）
+071217,SLO,name_zh,Onion Knight,洋葱骑士,社区,待核,与知乎译文一致（zhuanlan 角色合集）
