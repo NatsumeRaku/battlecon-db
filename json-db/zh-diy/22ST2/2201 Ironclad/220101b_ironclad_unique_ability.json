@@ -31,19 +31,19 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e429b28",
+   "eid": "eb69c0f",
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中，可选：</r-b>消耗任意数量<i-sb>易伤</i-sb>：每消耗 1 易伤就 <i-sb>+X 威力</i-sb>，X 是你本次攻击印刷威力的一半，向下取整。",
-   "text": "<r-b>命中，可选：</r-b>消耗任意数量<i-sb>易伤</i-sb>：每消耗 1 易伤就 <i-sb>+X 威力</i-sb>，X 是你本次攻击印刷威力的一半，向下取整。",
+   "effect": "<r-b>命中，可选：</r-b>消耗任意数量<i-sb>易伤</i-sb>：每消耗 1 易伤就 <i-sb>+X 威力</i-sb>，X 是你本次攻击印刷威力的一半（向下取整）。",
+   "text": "<r-b>命中，可选：</r-b>消耗任意数量<i-sb>易伤</i-sb>：每消耗 1 易伤就 <i-sb>+X 威力</i-sb>，X 是你本次攻击印刷威力的一半（向下取整）。",
    "optional": true
   },
   {
-   "eid": "e5b899b",
+   "eid": "e7cd9c8",
    "timing": "Recycle",
    "condition": "you discarded a Style this beat",
-   "effect": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>，至多 3。",
-   "text": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>，至多 3。"
+   "effect": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。",
+   "text": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。"
   }
  ],
  "source": "DIY"

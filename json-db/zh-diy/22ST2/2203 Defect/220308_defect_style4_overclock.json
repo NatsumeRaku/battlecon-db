@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e96443d",
+   "eid": "e3f56e4",
    "timing": "Reveal",
    "condition": "",
-   "effect": "<gy-b>展示：</gy-b>你的<i-sb>集中</i-sb> +1，至多 3。",
-   "text": "<gy-b>展示：</gy-b>你的<i-sb>集中</i-sb> +1，至多 3。"
+   "effect": "<gy-b>展示：</gy-b>你的<i-sb>集中</i-sb> +1（至多 3）。",
+   "text": "<gy-b>展示：</gy-b>你的<i-sb>集中</i-sb> +1（至多 3）。"
   },
   {
    "eid": "ef8585e",

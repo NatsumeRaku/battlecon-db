@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ec4cb38",
+   "eid": "ed3a6f1",
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>余烬</i-sb>数的三倍，至多 9；然后消耗你的所有余烬。",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>余烬</i-sb>数的三倍，至多 9；然后消耗你的所有余烬。"
+   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>余烬</i-sb>数的三倍（至多 9）；然后消耗你的所有余烬。",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>余烬</i-sb>数的三倍（至多 9）；然后消耗你的所有余烬。"
   }
  ],
  "linked": {

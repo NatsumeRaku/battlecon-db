@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e08849b",
+   "eid": "eb32ddd",
    "timing": "Before",
    "condition": "",
-   "effect": "<bl-b>前置：</bl-b>本回合你每消耗 1 <i-sb>星力</i-sb> 就 <i-sb>+1 威力</i-sb>，至多 +3。",
-   "text": "<bl-b>前置：</bl-b>本回合你每消耗 1 <i-sb>星力</i-sb> 就 <i-sb>+1 威力</i-sb>，至多 +3。"
+   "effect": "<bl-b>前置：</bl-b>本回合你每消耗 1 <i-sb>星力</i-sb> 就 <i-sb>+1 威力</i-sb>（至多 +3）。",
+   "text": "<bl-b>前置：</bl-b>本回合你每消耗 1 <i-sb>星力</i-sb> 就 <i-sb>+1 威力</i-sb>（至多 +3）。"
   },
   {
    "eid": "e83e1f8",

@@ -22,11 +22,11 @@
    "text": "<b>护甲 4</b>"
   },
   {
-   "eid": "e1da488",
+   "eid": "e2ebd31",
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b><i-sb>+2X 威力</i-sb>，X 是你当前的护甲值，不足 2 则改为 2。",
-   "text": "<g-b>开始：</g-b><i-sb>+2X 威力</i-sb>，X 是你当前的护甲值，不足 2 则改为 2。"
+   "effect": "<g-b>开始：</g-b><i-sb>+2X 威力</i-sb>，X 是你当前的护甲值（不足 2 则改为 2）。",
+   "text": "<g-b>开始：</g-b><i-sb>+2X 威力</i-sb>，X 是你当前的护甲值（不足 2 则改为 2）。"
   }
  ],
  "linked": {

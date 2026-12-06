@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ea303c4",
+   "eid": "e04d165",
    "timing": "Reveal",
    "condition": "",
-   "effect": "<gy-b>展示：</gy-b>变为<i-sb>神格</i-sb>，不支付奇迹。",
-   "text": "<gy-b>展示：</gy-b>变为<i-sb>神格</i-sb>，不支付奇迹。"
+   "effect": "<gy-b>展示：</gy-b>变为<i-sb>神格</i-sb>（不支付奇迹）。",
+   "text": "<gy-b>展示：</gy-b>变为<i-sb>神格</i-sb>（不支付奇迹）。"
   }
  ],
  "linked": {

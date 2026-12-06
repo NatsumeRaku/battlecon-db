@@ -23,11 +23,11 @@
    "text": "<gy-b>展示，离开平静：</gy-b>获得 1 能量。"
   },
   {
-   "eid": "ea66dec",
+   "eid": "e0b19dc",
    "timing": "End",
    "condition": "you are in Calm",
-   "effect": "<g-b>结束，处于平静：</g-b>回收 <i-sb>1 奇迹</i-sb>，至多 3。",
-   "text": "<g-b>结束，处于平静：</g-b>回收 <i-sb>1 奇迹</i-sb>，至多 3。"
+   "effect": "<g-b>结束，处于平静：</g-b>回收 <i-sb>1 奇迹</i-sb>（至多 3）。",
+   "text": "<g-b>结束，处于平静：</g-b>回收 <i-sb>1 奇迹</i-sb>（至多 3）。"
   },
   {
    "eid": "e6d7b6f",

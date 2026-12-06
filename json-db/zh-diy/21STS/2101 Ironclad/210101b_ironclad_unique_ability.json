@@ -16,18 +16,18 @@
    "text": "<b>初始设置：</b><i-sb>烧毁区</i-sb>为空，公开摆放。你拥有 5 个<i-sb>余烬指示物</i-sb>，放在你的供应区。"
   },
   {
-   "eid": "eb76673",
+   "eid": "e634326",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>，至多 5 个。",
-   "text": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>，至多 5 个。"
+   "effect": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>（至多 5 个）。",
+   "text": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>（至多 5 个）。"
   },
   {
-   "eid": "ed9e658",
+   "eid": "e7df6a5",
    "timing": "Reveal",
    "condition": "",
-   "effect": "<gy-b>展示：</gy-b><i-sb>烧毁区</i-sb>每有 1 张牌，就 <i-sb>+1 威力</i-sb>，至多 <i-sb>+3</i-sb>。",
-   "text": "<gy-b>展示：</gy-b><i-sb>烧毁区</i-sb>每有 1 张牌，就 <i-sb>+1 威力</i-sb>，至多 <i-sb>+3</i-sb>。"
+   "effect": "<gy-b>展示：</gy-b><i-sb>烧毁区</i-sb>每有 1 张牌，就 <i-sb>+1 威力</i-sb>（至多 <i-sb>+3</i-sb>）。",
+   "text": "<gy-b>展示：</gy-b><i-sb>烧毁区</i-sb>每有 1 张牌，就 <i-sb>+1 威力</i-sb>（至多 <i-sb>+3</i-sb>）。"
   },
   {
    "eid": "eb64d8f",

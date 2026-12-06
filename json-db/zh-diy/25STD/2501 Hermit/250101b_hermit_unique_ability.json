@@ -9,32 +9,32 @@
  "mechanic_summary": "The Hermit has a 6-slot Cylinder (slots 1-6, placed openly) and up to 2 live bullets. The bullet marker starts in slot 1 (public) and advances 1 slot at End, looping 6 to 1. When his attack resolves, if the marker's slot holds a bullet, +3 Power and remove that bullet (fired); an empty slot gives no modifier. Load: a card effect places 1 bullet into a slot of your choice (max 2 in the Cylinder; cannot load when full).",
  "effects": [
   {
-   "eid": "e1d5232",
+   "eid": "e20b49c",
    "timing": "",
    "condition": "",
-   "effect": "你有弹巢轮盘，共 6 格，1~6 号格，公开放置与至多 2 枚实体弹。弹头标记开局位于 1 号格，公开。",
-   "text": "你有弹巢轮盘，共 6 格，1~6 号格，公开放置与至多 2 枚实体弹。弹头标记开局位于 1 号格，公开。"
+   "effect": "你有弹巢轮盘（6 格，1~6 号格，公开放置）与至多 2 枚实体弹。弹头标记开局位于 1 号格。",
+   "text": "你有弹巢轮盘（6 格，1~6 号格，公开放置）与至多 2 枚实体弹。弹头标记开局位于 1 号格。"
   },
   {
-   "eid": "e0f19f6",
+   "eid": "ecff08a",
    "timing": "End",
    "condition": "",
-   "effect": "弹头前进 1 格，6 到 1 循环。",
-   "text": "弹头前进 1 格，6 到 1 循环。"
+   "effect": "弹头前进 1 格（6 到 1 循环）。",
+   "text": "弹头前进 1 格（6 到 1 循环）。"
   },
   {
-   "eid": "ed95ec1",
+   "eid": "e4576fe",
    "timing": "",
    "condition": "",
-   "effect": "你的攻击结算时：若弹头所在格有弹：<i-sb>+3 威力</i-sb>，移除该弹，射出；空弹格：无修正。",
-   "text": "你的攻击结算时：若弹头所在格有弹：<i-sb>+3 威力</i-sb>，移除该弹，射出；空弹格：无修正。"
+   "effect": "你的攻击结算时：若弹头所在格有弹：<i-sb>+3 威力</i-sb>，移除该弹；空弹格：无修正。",
+   "text": "你的攻击结算时：若弹头所在格有弹：<i-sb>+3 威力</i-sb>，移除该弹；空弹格：无修正。"
   },
   {
-   "eid": "e41777f",
+   "eid": "e437646",
    "timing": "",
    "condition": "",
-   "effect": "装弹：卡面效果可放置 1 弹至你选择的空格，至多 2 枚在巢，巢满则不能装。",
-   "text": "装弹：卡面效果可放置 1 弹至你选择的空格，至多 2 枚在巢，巢满则不能装。"
+   "effect": "装弹：卡面效果可放置 1 弹至你选择的空格（至多 2 枚在巢，巢满则不能装）。",
+   "text": "装弹：卡面效果可放置 1 弹至你选择的空格（至多 2 枚在巢，巢满则不能装）。"
   }
  ],
  "source": "DIY"

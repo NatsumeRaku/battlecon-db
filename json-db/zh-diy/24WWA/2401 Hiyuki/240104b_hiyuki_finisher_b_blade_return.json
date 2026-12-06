@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ed3785d",
+   "eid": "e5204c8",
    "timing": "Start",
    "condition": "",
-   "effect": "威力+X。X=<i-sb>归刃</i-sb>区数量×2，至多 6；支付全部<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。",
-   "text": "威力+X。X=<i-sb>归刃</i-sb>区数量×2，至多 6；支付全部<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。"
+   "effect": "威力+X。X=<i-sb>归刃</i-sb>区数量×2（至多 6）；支付全部<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。",
+   "text": "威力+X。X=<i-sb>归刃</i-sb>区数量×2（至多 6）；支付全部<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。"
   }
  ],
  "linked": {

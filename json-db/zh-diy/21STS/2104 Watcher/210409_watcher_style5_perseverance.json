@@ -22,11 +22,11 @@
    "text": "<b>护甲 1</b>"
   },
   {
-   "eid": "ea6b9cc",
+   "eid": "e89016f",
    "timing": "End",
    "condition": "you took no damage",
-   "effect": "<g-b>结束，未受到伤害：</g-b>回收 <i-sb>1 奇迹</i-sb>，至多 3。",
-   "text": "<g-b>结束，未受到伤害：</g-b>回收 <i-sb>1 奇迹</i-sb>，至多 3。"
+   "effect": "<g-b>结束，未受到伤害：</g-b>回收 <i-sb>1 奇迹</i-sb>（至多 3）。",
+   "text": "<g-b>结束，未受到伤害：</g-b>回收 <i-sb>1 奇迹</i-sb>（至多 3）。"
   }
  ],
  "source": "DIY"
