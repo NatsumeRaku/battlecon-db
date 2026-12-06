@@ -1,7 +1,7 @@
 {
  "version": 2,
  "policy": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
- "updatedAt": "2026-12-06T11:21:58+08:00",
+ "updatedAt": "2026-12-06T17:36:14+08:00",
  "entries": [
   {
    "key": "zh:00030101:name_zh",
@@ -290,18 +290,6 @@
    "status": "已确认",
    "note": "实卡录入官方译名（用户 2026-12-06 确认）",
    "updatedAt": "2026-12-06T01:54:48+08:00"
-  },
-  {
-   "key": "zh:011005:name_zh",
-   "id": "011005",
-   "tree": "zh",
-   "field": "name_zh",
-   "value": "永恒",
-   "valueHash": "b6966e954cbaecea667297936c616a69de6feabb",
-   "source": "赤鸮",
-   "status": "",
-   "note": "WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对",
-   "updatedAt": "2026-12-06T01:42:16+08:00"
   },
   {
    "key": "zh:011805:name_zh",
