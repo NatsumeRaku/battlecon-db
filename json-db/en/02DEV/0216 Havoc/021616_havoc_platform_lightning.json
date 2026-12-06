@@ -1,0 +1,24 @@
+{
+ "id": "021616",
+ "name": "Lightning",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "3~5",
+  "power": 1,
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "(This attack’s Range is 3~6 and is not modified by any other effect or your Platform.) Opponents who have moved during this beat avoid this attack.",
+   "text": "(This attack’s Range is 3~6 and is not modified by any other effect or your <i>Platform</i>.) Opponents who have moved during this beat avoid this attack.",
+   "eid": "e6faf06"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

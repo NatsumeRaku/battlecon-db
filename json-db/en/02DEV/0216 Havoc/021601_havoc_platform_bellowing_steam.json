@@ -1,0 +1,24 @@
+{
+ "id": "021601",
+ "name": "Bellowing Steam",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 0,
+  "priority": "8<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "If this attack would deal damage, it inflicts that much Chip instead (after damage mitigation from Armor).",
+   "text": "If this attack would deal damage, it inflicts that much <b>Chip</b> instead (after damage mitigation from Armor).",
+   "eid": "eba4ce7"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

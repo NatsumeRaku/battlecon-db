@@ -1,0 +1,24 @@
+{
+ "id": "021606",
+ "name": "Unyielding Stone",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 0,
+  "priority": "0<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Havoc cannot be Pushed or Pulled if this Platform is unbroken.",
+   "text": "Havoc cannot be Pushed or Pulled if this <i>Platform</i> is unbroken.",
+   "eid": "e5be99a"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

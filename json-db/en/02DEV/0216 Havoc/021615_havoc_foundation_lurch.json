@@ -1,0 +1,22 @@
+{
+ "id": "021615",
+ "name": "Lurch",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "0~1",
+  "power": "0"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2.",
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1–2.",
+   "eid": "e67aacb"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

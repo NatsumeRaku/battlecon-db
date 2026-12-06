@@ -1,0 +1,24 @@
+{
+ "id": "021611",
+ "name": "Searing Flame",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~3",
+  "power": 1,
+  "priority": "4<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>Ignore Armor</b>",
+   "eid": "e27dfba"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

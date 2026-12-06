@@ -1,0 +1,22 @@
+{
+ "id": "021609",
+ "name": "Sweep",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+1"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Each",
+   "effect": "+1 Power.",
+   "text": "<r-b>Hit, Each:</r-b> <i-sb>+1 Power</i-sb>.",
+   "eid": "e0244d9"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

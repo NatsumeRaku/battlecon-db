@@ -1,0 +1,31 @@
+{
+ "id": "021610",
+ "name": "Surging Tide",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "3<initiative>",
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Whenever",
+   "condition": "another Platform is broken",
+   "effect": "Whenever another Platform is broken, Advance or Retreat 1-2 if this Platform is unbroken.",
+   "text": "<p-b>Whenever</p-b> another <i>Platform</i> is broken, Advance or Retreat 1–2 if this <i>Platform</i> is unbroken.",
+   "eid": "e263dd7"
+  },
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Advance or Retreat 1-2.",
+   "text": "<b>Break:</b> Advance or Retreat 1–2.",
+   "eid": "e05308c"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

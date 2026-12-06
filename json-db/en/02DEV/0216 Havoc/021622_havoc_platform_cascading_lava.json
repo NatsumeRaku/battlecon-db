@@ -1,0 +1,24 @@
+{
+ "id": "021622",
+ "name": "Cascading Lava",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "1<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You may pay for and attach an additional Foundation onto this Platform.",
+   "text": "You may pay for and attach an additional <i>Foundation</i> onto this <i>Platform</i>.",
+   "eid": "e3e6b4d"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

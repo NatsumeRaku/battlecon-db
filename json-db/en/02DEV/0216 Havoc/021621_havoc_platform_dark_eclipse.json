@@ -1,0 +1,24 @@
+{
+ "id": "021621",
+ "name": "Dark Eclipse",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "3~5",
+  "power": 1,
+  "priority": "0<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack hits in both directions from Havoc.",
+   "text": "This attack hits in both directions from Havoc.",
+   "eid": "e5c9e95"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

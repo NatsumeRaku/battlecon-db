@@ -1,0 +1,24 @@
+{
+ "id": "021604",
+ "name": "Ancient Ice",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 1,
+  "priority": "5<initiative>",
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "You may return this attack (Platform and Foundation pair) to your hand.",
+   "text": "<bl-b>After:</bl-b> You may return this attack (<i>Platform</i> and <i>Foundation</i> pair) to your hand.",
+   "eid": "e6d4fe5"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

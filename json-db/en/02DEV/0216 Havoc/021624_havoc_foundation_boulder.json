@@ -1,0 +1,14 @@
+{
+ "id": "021624",
+ "name": "Boulder",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+2~4",
+  "power": "+2"
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

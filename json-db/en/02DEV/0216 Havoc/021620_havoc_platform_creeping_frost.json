@@ -1,0 +1,24 @@
+{
+ "id": "021620",
+ "name": "Creeping Frost",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": "2<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Guard",
+   "text": "<b>Ignore Guard</b>",
+   "eid": "e36afa6"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

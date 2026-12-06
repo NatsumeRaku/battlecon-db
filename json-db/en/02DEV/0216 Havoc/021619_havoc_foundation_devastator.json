@@ -1,0 +1,22 @@
+{
+ "id": "021619",
+ "name": "Devastator",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+5"
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push as far as possible.",
+   "text": "<r-b>Hit:</r-b> Push as far as possible.",
+   "eid": "e9c4ba9"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
