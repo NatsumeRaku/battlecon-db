@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-06T17:40:00+08:00",
-  "note": "存储层一律英文枚举（json-db 不改）；本表只做 zh 页面显示映射，由 _build_index.py 注入 window.__L10N__。类别取值见 convention/schema.json；难度三值取官方中文规则书 A 册（初级/中级/高级）；类型六值取 翻译规范表 行230 用户裁定（干扰型/殴斗型/工匠型），格斗型/BOSS 为规则书与 BOSS 专用。",
+  "note": "存储层一律英文枚举（json-db 不改）；本表只做 zh 页面显示映射，由 _build_index.py 注入 window.__L10N__。显示用词以官方中文规则书为准（最高优先）：类型取 A 册 p4 的 强攻型/战术型/法师型/扰乱型/格斗型/巧匠型，Brawler 规则书未列、保留殴斗型（对照表既有译名），BOSS 为首领专用；难度取 A 册 初级/中级/高级；类别中 状态效果牌/形态牌/特技/风格/终结技 均按规则书用词。",
   "category": {
     "Fighter": "角色",
     "Tuckbox": "角色盒",
@@ -49,9 +49,9 @@
     "Slugger": "强攻型",
     "Tactician": "战术型",
     "Mage": "法师型",
-    "Disruptor": "干扰型",
+    "Disruptor": "扰乱型",
     "Brawler": "殴斗型",
-    "Tinkerer": "工匠型",
+    "Tinkerer": "巧匠型",
     "Grappler": "格斗型",
     "Boss": "BOSS"
   }
