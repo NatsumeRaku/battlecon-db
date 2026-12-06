@@ -312,6 +312,8 @@ main.collapsed #listwrap{display:none!important;}
 .sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#000;text-align:center;background:#fff;
   font-size:5.546cqw;line-height:.85}
 .sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:right;
+  /* 破局（initiative）小三角：实卡是数字右上角的小记号，约为数字一半大 */
+  
   font-size:8.5cqw;line-height:1}
 /* 时点文字取色：来自正模板色卡层名（橙背景/橙/蓝/绿/红） */
 .style-card-wrap .t-bl{color:#004a80}
@@ -324,8 +326,10 @@ main.collapsed #listwrap{display:none!important;}
 .sc-eff.sc-bar-gray{position:relative;isolation:isolate}
 .sc-eff.sc-bar-gray::before{content:"";position:absolute;left:5%;right:5%;top:0;bottom:0;
   background:rgba(150,160,175,.30);z-index:-1}
-.face-badge-bg{position:absolute;z-index:5;pointer-events:none}
-.sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.329cqw;font-weight:700;
+.face-badge-bg{position:absolute;z-index:21;pointer-events:none;background:url(assets/style/face-badge-bg.png) center/100% 100% no-repeat}
+.sc-bottom-band{position:absolute;background:#100e0c;pointer-events:none;border-radius:0 0 2.6cqw 2.6cqw}
+.face-badge-glyph{position:absolute;pointer-events:none;z-index:22}
+.sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.6cqw;font-weight:700;z-index:21;
   -webkit-text-stroke:.25px rgba(0,0,0,.6);text-shadow:0 .2cqw .5cqw rgba(0,0,0,.8);white-space:nowrap}
 .sc-foot.fr{text-align:right}
 /* en Style 卡：标题手写体 Angry、正文 Times、页脚全大写 */
@@ -334,6 +338,12 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap.lang-en .sc-effect{font-family:'BC Times','Times New Roman',serif;font-size:5.4cqw;line-height:1.22}
 .style-card-wrap.lang-en .sc-lab{font-size:5cqw;letter-spacing:.01em;text-align:right;padding-right:2%}
 .style-card-wrap.lang-en .sc-foot{text-transform:uppercase}
+/* ===== 破局标：数值右上角的小三角（实卡约为数字 50%，顶端与数字齐） ===== */
+/* 底栏小字：黑底上不加描边/阴影，避免糊成一团 */
+.style-card-wrap .sc-foot{-webkit-text-stroke:0;text-shadow:none;letter-spacing:.02em}
+/* 白星角标（white-star8）：实卡是白底黑边，先提亮凑合 */
+.sc-ly.sc-crest-w{filter:brightness(2.1) saturate(.25) contrast(.92)}
+.sc-sym{font-size:.5em;line-height:0;vertical-align:super;display:inline-block;transform:translateY(-.06em);margin-left:.05em}
 /* ===== 终结技（全框）/ 招式（镜像）/ 专属能力 卡面 ===== */
 .face-badge-lb{position:absolute;z-index:7;display:flex;align-items:center;justify-content:center;
   font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#171512;font-size:3.1cqw;line-height:1}
@@ -344,7 +354,7 @@ main.collapsed #listwrap{display:none!important;}
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .ua-card-wrap .card::before{display:none}
 .ua-card-wrap .card.ua-card{display:flex;flex-direction:column;height:100%;box-sizing:border-box;
-  padding:4.4% 5.6% 0;color:#171512;border:2px solid #14120f;border-radius:8px;
+  padding:5.6% 7.8% 0;color:#171512;border:0;border-radius:8px;
   background:radial-gradient(circle at 22% 12%,#fffefa 0%,#f7f2e6 58%,#efe8d8 100%)}
 .ua-title{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700;font-size:6.8cqw;line-height:1.22;
   color:#0f0d0b;letter-spacing:.01em;margin-bottom:2.2cqw}
@@ -355,9 +365,12 @@ main.collapsed #listwrap{display:none!important;}
 .ua-eff{display:block;margin:0 0 1.7cqw}
 .ua-eff.ua-orange{background:rgba(214,168,88,.24);padding:.6cqw 1.6cqw;border-radius:.9cqw}
 .ua-eff.ua-gray{background:rgba(150,160,175,.22);padding:.6cqw 1.6cqw;border-radius:.9cqw}
-.ua-foot{margin:2.4% -5.6% 0;background:#14120f;color:#f3efe6;font-family:'BC SimHei',sans-serif;
-  font-weight:700;font-size:2.9cqw;padding:1.35cqw 3.8cqw;display:flex;justify-content:space-between;align-items:center;gap:1cqw}
+.ua-foot{position:absolute;left:0;right:0;bottom:0;height:4.55%;z-index:21;background:transparent;color:#f3efe6;
+  font-family:'BC SimHei',sans-serif;font-weight:700;font-size:2.7cqw;padding:0 7.8%;display:flex;
+  justify-content:space-between;align-items:center;gap:1cqw}
+.ua-main{padding-bottom:5.4%}
 .ua-foot .ua-fl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ua-card-wrap.lang-en .ua-foot{text-transform:uppercase;letter-spacing:.04em}
 .ua-foot .ua-fr{white-space:nowrap;opacity:.92}
 body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
 
@@ -1686,6 +1699,9 @@ const STAT_ORD=[['range',['RANGE','距离'],'sc-blue'],['power',['POWER','威力
 const EMO_STAT={range:'🏹',power:'🗡',priority:'💨',guard:'🪖'};
 /* ===== Style 卡新卡面（zh/en 共用）：正模板 1504×2106 分层定位，cqw 随卡宽缩放 ===== */
 /* crest 颜色取角标 PNG 中央区域平均色（避开深色描边）；用于背景斜纹着色。色卡层名 f2d38a 等是时点文字色 */
+/* 系列短称（两字，见 convention/值域表.md）：模板卡右下角只用短称 */
+const SERIES_ZH={'WAR':'纷争','DEV':'毁灭','FAT':'命运','TRI':'试炼','WAN':'浪客','DEX':'扩展','SLO':'独立','PUB':'公共'};
+function seriesShort(j){ return String(j&&(j.series_zh||SERIES_ZH[String((j&&j.series)||'').toUpperCase()]||j.series_full_zh||j.series)||''); }
 const SC_CREST={
   diamond:{i:'diamond.png',c:'#d97052',wm:'wm-diamond.png'},
   pentagon:{i:'pentagon.png',c:'#c6811f',wm:'wm-pentagon.png'},
@@ -1728,8 +1744,8 @@ function styleCardHtml(r, terms, zh, kind){
   const j=r.j||{}, cr=scCrest(j.crest), fid=String(j.id||'').slice(0,4);
   const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
   const fj=(fg&&fg.j)||null;
-  const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):'';
-  const series=zh?(j.series_zh||j.series_full_zh||j.series||''):(j.series||'');
+  const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):(zh?(j.category_zh||j.category||''):(j.category||''));
+  const series=zh?seriesShort(j):(j.series||'');
   const st=j.stats||{}, nm=zh?(j.name_zh||j.name||''):(j.name||'');
   const base=kind==='base', fin=kind==='fin';
   /* 招式卡＝风格卡的镜像：所有图层 x 起点翻转，图片横向翻转（角标/文字另处理） */
@@ -1737,11 +1753,12 @@ function styleCardHtml(r, terms, zh, kind){
   const fl=base?';transform:scaleX(-1)':'';
   const im=(src,x,y,w,h,z,op,cls)=>'<img class="sc-ly'+(cls?' '+cls:'')+'" src="assets/style/'+src+'" alt="" style="left:'+scx(fx(x,w))+';top:'+scy(y)
     +';width:'+scx(w)+';height:'+scy(h)+';z-index:'+z+(op?';opacity:'+op:'')+fl+'">';
-  let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-style style-card-wrap'+(base?' sc-base':'')
+  let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-'+(base?'base':(fin?'finisher':'style'))+' style-card-wrap'+(base?' sc-base':'')
     +(fin?' sc-fin':'')+'" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card sc-card" style="background:#fff">';
-  if(base){ h+=im('right-frame.png',0,0,1504,2106,20); }
-  else { h+=im(fin?'full-frame.png':'left-frame.png',0,0,1504,2106,fin?0:20); }
+  /* 牌框在最上层：风格=左半框（带左角标缺口）；招式/终结技=全框（四角圆角+底部黑栏） */
+  if(fin||base){ h+=im('full-frame.png',0,0,1504,2106,20); }
+  else { h+=im('left-frame.png',0,0,1504,2106,20); }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
   /* 水印只镜像位置、不镜像图形：月亮等不对称角标必须与角标同向 */
@@ -1758,9 +1775,10 @@ function styleCardHtml(r, terms, zh, kind){
   h+=im('textbox-top.png',-43,1207,1607,21,4,'','sc-tb-top');
   h+=im('textbox-mid.png',-63,1231,1627,710,4,'','sc-tb-mid');
   h+=im('textbox-bottom.png',-43,1947,1607,21,4,'','sc-tb-bottom');
-  h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
+  if(fin) h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
   /* 角标：风格在左上；招式换到右上（镜像位置）；终结技左右各一枚（全框） */
-  const crestImg=x=>'<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(x)+';top:'+scy(130)
+  const isWhiteCrest=/white-star8/.test(String(j.crest||''));
+  const crestImg=x=>'<img class="sc-ly'+(isWhiteCrest?' sc-crest-w':'')+'" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(x)+';top:'+scy(130)
     +';width:'+scx(166)+';height:'+scy(167)+';z-index:8">';
   h+=crestImg(base?1228:110);
   if(fin) h+=crestImg(1228);
@@ -1778,7 +1796,8 @@ function styleCardHtml(r, terms, zh, kind){
       +';height:'+scy(s[13]-s[11])+(la?';text-align:'+la:'')+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
     const vw=s[16]-s[14], vx=base?fx(s[14],vw):s[14];
     h+='<div class="sc-txt sc-val" style="left:'+scx(vx)+';top:'+scy(s[15])+';width:'+scx(vw)
-      +';height:'+scy(s[17]-s[15])+';text-align:'+(base?'left':'right')+'">'+rt(String(st[k]),terms)+'</div>';
+      +';height:'+scy(s[17]-s[15])+';text-align:'+(base?'left':'right')+'">'
+      +rt(String(st[k]),terms).replace(/▲/g,'<span class="sc-sym">▲</span>')+'</div>';
   }
   h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1330)+';width:'+scx(1312)+';height:'+scy(590)+'">';
   const e=Array.isArray(j.effects)?j.effects:[];
@@ -1792,11 +1811,13 @@ function styleCardHtml(r, terms, zh, kind){
   });
   h+='</div>';
   if(fin){
-    const letter=/b$/.test(String(j.id||''))?'β':'α';
-    h+='<div class="face-badge-lb" style="left:'+scx(1341)+';top:'+scy(1853)+';width:'+scx(38)+';height:'+scy(39)+'">'+letter+'</div>';
+    /* 右下角标：字母用正模板导出的字形（039/040/041），比字体更贴合实卡 */
+    const isB=/b$/.test(String(j.id||''));
+    const bb=isB?[1343,1829,35,87]:[1341,1853,38,39];
+    h+='<img class="face-badge-glyph" alt="" src="assets/style/'+(isB?'badge-b.png':'badge-a.png')+'" style="left:'+scx(bb[0])+';top:'+scy(bb[1])+';width:'+scx(bb[2])+';height:'+scy(bb[3])+';z-index:7">';
   }
-  h+=scBox('sc-foot',146,1972,400,33)+esc(fighter)+'</div>';
-  h+=scBox('sc-foot fr',1000,1972,346,32)+esc(zh?(series?'·'+series:''):(series||''))+'</div>';
+  h+=scBox('sc-foot',146,2038,420,48)+esc(fighter)+'</div>';
+  h+=scBox('sc-foot fr',964,2038,380,48)+esc(zh?(series?'·'+series:''):(series||''))+'</div>';
   return h+'</div></div>';
 }
 /* 专属能力（UA）卡：纸底 + 标题 + 机制说明 + 时点段落 + 页脚条 */
@@ -1805,8 +1826,10 @@ function uaCardHtml(r, terms, zh){
   const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
   const fj=(fg&&fg.j)||null;
   const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):'';
-  const sub=fj?String((zh?(fj.level_zh||fj.level):fj.level)||''):'';
-  const series=zh?(j.series_full_zh||j.series||''):(j.series||'');
+  const AR_ZH={'Slugger':'强攻型','Tactician':'战术型','Mage':'法师型','Disruptor':'扰乱型','Brawler':'殴斗型','Tinkerer':'巧匠型','Grappler':'格斗型','Boss':'BOSS'};
+  const arZh=AR_ZH[String(fj&&fj.fighting_styles||'')]||'';
+  const sub=fj?String((zh?((arZh?arZh+' / ':'')+(fj.level_zh||fj.level)):((fj.fighting_styles?fj.fighting_styles+' / ':'')+(fj.level||'')))||''):'';
+  const series=zh?seriesShort(j):(j.series||'');
   const nm=zh?(j.name_zh||j.name||''):(j.name||'');
   const sum=zh?(j.mechanic_summary_zh||j.flavor||''):(j.mechanic_summary||'');
   let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-ua ua-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
@@ -1822,7 +1845,10 @@ function uaCardHtml(r, terms, zh){
     const bar=(o&&o.background==='Orange Bar')?' ua-orange':((o&&o.background==='Gray Bar')?' ua-gray':'');
     h+='<div class="ua-eff'+bar+'"'+(zh?' data-edit-key="effects.'+i+'.text"':'')+'>'+rt(text,terms)+'</div>';
   });
-  h+='</div></div><div class="ua-foot"><span class="ua-fl">'+esc(fighter)+(sub?'（'+esc(sub)+'）':'')+'</span>'
+  h+='</div></div>';
+  /* UA 与终结技同样用全框压在最上层；页脚字压在框上、落进框自带黑栏 */
+  h+='<img class="sc-ly ua-frame" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">';
+  h+='<div class="ua-foot"><span class="ua-fl">'+esc(fighter)+(sub?'（'+esc(sub)+'）':'')+'</span>'
     +'<span class="ua-fr">'+esc(series?('·'+series):'')+'</span></div>';
   return h+'</div></div>';
 }
@@ -1944,7 +1970,7 @@ function cardHtml(r){
   }
   const upCls='card-up'+(isUB?' flip':'');
   const boxCls='card-box'+(isUA?' left':'');
-  const series=(zh&&(j.series_zh||j.series_full_zh))?(j.series_zh||j.series_full_zh):(j.series||'');
+  const series=zh?seriesShort(j):(j.series||'');
   /* 公共牌（id 00 开头）卡框左下角写所属组，而不是目录名 common bases */
   const pubGroup=PUB_GROUPS[String(j.id||'').slice(4,6)];
   const footLeft=(String(j.id||'').startsWith('00')&&pubGroup)?(zh?pubGroup[0]:pubGroup[1]):fighterName(r);
