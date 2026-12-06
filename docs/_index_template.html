@@ -1412,9 +1412,13 @@ const BGC = {'Gray Bar': 'bg-gray', 'Orange Bar': 'bg-orange'};
 const seriesSet = [...new Set(RECORDS.map(r => r.j.series).filter(Boolean))].sort();
 const catSet = [...new Set(RECORDS.map(r => r.j.category).filter(Boolean))].sort();
 const lvSet = [...new Set(RECORDS.map(r => r.j.level).filter(Boolean))].sort();
+// 显示对照表（convention/显示对照表.json → window.__L10N__）：存储层永远是英文枚举，
+// 这里只把 zh 页面的「类别 / 难度 / 类型」翻成中文；缺映射自动回落英文原值。
+const L10N = window.__L10N__ || {category:{}, level:{}, archetype:{}};
+const lo = (kind, v) => ((L10N[kind] || {})[v] || v);
 for (const s of seriesSet) { const o = document.createElement('option'); o.value = s; o.textContent = s; $('#series').append(o); }
-for (const s of catSet) { const o = document.createElement('option'); o.value = s; o.textContent = s; $('#cat').append(o); }
-for (const s of lvSet) { const o = document.createElement('option'); o.value = s; o.textContent = s; $('#lv').append(o); }
+for (const s of catSet) { const o = document.createElement('option'); o.value = s; o.textContent = lo('category', s); $('#cat').append(o); }
+for (const s of lvSet) { const o = document.createElement('option'); o.value = s; o.textContent = lo('level', s); $('#lv').append(o); }
 
 let hits = [], sel = -1;
 
@@ -1895,7 +1899,11 @@ function detail(r) {
       + '<button id="nextCard"' + (sel >= hits.length - 1 || sel < 0 ? ' disabled' : '') + '>下一张 &#8250;</button></div>'
     + '<h2>' + esc(j.name_zh || j.name || j.id) + '</h2>'
     + '<div class="sub">' + esc(r.t) + ' · ' + esc(r.p) + '</div>'
-    + '<div style="margin-bottom:10px">' + ['series', 'category', 'level'].map(k => j[k] ? '<span class="pill">' + esc(j[k]) + '</span>' : '').join('') + '</div>'
+    + '<div style="margin-bottom:10px">' + ['series', 'category', 'level'].map(k => {
+        const raw = j[k]; if (!raw) return '';
+        const txt = (r.t !== 'en' && (k === 'category' || k === 'level')) ? lo(k, raw) : raw;
+        return '<span class="pill">' + esc(txt) + '</span>';
+      }).join('') + '</div>'
     + (kv.length ? '<table class="kv">' + kv.map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
     + (j.stats && Object.keys(j.stats).length ? '<table class="kv">' + Object.entries(j.stats).map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
     + effBlock(j, terms, {mark: r.t === 'zh', prefix: 'effects', emo: EMO && r.t === 'zh' && !EDIT})

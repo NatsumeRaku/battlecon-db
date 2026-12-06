@@ -182,6 +182,40 @@ def inject_suggestions(html, sug):
     return html[:idx] + script + html[idx:]
 
 
+def load_l10n():
+    """读 convention/显示对照表.json：类别/难度/类型 的英文枚举 → 中文显示映射。
+
+    存储层永远是英文枚举，本表只服务 zh 页面显示；缺文件时返回空表，
+    前端自动回落到英文原值，不影响构建。
+    """
+    path = os.path.join(ROOT, 'convention', '显示对照表.json')
+    try:
+        doc = json.load(open(path, encoding='utf-8-sig'))
+    except FileNotFoundError:
+        return {}
+    except Exception as e:
+        print('!! l10n 读取失败:', e)
+        return {}
+    return {k: doc.get(k, {}) for k in ('category', 'level', 'archetype') if doc.get(k)}
+
+
+def inject_l10n(html, l10n):
+    """把显示对照表注入页面 <head> 里。
+
+    必须早于页面主脚本执行：模板在顶层就 const L10N=window.__L10N__，
+    放到 </body> 前会读到 undefined，映射整页失效。
+    """
+    if not l10n:
+        return html
+    script = '<script>window.__L10N__=' + js_literal(l10n) + ';</script>'
+    marker = '<head>'
+    idx = html.find(marker)
+    if idx < 0:
+        return script + html
+    pos = idx + len(marker)
+    return html[:pos] + script + html[pos:]
+
+
 def load_ledger(recs):
     """读 convention/译名来源.json，校验 valueHash，产出页面用的来源索引。
 
@@ -284,13 +318,14 @@ def main():
     db = build_db(recs)
     sug = load_suggestions()
     nsrc = load_ledger(recs)
+    l10n = load_l10n()
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
-    browse = inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc)
+    browse = inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n)
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
-    home = inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc)
+    home = inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n)
     home_out = os.path.join(OUT, 'index.html')
     open(home_out, 'w', encoding='utf-8', newline='\n').write(home)
     # 斗士卡牌总览（每斗士一页，数据按 fighter 分包，不含全库 k 字段）
@@ -298,7 +333,7 @@ def main():
     ftpl = open(FIGHTER_TEMPLATE, encoding='utf-8').read()
     fighter_out = os.path.join(OUT, 'fighter.html')
     open(fighter_out, 'w', encoding='utf-8', newline='\n').write(
-        inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc))
+        inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n))
     print('records', len(recs))
     print('suggestions', len(sug['items']), 'build', sug['buildSha'] or '(no git)')
     print('nsrc', nsrc['coverage'])

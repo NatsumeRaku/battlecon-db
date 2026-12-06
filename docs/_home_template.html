@@ -160,6 +160,8 @@ const CAT_ZH = {
   'Genre Card':'题材牌','Shackle Card':'枷锁牌','Tactics Card':'战术牌','Suggestion Card':'建议牌',
   'Transgression Card':'违例牌','Active/Reactive Cards':'回合顺序卡','Reference card':'参考牌'
 };
+// 以 convention/显示对照表.json 为唯一权威（构建时注入 window.__L10N__），本文件的旧译只作兜底
+Object.assign(CAT_ZH, (window.__L10N__||{}).category||{});
 const BOSSES = new Set(['0210','0216','0235','0236']);
 const $ = function(s){ return document.querySelector(s); };
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }

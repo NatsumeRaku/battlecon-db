@@ -141,8 +141,11 @@ const SYM={'initiative':'\u25B2','stun-shield':'\u{1F6E1}','red-diamond':'\u25C7
   'yellow-hexagon':'\u2B21','green-tri-down':'\u25BD','blue-circle':'\u25CB','purple-square':'\u25A1',
   'purple-diamond':'\u2666','black-spade':'\u2660','purple-heart':'\u2665','gray-moon':'\u263E'};
 const STAT_ORD=[['range','距离','距','b'],['power','威力','威','r'],['priority','速度','速','g'],['guard','韧性','韧','gr']];
-const CAT_ZH={'Unique Base':'招式','Style':'风格','Finisher':'终结技','Unique Ability':'专属能力',
-  'Status Effect':'状态牌','Noncard Component':'非卡配件','Base':'招式','Tuckbox':'斗士盒','Fighter':'斗士'};
+// 显示对照表（convention/显示对照表.json → window.__L10N__）：存储层英文枚举，zh 页面显示中文
+const L10N=window.__L10N__||{category:{},level:{},archetype:{}};
+const lo=function(kind,v){ return (L10N[kind]&&L10N[kind][v])||v; };
+const CAT_ZH=Object.assign({'Unique Base':'招式','Style':'风格','Finisher':'终结技','Unique Ability':'专属能力',
+  'Status Effect':'状态牌','Noncard Component':'非卡配件','Base':'招式','Tuckbox':'斗士盒','Fighter':'斗士'},L10N.category||{});
 
 const Q=new URLSearchParams(location.search);
 const TREE=Q.get('tree')==='en'?'en':(Q.get('tree')==='zh-diy'?'zh-diy':'zh');
@@ -224,8 +227,8 @@ function render(){
   var meta=[];
   function row(k,v){ if(v) meta.push('<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>'); }
   row(ZH?'系列':'Series',series);
-  row(ZH?'等级':'Level',level);
-  row(ZH?'原型':'Archetype',arch);
+  row(ZH?'难度':'Level',ZH?lo('level',level):level);
+  row(ZH?'类型':'Archetype',ZH?lo('archetype',arch):arch);
   row(ZH?'年龄':'Age',tb.age);
   row(ZH?'性别':'Gender',tb.gender);
   row(ZH?'种族':'Race',tb.race);
@@ -244,7 +247,7 @@ function render(){
 
   var html='<div class="fhead"><div class="fn">'+esc(name)+'</div>'
     +(name2?'<div class="fe">'+esc(name2)+'</div>':'')
-    +'<div class="fmeta">'+esc([f.id,series,level].filter(Boolean).join(' · '))+'</div></div>'
+    +'<div class="fmeta">'+esc([f.id,series,ZH?lo('level',level):level].filter(Boolean).join(' · '))+'</div></div>'
     +'<div class="grid">'
     + blk(ZH?'① 斗士信息':'1 Fighter', '', b1)
     + blk(ZH?'② 终结技':'2 Finishers', orders.Finisher.length+' 张', items(orders.Finisher))
