@@ -15,7 +15,7 @@
   {
    "eid": "e67ad63",
    "timing": "Reveal",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "+2 Guard",
    "text": "<gy-b>Reveal, 1+ active Familiars:</gy-b> <i-sb>+2 Guard</i-sb>."
   },

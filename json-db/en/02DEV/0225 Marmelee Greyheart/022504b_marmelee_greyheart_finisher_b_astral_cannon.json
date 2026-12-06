@@ -23,7 +23,7 @@
   {
    "eid": "e5061e9",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Spend all Concentration for +2 Power each",
    "text": "<g-b>Start, Optional:</g-b> Spend all <i-sb>Concentration</i-sb> for <i-sb>+2 Power</i-sb> each.",
    "optional": true

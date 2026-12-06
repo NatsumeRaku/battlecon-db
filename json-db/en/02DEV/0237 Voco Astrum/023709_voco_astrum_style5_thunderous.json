@@ -22,7 +22,7 @@
   {
    "eid": "e290e25",
    "timing": "Hit",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push 1-2",
    "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
    "optional": true

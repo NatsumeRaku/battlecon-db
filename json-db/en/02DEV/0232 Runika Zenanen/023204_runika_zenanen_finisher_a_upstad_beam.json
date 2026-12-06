@@ -23,7 +23,7 @@
   {
    "eid": "ee9ae37",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Retreat 1-2",
    "text": "<g-b>Start, Optional:</g-b> Retreat 1-2.",
    "optional": true

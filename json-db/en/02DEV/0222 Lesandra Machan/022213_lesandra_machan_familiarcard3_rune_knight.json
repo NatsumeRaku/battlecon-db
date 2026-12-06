@@ -10,7 +10,7 @@
   {
    "eid": "e70516b",
    "timing": "Whenever",
-   "condition": "[blank]",
+   "condition": "you are hit",
    "effect": "Gain 2 Blood",
    "text": "When you are hit, gain 2 Blood."
   },

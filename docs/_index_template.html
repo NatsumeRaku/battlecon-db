@@ -334,6 +334,30 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap.lang-en .sc-effect{font-family:'BC Times','Times New Roman',serif;font-size:5.4cqw;line-height:1.22}
 .style-card-wrap.lang-en .sc-lab{font-size:5cqw;letter-spacing:.01em}
 .style-card-wrap.lang-en .sc-foot{text-transform:uppercase}
+/* ===== 终结技（全框）/ 招式（镜像）/ 专属能力 卡面 ===== */
+.face-badge-lb{position:absolute;z-index:7;display:flex;align-items:center;justify-content:center;
+  font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#ececec;font-size:3.3cqw;line-height:1}
+.style-card-wrap.sc-fin .sc-title{white-space:normal}
+.style-card-wrap.sc-base .sc-title{white-space:nowrap}
+/* UA：纸底 + 页脚条（参照 TTS 与白卡扫描件） */
+.ua-card-wrap .card{aspect-ratio:1504/2106!important;min-height:0!important;border:0;border-radius:0;
+  padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
+.ua-card-wrap .card::before{display:none}
+.ua-card-wrap .card.ua-card{display:flex;flex-direction:column;height:100%;box-sizing:border-box;
+  padding:4.6cqw 5.6cqw 0;color:#171512;border:.55cqw solid #14120f;border-radius:2.2cqw;
+  background:radial-gradient(circle at 22% 12%,#fffefa 0%,#f7f2e6 58%,#efe8d8 100%)}
+.ua-title{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700;font-size:6.8cqw;line-height:1.22;
+  color:#0f0d0b;letter-spacing:.01em;margin-bottom:2.2cqw}
+.ua-sum{font-family:'BC Times','Times New Roman',serif;font-style:italic;font-size:4.4cqw;line-height:1.45;
+  color:#3d372f;margin-bottom:2.8cqw}
+.ua-effs{flex:1;font-family:'BC SourceSerifCN','Songti SC',serif;font-size:4.7cqw;line-height:1.52;color:#171512}
+.ua-eff{margin:0 0 1.7cqw}
+.ua-eff.ua-orange{background:rgba(214,168,88,.24);padding:.5cqw 1.5cqw;border-radius:.9cqw}
+.ua-eff.ua-gray{background:rgba(150,160,175,.22);padding:.5cqw 1.5cqw;border-radius:.9cqw}
+.ua-foot{margin:2.4cqw -5.6cqw 0;background:#14120f;color:#f3efe6;font-family:'BC SimHei',sans-serif;
+  font-weight:700;font-size:2.5cqw;padding:1.2cqw 3.8cqw;display:flex;justify-content:space-between;align-items:center;gap:1cqw}
+.ua-foot .ua-fl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ua-foot .ua-fr{white-space:nowrap;opacity:.92}
 body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
 
 /* ===== 编辑模式：zh 中文层句级修正 / Issue 提交 ===== */
@@ -1673,7 +1697,7 @@ const SC_CREST={
   star5:{i:'star5.png',c:'#9c6fb2',wm:'star5.png'}
 };
 function scCrest(crest){
-  const m=String(crest||'').match(/-([a-z-]+)>\s*$/);
+  const m=String(crest||'').match(/-([a-z0-9-]+)>\s*$/);
   return SC_CREST[m?m[1]:'']||{i:'diamond.png',c:'#6b7280',wm:'wm-diamond.png'};
 }
 const scx=x=>(x/1504*100).toFixed(3)+'%';
@@ -1696,44 +1720,59 @@ const SC_STATS=[
   ['guard','韧性',673,972,1528,1037,1059,1052,1677,1197,1174,968,1360,1038,1176,1063,1370,1186]
 ];
 const SC_LAB_EN={range:'RANGE',power:'POWER',priority:'PRIORITY',guard:'GUARD'};
-function styleCardHtml(r, terms, zh){
+function styleCardHtml(r, terms, zh, kind){
+  kind = kind || 'style';
   const j=r.j||{}, cr=scCrest(j.crest), fid=String(j.id||'').slice(0,4);
   const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
   const fj=(fg&&fg.j)||null;
   const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):'';
   const series=zh?(j.series_zh||j.series_full_zh||j.series||''):(j.series||'');
   const st=j.stats||{}, nm=zh?(j.name_zh||j.name||''):(j.name||'');
-  let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-style style-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
+  const base=kind==='base', fin=kind==='fin';
+  /* 招式卡＝风格卡的镜像：所有图层 x 起点翻转，图片横向翻转（角标/文字另处理） */
+  const fx=(x,w)=> base?(1504-x-w):x;
+  const fl=base?';transform:scaleX(-1)':'';
+  const im=(src,x,y,w,h,z,op,cls)=>'<img class="sc-ly'+(cls?' '+cls:'')+'" src="assets/style/'+src+'" alt="" style="left:'+scx(fx(x,w))+';top:'+scy(y)
+    +';width:'+scx(w)+';height:'+scy(h)+';z-index:'+z+(op?';opacity:'+op:'')+fl+'">';
+  let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-style style-card-wrap'+(base?' sc-base':'')
+    +(fin?' sc-fin':'')+'" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card sc-card" style="background:#fff">';
-  // 牌框在 PSD 图层面板最上层：最后叠到卡面之上
-  h+=scImg('left-frame.png',0,0,1504,2106,20);
-  h+=scFancy(cr.c,0,58,1504,1971,1);
+  if(base){ h+=im('right-frame.png',0,0,1504,2106,20); }
+  else { h+=im(fin?'full-frame.png':'left-frame.png',0,0,1504,2106,fin?0:20); }
+  h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
-  h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:'+scx(476)+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251">';
-  h+=scImg('title-shadow.png',-1,238,1511,151,3);
-  h+=scImg('title-top.png',-43,123,1607,19,4);
-  h+=scImg('title-mid.png',-43,146,1607,96,4);
-  h+=scImg('title-bottom.png',-43,247,1607,19,4);
+  h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251'+fl+'">';
+  h+=im('title-shadow.png',-1,238,1511,151,3);
+  h+=im('title-top.png',-43,123,1607,19,4);
+  h+=im('title-mid.png',-43,146,1607,96,4);
+  h+=im('title-bottom.png',-43,247,1607,19,4);
   for(const s of SC_STATS){
-    h+=scImg('stat-line-'+s[0]+'.png',s[2],s[3],s[4]-s[2],s[5]-s[3],4);
-    h+=scImg('stat-box-'+s[0]+'.png',s[6],s[7],s[8]-s[6],s[9]-s[7],4);
+    h+=im('stat-line-'+s[0]+'.png',s[2],s[3],s[4]-s[2],s[5]-s[3],4);
+    h+=im('stat-box-'+s[0]+'.png',s[6],s[7],s[8]-s[6],s[9]-s[7],4);
   }
-  h+=scImg('textbox-top.png',-43,1207,1607,21,4,'','sc-tb-top');
-  h+=scImg('textbox-mid.png',-63,1231,1627,710,4,'','sc-tb-mid');
-  h+=scImg('textbox-bottom.png',-43,1947,1607,21,4,'','sc-tb-bottom');
-  // 灰底不再整块铺：只有 effects[].background === 'Gray Bar' 的段落才加灰条
-  // 右下 α/β/1 面标：仅定位占位（用于 finisher），Style 卡不渲染
+  h+=im('textbox-top.png',-43,1207,1607,21,4,'','sc-tb-top');
+  h+=im('textbox-mid.png',-63,1231,1627,710,4,'','sc-tb-mid');
+  h+=im('textbox-bottom.png',-43,1947,1607,21,4,'','sc-tb-bottom');
   h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
-  h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(110)+';top:'+scy(130)
+  /* 角标：风格在左上；招式换到右上（镜像位置）；终结技左右各一枚（全框） */
+  const crestImg=x=>'<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(x)+';top:'+scy(130)
     +';width:'+scx(166)+';height:'+scy(167)+';z-index:8">';
-  h+=scBox('sc-title',zh?1010:420,122,zh?420:1010,150, zh?' data-edit-key="name_zh"':'')+rt(nm,terms)+'</div>';
+  h+=crestImg(base?1228:110);
+  if(fin) h+=crestImg(1228);
+  const tb=fin?[0,122,1504,150]:(base?[134,122,520,150]:(zh?[1010,122,420,150]:[420,122,1010,150]));
+  const ta=fin?'center':(base?'left':'right');
+  h+='<div class="sc-txt sc-title" style="left:'+scx(tb[0])+';top:'+scy(tb[1])+';width:'+scx(tb[2])
+    +';height:'+scy(tb[3])+';text-align:'+ta+'"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
   for(const s of SC_STATS){
     const k=s[0]; if(!(k in st)) continue;
-    // en 标签（RANGE/PRIORITY 等）比中文长：以数值条中心为准放宽，避免被裁
-    const lx=zh?s[10]:1084, lw=zh?(s[12]-s[10]):360;
-    h+=scBox('sc-lab',lx,s[11],lw,s[13]-s[11])+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
-    h+=scBox('sc-val',s[14],s[15],s[16]-s[14],s[17]-s[15])+rt(String(st[k]),terms)+'</div>';
+    const lw=zh?(s[12]-s[10]):360;
+    const lx=base?fx(s[10],lw):(zh?s[10]:1084);
+    h+='<div class="sc-txt sc-lab" style="left:'+scx(lx)+';top:'+scy(s[11])+';width:'+scx(lw)
+      +';height:'+scy(s[13]-s[11])+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
+    const vw=s[16]-s[14], vx=base?fx(s[14],vw):s[14];
+    h+='<div class="sc-txt sc-val" style="left:'+scx(vx)+';top:'+scy(s[15])+';width:'+scx(vw)
+      +';height:'+scy(s[17]-s[15])+';text-align:'+(base?'left':'right')+'">'+rt(String(st[k]),terms)+'</div>';
   }
   h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1330)+';width:'+scx(1312)+';height:'+scy(590)+'">';
   const e=Array.isArray(j.effects)?j.effects:[];
@@ -1744,9 +1783,46 @@ function styleCardHtml(r, terms, zh){
     h+='<div class="sc-eff'+bar+'"'+(zh?' data-edit-key="effects.'+i+'.text"':'')+'>'+rt(text,terms)+'</div>';
   });
   h+='</div>';
+  if(fin){
+    const letter=/a$/.test(String(j.id||''))?'α':(/b$/.test(String(j.id||''))?'β':'1');
+    h+='<div class="face-badge-lb" style="left:'+scx(1341)+';top:'+scy(1853)+';width:'+scx(38)+';height:'+scy(39)+'">'+letter+'</div>';
+  }
   h+=scBox('sc-foot',146,1972,400,33)+esc(fighter)+'</div>';
   h+=scBox('sc-foot fr',1000,1972,346,32)+esc(zh?(series?'·'+series:''):(series||''))+'</div>';
   return h+'</div></div>';
+}
+/* 专属能力（UA）卡：纸底 + 标题 + 机制说明 + 时点段落 + 页脚条 */
+function uaCardHtml(r, terms, zh){
+  const j=r.j||{}, fid=String(j.id||'').slice(0,4);
+  const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
+  const fj=(fg&&fg.j)||null;
+  const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):'';
+  const sub=fj?String((zh?(fj.level_zh||fj.level):fj.level)||''):'';
+  const series=zh?(j.series_full_zh||j.series||''):(j.series||'');
+  const nm=zh?(j.name_zh||j.name||''):(j.name||'');
+  const sum=zh?(j.mechanic_summary_zh||j.flavor||''):(j.mechanic_summary||'');
+  let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-ua ua-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
+    +'<div class="card ua-card">';
+  h+='<div class="ua-title"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
+  if(sum) h+='<div class="ua-sum">'+rt(sum,terms)+'</div>';
+  h+='<div class="ua-effs">';
+  const e=Array.isArray(j.effects)?j.effects:[];
+  e.forEach((o,i)=>{
+    const text=(typeof o==='string')?o:((o&&(o.text||o.effect))||'');
+    if(!text) return;
+    const bar=(o&&o.background==='Orange Bar')?' ua-orange':((o&&o.background==='Gray Bar')?' ua-gray':'');
+    h+='<div class="ua-eff'+bar+'"'+(zh?' data-edit-key="effects.'+i+'.text"':'')+'>'+rt(text,terms)+'</div>';
+  });
+  h+='</div><div class="ua-foot"><span class="ua-fl">'+esc(fighter)+(sub?'（'+esc(sub)+'）':'')+'</span>'
+    +'<span class="ua-fr">'+esc(series?('·'+series):'')+'</span></div>';
+  return h+'</div></div>';
+}
+function tplKindOf(cat){
+  if(cat==='Style') return 'style';
+  if(cat==='Finisher') return 'fin';
+  if(cat==='Unique Base'||cat==='Base') return 'base';
+  if(cat==='Unique Ability') return 'ua';
+  return '';
 }
 
 let NCC_ARC=0;
@@ -1799,7 +1875,11 @@ function nccCardHtml(r, terms, zh){
 }
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
-  if(TPL && j.category==='Style') return styleCardHtml(r, terms, zh);
+  if(TPL){
+    const kk=tplKindOf(j.category);
+    if(kk==='ua') return uaCardHtml(r, terms, zh);
+    if(kk) return styleCardHtml(r, terms, zh, kk);
+  }
   if(j.category==='Noncard Component' && !/standup/i.test(String(r.p||''))) return nccCardHtml(r, terms, zh);
   const ed=EDIT&&zh;
   const emo=EMO && r.t==='zh' && !ed;   // emoji 模式仅 zh 树、且编辑态下关（避免污染切分偏移）

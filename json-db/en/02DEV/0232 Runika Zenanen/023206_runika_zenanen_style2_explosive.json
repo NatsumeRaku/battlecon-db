@@ -15,14 +15,14 @@
   {
    "eid": "e3608c6",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Pull 1",
    "text": "<g-b>Start:</g-b> Pull 1."
   },
   {
    "eid": "e6c7117",
    "timing": "Hit",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Deactivate an Artifact for +2 Power",
    "text": "<r-b>Hit:</r-b> Deactivate an <i-sb>Artifact</i-sb> for <i-sb>+2 Power</i-sb>."
   }

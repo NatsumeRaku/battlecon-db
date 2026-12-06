@@ -15,7 +15,7 @@
   {
    "eid": "e290e25",
    "timing": "Hit",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push 1-2",
    "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
    "optional": true
@@ -23,7 +23,7 @@
   {
    "eid": "ebc4aa1",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Advance 1-2. Regain 1 life if you entered an Environment's space",
    "text": "<bl-b>After, Optional:</bl-b> Advance 1-2. Regain 1 life if you entered an <i>Environment</i>'s space.",
    "optional": true

@@ -22,7 +22,7 @@
   {
    "eid": "ef53e44",
    "timing": "Before",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Advance 1-2",
    "text": "<bl-b>Before, Optional:</bl-b> Advance 1-2.",
    "optional": true

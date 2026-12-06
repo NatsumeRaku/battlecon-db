@@ -15,7 +15,7 @@
   {
    "eid": "e509784",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push or Pull 2",
    "text": "<bl-b>After, Optional:</bl-b> Push or Pull 2.",
    "optional": true

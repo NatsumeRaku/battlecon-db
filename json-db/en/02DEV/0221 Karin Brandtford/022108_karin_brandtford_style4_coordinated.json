@@ -15,7 +15,7 @@
   {
    "eid": "e2b306a",
    "timing": "Whenever",
-   "condition": "[blank]",
+   "condition": "the Opponent enters Jager's space",
    "effect": "Chip 2, Armor 1, and stop the Opponent's movement",
    "text": "When the Opponent enters <i-sb>Jager</i-sb>'s space, <b>Chip 2</b>, <b>Armor 1</b>, and stop the Opponent's movement."
   }

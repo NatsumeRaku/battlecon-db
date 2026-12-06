@@ -23,7 +23,7 @@
   {
    "eid": "e1629a0",
    "timing": "Hit",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push 1-6",
    "text": "<r-b>Hit, Optional:</r-b> Push 1-6.",
    "optional": true

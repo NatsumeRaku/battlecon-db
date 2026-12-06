@@ -22,7 +22,7 @@
   {
    "eid": "e098dc7",
    "timing": "End",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Advance or Retreat 1-2",
    "text": "<g-b>End, Optional:</g-b> Advance or Retreat 1-2.",
    "optional": true

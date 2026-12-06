@@ -15,7 +15,7 @@
   {
    "eid": "e0deae1",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Teleport to any space within this Attack's Range",
    "text": "<bl-b>After, Optional:</bl-b> Teleport to any space within this Attack's Range.",
    "optional": true

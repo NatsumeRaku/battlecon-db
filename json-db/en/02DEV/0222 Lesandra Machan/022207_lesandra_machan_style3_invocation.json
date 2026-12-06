@@ -15,7 +15,7 @@
   {
    "eid": "e7bab35",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Deactivate a Familiar for Armor 2",
    "text": "<g-b>Start, Optional:</g-b> Deactivate a <i>Familiar</i> for <b>Armor 2</b>.",
    "optional": true
@@ -23,7 +23,7 @@
   {
    "eid": "e80db50",
    "timing": "Before",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "-2 Power",
    "text": "<bl-b>Before, 2+ damage taken:</bl-b> <i-sb>-2 Power</i-sb>."
   }

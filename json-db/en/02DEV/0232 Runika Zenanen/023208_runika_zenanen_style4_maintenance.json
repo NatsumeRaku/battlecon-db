@@ -15,7 +15,7 @@
   {
    "eid": "e4765ca",
    "timing": "Reveal",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Armor 3",
    "text": "<g-b>Reveal, 2+ <i-sb>Artifacts</i-sb> inactive:</g-b> <b>Armor 3</b>."
   },

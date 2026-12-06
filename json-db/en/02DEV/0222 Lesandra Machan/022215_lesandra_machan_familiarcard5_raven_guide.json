@@ -10,7 +10,7 @@
   {
    "eid": "efa2b61",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Chip 1",
    "text": "<bl-b>After, Range 1-2:</bl-b> Chip 1."
   },

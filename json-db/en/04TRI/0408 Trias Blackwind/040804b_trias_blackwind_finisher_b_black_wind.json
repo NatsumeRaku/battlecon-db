@@ -23,7 +23,7 @@
   {
    "eid": "eb70190",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Advance or Retreat 1-2",
    "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1-2.",
    "optional": true
@@ -31,7 +31,7 @@
   {
    "eid": "ea7746e",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push or Pull 1-2",
    "text": "<bl-b>After, Optional:</bl-b> Push or Pull 1-2.",
    "optional": true
