@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ecfcfa2",
+   "eid": "e014321",
    "timing": "Start",
    "condition": "",
-   "effect": "Power +X. X = bullets in the Cylinder x3 (max 6); fire all bullets and reset the marker to slot 1.",
-   "text": "威力+X。X=巢内弹数×3<i>（至多 6）</i>；射出全部弹，弹头归零至 1 号格。"
+   "effect": "威力+X。X=巢内弹数×3，至多 6；射出全部弹，弹头归零至 1 号格。",
+   "text": "威力+X。X=巢内弹数×3，至多 6；射出全部弹，弹头归零至 1 号格。"
   }
  ],
  "linked": {

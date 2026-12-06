@@ -37,11 +37,11 @@
    "text": "<gy-b>循环：</gy-b>回收 <i-sb>1 箭矢</i-sb>；若你上回合命中过，额外回收 <i-sb>1 箭矢</i-sb>。"
   },
   {
-   "eid": "ebc7fab",
+   "eid": "e5ca519",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Your Emotion card is two-sided (Joy/Sadness): off the board = no Emotion; face up = 1; sideways = 2 (max 2). Joy and Sadness are mutually exclusive.",
-   "text": "情绪卡双面（<i-sb>喜悦</i-sb>/<i-sb>悲伤</i-sb>）：不在场＝无情绪；正面朝上＝1；横置＝2（至多 2）。喜悦与悲伤互斥。"
+   "effect": "情绪卡双面，<i-sb>喜悦</i-sb>或<i-sb>悲伤</i-sb>。不在场＝无情绪；正面朝上＝1；横置＝2，至多 2。喜悦与悲伤互斥。",
+   "text": "情绪卡双面，<i-sb>喜悦</i-sb>或<i-sb>悲伤</i-sb>。不在场＝无情绪；正面朝上＝1；横置＝2，至多 2。喜悦与悲伤互斥。"
   },
   {
    "eid": "ec3b3fa",

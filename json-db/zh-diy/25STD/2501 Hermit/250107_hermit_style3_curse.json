@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e8b525c",
+   "eid": "eb05df5",
    "timing": "End",
    "condition": "",
-   "effect": "Take Chip 1; Load 1 (buying ammo from the dark side).",
-   "text": "受到<b>削命 1</b>，装弹 1<i>（向黑暗面买弹药）</i>。"
+   "effect": "受到<b>削命 1</b>，装弹 1<i></i>。",
+   "text": "受到<b>削命 1</b>，装弹 1<i></i>。"
   }
  ],
  "source": "DIY"

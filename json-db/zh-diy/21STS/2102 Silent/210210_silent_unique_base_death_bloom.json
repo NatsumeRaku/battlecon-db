@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e2f204c",
+   "eid": "eac6a19",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Consume any number of Poison: +1 Power per 2 Poison (round up).",
-   "text": "<gy-b>展示：</gy-b>消耗任意数量<i-sb>毒素</i-sb>：每消耗 <i-sb>2 毒素</i-sb> 就 <i-sb>+1 威力</i-sb>（向上取整）。"
+   "effect": "<gy-b>展示：</gy-b>消耗任意数量<i-sb>毒素</i-sb>：每消耗 <i-sb>2 毒素</i-sb> 就 <i-sb>+1 威力</i-sb>，向上取整。",
+   "text": "<gy-b>展示：</gy-b>消耗任意数量<i-sb>毒素</i-sb>：每消耗 <i-sb>2 毒素</i-sb> 就 <i-sb>+1 威力</i-sb>，向上取整。"
   }
  ],
  "source": "DIY"

@@ -14,11 +14,11 @@
  },
  "effects": [
   {
-   "eid": "ec00b43",
+   "eid": "e15e3b7",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "(No effect)",
-   "text": "（无效果）"
+   "effect": "无效果",
+   "text": "无效果"
   }
  ],
  "linked": {

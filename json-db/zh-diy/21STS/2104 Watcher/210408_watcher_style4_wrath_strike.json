@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ece2b61",
+   "eid": "e0d7b6e",
    "timing": "Ongoing",
    "condition": "you are in Wrath",
-   "effect": "+1 Power.",
-   "text": "<i-sb>+1 威力</i-sb>（处于<i-sb>愤怒</i-sb>时）。"
+   "effect": "处于<i-sb>愤怒</i-sb>时，<i-sb>+1 威力</i-sb>。",
+   "text": "处于<i-sb>愤怒</i-sb>时，<i-sb>+1 威力</i-sb>。"
   },
   {
    "eid": "ebd1cb4",

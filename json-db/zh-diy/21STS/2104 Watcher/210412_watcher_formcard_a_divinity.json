@@ -14,11 +14,11 @@
  },
  "effects": [
   {
-   "eid": "e785dd9",
+   "eid": "e2b1269",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Nirvana Stance is turned face down and disabled.",
-   "text": "（<i-sb>无极姿态</i-sb>翻面朝下并禁用。）"
+   "effect": "<i-sb>无极姿态</i-sb>翻面朝下并禁用。",
+   "text": "<i-sb>无极姿态</i-sb>翻面朝下并禁用。"
   },
   {
    "eid": "e0edcea",

@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e1b92b7",
+   "eid": "e361e7b",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Spin the Cylinder: move the bullet marker to a slot of your choice (steady aim).",
-   "text": "旋转弹巢：将弹头移至你选择的格<i>（稳枪瞄准）</i>。"
+   "effect": "旋转弹巢：将弹头移至你选择的格<i></i>。",
+   "text": "旋转弹巢：将弹头移至你选择的格<i></i>。"
   }
  ],
  "source": "DIY"

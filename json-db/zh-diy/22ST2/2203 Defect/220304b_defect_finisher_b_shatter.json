@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e19bba3",
+   "eid": "ee9e160",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Shatter all Glass Orbs in your Orb Slots: +2 Power for each (max +4).",
-   "text": "<gy-b>展示：</gy-b>碎裂你充能球槽中的所有玻璃球：每枚 <i-sb>+2 威力</i-sb>（至多 +4）。"
+   "effect": "<gy-b>展示：</gy-b>碎裂你充能球槽中的所有玻璃球：每枚 <i-sb>+2 威力</i-sb>，至多 +4。",
+   "text": "<gy-b>展示：</gy-b>碎裂你充能球槽中的所有玻璃球：每枚 <i-sb>+2 威力</i-sb>，至多 +4。"
   }
  ],
  "linked": {

@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "eac6fa1",
+   "eid": "ebfad87",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "If the opponent shares a band with any Orb, +2 Power; otherwise +0.",
-   "text": "若对手与任一球同带，<i-sb>+2 威力</i-sb>；否则 <i-sb>+0</i-sb>。"
+   "effect": "若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+2 威力</i-sb>；否则 <i-sb>+0</i-sb>。",
+   "text": "若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+2 威力</i-sb>；否则 <i-sb>+0</i-sb>。"
   }
  ],
  "source": "DIY"

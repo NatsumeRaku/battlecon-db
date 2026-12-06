@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "eccae15",
+   "eid": "e1a5e94",
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>（结算后进入<i-sb>烧毁区</i-sb>）。",
-   "text": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>（结算后进入<i-sb>烧毁区</i-sb>）。"
+   "effect": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>，结算后进入<i-sb>烧毁区</i-sb>。",
+   "text": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>，结算后进入<i-sb>烧毁区</i-sb>。"
   }
  ],
  "source": "DIY"

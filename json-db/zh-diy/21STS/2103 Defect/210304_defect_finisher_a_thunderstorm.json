@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e4ccd0e",
+   "eid": "e6a025e",
    "timing": "Start",
    "condition": "",
-   "effect": "+X Power; X = 3 + 2 per Orb in the opponent's band.",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X = 3 + 与对手同带的球数 ×2。"
+   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为 3 加与对手同带的<i-sb>闪电球标记</i-sb>数乘 2。",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为 3 加与对手同带的<i-sb>闪电球标记</i-sb>数乘 2。"
   }
  ],
  "linked": {

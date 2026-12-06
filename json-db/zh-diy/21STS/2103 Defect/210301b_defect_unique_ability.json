@@ -9,32 +9,32 @@
  "mechanic_summary": "Defect places Orbs in distance bands (Near 1-2 / Mid 3-4 / Far 5+). Orb positions are public and contest the opponent's movement.",
  "effects": [
   {
-   "eid": "ec4c061",
+   "eid": "e37ec58",
    "timing": "Setup",
    "condition": "",
-   "effect": "Place 1 Lightning Orb in the Near band (1-2). Orbs are public.",
-   "text": "<b>初始设置：</b>在<i-sb>近带（距离 1-2）</i-sb>放置 1 个<i-sb>闪电球</i-sb>，球体位置公开。"
+   "effect": "<b>初始设置：</b>将 1 个<i-sb>闪电球标记</i-sb>放在<i-sb>近带</i-sb>，位置公开。",
+   "text": "<b>初始设置：</b>将 1 个<i-sb>闪电球标记</i-sb>放在<i-sb>近带</i-sb>，位置公开。"
   },
   {
-   "eid": "eb49365",
+   "eid": "e89c344",
    "timing": "Start",
    "condition": "",
-   "effect": "Move 1 Orb to an adjacent band.",
-   "text": "<g-b>开始：</g-b>你可以将 1 个球移到相邻的一条带。"
+   "effect": "<g-b>开始：</g-b>你可以将<i-sb>闪电球标记</i-sb>移到相邻的带。",
+   "text": "<g-b>开始：</g-b>你可以将<i-sb>闪电球标记</i-sb>移到相邻的带。"
   },
   {
-   "eid": "e03f75f",
+   "eid": "eb02a17",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "When the opponent ends movement in a band with an Orb, that Orb deals 1 damage.",
-   "text": "当对手在<i-sb>球所在的带</i-sb>结束移动时，该球对其造成 <i-sb>1 伤害</i-sb>。"
+   "effect": "当对手在<i-sb>闪电球标记</i-sb>所在的带结束移动时，该标记对其造成 <i-sb>1 伤害</i-sb>。",
+   "text": "当对手在<i-sb>闪电球标记</i-sb>所在的带结束移动时，该标记对其造成 <i-sb>1 伤害</i-sb>。"
   },
   {
-   "eid": "e9a26ad",
+   "eid": "e2f6396",
    "timing": "Hit",
    "condition": "",
-   "effect": "If the opponent shares a band with any Orb, +1 Power.",
-   "text": "<r-b>命中：</r-b>若对手与任一球同带，<i-sb>+1 威力</i-sb>。"
+   "effect": "<r-b>命中：</r-b>若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+1 威力</i-sb>。",
+   "text": "<r-b>命中：</r-b>若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

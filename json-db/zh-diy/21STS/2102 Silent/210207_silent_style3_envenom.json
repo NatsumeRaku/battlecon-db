@@ -22,11 +22,11 @@
    "text": "<g-b>结束：</g-b>你获得 <i-sb>1 毒素</i-sb>；若你拥有 <i-sb>3+ 毒素</i-sb>，改为获得 <i-sb>2 毒素</i-sb>。"
   },
   {
-   "eid": "e8e5e29",
+   "eid": "e634835",
    "timing": "Reveal",
    "condition": "",
-   "effect": "The Opponent may suffer Chip X, X = half your Poison (round up). If they do, you consume all your Poison.",
-   "text": "<gy-b>展示：</gy-b>对手可以受到 <b>削命 X</b>，X 是你<i-sb>毒素</i-sb>数的一半（向上取整）。若对手如此做，你消耗所有的<i-sb>毒素</i-sb>。"
+   "effect": "<gy-b>展示：</gy-b>对手可以受到 <b>削命 X</b>，X 是你<i-sb>毒素</i-sb>数的一半，向上取整。若对手如此做，你消耗所有的<i-sb>毒素</i-sb>。",
+   "text": "<gy-b>展示：</gy-b>对手可以受到 <b>削命 X</b>，X 是你<i-sb>毒素</i-sb>数的一半，向上取整。若对手如此做，你消耗所有的<i-sb>毒素</i-sb>。"
   },
   {
    "eid": "e67aacb",

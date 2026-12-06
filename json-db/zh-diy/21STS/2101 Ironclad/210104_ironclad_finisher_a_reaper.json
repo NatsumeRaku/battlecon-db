@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "efbc22e",
+   "eid": "ef5c5da",
    "timing": "Damage",
    "condition": "",
-   "effect": "Restore Life equal to the damage dealt by this attack, not above your starting Life.",
-   "text": "<r-b>伤害：</r-b>回复等于本次攻击造成伤害的生命（不超过你的初始生命）。"
+   "effect": "<r-b>伤害：</r-b>回复等于本次攻击造成伤害的生命，不能超过你的初始生命。",
+   "text": "<r-b>伤害：</r-b>回复等于本次攻击造成伤害的生命，不能超过你的初始生命。"
   }
  ],
  "linked": {

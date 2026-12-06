@@ -9,18 +9,18 @@
  "mechanic_summary": "Ironclad uses Ember: cards with Burn go to the Burn Pile instead of the loop. Ember is public (max 5) and can be spent for Power.",
  "effects": [
   {
-   "eid": "e6e3396",
+   "eid": "e375f18",
    "timing": "Setup",
    "condition": "",
-   "effect": "<b>初始设置：</b><i-sb>烧毁区</i-sb>为空，公开摆放。你拥有 5 个<i-sb>余烬指示物</i-sb>，放在你的供应区（公开）。",
-   "text": "<b>初始设置：</b><i-sb>烧毁区</i-sb>为空，公开摆放。你拥有 5 个<i-sb>余烬指示物</i-sb>，放在你的供应区（公开）。"
+   "effect": "<b>初始设置：</b><i-sb>烧毁区</i-sb>为空，公开摆放。你拥有 5 个<i-sb>余烬指示物</i-sb>，放在你的供应区。",
+   "text": "<b>初始设置：</b><i-sb>烧毁区</i-sb>为空，公开摆放。你拥有 5 个<i-sb>余烬指示物</i-sb>，放在你的供应区。"
   },
   {
-   "eid": "e634326",
+   "eid": "eb76673",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>（至多 5 个）。",
-   "text": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>（至多 5 个）。"
+   "effect": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>，至多 5 个。",
+   "text": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你回收 <i-sb>1 个余烬指示物</i-sb>，至多 5 个。"
   },
   {
    "eid": "ed9e658",

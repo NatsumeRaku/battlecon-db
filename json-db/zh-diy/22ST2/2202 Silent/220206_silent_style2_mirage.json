@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e7b090b",
+   "eid": "ec89d1d",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Armor X; X = your Poison (max 3).",
-   "text": "<b>护甲 X</b>，X 是你当前的<i-sb>毒素</i-sb>数（至多 3）。"
+   "effect": "<b>护甲 X</b>，X 是你当前的<i-sb>毒素</i-sb>数，至多 3。",
+   "text": "<b>护甲 X</b>，X 是你当前的<i-sb>毒素</i-sb>数，至多 3。"
   }
  ],
  "source": "DIY"

@@ -37,11 +37,11 @@
    "text": "摔技：螺旋打桩机与旋风绕颈命中后，对手被自动眩晕。"
   },
   {
-   "eid": "ef5491d",
+   "eid": "ebddc94",
    "timing": "End",
    "condition": "you Stunned the Opponent this beat",
-   "effect": "回收 1 摔技(至多 5,开局 0)",
-   "text": "回收 1 摔技<i>(至多 5，开局 0)</i>"
+   "effect": "回收 1 摔技，至多 5，开局 0",
+   "text": "回收 1 摔技，至多 5，开局 0"
   }
  ],
  "source": "DIY"

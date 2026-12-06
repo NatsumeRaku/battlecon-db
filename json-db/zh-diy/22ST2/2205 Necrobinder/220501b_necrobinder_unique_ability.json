@@ -37,25 +37,25 @@
    "text": "替伤：每回合你首次受到攻击伤害时，改为奥斯提的生命 -1。"
   },
   {
-   "eid": "e87972c",
+   "eid": "e3044da",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "At 0 Life, Ostin goes dormant: attach it to the earliest Style in your discard pile. When that card returns to your hand, reset Ostin (restore 4 Life, place it in your space).",
-   "text": "奥斯提生命为 0 时休眠：将其贴在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提（回复 4 生命，置于你所在的格）。"
+   "effect": "奥斯提生命为 0 时休眠：将其贴在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提：回复 4 生命，置于你所在的格。",
+   "text": "奥斯提生命为 0 时休眠：将其贴在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提：回复 4 生命，置于你所在的格。"
   },
   {
-   "eid": "e9a934b",
+   "eid": "e4be2c0",
    "timing": "End",
    "condition": "",
-   "effect": "Ostin moves 1 space toward the Opponent (it cannot pass through).",
-   "text": "<g-b>结束：</g-b>奥斯提朝对手转移 1 格（不可越过）。"
+   "effect": "<g-b>结束：</g-b>奥斯提朝对手转移 1 格，不可越过。",
+   "text": "<g-b>结束：</g-b>奥斯提朝对手转移 1 格，不可越过。"
   },
   {
-   "eid": "eeb380c",
+   "eid": "ec73da4",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "In multiplayer, the redirection is once each beat in total across all opponents; a dormant Ostin is not on the board.",
-   "text": "多人对局中，替伤为每回合首次（全体对手合计）；休眠期间奥斯提不在场上。"
+   "effect": "多人对局中，替伤为每回合首次，全体对手合计；休眠期间奥斯提不在场上。",
+   "text": "多人对局中，替伤为每回合首次，全体对手合计；休眠期间奥斯提不在场上。"
   }
  ],
  "source": "DIY"

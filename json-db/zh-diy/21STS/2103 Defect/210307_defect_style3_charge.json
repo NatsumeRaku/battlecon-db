@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e6adc28",
+   "eid": "e8bd011",
    "timing": "Start",
    "condition": "",
-   "effect": "Move 1 Orb to any band, then +1 Armor.",
-   "text": "<g-b>开始：</g-b>将一个球移到任意一条带，然后 <i-sb>+1 护甲</i-sb>。"
+   "effect": "<g-b>开始：</g-b>将<i-sb>闪电球标记</i-sb>移到任意一条带，然后 <i-sb>+1 护甲</i-sb>。",
+   "text": "<g-b>开始：</g-b>将<i-sb>闪电球标记</i-sb>移到任意一条带，然后 <i-sb>+1 护甲</i-sb>。"
   }
  ],
  "source": "DIY"
