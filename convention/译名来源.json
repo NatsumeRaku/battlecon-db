@@ -1,7 +1,7 @@
 {
  "version": 2,
  "policy": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
- "updatedAt": "2026-12-06T21:20:00+08:00",
+ "updatedAt": "2026-12-06T21:30:00+08:00",
  "entries": [
   {
    "key": "zh:00030101:name_zh",
@@ -656,12 +656,12 @@
    "id": "021101b",
    "tree": "zh",
    "field": "name_zh",
-   "value": "报复之刃",
-   "valueHash": "5d95f50637663308fd0b84737dbab93ef6bd163d",
+   "value": "报仇之刃",
+   "valueHash": "2eeb1daca5e31d9fc29ec159b5666cebf45ad252",
    "source": "官方",
    "status": "已确认",
-   "note": "实卡核对：UA 卡面标题『报复之刃』；Vengeance 官方中文为『报复』",
-   "updatedAt": "2026-12-06T21:20:00+08:00"
+   "note": "实卡核对：UA 卡面标题『报仇之刃』（Vengeance=报仇；风格卡名『报复』是 Retribution，两词不同）",
+   "updatedAt": "2026-12-06T21:30:00+08:00"
   }
  ]
 }
