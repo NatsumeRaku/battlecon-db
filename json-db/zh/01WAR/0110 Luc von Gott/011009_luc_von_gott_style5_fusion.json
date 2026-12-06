@@ -24,7 +24,7 @@
   {
    "eid": "e24e4c0",
    "timing": "Hit",
-   "condition": "the Opponent on an edge of the arena",
+   "condition": "对手位于竞技场边缘",
    "effect": "Chip 2",
    "text": "<r-b>命中，对手位于竞技场边缘：</r-b> <b>削命 2</b>。"
   }

@@ -26,7 +26,7 @@
   {
    "eid": "ecbb3ac",
    "timing": "End",
-   "condition": "a Base in the Opponent's Discard Pile 1 has the same name as your attack's Base",
+   "condition": "对手弃牌堆 1 的招式与你攻击的招式同名",
    "effect": "Regain Mirror",
    "text": "<g-b>结束，对手弃牌堆 1 中的 1 张招式与你攻击的招式同名：</g-b>回收<i-sb>镜</i-sb>。"
   }

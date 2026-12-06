@@ -24,7 +24,7 @@
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "the Opponent on the Gate",
+   "condition": "对手在门径上",
    "effect": "+2 Power",
    "text": "<r-b>命中，对手在门径上：</r-b> <i-sb>+2 威力</i-sb>。"
   }
