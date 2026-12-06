@@ -27,7 +27,7 @@
    "timing": "After",
    "condition": "[blank]",
    "effect": "Advance 1-2. Regain 1 life if you entered an Environment's space",
-   "text": "<bl-b>后置，可选：</bl-b>前进 1-2。若你进入一个<i>环境</i>所在格，回复 1 生命。",
+   "text": "<bl-b>后置，可选：</bl-b>前进 1-2。若你进入一个<i-sb>环境</i-sb>所在格，回复 1 生命。",
    "optional": true
   }
  ],

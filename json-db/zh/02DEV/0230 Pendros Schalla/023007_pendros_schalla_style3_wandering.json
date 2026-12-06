@@ -26,7 +26,7 @@
    "timing": "Damage",
    "condition": "",
    "effect": "Place an Environment face-down in an unoccupied space",
-   "text": "<r-b>伤害：</r-b>将 1<i>环境</i>面朝下放置在一个未占据格。"
+   "text": "<r-b>伤害：</r-b>将 1<i-sb>环境</i-sb>面朝下放置在一个未占据格。"
   }
  ],
  "source": "Official Card (Scan)"
