@@ -1,6 +1,6 @@
 # 译名对照表（按来源维护）
 
-> 生成：2026-12-06 11:21 · 脚本 `_plans/scripts/name_tables.py` · 权威顺序：台账 `译名来源.json` > `_plans/translation-source-coverage-refined.csv`
+> 生成：2026-12-06 11:25 · 脚本 `_plans/scripts/name_tables.py` · 权威顺序：台账 `译名来源.json` > `_plans/translation-source-coverage-refined.csv`
 
 | 表 | 文件 | 行数 | 含义 |
 |---|---|---|---|
