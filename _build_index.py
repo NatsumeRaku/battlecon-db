@@ -94,7 +94,7 @@ FB_KEYS = ('id', 'name', 'name_zh', 'full_name', 'full_name_zh', 'title', 'title
            'series', 'series_zh', 'series_full', 'series_full_zh', 'level', 'level_zh',
            'fighting_styles', 'special_mechanic', 'special_mechanic_zh',
            'unique_ability', 'unique_ability_zh')
-CB_KEYS = ('id', 'category', 'category_zh', 'name', 'name_zh', 'crest', 'kind', 'stats',
+CB_KEYS = ('id', 'category', 'category_zh', 'name', 'name_zh', 'crest', 'kind', 'shape', 'stats',
            'level', 'level_zh')
 
 

@@ -99,6 +99,15 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 [data-theme="light"] .blk>h2 .cnt,[data-theme="light"] .sub{color:#667085}
 [data-theme="light"] .tbt,[data-theme="light"] .intro{color:#475467}
 [data-theme="light"] .empty{color:#98a2b3}
+/* 非卡配件：形状缩略（与卡库页一致：圆/方/五边形） */
+.nc-grid{display:flex;flex-wrap:wrap;gap:10px 14px;margin:6px 0 4px;}
+.nc-chip{display:flex;flex-direction:column;align-items:center;gap:5px;width:76px;text-decoration:none;color:inherit;}
+.nc-chip:hover .nc-shape{filter:brightness(1.06);}
+.nc-shape{width:56px;height:56px;background:#f2ede1;box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 0 0 1px rgba(0,0,0,.16);}
+.nc-shape.round{border-radius:50%;}
+.nc-shape.square{border-radius:6px;}
+.nc-shape.pentagon{clip-path:polygon(50% 0,100% 38.2%,81% 100%,19% 100%,0 38.2%);}
+.nc-label{font-size:12px;line-height:1.2;text-align:center;}
 </style>
 <link rel="stylesheet" href="assets/nsrc.css">
 </head>
@@ -171,6 +180,15 @@ function statsHtml(st){
   }
   return h;
 }
+function ncChip(j){
+  var shape=String(j.shape||'').toLowerCase();
+  var cls=shape==='round'?'round':(shape==='pentagon'?'pentagon':'square');
+  return '<a class="nc-chip" data-nid="'+esc(j.id)+'" href="'+go(j.id)+'" title="'+esc(nm(j))+(j.kind?' · '+esc(j.kind):'')+'">'
+    +'<span class="nc-shape '+cls+'"></span>'
+    +'<span class="nc-label">'+esc(nm(j))+'</span>'
+    +'</a>';
+}
+function ncGrid(list){ return '<div class="nc-grid">'+list.map(ncChip).join('')+'</div>'; }
 function item(j){
   var ck=j.crest?crestKey(j.crest):''; var cc=ck&&CREST[ck];
   var cat=String(j.category||j.cat||'');
@@ -255,7 +273,7 @@ function render(){
     + blk(ZH?'④ 招式':'4 Bases', orders.Base.length+' 张', items(orders.Base))
     + blk(ZH?'⑤ 非卡配件与立像':'5 Tokens & Standups', (orders.NC.length+orders.Stand.length)+' 件',
         (orders.Stand.length?'<div class="sub standup-label">'+esc(ZH?'立像':'Standup')+'</div>'+items(orders.Stand):'')
-        +(orders.NC.length?'<div class="sub">'+esc(ZH?'非卡配件':'Noncard Component')+'</div>'+items(orders.NC):'')
+        +(orders.NC.length?'<div class="sub">'+esc(ZH?'非卡配件':'Noncard Component')+'</div>'+ncGrid(orders.NC):'')
         +((orders.Stand.length||orders.NC.length)?'':'<div class="empty">'+(ZH?'无':'None')+'</div>')
         +(other.length?'<div class="sub">'+esc(ZH?'其他':'Other')+'</div>'+items(other):''), true)
     +'</div>';
