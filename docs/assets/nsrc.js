@@ -5,7 +5,13 @@
   var $ = function (s) { return document.querySelector(s); };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function data() { var v = window.__NSRC__; return (v && v.byKey) ? v : { byKey: {} }; }
-  function entry(tree, id, field) { return (data().byKey || {})[tree + ':' + id + ':' + field] || null; }
+  var DRAFT = { source: '拟定', status: '默认（未登记）', note: '尚未登记来源，按拟定处理。', updatedAt: '' };
+  function entry(tree, id, field) {
+    var e = (data().byKey || {})[tree + ':' + id + ':' + field] || null;
+    if (e) return e;
+    /* 中文树未登记即默认拟定（灰点）；英文树不显示 */
+    return tree === 'zh' ? DRAFT : null;
+  }
   function cls(e) { return SRC[e && e.source] || 'src-draft'; }
   function status(e) { return (e && e.stale) ? '值已改·待复核' : ((e && e.status) || '待核'); }
   function date(e) { return (e && e.updatedAt) ? String(e.updatedAt).slice(0, 10) : ''; }
@@ -54,6 +60,11 @@
     s.ontouchend = function () { y0 = null; };
   }
   function open(e, anchor) {
+  /* 未登记（拟定）条目没有 value，用所在元素文本兜底，浮层里才有译名可看 */
+  if (!e.value && anchor && anchor.parentElement) {
+    e = Object.assign({}, e, { value: (anchor.parentElement.textContent || '').replace(/\s+/g, ' ').trim() });
+  }
+
     window.__nsrcAnchor = anchor;
     if (isHover()) showTip(e, anchor); else showSheet(e, anchor);
   }

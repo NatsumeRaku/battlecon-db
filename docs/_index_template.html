@@ -1328,9 +1328,13 @@ function nsrcData() {
   const v = (typeof window !== 'undefined') ? window.__NSRC__ : null;
   return (v && v.byKey) ? v : { byKey: {}, entries: [], coverage: {} };
 }
+const NSRC_DRAFT = { source: '拟定', status: '默认（未登记）', note: '尚未登记来源，按拟定处理。', updatedAt: '' };
 function nsrcFor(tree, id, field) {
   const d = nsrcData();
-  return (d.byKey || {})[tree + ':' + id + ':' + field] || null;
+  const e = (d.byKey || {})[tree + ':' + id + ':' + field];
+  if (e) return e;
+  /* 中文树：未登记即默认拟定，补灰点；英文树不显示 */
+  return tree === 'zh' ? NSRC_DRAFT : null;
 }
 const nsrcCls = e => NSRC_SRC[e && e.source] || 'src-draft';
 const nsrcStatus = e => (e && e.stale) ? '值已改·待复核' : ((e && e.status) || '待核');
@@ -1381,6 +1385,11 @@ function showNsrcSheet(e, anchor) {
   s.ontouchend = () => { y0 = null; };
 }
 function openNsrc(e, anchor) {
+  /* 未登记（拟定）条目没有 value，用所在元素文本兜底，浮层里才有译名可看 */
+  if (!e.value && anchor && anchor.parentElement) {
+    e = Object.assign({}, e, { value: (anchor.parentElement.textContent || '').replace(/\s+/g, ' ').trim() });
+  }
+
   hideSugBubble();
   window.__nsrcAnchor = anchor;
   if (window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches) showNsrcTip(e, anchor);
@@ -1415,7 +1424,7 @@ function decorateNsrc(root, r) {
     return;
   }
   const d = nsrcData();
-  if (!d.byKey || !Object.keys(d.byKey).length) return;
+  if (!d.byKey) return;
   hideNsrc();
   const tree = r.t, id = String(r.j.id || '');
   /* 1) 详情表里出现的译名字段（full_name_zh / unique_ability_zh / special_mechanic_zh 只在这里） */
