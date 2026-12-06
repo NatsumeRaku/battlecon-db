@@ -17,7 +17,7 @@
   {
    "eid": "e5a0682",
    "timing": "Start",
-   "condition": "Flying",
+   "condition": "飞行",
    "effect": "Advance or Retreat 1",
    "text": "<g-b>开始，可选，飞行：</g-b>前进或后退1。",
    "optional": true
@@ -33,7 +33,7 @@
   {
    "eid": "e61c666",
    "timing": "After",
-   "condition": "Flying",
+   "condition": "飞行",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>后置，可选，飞行：</bl-b>前进或后退1。",
    "optional": true

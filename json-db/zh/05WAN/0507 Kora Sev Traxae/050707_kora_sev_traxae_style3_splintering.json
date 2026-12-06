@@ -31,7 +31,7 @@
   {
    "eid": "ead1698",
    "timing": "Hit",
-   "condition": "Choose One",
+   "condition": "二选一",
    "effect": "Push 0-2, as far as possible. Regain a Thorn",
    "text": "<r-b>命中，二选一：</r-b><br>• 推动0-2，尽可能远。<br>• 回收 1 个<i-sb>毒刺</i-sb>。"
   }

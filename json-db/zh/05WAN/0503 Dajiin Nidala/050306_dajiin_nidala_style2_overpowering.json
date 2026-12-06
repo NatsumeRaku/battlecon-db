@@ -24,7 +24,7 @@
   {
    "eid": "ec965d9",
    "timing": "Reveal",
-   "condition": "Wish anted",
+   "condition": "许愿已投注",
    "effect": "The opponent cannot Advance or Retreat",
    "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b>对手不能前进或后退。"
   }

@@ -25,7 +25,7 @@
   {
    "eid": "e4b533a",
    "timing": "After",
-   "condition": "this attack hit",
+   "condition": "本攻击命中",
    "effect": "Regain a Crescendo",
    "text": "<bl-b>后置，此攻击命中：</bl-b>回收 <i-sb>1 渐强</i-sb>。"
   }

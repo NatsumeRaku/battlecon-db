@@ -24,14 +24,14 @@
   {
    "eid": "ed99e1f",
    "timing": "Hit",
-   "condition": "Flying",
+   "condition": "飞行",
    "effect": "Ignore Guard",
    "text": "<r-b>命中，飞行：</r-b><b>无视韧性</b>。"
   },
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "Grounded",
+   "condition": "接地",
    "effect": "+2 Power",
    "text": "<r-b>命中，地面：</r-b><i-sb>+2 威力</i-sb>。"
   }

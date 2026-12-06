@@ -13,13 +13,13 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "<b>眩晕免疫</b>。",
+   "effect": "<bl-b>After:</bl-b> Advance or Retreat 1-2.",
    "text": "<b>眩晕免疫</b>。"
   },
   {
    "timing": "After",
    "condition": "",
-   "effect": "<bl-b>后置：</bl-b>前进或后退 1-2。",
+   "effect": "<bl-b>After:</bl-b> Advance or Retreat 1-2.",
    "text": "<bl-b>后置：</bl-b>前进或后退 1-2。"
   }
  ],

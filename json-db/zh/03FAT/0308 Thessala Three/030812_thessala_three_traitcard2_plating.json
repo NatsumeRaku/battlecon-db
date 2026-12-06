@@ -18,28 +18,28 @@
   {
    "eid": "e795092",
    "timing": "",
-   "condition": "1 Tracker",
+   "condition": "1 追踪",
    "effect": "+2 Guard",
    "text": "<i-sb>+2 韧性</i-sb>"
   },
   {
    "eid": "e79509297",
    "timing": "",
-   "condition": "2-3 Tracker",
+   "condition": "2-3 追踪",
    "effect": "+2 Guard",
    "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 1</b>"
   },
   {
    "eid": "ed71265",
    "timing": "",
-   "condition": "2-3 Tracker",
+   "condition": "2-3 追踪",
    "effect": "Armor 1",
    "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 1</b>"
   },
   {
    "eid": "e174768",
    "timing": "",
-   "condition": "4+ Tracker",
+   "condition": "4+ 追踪",
    "effect": "+2 Guard, Armor 2, you cannot be Pushed or Pulled",
    "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 2</b>，你不能被推动或拉动。"
   }

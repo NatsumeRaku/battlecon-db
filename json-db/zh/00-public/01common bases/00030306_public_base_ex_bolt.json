@@ -13,7 +13,7 @@
   {
    "timing": "Before",
    "condition": "",
-   "effect": "<bl-b>前置：</bl-b>前进或后退 1。",
+   "effect": "<bl-b>Before:</bl-b> Advance or Retreat 1.",
    "text": "<bl-b>前置：</bl-b>前进或后退 1。"
   }
  ],

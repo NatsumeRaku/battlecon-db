@@ -13,13 +13,13 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "<b>无视韧性</b>，<b>无视护甲</b>。",
+   "effect": "<g-b>Start:</g-b> Advance or Retreat 1.",
    "text": "<b>无视韧性</b>，<b>无视护甲</b>。"
   },
   {
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b>前进或后退 1。",
+   "effect": "<g-b>Start:</g-b> Advance or Retreat 1.",
    "text": "<g-b>开始：</g-b>前进或后退 1。"
   }
  ],

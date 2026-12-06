@@ -17,14 +17,14 @@
   {
    "eid": "ebf64de",
    "timing": "Reveal",
-   "condition": "Ice",
+   "condition": "冰",
    "effect": "+1 Power per space between you and the Opponent",
    "text": "<gy-b>展示，<i-sb>冰</i-sb>：</gy-b>你与对手之间每有 1 格就<i-sb>+1 威力</i-sb>。"
   },
   {
    "eid": "e363bd3",
    "timing": "Reveal",
-   "condition": "Steam",
+   "condition": "蒸汽",
    "effect": "+1 Priority per space between you and the Opponent",
    "text": "<gy-b>展示，<i-sb>蒸汽</i-sb>：</gy-b>你与对手之间每有 1 格就<i-sb>+1 速度</i-sb>。"
   },

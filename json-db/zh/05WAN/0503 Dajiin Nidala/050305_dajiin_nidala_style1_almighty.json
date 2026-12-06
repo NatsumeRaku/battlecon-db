@@ -17,21 +17,21 @@
   {
    "eid": "e36d4c5",
    "timing": "Reveal",
-   "condition": "Wish not anted",
+   "condition": "许愿未投注",
    "effect": "+0~1 Range",
    "text": "<gy-b>展示，<i-sb>愿望未投注</i-sb>：</gy-b><i-sb>+0~1 距离</i-sb>、<i-sb>+2 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
    "eid": "eb90cfa",
    "timing": "Reveal",
-   "condition": "Wish not anted",
+   "condition": "许愿未投注",
    "effect": "+2 Power",
    "text": "<gy-b>展示，<i-sb>愿望未投注</i-sb>：</gy-b><i-sb>+0~1 距离</i-sb>、<i-sb>+2 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
-   "condition": "Wish not anted",
+   "condition": "许愿未投注",
    "effect": "+1 Priority",
    "text": "<gy-b>展示，<i-sb>愿望未投注</i-sb>：</gy-b><i-sb>+0~1 距离</i-sb>、<i-sb>+2 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   }

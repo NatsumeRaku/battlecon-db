@@ -32,7 +32,7 @@
   {
    "eid": "e8c2218",
    "timing": "After",
-   "condition": "Opponent stunned",
+   "condition": "对手被眩晕",
    "effect": "Chip 2",
    "text": "<bl-b>后置，对手被眩晕：</bl-b>削命 2。"
   }

@@ -18,7 +18,7 @@
   {
    "eid": "e7ff453",
    "timing": "Whenever",
-   "condition": "you Spring a Trap",
+   "condition": "你触发陷阱",
    "effect": "Inflict 6 damage and avoid attacks",
    "text": "<p-b>每当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，造成 6 伤害并回避攻击。",
    "background": "Gray Bar"

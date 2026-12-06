@@ -17,7 +17,7 @@
   {
    "eid": "e310141",
    "timing": "Hit",
-   "condition": "Choose One",
+   "condition": "二选一",
    "effect": "Range 1: Push 1-5. Range 2+: Pull 1-2",
    "text": "<r-b>命中，选择一项：</r-b>距离 1：推动 1-5。距离 2+：拉动 1-2。"
   }

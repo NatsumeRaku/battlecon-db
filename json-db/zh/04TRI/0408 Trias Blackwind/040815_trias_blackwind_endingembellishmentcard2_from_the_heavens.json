@@ -12,7 +12,7 @@
   {
    "eid": "ecd7173",
    "timing": "End",
-   "condition": "damage taken",
+   "condition": "受到伤害",
    "effect": "Advance or Retreat 0-1 per damage taken this beat",
    "text": "<g-b>结束，已受到伤害：</g-b>本回合每受到 1 点伤害就前进或后退 0-1。"
   }

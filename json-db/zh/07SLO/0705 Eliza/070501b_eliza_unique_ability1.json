@@ -32,7 +32,7 @@
   {
    "eid": "ed5279e",
    "timing": "End",
-   "condition": "you were not hit",
+   "condition": "你未被命中",
    "effect": "Activate a Genre",
    "text": "<g-b>结束，你未被命中：</g-b>激活 1 个<i-sb>流派</i-sb>。"
   }

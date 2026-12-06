@@ -26,7 +26,7 @@
   {
    "eid": "e849123",
    "timing": "Reveal",
-   "condition": "Locked On",
+   "condition": "锁定",
    "effect": "+10<initiative> Priority. The opponent cannot avoid attacks",
    "text": "<gy-b>展示，锁定：</gy-b>+10<initiative> 速度。对手不能回避攻击。"
   },

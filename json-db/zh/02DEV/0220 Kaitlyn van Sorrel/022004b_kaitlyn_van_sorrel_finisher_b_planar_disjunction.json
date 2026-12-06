@@ -18,14 +18,14 @@
   {
    "eid": "ed32464",
    "timing": "Whenever",
-   "condition": "a Wormhole is withdrawn",
+   "condition": "一个虫洞被撤回",
    "effect": "Chip 5",
    "text": "<p-b>每当</p-b>1 个<i-sb>虫洞</i-sb>被撤回时，<b>削命 5</b>与<b>护甲 3</b>。"
   },
   {
    "eid": "e353baa",
    "timing": "Whenever",
-   "condition": "a Wormhole is withdrawn",
+   "condition": "一个虫洞被撤回",
    "effect": "Armor 3",
    "text": "<p-b>每当</p-b>1 个<i-sb>虫洞</i-sb>被撤回时，<b>削命 5</b>与<b>护甲 3</b>。"
   }

@@ -17,14 +17,14 @@
   {
    "eid": "eb79e1d",
    "timing": "Hit",
-   "condition": "Elemental",
+   "condition": "元素",
    "effect": "Next beat, +1 Power",
    "text": "<r-b>命中，元素：</r-b>下个回合，<i-sb>+1 威力</i-sb>。"
   },
   {
    "eid": "e2680c9",
    "timing": "End",
-   "condition": "Human",
+   "condition": "人类",
    "effect": "Teleport to any space",
    "text": "<g-b>结束，人形：</g-b>瞬移至任意一格。"
   }

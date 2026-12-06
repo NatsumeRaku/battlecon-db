@@ -17,7 +17,7 @@
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "you moved",
+   "condition": "你移动过",
    "effect": "+2 Power",
    "text": "<r-b>命中，你已移动：</r-b><i-sb>+2 威力</i-sb>。"
   },

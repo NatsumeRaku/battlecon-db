@@ -24,7 +24,7 @@
   {
    "eid": "ea4b081",
    "timing": "End",
-   "condition": "Choose One",
+   "condition": "二选一",
    "effect": "Advance 1. Next beat, +2 Priority. / Retreat 1. Next beat, +2 Power",
    "text": "<g-b>结束，选择一项：</g-b>前进 1。下回合，<i-sb>+2 速度</i-sb>。／后退 1。下回合，<i-sb>+2 威力</i-sb>。"
   }

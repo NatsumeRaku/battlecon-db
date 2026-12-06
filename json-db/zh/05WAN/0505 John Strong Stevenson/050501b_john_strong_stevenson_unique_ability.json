@@ -26,7 +26,7 @@
   {
    "eid": "e00f4f3",
    "timing": "End",
-   "condition": "you moved",
+   "condition": "你移动过",
    "effect": "Regain a Stoneskin",
    "text": "<g-b>结束，你已移动：</g-b>回收 1 个<i-sb>石肤</i-sb>。"
   }

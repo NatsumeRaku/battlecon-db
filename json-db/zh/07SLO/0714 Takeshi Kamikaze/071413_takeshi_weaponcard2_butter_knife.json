@@ -24,7 +24,7 @@
   {
    "eid": "ef414e2",
    "timing": "Damage",
-   "condition": "Range 3+",
+   "condition": "距离 3+",
    "effect": "Trash this Weapon",
    "text": "<r-b>伤害，距离 3+：</r-b>移除此 <i-sb>武器</i-sb>。"
   }

@@ -25,7 +25,7 @@
   {
    "eid": "ef53e44",
    "timing": "Before",
-   "condition": "you were not hit",
+   "condition": "你未被命中",
    "effect": "Advance 1-2",
    "text": "<bl-b>前置，你未被命中：</bl-b>前进 1-2。"
   }

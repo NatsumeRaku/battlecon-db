@@ -17,7 +17,7 @@
   {
    "eid": "ec965d9",
    "timing": "Reveal",
-   "condition": "3+ Frost held",
+   "condition": "持有 3+ 霜",
    "effect": "The opponent cannot Advance or Retreat",
    "text": "<gy-b>展示，持有 3+ <i-sb>冻霜</i-sb>：</gy-b>对手不能前进或后退。"
   },

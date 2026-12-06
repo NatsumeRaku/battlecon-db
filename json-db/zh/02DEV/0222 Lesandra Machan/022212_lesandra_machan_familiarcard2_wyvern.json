@@ -21,7 +21,7 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this to Advance or Retreat 1-2",
-   "text": "<o-b>投注：</o-b>弃置此牌,前进或后退 1-2。"
+   "text": "<o-b>投注：</o-b>弃置此牌，前进或后退 1-2。"
   }
  ],
  "source": "Official Card (Scan)",

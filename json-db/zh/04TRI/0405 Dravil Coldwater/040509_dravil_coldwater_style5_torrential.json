@@ -24,14 +24,14 @@
   {
    "eid": "e82ae4f",
    "timing": "Hit",
-   "condition": "Ice",
+   "condition": "冰",
    "effect": "+1 Power",
    "text": "<r-b>命中，冰：</r-b><i-sb>+1 威力</i-sb>。"
   },
   {
    "eid": "e290e25",
    "timing": "Hit",
-   "condition": "Steam",
+   "condition": "蒸汽",
    "effect": "Push 1-2",
    "text": "<r-b>命中，蒸汽：</r-b>推动 1-2。"
   }

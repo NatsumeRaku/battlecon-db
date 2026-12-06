@@ -25,7 +25,7 @@
   {
    "eid": "e103a9a",
    "timing": "Before",
-   "condition": "you are on the Staff",
+   "condition": "你位于法杖格",
    "effect": "This attack's Range becomes 1~4*",
    "text": "<bl-b>前置，你位于<i-sb>法杖</i-sb>上：</bl-b>此次攻击的距离变为<i-sb>1~4*</i-sb>。"
   }

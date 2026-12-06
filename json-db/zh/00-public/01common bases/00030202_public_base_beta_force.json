@@ -13,13 +13,13 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "<b>无视韧性</b>。",
+   "effect": "<g-b>Start:</g-b> Advance 1-2.",
    "text": "<b>无视韧性</b>。"
   },
   {
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b>前进 1-2。",
+   "effect": "<g-b>Start:</g-b> Advance 1-2.",
    "text": "<g-b>开始：</g-b>前进 1-2。"
   }
  ],

@@ -24,7 +24,7 @@
   {
    "eid": "ea80e19",
    "timing": "Start",
-   "condition": "You are on the Shadow",
+   "condition": "你位于阴影格",
    "effect": "Armor 2",
    "text": "<g-b>开始，你位于暗影上：</g-b> <b>护甲 2</b>。"
   }

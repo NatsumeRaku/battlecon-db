@@ -17,7 +17,7 @@
   {
    "eid": "e9aea8e",
    "timing": "Whenever",
-   "condition": "you Spring a Trap",
+   "condition": "你触发陷阱",
    "effect": "+1 Power",
    "text": "<p-b>每当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，<i-sb>+1 威力</i-sb>与<b>护甲 2</b>。",
    "background": "Gray Bar"
@@ -25,7 +25,7 @@
   {
    "eid": "e90676a",
    "timing": "Whenever",
-   "condition": "you Spring a Trap",
+   "condition": "你触发陷阱",
    "effect": "Armor 2",
    "text": "<p-b>每当</p-b>你<i-sb>触发</i-sb>1 张<i-sb>陷阱</i-sb>时，<i-sb>+1 威力</i-sb>与<b>护甲 2</b>。",
    "background": "Gray Bar"

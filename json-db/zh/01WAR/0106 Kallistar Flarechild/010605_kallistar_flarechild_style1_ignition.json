@@ -17,14 +17,14 @@
   {
    "eid": "ef5f83f",
    "timing": "Start",
-   "condition": "Elemental",
+   "condition": "元素",
    "effect": "+3 Power and suffer Chip 2",
    "text": "<g-b>开始，元素：</g-b> <i-sb>+3 威力</i-sb> 并受到<b>削命 2</b>。"
   },
   {
    "eid": "ea8250e",
    "timing": "End",
-   "condition": "Human",
+   "condition": "人类",
    "effect": "Become Elemental",
    "text": "<g-b>结束，人形：</g-b>变为<i-sb>元素</i-sb>。"
   }

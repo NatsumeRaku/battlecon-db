@@ -17,14 +17,14 @@
   {
    "eid": "e42c724",
    "timing": "Start",
-   "condition": "Elemental",
+   "condition": "元素",
    "effect": "Ignore Guard",
    "text": "<g-b>开始，元素：</g-b> <b>无视韧性</b>。"
   },
   {
    "eid": "ea80e19",
    "timing": "Start",
-   "condition": "Human",
+   "condition": "人类",
    "effect": "Armor 2",
    "text": "<g-b>开始，人形：</g-b> <b>护甲 2</b>。"
   }

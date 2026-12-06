@@ -17,14 +17,14 @@
   {
    "eid": "e5a0682",
    "timing": "Start",
-   "condition": "Flying",
+   "condition": "飞行",
    "effect": "Advance or Retreat 1",
    "text": "<g-b>开始，飞行：</g-b>前进或后退1。"
   },
   {
    "eid": "ee58c33",
    "timing": "Hit",
-   "condition": "Grounded",
+   "condition": "接地",
    "effect": "+2 Power. Become Flying. Advance or Retreat 0-1",
    "text": "<r-b>命中，地面：</r-b><i-sb>+2 威力</i-sb>。变为<i-sb>飞行</i-sb>。前进或后退0-1。"
   }

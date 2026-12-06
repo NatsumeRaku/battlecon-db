@@ -19,7 +19,7 @@
   {
    "eid": "e8666d3",
    "timing": "Ante",
-   "condition": "Choose One",
+   "condition": "二选一",
    "effect": "+1 Priority · -1 Priority",
    "text": "<o-b>限定投注，选择一项：</o-b>· <i-sb>+1 速度</i-sb> · <i-sb>-1 速度</i-sb>",
    "background": "Orange Bar"

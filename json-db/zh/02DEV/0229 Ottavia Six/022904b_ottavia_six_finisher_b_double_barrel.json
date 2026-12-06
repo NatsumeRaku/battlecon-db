@@ -27,7 +27,7 @@
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, you may specify two consecutive numbers for your Target Lock",
-   "text": "<bl-b>后置：</bl-b>在本次对决的剩余时间内,你可以指定两个连续的数字作为你的<i-sb>瞄准目标</i-sb>。"
+   "text": "<bl-b>后置：</bl-b>在本次对决的剩余时间内，你可以指定两个连续的数字作为你的<i-sb>瞄准目标</i-sb>。"
   }
  ],
  "linked": {

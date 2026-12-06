@@ -20,7 +20,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values",
-   "text": "<r-b>命中：</r-b>在本次决斗剩余时间内,对手的风格拥有 <i-sb>+0 距离</i-sb>、<i-sb>+0 威力</i-sb>、<i-sb>+0 速度</i-sb>与 <i-sb>+0 韧性</i-sb>以取代印刷数值。"
+   "text": "<r-b>命中：</r-b>在本次决斗剩余时间内，对手的风格拥有 <i-sb>+0 距离</i-sb>、<i-sb>+0 威力</i-sb>、<i-sb>+0 速度</i-sb>与 <i-sb>+0 韧性</i-sb>以取代印刷数值。"
   }
  ],
  "linked": {

@@ -13,19 +13,19 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "<b>护甲 2</b>。",
+   "effect": "<g-b>End:</g-b> Advance or Retreat 1-3.",
    "text": "<b>护甲 2</b>。"
   },
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "<gy-b>展示：</gy-b>若你与对手拥有相同的印刷威力，本攻击的距离变为 1~6*。",
+   "effect": "<g-b>End:</g-b> Advance or Retreat 1-3.",
    "text": "<gy-b>展示：</gy-b>若你与对手拥有相同的印刷威力，本攻击的距离变为 1~6*。"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "<g-b>结束：</g-b>前进或后退 1-3。",
+   "effect": "<g-b>End:</g-b> Advance or Retreat 1-3.",
    "text": "<g-b>结束：</g-b>前进或后退 1-3。"
   }
  ],

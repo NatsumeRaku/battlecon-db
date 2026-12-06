@@ -20,7 +20,7 @@
   {
    "eid": "e59424b",
    "timing": "When",
-   "condition": "you would take more than 1 damage",
+   "condition": "你将要受到超过 1 点伤害",
    "effect": "Take 1 damage instead",
    "text": "<p-b>当</p-b>你将受到超过 1 点伤害时，改为受到 1 点伤害。",
    "background": "Gray Bar"

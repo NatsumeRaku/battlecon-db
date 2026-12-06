@@ -18,21 +18,21 @@
   {
    "eid": "eee1a6f",
    "timing": "",
-   "condition": "1 Tracker",
+   "condition": "1 追踪",
    "effect": "Advance or Retreat 1",
    "text": "<r-b>命中：</r-b>前进或后退 1。"
   },
   {
    "eid": "ee92acc",
    "timing": "",
-   "condition": "2-3 Tracker",
+   "condition": "2-3 追踪",
    "effect": "Advance or Retreat 1 immediately. +0~1 Range",
    "text": "立即前进或后退 1。<i-sb>+0~1 距离</i-sb>。"
   },
   {
    "eid": "e53ae31",
    "timing": "",
-   "condition": "4+ Tracker",
+   "condition": "4+ 追踪",
    "effect": "+0~1 Range, Avoid attacks at Range 1",
    "text": "<i-sb>+0~1 距离</i-sb>，回避距离 <i-sb>1</i-sb> 的攻击。"
   }

@@ -20,7 +20,7 @@
   {
    "eid": "ebd22f5",
    "timing": "End",
-   "condition": "you are not stunned",
+   "condition": "你未被眩晕",
    "effect": "Advance or Retreat 1-2. Deactivate this Genre",
    "text": "<g-b>结束，可选，你未被眩晕：</g-b>前进或后退 1-2。停用此 <i-sb>流派</i-sb>。",
    "optional": true

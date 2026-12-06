@@ -31,7 +31,7 @@
   {
    "eid": "e644490",
    "timing": "End",
-   "condition": "you moved",
+   "condition": "你移动过",
    "effect": "Regain an Evil Element",
    "text": "<g-b>结束，你移动过：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb>。"
   }

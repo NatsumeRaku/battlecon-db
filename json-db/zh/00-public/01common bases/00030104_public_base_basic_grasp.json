@@ -13,7 +13,7 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>推动或拉动 1。",
+   "effect": "<r-b>Hit:</r-b> Push or Pull 1.",
    "text": "<r-b>命中：</r-b>推动或拉动 1。"
   }
  ],

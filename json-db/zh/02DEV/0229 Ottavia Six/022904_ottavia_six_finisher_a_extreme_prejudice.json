@@ -18,7 +18,7 @@
   {
    "eid": "e38c9e9",
    "timing": "Before",
-   "condition": "Locked On",
+   "condition": "锁定",
    "effect": "Your Range becomes 1~6*",
    "text": "<bl-b>前置，<i-sb>锁定目标</i-sb>：</bl-b>你的距离变为 1~6*。"
   }

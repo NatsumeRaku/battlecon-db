@@ -32,7 +32,7 @@
   {
    "eid": "e2fbeec",
    "timing": "Recycle",
-   "condition": "this attack hit",
+   "condition": "本攻击命中",
    "effect": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat",
    "text": "循环：移除对手的攻击组合。他们在本次回合中跳过弃牌堆的循环。"
   }

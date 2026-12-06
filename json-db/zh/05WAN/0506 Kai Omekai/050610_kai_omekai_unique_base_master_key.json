@@ -24,7 +24,7 @@
   {
    "eid": "e26bf7f",
    "timing": "Start",
-   "condition": "Perplexed",
+   "condition": "困惑",
    "effect": "Activate a Function",
    "text": "<g-b>开始，<i-sb>困惑</i-sb>：</g-b>激活 1 张<i-sb>功能牌</i-sb>。"
   }

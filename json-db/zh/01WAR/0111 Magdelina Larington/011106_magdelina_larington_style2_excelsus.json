@@ -25,7 +25,7 @@
   {
    "eid": "e90a38e",
    "timing": "Before",
-   "condition": "Range 3+",
+   "condition": "距离 3+",
    "effect": "This attack does not hit",
    "text": "<bl-b>前置，距离 3+：</bl-b>此攻击不命中。"
   },

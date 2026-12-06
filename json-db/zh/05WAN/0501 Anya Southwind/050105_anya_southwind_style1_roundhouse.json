@@ -24,7 +24,7 @@
   {
    "eid": "e9c73e7",
    "timing": "End",
-   "condition": "Flying",
+   "condition": "飞行",
    "effect": "Advance or Retreat 1",
    "text": "<g-b>结束，可选，飞行：</g-b>前进或后退 1。",
    "optional": true

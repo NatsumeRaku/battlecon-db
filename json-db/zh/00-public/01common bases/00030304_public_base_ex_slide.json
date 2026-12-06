@@ -13,7 +13,7 @@
   {
    "timing": "Before",
    "condition": "",
-   "effect": "<bl-b>前置：</bl-b>前进或后退 1-3。若你移动越过对手，本攻击的距离变为 1~6*。",
+   "effect": "<bl-b>Before:</bl-b> Advance or Retreat 1-3. If you moved past the Opponent, this attack's Range becomes 1~6*.",
    "text": "<bl-b>前置：</bl-b>前进或后退 1-3。若你移动越过对手，本攻击的距离变为 1~6*。"
   }
  ],

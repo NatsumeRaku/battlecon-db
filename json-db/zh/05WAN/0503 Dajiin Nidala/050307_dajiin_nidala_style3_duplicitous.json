@@ -17,14 +17,14 @@
   {
    "eid": "ec6344f",
    "timing": "Reveal",
-   "condition": "Wish anted",
+   "condition": "许愿已投注",
    "effect": "Stun Immunity",
    "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b><b>眩晕免疫</b>与<i-sb>+2 威力</i-sb>。"
   },
   {
    "eid": "eb90cfa",
    "timing": "Reveal",
-   "condition": "Wish anted",
+   "condition": "许愿已投注",
    "effect": "+2 Power",
    "text": "<gy-b>展示，<i-sb>愿望已投注</i-sb>：</gy-b><b>眩晕免疫</b>与<i-sb>+2 威力</i-sb>。"
   },

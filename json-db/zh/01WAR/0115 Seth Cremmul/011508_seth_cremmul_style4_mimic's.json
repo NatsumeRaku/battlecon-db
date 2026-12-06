@@ -24,7 +24,7 @@
   {
    "eid": "e8e63ab",
    "timing": "Whenever",
-   "condition": "the Opponent Retreats",
+   "condition": "对手后退",
    "effect": "Advance the same distance",
    "text": "每当对手后退时，前进相同距离。"
   }

@@ -20,7 +20,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 10 Magic. If you did, your Range becomes 2~5*",
-   "text": "<g-b>开始：</g-b>支付 <i-sb>10 魔力</i-sb>。若你如此做,你的距离变为 2~5*。"
+   "text": "<g-b>开始：</g-b>支付 <i-sb>10 魔力</i-sb>。若你如此做，你的距离变为 2~5*。"
   }
  ],
  "linked": {

@@ -13,7 +13,7 @@
   {
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>推动或拉动 1-2。对与对手相邻的每名其他斗士造成 3 伤害。",
+   "effect": "<r-b>Hit:</r-b> Push or Pull 1-2. Inflict 3 damage on each other fighter adjacent to the Opponent.",
    "text": "<r-b>命中：</r-b>推动或拉动 1-2。对与对手相邻的每名其他斗士造成 3 伤害。"
   }
  ],

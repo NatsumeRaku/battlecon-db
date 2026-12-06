@@ -17,7 +17,7 @@
   {
    "eid": "e7285fa",
    "timing": "Reveal",
-   "condition": "you are on the Staff",
+   "condition": "你位于法杖格",
    "effect": "+2 Priority",
    "text": "<gy-b>展示，你位于<i-sb>法杖</i-sb>上：</gy-b><i-sb>+2 速度</i-sb>。"
   },

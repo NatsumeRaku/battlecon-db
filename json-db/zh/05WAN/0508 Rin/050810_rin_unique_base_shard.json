@@ -17,7 +17,7 @@
   {
    "eid": "ebf4d31",
    "timing": "Hit",
-   "condition": "Choose One",
+   "condition": "二选一",
    "effect": "Chip 2 if you have 2+ Frost. Regain a Frost",
    "text": "<r-b>命中，二选一：</r-b>若你拥有 2+ <i-sb>冻霜</i-sb>，<b>削命 2</b>。回收 1 个<i-sb>冻霜</i-sb>。"
   }

@@ -17,7 +17,7 @@
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
-   "condition": "Steam",
+   "condition": "蒸汽",
    "effect": "+1 Priority",
    "text": "<gy-b>展示，<i-sb>蒸汽</i-sb>：</gy-b><i-sb>+1 速度</i-sb>。"
   },

@@ -25,7 +25,7 @@
   {
    "eid": "e0a83eb",
    "timing": "Reveal",
-   "condition": "Steam",
+   "condition": "蒸汽",
    "effect": "You are stunned",
    "text": "<gy-b>展示，蒸汽：</gy-b>你被眩晕。"
   }

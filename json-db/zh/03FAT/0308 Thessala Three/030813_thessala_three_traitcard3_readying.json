@@ -18,21 +18,21 @@
   {
    "eid": "e6044fb",
    "timing": "",
-   "condition": "1 Tracker",
+   "condition": "1 追踪",
    "effect": "+1 Priority",
    "text": "<i-sb>+1 速度</i-sb>"
   },
   {
    "eid": "e3dd55c",
    "timing": "",
-   "condition": "2-3 Tracker",
+   "condition": "2-3 追踪",
    "effect": "+2 Priority",
    "text": "<i-sb>+2 速度</i-sb>"
   },
   {
    "eid": "e44342a",
    "timing": "",
-   "condition": "4+ Tracker",
+   "condition": "4+ 追踪",
    "effect": "+4 Priority",
    "text": "<i-sb>+4 速度</i-sb>"
   }

@@ -18,14 +18,14 @@
   {
    "eid": "e22ba7d",
    "timing": "Reveal",
-   "condition": "3+ Frost held",
+   "condition": "持有 3+ 霜",
    "effect": "+1 Power",
    "text": "<gy-b>展示，持有 3+ <i-sb>冻霜</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
   },
   {
    "eid": "e7285fa",
    "timing": "Reveal",
-   "condition": "3+ Frost held",
+   "condition": "持有 3+ 霜",
    "effect": "+2 Priority",
    "text": "<gy-b>展示，持有 3+ <i-sb>冻霜</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
   },

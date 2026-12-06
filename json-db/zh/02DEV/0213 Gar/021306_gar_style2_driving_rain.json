@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2 spaces. If you Advanced past the Opponent, the Opponent must choose and discard a Base",
-   "text": "<bl-b>前置：</bl-b>前进 1-2 格。若你前进越过对手,对手必须选择并弃置 1 张招式。"
+   "text": "<bl-b>前置：</bl-b>前进 1-2 格。若你前进越过对手，对手必须选择并弃置 1 张招式。"
   }
  ],
  "source": "Official Card (Scan)"

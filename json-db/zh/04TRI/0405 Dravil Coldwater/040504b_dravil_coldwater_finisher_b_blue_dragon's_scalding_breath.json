@@ -18,7 +18,7 @@
   {
    "eid": "e0a83eb",
    "timing": "Reveal",
-   "condition": "Ice",
+   "condition": "冰",
    "effect": "You are stunned",
    "text": "<gy-b>展示，冰：</gy-b>你被眩晕。"
   },

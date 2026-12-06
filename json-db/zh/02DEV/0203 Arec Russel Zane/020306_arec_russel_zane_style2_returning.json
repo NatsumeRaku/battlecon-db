@@ -24,7 +24,7 @@
   {
    "eid": "e205113",
    "timing": "Recycle",
-   "condition": "Range not N/A",
+   "condition": "距离不是 N/A",
    "effect": "Pick up the Base paired with this attack",
    "text": "<b>循环，距离非 N/A：</b>拿起与本次攻击配对的<i-sb>招式</i-sb>。"
   }

@@ -25,7 +25,7 @@
   {
    "eid": "e712b7a",
    "timing": "End",
-   "condition": "damage taken",
+   "condition": "受到伤害",
    "effect": "Regain a Tracker, placing it on any Trait",
    "text": "<g-b>结束，受到伤害：</g-b>回收 1 个<i-sb>追踪器</i-sb>，放在任意<b>特性</b>上。"
   }

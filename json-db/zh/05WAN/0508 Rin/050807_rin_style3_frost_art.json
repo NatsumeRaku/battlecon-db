@@ -24,7 +24,7 @@
   {
    "eid": "e575cec",
    "timing": "Hit",
-   "condition": "3+ Frost held",
+   "condition": "持有 3+ 霜",
    "effect": "Spend all Frost for +3 Power. Do not regain Frost this beat",
    "text": "<r-b>命中，持有 3+ <i-sb>冻霜</i-sb>：</r-b>支付所有<i-sb>冻霜</i-sb>以获得<i-sb>+3 威力</i-sb>。本回合不回收<i-sb>冻霜</i-sb>。"
   }

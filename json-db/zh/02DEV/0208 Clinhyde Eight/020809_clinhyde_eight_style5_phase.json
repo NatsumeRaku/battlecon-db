@@ -17,7 +17,7 @@
   {
    "eid": "ed70981",
    "timing": "When",
-   "condition": "the Opponent moves",
+   "condition": "对手移动",
    "effect": "Avoid attacks",
    "text": "<p-b>当</p-b>对手移动时：回避攻击。",
    "background": "Gray Bar"
@@ -25,7 +25,7 @@
   {
    "eid": "e5a3417",
    "timing": "Before",
-   "condition": "the Opponent did not move",
+   "condition": "对手未移动",
    "effect": "Your Range becomes N/A",
    "text": "<bl-b>前置，对手未移动过：</bl-b>你的距离变为 N/A。"
   }

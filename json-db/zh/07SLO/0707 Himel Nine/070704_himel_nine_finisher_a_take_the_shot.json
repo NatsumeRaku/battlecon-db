@@ -18,7 +18,7 @@
   {
    "eid": "e38c9e9",
    "timing": "Before",
-   "condition": "the Opponent did not move",
+   "condition": "对手未移动",
    "effect": "Your Range becomes 1~6*",
    "text": "<bl-b>前置，对手未移动：</bl-b>你的距离变为 1~6*。"
   }

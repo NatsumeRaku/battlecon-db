@@ -31,7 +31,7 @@
   {
    "eid": "ec5ae2a",
    "timing": "End",
-   "condition": "Range 1~2",
+   "condition": "距离 1~2",
    "effect": "Regain a Thorn",
    "text": "<g-b>结束，距离 1~2：</g-b>回收 1 个<i-sb>毒刺</i-sb>。"
   }

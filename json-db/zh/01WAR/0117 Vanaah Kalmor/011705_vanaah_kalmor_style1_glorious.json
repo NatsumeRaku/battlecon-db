@@ -25,7 +25,7 @@
   {
    "eid": "ec10869",
    "timing": "Hit",
-   "condition": "Active Player",
+   "condition": "先手玩家",
    "effect": "+3 Power",
    "text": "<r-b>命中，先手玩家：</r-b> <i-sb>+3 威力</i-sb>。"
   }

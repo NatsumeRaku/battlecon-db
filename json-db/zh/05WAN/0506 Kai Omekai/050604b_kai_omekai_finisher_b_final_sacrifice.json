@@ -32,7 +32,7 @@
   {
    "eid": "ea27a7a",
    "timing": "Before",
-   "condition": "Perplexed",
+   "condition": "困惑",
    "effect": "+3 Power per Function deactivated during ante",
    "text": "<bl-b>前置，<i-sb>困惑</i-sb>：</bl-b>投注阶段每停用 1 张<i-sb>功能牌</i-sb>就<i-sb>+3 威力</i-sb>。"
   }

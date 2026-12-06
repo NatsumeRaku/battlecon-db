@@ -17,14 +17,14 @@
   {
    "eid": "ea03543",
    "timing": "Reveal",
-   "condition": "Human",
+   "condition": "人类",
    "effect": "+3 Priority and suffer Chip 3",
    "text": "<gy-b>展示，人形：</gy-b> <i-sb>+3 速度</i-sb> 并受到<b>削命 3</b>。"
   },
   {
    "eid": "ea306c8",
    "timing": "End",
-   "condition": "Elemental",
+   "condition": "元素",
    "effect": "Become Human",
    "text": "<g-b>结束，元素：</g-b>变为<i-sb>人形</i-sb>。"
   }

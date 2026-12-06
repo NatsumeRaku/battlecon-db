@@ -17,9 +17,9 @@
   {
    "eid": "ee44192",
    "timing": "Whenever",
-   "condition": "you would take more than 1 damage",
+   "condition": "你将要受到超过 1 点伤害",
    "effect": "Take 1 damage instead",
-   "text": "<p-b>每当</p-b>，你将要受到多于 1 伤害时：当你将要受到多于 1 伤害时,改为受到 1 伤害。",
+   "text": "<p-b>每当</p-b>，你将要受到多于 1 伤害时：当你将要受到多于 1 伤害时，改为受到 1 伤害。",
    "background": "Gray Bar"
   },
   {

@@ -31,7 +31,7 @@
   {
    "eid": "e0247b9",
    "timing": "Reveal",
-   "condition": "Perplexed",
+   "condition": "困惑",
    "effect": "+3 Guard",
    "text": "<gy-b>展示，困惑：</gy-b><i-sb>+3 韧性</i-sb>。"
   }

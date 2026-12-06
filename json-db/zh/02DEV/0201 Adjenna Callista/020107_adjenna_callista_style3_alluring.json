@@ -17,7 +17,7 @@
   {
    "eid": "ec10869",
    "timing": "Hit",
-   "condition": "3+ Petrify held",
+   "condition": "持有 3+ 石化",
    "effect": "+3 Power",
    "text": "<r-b>命中，持有 3+ <i-sb>晶化</i-sb>：</r-b><i-sb>+3 威力</i-sb>。"
   }

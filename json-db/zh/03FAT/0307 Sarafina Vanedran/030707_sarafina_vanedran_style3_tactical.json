@@ -25,7 +25,7 @@
   {
    "eid": "ed57869",
    "timing": "End",
-   "condition": "you are not stunned",
+   "condition": "你未被眩晕",
    "effect": "Place the Projection on either edge of the arena",
    "text": "<g-b>结束，你未被眩晕：</g-b>将<i-sb>投影</i-sb>放置在竞技场的任一边缘。"
   }

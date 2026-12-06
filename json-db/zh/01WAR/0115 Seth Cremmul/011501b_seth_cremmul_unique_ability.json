@@ -26,7 +26,7 @@
   {
    "eid": "e7f9b9c",
    "timing": "Reveal",
-   "condition": "Foresight",
+   "condition": "预知",
    "effect": "+2 Power and +2 Priority. Lose these bonuses if the Opponent's attack is replaced with a Finisher",
    "text": "<gy-b>展示，预知：</gy-b> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。若对手的攻击被替换为终结技，则失去这些强化。"
   }

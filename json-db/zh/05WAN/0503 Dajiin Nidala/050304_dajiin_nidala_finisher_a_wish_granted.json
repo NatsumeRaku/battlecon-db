@@ -18,7 +18,7 @@
   {
    "eid": "e529873",
    "timing": "Reveal",
-   "condition": "Wish anted",
+   "condition": "许愿已投注",
    "effect": "Stun Immunity. Your life cannot fall below 1",
    "text": "<p-b>展示，愿望已投注：</p-b><b>眩晕免疫</b>。你的生命不能降至 <i-sb>1</i-sb> 以下。"
   },

@@ -17,7 +17,7 @@
   {
    "eid": "eee6582",
    "timing": "Whenever",
-   "condition": "the Opponent enters a space adjacent to you",
+   "condition": "对手进入与你相邻的格",
    "effect": "Chip 2",
    "text": "每当对手进入与你相邻的格时，<b>削命 2</b>。"
   },

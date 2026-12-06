@@ -17,7 +17,7 @@
   {
    "eid": "e832331",
    "timing": "When",
-   "condition": "the Opponent Retreats",
+   "condition": "对手后退",
    "effect": "+0~2 Range",
    "text": "<p-b>当</p-b>对手后退时， <i-sb>+0~2 距离</i-sb>。"
   }

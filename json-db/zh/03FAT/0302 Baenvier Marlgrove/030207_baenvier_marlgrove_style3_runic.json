@@ -17,14 +17,14 @@
   {
    "eid": "e775055",
    "timing": "When",
-   "condition": "you are hit, if the Opponent's Power is greater than their printed Power",
+   "condition": "你被命中，且对手威力高于其印刷威力",
    "effect": "+2 Power",
    "text": "<p-b>当</p-b>你被命中时，若对手的威力高于其印刷威力，<i-sb>+2 威力</i-sb>且<b>护甲 2</b>。"
   },
   {
    "eid": "e69e15d",
    "timing": "When",
-   "condition": "you are hit, if the Opponent's Power is greater than their printed Power",
+   "condition": "你被命中，且对手威力高于其印刷威力",
    "effect": "Armor 2",
    "text": "<p-b>当</p-b>你被命中时，若对手的威力高于其印刷威力，<i-sb>+2 威力</i-sb>且<b>护甲 2</b>。"
   }

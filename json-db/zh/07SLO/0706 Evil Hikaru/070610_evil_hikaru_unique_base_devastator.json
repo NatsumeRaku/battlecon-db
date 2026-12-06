@@ -17,7 +17,7 @@
   {
    "eid": "e008680",
    "timing": "Whenever",
-   "condition": "the Opponent Advances past you",
+   "condition": "对手前进越过你",
    "effect": "This attack does not hit",
    "text": "<p-b>当</p-b>对手越过你时，本次攻击不命中。"
   },

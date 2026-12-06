@@ -8,13 +8,13 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "你的队伍在该回合结束时获得 2 点额外能量。",
+   "effect": "Each surviving team member has +1 Power, +0<initiative> Priority (a tiebreaker) on all attacks.",
    "text": "你的队伍在该回合结束时获得 2 点额外能量。"
   },
   {
    "timing": "",
    "condition": "",
-   "effect": "每名存活的队伍成员在攻击上拥有 +1 威力、+0<initiative> 速度（平局裁决）。",
+   "effect": "Each surviving team member has +1 Power, +0<initiative> Priority (a tiebreaker) on all attacks.",
    "text": "每名存活的队伍成员在攻击上拥有 +1 威力、+0<initiative> 速度（平局裁决）。"
   }
  ],

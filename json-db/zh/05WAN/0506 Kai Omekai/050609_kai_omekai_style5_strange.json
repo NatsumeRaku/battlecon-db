@@ -24,7 +24,7 @@
   {
    "eid": "e6435ef",
    "timing": "Reveal",
-   "condition": "Perplexed",
+   "condition": "困惑",
    "effect": "Your Priority penalties become bonuses instead (all -X Priority becomes +X Priority)",
    "text": "<gy-b>展示，<i-sb>困惑</i-sb>：</gy-b>你的速度惩罚改为加成（所有<i-sb>-X 速度</i-sb>变为<i-sb>+X 速度</i-sb>）。"
   }

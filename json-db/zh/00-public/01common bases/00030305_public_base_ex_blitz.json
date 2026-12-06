@@ -13,7 +13,7 @@
   {
    "timing": "Before",
    "condition": "",
-   "effect": "<bl-b>前置：</bl-b>前进 1-3。",
+   "effect": "<bl-b>Before:</bl-b> Advance 1-3.",
    "text": "<bl-b>前置：</bl-b>前进 1-3。"
   }
  ],

@@ -17,14 +17,14 @@
   {
    "eid": "e22ba7d",
    "timing": "Reveal",
-   "condition": "hit the opponent last beat:",
+   "condition": "上个回合命中过对手：",
    "effect": "+1 Power",
    "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
-   "condition": "hit the opponent last beat:",
+   "condition": "上个回合命中过对手：",
    "effect": "+1 Priority",
    "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },

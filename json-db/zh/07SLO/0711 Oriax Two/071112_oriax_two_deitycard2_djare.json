@@ -26,7 +26,7 @@
   {
    "eid": "e11a278",
    "timing": "Start",
-   "condition": "Desperation",
+   "condition": "绝望",
    "effect": "Spend 2 Life to become Active Player",
    "text": "<g-b>开始，<i-sb>绝境</i-sb>，可选：</g-b>支付 2 生命，成为先手玩家。",
    "optional": true

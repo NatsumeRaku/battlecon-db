@@ -21,7 +21,7 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Trash this for Armor 2",
-   "text": "<o-b>投注：</o-b>弃置此牌,<b>护甲 2</b>。"
+   "text": "<o-b>投注：</o-b>弃置此牌，<b>护甲 2</b>。"
   }
  ],
  "source": "Official Card (Scan)",
