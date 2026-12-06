@@ -1,0 +1,29 @@
+{
+ "id": "021016",
+ "name": "Kinetic Pulse",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": 1,
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push 1-3.",
+   "text": "<r-b>Hit:</r-b> Push 1–3.",
+   "eid": "ea984f5"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Pull any Opponent 1-3.",
+   "text": "<bl-b>After:</bl-b> Pull any Opponent 1–3.",
+   "eid": "ee654d5"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

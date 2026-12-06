@@ -1,0 +1,22 @@
+{
+ "id": "021011",
+ "name": "Red Crest",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "2~3",
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Give another Platform +3 Power.",
+   "text": "<b>Break:</b> Give another <i>Platform</i> <i-sb>+3 Power</i-sb>.",
+   "eid": "ed02590"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

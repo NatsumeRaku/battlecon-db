@@ -1,0 +1,29 @@
+{
+ "id": "021015",
+ "name": "Mystic Missile",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "3~7",
+  "power": 2
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Gain 2 Force.",
+   "text": "<b>Break:</b> Gain 2 <i-sb>Force</i-sb>.",
+   "eid": "e85b147"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Each",
+   "effect": "Pull 1-3.",
+   "text": "<r-b>Hit, Each:</r-b> Pull 1–3.",
+   "eid": "eeb1e1e"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "021010",
+ "name": "Tail Whip",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~X",
+  "power": "X"
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Retreat 1, Armor X.",
+   "text": "<b>Break:</b> Retreat 1, <b>Armor X</b>.",
+   "eid": "eb87746"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "X is the number of spaces behind Burman.",
+   "text": "X is the number of spaces behind Burman.",
+   "eid": "e819dab"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "021021",
+ "name": "Earthshaker",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~3",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Each",
+   "effect": "Push or Pull 1-2.",
+   "text": "<r-b>Hit, Each:</r-b> Push or Pull 1–2.",
+   "eid": "e4c54dd"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

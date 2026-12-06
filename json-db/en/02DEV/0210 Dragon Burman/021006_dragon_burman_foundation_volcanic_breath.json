@@ -1,0 +1,22 @@
+{
+ "id": "021006",
+ "name": "Volcanic Breath",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "2~5",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Push 0-7, as far as possible.",
+   "text": "<b>Break:</b> Push 0–7, as far as possible.",
+   "eid": "e6b8df6"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

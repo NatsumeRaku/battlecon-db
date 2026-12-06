@@ -1,0 +1,22 @@
+{
+ "id": "021019",
+ "name": "Forbidden Word",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~3",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Each",
+   "effect": "The Opponent must discard a Base.",
+   "text": "<r-b>Hit, Each:</r-b> The Opponent must discard a <i>Base</i>.",
+   "eid": "e9648e8"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
