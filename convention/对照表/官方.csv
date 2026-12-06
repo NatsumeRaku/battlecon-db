@@ -184,7 +184,7 @@
 021099,DEV,name_zh,Dragon Burman,巨龙伯尔曼,官方,待核,无台账行
 021100,DEV,name_zh,Eligor Larington,埃力格,官方,待核,无台账行
 021100,DEV,title_zh,SUCCESSOR TO SAINT KELBRAN,圣凯尔布兰的继任者,官方,待核,无台账行
-021101b,DEV,name_zh,Sword of Vengeance,报仇之刃,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源
+021101b,DEV,name_zh,Sword of Vengeance,报复之刃,官方,已确认,实卡核对：UA 卡面标题『报复之刃』；Vengeance 官方中文为『报复』
 021104,DEV,name_zh,Sweet Revenge,甜蜜的复仇,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
 021104b,DEV,name_zh,Sheet Lightning,斩雷,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
 021106,DEV,name_zh,Chained,链缠,官方,待核,无台账行
@@ -512,17 +512,17 @@
 022980,DEV,name_zh,Double Tap,双发快射,官方,待核,无台账行
 022999,DEV,name_zh,Ottavia,奥塔维亚,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 0230,DEV,name_zh,Pendros,潘卓罗斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
-0230,DEV,title_zh,Wandering Druid,漫游德鲁伊,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0230,DEV,title_zh,Wandering Druid,流浪德鲁伊,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 023000,DEV,name_zh,Pendros Schalla,潘卓罗斯,官方,待核,无台账行
-023000,DEV,title_zh,WANDERING DRUID,漫游德鲁伊,官方,待核,无台账行
-023004,DEV,name_zh,Landslide Punch,山崩拳,官方,待核,无台账行
-023004b,DEV,name_zh,Continental Divide,重岭裂破,官方,待核,无台账行
+023000,DEV,title_zh,WANDERING DRUID,流浪德鲁伊,官方,待核,无台账行
+023004,DEV,name_zh,Landslide Punch,崩山拳,官方,待核,无台账行
+023004b,DEV,name_zh,Continental Divide,地裂破,官方,待核,无台账行
 023005,DEV,name_zh,Tectonic,地构,官方,已确认,实卡核对；用户 2026-12-06 口头确认为官方译名
 023006,DEV,name_zh,Eco,生态,官方,待核,无台账行
 023007,DEV,name_zh,Wandering,流浪,官方,待核,无台账行
 023008,DEV,name_zh,Arboreal,树栖,官方,待核,无台账行
 023009,DEV,name_zh,Polymorphed,变形,官方,待核,无台账行
-023010,DEV,name_zh,Haymaker,重拳,官方,待核,无台账行
+023010,DEV,name_zh,Haymaker,强击,官方,待核,无台账行
 023095,DEV,name_zh,Earth Wall,大地之墙,官方,待核,无台账行
 023096,DEV,name_zh,Spring Breeze,春之薰风,官方,待核,无台账行
 023098,DEV,name_zh,Geyser,间歇喷泉,官方,待核,无台账行
