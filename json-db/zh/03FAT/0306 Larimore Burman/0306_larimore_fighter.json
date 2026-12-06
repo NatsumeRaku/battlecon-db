@@ -11,6 +11,7 @@
  "title": "Warmage",
  "title_zh": "战斗法师",
  "stats": {},
+ "level": "Novice",
  "special_mechanic": "Firepower/Charge",
  "special_mechanic_zh": "火力/充能",
  "unique_ability": "Firepower",

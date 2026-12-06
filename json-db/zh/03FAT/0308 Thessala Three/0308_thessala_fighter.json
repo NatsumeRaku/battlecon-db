@@ -9,6 +9,7 @@
  "title": "Special Operative",
  "title_zh": "特种特工",
  "stats": {},
+ "level": "Advanced",
  "special_mechanic": "Tracker/Traits",
  "special_mechanic_zh": "追踪器/特性",
  "unique_ability": "Continuous Evolution",

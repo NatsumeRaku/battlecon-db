@@ -11,6 +11,7 @@
  "title": "Knight Commander",
  "title_zh": "骑士指挥官",
  "stats": {},
+ "level": "Novice",
  "special_mechanic": "Spellbreakers",
  "special_mechanic_zh": "破咒者",
  "unique_ability": "Spellbreaker",

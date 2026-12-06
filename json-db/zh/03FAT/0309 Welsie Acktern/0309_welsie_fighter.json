@@ -11,6 +11,7 @@
  "title": "Time Traveler",
  "title_zh": "时间旅行者",
  "stats": {},
+ "level": "Advanced",
  "special_mechanic": "Recursion",
  "special_mechanic_zh": "递归",
  "unique_ability": "Time Loop",

@@ -11,6 +11,7 @@
  "title": "Magister",
  "title_zh": "大魔导师",
  "stats": {},
+ "level": "Intermediate",
  "special_mechanic": "Projection",
  "special_mechanic_zh": "投影",
  "unique_ability": "Holoprojection",

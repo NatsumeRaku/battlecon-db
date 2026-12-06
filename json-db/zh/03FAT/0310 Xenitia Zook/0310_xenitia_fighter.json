@@ -11,6 +11,7 @@
  "title": "Blood Mage",
  "title_zh": "血法师",
  "stats": {},
+ "level": "Intermediate",
  "special_mechanic": "Draw",
  "special_mechanic_zh": "血注",
  "unique_ability": "Life Tap",

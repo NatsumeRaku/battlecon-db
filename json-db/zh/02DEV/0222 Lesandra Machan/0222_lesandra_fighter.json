@@ -10,6 +10,7 @@
  "title": "Apprentice Summoner",
  "title_zh": "学徒召唤师",
  "stats": {},
+ "level": "Advanced",
  "special_mechanic": "Familiars/Blood",
  "unique_ability": "Blood Pact",
  "component_list": [

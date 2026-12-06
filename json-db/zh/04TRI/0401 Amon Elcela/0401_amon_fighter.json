@@ -11,6 +11,7 @@
  "title": "Containment Specialist",
  "title_zh": "遏制专家",
  "stats": {},
+ "level": "Intermediate",
  "special_mechanic": "Danger Level/Code Yellow",
  "special_mechanic_zh": "危险等级/黄色代码",
  "unique_ability": "DAMAGE CONTROL",

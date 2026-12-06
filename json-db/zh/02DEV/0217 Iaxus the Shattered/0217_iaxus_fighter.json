@@ -10,6 +10,7 @@
  "title": "The Ancient of the Gate",
  "title_zh": "门之古者",
  "stats": {},
+ "level": "Advanced",
  "special_mechanic": "Plane/Growth/Rift",
  "unique_ability": "Planar Overlay",
  "component_list": [
