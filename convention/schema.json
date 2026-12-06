@@ -143,7 +143,10 @@
    "Transgression Card",
    "Force Style",
    "Reference Card",
-   "Active_Reactive Cards"
+   "Active_Reactive Cards",
+   "Platform",
+   "Foundation",
+   "Setup"
   ],
   "source": [
    "Official Card (TTS Mod)",
@@ -165,6 +168,7 @@
    "Recycle",
    "Ante",
    "Ante (Limited)",
+   "Break",
    "Ongoing",
    "When",
    "Whenever",

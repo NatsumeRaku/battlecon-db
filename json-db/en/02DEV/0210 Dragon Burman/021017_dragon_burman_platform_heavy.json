@@ -1,0 +1,24 @@
+{
+ "id": "021017",
+ "name": "Heavy",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "2<initiative>",
+  "guard": 8
+ },
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "Limited",
+   "effect": "Trash 1 Force to give this Platform +2 Power.",
+   "text": "<o-b>Limited Ante:</o-b> Trash 1 <i-sb>Force</i-sb> to give this <i>Platform</i> +2 Power.",
+   "eid": "e7adff2"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

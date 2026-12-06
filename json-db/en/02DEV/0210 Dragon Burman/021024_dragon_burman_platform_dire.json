@@ -1,0 +1,24 @@
+{
+ "id": "021024",
+ "name": "Dire",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "priority": "1<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "Limited",
+   "effect": "Trash 1 Force to give this Platform +3 Guard.",
+   "text": "<o-b>Limited Ante:</o-b> Trash 1 <i-sb>Force</i-sb> to give this <i>Platform</i> +3 Guard.",
+   "eid": "e2aeb02"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "021012",
+ "name": "Quick",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Gain 1 Force.",
+   "text": "<b>Break:</b> Gain 1 <i-sb>Force</i-sb>.",
+   "eid": "ecba2e4"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

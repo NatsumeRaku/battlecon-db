@@ -15,6 +15,7 @@
  "special_mechanic": "Invincible/Exposed",
  "special_mechanic_zh": "无敌/暴露",
  "unique_ability": "Invincible Armor",
+ "unique_ability_zh": "无敌装甲",
  "mechanic_summary": "希梅尔拥有强力装甲，大幅削减受到的伤害；对手必须等他移动或绕到背后，才能攻击其弱点。",
  "component_list": [
   "070701b",
@@ -30,6 +31,5 @@
   "070711b",
   "070799"
  ],
- "source": "Official Card (Scan)",
- "unique_ability_zh": "无敌装甲"
+ "source": "Official Card (Scan)"
 }

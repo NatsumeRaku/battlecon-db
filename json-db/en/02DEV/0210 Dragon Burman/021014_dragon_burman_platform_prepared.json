@@ -1,0 +1,24 @@
+{
+ "id": "021014",
+ "name": "Prepared",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "1<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "If this attack's Foundation does not have a Break Trigger, execute this attack. Otherwise, Suffer Chip 2.",
+   "text": "<b>Break:</b> If this attack's <i>Foundation</i> does not have a Break Trigger, execute this attack. Otherwise, <b>Suffer Chip 2</b>.",
+   "eid": "e1db0dc"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "021007",
+ "name": "Unstoppable Force",
+ "category": "Setup",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "effects": [
+  {
+   "eid": "ed9ebdb",
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Place Burman's standup on any space such that there are 2 unoccupied spaces behind him. Opposing fighters then place their standups, but cannot do so in those 2 unoccupied spaces. Activate a number of Platforms equal to the number of opposing fighters plus one.",
+   "text": "<p-b>Setup:</p-b> Place Burman's standup on any space such that there are 2 unoccupied spaces behind him. Opposing fighters then place their standups, but cannot do so in those 2 unoccupied spaces. Activate a number of <i>Platforms</i> equal to the number of opposing fighters plus one."
+  },
+  {
+   "eid": "e160d46",
+   "timing": "Ante",
+   "condition": "Limited",
+   "effect": "Spend 1 Force to deactivate a Platform, activate a different Platform, and move any attached Foundation from the old Platform to the new one. All Bonuses and Penalties on the old Platform are applied to the new one (other effects no longer apply).",
+   "text": "<o-b>Ante:</o-b> Spend 1 <i-sb>Force</i-sb> to deactivate a <i>Platform</i>, activate a different <i>Platform</i>, and move any attached <i>Foundation</i> from the old <i>Platform</i> to the new one. All Bonuses and Penalties on the old <i>Platform</i> are applied to the new one (other effects no longer apply)."
+  },
+  {
+   "eid": "ea22f1b",
+   "timing": "",
+   "condition": "",
+   "effect": "Burman cannot be Pushed or Pulled.",
+   "text": "Burman cannot be Pushed or Pulled."
+  },
+  {
+   "eid": "ea1a069",
+   "timing": "",
+   "condition": "",
+   "effect": "Spaces behind Burman are considered occupied and cannot be entered by opposing fighters (Burman only occupies the space his standup is in). Burman can enter these spaces.",
+   "text": "Spaces behind Burman are considered occupied and cannot be entered by opposing fighters (Burman only occupies the space his standup is in). Burman can enter these spaces."
+  },
+  {
+   "eid": "e780821",
+   "timing": "",
+   "condition": "",
+   "effect": "During each beat, you must set your Pressure Foundation on one of your Platforms.",
+   "text": "During each beat, you must set your <i>Pressure</i> <i>Foundation</i> on one of your <i>Platforms</i>."
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

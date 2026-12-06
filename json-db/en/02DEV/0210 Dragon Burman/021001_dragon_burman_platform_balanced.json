@@ -1,0 +1,24 @@
+{
+ "id": "021001",
+ "name": "Balanced",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0~1",
+  "power": "+0",
+  "priority": "3<initiative>",
+  "guard": 4
+ },
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "Limited",
+   "effect": "Trash 1 Force to give this Platform +2 Priority.",
+   "text": "<o-b>Limited Ante:</o-b> Trash 1 <i-sb>Force</i-sb> to give this <i>Platform</i> <i-sb>+2 Priority</i-sb>.",
+   "eid": "ed266fb"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
