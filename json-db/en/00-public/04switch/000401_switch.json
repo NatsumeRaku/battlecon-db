@@ -1,0 +1,28 @@
+{
+ "id": "000401",
+ "name": "Switch",
+ "category": "Switch Card",
+ "fighter": "通用",
+ "crest": "<purple-star>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "<gy-b>Reveal:</gy-b> Remove Force equal to your life to replace your attack with your Finisher. Remove this card and pick up your Base.",
+   "text": "<gy-b>Reveal:</gy-b> Remove Force equal to your life to replace your attack with your Finisher. Remove this card and pick up your Base."
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "<g-b>End:</g-b> Regain 1 Force. You may flip your Finisher.",
+   "text": "<g-b>End:</g-b> Regain 1 Force. You may flip your Finisher."
+  }
+ ],
+ "source": "Official Card (Scan)"
+}
