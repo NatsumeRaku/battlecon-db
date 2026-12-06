@@ -24,7 +24,7 @@
   {
    "eid": "e4ee3a8",
    "timing": "End",
-   "condition": "you did not Hit this beat",
+   "condition": "你本回合未命中",
    "effect": "Return this Style to your hand.",
    "text": "<g-b>结束，本回合未命中：</g-b>将本风格收回你的手牌。"
   }

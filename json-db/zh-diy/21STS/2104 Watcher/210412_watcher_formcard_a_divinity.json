@@ -37,7 +37,7 @@
   {
    "eid": "eeed962",
    "timing": "End",
-   "condition": "you did not Hit",
+   "condition": "你未命中",
    "effect": "Gain 1 Energy.",
    "text": "<g-b>结束，未命中：</g-b>获得 1 能量。"
   }

@@ -17,7 +17,7 @@
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "the Opponent is on a Paint",
+   "condition": "对手位于颜料上",
    "effect": "+2 Power",
    "text": "<r-b>命中，对手位于<i-sb>颜料</i-sb>上：</r-b><i-sb>+2 威力</i-sb>。"
   },

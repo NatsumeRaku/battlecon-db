@@ -17,7 +17,7 @@
   {
    "eid": "eb14454",
    "timing": "Start",
-   "condition": "the Opponent's Base have the same name as yours",
+   "condition": "对手的招式与你的同名",
    "effect": "+0~5 Range",
    "text": "<g-b>开始，对手的<i-sb>招式</i-sb>与你的同名：</g-b><i-sb>+0~5 距离</i-sb>。"
   },

@@ -32,7 +32,7 @@
   {
    "eid": "ebdcc54",
    "timing": "End",
-   "condition": "1+ damage taken",
+   "condition": "受到 1+ 伤害",
    "effect": "Recover a trashed Deity. It is inactive",
    "text": "<g-b>结束，受到 1+ 伤害：</g-b>找回 1 张被移除的 <i-sb>神祇</i-sb>。它处于未激活状态。"
   }

@@ -24,7 +24,7 @@
   {
    "eid": "e91f41d",
    "timing": "Hit",
-   "condition": "3+ Poison",
+   "condition": "3+ 中毒",
    "effect": "The Opponent has -1 Priority.",
    "text": "<r-b>命中，3+ 毒素：</r-b>对手拥有 <i-sb>-1 速度</i-sb>。"
   }

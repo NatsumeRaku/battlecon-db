@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Close 3. -2 Power if you moved 2 or more spaces this way",
-   "text": "<bl-b>前置，可选：</bl-b>逼近 3;若因此移动 2+格，<i-sb>-2 威力</i-sb>。",
+   "text": "<bl-b>前置，可选：</bl-b>逼近 3；若因此移动 2+格，<i-sb>-2 威力</i-sb>。",
    "optional": true
   }
  ],

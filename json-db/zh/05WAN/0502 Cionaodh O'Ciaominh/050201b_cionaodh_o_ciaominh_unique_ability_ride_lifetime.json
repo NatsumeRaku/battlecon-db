@@ -18,7 +18,7 @@
   {
    "eid": "e4ac086",
    "timing": "Whenever",
-   "condition": "the Motorcycle leaves your space",
+   "condition": "摩托离开你所在格",
    "effect": "Advance or Retreat 0-1 in the same direction it moved",
    "text": "<p-b>每当</p-b>摩托离开你所在格时，沿其移动方向前进或后退 0-1。",
    "background": "Gray Bar"

@@ -18,7 +18,7 @@
   {
    "eid": "e507ea3",
    "timing": "Before",
-   "condition": "no Seals held",
+   "condition": "未持有封印",
    "effect": "+7 Power",
    "text": "<bl-b>前置，未持有<i-sb>封印</i-sb>：</bl-b><i-sb>+7 威力</i-sb>。"
   }

@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "For every 2 Chaos (round down), the opponent must choose a different effect for you to perform from this list: Regain 4 Magic. Push or Pull 0–6. +2 Power and Ignore Armor. Chip 3. Ignore Guard. The Opponent must discard two Bases of your choice",
-   "text": "<r-b>命中：</r-b>每有 <i-sb>2 混沌</i-sb><i>(向下取整)</i>,对手就必须从本列表中选择一个不同的效果由你执行：回收 <i-sb>4 魔力</i-sb>;推动或拉动 0–6;<i-sb>+2 威力</i-sb>与<b>无视护甲</b>;<b>削命 3</b>;<b>无视韧性</b>;对手必须弃置你选择的两张招式。"
+   "text": "<r-b>命中：</r-b>每有 <i-sb>2 混沌</i-sb><i>(向下取整)</i>，对手就必须从本列表中选择一个不同的效果由你执行：回收 <i-sb>4 魔力</i-sb>；推动或拉动 0–6；<i-sb>+2 威力</i-sb>与<b>无视护甲</b>；<b>削命 3</b>；<b>无视韧性</b>；对手必须弃置你选择的两张招式。"
   }
  ],
  "source": "Official Card (Scan)"

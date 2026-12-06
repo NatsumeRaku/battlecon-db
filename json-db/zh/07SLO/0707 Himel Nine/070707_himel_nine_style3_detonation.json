@@ -17,7 +17,7 @@
   {
    "eid": "eb0edf3",
    "timing": "Start",
-   "condition": "Invincible",
+   "condition": "无敌",
    "effect": "+2 Power and become Exposed",
    "text": "<g-b>开始，无敌，可选：</g-b><i-sb>+2 威力</i-sb> 并变为<i-sb>暴露</i-sb>。",
    "optional": true

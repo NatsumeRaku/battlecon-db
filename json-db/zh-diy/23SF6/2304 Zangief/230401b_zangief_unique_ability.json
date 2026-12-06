@@ -18,7 +18,7 @@
   {
    "eid": "efbddcc",
    "timing": "Damage",
-   "condition": "at Range 1",
+   "condition": "在距离 1",
    "effect": "对手削命 1。",
    "text": "对手<b>削命 1</b>。"
   },
@@ -39,7 +39,7 @@
   {
    "eid": "ebddc94",
    "timing": "End",
-   "condition": "you Stunned the Opponent this beat",
+   "condition": "你本回合眩晕过对手",
    "effect": "回收 1 摔技，至多 5，开局 0",
    "text": "回收 1 摔技，至多 5，开局 0"
   }

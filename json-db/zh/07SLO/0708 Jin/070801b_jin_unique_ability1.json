@@ -18,7 +18,7 @@
   {
    "eid": "e43eb89",
    "timing": "When",
-   "condition": "you are hit by an Opponent",
+   "condition": "你被对手命中",
    "effect": "Withdraw each Scouter between you and that Opponent. Armor 2 per Scouter withdrawn this way",
    "text": "<p-b>当</p-b>你被对手命中时，撤回你与该对手之间的每个 <i-sb>侦察器</i-sb>。以此方式每撤回 1 个 <i-sb>侦察器</i-sb>就获得 <b>护甲 2</b>。",
    "background": "Gray Bar"

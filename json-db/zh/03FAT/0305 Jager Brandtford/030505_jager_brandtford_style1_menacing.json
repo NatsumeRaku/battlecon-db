@@ -24,7 +24,7 @@
   {
    "eid": "e855bf9",
    "timing": "Start",
-   "condition": "the Opponent's Base's name matches a Base name in your Discard Piles",
+   "condition": "对手的招式名与你弃牌堆中某个招式同名",
    "effect": "Become Active Player",
    "text": "<g-b>开始，对手招式的名称与你弃牌堆中某个招式的名称相同：</g-b>成为<b>先手玩家</b>。"
   }

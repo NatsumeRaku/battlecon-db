@@ -19,7 +19,7 @@
   {
    "eid": "e7b8d14",
    "timing": "Before",
-   "condition": "this attack's Range is not N/A",
+   "condition": "本攻击的距离不是 N/A",
    "effect": "This attack's Range becomes 3*",
    "text": "<bl-b>前置，此攻击的距离不为 N/A，可选：</bl-b>此攻击的距离变为 3*。",
    "optional": true

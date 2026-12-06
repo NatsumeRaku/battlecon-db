@@ -26,7 +26,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate an Artifact for +2 Power",
-   "text": "<r-b>命中，可选：</r-b>停用 <i-sb>1 神器</i-sb>,<i-sb>+2 威力</i-sb>。"
+   "text": "<r-b>命中，可选：</r-b>停用 <i-sb>1 神器</i-sb>，<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

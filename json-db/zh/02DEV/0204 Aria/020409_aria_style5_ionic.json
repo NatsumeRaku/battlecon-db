@@ -17,7 +17,7 @@
   {
    "eid": "eb90cfa",
    "timing": "Reveal",
-   "condition": "you are on Turret",
+   "condition": "你位于炮塔上",
    "effect": "+2 Power",
    "text": "<gy-b>展示， 你 在 <i-sb></i-sb>：</gy-b> <i-sb>+2 威力</i-sb>。"
   },

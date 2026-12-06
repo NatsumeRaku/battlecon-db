@@ -17,7 +17,7 @@
   {
    "eid": "e4b4ee6",
    "timing": "Whenever",
-   "condition": "the Opponent Advances (regardless of how many spaces moved)",
+   "condition": "对手前进（无论移动几格）",
    "effect": "Chip 1",
    "text": "<p-b>每当</p-b>对手前进（无论移动多少格），<i-sb>削命 1</i-sb>。"
   }

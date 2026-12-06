@@ -26,7 +26,7 @@
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
-   "condition": "Opponent on or adjacent to Magnetron",
+   "condition": "对手在磁控机甲上或与其相邻",
    "effect": "+1 Priority",
    "text": "<gy-b>展示，对手位于<i-sb>磁控管</i-sb>所在格或相邻格：</gy-b><i-sb>+1 速度</i-sb>。"
   },

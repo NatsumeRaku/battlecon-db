@@ -24,7 +24,7 @@
   {
    "eid": "e2f6b14",
    "timing": "End",
-   "condition": "no damage taken:",
+   "condition": "未受到伤害：",
    "effect": "Regain a Seal",
    "text": "<g-b>结束，未受到伤害：</g-b>回收 <i-sb>1 封印</i-sb>。"
   }

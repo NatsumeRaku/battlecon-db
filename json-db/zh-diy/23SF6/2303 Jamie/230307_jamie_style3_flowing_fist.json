@@ -24,7 +24,7 @@
   {
    "eid": "e70d76b",
    "timing": "Hit",
-   "condition": "you have 2+ Drunk",
+   "condition": "你有 2+ 醉",
    "effect": "+1 威力",
    "text": "<i-sb>+1 威力</i-sb>"
   }

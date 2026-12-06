@@ -24,7 +24,7 @@
   {
    "eid": "ed6b2cd",
    "timing": "Before",
-   "condition": "The Opponent Retreated",
+   "condition": "对手后退过",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>前置，对手已后退，可选：</bl-b>前进或后退 1。",
    "optional": true

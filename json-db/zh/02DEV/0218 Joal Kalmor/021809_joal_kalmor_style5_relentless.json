@@ -17,7 +17,7 @@
   {
    "eid": "e3cc58d",
    "timing": "Whenever",
-   "condition": "you would take more than 5 damage",
+   "condition": "你将要受到超过 5 点伤害",
    "effect": "Take 5 damage instead",
    "text": "<p-b>每当</p-b>：若你将要受到多于 5 伤害，则改为受到 5 伤害。",
    "background": "Gray Bar"
@@ -25,7 +25,7 @@
   {
    "eid": "e78dc63",
    "timing": "Before",
-   "condition": "5+ damage taken",
+   "condition": "受到 5+ 伤害",
    "effect": "+3 Power",
    "text": "<bl-b>前置，受到 5+ 伤害：</bl-b><i-sb>+3 威力</i-sb>。"
   }

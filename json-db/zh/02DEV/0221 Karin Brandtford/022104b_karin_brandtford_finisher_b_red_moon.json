@@ -18,7 +18,7 @@
   {
    "eid": "e63b377",
    "timing": "Before",
-   "condition": "Jager in nearest space behind the Opponent",
+   "condition": "猎手在对手身后最近的格",
    "effect": "+10 Power",
    "text": "<bl-b>前置，</bl-b> <i-sb>雅格</i-sb> 在 最近 格 对手身后： <b>+10 威力</b>。"
   }

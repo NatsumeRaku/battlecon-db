@@ -17,7 +17,7 @@
   {
    "eid": "e5832ba",
    "timing": "",
-   "condition": "the marker's slot has a bullet",
+   "condition": "标记所在的槽有子弹",
    "effect": "If the marker's slot has a bullet: +2 Power.",
    "text": "若弹头格有弹：<i-sb>+2 威力</i-sb>。"
   }

@@ -17,7 +17,7 @@
   {
    "eid": "ee237d3",
    "timing": "Start",
-   "condition": "Priority 0 or less",
+   "condition": "速度为 0 或更低",
    "effect": "Stun Immunity",
    "text": "<g-b>开始，速度 <i-sb>0</i-sb> 或更低：</g-b> <b>眩晕免疫</b>。"
   }

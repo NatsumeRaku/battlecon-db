@@ -24,7 +24,7 @@
   {
    "eid": "ef92b69",
    "timing": "Start",
-   "condition": "2+ active Stims",
+   "condition": "2+ 激活兴奋剂",
    "effect": "Close 3",
    "text": "<g-b>开始， 2+ 生效 <i-sb>刺激剂</i-sb>：</g-b> 逼近 3."
   }

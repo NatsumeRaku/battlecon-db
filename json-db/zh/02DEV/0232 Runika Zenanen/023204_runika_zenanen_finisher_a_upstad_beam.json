@@ -20,7 +20,7 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Artifacts do not apply to this attack",
-   "text": "<b>眩晕免疫</b>;<i-sb>神器</i-sb>不应用于本攻击。"
+   "text": "<b>眩晕免疫</b>；<i-sb>神器</i-sb>不应用于本攻击。"
   },
   {
    "eid": "ee9ae37",

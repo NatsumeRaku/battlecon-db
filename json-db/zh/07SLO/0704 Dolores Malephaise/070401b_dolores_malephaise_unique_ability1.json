@@ -26,7 +26,7 @@
   {
    "eid": "e03dcfc",
    "timing": "End",
-   "condition": "Wings Depleted, Choose One",
+   "condition": "翼已耗尽，二选一",
    "effect": "Choose One",
    "text": "<g-b>结束，双翼已消耗，选择一项：</g-b>"
   },

@@ -17,14 +17,14 @@
   {
    "eid": "e43da91",
    "timing": "Before",
-   "condition": "3+ Fury (in supply and depletion)",
+   "condition": "3+ 狂怒（供应区与消耗区）",
    "effect": "+2 Power",
    "text": "<bl-b>前置，3+ <i-sb>狂怒</i-sb>（补给区与消耗区中）：</bl-b><i-sb>+2 威力</i-sb>。"
   },
   {
    "eid": "e2bbde4",
    "timing": "Before",
-   "condition": "3+ Control (in supply and depletion)",
+   "condition": "3+ 控制（供应区与消耗区）",
    "effect": "+0~2 Range",
    "text": "<bl-b>前置，3+ <i-sb>控制</i-sb>（补给区与消耗区中）：</bl-b><i-sb>+0~2 距离</i-sb>。"
   },

@@ -25,7 +25,7 @@
   {
    "eid": "ebfbfe7",
    "timing": "Reveal",
-   "condition": "5 Functions Active",
+   "condition": "5 个功能激活",
    "effect": "+15 Power",
    "text": "<gy-b>展示，5 张<i-sb>功能牌</i-sb>激活：</gy-b><i-sb>+15 威力</i-sb>。"
   },

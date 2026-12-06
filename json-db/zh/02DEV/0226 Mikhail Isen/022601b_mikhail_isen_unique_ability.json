@@ -26,7 +26,7 @@
   {
    "eid": "e139d02",
    "timing": "Reveal",
-   "condition": "no Seal anted",
+   "condition": "未投注封印",
    "effect": "If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)",
    "text": "<b>展示， 无 投注：</b> 若 你 1 个 风格 比 '， 你的 风格 ( +0 与 执行 不 )."
   },

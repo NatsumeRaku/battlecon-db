@@ -23,7 +23,7 @@
   {
    "eid": "e6d6a6f",
    "timing": "Damage",
-   "condition": "you take attack damage",
+   "condition": "你受到攻击伤害",
    "effect": "伤害 +1,然后移除此状态牌。",
    "text": "<i>（伤害 +1，然后移除此状态牌。）</i>"
   }

@@ -17,7 +17,7 @@
   {
    "eid": "e68544d",
    "timing": "Before",
-   "condition": "Powerless:",
+   "condition": "无力：",
    "effect": "Push 1",
    "text": "<bl-b>前置：</bl-b>推动 1。",
    "optional": true

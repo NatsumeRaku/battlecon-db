@@ -24,7 +24,7 @@
   {
    "eid": "e05d85c",
    "timing": "Start",
-   "condition": "this attack was swapped in from your Discard Piles",
+   "condition": "本攻击是从你的弃牌堆换入的",
    "effect": "+2 Power",
    "text": "<g-b>开始，此攻击是从你的弃牌堆中换入的：</g-b> <i-sb>+2 威力</i-sb>。"
   },

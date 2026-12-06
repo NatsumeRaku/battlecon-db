@@ -18,7 +18,7 @@
   {
    "eid": "eaa68c4",
    "timing": "Recycle",
-   "condition": "10 or less life",
+   "condition": "生命 10 或更低",
    "effect": "Your life becomes 10. Become Phoenix",
    "text": "<gy-b>循环，生命 10 或更少：</gy-b>你的生命变为 10。变身为凤凰。"
   }

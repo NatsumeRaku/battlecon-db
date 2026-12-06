@@ -24,7 +24,7 @@
   {
    "eid": "e90cb40",
    "timing": "End",
-   "condition": "Range 4+:",
+   "condition": "距离 4+：",
    "effect": "Advance 1-2",
    "text": "<g-b>结束，距离 4+：</g-b>前进 1-2。"
   }

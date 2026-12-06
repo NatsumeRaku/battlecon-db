@@ -25,7 +25,7 @@
   {
    "eid": "e3ea824",
    "timing": "Before",
-   "condition": "1+ active <i-sb>Drinks</i-sb>",
+   "condition": "1+ 激活<i-sb>饮品</i-sb>",
    "effect": "Advance or Retreat 1. Perform this effect an additional time for each active Drink",
    "text": "<bl-b>前置：</bl-b>前进或后退 1。每有 1 张激活的<i-sb>饮品牌</i-sb>就额外执行 1 次此效果。"
   }

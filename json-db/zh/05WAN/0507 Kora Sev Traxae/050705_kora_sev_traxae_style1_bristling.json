@@ -17,7 +17,7 @@
   {
    "eid": "ea3c9d0",
    "timing": "When",
-   "condition": "the opponent enters a space adjacent to you",
+   "condition": "对手进入与你相邻的格",
    "effect": "Regain a Thorn",
    "text": "<p-b>当</p-b>对手进入与你相邻的 1 格时，回收 1 个<i-sb>毒刺</i-sb>。",
    "background": "Gray Bar"

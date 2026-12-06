@@ -19,7 +19,7 @@
   {
    "eid": "e3be167",
    "timing": "Hit",
-   "condition": "your Power is less than or equal to the Opponent's Guard",
+   "condition": "你的威力不高于对手的韧性",
    "effect": "Your Power becomes 0*",
    "text": "<r-b>命中，你的威力小于或等于对手的韧性：</r-b>你的威力变为 N/A。"
   }

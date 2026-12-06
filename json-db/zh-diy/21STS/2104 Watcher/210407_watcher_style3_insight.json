@@ -17,7 +17,7 @@
   {
    "eid": "e66f75f",
    "timing": "Reveal",
-   "condition": "you are in Calm",
+   "condition": "你处于平静",
    "effect": "Gain 1 Energy.",
    "text": "<gy-b>展示，处于平静：</gy-b>获得 1 能量。"
   }

@@ -24,7 +24,7 @@
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "Scouter between you and the Opponent",
+   "condition": "侦察机位于你与对手之间",
    "effect": "+2 Power",
    "text": "<r-b>命中，你与对手之间有 <i-sb>侦察器</i-sb>：</r-b><i-sb>+2 威力</i-sb>。"
   }

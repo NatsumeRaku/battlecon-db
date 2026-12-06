@@ -18,7 +18,7 @@
   {
    "eid": "e5a3417",
    "timing": "Before",
-   "condition": "Opponent on the Shadow",
+   "condition": "对手位于阴影上",
    "effect": "Your Range becomes N/A",
    "text": "<bl-b>前置，对手位于<i-sb>暗影</i-sb>上：</bl-b>你的距离变为<i-sb>N/A</i-sb>。"
   }

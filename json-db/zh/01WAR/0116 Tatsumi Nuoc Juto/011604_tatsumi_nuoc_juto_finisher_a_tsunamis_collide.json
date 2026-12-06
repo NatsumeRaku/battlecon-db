@@ -24,7 +24,7 @@
   {
    "eid": "ec31ec0",
    "timing": "Reveal",
-   "condition": "the Opponent between Tatsumi and Juto",
+   "condition": "对手位于辰巳与朱托之间",
    "effect": "+3 Power and +2 Priority per space between you and Juto",
    "text": "<gy-b>展示，对手位于塔丝蜜与朱托之间：</gy-b>你与<i-sb>朱托</i-sb>之间每有 1 格就 <i-sb>+3 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。"
   }

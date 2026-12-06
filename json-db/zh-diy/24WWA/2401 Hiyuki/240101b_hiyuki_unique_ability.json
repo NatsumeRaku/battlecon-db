@@ -25,7 +25,7 @@
   {
    "eid": "ea702a4",
    "timing": "Hit",
-   "condition": "there are 3 <i-sb>Blade Return</i-sb> in your supply (once per beat)",
+   "condition": "你的供应区有 3 张<i-sb>回刃</i-sb>（每回合一次）",
    "effect": "支付 3 归刃:将霜冻状态牌放到对手面前。",
    "text": "支付 <i-sb>3 归刃</i-sb>：将霜冻状态牌放到对手面前。"
   }

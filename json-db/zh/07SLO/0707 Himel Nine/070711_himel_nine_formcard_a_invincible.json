@@ -12,7 +12,7 @@
   {
    "eid": "eb016dd",
    "timing": "When",
-   "condition": "you Advance or Retreat or the Opponent Advances past you",
+   "condition": "你前进或后退，或对手前进越过你",
    "effect": "Become Exposed",
    "text": "<p-b>当</p-b>你前进或后退，或对手前进越过你时，变为<i-sb>暴露</i-sb>。",
    "background": "Gray Bar"

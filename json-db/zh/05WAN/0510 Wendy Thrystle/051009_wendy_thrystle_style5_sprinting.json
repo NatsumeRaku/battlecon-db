@@ -24,7 +24,7 @@
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "Opponent on an edge of the arena",
+   "condition": "对手位于竞技场边缘",
    "effect": "+2 Power",
    "text": "<r-b>命中，对手位于场地边缘：</r-b><i-sb>+2 威力</i-sb>。"
   },

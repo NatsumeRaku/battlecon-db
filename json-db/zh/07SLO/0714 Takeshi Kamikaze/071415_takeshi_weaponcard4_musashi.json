@@ -24,7 +24,7 @@
   {
    "eid": "e279bf8",
    "timing": "After",
-   "condition": "your attack did not hit",
+   "condition": "你的攻击未命中",
    "effect": "Trash this Weapon",
    "text": "<bl-b>后置，你的攻击未命中：</bl-b>移除此 <i-sb>武器</i-sb>。"
   }

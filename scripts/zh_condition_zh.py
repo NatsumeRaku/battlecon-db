@@ -50,10 +50,12 @@ def main(apply=False):
     skip_trees = set(scope.get('skipTrees') or ())
 
     fixed, left = [], []
-    for p in glob.glob(os.path.join(REPO, 'json-db', 'zh', '**', '*.json'), recursive=True):
-        rel = os.path.relpath(p, os.path.join(REPO, 'json-db', 'zh')).replace('\\', '/')
-        if rel.split('/')[0] in skip_trees:
+    targets = []
+    for tree in ('zh', 'zh-diy'):
+        if tree in skip_trees:
             continue
+        targets.extend(glob.glob(os.path.join(REPO, 'json-db', tree, '**', '*.json'), recursive=True))
+    for p in targets:
         try:
             d = json.load(io.open(p, encoding='utf-8-sig'))
         except Exception:

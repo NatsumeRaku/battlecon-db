@@ -25,7 +25,7 @@
   {
    "eid": "e5b65d2",
    "timing": "End",
-   "condition": "did not hit the Opponent",
+   "condition": "未命中对手",
    "effect": "Deplete 1 Frost",
    "text": "<g-b>结束，未命中对手：</g-b>消耗 <i-sb>1 冻霜</i-sb>。"
   }

@@ -33,7 +33,7 @@
   {
    "eid": "eaf04b7",
    "timing": "Whenever",
-   "condition": "you enter a space with Gel",
+   "condition": "你进入有凝胶的格",
    "effect": "Withdraw 1 Gel from that space",
    "text": "<p-b>每当</p-b>你进入有凝胶的格时，从该格撤回<i-sb>1 凝胶</i-sb>。",
    "background": "Gray Bar"

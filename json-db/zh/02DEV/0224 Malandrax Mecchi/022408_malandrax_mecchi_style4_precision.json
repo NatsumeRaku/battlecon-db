@@ -17,7 +17,7 @@
   {
    "eid": "e7b691c",
    "timing": "Whenever",
-   "condition": "the Opponent ends an Advance or Retreat",
+   "condition": "对手结束一次前进或后退",
    "effect": "Push or Pull 0-1",
    "text": "<p-b>每当</p-b>对手完成一次前进或后退时，推动或拉动 0-1。",
    "background": "Gray Bar"

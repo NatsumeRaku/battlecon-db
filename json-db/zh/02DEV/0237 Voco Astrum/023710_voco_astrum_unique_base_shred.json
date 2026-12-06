@@ -17,7 +17,7 @@
   {
    "eid": "e05d85c",
    "timing": "Start",
-   "condition": "5+ Zombies in the arena",
+   "condition": "场上有 5+ 僵尸",
    "effect": "+2 Power",
    "text": "<g-b>开始，<i-sb>5+ 丧尸</i-sb>在战场中：</g-b><i-sb>+2 威力</i-sb>。"
   },

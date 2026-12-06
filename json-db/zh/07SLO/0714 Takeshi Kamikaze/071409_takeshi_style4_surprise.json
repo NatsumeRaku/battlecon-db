@@ -24,7 +24,7 @@
   {
    "eid": "eca8c15",
    "timing": "End",
-   "condition": "no active Weapon",
+   "condition": "没有激活武器",
    "effect": "Activate a Weapon",
    "text": "<g-b>结束，没有已激活 <i-sb>武器</i-sb>：</g-b>激活 1 张 <i-sb>武器</i-sb>。"
   }

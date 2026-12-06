@@ -24,7 +24,7 @@
   {
    "eid": "e09e6eb",
    "timing": "Before",
-   "condition": "the Opponent moved",
+   "condition": "对手移动过",
    "effect": "Close 2",
    "text": "<bl-b>前置，对手移动过：</bl-b>逼近 2。"
   }

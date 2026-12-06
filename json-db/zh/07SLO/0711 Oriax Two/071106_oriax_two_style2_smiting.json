@@ -17,7 +17,7 @@
   {
    "eid": "e80db50",
    "timing": "Before",
-   "condition": "1+ active Deity",
+   "condition": "1+ 激活神祇",
    "effect": "-2 Power",
    "text": "<bl-b>前置，有 1+ 个已激活 <i-sb>神祇</i-sb>：</bl-b><i-sb>-2 威力</i-sb>。"
   }

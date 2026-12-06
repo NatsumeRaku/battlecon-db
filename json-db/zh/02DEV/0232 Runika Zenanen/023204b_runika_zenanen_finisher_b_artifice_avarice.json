@@ -27,7 +27,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Activate 3 Artifacts. Perform the Overcharge trigger on one of these",
-   "text": "<g-b>开始：</g-b>激活 <i-sb>3 神器</i-sb>,执行其中 1 个的过载触发。"
+   "text": "<g-b>开始：</g-b>激活 <i-sb>3 神器</i-sb>，执行其中 1 个的过载触发。"
   }
  ],
  "linked": {

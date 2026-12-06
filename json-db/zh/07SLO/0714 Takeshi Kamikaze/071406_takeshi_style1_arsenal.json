@@ -25,7 +25,7 @@
   {
    "eid": "ed5011f",
    "timing": "End",
-   "condition": "2+ active Weapons",
+   "condition": "2+ 激活武器",
    "effect": "Trash an active Weapon",
    "text": "<g-b>结束，有 2+ 张已激活 <i-sb>武器</i-sb>：</g-b>移除 1 张已激活 <i-sb>武器</i-sb>。"
   }

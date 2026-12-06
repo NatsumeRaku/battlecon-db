@@ -25,7 +25,7 @@
   {
    "eid": "e0c4b3a",
    "timing": "End",
-   "condition": "3 held Curses:",
+   "condition": "持有 3 诅咒：",
    "effect": "Eliminate the Opponent",
    "text": "<g-b>结束，持有 3 个诅咒：</g-b>消灭对手。"
   }

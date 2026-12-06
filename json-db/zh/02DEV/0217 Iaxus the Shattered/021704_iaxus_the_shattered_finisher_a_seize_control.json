@@ -25,7 +25,7 @@
   {
    "eid": "e579b0f",
    "timing": "Before",
-   "condition": "Plane trashed this beat",
+   "condition": "本回合弃置过位面",
    "effect": "+6 Power",
    "text": "<bl-b>前置，本回合有位面被弃置：</bl-b><i-sb>+6 威力</i-sb>。"
   }

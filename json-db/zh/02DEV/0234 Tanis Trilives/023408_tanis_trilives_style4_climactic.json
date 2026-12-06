@@ -17,14 +17,14 @@
   {
    "eid": "e5adc05",
    "timing": "Before",
-   "condition": "<i-sb>Mephisto</i-sb>'s space unoccupied",
+   "condition": "<i-sb>墨菲斯托</i-sb>所在格未被占据",
    "effect": "Teleport to Mephisto's space, then shift Mephisto to the space you left",
    "text": "<bl-b>前置，<i-sb>梅菲斯特</i-sb>所在格未被占据：</bl-b>瞬移至<i-sb>梅菲斯特</i-sb>所在格，然后将<i-sb>梅菲斯特</i-sb>转移至你离开的格。"
   },
   {
    "eid": "e568575",
    "timing": "Hit",
-   "condition": "Opponent on a <i-sb>Puppet</i-sb>",
+   "condition": "对手在<i-sb>木偶</i-sb>上",
    "effect": "Ignore Armor",
    "text": "<r-b>命中， 对手 在 1 个 <i-sb>木偶</i-sb>：</r-b>无视护甲。"
   }

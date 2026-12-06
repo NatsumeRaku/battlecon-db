@@ -11,7 +11,7 @@
   {
    "eid": "e85f371",
    "timing": "When",
-   "condition": "Active Player is determined",
+   "condition": "先手玩家已确定",
    "effect": "Your △ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero)",
    "text": "<p-b>当</p-b>先手玩家被确定时，你的 △ 变为你的速度与对手速度之差（差值不为零时恒为正）。",
    "background": "Gray Bar"

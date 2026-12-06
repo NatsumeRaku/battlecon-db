@@ -24,7 +24,7 @@
   {
    "eid": "e4e8a45",
    "timing": "Reveal",
-   "condition": "no Conviction",
+   "condition": "没有信念",
    "effect": "+0~2 Range",
    "text": "<gy-b>展示，无信念：</gy-b><i-sb>+0~2 距离</i-sb>。"
   }

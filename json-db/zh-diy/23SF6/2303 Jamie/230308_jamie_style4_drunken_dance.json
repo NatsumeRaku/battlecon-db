@@ -24,7 +24,7 @@
   {
    "eid": "ec55575",
    "timing": "End",
-   "condition": "you cancelled the Opponent's attack this beat",
+   "condition": "你本回合取消过对手的攻击",
    "effect": "回收 1 酒意。",
    "text": "回收 1 酒意。"
   }

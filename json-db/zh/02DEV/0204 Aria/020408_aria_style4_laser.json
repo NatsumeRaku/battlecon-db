@@ -24,7 +24,7 @@
   {
    "eid": "e4e70cd",
    "timing": "End",
-   "condition": "Opponent at Range 3 from Turret",
+   "condition": "对手距炮塔 3 格",
    "effect": "Chip 3",
    "text": "<g-b>结束， 对手 在 距离 3 从 <i-sb></i-sb>：</g-b> <b>削命 3</b>。"
   }

@@ -24,7 +24,7 @@
   {
    "eid": "e83f711",
    "timing": "Before",
-   "condition": "trashed a Suggestion this beat",
+   "condition": "本回合弃置过暗示",
    "effect": "Advance or Retreat 1-2",
    "text": "<bl-b>前置，本回合已移除<i-sb>建议</i-sb>，可选：</bl-b>前进或后退 1-2。",
    "optional": true

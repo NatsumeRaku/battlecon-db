@@ -17,7 +17,7 @@
   {
    "eid": "e44e8e9",
    "timing": "Hit",
-   "condition": "you have 3+ Drunk",
+   "condition": "你有 3+ 醉",
    "effect": "眩晕对手。",
    "text": "眩晕对手。"
   }

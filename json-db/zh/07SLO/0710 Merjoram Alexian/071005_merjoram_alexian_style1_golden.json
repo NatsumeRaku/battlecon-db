@@ -24,7 +24,7 @@
   {
    "eid": "e2fc9ab",
    "timing": "After",
-   "condition": "this attack hit or you were hit",
+   "condition": "本攻击命中或你被命中",
    "effect": "Advance 1-2",
    "text": "<bl-b>后置，本次攻击命中或你被命中：</bl-b>前进 1-2。"
   },

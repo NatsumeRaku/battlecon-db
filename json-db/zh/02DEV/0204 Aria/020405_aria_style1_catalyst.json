@@ -17,7 +17,7 @@
   {
    "eid": "ecfc676",
    "timing": "When",
-   "condition": "you are hit, if the Dampening Droid is between you and the Opponent",
+   "condition": "你被命中，且阻尼机位于你与对手之间",
    "effect": "Armor 3",
    "text": "<p-b>当</p-b> 你被命中时， 若 <i-sb>无人机</i-sb> 之间 你 与 对手， <b>护甲 3</b>。",
    "background": "Gray Bar"
@@ -25,7 +25,7 @@
   {
    "eid": "e28090f",
    "timing": "Reveal",
-   "condition": "you are on Magnetron Droid",
+   "condition": "你位于磁控机甲上",
    "effect": "+4 Priority",
    "text": "<gy-b>展示， 你 在 <i-sb>无人机</i-sb>：</gy-b> <i-sb>+4 速度</i-sb>。"
   }

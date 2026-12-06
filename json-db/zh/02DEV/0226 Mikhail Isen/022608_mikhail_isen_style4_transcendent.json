@@ -17,7 +17,7 @@
   {
    "eid": "e78dc63",
    "timing": "Before",
-   "condition": "3+ damage taken:",
+   "condition": "受到 3+ 伤害：",
    "effect": "+3 Power",
    "text": "<bl-b>前置，受到 3+伤害：</bl-b><i-sb>+3 威力</i-sb>"
   }

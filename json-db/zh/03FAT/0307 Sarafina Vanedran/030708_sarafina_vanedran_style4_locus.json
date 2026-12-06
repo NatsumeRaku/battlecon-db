@@ -17,14 +17,14 @@
   {
    "eid": "e28090f",
    "timing": "Reveal",
-   "condition": "you Advanced past the Opponent",
+   "condition": "你前进越过对手",
    "effect": "+4 Priority",
    "text": "<p-b>展示，你前进越过了对手：</p-b> <i-sb>+4 速度</i-sb>。"
   },
   {
    "eid": "e689ce2",
    "timing": "Start",
-   "condition": "the Opponent on the Projection",
+   "condition": "对手在投影上",
    "effect": "Regain 2 Force and Pull 1",
    "text": "<g-b>开始，对手位于投影上：</g-b>回收 <i-sb>2 能量</i-sb>并拉动 1。"
   },

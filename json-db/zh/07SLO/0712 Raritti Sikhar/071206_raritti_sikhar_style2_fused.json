@@ -24,7 +24,7 @@
   {
    "eid": "e57f098",
    "timing": "End",
-   "condition": "this attack hit, 4 or fewer active Fates",
+   "condition": "本攻击命中，且激活的命运为 4 或更少",
    "effect": "Activate a Fate (do not perform its Flip Trigger)",
    "text": "<g-b>结束，本次攻击命中，已激活 <i-sb>命运</i-sb>为 4 个或更少，可选：</g-b>激活 1 个 <i-sb>命运</i-sb>（不执行其翻面触发）。",
    "optional": true

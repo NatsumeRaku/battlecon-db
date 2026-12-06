@@ -17,7 +17,7 @@
   {
    "eid": "e0d7b6e",
    "timing": "Ongoing",
-   "condition": "you are in Wrath",
+   "condition": "你处于愤怒",
    "effect": "处于<i-sb>愤怒</i-sb>时，<i-sb>+1 威力</i-sb>。",
    "text": "处于<i-sb>愤怒</i-sb>时，<i-sb>+1 威力</i-sb>。"
   },

@@ -17,7 +17,7 @@
   {
    "eid": "ea6c752",
    "timing": "Whenever",
-   "condition": "the Opponent would Advance or Retreat",
+   "condition": "对手将要前进或后退",
    "effect": "They do the other instead",
    "text": "<p-b>每当</p-b>对手将要前进或后退时，改为执行另一项。"
   },

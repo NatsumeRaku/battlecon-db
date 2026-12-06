@@ -17,7 +17,7 @@
   {
    "eid": "e90676a",
    "timing": "Whenever",
-   "condition": "When you are hit by the Opponent at Range 1:",
+   "condition": "当对手在距离 1 命中你时：",
    "effect": "Armor 2",
    "text": "<p-b>当</p-b> 你被对手命中 距离 1： <b>护甲 2</b>。"
   },

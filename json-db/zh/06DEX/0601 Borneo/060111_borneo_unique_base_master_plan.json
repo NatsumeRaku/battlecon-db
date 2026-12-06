@@ -24,7 +24,7 @@
   {
    "eid": "e38c9e9",
    "timing": "Before",
-   "condition": "Opponent moved",
+   "condition": "对手移动过",
    "effect": "Your Range becomes 1~6*",
    "text": "<bl-b>前置，对手移动：</bl-b>你的距离变为 <i-sb>1~6*</i-sb>。"
   }

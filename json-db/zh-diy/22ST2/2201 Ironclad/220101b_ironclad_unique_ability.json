@@ -41,7 +41,7 @@
   {
    "eid": "e7cd9c8",
    "timing": "Recycle",
-   "condition": "you discarded a Style this beat",
+   "condition": "你本回合弃置过风格牌",
    "effect": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。",
    "text": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。"
   }

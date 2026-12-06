@@ -31,14 +31,14 @@
   {
    "eid": "e642cb3",
    "timing": "Start",
-   "condition": "Priority 7+:",
+   "condition": "速度 7+：",
    "effect": "Ignore Armor",
    "text": "<g-b>开始，速度 7+：</g-b>无视护甲。"
   },
   {
    "eid": "e7b1552",
    "timing": "Before",
-   "condition": "Range 3+:",
+   "condition": "距离 3+：",
    "effect": "This attack does not hit the opponent",
    "text": "<bl-b>前置，距离 3+：</bl-b>本次攻击不命中对手。"
   }

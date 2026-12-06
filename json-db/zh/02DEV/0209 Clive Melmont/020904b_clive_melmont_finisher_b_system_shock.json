@@ -25,7 +25,7 @@
   {
    "eid": "e18f3e1",
    "timing": "Start",
-   "condition": "no Modules in play",
+   "condition": "场上没有模组",
    "effect": "+5 Power",
    "text": "<g-b>开始，场上无模块：</g-b><i-sb>+5 威力</i-sb>。"
   }

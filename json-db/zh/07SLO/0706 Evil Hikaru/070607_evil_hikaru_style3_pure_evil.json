@@ -24,7 +24,7 @@
   {
    "eid": "e1760de",
    "timing": "End",
-   "condition": "Maximum Range greater than the Opponent",
+   "condition": "最大距离大于对手",
    "effect": "Regain an Evil Element (ignore if their Range is X)",
    "text": "<g-b>结束，最大距离高于对手：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb>（若对手的距离为 X 则忽略）。"
   }

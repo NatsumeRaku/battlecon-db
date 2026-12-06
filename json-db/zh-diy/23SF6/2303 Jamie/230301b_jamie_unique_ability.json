@@ -33,14 +33,14 @@
   {
    "eid": "e831f15",
    "timing": "Hit",
-   "condition": "you have 0 Drunk",
+   "condition": "你有 0 醉",
    "effect": "-1 威力",
    "text": "<i-sb>-1 威力</i-sb>"
   },
   {
    "eid": "e70d76b",
    "timing": "Hit",
-   "condition": "you have 3+ Drunk",
+   "condition": "你有 3+ 醉",
    "effect": "+1 威力",
    "text": "<i-sb>+1 威力</i-sb>"
   }

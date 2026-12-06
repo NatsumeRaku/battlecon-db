@@ -24,7 +24,7 @@
   {
    "eid": "ef8585e",
    "timing": "End",
-   "condition": "you did not discard a Style this beat",
+   "condition": "你本回合未弃置风格牌",
    "effect": "Suffer Chip 2.",
    "text": "<g-b>结束，本回合未弃置风格牌：</g-b>受到 <b>削命 2</b>。"
   }

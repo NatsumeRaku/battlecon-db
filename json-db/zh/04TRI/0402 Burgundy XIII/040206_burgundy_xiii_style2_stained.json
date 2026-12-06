@@ -17,7 +17,7 @@
   {
    "eid": "e121072",
    "timing": "Whenever",
-   "condition": "the Opponent enters a Paint's space",
+   "condition": "对手进入颜料所在格",
    "effect": "+2 Power",
    "text": "<p-b>每当</p-b>对手进入<i-sb>颜料</i-sb>所在格时，<i-sb>+2 威力</i-sb>。"
   },

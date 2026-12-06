@@ -17,7 +17,7 @@
   {
    "eid": "e13f2e5",
    "timing": "Reveal",
-   "condition": "you have 3+ Doom",
+   "condition": "你有 3+ 厄运",
    "effect": "This beat, the Opponent cannot regain Life, and its Toughness is 0.",
    "text": "<gy-b>展示，3+ 厄运：</gy-b>本回合，对手不能回复生命，且其韧性视为 0。"
   }

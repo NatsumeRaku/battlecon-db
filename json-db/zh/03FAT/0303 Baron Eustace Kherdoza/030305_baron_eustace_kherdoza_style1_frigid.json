@@ -17,7 +17,7 @@
   {
    "eid": "e4184ef",
    "timing": "Reveal",
-   "condition": "Frostflow not anted",
+   "condition": "未投注霜流",
    "effect": "+1 Power per depleted Frostflow",
    "text": "<gy-b>展示，</gy-b>未投注<i-sb>霜流</i-sb>：每有 1 个耗尽的<i-sb>霜流</i-sb>就<i-sb>+1 威力</i-sb>。"
   },

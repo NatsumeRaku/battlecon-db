@@ -17,14 +17,14 @@
   {
    "eid": "e6fd4fd",
    "timing": "Reveal",
-   "condition": "2+ Petrify held",
+   "condition": "持有 2+ 石化",
    "effect": "Armor 2",
    "text": "<gy-b>展示，2+<i-sb>晶化</i-sb>：</gy-b><b>护甲 2</b>"
   },
   {
    "eid": "e6e7e28",
    "timing": "Reveal",
-   "condition": "4+ Petrify held",
+   "condition": "持有 4+ 石化",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<gy-b>展示，4+<i-sb>晶化</i-sb>：</gy-b>你不能被推动或拉动。"
   },

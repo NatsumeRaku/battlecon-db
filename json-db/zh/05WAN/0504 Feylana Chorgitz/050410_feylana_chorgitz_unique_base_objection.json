@@ -17,7 +17,7 @@
   {
    "eid": "e855bf9",
    "timing": "Start",
-   "condition": "Conviction:",
+   "condition": "信念：",
    "effect": "Become Active Player",
    "text": "<g-b>开始：</g-b>成为先手玩家。"
   }

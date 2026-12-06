@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend a Seal for Armor 3",
-   "text": "<g-b>开始，可选：</g-b>支付 <i-sb>1 封印</i-sb>,获得<b>护甲 3</b>。",
+   "text": "<g-b>开始，可选：</g-b>支付 <i-sb>1 封印</i-sb>，获得<b>护甲 3</b>。",
    "optional": true
   }
  ],
