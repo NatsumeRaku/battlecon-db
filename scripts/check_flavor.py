@@ -8,7 +8,8 @@
 
 检查项：
   F1 英文残留：中文 flavor 里出现 ≥3 连续英文字母
-  F2 长度异常：中文字数 / 英文词数 < 0.5（疑漏译）或 > 2.5（疑加戏）
+  F2 长度异常：中文字数 / 英文字符数 < 0.15（疑漏译）或 > 0.70（疑加戏）
+     —— 中文以字计、英文以字符计，实测 210 条非 DEV 译文比值 p5=0.22 / p50=0.31 / p95=0.44，故按字符比定带
   F3 解释性括号：中文括号内含 ≥4 汉字且无英文
   F4 引号不统一：用 ""/“” 且没有「」
   F5 省略号：出现 "..." 或单个「…」
@@ -36,7 +37,7 @@ EN_WORD = re.compile(r'[A-Za-z]+')
 EN_LEFT = re.compile(r'[A-Za-z]{3,}')
 PAREN = re.compile(r'[（(]([^）)]{4,})[）)]')
 QUOTES = re.compile(r'"[^"]{2,}"|“[^”]{2,}”')
-LEN_MIN, LEN_MAX = 0.5, 2.5
+LEN_MIN, LEN_MAX = 0.15, 0.70
 
 
 def pairs():
@@ -71,13 +72,13 @@ def check(zh, en):
     m = EN_LEFT.search(zh)
     if m:
         problems.append(('F1 英文残留', m.group(0)))
-    zw, ew = len(CJK.findall(zh)), len(EN_WORD.findall(en))
-    if en.strip() and ew >= 4:
-        ratio = zw / float(ew)
+    zw, ec = len(CJK.findall(zh)), len(re.sub(r'\s', '', en))
+    if en.strip() and ec >= 12:
+        ratio = zw / float(ec)
         if ratio < LEN_MIN:
-            problems.append(('F2 疑似漏译', '%.2f (%d字/%d词)' % (ratio, zw, ew)))
+            problems.append(('F2 疑似漏译', '%.2f (%d字/%d字符)' % (ratio, zw, ec)))
         elif ratio > LEN_MAX:
-            problems.append(('F2 疑似加戏', '%.2f (%d字/%d词)' % (ratio, zw, ew)))
+            problems.append(('F2 疑似加戏', '%.2f (%d字/%d字符)' % (ratio, zw, ec)))
     for p in PAREN.finditer(zh):
         inner = p.group(1)
         if len(CJK.findall(inner)) >= 4 and not re.search(r'[A-Za-z]', inner):
