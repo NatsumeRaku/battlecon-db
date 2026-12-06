@@ -8,7 +8,7 @@
  "series_full_zh": "因甸斯的毁灭",
  "fighter": "Pendros Schalla",
  "title": "WANDERING DRUID",
- "title_zh": "漫游德鲁伊",
+ "title_zh": "流浪德鲁伊",
  "level": "Advanced",
  "archetype": "Tactician",
  "intro": [
@@ -30,7 +30,7 @@
   "赢下这场对决！"
  ],
  "quote_on_box": "\"Don't turn back now-adventure awaits us!\"",
- "quote_on_box_zh": "“现在可别回头——冒险正等着我们！”",
+ "quote_on_box_zh": "“现在不要回去——冒险还在等着我们！”",
  "kit_content": [],
  "source": "Official Card (Scan)"
 }

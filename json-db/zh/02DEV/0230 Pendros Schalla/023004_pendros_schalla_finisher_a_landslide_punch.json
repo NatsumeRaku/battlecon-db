@@ -1,7 +1,7 @@
 {
  "id": "023004",
  "name": "Landslide Punch",
- "name_zh": "山崩拳",
+ "name_zh": "崩山拳",
  "category": "Finisher",
  "series": "DEV",
  "series_full": "Devastation of Indines",
@@ -20,7 +20,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Close 6. Push as far as possible",
-   "text": "<r-b>命中：</r-b>逼近 6。尽可能远地推动。"
+   "text": "<r-b>命中：</r-b>逼近 6。尽可能推动。"
   }
  ],
  "linked": {
