@@ -18,14 +18,14 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "你的-1 速度",
-   "text": "你的<i-sb>-1 速度</i-sb>"
+   "text": "<i>（你的<i-sb>-1 速度</i-sb>。）</i>"
   },
   {
    "eid": "e6d6a6f",
    "timing": "Damage",
    "condition": "you take attack damage",
    "effect": "伤害 +1,然后移除此状态牌。",
-   "text": "伤害 +1，然后移除此状态牌。"
+   "text": "<i>（伤害 +1，然后移除此状态牌。）</i>"
   }
  ],
  "source": "DIY",

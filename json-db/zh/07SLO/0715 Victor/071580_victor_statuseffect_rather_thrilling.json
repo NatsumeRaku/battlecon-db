@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Activate all Suggestions. For the rest of the Duel, Suggestions cannot be put into your Discard Piles.",
-   "text": "（激活所有建议。本场对决剩余时间内，建议不能被放入你的弃牌堆。）"
+   "text": "<i>（激活所有建议。本场对决剩余时间内，建议不能被放入你的弃牌堆。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

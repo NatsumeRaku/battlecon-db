@@ -13,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent cannot Advance.",
-   "text": "(下回合， 对手不能 前进.)"
+   "text": "<i>（下回合， 对手不能 前进。）</i>"
   }
  ],
  "source": "Official Card (Scan)",

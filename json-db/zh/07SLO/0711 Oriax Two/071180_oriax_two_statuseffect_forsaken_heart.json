@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 3 next beat.",
-   "text": "（下回合获得护甲 3。）"
+   "text": "<i>（下回合获得护甲 3。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

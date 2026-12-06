@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Whenever you become Grounded or Flying, Advance or Retreat 0-3.",
-   "text": "（每当你变为地面或飞行时，前进或后退 0-3。）"
+   "text": "<i>（每当你变为地面或飞行时，前进或后退 0-3。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

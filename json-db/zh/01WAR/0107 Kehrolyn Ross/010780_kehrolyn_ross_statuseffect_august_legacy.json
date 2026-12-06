@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, apply the trashed Morph's stats and effects to your attack.",
-   "text": "（本场对决剩余时间内，将被移除的变身的数值与效果应用至你的攻击。）"
+   "text": "<i>（本场对决剩余时间内，将被移除的变身的数值与效果应用至你的攻击。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot move next beat.",
-   "text": "对手在下个回合中无法移动。"
+   "text": "<i>（对手在下个回合中无法移动。）</i>"
   }
  ],
  "source": "Official Card (Scan)",

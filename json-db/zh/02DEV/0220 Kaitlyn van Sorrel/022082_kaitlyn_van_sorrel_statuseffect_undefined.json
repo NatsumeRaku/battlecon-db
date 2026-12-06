@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent has +2 Range.",
-   "text": "本场对决剩余时间内，对手获得 +2 距离。"
+   "text": "<i>（本场对决剩余时间内，对手获得 +2 距离。）</i>"
   }
  ],
  "source": "Official Card (Scan)",

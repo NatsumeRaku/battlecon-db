@@ -13,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent is Vulnerable.",
-   "text": "(下回合， 对手 .)"
+   "text": "<i>（下回合， 对手 。）</i>"
   }
  ],
  "source": "Official Card (Scan)",
