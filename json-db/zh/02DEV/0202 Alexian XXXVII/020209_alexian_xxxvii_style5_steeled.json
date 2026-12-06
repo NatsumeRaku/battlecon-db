@@ -17,7 +17,7 @@
   {
    "eid": "ec61a0a",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Gain Armor 1 for each space between you and the Opponent",
    "text": "<p-b>当</p-b>你被命中：当你被命中时:你与对手之间每 1 格获得<b>护甲 1</b>。",
    "background": "Gray Bar"

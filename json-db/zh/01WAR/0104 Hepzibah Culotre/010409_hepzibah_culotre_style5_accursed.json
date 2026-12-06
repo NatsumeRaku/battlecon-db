@@ -31,7 +31,7 @@
   {
    "eid": "e52e86c",
    "timing": "Whenever",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Trash a Pact (active or inactive)",
    "text": "<p-b>每当</p-b>你被命中时，移除 1 个契约（已激活或未激活）。"
   }

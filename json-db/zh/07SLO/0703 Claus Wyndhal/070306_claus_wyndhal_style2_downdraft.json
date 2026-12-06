@@ -17,7 +17,7 @@
   {
    "eid": "e70a942",
    "timing": "Whenever",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "If the Opponent is at range 3+, Armor 2",
    "text": "<p-b>当</p-b>你被命中时，若对手距离 3+，获得 <b>护甲 2</b>。"
   },

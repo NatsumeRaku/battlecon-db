@@ -26,7 +26,7 @@
   {
    "eid": "ea9e4b0",
    "timing": "Whenever",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Spend Shield for +99 Guard",
    "text": "<p-b>每当</p-b>你被命中时，你可以支付 <i-sb>1 护盾</i-sb> 来 <i-sb>+99 韧性</i-sb>。",
    "background": "Gray Bar"

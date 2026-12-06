@@ -17,7 +17,7 @@
   {
    "eid": "efb6a09",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Regain 2 Vengeance",
    "text": "<p-b>当</p-b>你被命中时，回收 <i-sb>2 报仇</i-sb>。",
    "background": "Gray Bar"
@@ -32,7 +32,7 @@
   {
    "eid": "ea8dd61",
    "timing": "Before",
-   "condition": "you were hit",
+   "condition": "你被命中",
    "effect": "Close 6",
    "text": "<bl-b>前置，你被命中：</bl-b>逼近 6。"
   }

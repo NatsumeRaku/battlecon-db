@@ -24,7 +24,7 @@
   {
    "eid": "ed99e1f",
    "timing": "Hit",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Ignore Guard",
    "text": "<r-b>命中，距离 1：</r-b><b>无视韧性</b>。"
   }

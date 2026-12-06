@@ -26,7 +26,7 @@
   {
    "eid": "e5f9c5b",
    "timing": "Whenever",
-   "condition": "you take damage",
+   "condition": "你受到伤害",
    "effect": "Regain 1 Vengeance per damage taken",
    "text": "<p-b>每当</p-b>你受到伤害时，每受到 1 伤害就回收 <i-sb>1 报仇</i-sb>。",
    "background": "Gray Bar"

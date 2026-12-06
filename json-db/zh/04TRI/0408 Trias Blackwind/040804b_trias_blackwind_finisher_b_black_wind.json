@@ -25,7 +25,7 @@
   {
    "eid": "eb70190",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Advance or Retreat 1-2",
    "text": "<bl-b>后置，可选：</bl-b>前进或后退 1-2。",
    "optional": true
@@ -33,7 +33,7 @@
   {
    "eid": "ea7746e",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push or Pull 1-2",
    "text": "<bl-b>后置，可选：</bl-b>推动或拉动 1-2。",
    "optional": true

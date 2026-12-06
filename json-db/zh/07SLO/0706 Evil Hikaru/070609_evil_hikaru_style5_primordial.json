@@ -24,7 +24,7 @@
   {
    "eid": "e644490",
    "timing": "End",
-   "condition": "you were hit",
+   "condition": "你被命中",
    "effect": "Regain an Evil Element",
    "text": "<g-b>结束，你被命中：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb>。"
   }

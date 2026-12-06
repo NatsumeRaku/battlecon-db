@@ -17,7 +17,7 @@
   {
    "eid": "e7feda8",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Place a Gel in your space and Retreat 1-2. If you did, +2 Power",
    "text": "<p-b>当</p-b>你被命中时：放置 <i-sb>1 凝胶</i-sb>到你的所在格并后退 1-2。若你如此做，<i-sb>+2 威力</i-sb>。",
    "background": "Gray Bar"

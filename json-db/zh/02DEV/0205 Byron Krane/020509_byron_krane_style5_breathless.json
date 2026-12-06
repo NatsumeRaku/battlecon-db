@@ -25,14 +25,14 @@
   {
    "eid": "e1e2dcc",
    "timing": "Hit",
-   "condition": "Range 5",
+   "condition": "距离 5",
    "effect": "Armor 3",
    "text": "<r-b>命中，距离 5：</r-b><b>护甲 3</b>，<b>削命 2</b>。"
   },
   {
    "eid": "e24e4c0",
    "timing": "Hit",
-   "condition": "Range 5",
+   "condition": "距离 5",
    "effect": "Chip 2",
    "text": "<r-b>命中，距离 5：</r-b><b>护甲 3</b>，<b>削命 2</b>。"
   }

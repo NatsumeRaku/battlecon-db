@@ -24,7 +24,7 @@
   {
    "eid": "e290e25",
    "timing": "Hit",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push 1-2",
    "text": "<r-b>命中：</r-b>推动 1-2。",
    "optional": true

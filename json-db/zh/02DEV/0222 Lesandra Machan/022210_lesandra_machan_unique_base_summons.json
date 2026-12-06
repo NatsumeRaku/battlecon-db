@@ -17,7 +17,7 @@
   {
    "eid": "e509784",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Push or Pull 2",
    "text": "<bl-b>后置，可选：</bl-b>推动或拉动 2。",
    "optional": true

@@ -24,7 +24,7 @@
   {
    "eid": "e9f222b",
    "timing": "Hit",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Spend Shadowstep for +3 Power",
    "text": "<r-b>命中，距离 1，可选：</r-b>支付<i-sb>影步</i-sb>来 <i-sb>+3 威力</i-sb>。",
    "optional": true

@@ -17,14 +17,14 @@
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "Range 3",
+   "condition": "距离 3",
    "effect": "+2 Power",
    "text": "<r-b>命中，距离 3：</r-b><i-sb>+2 威力</i-sb>，<b>无视护甲</b>。"
   },
   {
    "eid": "e568575",
    "timing": "Hit",
-   "condition": "Range 3",
+   "condition": "距离 3",
    "effect": "Ignore Armor",
    "text": "<r-b>命中，距离 3：</r-b><i-sb>+2 威力</i-sb>，<b>无视护甲</b>。"
   },

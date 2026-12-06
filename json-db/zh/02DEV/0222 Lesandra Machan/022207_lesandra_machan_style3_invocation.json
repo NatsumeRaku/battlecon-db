@@ -17,7 +17,7 @@
   {
    "eid": "e7bab35",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Deactivate a Familiar for Armor 2",
    "text": "<g-b>开始，可选：</g-b> 停用 1 个 <i>使魔</i>来<b>护甲 2</b>。",
    "optional": true
@@ -25,7 +25,7 @@
   {
    "eid": "e80db50",
    "timing": "Before",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "-2 Power",
    "text": "<bl-b>前置，受到 2+ 伤害时：</bl-b><i-sb>-2 威力</i-sb>。"
   }

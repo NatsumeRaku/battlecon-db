@@ -26,7 +26,7 @@
   {
    "eid": "ed95473",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Deplete a Crescendo",
    "text": "<p-b>当</p-b>你被命中时，消耗 <i-sb>1 渐强</i-sb>。",
    "background": "Gray Bar"

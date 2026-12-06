@@ -17,7 +17,7 @@
   {
    "eid": "eed41c2",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Place up to 2 Gel into different spaces behind you for Armor 1 each",
    "text": "<p-b>当</p-b>你被命中时，在你身后的不同格放置至多 2 <i-sb>凝胶</i-sb>，每放置 1 凝胶就获得<b>护甲 1</b>。",
    "background": "Gray Bar"

@@ -17,7 +17,7 @@
   {
    "eid": "e82a1fb",
    "timing": "Before",
-   "condition": "you were hit",
+   "condition": "你被命中",
    "effect": "Advance 1-3",
    "text": "<bl-b>前置，可选，你被命中：</bl-b>前进 1-3。",
    "optional": true

@@ -24,7 +24,7 @@
   {
    "eid": "effc3af",
    "timing": "Hit",
-   "condition": "Range 3",
+   "condition": "距离 3",
    "effect": "+3 Power. Push or Pull 1",
    "text": "<r-b>命中，距离 3：</r-b><i-sb>+3 威力</i-sb>。推动或拉动 1。"
   },

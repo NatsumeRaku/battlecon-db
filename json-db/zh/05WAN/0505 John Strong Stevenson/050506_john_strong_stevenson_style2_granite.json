@@ -17,7 +17,7 @@
   {
    "eid": "e94e0d2",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Stun Immunity if you have not moved this beat",
    "text": "<p-b>当</p-b>你被命中时，若你本回合未移动，则 <b>眩晕免疫</b>。"
   },

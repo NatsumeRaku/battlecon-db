@@ -18,7 +18,7 @@
   {
    "eid": "e3e7a7c",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "The opponent chooses an Artifact. Deactivate that Artifact",
    "text": "<p-b>当</p-b>你被命中时，对手选择 1 个神器。使该神器失效。",
    "background": "Gray Bar"

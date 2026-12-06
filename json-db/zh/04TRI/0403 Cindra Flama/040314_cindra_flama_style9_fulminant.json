@@ -17,14 +17,14 @@
   {
    "eid": "e96f60c",
    "timing": "Before",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Push 2",
    "text": "<bl-b>前置，距离 1：</bl-b>推动 2，<b>削命 2</b>。"
   },
   {
    "eid": "e8b0f45",
    "timing": "Before",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Chip 2",
    "text": "<bl-b>前置，距离 1：</bl-b>推动 2，<b>削命 2</b>。"
   }

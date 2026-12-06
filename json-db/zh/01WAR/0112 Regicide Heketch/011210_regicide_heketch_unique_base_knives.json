@@ -17,7 +17,7 @@
   {
    "eid": "e7d830a",
    "timing": "Hit",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "The Opponent gains Stun Immunity",
    "text": "<r-b>命中，距离 1：</r-b>对手获得 <b>眩晕免疫</b>。"
   }

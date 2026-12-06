@@ -17,7 +17,7 @@
   {
    "eid": "e3e707f",
    "timing": "Whenever",
-   "condition": "you take damage",
+   "condition": "你受到伤害",
    "effect": "+1 Power per damage taken",
    "text": "每当你受到伤害时，每受到伤害就 <i-sb>+1 威力</i-sb>。"
   }

@@ -17,7 +17,7 @@
   {
    "eid": "eba9a3c",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "+2 Guard and Armor 2 if Loki is between you and the Opponent",
    "text": "<p-b>当</p-b>你被命中时， <i-sb>+2 韧性</i-sb>与<b>护甲 2</b> 若 <i-sb>洛基</i-sb> 之间 你 与 对手."
   },

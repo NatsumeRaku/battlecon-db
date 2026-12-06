@@ -17,7 +17,7 @@
   {
    "eid": "ef6a7ec",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Teleport to any space within Range",
    "text": "<bl-b>后置，可选：</bl-b>瞬移至距离内的任意格。",
    "optional": true

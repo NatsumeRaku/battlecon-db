@@ -17,7 +17,7 @@
   {
    "eid": "e43da91",
    "timing": "Before",
-   "condition": "you were hit",
+   "condition": "你被命中",
    "effect": "+2 Power",
    "text": "<bl-b>前置，你被命中：</bl-b> <i-sb>+2 威力</i-sb>。"
   },

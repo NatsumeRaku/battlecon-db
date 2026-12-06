@@ -25,7 +25,7 @@
   {
    "eid": "e7a868d",
    "timing": "Hit",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Spend Shadowstep. If you did, next beat, the Opponent cannot Advance or Retreat",
    "text": "<r-b>命中，距离 1，可选：</r-b>支付<i-sb>影步</i-sb>。若如此，下回合对手不能前进或后退。",
    "optional": true

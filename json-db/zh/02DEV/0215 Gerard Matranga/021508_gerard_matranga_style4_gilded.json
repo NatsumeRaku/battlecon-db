@@ -17,14 +17,14 @@
   {
    "eid": "ea7f980",
    "timing": "Reveal",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "If you have more Gold than active Mercenaries, Armor 2. Otherwise, +4 Guard",
    "text": "<gy-b>展示：</gy-b> 若 你拥有 更多 <i><i-sb>金币</i-sb></i> 比 生效 <i>佣兵</i>，<b>护甲 2</b>. 否则， <i-sb>+4 韧性</i-sb>。"
   },
   {
    "eid": "e329cc4",
    "timing": "Before",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Pull 1",
    "text": "<bl-b>前置，可选：</bl-b>拉动 1。",
    "optional": true

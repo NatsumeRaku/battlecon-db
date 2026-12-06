@@ -31,14 +31,14 @@
   {
    "eid": "eeb4ac3",
    "timing": "Hit",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Stun the Opponent",
    "text": "<r-b>命中，对手位于雅格所在格：</r-b>眩晕对手。"
   },
   {
    "eid": "e9c73e7",
    "timing": "End",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<g-b>结束，可选：</g-b>移动 1。",
    "optional": true

@@ -24,7 +24,7 @@
   {
    "eid": "e9315b4",
    "timing": "Hit",
-   "condition": "Range 2",
+   "condition": "距离 2",
    "effect": "+2 Power",
    "text": "<r-b>命中，距离 2：</r-b><i-sb>+2 威力</i-sb>。"
   }

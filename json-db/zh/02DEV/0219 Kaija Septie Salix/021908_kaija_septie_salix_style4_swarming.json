@@ -31,7 +31,7 @@
   {
    "eid": "e657187",
    "timing": "End",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Deplete an Insect",
    "text": "<g-b>结束，距离 1：</g-b>消耗 <i-sb>1 飞虫</i-sb>。"
   }

@@ -19,7 +19,7 @@
   {
    "eid": "e26b9b2",
    "timing": "Before",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Your attack does not hit",
    "text": "<bl-b>前置，距离 1：</bl-b>你的攻击不命中。"
   }

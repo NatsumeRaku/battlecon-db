@@ -17,7 +17,7 @@
   {
    "eid": "e025f3d",
    "timing": "Before",
-   "condition": "you were hit",
+   "condition": "你被命中",
    "effect": "Deplete any 3 Trackers for +2 Power. (From any combination of Traits.)",
    "text": "<bl-b>前置，你被命中，可选：</bl-b>耗尽任意 <i-sb>3 追踪器</i-sb>来获得<i-sb>+2 威力</i-sb>。（可来自任意<b>特性</b>的组合。）",
    "optional": true

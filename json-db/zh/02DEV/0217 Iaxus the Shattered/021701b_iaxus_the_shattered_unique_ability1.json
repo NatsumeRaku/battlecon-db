@@ -25,7 +25,7 @@
   {
    "eid": "e64a505",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Regain 1 Growth and perform your active Plane's Rift trigger",
    "text": "<p-b>当</p-b>你被命中时，回收<i-sb>1 生长</i-sb>并执行你当前位面的裂隙触发。",
    "background": "Gray Bar"

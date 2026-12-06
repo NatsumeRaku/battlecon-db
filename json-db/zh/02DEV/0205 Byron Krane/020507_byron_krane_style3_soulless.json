@@ -24,14 +24,14 @@
   {
    "eid": "eb90cfa",
    "timing": "Reveal",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "+2 Power",
    "text": "<gy-b>展示，距离 1：</gy-b><i-sb>+2 威力</i-sb>，<b>削命 2</b>。"
   },
   {
    "eid": "ec3c70c",
    "timing": "Reveal",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Chip 2",
    "text": "<gy-b>展示，距离 1：</gy-b><i-sb>+2 威力</i-sb>，<b>削命 2</b>。"
   },

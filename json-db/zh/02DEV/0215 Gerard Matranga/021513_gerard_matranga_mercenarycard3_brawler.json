@@ -14,7 +14,7 @@
   {
    "eid": "efa2b61",
    "timing": "After",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Chip 1",
    "text": "<bl-b>后置，距离 1~2：</bl-b><b>削命 1</b>。"
   }

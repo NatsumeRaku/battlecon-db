@@ -17,7 +17,7 @@
   {
    "eid": "ecae779",
    "timing": "When",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "Regain a Frost",
    "text": "<p-b>当</p-b>你被命中时，回收 1 个<i-sb>冻霜</i-sb>。",
    "background": "Gray Bar"

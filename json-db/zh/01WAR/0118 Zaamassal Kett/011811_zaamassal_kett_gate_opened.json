@@ -12,7 +12,7 @@
   {
    "eid": "e30727a",
    "timing": "Whenever",
-   "condition": "you are stunned or become a Paradigm",
+   "condition": "你被眩晕或变为范式",
    "effect": "Recover all trashed Paradigms and deactivate this card",
    "text": "当你被眩晕或变为<i-sb>范式</i-sb>时，恢复所有被移除的<i-sb>范式</i-sb>并停用此卡。"
   },

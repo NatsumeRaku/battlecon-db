@@ -17,7 +17,7 @@
   {
    "eid": "e4e8a45",
    "timing": "Reveal",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "+0~2 Range",
    "text": "<gy-b>展示， 1+ 生效 使魔：</gy-b> <i-sb>+0~2 距离</i-sb>。"
   },

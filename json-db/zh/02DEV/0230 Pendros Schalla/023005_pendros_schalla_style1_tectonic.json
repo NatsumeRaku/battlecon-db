@@ -24,7 +24,7 @@
   {
    "eid": "ef53e44",
    "timing": "Before",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Advance 1-2",
    "text": "<bl-b>前置，可选：</bl-b>前进 1-2。",
    "optional": true

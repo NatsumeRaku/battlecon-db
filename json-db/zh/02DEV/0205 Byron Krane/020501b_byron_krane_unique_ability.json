@@ -18,7 +18,7 @@
   {
    "eid": "e7609cc",
    "timing": "When",
-   "condition": "you take damage",
+   "condition": "你受到伤害",
    "effect": "Deplete a Mask",
    "text": "<p-b>当</p-b>你受到伤害时，消耗 1 个<i-sb>假面</i-sb>。",
    "background": "Gray Bar"

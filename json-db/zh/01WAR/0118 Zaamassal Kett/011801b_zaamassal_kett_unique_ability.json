@@ -18,7 +18,7 @@
   {
    "eid": "e3c0b68",
    "timing": "When",
-   "condition": "you are stunned",
+   "condition": "你被眩晕",
    "effect": "Become Tranquil",
    "text": "<p-b>当</p-b>你被眩晕时，变为平静。",
    "background": "Gray Bar"

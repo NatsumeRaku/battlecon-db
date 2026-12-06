@@ -14,7 +14,7 @@
   {
    "eid": "ed07f56",
    "timing": "End",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Regain 1 Gold",
    "text": "<g-b>结束， 命中 对手：</g-b> 回收 1 <i><i-sb>金币</i-sb></i>。"
   }

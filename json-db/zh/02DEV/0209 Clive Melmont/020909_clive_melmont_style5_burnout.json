@@ -24,7 +24,7 @@
   {
    "eid": "e47e9bd",
    "timing": "Hit",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Trash an active Module for +2 Power",
    "text": "<r-b>命中，可选：</r-b> 移除 1 个 生效 <i>模块</i>来<i-sb>+2 威力</i-sb>。",
    "optional": true

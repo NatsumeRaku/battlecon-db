@@ -18,7 +18,7 @@
   {
    "eid": "e26c1eb",
    "timing": "Start",
-   "condition": "Range 5",
+   "condition": "距离 5",
    "effect": "The Opponent cannot Advance or Retreat",
    "text": "对手不能前进或后退。"
   }

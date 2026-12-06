@@ -31,7 +31,7 @@
   {
    "eid": "e4d5641",
    "timing": "Hit",
-   "condition": "Range 3",
+   "condition": "距离 3",
    "effect": "Spend Mirror for +2 Power",
    "text": "<r-b>命中，距离 3：</r-b>支付<i-sb>镜</i-sb>来 <i-sb>+2 威力</i-sb>。"
   }

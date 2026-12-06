@@ -17,7 +17,7 @@
   {
    "eid": "e67ad63",
    "timing": "Reveal",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "+2 Guard",
    "text": "<gy-b>展示， 1+ 生效 使魔：</gy-b> <i-sb>+2 韧性</i-sb>。"
   },

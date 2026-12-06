@@ -24,7 +24,7 @@
   {
    "eid": "ee97be2",
    "timing": "Before",
-   "condition": "you were hit",
+   "condition": "你被命中",
    "effect": "This attack's Range becomes 1~6*",
    "text": "<bl-b>前置，你被命中：</bl-b>此次攻击的距离变为 1~6*。"
   }

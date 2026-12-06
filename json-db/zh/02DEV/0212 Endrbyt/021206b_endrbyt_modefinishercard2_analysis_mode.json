@@ -24,7 +24,7 @@
   {
    "eid": "ecf2ec8",
    "timing": "When",
-   "condition": "you take damage",
+   "condition": "你受到伤害",
    "effect": "Regain 1 Energy per damage taken",
    "text": "<p-b>当</p-b>你受到伤害时，每受到 1 伤害就回收<i-sb>1 能量</i-sb>。"
   }

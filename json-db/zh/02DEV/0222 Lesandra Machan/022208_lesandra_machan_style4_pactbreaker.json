@@ -17,7 +17,7 @@
   {
    "eid": "ef3ec87",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Spend 3 life for +3 Blood",
    "text": "<g-b>开始， 如此 不 投注 1 个 <i>使魔</i>：</g-b> 支付 3 生命 为 <i-sb>+3</i-sb>。"
   }

@@ -25,7 +25,7 @@
   {
    "eid": "ee9ae37",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Retreat 1-2",
    "text": "<g-b>开始，可选：</g-b>后退 1-2。",
    "optional": true

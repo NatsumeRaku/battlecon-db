@@ -24,7 +24,7 @@
   {
    "eid": "ecbb309",
    "timing": "Start",
-   "condition": "Range 1",
+   "condition": "距离 1",
    "effect": "Push 1-2",
    "text": "<g-b>开始，距离 1：</g-b>推动 1-2。"
   }

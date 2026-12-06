@@ -17,7 +17,7 @@
   {
    "eid": "e4765ca",
    "timing": "Reveal",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Armor 3",
    "text": "<g-b>展示，2+失效<i-sb>神器</i-sb>：</g-b><b>护甲 3</b>"
   },

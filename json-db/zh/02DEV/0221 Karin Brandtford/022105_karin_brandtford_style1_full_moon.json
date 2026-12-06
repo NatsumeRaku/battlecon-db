@@ -24,7 +24,7 @@
   {
    "eid": "e06f13f",
    "timing": "Start",
-   "condition": "[blank]",
+   "condition": "",
    "effect": "Teleport to Jager. If you did, place Jager in the space you left",
    "text": "<g-b>开始，可选：</g-b>瞬移至<i-sb>雅格</i-sb>处。若你如此做，将<i-sb>雅格</i-sb> 在 格 你 .",
    "optional": true

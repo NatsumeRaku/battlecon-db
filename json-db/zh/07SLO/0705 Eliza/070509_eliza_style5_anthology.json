@@ -17,7 +17,7 @@
   {
    "eid": "e54a3a8",
    "timing": "Whenever",
-   "condition": "you are hit",
+   "condition": "你被命中",
    "effect": "The Opponent chooses and deactivates a Genre",
    "text": "<p-b>当</p-b>你被命中时，对手选择并停用 1 个 <i-sb>流派</i-sb>。"
   },
