@@ -336,7 +336,7 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap.lang-en .sc-foot{text-transform:uppercase}
 /* ===== 终结技（全框）/ 招式（镜像）/ 专属能力 卡面 ===== */
 .face-badge-lb{position:absolute;z-index:7;display:flex;align-items:center;justify-content:center;
-  font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#ececec;font-size:3.3cqw;line-height:1}
+  font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#171512;font-size:3.1cqw;line-height:1}
 .style-card-wrap.sc-fin .sc-title{white-space:normal}
 .style-card-wrap.sc-base .sc-title{white-space:nowrap}
 /* UA：纸底 + 页脚条（参照 TTS 与白卡扫描件） */
@@ -1789,7 +1789,7 @@ function styleCardHtml(r, terms, zh, kind){
   });
   h+='</div>';
   if(fin){
-    const letter=/a$/.test(String(j.id||''))?'α':(/b$/.test(String(j.id||''))?'β':'1');
+    const letter=/b$/.test(String(j.id||''))?'β':'α';
     h+='<div class="face-badge-lb" style="left:'+scx(1341)+';top:'+scy(1853)+';width:'+scx(38)+';height:'+scy(39)+'">'+letter+'</div>';
   }
   h+=scBox('sc-foot',146,1972,400,33)+esc(fighter)+'</div>';
