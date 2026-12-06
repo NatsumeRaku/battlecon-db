@@ -1,0 +1,22 @@
+{
+ "id": "023518",
+ "name": "Lunar Ritual",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Give another Platform +5 Power if Velori is in your space. Otherwise, give another Platform +2 Power.",
+   "text": "<bl-b>After:</bl-b> Give another <i>Platform</i> <i-sb>+5 Power</i-sb> if Velori is in your space. Otherwise, give another <i>Platform</i> <i-sb>+2 Power</i-sb>.",
+   "eid": "e5bd5e6"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

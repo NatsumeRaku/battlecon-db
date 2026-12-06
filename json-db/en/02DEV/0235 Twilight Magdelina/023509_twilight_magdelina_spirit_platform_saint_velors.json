@@ -1,0 +1,25 @@
+{
+ "id": "023509",
+ "name": "Saint Velor’s",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Spirit",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "6<initiative>",
+  "guard": 0
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent’s range becomes N/A.",
+   "text": "<r-b>Hit:</r-b> The Opponent’s range becomes N/A.",
+   "eid": "e192300"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

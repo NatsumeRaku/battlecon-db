@@ -1,0 +1,29 @@
+{
+ "id": "023523",
+ "name": "Calamity",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": 4,
+  "power": 5
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Perform this attack immediately.",
+   "text": "<b>Break:</b> Perform this attack immediately.",
+   "eid": "e5f0f04"
+  },
+  {
+   "timing": "Before",
+   "condition": "Unbroken, Optional",
+   "effect": "Retreat 1.",
+   "text": "<bl-b>Before, Unbroken, Optional:</bl-b> Retreat 1.",
+   "eid": "ec85f66"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

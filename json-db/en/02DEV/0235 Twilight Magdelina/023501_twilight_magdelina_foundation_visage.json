@@ -1,0 +1,22 @@
+{
+ "id": "023501",
+ "name": "Visage",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~3",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1-2.",
+   "text": "<b>End, Optional:</b> Advance or Retreat 1–2.",
+   "eid": "e046102"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

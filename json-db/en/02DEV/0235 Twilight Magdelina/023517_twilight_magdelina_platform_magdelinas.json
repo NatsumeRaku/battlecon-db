@@ -1,0 +1,31 @@
+{
+ "id": "023517",
+ "name": "Magdelina’s",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "3<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "This attack has +1 Guard per Unbound Spirit.",
+   "text": "<g-b>Reveal:</g-b> This attack has <i-sb>+1 Guard</i-sb> per <i>Unbound Spirit</i>.",
+   "eid": "ec3cde3"
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1-2.",
+   "text": "<bl-b>After, Optional:</bl-b> Advance or Retreat 1–2.",
+   "eid": "e67aacb"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

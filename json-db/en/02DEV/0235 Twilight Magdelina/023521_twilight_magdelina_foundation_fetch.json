@@ -1,0 +1,29 @@
+{
+ "id": "023521",
+ "name": "Fetch",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Push or Pull any Opponent 1-4.",
+   "text": "<bl-b>Before:</bl-b> Push or Pull any Opponent 1–4.",
+   "eid": "e5530f4"
+  },
+  {
+   "timing": "Before",
+   "condition": "this Foundation is on a Spirit Platform, Optional",
+   "effect": "Flip this attack’s Platform to its Unbound side. Place that Spirit’s marker on any Opponent’s space and gain 1 Force (perform its attack in its usual Priority Order, unless that timing has already passed).",
+   "text": "<bl-b>Before, this Foundation is on a Spirit Platform, Optional:</bl-b> Flip this attack’s <i>Platform</i> to its <i>Unbound</i> side. Place that <i>Spirit</i>’s marker on any Opponent’s space and gain 1 <i-sb>Force</i-sb> (perform its attack in its usual Priority Order, unless that timing has already passed).",
+   "eid": "e19d139"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

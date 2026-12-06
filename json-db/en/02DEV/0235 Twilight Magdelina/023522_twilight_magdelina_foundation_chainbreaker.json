@@ -1,0 +1,29 @@
+{
+ "id": "023522",
+ "name": "Chainbreaker",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "this Foundation is on a Spirit Platform",
+   "effect": "Flip this attack’s Platform to its Unbound side. Place that Spirit’s marker at Range 0~1 from Magdelina. Then, perform its attack immediately.",
+   "text": "<b>Break, this Foundation is on a Spirit Platform:</b> Flip this attack’s <i>Platform</i> to its <i>Unbound</i> side. Place that <i>Spirit</i>’s marker at Range 0~1 from Magdelina. Then, perform its attack immediately.",
+   "eid": "e27c86d"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Gain 2 Force.",
+   "text": "<bl-b>After:</bl-b> Gain 2 <i-sb>Force</i-sb>.",
+   "eid": "ead4af5"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

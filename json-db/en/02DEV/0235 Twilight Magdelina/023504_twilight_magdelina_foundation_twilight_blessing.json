@@ -1,0 +1,22 @@
+{
+ "id": "023504",
+ "name": "Twilight Blessing",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "5~6",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain 2 life.",
+   "text": "<r-b>Hit:</r-b> Regain 2 life.",
+   "eid": "e13a928"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

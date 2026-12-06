@@ -1,0 +1,40 @@
+{
+ "id": "023502",
+ "name": "Bound Guardians",
+ "category": "Setup",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Activate a number of Spirit Platforms equal to the number of opposing fighters. Magdelina’s own Platform is always active and in play.",
+   "text": "<p-b>Setup:</p-b> Activate a number of <i>Spirit Platforms</i> equal to the number of opposing fighters. Magdelina’s own <i>Platform</i> is always active and in play.",
+   "eid": "e0b4f40"
+  },
+  {
+   "timing": "Ante",
+   "condition": "Limited",
+   "effect": "Trash 2 Force to remove a Spirit from the board and activate its Spirit Platform. You may immediately set a Foundation on that Spirit Platform.",
+   "text": "<o-b>Ante:</o-b> Trash 2 <i-sb>Force</i-sb> to remove a <i>Spirit</i> from the board and activate its <i>Spirit Platform</i>. You may immediately set a <i>Foundation</i> on that <i>Spirit Platform</i>.",
+   "eid": "e49b6f9"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "For each broken Spirit Platform attack, place that Spirit’s marker within Range 0~1 from Magdelina. Flip it to its Unbound Platform side.",
+   "text": "<b>End:</b> For each broken <i>Spirit Platform</i> attack, place that <i>Spirit</i>’s marker within Range 0~1 from Magdelina. Flip it to its <i>Unbound Platform</i> side.",
+   "eid": "eb608b9"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Magdelina cannot set Foundations on her Unbound Platforms. Unbound Platforms perform their attacks even if they don’t have a set Foundation.",
+   "text": "Magdelina cannot set <i>Foundations</i> on her <i>Unbound Platforms</i>. <i>Unbound Platforms</i> perform their attacks even if they don’t have a set <i>Foundation</i>.",
+   "eid": "e769cff"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

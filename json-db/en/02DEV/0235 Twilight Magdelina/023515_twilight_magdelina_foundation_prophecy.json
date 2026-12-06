@@ -1,0 +1,22 @@
+{
+ "id": "023515",
+ "name": "Prophecy",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": 1,
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~1 Range and +1 Power per broken attack.",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~1 Range</i-sb> and <i-sb>+1 Power</i-sb> per broken attack.",
+   "eid": "e91cc83"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

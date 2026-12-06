@@ -1,0 +1,38 @@
+{
+ "id": "023524",
+ "name": "Burning Wrath",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Unbound",
+ "stats": {
+  "range": "0~1",
+  "power": 1,
+  "priority": "3<initiative>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable",
+   "text": "<b>Unbreakable</b>",
+   "eid": "eb21c42"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack calculates Range from St. Kelbran’s Marker.",
+   "text": "This attack calculates Range from <i>St. Kelbran’s Marker</i>.",
+   "eid": "e446a21"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Magdelina gains Armor 3.",
+   "text": "<r-b>Hit:</r-b> Magdelina gains <b>Armor 3</b>.",
+   "eid": "e7c9971"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

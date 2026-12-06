@@ -1,0 +1,38 @@
+{
+ "id": "023514",
+ "name": "Sacred Chalice",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Unbound",
+ "stats": {
+  "range": "0~1",
+  "power": 2,
+  "priority": "3<initiative>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable",
+   "text": "<b>Unbreakable</b>",
+   "eid": "eb21c42"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack calculates Range from St. Velori’s Marker.",
+   "text": "This attack calculates Range from <i>St. Velori’s Marker</i>.",
+   "eid": "e5b9c0c"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent trashes 1 Force. Magdelina gains 1 Force.",
+   "text": "<r-b>Hit:</r-b> The Opponent trashes 1 <i-sb>Force</i-sb>. Magdelina gains 1 <i-sb>Force</i-sb>.",
+   "eid": "e97f93a"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

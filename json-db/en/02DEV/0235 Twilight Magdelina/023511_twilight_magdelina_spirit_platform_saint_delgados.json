@@ -1,0 +1,25 @@
+{
+ "id": "023511",
+ "name": "Saint Delgado’s",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Spirit",
+ "stats": {
+  "range": "+0~2",
+  "power": "+0",
+  "priority": "2<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Push or Pull 1-2.",
+   "text": "<r-b>Hit, Optional:</r-b> Push or Pull 1–2.",
+   "eid": "e4c54dd"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

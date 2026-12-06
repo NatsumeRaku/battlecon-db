@@ -1,0 +1,22 @@
+{
+ "id": "023520",
+ "name": "Invoke",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~3",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Recycle",
+   "condition": "this attack hit",
+   "effect": "Return this attack to your hand.",
+   "text": "<b>Recycle, this attack hit:</b> Return this attack to your hand.",
+   "eid": "edf2b7e"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "023505",
+ "name": "Soulbinding",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Chip 1. Remove a Spirit marker from the board and activate its Spirit Platform. Immediately set this Foundation face-down on that Platform if it has a Priority that is equal to or less than this attack.",
+   "text": "<bl-b>After:</bl-b> <b>Chip 1</b>. Remove a <i>Spirit</i> marker from the board and activate its <i>Spirit Platform</i>. Immediately set this <i>Foundation</i> face-down on that <i>Platform</i> if it has a Priority that is equal to or less than this attack.",
+   "eid": "e12e41e"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
