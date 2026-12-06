@@ -4,7 +4,7 @@
  "category": "Finisher",
  "series": "DEX",
  "series_full": "Devastation Expansion",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~4",
   "power": 2,
@@ -33,6 +33,6 @@
   "id": "060206"
  },
  "source": "Official Card (TTS Mod)",
- "alpha": "<star8-alpha>",
- "beta": "<star8-beta>"
+ "alpha": "<white-star8>",
+ "beta": "<gray-star8>"
 }

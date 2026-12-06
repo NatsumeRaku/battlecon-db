@@ -6,7 +6,7 @@
  "series": "DEX",
  "series_full": "Devastation Expansion",
  "series_full_zh": "因甸斯的毁灭扩展",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": 1,
   "power": 5,
@@ -28,6 +28,6 @@
   "id": "060207"
  },
  "source": "Official Card (TTS Mod)",
- "alpha": "<star8-alpha>",
- "beta": "<star8-beta>"
+ "alpha": "<white-star8>",
+ "beta": "<gray-star8>"
 }

@@ -6,7 +6,7 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": 5,
   "power": 8,
@@ -28,6 +28,6 @@
   "id": "070404b"
  },
  "source": "Official Card (TTS Mod)",
- "alpha": "<star8-alpha>",
- "beta": "<star8-beta>"
+ "alpha": "<white-star8>",
+ "beta": "<gray-star8>"
 }
