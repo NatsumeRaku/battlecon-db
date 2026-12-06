@@ -1017,6 +1017,7 @@ function addToCart(silent) {
   if (!edState) return false;
   const bar = $('#edBar');
   if (!bar) return false;
+  const source = '';
   const raw = bar.querySelector('textarea').value;
   if (!validEdText(raw)) return false;
   const core = stripWrapper(raw, edState.pre, edState.suf);
@@ -1031,6 +1032,7 @@ function addToCart(silent) {
   const reasonEl = bar.querySelector('.reason');
   CART.push({
     id: r.j.id, tree: 'zh', field: edState.key,
+    mode: ED_MODE, source: source,
     selected_old: edState.oldSel, selected_new: core,
     full_old: edState.fieldOld, full_new: fieldNew,
     reason: reasonEl ? reasonEl.value.trim() : '',
@@ -1072,7 +1074,7 @@ function renderCartPanel() {
   const editing = !auth.label || window.__cartEditAuthor;
   pnl.innerHTML = '<div class="ed-hd"><b>改动篮</b><span>' + CART.length + ' 条（跨卡保留）</span><button id="cartClose" type="button">收起</button></div>'
     + (CART.length
-      ? CART.map((it, i) => '<div class="ci"><button class="del" type="button" data-i="' + i + '">删除</button><b>' + esc(it.id) + '</b> · ' + esc(it.field)
+      ? CART.map((it, i) => '<div class="ci"><button class="del" type="button" data-i="' + i + '">删除</button><b>' + esc(it.id) + '</b> · ' + esc(it.field) + (it.mode === 'direct' ? ' · <span class="badge direct">直接修正</span>' : '')
         + '<div class="ci-t">' + esc(String(it.selected_old || '').slice(0, 70)) + ' → ' + esc(String(it.selected_new || '').slice(0, 70)) + '</div></div>').join('')
       : '<div class="ci-t">空。在卡片上点选一段文字，改好后点「加入改动」。</div>')
     + (editing
@@ -1115,19 +1117,29 @@ function submitCart() {
   if (errEl) errEl.textContent = '';
   const resetBtn = () => { if (btn) { btn.disabled = false; btn.textContent = '提交全部（' + CART.length + ' 条）'; } };
   if (btn) { btn.disabled = true; btn.textContent = '提交中…'; }
+  const hasDirect = CART.some(x => x.mode === 'direct');
+  if (hasDirect && CART.some(x => x.mode === 'direct' && !x.source)) {
+    const src = (prompt('source：官方规则书页码 / 实卡 / 用户口述（这批直接修正共用，只问一次）') || '').trim();
+    if (!src) { resetBtn(); return; }
+    CART.forEach(x => { if (x.mode === 'direct' && !x.source) x.source = src; });
+    saveCart();
+  }
+  const srcFirst = (CART.find(x => x.mode === 'direct') || {}).source || '';
   const payload = {
     type: 'battlecon-batch', version: 1,
+    mode: hasDirect ? 'direct' : 'suggestion',
     author: { kind: 'anon', label },
-    items: CART.map(x => ({
+    items: CART.map(x => Object.assign({
       id: x.id, tree: x.tree, field: x.field,
       selected_old: x.selected_old, selected_new: x.selected_new,
       full_old: x.full_old, full_new: x.full_new, reason: x.reason
-    })),
+    }, x.mode === 'direct' ? { mode: 'direct', source: x.source } : {})),
     created_at: new Date().toISOString(),
     page: location.href
   };
   if (email) payload.author.email = email;
-  const subject = '[BattleCON批量] ' + CART.length + ' 条 ' + CART[0].id + '…';
+  const subject = (hasDirect ? '[BattleCON批量·直接修正] ' : '[BattleCON批量] ') + CART.length + ' 条 ' + CART[0].id + '…';
+  if (hasDirect && srcFirst) payload.source = srcFirst;
   sugToast('正在提交…');
   fetch('https://formsubmit.co/ajax/3523628504@qq.com', {
     method: 'POST',
