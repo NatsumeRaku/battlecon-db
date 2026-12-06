@@ -15,18 +15,18 @@
  },
  "effects": [
   {
-   "eid": "ee91823",
+   "eid": "e00faa3",
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是对手<i-sb>中毒标记</i-sb>数的两倍。",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是对手<i-sb>中毒标记</i-sb>数的两倍。"
+   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是施加于对手的<i-sb>中毒指示物</i-sb>数的两倍。",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是施加于对手的<i-sb>中毒指示物</i-sb>数的两倍。"
   },
   {
-   "eid": "ebe1559",
+   "eid": "e027999",
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>移除对手的所有<i-sb>中毒标记</i-sb>。本牌不能被反击。",
-   "text": "<r-b>命中：</r-b>移除对手的所有<i-sb>中毒标记</i-sb>。本牌不能被反击。"
+   "effect": "<r-b>命中：</r-b>移除施加于对手的所有<i-sb>中毒指示物</i-sb>。本牌不能被反击。",
+   "text": "<r-b>命中：</r-b>移除施加于对手的所有<i-sb>中毒指示物</i-sb>。本牌不能被反击。"
   }
  ],
  "linked": {

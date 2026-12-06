@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e775cfe",
+   "eid": "e659e7c",
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>对手获得 <i-sb>2 个中毒标记</i-sb>。",
-   "text": "<r-b>命中：</r-b>对手获得 <i-sb>2 个中毒标记</i-sb>。"
+   "effect": "<r-b>命中：</r-b>将 2 个<i-sb>中毒指示物</i-sb>施加于对手（公开放在其斗士卡旁）。",
+   "text": "<r-b>命中：</r-b>将 2 个<i-sb>中毒指示物</i-sb>施加于对手（公开放在其斗士卡旁）。"
   }
  ],
  "source": "DIY"
