@@ -182,18 +182,23 @@
 0210,DEV,name_zh,Dragon Burman,巨龙伯尔曼,官方,待核,无台账行
 0210,DEV,title_zh,He Who Tests Heroes,试炼英雄者,官方,待核,无台账行
 021099,DEV,name_zh,Dragon Burman,巨龙伯尔曼,官方,待核,无台账行
-0211,DEV,full_name_zh,Eligor Larington,埃力格·拉灵顿,官方,已确认,实卡盒面与斗士卡：埃力格·拉灵顿
-0211,DEV,title_zh,Successor to Saint Kelbran,圣凯尔布兰的继任者,官方,已确认,实卡盒面：圣凯尔布兰的继任者（2026-12-07 照片核对）
-021100,DEV,name_zh,Eligor Larington,埃力格,官方,待核,无台账行
-021100,DEV,title_zh,SUCCESSOR TO SAINT KELBRAN,圣凯尔布兰的继任者,官方,待核,无台账行
-021101b,DEV,name_zh,Sword of Vengeance,报仇之刃,官方,已确认,实卡核对：UA 卡面标题『报仇之刃』（Vengeance=报仇；风格卡名『报复』是 Retribution，两词不同）
-021104,DEV,name_zh,Sweet Revenge,甜蜜的复仇,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
-021104b,DEV,name_zh,Sheet Lightning,斩雷,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
-021106,DEV,name_zh,Chained,链缠,官方,待核,无台账行
-021107,DEV,name_zh,Vengeful,雪恨,官方,待核,无台账行
-021108,DEV,name_zh,Counter,反攻,官方,待核,无台账行
-021109,DEV,name_zh,Martial,武技,官方,待核,无台账行
-021110,DEV,name_zh,Aegis,庇护,官方,待核,无台账行
+0211,DEV,full_name_zh,Eligor Larington,埃力格·拉灵顿,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+0211,DEV,name_zh,Eligor,埃力格,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+0211,DEV,title_zh,Successor to Saint Kelbran,圣凯尔布兰的继任者,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021100,DEV,name_zh,Eligor Larington,埃力格,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021100,DEV,title_zh,SUCCESSOR TO SAINT KELBRAN,圣凯尔布兰的继任者,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021101b,DEV,name_zh,Sword of Vengeance,报仇之刃,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021104,DEV,name_zh,Sweet Revenge,甜蜜的复仇,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021104b,DEV,name_zh,Sheet Lightning,斩雷,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021105,DEV,name_zh,Retribution,报复,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021106,DEV,name_zh,Chained,链缠,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021107,DEV,name_zh,Vengeful,雪恨,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021108,DEV,name_zh,Counter,反攻,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021109,DEV,name_zh,Martial,武技,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021110,DEV,name_zh,Aegis,庇护,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021180,DEV,name_zh,Lightning Struck,雷霆一击,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021198,DEV,name_zh,Vengeance,报仇,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+021199,DEV,name_zh,Eligor,埃力格,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
 0212,DEV,full_name_zh,Endrbyt,安德伯特,官方,待核,无台账行
 0212,DEV,name_zh,Endrbyt,安德伯特,官方,待核,无台账行
 0212,DEV,title_zh,The Collector,收藏家,官方,待核,无台账行
@@ -263,7 +268,7 @@
 021409,DEV,name_zh,Cascading,串联,官方,待核,无台账行
 021410,DEV,name_zh,Bladestorm,剑旋,官方,待核,无台账行
 021411,DEV,name_zh,Warp,翘曲,官方,待核,无台账行
-021412,DEV,name_zh,Duplicated,复制,官方,已改,同上
+021412,DEV,name_zh,Duplicated,二重,官方,已改,同上
 021498,DEV,name_zh,Clone,克隆,官方,待核,无台账行
 021499,DEV,name_zh,Gaspar,加斯帕,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 0215,DEV,name_zh,Gerard,杰拉德,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
@@ -513,22 +518,24 @@
 022910,DEV,name_zh,Shooter,开枪,官方,待核,无台账行
 022980,DEV,name_zh,Double Tap,双发快射,官方,待核,无台账行
 022999,DEV,name_zh,Ottavia,奥塔维亚,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
-0230,DEV,name_zh,Pendros,潘卓罗斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
-0230,DEV,title_zh,Wandering Druid,流浪德鲁伊,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
-023000,DEV,name_zh,Pendros Schalla,潘卓罗斯,官方,待核,无台账行
-023000,DEV,title_zh,WANDERING DRUID,流浪德鲁伊,官方,待核,无台账行
-023004,DEV,name_zh,Landslide Punch,崩山拳,官方,待核,无台账行
-023004b,DEV,name_zh,Continental Divide,地裂破,官方,待核,无台账行
-023005,DEV,name_zh,Tectonic,地构,官方,已确认,实卡核对；用户 2026-12-06 口头确认为官方译名
-023006,DEV,name_zh,Eco,生态,官方,待核,无台账行
-023007,DEV,name_zh,Wandering,流浪,官方,待核,无台账行
-023008,DEV,name_zh,Arboreal,树栖,官方,待核,无台账行
-023009,DEV,name_zh,Polymorphed,变形,官方,待核,无台账行
-023010,DEV,name_zh,Haymaker,强击,官方,待核,无台账行
-023095,DEV,name_zh,Earth Wall,大地之墙,官方,待核,无台账行
-023096,DEV,name_zh,Spring Breeze,春之薰风,官方,待核,无台账行
-023098,DEV,name_zh,Geyser,间歇喷泉,官方,待核,无台账行
-023099,DEV,name_zh,Pendros,潘卓罗斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0230,DEV,name_zh,Pendros,潘卓罗斯,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+0230,DEV,title_zh,Wandering Druid,流浪德鲁伊,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023000,DEV,name_zh,Pendros Schalla,潘卓罗斯,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023000,DEV,title_zh,WANDERING DRUID,流浪德鲁伊,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023001b,DEV,name_zh,Ecomancy,生态魔法,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023004,DEV,name_zh,Landslide Punch,崩山拳,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023004b,DEV,name_zh,Continental Divide,地裂破,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023005,DEV,name_zh,Tectonic,地构,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023006,DEV,name_zh,Eco,生态,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023007,DEV,name_zh,Wandering,流浪,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023008,DEV,name_zh,Arboreal,树栖,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023009,DEV,name_zh,Polymorphed,变形,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023010,DEV,name_zh,Haymaker,强击,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023095,DEV,name_zh,Earth Wall,大地之墙,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023096,DEV,name_zh,Spring Breeze,春之薰风,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023097,DEV,name_zh,Lightning Storm,闪电风暴,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023098,DEV,name_zh,Geyser,间歇喷泉,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
+023099,DEV,name_zh,Pendros,潘卓罗斯,官方,已确认,实卡逐字段核验（photo 2026-12-06/07）
 0232,DEV,name_zh,Runika,茹妮卡,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 0232,DEV,title_zh,Artificer Extraordinaire,非凡神匠,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 023200,DEV,name_zh,Runika Zenanen,茹妮卡,官方,待核,无台账行
