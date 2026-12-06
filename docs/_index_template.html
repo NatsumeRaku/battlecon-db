@@ -343,6 +343,8 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap .sc-foot{-webkit-text-stroke:0;text-shadow:none;letter-spacing:.02em}
 /* 白星角标（white-star8）：实卡是白底黑边，先提亮凑合 */
 .sc-ly.sc-crest-w{filter:brightness(2.1) saturate(.25) contrast(.92)}
+/* 角标（不含文本框水印）整体上移 10px */
+.sc-ly.sc-crest-ico{transform:translateY(-10px);z-index:21}
 .sc-sym{font-size:.5em;line-height:0;vertical-align:super;display:inline-block;transform:translateY(-.06em);margin-left:.05em}
 /* ===== 终结技（全框）/ 招式（镜像）/ 专属能力 卡面 ===== */
 .face-badge-lb{position:absolute;z-index:7;display:flex;align-items:center;justify-content:center;
@@ -1757,7 +1759,8 @@ function styleCardHtml(r, terms, zh, kind){
     +(fin?' sc-fin':'')+'" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card sc-card" style="background:#fff">';
   /* 牌框在最上层：风格=左半框（带左角标缺口）；招式/终结技=全框（四角圆角+底部黑栏） */
-  if(fin||base){ h+=im('full-frame.png',0,0,1504,2106,20); }
+  if(fin){ h+=im('full-frame.png',0,0,1504,2106,20); }
+  else if(base){ h+=im('right-frame.png',0,0,1504,2106,20); }
   else { h+=im('left-frame.png',0,0,1504,2106,20); }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
@@ -1778,8 +1781,8 @@ function styleCardHtml(r, terms, zh, kind){
   if(fin) h+='<div class="face-badge-bg" style="left:'+scx(1308)+';top:'+scy(1804)+';width:'+scx(83)+';height:'+scy(123)+'"></div>';
   /* 角标：风格在左上；招式换到右上（镜像位置）；终结技左右各一枚（全框） */
   const isWhiteCrest=/white-star8/.test(String(j.crest||''));
-  const crestImg=x=>'<img class="sc-ly'+(isWhiteCrest?' sc-crest-w':'')+'" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(x)+';top:'+scy(130)
-    +';width:'+scx(166)+';height:'+scy(167)+';z-index:8">';
+  const crestImg=x=>'<img class="sc-ly sc-crest-ico'+(isWhiteCrest?' sc-crest-w':'')+'" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(x)+';top:'+scy(130)
+    +';width:'+scx(166)+';height:'+scy(167)+';z-index:21">';
   h+=crestImg(base?1228:110);
   if(fin) h+=crestImg(1228);
   const tb=fin?[0,122,1504,150]:(base?[134,122,520,150]:(zh?[1010,122,420,150]:[420,122,1010,150]));
