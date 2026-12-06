@@ -14,7 +14,7 @@
  "fighting_styles": "Slugger",
  "special_mechanic": "Threat",
  "unique_ability": "Threat Level",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "以「威胁」指示物为核心：被命中会积攒威胁，开始阶段的效果按威胁数量结算。",
  "flavor": "「我绝不动摇。」",
  "component_list": [
   "020701b",

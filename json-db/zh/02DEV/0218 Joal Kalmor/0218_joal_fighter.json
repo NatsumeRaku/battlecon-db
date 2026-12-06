@@ -14,7 +14,7 @@
  "fighting_styles": "Brawler",
  "special_mechanic": "Stockpile",
  "unique_ability": "Weapon Master",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "全部专属招式放在「储备」区，每回合从其中选 7 张构成手牌。",
  "flavor": "[空白]",
  "component_list": [
   "021801b",

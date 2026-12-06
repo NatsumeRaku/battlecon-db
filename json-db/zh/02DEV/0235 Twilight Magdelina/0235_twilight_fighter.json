@@ -11,9 +11,6 @@
  "fighting_styles": "Boss",
  "special_mechanic": "Platform/Foundation/Break/Area-Attack/Unbreakable/Boss Armor/Spirit Platform/Unbound Platform/Unbound Spirit",
  "special_mechanic_zh": "束缚圣卫",
- "unique_ability": "[blank]",
- "unique_ability_zh": "[blank]",
- "mechanic_summary": "[blank]",
  "component_list": [
   "023598",
   "023599"

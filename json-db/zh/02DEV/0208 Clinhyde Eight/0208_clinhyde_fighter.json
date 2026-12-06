@@ -14,7 +14,7 @@
  "fighting_styles": "Disruptor",
  "special_mechanic": "Stim/Rush/Sustain",
  "unique_ability": "Powersuit",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "所有兴奋剂初始未激活；限定投注时激活一枚并触发其冲刺效果。",
  "flavor": "\"I can't stop here.\"",
  "component_list": [
   "020801b",

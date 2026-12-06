@@ -10,7 +10,7 @@
  "fighting_styles": "Brawler",
  "special_mechanic": "Path",
  "unique_ability": "The Six Paths",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "Starts with all seven Unique Bases and no Standard Bases; Base-name checks use those Unique Bases.",
  "component_list": [
   "021301b",
   "021304",

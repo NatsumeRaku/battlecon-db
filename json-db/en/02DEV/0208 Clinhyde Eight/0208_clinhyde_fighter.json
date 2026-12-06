@@ -10,7 +10,7 @@
  "fighting_styles": "Disruptor",
  "special_mechanic": "Stim/Rush/Sustain",
  "unique_ability": "Powersuit",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "All Stims begin inactive; at Limited Ante she activates one and triggers its Rush.",
  "flavor": "\"I can't stop here.\"",
  "component_list": [
   "020801b",

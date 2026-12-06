@@ -10,8 +10,7 @@
  "fighting_styles": "Tactician",
  "special_mechanic": "Puppet/Eris/Mephistopheles/Loki",
  "unique_ability": "Grand Play",
- "mechanic_summary": "[blank]",
- "flavor": "[blank]",
+ "mechanic_summary": "Commands three Puppets and teleports between them each beat.",
  "component_list": [
   "023401b",
   "023404",

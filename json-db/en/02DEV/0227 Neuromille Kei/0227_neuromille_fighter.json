@@ -10,8 +10,7 @@
  "fighting_styles": "Brawler",
  "special_mechanic": "Gel",
  "unique_ability": "Gelatinous Form",
- "mechanic_summary": "[blank]",
- "flavor": "[blank]",
+ "mechanic_summary": "All Gel starts in supply; multiple Gel may share a space, making a shifting field of tokens.",
  "component_list": [
   "022701b",
   "022704",

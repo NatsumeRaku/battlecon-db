@@ -14,7 +14,7 @@
  "fighting_styles": "Brawler",
  "special_mechanic": "Locked On/Target Lock",
  "unique_ability": "Target Lock",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "投注时设定锁定数字；对手的印刷速度与之相同即处于「锁定」，触发额外效果。",
  "component_list": [
   "022901b",
   "022904",

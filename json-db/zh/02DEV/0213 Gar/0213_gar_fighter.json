@@ -16,7 +16,7 @@
  "special_mechanic": "Path",
  "special_mechanic_zh": "六道",
  "unique_ability": "The Six Paths",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "以 7 张专属招式起手、没有标准招式；同名判定时以专属招式参与比较。",
  "component_list": [
   "021301b",
   "021304",

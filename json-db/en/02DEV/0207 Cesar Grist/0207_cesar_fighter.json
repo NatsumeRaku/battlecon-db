@@ -10,7 +10,7 @@
  "fighting_styles": "Slugger",
  "special_mechanic": "Threat",
  "unique_ability": "Threat Level",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "Uses Threat counters: taking hits builds Threat, and her Start effects scale with it.",
  "flavor": "\"I will not waver.\"",
  "component_list": [
   "020701b",

@@ -14,7 +14,7 @@
  "fighting_styles": "Tinkerer",
  "special_mechanic": "Module",
  "unique_ability": "Modular Systems",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "所有模块初始未激活；限定投注时激活一枚模块。",
  "flavor": "I can fix that!",
  "component_list": [
   "020901b",

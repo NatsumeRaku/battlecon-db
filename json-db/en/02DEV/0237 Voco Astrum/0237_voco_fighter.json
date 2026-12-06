@@ -10,8 +10,7 @@
  "fighting_styles": "Tactician",
  "special_mechanic": "Zombie/Chorus/Playing Solo",
  "unique_ability": "Everyone Together Now!",
- "mechanic_summary": "[blank]",
- "flavor": "[blank]",
+ "mechanic_summary": "Plays solo with Zombies drawn from her supply, spreading them across spaces as board presence.",
  "component_list": [
   "023701b",
   "023704",

@@ -14,7 +14,7 @@
  "fighting_styles": "Mage",
  "special_mechanic": "Magic/Chaos",
  "unique_ability": "Chaos Magic",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "「混沌」等于限定投注时支付的魔力与能量总数，招式按混沌值放大。",
  "component_list": [
   "022801b",
   "022806",

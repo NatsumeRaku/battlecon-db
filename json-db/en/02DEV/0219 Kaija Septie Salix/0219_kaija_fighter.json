@@ -10,7 +10,7 @@
  "fighting_styles": "Brawler",
  "special_mechanic": "Insect",
  "unique_ability": "Infestation",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "Controls Insects as a resource: they deplete when the Opponent moves past her and recover over time.",
  "component_list": [
   "021901b",
   "021904",

@@ -10,8 +10,7 @@
  "fighting_styles": "Brawler",
  "special_mechanic": "Stockpile",
  "unique_ability": "Weapon Master",
- "mechanic_summary": "[blank]",
- "flavor": "[blank]",
+ "mechanic_summary": "Keeps all Unique Bases in a Stockpile zone and forms a hand of seven from it each beat.",
  "component_list": [
   "021801b",
   "021804",

@@ -10,7 +10,7 @@
  "fighting_styles": "Tinkerer",
  "special_mechanic": "Module",
  "unique_ability": "Modular Systems",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "All Modules begin inactive; at Limited Ante he activates one Module.",
  "flavor": "I can fix that!",
  "component_list": [
   "020901b",

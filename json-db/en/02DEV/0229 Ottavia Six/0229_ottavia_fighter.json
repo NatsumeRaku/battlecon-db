@@ -10,7 +10,7 @@
  "fighting_styles": "Brawler",
  "special_mechanic": "Locked On/Target Lock",
  "unique_ability": "Target Lock",
- "mechanic_summary": "[blank]",
+ "mechanic_summary": "Sets a Target Lock at Ante; she is Locked On while the Opponent’s printed Priority matches it.",
  "component_list": [
   "022901b",
   "022904",
