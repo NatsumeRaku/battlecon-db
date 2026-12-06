@@ -254,23 +254,23 @@
 021315,DEV,name_zh,Eruption,破,官方,待核,无台账行
 021316,DEV,name_zh,Fire,射,官方,待核,无台账行
 021399,DEV,name_zh,Gar,伽尔,官方,待核,无台账行
-0214,DEV,name_zh,Gaspar,加斯帕,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
-0214,DEV,title_zh,DISCIPLE OF THE NAUGHT,终零之信徒,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
-021400,DEV,name_zh,Gaspar Geddon,加斯帕,官方,待核,无台账行
-021400,DEV,title_zh,DISCIPLE OF THE NAUGHT,终零之信徒,官方,待核,无台账行
-021401b,DEV,name_zh,Realities Lost,现实迷失,官方,待核,无台账行
-021404,DEV,name_zh,Inception,源始归一,官方,待核,无台账行
-021404b,DEV,name_zh,Blank Infinity,空白无限,官方,待核,无台账行
-021405,DEV,name_zh,Recursive,递归,官方,待核,无台账行
-021406,DEV,name_zh,Gordian,斩棘,官方,待核,无台账行
-021407,DEV,name_zh,Instanced,引证,官方,待核,无台账行
-021408,DEV,name_zh,Replicated,重复,官方,待核,无台账行
-021409,DEV,name_zh,Cascading,串联,官方,待核,无台账行
-021410,DEV,name_zh,Bladestorm,剑旋,官方,待核,无台账行
-021411,DEV,name_zh,Warp,翘曲,官方,待核,无台账行
-021412,DEV,name_zh,Duplicated,二重,官方,已改,同上
-021498,DEV,name_zh,Clone,克隆,官方,待核,无台账行
-021499,DEV,name_zh,Gaspar,加斯帕,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0214,DEV,name_zh,Gaspar,加斯帕,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+0214,DEV,title_zh,DISCIPLE OF THE NAUGHT,终零之信徒,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021400,DEV,name_zh,Gaspar Geddon,加斯帕,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021400,DEV,title_zh,DISCIPLE OF THE NAUGHT,终零之信徒,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021401b,DEV,name_zh,Realities Lost,现实迷失,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021404,DEV,name_zh,Inception,源始归一,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021404b,DEV,name_zh,Blank Infinity,空白无限,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021405,DEV,name_zh,Recursive,递归,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021406,DEV,name_zh,Gordian,斩棘,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021407,DEV,name_zh,Instanced,引证,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021408,DEV,name_zh,Replicated,重复,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021409,DEV,name_zh,Cascading,串联,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021410,DEV,name_zh,Bladestorm,剑旋,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021411,DEV,name_zh,Warp,翘曲,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021412,DEV,name_zh,Duplicated,二重,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021498,DEV,name_zh,Clone,克隆,官方,已确认,实卡逐字段核验（2026-12-07 照片）
+021499,DEV,name_zh,Gaspar,加斯帕,官方,已确认,实卡逐字段核验（2026-12-07 照片）
 0215,DEV,name_zh,Gerard,杰拉德,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 0215,DEV,title_zh,The Mercenary King,佣兵之王,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 021500,DEV,name_zh,Gerard Matranga,杰拉德,官方,待核,无台账行

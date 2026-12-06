@@ -7,6 +7,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "fighter": "Gaspar Geddon",
+ "full_name_zh": "加斯帕·戈顿",
  "title": "DISCIPLE OF THE NAUGHT",
  "title_zh": "终零之信徒",
  "level": "Advanced",
@@ -19,15 +20,15 @@
   "Combine forces with your mirror image to unleash mayhem on the battlefield!"
  ],
  "intro_zh": [
-  "加斯帕以克隆体协同作战，",
-  "它会自行攻击，如同多出的一名同伴。",
-  "借克隆体与自己连招、",
-  "包抄敌人，",
-  "用单人打不出的战术制造混乱。",
-  "与镜中的自己合力，让战场彻底失控！"
+  "加斯帕使用一个克隆作为额外的伙伴进行战斗，",
+  "克隆还能执行它自己的攻击。",
+  "借助克隆，加斯帕可以与自己共同展开连锁攻击、",
+  "侧翼袭击敌人，",
+  "并使出单独一名斗士无法施展的独特战术。",
+  "与你的镜像合力，在战场上掀起混乱吧！"
  ],
  "quote_on_box": "\"We will not all disappear.. but we will all be changed.\"",
- "quote_on_box_zh": "“我们不会全都消失……但我们都会改变。”",
+ "quote_on_box_zh": "“我们不会完全消失……但我们将会被完全改变。”",
  "kit_content": [],
  "source": "Official Card (Scan)"
 }

@@ -9,32 +9,32 @@
  "mechanic_summary": "Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.",
  "effects": [
   {
-   "eid": "e23aef4",
+   "eid": "e9a7c37",
    "timing": "Setup",
    "condition": "",
-   "effect": "Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar's kit does not include a Dodge Base.)",
-   "text": "<b>初始设置：</b>将<i-sb>克隆</i-sb>放置于竞技场最远的一格。二重处于失效状态。（加斯帕的套件不含闪避招式。）"
+   "effect": "初始设置：将克隆放置到战场的最远格。二重处于失效状态。（加斯帕的套件中不包含闪避，以翘曲替代。）",
+   "text": "<b>初始设置：</b>将<i-sb>克隆</i-sb>放置到战场的最远格。<i-sb>二重</i-sb>处于失效状态。（加斯帕的套件中不包含闪避，以<i-sb>翘曲</i-sb>替代。）"
   },
   {
-   "eid": "e7cf343",
+   "eid": "e318594",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "限定投注：激活二重，并将你手牌中的 1 张招式正面朝上放在其上。",
-   "text": "<o-b>限定投注：</o-b>激活二重，并将你手牌中的 1 张招式正面朝上放在其上。"
+   "effect": "投注：激活二重，并从你手中将 1 张招式面朝上放置在二重牌上。",
+   "text": "<o-b>投注：</o-b>激活<i-sb>二重</i-sb>，并从你手中将 1 张<i-sb>招式</i-sb>面朝上放置在<i-sb>二重</i-sb>牌上。"
   },
   {
-   "eid": "efe0253",
+   "eid": "e6dec88",
    "timing": "Reveal",
    "condition": "",
-   "effect": "展示，克隆位于未被占据的一格，二重：克隆成为友方斗士，执行你二重卡上的攻击组合。当克隆为斗士时，对手移动时将其视作立像，并可用攻击指定它。它可被眩晕，但没有生命且不能被消灭。当克隆为斗士时，它不被视为标记物。详见多人模式规则。",
-   "text": "<gy-b>展示，克隆位于未被占据的一格，二重：</gy-b><i-sb>克隆</i-sb>成为友方斗士，执行你二重卡上的攻击组合。当<i-sb>克隆</i-sb>为斗士时，对手移动时将其视作立像，并可用攻击指定它。它可被眩晕，但没有生命且不能被消灭。当<i-sb>克隆</i-sb>为斗士时，它不被视为标记物。详见多人模式规则。"
+   "effect": "展示，克隆位于未占据格，二重：克隆变为一名会结算你的二重牌上的攻击组合的友方斗士。克隆作为一名斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被消灭。更多信息请查看多人模式规则。",
+   "text": "<gy-b>展示，<i-sb>克隆</i-sb>位于未占据格，<i-sb>二重</i-sb>：</gy-b><i-sb>克隆</i-sb>变为一名会结算你的<i-sb>二重</i-sb>牌上的攻击组合的友方斗士。<i-sb>克隆</i-sb>作为一名斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被消灭。更多信息请查看多人模式规则。"
   },
   {
-   "eid": "e281c0b",
+   "eid": "e6d329b",
    "timing": "Recycle",
    "condition": "",
-   "effect": "循环，二重：弃置二重上的招式并使其失效。克隆由斗士变为标记物。",
-   "text": "<gy-b>循环，二重：</gy-b>弃置<i-sb>二重</i-sb>上的招式并使其失效。<i-sb>克隆</i-sb>由斗士变为标记物。"
+   "effect": "循环，二重：弃置二重上的招式，并停用二重。",
+   "text": "<gy-b>循环，<i-sb>二重</i-sb>：</gy-b>弃置<i-sb>二重</i-sb>上的招式，并停用<i-sb>二重</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"
