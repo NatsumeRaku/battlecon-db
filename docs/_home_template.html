@@ -189,7 +189,9 @@ function mech(f, byId, zh){
   }
   return '';
 }
-const VERIFIED=new Set(window.__VERIFIED__||[]);
+const VERIFIED_ALL=window.__VERIFIED__||{};
+const VERIFIED_ZH=new Set(VERIFIED_ALL.zh||(Array.isArray(VERIFIED_ALL)?VERIFIED_ALL:[]));
+const VERIFIED_EN=new Set(VERIFIED_ALL.en||[]);
 function tile(f, byId, zh, tree){
   const id = f.id||'';
   const tre = tree || (zh?'zh':'en');
@@ -205,7 +207,8 @@ function tile(f, byId, zh, tree){
     });
     if (ncs.length === 1) mid = ncs[0];
   }
-  const ver=VERIFIED.has(String(id).slice(0,4))?' verified':'';
+  const verSet=(tre==='en')?VERIFIED_EN:VERIFIED_ZH;
+  const ver=verSet.has(String(id).slice(0,4))?' verified':'';
   return '<a class="tile'+ver+'" data-nid="'+esc(id)+'" href="fighter.html?tree='+tre+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌总览"><div class="info">'
     +'<div class="hid">ID '+esc(id)+'</div>'
     +'<div class="hname">'+esc(name)+'</div>'

@@ -217,26 +217,32 @@ def inject_l10n(html, l10n):
 
 
 def load_verified():
-    """读 convention/斗士核验状态.json：列出「逐字段对照实卡核验过」的斗士 id。
+    """读 convention/斗士核验状态.json：按语言树分列「逐字段核验过」的斗士 id。
 
-    返回 {4位斗士id: {...}}；缺文件返回空表（页面不标绿，不影响构建）。
+    结构 {"zh": {...}, "en": {...}}：zh＝对照官方中文实卡，en＝对照 TTS 切片。
+    兼容旧版 {"verified": {...}}（视为 zh）。缺文件返回空表。
     """
     path = os.path.join(ROOT, 'convention', '斗士核验状态.json')
+    empty = {'zh': [], 'en': []}
     try:
         doc = json.load(open(path, encoding='utf-8-sig'))
     except FileNotFoundError:
-        return {}
+        return empty
     except Exception as e:
         print('!! 核验状态读取失败:', e)
-        return {}
-    return doc.get('verified') or {}
+        return empty
+    out = {'zh': sorted((doc.get('zh') or {}).keys()),
+           'en': sorted((doc.get('en') or {}).keys())}
+    if not out['zh'] and not out['en'] and doc.get('verified'):
+        out['zh'] = sorted(doc['verified'].keys())
+    return out
 
 
 def inject_verified(html, verified):
-    """把已核验斗士表注入 <head>（页面在 tile 上标深绿）。"""
-    if not verified:
+    """把分语言的已核验斗士表注入 <head>（页面在 tile 上标深绿）。"""
+    if not verified or not (verified.get('zh') or verified.get('en')):
         return html
-    script = '<script>window.__VERIFIED__=' + js_literal(sorted(verified.keys())) + ';</script>'
+    script = '<script>window.__VERIFIED__=' + js_literal(verified) + ';</script>'
     marker = '<head>'
     idx = html.find(marker)
     if idx < 0:
