@@ -17,9 +17,9 @@
   {
    "eid": "e3c9b3a",
    "timing": "Whenever",
-   "condition": "[blank]",
+   "condition": "当你离开不含僵尸的格时",
    "effect": "Place a Zombie in that space",
-   "text": "<p-b>每当</p-b> 你 1 个 格 该 不 1 个 <i-sb>1 丧尸</i-sb>， 放置 1 个 <i-sb>1 丧尸</i-sb> 在 该 格."
+   "text": "在该格放置 1 个<i-sb>僵尸</i-sb>。"
   },
   {
    "eid": "ebd3164",

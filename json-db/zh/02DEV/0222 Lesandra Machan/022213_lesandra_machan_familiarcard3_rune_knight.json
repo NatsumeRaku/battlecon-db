@@ -12,9 +12,9 @@
   {
    "eid": "e70516b",
    "timing": "Whenever",
-   "condition": "[blank]",
+   "condition": "当你被命中时",
    "effect": "Gain 2 Blood",
-   "text": "获得2鲜血。"
+   "text": "获得 2 鲜血。"
   },
   {
    "eid": "e045b59",

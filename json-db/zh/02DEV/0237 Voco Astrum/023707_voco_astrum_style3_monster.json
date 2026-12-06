@@ -17,16 +17,16 @@
   {
    "eid": "eb81cb7",
    "timing": "Whenever",
-   "condition": "[blank]",
+   "condition": "你被命中时",
    "effect": "Withdraw Zombies adjacent to the Opponent for Armor 1 each",
-   "text": "<p-b>每当</p-b> 你被命中时， 撤回 <i-sb>僵尸</i-sb>以获得<b>护甲 1</b> 每."
+   "text": "撤回与对手相邻的<i-sb>僵尸</i-sb>，每撤回 1 个获得<b>护甲 1</b>。"
   },
   {
    "eid": "effd048",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1. If you entered a space containing a Zombie, you may then Advance 2",
-   "text": "<bl-b>前置：</bl-b>前进 1。若你进入 1 个包含<i-sb>丧尸</i-sb>的格，你可以再前进 2。"
+   "text": "<bl-b>前置：</bl-b>前进 1。若你进入有<i-sb>僵尸</i-sb>的格，你可以再前进 2。"
   }
  ],
  "source": "Official Card (Scan)"

@@ -17,24 +17,23 @@
   {
    "eid": "e0dcbd3",
    "timing": "Whenever",
-   "condition": "[blank]",
+   "condition": "当你被命中，且雅格位于卡琳与对手之间时",
    "effect": "Armor 2 if Jager is between Karin and the Opponent",
-   "text": "当你被命中时，<b>护甲 2</b> 若 <i-sb>雅格</i-sb> 之间 与 对手."
+   "text": "<b>护甲 2</b>。"
   },
   {
    "eid": "e06f13f",
    "timing": "Start",
    "condition": "",
    "effect": "Teleport to Jager. If you did, place Jager in the space you left",
-   "text": "<g-b>开始，可选：</g-b>瞬移至<i-sb>雅格</i-sb>处。若你如此做，将<i-sb>雅格</i-sb> 在 格 你 .",
-   "optional": true
+   "text": "<g-b>开始，可选：</g-b>瞬移至<i-sb>雅格</i-sb>处。若你如此做，将<i-sb>雅格</i-sb>放置于你离开的格。"
   },
   {
    "eid": "e40cf9f",
    "timing": "Hit",
-   "condition": "",
+   "condition": "若雅格位于对手身后",
    "effect": "+2 Power if Jager is behind the Opponent",
-   "text": "<r-b>命中：</r-b> <i-sb>+2 威力</i-sb> 若 <i-sb>雅格</i-sb> 对手身后."
+   "text": "<i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

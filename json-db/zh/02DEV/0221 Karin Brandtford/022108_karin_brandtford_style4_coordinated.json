@@ -17,9 +17,9 @@
   {
    "eid": "e2b306a",
    "timing": "Whenever",
-   "condition": "[blank]",
+   "condition": "当对手进入雅格所在格时",
    "effect": "Chip 2, Armor 1, and stop the Opponent's movement",
-   "text": "当 对手 <i-sb>雅格</i-sb>'s 格， <b>削命 2</b>，<b>护甲 1</b>， 与 对手' ."
+   "text": "<b>削命 2</b>、<b>护甲 1</b>，并停止对手的移动。"
   }
  ],
  "source": "Official Card (Scan)"
