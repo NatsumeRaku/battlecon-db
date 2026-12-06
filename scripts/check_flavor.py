@@ -63,7 +63,7 @@ def pairs():
         yield rid, series, zh, en
 
 
-def check(zh, en):
+def check(zh, en, series=''):
     problems = []
     if not zh.strip():
         if en.strip():
@@ -72,6 +72,11 @@ def check(zh, en):
     m = EN_LEFT.search(zh)
     if m:
         problems.append(('F1 英文残留', m.group(0)))
+    # DEV 是官方中文实卡：中文由官方译文直接录入，不是我们翻的。
+    # 长度比（F2）、解释性括号（F3）、引号（F4）、省略号（F5）都是“我们译得对不对”的指标，
+    # 对官方译文没有意义，且会把官方合法用法误判成问题 —— 一律不查。
+    if series == 'DEV':
+        return problems
     zw, ec = len(CJK.findall(zh)), len(re.sub(r'\s', '', en))
     if en.strip() and ec >= 12:
         ratio = zw / float(ec)
@@ -96,8 +101,8 @@ def main():
     total = 0
     for rid, series, zh, en in pairs():
         total += 1
-        bucket = 'DEV待核' if series == 'DEV' else '可执行'
-        for kind, detail in check(zh, en):
+        bucket = 'DEV只查录入' if series == 'DEV' else '可执行'
+        for kind, detail in check(zh, en, series):
             rows.append({'id': rid, 'series': series, 'bucket': bucket,
                          'kind': kind, 'detail': detail, 'zh': zh[:80], 'en': en[:80]})
 
@@ -121,9 +126,9 @@ def main():
                 w.writerows(rows)
             print('（仓库外不可写，清单写到 %s）' % out)
 
-    dev = sum(1 for r in rows if r['bucket'] == 'DEV待核')
+    dev = sum(1 for r in rows if r['bucket'] == 'DEV只查录入')
     todo = len(rows) - dev
-    print('风味检查：%d 条（含未译）flavor，问题 %d 条（DEV待核 %d / 可执行 %d）'
+    print('风味检查：%d 条（含未译）flavor，问题 %d 条（DEV只查录入 %d / 可执行 %d）'
           % (total, len(rows), dev, todo))
     bc = Counter((r['bucket'], r['kind']) for r in rows)
     for (b, kind), n in sorted(bc.items()):
