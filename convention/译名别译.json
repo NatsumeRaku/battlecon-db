@@ -1,0 +1,2427 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-07T01:24:17+08:00",
+ "note": "站点「其他译法」数据：键与译名来源.json 一致，值为别译数组（仅收录差异项，不参与主值来源判定）",
+ "entries": {
+  "zh:010106:name_zh": [
+   {
+    "value": "机动",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010107:name_zh": [
+   {
+    "value": "电池",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010109:name_zh": [
+   {
+    "value": "钩爪",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010201b:name_zh": [
+   {
+    "value": "噩梦般的幻觉",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010204b:name_zh": [
+   {
+    "value": "观察者们",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010204:name_zh": [
+   {
+    "value": "心灵凝视",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010205:name_zh": [
+   {
+    "value": "深红",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010206:name_zh": [
+   {
+    "value": "盲眼",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010208:name_zh": [
+   {
+    "value": "紧张",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010209:name_zh": [
+   {
+    "value": "幻景",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010210:name_zh": [
+   {
+    "value": "凝视",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010301b:name_zh": [
+   {
+    "value": "渐入高潮",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010304b:name_zh": [
+   {
+    "value": "渐速奏鸣",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010304:name_zh": [
+   {
+    "value": "死亡交响曲",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010305:name_zh": [
+   {
+    "value": "骑枪术",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010306:name_zh": [
+   {
+    "value": "无生气",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010307:name_zh": [
+   {
+    "value": "黑暗世界",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010309:name_zh": [
+   {
+    "value": "虚幻",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010310:name_zh": [
+   {
+    "value": "致命一击",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010398:name_zh": [
+   {
+    "value": "渐入高潮",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010401b:name_zh": [
+   {
+    "value": "黑暗契约",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010404:name_zh": [
+   {
+    "value": "封契盖印",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010405:name_zh": [
+   {
+    "value": "黑暗之心",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010406:name_zh": [
+   {
+    "value": "坏死",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010409:name_zh": [
+   {
+    "value": "诅咒",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010501b:name_zh": [
+   {
+    "value": "风水武技",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010504b:name_zh": [
+   {
+    "value": "四系之风",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010505:name_zh": [
+   {
+    "value": "风水",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010507:name_zh": [
+   {
+    "value": "冥想",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010508:name_zh": [
+   {
+    "value": "专注",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010601b:name_zh": [
+   {
+    "value": "灾难之形",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010604b:name_zh": [
+   {
+    "value": "灭亡束缚链",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010605:name_zh": [
+   {
+    "value": "凯莉斯塔可通过风格牌点燃",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "点燃",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010606:name_zh": [
+   {
+    "value": "熔岩",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010607:name_zh": [
+   {
+    "value": "凯莉斯塔可通过风格牌闪耀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "闪耀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010608:name_zh": [
+   {
+    "value": "焦散",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010609:name_zh": [
+   {
+    "value": "炽热",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010610:name_zh": [
+   {
+    "value": "咒语",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010701b:name_zh": [
+   {
+    "value": "变换形态",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010804b:name_zh": [
+   {
+    "value": "位面穿梭",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010804:name_zh": [
+   {
+    "value": "维度放逐",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010807:name_zh": [
+   {
+    "value": "游击",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010809:name_zh": [
+   {
+    "value": "牵引",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010901b:name_zh": [
+   {
+    "value": "枯萎之触",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010904b:name_zh": [
+   {
+    "value": "生命之毒",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010906:name_zh": [
+   {
+    "value": "藤鞭",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010909:name_zh": [
+   {
+    "value": "归于自然",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:010910:name_zh": [
+   {
+    "value": "突刺",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011001b:name_zh": [
+   {
+    "value": "时间电池",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011004b:name_zh": [
+   {
+    "value": "滞时充能",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011004:name_zh": [
+   {
+    "value": "时间递归",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011005:name_zh": [
+   {
+    "value": "永恒",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011006:name_zh": [
+   {
+    "value": "虚晃",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011007:name_zh": [
+   {
+    "value": "编年史",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011009:name_zh": [
+   {
+    "value": "聚变",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011010:name_zh": [
+   {
+    "value": "闪光弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "闪现",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011101b:name_zh": [
+   {
+    "value": "神圣通灵",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011104b:name_zh": [
+   {
+    "value": "耀阳之魂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011107:name_zh": [
+   {
+    "value": "灵魂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011108:name_zh": [
+   {
+    "value": "女祭司的",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011198:name_zh": [
+   {
+    "value": "冥想",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011204b:name_zh": [
+   {
+    "value": "存世之魇",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011204:name_zh": [
+   {
+    "value": "千刀万剐",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011205:name_zh": [
+   {
+    "value": "致命",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011206:name_zh": [
+   {
+    "value": "惊魂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011207:name_zh": [
+   {
+    "value": "无情",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011208:name_zh": [
+   {
+    "value": "惧魔",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011209:name_zh": [
+   {
+    "value": "刺杀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011299:name_zh": [
+   {
+    "value": "弑君者贺卡奇",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0112:name_zh": [
+   {
+    "value": "弑君者贺卡奇",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011301b:name_zh": [
+   {
+    "value": "特制弹药",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011304b:name_zh": [
+   {
+    "value": "强力手榴弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011304:name_zh": [
+   {
+    "value": "完全自动模式",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011306:name_zh": [
+   {
+    "value": "交叉火力",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011307:name_zh": [
+   {
+    "value": "枪手的",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011308:name_zh": [
+   {
+    "value": "点射",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011309:name_zh": [
+   {
+    "value": "耍弄",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011310:name_zh": [
+   {
+    "value": "装弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "鲁奇优客的专属招式牌装弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011401b:name_zh": [
+   {
+    "value": "暗影之镜",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011404:name_zh": [
+   {
+    "value": "灵魂镜像",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011405:name_zh": [
+   {
+    "value": "共鸣",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011406:name_zh": [
+   {
+    "value": "破魂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011407:name_zh": [
+   {
+    "value": "否决",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011408:name_zh": [
+   {
+    "value": "驱逐",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011409:name_zh": [
+   {
+    "value": "无光之地",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011410:name_zh": [
+   {
+    "value": "柄击",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011501b:name_zh": [
+   {
+    "value": "全视之眼",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011504b:name_zh": [
+   {
+    "value": "斩断命运",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011504:name_zh": [
+   {
+    "value": "预知命运",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011505:name_zh": [
+   {
+    "value": "愚弄",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011506:name_zh": [
+   {
+    "value": "消失",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011507:name_zh": [
+   {
+    "value": "逼迫",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011508:name_zh": [
+   {
+    "value": "同步",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011509:name_zh": [
+   {
+    "value": "命运",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011601b:name_zh": [
+   {
+    "value": "潮汐纽带",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011604b:name_zh": [
+   {
+    "value": "守护者艾克山德津",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011607:name_zh": [
+   {
+    "value": "移情",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011701b:name_zh": [
+   {
+    "value": "神赐之速",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011704b:name_zh": [
+   {
+    "value": "死亡旅程",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011706:name_zh": [
+   {
+    "value": "圣骑士",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011708:name_zh": [
+   {
+    "value": "裁决",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011801b:name_zh": [
+   {
+    "value": "主观存在",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011804:name_zh": [
+   {
+    "value": "开启门径",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011806:name_zh": [
+   {
+    "value": "坚韧",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011807:name_zh": [
+   {
+    "value": "急速",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011808:name_zh": [
+   {
+    "value": "易变",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011809:name_zh": [
+   {
+    "value": "扭曲",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:011810:name_zh": [
+   {
+    "value": "事实改变",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030101b:name_zh": [
+   {
+    "value": "跗骨之影",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030104b:name_zh": [
+   {
+    "value": "本影之狱",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030104:name_zh": [
+   {
+    "value": "幽暗恐惧",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030105:name_zh": [
+   {
+    "value": "神秘莫测",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030106:name_zh": [
+   {
+    "value": "噩兆",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030107:name_zh": [
+   {
+    "value": "背后灵",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030108:name_zh": [
+   {
+    "value": "惊慌",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030109:name_zh": [
+   {
+    "value": "晦涩暗影",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030110:name_zh": [
+   {
+    "value": "恐惧",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030198:name_zh": [
+   {
+    "value": "无光之地",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030201b:name_zh": [
+   {
+    "value": "断咒者",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030204b:name_zh": [
+   {
+    "value": "邪火",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030206:name_zh": [
+   {
+    "value": "锻咒",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030298:name_zh": [
+   {
+    "value": "断咒者",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030301b:name_zh": [
+   {
+    "value": "寒冷拥抱",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030304b:name_zh": [
+   {
+    "value": "寒霜闪电",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030306:name_zh": [
+   {
+    "value": "寒霜",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030308:name_zh": [
+   {
+    "value": "冰牙",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030310:name_zh": [
+   {
+    "value": "十字架",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030404b:name_zh": [
+   {
+    "value": "银河究极阿塔茅斯光矛",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030404:name_zh": [
+   {
+    "value": "界限突破",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030406:name_zh": [
+   {
+    "value": "星界",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030500:name_zh": [
+   {
+    "value": "布兰德福特",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030501b:name_zh": [
+   {
+    "value": "招牌动作",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030504b:name_zh": [
+   {
+    "value": "狼之预兆",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030504:name_zh": [
+   {
+    "value": "猩红狩猎",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030505:name_zh": [
+   {
+    "value": "来势汹涌",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030506:name_zh": [
+   {
+    "value": "獠牙",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030507:name_zh": [
+   {
+    "value": "优雅",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030508:name_zh": [
+   {
+    "value": "跟踪",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030510:name_zh": [
+   {
+    "value": "片刀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030511:name_zh": [
+   {
+    "value": "雾中屠杀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030512:name_zh": [
+   {
+    "value": "狼牙赋格曲",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030513:name_zh": [
+   {
+    "value": "月牙爪击",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030601b:name_zh": [
+   {
+    "value": "炎之力",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030605:name_zh": [
+   {
+    "value": "战斗魔法的",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030608:name_zh": [
+   {
+    "value": "猛烈",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030698:name_zh": [
+   {
+    "value": "炎之力",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030701b:name_zh": [
+   {
+    "value": "全息投影",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030704b:name_zh": [
+   {
+    "value": "不稳定涡流",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030705:name_zh": [
+   {
+    "value": "银色",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030706:name_zh": [
+   {
+    "value": "空洞",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030707:name_zh": [
+   {
+    "value": "战术",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030708:name_zh": [
+   {
+    "value": "中心",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030709:name_zh": [
+   {
+    "value": "聚爆",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030801b:name_zh": [
+   {
+    "value": "不间断进化",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030804b:name_zh": [
+   {
+    "value": "钢铁屠宰场",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030804:name_zh": [
+   {
+    "value": "进化终点",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030805:name_zh": [
+   {
+    "value": "切片",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030806:name_zh": [
+   {
+    "value": "合金",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030807:name_zh": [
+   {
+    "value": "熔化",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030808:name_zh": [
+   {
+    "value": "回火",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030809:name_zh": [
+   {
+    "value": "液化",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030810:name_zh": [
+   {
+    "value": "鞭打",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030904b:name_zh": [
+   {
+    "value": "时光交错",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030904:name_zh": [
+   {
+    "value": "滞时巨幕",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030906:name_zh": [
+   {
+    "value": "时域",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030907:name_zh": [
+   {
+    "value": "非协调",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030908:name_zh": [
+   {
+    "value": "费解",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030909:name_zh": [
+   {
+    "value": "异常",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:030910:name_zh": [
+   {
+    "value": "时间弧",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031001b:name_zh": [
+   {
+    "value": "生命分流",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031004b:name_zh": [
+   {
+    "value": "刺骼疗法",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031004:name_zh": [
+   {
+    "value": "放血",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031005:name_zh": [
+   {
+    "value": "愧疚",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031007:name_zh": [
+   {
+    "value": "抽取",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031008:name_zh": [
+   {
+    "value": "剃刀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031009:name_zh": [
+   {
+    "value": "清除",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:031010:name_zh": [
+   {
+    "value": "血铸",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040101b:name_zh": [
+   {
+    "value": "损害管控",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040104b:name_zh": [
+   {
+    "value": "锁闭",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040105:name_zh": [
+   {
+    "value": "警戒",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040107:name_zh": [
+   {
+    "value": "偏折",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040108:name_zh": [
+   {
+    "value": "收容",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040109:name_zh": [
+   {
+    "value": "阻视",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040110:name_zh": [
+   {
+    "value": "防壁",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040199:name_zh": [
+   {
+    "value": "艾西拉",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0401:name_zh": [
+   {
+    "value": "艾西拉",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040201b:name_zh": [
+   {
+    "value": "色彩侵染",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040204b:name_zh": [
+   {
+    "value": "飞翔的马戏团",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040204:name_zh": [
+   {
+    "value": "皇帝的新装",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040205:name_zh": [
+   {
+    "value": "鲜红",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040206:name_zh": [
+   {
+    "value": "污痕",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040208:name_zh": [
+   {
+    "value": "扁平",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040209:name_zh": [
+   {
+    "value": "图画",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040210:name_zh": [
+   {
+    "value": "杀戮",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040301b:name_zh": [
+   {
+    "value": "涅槃",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040305:name_zh": [
+   {
+    "value": "灰烬风暴",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040306:name_zh": [
+   {
+    "value": "灰烬",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040307:name_zh": [
+   {
+    "value": "升空",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040308:name_zh": [
+   {
+    "value": "苍白",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040309:name_zh": [
+   {
+    "value": "腾空",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040311:name_zh": [
+   {
+    "value": "焚身",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040312:name_zh": [
+   {
+    "value": "余火",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040315:name_zh": [
+   {
+    "value": "危机",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040316:name_zh": [
+   {
+    "value": "双翼",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040317:name_zh": [
+   {
+    "value": "人类形态",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040399:name_zh": [
+   {
+    "value": "炎光",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0403:name_zh": [
+   {
+    "value": "炎光",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040401b:name_zh": [
+   {
+    "value": "酒狂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040404b:name_zh": [
+   {
+    "value": "极品醚",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040404:name_zh": [
+   {
+    "value": "品酒大师",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040406:name_zh": [
+   {
+    "value": "醉言",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040407:name_zh": [
+   {
+    "value": "寻衅",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040408:name_zh": [
+   {
+    "value": "趔趄",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040409:name_zh": [
+   {
+    "value": "酩酊",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040411:name_zh": [
+   {
+    "value": "禅意清茶",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040413:name_zh": [
+   {
+    "value": "佐辛·祖德",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040415:name_zh": [
+   {
+    "value": "乔木凉饮",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040499:name_zh": [
+   {
+    "value": "库尔",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0404:name_zh": [
+   {
+    "value": "库尔",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040501b:name_zh": [
+   {
+    "value": "退落之潮",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040504b:name_zh": [
+   {
+    "value": "青龙灼息",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040505:name_zh": [
+   {
+    "value": "咏哀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040506:name_zh": [
+   {
+    "value": "冰冻",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040507:name_zh": [
+   {
+    "value": "寒月",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040508:name_zh": [
+   {
+    "value": "谐振",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040509:name_zh": [
+   {
+    "value": "瀑流",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040599:name_zh": [
+   {
+    "value": "寒水",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040601b:name_zh": [
+   {
+    "value": "忍无可忍",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040604:name_zh": [
+   {
+    "value": "血如泉涌",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040605:name_zh": [
+   {
+    "value": "静止",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040606:name_zh": [
+   {
+    "value": "潜能",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040608:name_zh": [
+   {
+    "value": "灵动",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040609:name_zh": [
+   {
+    "value": "遥感",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040699:name_zh": [
+   {
+    "value": "摩根",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0406:name_zh": [
+   {
+    "value": "摩根",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040704b:name_zh": [
+   {
+    "value": "趁热速食",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040704:name_zh": [
+   {
+    "value": "利齿磨牙",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040706:name_zh": [
+   {
+    "value": "侵蚀",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040708:name_zh": [
+   {
+    "value": "锋利",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040709:name_zh": [
+   {
+    "value": "无厌",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040801b:name_zh": [
+   {
+    "value": "自吹自擂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040804:name_zh": [
+   {
+    "value": "高速气流",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040805:name_zh": [
+   {
+    "value": "绝赞",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040806:name_zh": [
+   {
+    "value": "光彩夺目的",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040807:name_zh": [
+   {
+    "value": "令人惊奇的",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040808:name_zh": [
+   {
+    "value": "史诗级",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040809:name_zh": [
+   {
+    "value": "多愁善感的",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040810:name_zh": [
+   {
+    "value": "民谣",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040899:name_zh": [
+   {
+    "value": "黑风",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0408:name_zh": [
+   {
+    "value": "黑风",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040901b:name_zh": [
+   {
+    "value": "大法师的法杖",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040904:name_zh": [
+   {
+    "value": "猎法导弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040905:name_zh": [
+   {
+    "value": "训导",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040907:name_zh": [
+   {
+    "value": "驱散",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:040910:name_zh": [
+   {
+    "value": "魔术",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041000:name_zh": [
+   {
+    "value": "奥布莱恩",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041001b:name_zh": [
+   {
+    "value": "台边击倒",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041004:name_zh": [
+   {
+    "value": "疼痛列车",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041005:name_zh": [
+   {
+    "value": "蓄力",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041006:name_zh": [
+   {
+    "value": "暴突",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041007:name_zh": [
+   {
+    "value": "越头",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041009:name_zh": [
+   {
+    "value": "危险",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041010:name_zh": [
+   {
+    "value": "擂台绳",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:041099:name_zh": [
+   {
+    "value": "沃德劳·奥布莱恩",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0410:name_zh": [
+   {
+    "value": "沃德劳·奥布莱恩",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050101b:name_zh": [
+   {
+    "value": "展翅飞翔",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050104b:name_zh": [
+   {
+    "value": "主角背景乐",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050105:name_zh": [
+   {
+    "value": "回旋",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050107:name_zh": [
+   {
+    "value": "跃空",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050108:name_zh": [
+   {
+    "value": "掠地",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050109:name_zh": [
+   {
+    "value": "乘风",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050111b:name_zh": [
+   {
+    "value": "飞越",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050299:name_zh": [
+   {
+    "value": "奥西亚明",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050399:name_zh": [
+   {
+    "value": "尼达拉",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050499:name_zh": [
+   {
+    "value": "乔吉茨",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050599:name_zh": [
+   {
+    "value": "史蒂文森",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0505:name_zh": [
+   {
+    "value": "史蒂文森",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050699:name_zh": [
+   {
+    "value": "欧麦凯",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0506:name_zh": [
+   {
+    "value": "欧麦凯",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050799:name_zh": [
+   {
+    "value": "特拉夏",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0507:name_zh": [
+   {
+    "value": "特拉夏",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050801b:name_zh": [
+   {
+    "value": "寒霜",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:051099:name_zh": [
+   {
+    "value": "特里斯蒂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0510:name_zh": [
+   {
+    "value": "特里斯蒂",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:060205:name_zh": [
+   {
+    "value": "闪光弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "闪现",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:060209:name_zh": [
+   {
+    "value": "柄击",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:060210:name_zh": [
+   {
+    "value": "咒语",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:060214:name_zh": [
+   {
+    "value": "突刺",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070101b:name_zh": [
+   {
+    "value": "毁灭",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "毁灭之相",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070104b:name_zh": [
+   {
+    "value": "黑暗斥恶",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070105:name_zh": [
+   {
+    "value": "致憎",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070107:name_zh": [
+   {
+    "value": "恐惧",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070109:name_zh": [
+   {
+    "value": "牵引",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070111:name_zh": [
+   {
+    "value": "毁灭",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "毁灭之相",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070112:name_zh": [
+   {
+    "value": "憎恨之相",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070113:name_zh": [
+   {
+    "value": "崩溃",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   },
+   {
+    "value": "崩溃之相",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070114:name_zh": [
+   {
+    "value": "死亡之相",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070604b:name_zh": [
+   {
+    "value": "四系之灾",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070606:name_zh": [
+   {
+    "value": "终极混乱",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070607:name_zh": [
+   {
+    "value": "纯粹邪恶",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070608:name_zh": [
+   {
+    "value": "狂怒黑暗",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070609:name_zh": [
+   {
+    "value": "原初",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070699:name_zh": [
+   {
+    "value": "魔光",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0706:name_zh": [
+   {
+    "value": "魔光",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070801b:name_zh": [
+   {
+    "value": "技术作战",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070804b:name_zh": [
+   {
+    "value": "机械炸弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070806:name_zh": [
+   {
+    "value": "电休克",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070807:name_zh": [
+   {
+    "value": "瞬时",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070808:name_zh": [
+   {
+    "value": "不驯",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070809:name_zh": [
+   {
+    "value": "工程化",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:070810:name_zh": [
+   {
+    "value": "再制造",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071001b:name_zh": [
+   {
+    "value": "战场之策",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071004b:name_zh": [
+   {
+    "value": "雷电之锤",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071004:name_zh": [
+   {
+    "value": "破敌之锤",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071005:name_zh": [
+   {
+    "value": "黄金",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071006:name_zh": [
+   {
+    "value": "皇室",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071008:name_zh": [
+   {
+    "value": "战士的",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071011:name_zh": [
+   {
+    "value": "发动进攻",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071012:name_zh": [
+   {
+    "value": "准备防守",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071099:name_zh": [
+   {
+    "value": "亚力锡安",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0710:name_zh": [
+   {
+    "value": "亚力锡安",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071201b:name_zh": [
+   {
+    "value": "卡牌之心",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071204b:name_zh": [
+   {
+    "value": "千种不幸",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071205:name_zh": [
+   {
+    "value": "业障",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071206:name_zh": [
+   {
+    "value": "融合",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071208:name_zh": [
+   {
+    "value": "数卜",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071209:name_zh": [
+   {
+    "value": "神秘",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071210:name_zh": [
+   {
+    "value": "辨读",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071211:name_zh": [
+   {
+    "value": "大侦探布雷特斯",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071213:name_zh": [
+   {
+    "value": "时之虫克拉斯创",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071214:name_zh": [
+   {
+    "value": "精怪名士洛托",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071215:name_zh": [
+   {
+    "value": "精艺大法师艾尔克",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071216:name_zh": [
+   {
+    "value": "守林人弗洛里安",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071218:name_zh": [
+   {
+    "value": "黑暗猎手维门奈",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071220:name_zh": [
+   {
+    "value": "不朽英雄马尔科姆",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071299:name_zh": [
+   {
+    "value": "谢哈尔",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:0712:name_zh": [
+   {
+    "value": "谢哈尔",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:071408:name_zh": [
+   {
+    "value": "速射弹",
+    "source": "社区",
+    "note": "知乎译文（zhuanlan 角色合集）"
+   }
+  ],
+  "zh:050612:name_zh": [
+   {
+    "value": "变招",
+    "source": "赤鸮",
+    "note": "赤鸮把 Switch 统一作「变招」，与 Force Style 类别撞名"
+   }
+  ],
+  "zh:071380:name_zh": [
+   {
+    "value": "报复",
+    "source": "赤鸮",
+    "note": "赤鸮把 Retribution 与 Vengeance 混用"
+   }
+  ]
+ }
+}

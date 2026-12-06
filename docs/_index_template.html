@@ -434,6 +434,12 @@ body.edit-mode .ed-seg .sym{user-select:none}
 .nsrc-dot.src-owl::before{background:#4a90ff}
 .nsrc-dot.src-community::before{background:#f59e0b}
 .nsrc-dot.src-draft::before{background:#9aa4b2}
+.nsrc-alt{font-size:12px;font-style:italic;font-weight:400;opacity:.85;margin-left:5px;vertical-align:2px}
+.nsrc-alt.src-community{color:#f59e0b}
+.nsrc-alt.src-owl{color:#4a90ff}
+.nsrc-alt.src-official{color:#3bbd57}
+.nsrc-alt.src-draft{color:#9aa4b2}
+body.hide-alt .nsrc-alt{display:none}
 .nsrc-dot.is-stale::before{background:#e0a800;box-shadow:0 0 0 1px rgba(0,0,0,.35),0 0 0 3px rgba(224,168,0,.18)}
 .nsrc-dot:hover::before{transform:scale(1.35)}
 .nsrc-dot:focus-visible{outline:2px solid var(--acc);outline-offset:0;border-radius:50%}
@@ -469,6 +475,8 @@ body.edit-mode .ed-seg .sym{user-select:none}
 .ed-src.src-community .sw{background:#f59e0b}
 .ed-src.src-draft .sw{background:#9aa4b2}
 #sugTog{width:auto;padding:0 9px;font-size:12px;color:var(--acc);border-color:var(--acc)}
+#altTog{width:auto;padding:0 9px;font-size:12px;white-space:nowrap}
+#altTog.on{color:var(--acc);border-color:var(--acc)}
 #directTog{width:auto;padding:0 9px;font-size:12px;white-space:nowrap;color:var(--hit);border-color:var(--hit)}
 /* 键盘焦点可见（不改变鼠标态外观） */
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -499,6 +507,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
   <button id="sugTog" class="ltog" title="提建议（点选卡片文字后生成 JSON）">建议</button>
   <button id="directTog" class="ltog" title="直接修正（点选文字，填 source 后提交）" style="color:var(--hit);border-color:var(--hit)">直接修正</button>
+  <button id="altTog" class="ltog" title="显示/隐藏社区等其他译法">其他译法</button>
   <input id="q" placeholder="搜索 id / 卡名 / 文本（空格分词 AND）">
   <select id="tree"><option value="">全部树</option><option value="en">en</option><option value="zh" selected>zh</option><option value="zh-diy">zh-diy</option></select>
   <span class="filters" id="filters">
@@ -1331,13 +1340,22 @@ function nsrcData() {
   const v = (typeof window !== 'undefined') ? window.__NSRC__ : null;
   return (v && v.byKey) ? v : { byKey: {}, entries: [], coverage: {} };
 }
+const ALT_SRC_CLS = { '社区': 'src-community', '赤鸮': 'src-owl', '官方': 'src-official', '拟定': 'src-draft' };
+function nsrcAlts(e) { return (e && Array.isArray(e.alt)) ? e.alt : []; }
+function altHtml(e) {
+  const a = nsrcAlts(e)[0];
+  if (!a) return '';
+  return '<span class="nsrc-alt ' + (ALT_SRC_CLS[a.source] || 'src-draft') + '" title="其他译法：' + esc(a.value) + '（' + esc(a.source || '') + '）">' + esc(a.value) + '</span>';
+}
 const NSRC_DRAFT = { source: '拟定', status: '默认（未登记）', note: '尚未登记来源，按拟定处理。', updatedAt: '' };
 function nsrcFor(tree, id, field) {
   const d = nsrcData();
-  const e = (d.byKey || {})[tree + ':' + id + ':' + field];
-  if (e) return e;
+  const key = tree + ':' + id + ':' + field;
+  const e = (d.byKey || {})[key];
+  const alt = (d.alts || {})[key];
+  if (e) return alt ? Object.assign({}, e, { alt }) : e;
   /* 中文树：未登记即默认拟定，补灰点；英文树不显示 */
-  return /^zh/.test(tree || '') ? NSRC_DRAFT : null;
+  return /^zh/.test(tree || '') ? Object.assign({}, NSRC_DRAFT, alt ? { alt } : {}) : null;
 }
 const nsrcCls = e => NSRC_SRC[e && e.source] || 'src-draft';
 const nsrcStatus = e => (e && e.stale) ? '值已改·待复核' : ((e && e.status) || '待核');
@@ -1357,6 +1375,7 @@ function nsrcRowsHtml(e) {
     + '<div class="nsrc-row"><span class="k">状态</span><span class="v">' + esc(nsrcStatus(e)) + '</span></div>'
     + '<div class="nsrc-row"><span class="k">字段</span><span class="v">' + esc(e.field || '') + '</span></div>'
     + (e.note ? '<div class="nsrc-row"><span class="k">依据</span><span class="v">' + esc(e.note) + '</span></div>' : '')
+    + nsrcAlts(e).map(a => '<div class="nsrc-row"><span class="k">其他译法</span><span class="v">' + esc(a.value) + ' <span class="nsrc-src ' + (ALT_SRC_CLS[a.source] || 'src-draft') + '"><i class="sw"></i>' + esc(a.source || '') + '</span>' + (a.note ? '<br><span class="dim">' + esc(a.note) + '</span>' : '') + '</span></div>').join('')
     + '<div class="nsrc-row"><span class="k">更新</span><span class="v">' + esc(nsrcDate(e)) + '</span></div>';
 }
 function showNsrcTip(e, anchor) {
@@ -1390,7 +1409,9 @@ function showNsrcSheet(e, anchor) {
 function openNsrc(e, anchor) {
   /* 未登记（拟定）条目没有 value，用所在元素文本兜底，浮层里才有译名可看 */
   if (!e.value && anchor && anchor.parentElement) {
-    e = Object.assign({}, e, { value: (anchor.parentElement.textContent || '').replace(/\s+/g, ' ').trim() });
+    const cl = anchor.parentElement.cloneNode(true);
+    cl.querySelectorAll('.nsrc-dot,.nsrc-alt,.en').forEach(n => n.remove());
+    e = Object.assign({}, e, { value: (cl.textContent || '').replace(/\s+/g, ' ').trim(), field: e.field || (anchor.getAttribute('data-edit-key') || '') });
   }
 
   hideSugBubble();
@@ -1418,6 +1439,14 @@ function makeNsrcDot(e) {
   }
   return b;
 }
+function makeAltSpan(e) {
+  const a = nsrcAlts(e)[0];
+  const s = document.createElement('span');
+  s.className = 'nsrc-alt ' + (ALT_SRC_CLS[a.source] || 'src-draft');
+  s.textContent = a.value;
+  s.title = '其他译法：' + a.value + '（' + (a.source || '') + (a.note ? ' · ' + a.note : '') + '）';
+  return s;
+}
 function decorateNsrc(root, r) {
   if (!root || !r) return;
   /* 模板模式 / emoji 模式下不显示来源圆点（用户要求） */
@@ -1440,6 +1469,7 @@ function decorateNsrc(root, r) {
     if (!e) return;
     const old = vc.querySelector('.nsrc-dot'); if (old) old.remove();
     vc.appendChild(makeNsrcDot(e));
+    if (nsrcAlts(e).length) vc.appendChild(makeAltSpan(e));
   });
   /* 2) 卡面上的名称/称号：塞进元素内部，圆点紧跟译名（不被 flex 挤到下一行） */
   root.querySelectorAll('.card-wrap [data-edit-key]').forEach(el => {
@@ -1450,8 +1480,14 @@ function decorateNsrc(root, r) {
     const old = el.querySelector('.nsrc-dot'); if (old) old.remove();
     /* 名字后面常跟块级英文副名（.en）：插到它前面，圆点才不会掉到下一行 */
     const en = el.querySelector('.en');
-    if (en) el.insertBefore(makeNsrcDot(e), en);
-    else el.appendChild(makeNsrcDot(e));
+    const alts = nsrcAlts(e);
+    if (en) {
+      el.insertBefore(makeNsrcDot(e), en);
+      if (alts.length) el.insertBefore(makeAltSpan(e), en);
+    } else {
+      el.appendChild(makeNsrcDot(e));
+      if (alts.length) el.appendChild(makeAltSpan(e));
+    }
   });
 }
 
@@ -2091,6 +2127,13 @@ function openEditHint(mode, msg) {
   hint.hidden = false; clearTimeout(hint._t); hint._t = setTimeout(() => { hint.hidden = true; }, 6000);
 }
 $('#sugTog').addEventListener('click', () => openEditHint('suggestion', '在卡片上点选要改的文字，改好后点「提交建议」'));
+let ALT_ON = localStorage.getItem('bcal_alt') !== '0';
+function applyAltState() {
+  document.body.classList.toggle('hide-alt', !ALT_ON);
+  const b = $('#altTog'); if (b) b.classList.toggle('on', ALT_ON);
+}
+(function initAlt(){ applyAltState(); })();
+$('#altTog').addEventListener('click', () => { ALT_ON = !ALT_ON; localStorage.setItem('bcal_alt', ALT_ON ? '1' : '0'); applyAltState(); });
 $('#directTog').addEventListener('click', () => openEditHint('direct', '在卡片上点选要改的文字，改好后点「提交直接修正」，并把收到的邮件转发给维护者'));
 $('#editTog').addEventListener('click', () => {
   EDIT = !EDIT; localStorage.setItem('bcedit', EDIT ? '1' : '0');

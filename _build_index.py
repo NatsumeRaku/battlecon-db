@@ -304,11 +304,22 @@ def load_ledger(recs):
             stale += 1
         entries.append(item)
         by_key[item['key']] = item
+    # 其他译法（站点展示用，不参与主值来源判定）
+    alt_path = os.path.join(ROOT, 'convention', '译名别译.json')
+    try:
+        alt_doc = json.load(open(alt_path, encoding='utf-8-sig'))
+        alts = alt_doc.get('entries') or {}
+    except Exception:
+        alts = {}
+    for k, arr in alts.items():
+        if k in by_key and isinstance(arr, list) and arr:
+            by_key[k]['alt'] = arr
     return {
         'version': 1,
         'entries': entries,
         'byKey': by_key,
-        'coverage': {'total': len(entries), 'stale': stale, 'orphan': orphan},
+        'coverage': {'total': len(entries), 'stale': stale, 'orphan': orphan, 'alt': len(alts)},
+        'alts': alts,
     }
 
 
