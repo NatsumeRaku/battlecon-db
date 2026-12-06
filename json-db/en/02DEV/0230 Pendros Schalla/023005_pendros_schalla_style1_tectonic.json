@@ -14,8 +14,8 @@
  "effects": [
   {
    "eid": "e84f5a0",
-   "timing": "Whenever",
-   "condition": "[blank]",
+   "timing": "",
+   "condition": "",
    "effect": "Avoid the attack",
    "text": "Whenever you would be hit by an opponent on a face-up <i>Environment</i>, avoid the attack."
   },

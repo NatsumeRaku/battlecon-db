@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "This Style's Maximum Range, Power, Priority, and Guard each copy the matching stat on the Opponent's Style, if it is higher",
-   "text": "<gy-b>展示：</gy-b>本风格的最大距离、威力、速度与韧性各自复制对手风格中对应的数值（若该数值更高）。"
+   "text": "<gy-b>展示：</gy-b>若对手风格的最大距离、威力、速度、韧性比本风格高，则本风格复制对手的对应数值。"
   },
   {
    "eid": "e5a0682",

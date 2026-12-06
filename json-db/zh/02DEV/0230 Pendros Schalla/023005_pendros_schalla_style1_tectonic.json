@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e84f5a0",
-   "timing": "Whenever",
-   "condition": "[blank]",
+   "eid": "ee6ab4a",
+   "timing": "",
+   "condition": "",
    "effect": "Avoid the attack",
-   "text": "每当正面朝上的<i>环境</i>上的对手将要命中你时，回避该攻击。"
+   "text": "回避位于面朝上的<i>环境</i>所在格的对手的攻击。"
   },
   {
    "eid": "ef53e44",
