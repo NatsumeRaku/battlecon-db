@@ -1,0 +1,605 @@
+﻿id,系列,字段,英文,中文,来源,状态,依据
+00030101,,name_zh,Strike,强袭,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030102,,name_zh,Drive,猛冲,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030103,,name_zh,Dodge,闪避,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030104,,name_zh,Grasp,抓投,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030105,,name_zh,Burst,轰击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030106,,name_zh,Shot,射击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030201,,name_zh,Counter,还击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030202,,name_zh,Force,强打,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030203,,name_zh,Parry,格挡,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030204,,name_zh,Spike,刺击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030205,,name_zh,Throw,掷投,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030206,,name_zh,Wave,发波,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030301,,name_zh,Crush,碎击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030302,,name_zh,Grip,攫取,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030303,,name_zh,Riposte,回击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030304,,name_zh,Slide,滑步,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030305,,name_zh,Blitz,闪击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030306,,name_zh,Bolt,魔弹,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030401,,name_zh,Breaker,崩击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030402,,name_zh,Rush,奔袭,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030403,,name_zh,Roll,翻滚,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030404,,name_zh,Slam,投撞,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030405,,name_zh,Blaster,暴击,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+00030406,,name_zh,Cannon,炮轰,官方,已确认,实卡录入官方译名（用户 2026-12-06 确认）
+0201,DEV,name_zh,Adjenna,阿德婕娜,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0201,DEV,title_zh,Queen of the Dragons,龙族女王,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020100,DEV,name_zh,Adjenna Callista,阿德婕娜,官方,待核,无台账行
+020100,DEV,title_zh,QUEEN OF THE DRAGONS,龙族女王,官方,待核,无台账行
+020101b,DEV,name_zh,Crystal Gaze,晶化凝视,官方,待核,无台账行
+020104,DEV,name_zh,Fossilize,冻晶,官方,待核,无台账行
+020104b,DEV,name_zh,Gaze of the Basilisk,蛇怪凝视,官方,待核,无台账行
+020105,DEV,name_zh,Beckoning,挑逗,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+020106,DEV,name_zh,Irresistible,迷魂,官方,待核,无台账行
+020107,DEV,name_zh,Alluring,诱惑,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+020108,DEV,name_zh,Arresting,夺目,官方,待核,无台账行
+020109,DEV,name_zh,Pacifying,抚慰,官方,待核,无台账行
+020110,DEV,name_zh,Gaze,凝视,官方,待核,无台账行
+020198,DEV,name_zh,Petrify,晶化,官方,待核,无台账行
+020199,DEV,name_zh,Adjenna,阿德婕娜,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0202,DEV,full_name_zh,Alexian XXXVII,亚历克希安三十七世,官方,待核,无台账行
+0202,DEV,name_zh,Alexian XXXVII,亚历克希安三十七世,官方,待核,无台账行
+0202,DEV,title_zh,Dynastic King of Jeffreys,杰弗里斯王朝之君,官方,待核,无台账行
+020201b,DEV,name_zh,Chivalry,骑士精神,官方,待核,无台账行
+020204,DEV,name_zh,Hail the King,君王万岁,官方,待核,无台账行
+020204b,DEV,name_zh,Empire Divider,帝国斩断,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+020205,DEV,name_zh,Mighty,威猛,官方,待核,无台账行
+020206,DEV,name_zh,Stalwart,坚定,官方,待核,无台账行
+020207,DEV,name_zh,Gestalt,全力,官方,官方来源,用户2026-12-03更正；DEV 译名改正来源按官方来源登记（原「完全」作废）
+020208,DEV,name_zh,Regal,王者,官方,待核,无台账行
+020209,DEV,name_zh,Steeled,钢铁,官方,待核,无台账行
+020210,DEV,name_zh,Divider,重斩,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+020298,DEV,name_zh,Chivalry,骑士精神,官方,待核,无台账行
+020299,DEV,name_zh,Alexian XXXVII,亚历克希安三十七世,官方,待核,无台账行
+0203,DEV,name_zh,Arec,艾瑞克,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0203,DEV,title_zh,Prodigal Sorcerer,浪子术士,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020300,DEV,name_zh,Arec Russel Zane,艾瑞克,官方,待核,无台账行
+020300,DEV,title_zh,PRODIGAL SORCERER,浪子术士,官方,待核,无台账行
+020301b,DEV,name_zh,Subtle Influence,潜移默化,官方,待核,无台账行
+020304,DEV,name_zh,Dominate Person,支配人类,官方,待核,无台账行
+020304b,DEV,name_zh,Uncanny Oblivion,诡奇湮灭,官方,待核,无台账行
+020305,DEV,name_zh,Manipulative,操纵,官方,待核,无台账行
+020306,DEV,name_zh,Returning,回返,官方,待核,无台账行
+020307,DEV,name_zh,Phantom,幻影,官方,待核,无台账行
+020308,DEV,name_zh,Perceptional,感知,官方,待核,无台账行
+020309,DEV,name_zh,Mirrored,镜影,官方,待核,无台账行
+020310,DEV,name_zh,Hex,恶咒,官方,待核,无台账行
+020380,DEV,name_zh,Mirror Image,镜中影像,官方,待核,无台账行
+020395,DEV,name_zh,Determination,决心,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020396,DEV,name_zh,Mercy,仁慈,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020397,DEV,name_zh,Hesitation,犹豫,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020398,DEV,name_zh,Fear,恐惧,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020399,DEV,name_zh,Arec,艾瑞克,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0204,DEV,name_zh,Aria,阿莉娅,官方,待核,无台账行
+0204,DEV,title_zh,Prototype Planestalker,机械位面行者原型,官方,待核,无台账行
+020400,DEV,name_zh,Aria,阿莉娅,官方,待核,无台账行
+020400,DEV,title_zh,PROTOTYPE PLANE STALKER,机械位面行者原型,官方,待核,无台账行
+020401b,DEV,name_zh,Support Droids,支援无人机,官方,待核,无台账行
+020404,DEV,name_zh,Laser Lattice,光栅,官方,待核,无台账行
+020404b,DEV,name_zh,Synchro Merge,同步融合,官方,待核,无台账行
+020405,DEV,name_zh,Catalyst,催化,官方,待核,无台账行
+020406,DEV,name_zh,Dimensional,维度,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+020407,DEV,name_zh,Photovoltaic,光电,官方,待核,无台账行
+020408,DEV,name_zh,Laser,镭射,官方,待核,无台账行
+020409,DEV,name_zh,Ionic,离子,官方,待核,无台账行
+020410,DEV,name_zh,Reconfiguration,重组,官方,待核,无台账行
+020480,DEV,name_zh,Synchro Power,能量同步,官方,待核,无台账行
+020496,DEV,name_zh,Turret,防卫塔,官方,待核,无台账行
+020497,DEV,name_zh,Magnetron,磁控管,官方,待核,无台账行
+020498,DEV,name_zh,Dampener,阻尼器,官方,待核,无台账行
+020499,DEV,name_zh,Aria,阿莉娅,官方,待核,无台账行
+0205,DEV,name_zh,Byron,拜伦,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0205,DEV,title_zh,The Immortal Bound,不朽束缚,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020500,DEV,name_zh,Byron Krane,拜伦,官方,待核,无台账行
+020500,DEV,title_zh,THE IMMORTAL BOUND,不朽束缚,官方,待核,无台账行
+020501b,DEV,name_zh,Soulbound Mask,缚魂假面,官方,待核,无台账行
+020504,DEV,name_zh,Soul Trap,灵魂陷阱,官方,待核,无台账行
+020504b,DEV,name_zh,Soul Gate,灵魂之门,官方,待核,无台账行
+020505,DEV,name_zh,Faceless,无面,官方,待核,无台账行
+020506,DEV,name_zh,Heartless,无心,官方,待核,无台账行
+020507,DEV,name_zh,Soulless,无魂,官方,待核,无台账行
+020508,DEV,name_zh,Deathless,无死,官方,待核,无台账行
+020509,DEV,name_zh,Breathless,无息,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+020510,DEV,name_zh,Smoke,烟幕,官方,待核,无台账行
+020580,DEV,name_zh,Faceless Shadow,无面之影,官方,待核,无台账行
+020598,DEV,name_zh,Mask,假面,官方,待核,无台账行
+020599,DEV,name_zh,Byron,拜伦,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0206,DEV,name_zh,Cairngort,凯恩戈特,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0206,DEV,title_zh,Overlord of Gesselheim,盖瑟海姆帝王,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020600,DEV,name_zh,Cairngort Rexan,凯恩戈特,官方,待核,无台账行
+020600,DEV,title_zh,OVERLORD OFGESSELHEIM,盖瑟海姆帝王,官方,待核,无台账行
+020604,DEV,name_zh,Zero Hour,零时,官方,待核,无台账行
+020604b,DEV,name_zh,Black Eclipse,漆黑星蚀,官方,待核,无台账行
+020606,DEV,name_zh,Vanglorious,自负,官方,待核,无台账行
+020607,DEV,name_zh,Unyielding,不屈,官方,待核,无台账行
+020608,DEV,name_zh,Devastating,肃清,官方,待核,无台账行
+020609,DEV,name_zh,Enervating,削弱,官方,待核,无台账行
+020610,DEV,name_zh,Malediction,咒言,官方,待核,无台账行
+020680,DEV,name_zh,Eclipsed,晦蚀,官方,待核,无台账行
+020698,DEV,name_zh,Curse,诅咒,官方,待核,无台账行
+020699,DEV,name_zh,Cairngort,凯恩戈特,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0207,DEV,name_zh,Cesar,塞萨尔,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0207,DEV,title_zh,Reliquary Hunter,圣柜猎人,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020700,DEV,name_zh,Cesar Grist,塞萨尔,官方,待核,无台账行
+020700,DEV,title_zh,RELIQUARY HUNTER,圣柜猎人,官方,待核,无台账行
+020701b,DEV,name_zh,Threat Level,威胁等级,官方,待核,无台账行
+020704,DEV,name_zh,Endless Vigil,无尽守夜,官方,待核,无台账行
+020704b,DEV,name_zh,Level 4 Protocol,等级4协议,官方,待核,无台账行
+020705,DEV,name_zh,Bulwark,堡垒,官方,待核,无台账行
+020706,DEV,name_zh,Fueled,推进,官方,待核,无台账行
+020707,DEV,name_zh,Phalanx,方阵,官方,待核,无台账行
+020708,DEV,name_zh,Unstoppable,无阻,官方,待核,无台账行
+020709,DEV,name_zh,Inevitable,必然,官方,待核,无台账行
+020710,DEV,name_zh,Suppression,压制,官方,待核,无台账行
+020711,DEV,name_zh,Unkillable,不死,官方,待核,无台账行
+020711b,DEV,name_zh,In Danger,垂危,官方,待核,无台账行
+020780,DEV,name_zh,Inevitability,势不可挡,官方,待核,无台账行
+020781,DEV,name_zh,Unending Vigil,不休守夜,官方,待核,无台账行
+020798,DEV,name_zh,Threat,威胁,官方,待核,无台账行
+020799,DEV,name_zh,Cesar,塞萨尔,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0208,DEV,name_zh,Clinhyde,克林海德,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0208,DEV,title_zh,Special Operative,特工,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020800,DEV,name_zh,Clinhyde Eight,克林海德,官方,待核,无台账行
+020800,DEV,title_zh,SPECIAL OPERATIVE,特工,官方,待核,无台账行
+020801b,DEV,name_zh,Powersuit,强化服,官方,待核,无台账行
+020804,DEV,name_zh,Vital Silver Infusion,活化银注射,官方,待核,无台账行
+020804b,DEV,name_zh,Ritherwhyte Infusion,瑞泽怀特注射,官方,待核,无台账行
+020805,DEV,name_zh,Gravity,引力,官方,待核,无台账行
+020806,DEV,name_zh,Shock,震撼,官方,待核,无台账行
+020807,DEV,name_zh,Toxic,激毒,官方,待核,无台账行
+020808,DEV,name_zh,Diffusion,弥散,官方,待核,无台账行
+020809,DEV,name_zh,Phase,相位,官方,待核,无台账行
+020810,DEV,name_zh,Frenzy,狂暴,官方,待核,无台账行
+020811,DEV,name_zh,Crozma Infusion,克里斯玛注射,官方,已改,同上（空格统一：受到 <b>削命 1</b>→受到<b>削命 1</b>）
+020812,DEV,name_zh,Ehrlite Infusion,欧莱特注射,官方,已改,同上
+020813,DEV,name_zh,Hylatine Infusion,海拉汀注射,官方,已改,同上
+020880,DEV,name_zh,Ritherwyte Rush,瑞泽怀特急涌,官方,待核,无台账行
+020881,DEV,name_zh,Vital Silver Rush,活化银急涌,官方,待核,无台账行
+020899,DEV,name_zh,Clinhyde,克林海德,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0209,DEV,name_zh,Clive,克莱夫,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0209,DEV,title_zh,The Hero's Apprentice,英雄的学徒,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+020900,DEV,name_zh,Clive Melmont,克莱夫,官方,待核,无台账行
+020900,DEV,title_zh,THE HERO'S APPRENTICE,英雄的学徒,官方,待核,无台账行
+020901b,DEV,name_zh,Modular Systems,模块化系统,官方,待核,无台账行
+020904,DEV,name_zh,System Reset,系统复位,官方,待核,无台账行
+020904b,DEV,name_zh,System Shock,系统震荡,官方,待核,无台账行
+020905,DEV,name_zh,Megaton,兆吨,官方,待核,无台账行
+020906,DEV,name_zh,Leaping,跳跃,官方,待核,无台账行
+020907,DEV,name_zh,Upgradeable,升级,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+020908,DEV,name_zh,Rocket Boots,火箭靴,官方,待核,无台账行
+020909,DEV,name_zh,Burnout,耗竭,官方,待核,无台账行
+020910,DEV,name_zh,Wrench,撤销,官方,待核,无台账行
+020911,DEV,name_zh,Extending Arms,延展手臂,官方,待核,无台账行
+020912,DEV,name_zh,Synapse Boost,突触强化,官方,待核,无台账行
+020913,DEV,name_zh,Atomic Reactor,原子反应炉,官方,待核,无台账行
+020914,DEV,name_zh,Barrier Chip,屏障芯片,官方,待核,无台账行
+020915,DEV,name_zh,Rocket,火箭,官方,待核,无台账行
+020916,DEV,name_zh,Force Gloves,力场手套,官方,待核,无台账行
+020917,DEV,name_zh,Afterburner,加力燃烧室,官方,待核,无台账行
+020918,DEV,name_zh,Auto-Repair,自动修复,官方,待核,无台账行
+020999,DEV,name_zh,Clive,克莱夫,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0210,DEV,name_zh,Dragon Burman,巨龙伯尔曼,官方,待核,无台账行
+0210,DEV,title_zh,He Who Tests Heroes,试炼英雄者,官方,待核,无台账行
+021099,DEV,name_zh,Dragon Burman,巨龙伯尔曼,官方,待核,无台账行
+021100,DEV,name_zh,Eligor Larington,埃力格,官方,待核,无台账行
+021100,DEV,title_zh,SUCCESSOR TO SAINT KELBRAN,圣凯尔布兰的继任者,官方,待核,无台账行
+021101b,DEV,name_zh,[blank],报仇之刃,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源
+021104,DEV,name_zh,Sweet Revenge,甜蜜的复仇,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+021104b,DEV,name_zh,Sheet Lightning,斩雷,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+021106,DEV,name_zh,Chained,链缠,官方,待核,无台账行
+021107,DEV,name_zh,Vengeful,雪恨,官方,待核,无台账行
+021108,DEV,name_zh,Counter,反攻,官方,待核,无台账行
+021109,DEV,name_zh,Martial,武技,官方,待核,无台账行
+021110,DEV,name_zh,Aegis,庇护,官方,待核,无台账行
+0212,DEV,full_name_zh,Endrbyt,安德伯特,官方,待核,无台账行
+0212,DEV,name_zh,Endrbyt,安德伯特,官方,待核,无台账行
+0212,DEV,title_zh,The Collector,收藏家,官方,待核,无台账行
+021200,DEV,name_zh,Endrbyt,安德伯特,官方,待核,无台账行
+021200,DEV,title_zh,THE COLLECTOR,收藏家,官方,待核,无台账行
+021201b,DEV,name_zh,[blank],循环,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+021205,DEV,name_zh,Break,击破,官方,待核,无台账行
+021205b,DEV,name_zh,Acquisition Mode,获取模式,官方,待核,无台账行
+021206,DEV,name_zh,Vanish,隐没,官方,待核,无台账行
+021206b,DEV,name_zh,Analysis Mode,分析模式,官方,待核,无台账行
+021207,DEV,name_zh,Equilibrium,均衡,官方,待核,无台账行
+021207b,DEV,name_zh,Balance Mode,平衡模式,官方,待核,无台账行
+021208,DEV,name_zh,Expel,排除,官方,待核,无台账行
+021208b,DEV,name_zh,Reactor Mode,反应炉模式,官方,待核,无台账行
+021209,DEV,name_zh,Dispel,消除,官方,待核,无台账行
+021209b,DEV,name_zh,Lockdown Mode,封锁模式,官方,待核,无台账行
+021210,DEV,name_zh,Displacement,位移,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021211,DEV,name_zh,Capturing,捕捉,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021212,DEV,name_zh,Collection,收集,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021213,DEV,name_zh,Dispersal,吸收,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021214,DEV,name_zh,Sonic,音爆,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021215,DEV,name_zh,Levitation,悬浮,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021216,DEV,name_zh,Seizing,捆缚,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021217,DEV,name_zh,Fortified,稳固,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021218,DEV,name_zh,Forceful,强力,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021219,DEV,name_zh,Terrifying,惊骇,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021220,DEV,name_zh,Endrbyt's Switch,安德伯特的变招,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021221,DEV,name_zh,Vent,排放,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021222,DEV,name_zh,Slice,切割,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021223,DEV,name_zh,Leap,跃击,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021224,DEV,name_zh,Buster,死光,官方,官方来源,用户2026-12-03裁定/确认 Endrbyt 风格与独有招式译名
+021280,DEV,name_zh,Dispelling Error,正在消错中,官方,待核,无台账行
+021298,DEV,name_zh,Energy,能源,官方,待核,无台账行
+021299,DEV,name_zh,Endrbyt,安德伯特,官方,待核,无台账行
+0213,DEV,full_name_zh,Gar,伽尔,官方,待核,无台账行
+0213,DEV,name_zh,Gar,伽尔,官方,待核,无台账行
+0213,DEV,title_zh,[blank],六道引路人,官方,待核,无台账行
+021300,DEV,name_zh,Gar,伽尔,官方,待核,无台账行
+021300,DEV,title_zh,GUIDE TO THE SIXPATHS,六道引路人,官方,待核,无台账行
+021301b,DEV,name_zh,The Six Paths,六道,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021304,DEV,name_zh,Trailblazer,开道,官方,待核,无台账行
+021304b,DEV,name_zh,Six Paths' Backstep,六道·返身,官方,待核,无台账行
+021305,DEV,name_zh,Grasping Darkness,驭暗,官方,待核,无台账行
+021306,DEV,name_zh,Driving Rain,驾雨,官方,待核,无台账行
+021307,DEV,name_zh,Blazing Sun,燃阳,官方,待核,无台账行
+021308,DEV,name_zh,Clear Sky,净空,官方,待核,无台账行
+021309,DEV,name_zh,Freezing Blizzard,冻雪,官方,待核,无台账行
+021310,DEV,name_zh,Path,道,官方,待核,无台账行
+021311,DEV,name_zh,Smash,击,官方,待核,无台账行
+021312,DEV,name_zh,Lunge,袭,官方,待核,无台账行
+021313,DEV,name_zh,Step,步,官方,待核,无台账行
+021314,DEV,name_zh,Hurl,擒,官方,待核,无台账行
+021315,DEV,name_zh,Eruption,破,官方,待核,无台账行
+021316,DEV,name_zh,Fire,射,官方,待核,无台账行
+021399,DEV,name_zh,Gar,伽尔,官方,待核,无台账行
+0214,DEV,name_zh,Gaspar,加斯帕,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0214,DEV,title_zh,DISCIPLE OF THE NAUGHT,终零之信徒,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021400,DEV,name_zh,Gaspar Geddon,加斯帕,官方,待核,无台账行
+021400,DEV,title_zh,DISCIPLE OF THE NAUGHT,终零之信徒,官方,待核,无台账行
+021401b,DEV,name_zh,Realities Lost,现实迷失,官方,待核,无台账行
+021404,DEV,name_zh,Inception,源始归一,官方,待核,无台账行
+021404b,DEV,name_zh,Blank Infinity,空白无限,官方,待核,无台账行
+021405,DEV,name_zh,Recursive,递归,官方,待核,无台账行
+021406,DEV,name_zh,Gordian,斩棘,官方,待核,无台账行
+021407,DEV,name_zh,Instanced,引证,官方,待核,无台账行
+021408,DEV,name_zh,Replicated,重复,官方,待核,无台账行
+021409,DEV,name_zh,Cascading,串联,官方,待核,无台账行
+021410,DEV,name_zh,Bladestorm,剑旋,官方,待核,无台账行
+021411,DEV,name_zh,Warp,翘曲,官方,待核,无台账行
+021412,DEV,name_zh,Duplicated,复制,官方,已改,同上
+021498,DEV,name_zh,Clone,克隆,官方,待核,无台账行
+021499,DEV,name_zh,Gaspar,加斯帕,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0215,DEV,name_zh,Gerard,杰拉德,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0215,DEV,title_zh,The Mercenary King,佣兵之王,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021500,DEV,name_zh,Gerard Matranga,杰拉德,官方,待核,无台账行
+021500,DEV,title_zh,THE MERCENARY KING,佣兵之王,官方,待核,无台账行
+021501b,DEV,name_zh,Band of Brigands,拉帮结派,官方,待核,无台账行
+021504,DEV,name_zh,Winfall,天降横财,官方,待核,无台账行
+021504b,DEV,name_zh,Ultra Beatdown,杀一儆百,官方,待核,无台账行
+021505,DEV,name_zh,Initiation,启动,官方,待核,无台账行
+021506,DEV,name_zh,Hooked,勒索,官方,待核,无台账行
+021507,DEV,name_zh,Villainous,恶棍,官方,待核,无台账行
+021508,DEV,name_zh,Gilded,镀金,官方,待核,无台账行
+021509,DEV,name_zh,Avaricious,贪婪,官方,待核,无台账行
+021510,DEV,name_zh,Larceny,盗窃,官方,待核,无台账行
+021511,DEV,name_zh,Bookie,庄家,官方,待核,无台账行
+021512,DEV,name_zh,Lackey,侍从,官方,待核,无台账行
+021513,DEV,name_zh,Brawler,打手,官方,待核,无台账行
+021514,DEV,name_zh,Archer,弓箭手,官方,待核,无台账行
+021515,DEV,name_zh,Bombardier,炮手,官方,待核,无台账行
+021516,DEV,name_zh,Gunslinger,炫技者,官方,待核,无台账行
+021517,DEV,name_zh,Mage,法师,官方,待核,无台账行
+021518,DEV,name_zh,Heavy Knight,重骑士,官方,待核,无台账行
+021597,DEV,name_zh,3 Gold,3 金币,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021598,DEV,name_zh,Gold,金币,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021599,DEV,name_zh,Gerard,杰拉德,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0216,DEV,name_zh,Havoc,浩劫,官方,待核,无台账行
+0216,DEV,title_zh,The Primordial Elemental,原初元素,官方,待核,无台账行
+021699,DEV,name_zh,Havoc,浩劫,官方,待核,无台账行
+0217,DEV,name_zh,Iaxus,亚克萨斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0217,DEV,title_zh,The Ancient of the Gate,门之古者,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021700,DEV,name_zh,Iaxus the Shattered,亚克萨斯,官方,待核,无台账行
+021700,DEV,title_zh,THE ANCIENT AT THE GATE,门之古者,官方,待核,无台账行
+021701b,DEV,name_zh,Planar Overlay,平面相叠,官方,待核,无台账行
+021704,DEV,name_zh,Seize Control,夺控,官方,待核,无台账行
+021704b,DEV,name_zh,Zone Eater,噬域,官方,待核,无台账行
+021705,DEV,name_zh,Diffuse,漫散,官方,待核,无台账行
+021706,DEV,name_zh,Minimized,极微,官方,待核,无台账行
+021707,DEV,name_zh,Folding,折叠,官方,待核,无台账行
+021708,DEV,name_zh,Seismic,地鸣,官方,待核,无台账行
+021709,DEV,name_zh,Exemplary,典范,官方,待核,无台账行
+021710,DEV,name_zh,Plane Step,位面步,官方,待核,无台账行
+021711,DEV,name_zh,Solar Field,日轮场,官方,待核,无台账行
+021712,DEV,name_zh,Temporal Field,时序场,官方,待核,无台账行
+021713,DEV,name_zh,Entropy Field,熵力场,官方,已改,官方来源：官方规则书/模式指南用词；用户 2026-12-05 指定统一「承受削命」→「受到削命」
+021714,DEV,name_zh,Singularity Field,奇点场,官方,待核,无台账行
+021715,DEV,name_zh,Gravity Field,引力场,官方,待核,无台账行
+021798,DEV,name_zh,Growth,生长,官方,待核,无台账行
+021799,DEV,name_zh,Iaxus,亚克萨斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0218,DEV,name_zh,Joal,乔尔,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0218,DEV,title_zh,[blank],传奇猎手,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021800,DEV,name_zh,Joal Kalmor,乔尔,官方,待核,无台账行
+021800,DEV,title_zh,MONSTER HUNTER,传奇猎手,官方,待核,无台账行
+021801b,DEV,name_zh,Weapon Master,武器大师,官方,待核,无台账行
+021804,DEV,name_zh,Annihilator,歼灭者,官方,待核,无台账行
+021804b,DEV,name_zh,Neutralizer,中和剂,官方,待核,无台账行
+021805,DEV,name_zh,Dual Wield,双持,官方,待核,无台账行
+021806,DEV,name_zh,Cutthroat,割喉,官方,待核,无台账行
+021807,DEV,name_zh,Warded,招架,官方,待核,无台账行
+021808,DEV,name_zh,Slayer's,杀手的,官方,待核,无台账行
+021809,DEV,name_zh,Relentless,无情,官方,待核,无台账行
+021810,DEV,name_zh,Hand Canon,手炮,官方,待核,无台账行
+021811,DEV,name_zh,Rifleblade,符文刃,官方,待核,无台账行
+021812,DEV,name_zh,Ironstar,钢星,官方,待核,无台账行
+021813,DEV,name_zh,Knuckle,指虎,官方,待核,无台账行
+021814,DEV,name_zh,Binding Knife,魔缚匕,官方,待核,无台账行
+021880,DEV,name_zh,Arcane Binding,奥术魔缚,官方,待核,无台账行
+021881,DEV,name_zh,Knuckle Cross,交叉指虎,官方,待核,无台账行
+021882,DEV,name_zh,Cannon Follow-Up,手炮跟进,官方,待核,无台账行
+021883,DEV,name_zh,Innervating Runes,兴奋符文,官方,待核,无台账行
+021884,DEV,name_zh,Ironstar Bulwark,钢星守卫,官方,待核,无台账行
+021899,DEV,name_zh,Joal,乔尔,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0219,DEV,name_zh,Kaija,卡迦,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0219,DEV,title_zh,Forest Guardian,森之卫士,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+021901b,DEV,name_zh,Infestation,飞虫横行,官方,待核,无台账行
+021904,DEV,name_zh,Wormwood,操虫秘草,官方,待核,无台账行
+021904b,DEV,name_zh,Imago Emergence,成虫羽化,官方,待核,无台账行
+021905,DEV,name_zh,Burrowing,钻挖,官方,待核,无台账行
+021906,DEV,name_zh,Biting,撕咬,官方,待核,无台账行
+021907,DEV,name_zh,Stinging,叮刺,官方,待核,无台账行
+021908,DEV,name_zh,Swarming,虫群,官方,待核,无台账行
+021909,DEV,name_zh,Parasitic,寄生,官方,待核,无台账行
+021910,DEV,name_zh,Mandibles,大颚,官方,待核,无台账行
+021998,DEV,name_zh,Insect,飞虫,官方,待核,无台账行
+021999,DEV,name_zh,Kaija,卡迦,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0220,DEV,name_zh,Kaitlyn,凯特琳,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0220,DEV,title_zh,Grand Marshal of the Planestalkers,位面行者大元帅,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022000,DEV,name_zh,Kaitlyn van Sorrel,凯特琳,官方,待核,无台账行
+022000,DEV,title_zh,GRAND MARSHAL OF THE PLANE STALKERS,位面行者大元帅,官方,待核,无台账行
+022001b,DEV,name_zh,Spatial Manipulation,空间操纵,官方,待核,无台账行
+022004,DEV,name_zh,Divide by Zero,除以零,官方,待核,无台账行
+022004b,DEV,name_zh,Planar Disjunction,二维析取,官方,待核,无台账行
+022005,DEV,name_zh,Telepresent,遥现,官方,待核,无台账行
+022006,DEV,name_zh,Paradox,悖论,官方,待核,无台账行
+022007,DEV,name_zh,Mobius,莫比乌斯,官方,待核,无台账行
+022008,DEV,name_zh,Illimitable,无限,官方,待核,无台账行
+022009,DEV,name_zh,Axiomatic,公理,官方,待核,无台账行
+022010,DEV,name_zh,Transposition,换位,官方,待核,无台账行
+022080,DEV,name_zh,Illimitable Power,无限之力,官方,待核,无台账行
+022081,DEV,name_zh,Illimitable Speed,无限之速,官方,待核,无台账行
+022082,DEV,name_zh,Undefined,未定义,官方,待核,无台账行
+022098,DEV,name_zh,Wormhole,虫洞,官方,待核,无台账行
+022099,DEV,name_zh,Kaitlyn,凯特琳,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0221,DEV,name_zh,Karin,卡琳,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0221,DEV,title_zh,Werewolf & Twin,狼人双子,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022100,DEV,name_zh,Karin Brandtford,卡琳,官方,待核,无台账行
+022100,DEV,title_zh,WEREWOLF&TWIN,狼人双子,官方,待核,无台账行
+022101b,DEV,name_zh,Hunting Pack,行猎双牙,官方,待核,无台账行
+022104,DEV,name_zh,Lunar Cross,圆月十字,官方,待核,无台账行
+022104b,DEV,name_zh,Red Moon Rage,血月狂怒,官方,待核,无台账行
+022105,DEV,name_zh,Full Moon,满月,官方,待核,无台账行
+022106,DEV,name_zh,Feral,野性,官方,待核,无台账行
+022107,DEV,name_zh,Howling,嗥啸,官方,待核,无台账行
+022108,DEV,name_zh,Coordinated,连携,官方,待核,无台账行
+022109,DEV,name_zh,Dual,双子,官方,待核,无台账行
+022110,DEV,name_zh,Claw,爪击,官方,待核,无台账行
+022198,DEV,name_zh,Jager,雅格,官方,待核,无台账行
+022199,DEV,name_zh,Karin,卡琳,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0222,DEV,name_zh,Lesandra,莱姗德拉,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0222,DEV,title_zh,Apprentice Summoner,学徒召唤师,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022200,DEV,name_zh,Lesandra Machan,莱姗德拉,官方,待核,无台账行
+022200,DEV,title_zh,APPRENTICE SUMMONER,学徒召唤师,官方,待核,无台账行
+022201b,DEV,name_zh,Blood Pact,血之契约,官方,待核,无台账行
+022204,DEV,name_zh,Mazzaroth,玛扎洛斯将至,官方,待核,无台账行
+022204b,DEV,name_zh,Invoke Duskstalker,恭请薄暮巡者,官方,待核,无台账行
+022205,DEV,name_zh,Guardian,守卫,官方,待核,无台账行
+022206,DEV,name_zh,Window,门户,官方,待核,无台账行
+022207,DEV,name_zh,Invocation,乞灵,官方,待核,无台账行
+022208,DEV,name_zh,Pactbreaker,毁契,官方,待核,无台账行
+022209,DEV,name_zh,Binding,魔缚,官方,待核,无台账行
+022210,DEV,name_zh,Summons,召唤,官方,待核,无台账行
+022211,DEV,name_zh,Borneo,婆罗,官方,待核,无台账行
+022212,DEV,name_zh,Wyvern,双足飞龙,官方,待核,无台账行
+022213,DEV,name_zh,Rune Knight,符文骑士,官方,待核,无台账行
+022214,DEV,name_zh,Salamander,火蜥蜴,官方,待核,无台账行
+022215,DEV,name_zh,Raven Guide,暗鸦向导,官方,待核,无台账行
+022280,DEV,name_zh,Mazzaroth Comes...,Mazzaroth Comes!,官方,待核,无台账行
+022299,DEV,name_zh,Lesandra,莱姗德拉,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0223,DEV,full_name_zh,Lymn,灵牧,官方,待核,无台账行
+0223,DEV,name_zh,Lymn,灵牧,官方,待核,无台账行
+0223,DEV,title_zh,Dream Within a Dream,梦中之梦,官方,待核,无台账行
+022300,DEV,name_zh,Lymn,灵牧,官方,待核,无台账行
+022300,DEV,title_zh,DREAMWITHINADREAM,梦中之梦,官方,待核,无台账行
+022301b,DEV,name_zh,Dreamscape Madness,疯梦狂域,官方,待核,无台账行
+022304,DEV,name_zh,Conceit,狂妄,官方,待核,无台账行
+022304b,DEV,name_zh,Megrim,沮丧,官方,待核,无台账行
+022305,DEV,name_zh,Surreal,离奇,官方,待核,无台账行
+022306,DEV,name_zh,Fathomless,莫测,官方,待核,无台账行
+022307,DEV,name_zh,Maddening,发狂,官方,待核,无台账行
+022308,DEV,name_zh,Chimeric,荒诞,官方,待核,无台账行
+022309,DEV,name_zh,Reverie,空想,官方,已改,同上
+022310,DEV,name_zh,Visions,景象,官方,待核,无台账行
+022380,DEV,name_zh,Hope,希望,官方,待核,无台账行
+022399,DEV,name_zh,Lymn,灵牧,官方,待核,无台账行
+0224,DEV,full_name_zh,Malandrax Mecchi,Malandrax,官方,待核,无台账行
+0224,DEV,name_zh,Malandrax,马兰德克斯,官方,待核,无台账行
+022400,DEV,name_zh,Malandrax Mecchi,马兰德克斯,官方,待核,无台账行
+022400,DEV,title_zh,DEADLY GENIUS,致命天才,官方,待核,无台账行
+022401b,DEV,name_zh,Perfect Planning,完美计划,官方,待核,无台账行
+022404,DEV,name_zh,Plots Within Plots,计中之计,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022404b,DEV,name_zh,Deathtrap,死亡陷阱,官方,待核,无台账行
+022405,DEV,name_zh,Calculated,预算,官方,待核,无台账行
+022406,DEV,name_zh,Leading,引领,官方,待核,无台账行
+022407,DEV,name_zh,Plotting,谋划,官方,待核,无台账行
+022408,DEV,name_zh,Precision,精确,官方,待核,无台账行
+022409,DEV,name_zh,Ingenious,绝妙,官方,待核,无台账行
+022410,DEV,name_zh,Master Plan,宏图,官方,待核,无台账行
+022411,DEV,name_zh,Alarm Trap,告警陷阱,官方,待核,无台账行
+022412,DEV,name_zh,Electroshock Trap,电击陷阱,官方,待核,无台账行
+022413,DEV,name_zh,Smasher Trap,冲击陷阱,官方,待核,无台账行
+022414,DEV,name_zh,Wall Spike Trap,墙针陷阱,官方,待核,无台账行
+022481,DEV,name_zh,Mastermind Plot,神机妙算,官方,待核,无台账行
+022499,DEV,name_zh,Malandrax,马兰德克斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0225,DEV,name_zh,Marmelee,玛玫莉,官方,待核,无台账行
+0225,DEV,title_zh,Princess of the Dragons,龙族公主,官方,待核,无台账行
+022500,DEV,name_zh,Marmelee Greyheart,玛玫莉,官方,待核,无台账行
+022500,DEV,title_zh,PRINCESS OF THE DRAGONS,龙族公主,官方,待核,无台账行
+022501b,DEV,name_zh,[blank],专注,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022504,DEV,name_zh,Astral Barrier,星界障壁,官方,待核,无台账行
+022504b,DEV,name_zh,Astral Cannon,星界爆轰,官方,待核,无台账行
+022505,DEV,name_zh,Nullifying,抵消,官方,待核,无台账行
+022506,DEV,name_zh,Sorceress,巫术,官方,待核,无台账行
+022507,DEV,name_zh,Petrifying,石化,官方,待核,无台账行
+022508,DEV,name_zh,Magnificent,宏伟,官方,待核,无台账行
+022509,DEV,name_zh,Barrier,障壁,官方,待核,无台账行
+022510,DEV,name_zh,Meditation,冥想,官方,待核,无台账行
+022598,DEV,name_zh,Concentration,专注,官方,待核,无台账行
+022599,DEV,name_zh,Marmelee,玛玫莉,官方,待核,无台账行
+0226,DEV,name_zh,Mikhail,米哈伊尔,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0226,DEV,title_zh,Hand of Divinity,天神之手,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022600,DEV,name_zh,Mikhail Isen,米哈伊尔,官方,待核,无台账行
+022600,DEV,title_zh,HAND OF DIVINITY,天神之手,官方,待核,无台账行
+022601b,DEV,name_zh,Sealed Power,被封印的力量,官方,待核,无台账行
+022604,DEV,name_zh,Magnus Malleus,巨锤,官方,待核,无台账行
+022604b,DEV,name_zh,The Fourth Seal,第四封印,官方,待核,无台账行
+022605,DEV,name_zh,Sacred,圣洁,官方,待核,无台账行
+022606,DEV,name_zh,Hallowed,受颂,官方,待核,无台账行
+022607,DEV,name_zh,Immutable,永恒,官方,待核,无台账行
+022608,DEV,name_zh,Transcendent,超然,官方,待核,无台账行
+022609,DEV,name_zh,Apocalyptic,天启,官方,待核,无台账行
+022610,DEV,name_zh,Scroll,卷轴,官方,待核,无台账行
+022698,DEV,name_zh,Seal,封印,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022699,DEV,name_zh,Mikhail,米哈伊尔,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0227,DEV,name_zh,Neuromille,神经算脑,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0227,DEV,title_zh,[blank],不定形的策划者,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022700,DEV,name_zh,Neuromille Kei,神经算脑,官方,待核,无台账行
+022700,DEV,title_zh,AMORPHOUS MASTERMIND,不定形的策划者,官方,待核,无台账行
+022701b,DEV,name_zh,Gelatinous Form,凝胶形态,官方,待核,无台账行
+022704,DEV,name_zh,Dehydrate,脱水,官方,待核,无台账行
+022704b,DEV,name_zh,Restoring Control,恢复控制,官方,待核,无台账行
+022705,DEV,name_zh,Divergent,分散,官方,待核,无台账行
+022706,DEV,name_zh,Splattering,溅落,官方,待核,无台账行
+022707,DEV,name_zh,Spiking,射钉,官方,待核,无台账行
+022708,DEV,name_zh,Tentacular,触须,官方,待核,无台账行
+022709,DEV,name_zh,Crystal,结晶,官方,待核,无台账行
+022710,DEV,name_zh,Reconstitution,重构,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+022798,DEV,name_zh,Gel,凝胶,官方,待核,无台账行
+022799,DEV,name_zh,Neuromille,神经算脑,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0228,DEV,name_zh,Oriana,奥莉安娜,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0228,DEV,title_zh,Astral Conqueror,群星征服者,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022800,DEV,name_zh,Oriana Vellopholetta,奥莉安娜,官方,待核,无台账行
+022800,DEV,title_zh,ASTRAL CONQUEROR,群星征服者,官方,待核,无台账行
+022801b,DEV,name_zh,Chaos Magic,混沌魔法,官方,待核,无台账行
+022806,DEV,name_zh,Galaxy Conduit,银河通道,官方,待核,无台账行
+022806b,DEV,name_zh,Null Eraser,虚无抹消,官方,待核,无台账行
+022807,DEV,name_zh,Calamity,灾祸,官方,待核,无台账行
+022808,DEV,name_zh,Unstable,易变,官方,待核,无台账行
+022809,DEV,name_zh,Celestial,天体,官方,待核,无台账行
+022810,DEV,name_zh,Stellar,恒星,官方,待核,无台账行
+022811,DEV,name_zh,Metamagical,超魔,官方,待核,无台账行
+022812,DEV,name_zh,Meteor,星陨,官方,待核,无台账行
+022897,DEV,name_zh,3 Magic,3 魔力,官方,待核,无台账行
+022898,DEV,name_zh,Magic,魔力,官方,待核,无台账行
+022899,DEV,name_zh,Oriana,奥莉安娜,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0229,DEV,name_zh,Ottavia,奥塔维亚,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0229,DEV,title_zh,Cybernetic Sniper,赛博狙击手,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022900,DEV,name_zh,Ottavia Six,奥塔维亚,官方,待核,无台账行
+022900,DEV,title_zh,CYBERNETIC SNIPER,赛博狙击手,官方,待核,无台账行
+022901b,DEV,name_zh,Target Lock,一射一杀,官方,待核,无台账行
+022904,DEV,name_zh,Extreme Prejudice,即刻处决,官方,待核,无台账行
+022904b,DEV,name_zh,Double Barrel,双重霰射,官方,待核,无台账行
+022905,DEV,name_zh,Anti-Personnel,对人,官方,待核,无台账行
+022906,DEV,name_zh,Cybernetic,赛博,官方,待核,无台账行
+022907,DEV,name_zh,Snapback,回跃,官方,待核,无台账行
+022908,DEV,name_zh,Demolition,爆破,官方,待核,无台账行
+022909,DEV,name_zh,Cover,掩蔽,官方,待核,无台账行
+022910,DEV,name_zh,Shooter,开枪,官方,待核,无台账行
+022980,DEV,name_zh,Double Tap,双发快射,官方,待核,无台账行
+022999,DEV,name_zh,Ottavia,奥塔维亚,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0230,DEV,name_zh,Pendros,潘卓罗斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0230,DEV,title_zh,Wandering Druid,漫游德鲁伊,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023000,DEV,name_zh,Pendros Schalla,潘卓罗斯,官方,待核,无台账行
+023000,DEV,title_zh,WANDERING DRUID,漫游德鲁伊,官方,待核,无台账行
+023004,DEV,name_zh,Landslide Punch,山崩拳,官方,待核,无台账行
+023004b,DEV,name_zh,Continental Divide,重岭裂破,官方,待核,无台账行
+023005,DEV,name_zh,Tectonic,筑石,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+023006,DEV,name_zh,Eco,生态,官方,待核,无台账行
+023007,DEV,name_zh,Wandering,流浪,官方,待核,无台账行
+023008,DEV,name_zh,Arboreal,树栖,官方,待核,无台账行
+023009,DEV,name_zh,Polymorphed,变形,官方,待核,无台账行
+023010,DEV,name_zh,Haymaker,重拳,官方,待核,无台账行
+023095,DEV,name_zh,Earth Wall,大地之墙,官方,待核,无台账行
+023096,DEV,name_zh,Spring Breeze,春之薰风,官方,待核,无台账行
+023098,DEV,name_zh,Geyser,间歇喷泉,官方,待核,无台账行
+023099,DEV,name_zh,Pendros,潘卓罗斯,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0232,DEV,name_zh,Runika,茹妮卡,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0232,DEV,title_zh,Artificer Extraordinaire,非凡神匠,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023200,DEV,name_zh,Runika Zenanen,茹妮卡,官方,待核,无台账行
+023200,DEV,title_zh,ARTIFICER EXTRAORDINAIRE,非凡神匠,官方,待核,无台账行
+023201b,DEV,name_zh,Artifice,高超炼器,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+023204,DEV,name_zh,Upstad Beam,犹斯塔光束,官方,待核,无台账行
+023204b,DEV,name_zh,Artifice Avarice,炼器之强欲,官方,待核,无台账行
+023205,DEV,name_zh,Overcharged,过载,官方,待核,无台账行
+023206,DEV,name_zh,Explosive,引爆,官方,待核,无台账行
+023207,DEV,name_zh,Channeled,调试,官方,待核,无台账行
+023208,DEV,name_zh,Maintenance,维护,官方,待核,无台账行
+023209,DEV,name_zh,Impact,冲击,官方,待核,无台账行
+023210,DEV,name_zh,Tinker,修复,官方,待核,无台账行
+023211,DEV,name_zh,Autodeflector,自动反射器,官方,待核,无台账行
+023212,DEV,name_zh,Battlefist,战斗拳套,官方,待核,无台账行
+023213,DEV,name_zh,Hover Boots,悬浮飞靴,官方,待核,无台账行
+023214,DEV,name_zh,Shield Prism,护盾棱镜,官方,待核,无台账行
+023215,DEV,name_zh,Phase Amulet,相位护符,官方,待核,无台账行
+023299,DEV,name_zh,Runika,茹妮卡,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0233,DEV,name_zh,Shekhtur,谢珂图尔,官方,待核,无台账行
+0233,DEV,title_zh,Cursed Heroine,咒缚女杰,官方,待核,无台账行
+023300,DEV,name_zh,Shekhtur Lenmorre,谢珂图尔,官方,待核,无台账行
+023300,DEV,title_zh,CURSED HEROINE,咒缚女杰,官方,待核,无台账行
+023301b,DEV,name_zh,[blank],地狱之爪,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023304,DEV,name_zh,Coffin Nails,收殓千钉,官方,待核,无台账行
+023304b,DEV,name_zh,Soul Breaker,灵魂撕裂,官方,待核,无台账行
+023305,DEV,name_zh,Reaver,掠袭,官方,待核,无台账行
+023306,DEV,name_zh,Spiral,突旋,官方,待核,无台账行
+023307,DEV,name_zh,Unleashed,释放,官方,待核,无台账行
+023308,DEV,name_zh,Combination,组合,官方,待核,无台账行
+023309,DEV,name_zh,Jugular,刺喉,官方,待核,无台账行
+023310,DEV,name_zh,Brand,烙印,官方,待核,无台账行
+023380,DEV,name_zh,Power Unleashed,力量释放,官方,待核,无台账行
+023381,DEV,name_zh,Nail in the Coffin,盖棺之钉,官方,待核,无台账行
+023398,DEV,name_zh,Malice,恶意,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023399,DEV,name_zh,Shekhtur,谢珂图尔,官方,待核,无台账行
+0234,DEV,name_zh,Tanis,塔妮丝,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0234,DEV,title_zh,Ghostly Puppeteer,幽魂操偶师,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023400,DEV,name_zh,Tanis Trilives,塔妮丝,官方,待核,无台账行
+023400,DEV,title_zh,GHOSTLY PUPPETEER,幽魂操偶师,官方,待核,无台账行
+023401b,DEV,name_zh,Grand Play,华丽开演,官方,待核,无台账行
+023404,DEV,name_zh,Curtain Call,谢幕,官方,待核,无台账行
+023404b,DEV,name_zh,Empathy Strings,共情心弦,官方,待核,无台账行
+023405,DEV,name_zh,Playful,嬉戏,官方,待核,无台账行
+023406,DEV,name_zh,Storyteller,叙事,官方,待核,无台账行
+023407,DEV,name_zh,Valiant,勇敢,官方,待核,无台账行
+023408,DEV,name_zh,Climactic,高潮,官方,待核,无台账行
+023409,DEV,name_zh,Distressed,烦扰,官方,待核,无台账行
+023410,DEV,name_zh,Scene Shift,转场,官方,待核,无台账行
+023496,DEV,name_zh,Mephisto,梅菲斯特,官方,待核,无台账行
+023497,DEV,name_zh,Loki,洛基,官方,待核,无台账行
+023498,DEV,name_zh,Eris,厄里斯,官方,待核,无台账行
+023499,DEV,name_zh,Tanis,塔妮丝,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0235,DEV,name_zh,Twilight Magdelina,暮色之玛格莉娜,官方,待核,无台账行
+0235,DEV,title_zh,Harbinger,预告者,官方,待核,无台账行
+023598,DEV,name_zh,[blank],[blank],官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023599,DEV,name_zh,Twilight Magdelina,暮色之玛格莉娜,官方,待核,无台账行
+0236,DEV,name_zh,Udstad,犹斯塔,官方,待核,无台账行
+0236,DEV,title_zh,Dragonslayer,屠龙者,官方,待核,无台账行
+023699,DEV,name_zh,Udstad,犹斯塔,官方,待核,无台账行
+0237,DEV,name_zh,Voco,沃客,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+0237,DEV,title_zh,Evil Overlord?,邪恶帝王？,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023700,DEV,name_zh,Voco Astrum,沃客,官方,待核,无台账行
+023700,DEV,title_zh,EVIL OVERLORD?,邪恶帝王？,官方,待核,无台账行
+023701b,DEV,name_zh,Everyone Together Now!,大家现在一起来！,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源
+023704,DEV,name_zh,Z-Mosh,群尸狂舞,官方,待核,无台账行
+023704b,DEV,name_zh,The Wave,尸浪,官方,待核,无台账行
+023705,DEV,name_zh,Abyssal,深渊,官方,待核,无台账行
+023706,DEV,name_zh,Hellraising,喧哗,官方,待核,无台账行
+023707,DEV,name_zh,Monster,怪物,官方,待核,无台账行
+023708,DEV,name_zh,Metal,金属,官方,待核,无台账行
+023709,DEV,name_zh,Thunderous,雷鸣,官方,待核,无台账行
+023710,DEV,name_zh,Shred,速弹,官方,待核,无台账行
+023711,DEV,name_zh,Playing Solo,独奏,官方,待核,无台账行
+023798,DEV,name_zh,Zombie,丧尸,官方,待核,无台账行
+023799,DEV,name_zh,Voco,沃客,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
