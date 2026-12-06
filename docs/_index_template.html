@@ -238,6 +238,38 @@ main.collapsed #listwrap{display:none!important;}
 .card{min-height:0!important;aspect-ratio:4 / 5;overflow:hidden;}
 
 /* ===== 本轮：卡框外左上角ID / finisher镜像图标 / standup填字 ===== */
+/* ── 非卡配件：按实卡形状显示（圆/方/五边形），尺寸比例＝实卡 63×89mm 基准 ── */
+.ncc-wrap{container-type:inline-size;position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
+.ncc{position:relative;margin:0 auto;display:flex;color:#1b1f27;
+  background:#f2ede1;box-shadow:0 6px 18px rgba(0,0,0,.35),inset 0 0 0 1px rgba(0,0,0,.12);
+  overflow:hidden}
+.ncc.round{width:50.79%;aspect-ratio:1/1;border-radius:50%;}
+.ncc.square{width:44.44%;aspect-ratio:1/1;border-radius:9px;}
+.ncc.pentagon{width:51.43%;aspect-ratio:1.618/1.539;
+  clip-path:polygon(50% 0,100% 38.2%,81% 100%,19% 100%,0 38.2%);}
+.ncc-in{display:flex;flex-direction:column;justify-content:space-between;width:100%;text-align:center;}
+.ncc.round .ncc-in{padding:10% 12%;}
+.ncc.square .ncc-in{padding:9% 10%;}
+.ncc.pentagon .ncc-in{padding:19% 15% 21%;}
+.ncc-nm{font-weight:700;letter-spacing:.01em;line-height:1.15;font-size:5.6cqw;
+  font-family:var(--font-title,inherit);}
+.ncc.round .ncc-nm{font-size:4.6cqw;}
+.ncc.pentagon .ncc-nm{font-size:4.4cqw;}
+.ncc-fx{font-size:3.1cqw;line-height:1.3;max-height:64%;overflow:hidden;}
+.ncc-fx .eff,.ncc-fx .eff *{background:none!important;border:0!important;box-shadow:none!important;}
+.ncc-fx .eff{padding:0!important;margin:0!important;}
+.ncc-fx .tx,.ncc-fx .tx *{color:#1b1f27!important;}
+.ncc-fx .eff+.eff{margin-top:.25em!important;}
+.ncc.square .ncc-fx,.ncc.round .ncc-fx{font-size:3.2cqw;}
+.ncc.round.long .ncc-fx{font-size:2.95cqw;line-height:1.26;}
+.ncc.pentagon .ncc-fx{font-size:3cqw;padding-bottom:2%;}
+.ncc-fx .eff{margin:0;}
+.ncc.long .ncc-fx{font-size:2.5cqw;line-height:1.22;}
+.ncc.long .ncc-nm{font-size:4.4cqw;}
+.ncc-fx .tx{font-size:inherit;}
+.ncc-fx b{font-weight:700;}
+.ncc-sug{display:flex;justify-content:center;gap:6px;margin-top:8px;}
+.ncc-tag{position:absolute;left:50%;transform:translateX(-50%);bottom:-18px;font-size:11px;color:var(--dim);white-space:nowrap;}
 .card-wrap{position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
 .card-wrap .card{width:100%;max-width:100%;margin:0;}
 .card-outid{font-family:Consolas,monospace;font-size:12px;color:#fff;font-weight:600;letter-spacing:.06em;text-align:left;padding:0 4px 5px;}
@@ -1628,9 +1660,28 @@ function styleCardHtml(r, terms, zh){
   return h+'</div></div>';
 }
 
+function nccCardHtml(r, terms, zh){
+  const j=r.j;
+  const shape=String(j.shape||'').toLowerCase();
+  const cls=shape==='round'?'round':(shape==='pentagon'?'pentagon':(shape==='square'?'square':'square'));
+  const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
+  const en=(zh&&j.name_zh&&j.name)?j.name:'';
+  let fx=effBlock(j,terms,{mark:false,prefix:'effects'});
+  if(!fx && j.flavor) fx='<div class="flavor">'+rt(j.flavor,terms)+'</div>';
+  const lab=(zh?'非卡配件':'Noncard Component')+' · '+(j.kind||j.shape||'');
+  const plainFx=String(fx||'').replace(/<[^>]*>/g,'');
+  const long=plainFx.length>34?' long':'';
+  return '<div class="card-wrap ncc-wrap cat-Noncard-Component '+(zh?'lang-zh':'lang-en')+'">'
+    +'<div class="ncc '+cls+long+'"><div class="ncc-in">'
+    +'<div class="ncc-nm">'+rt(name,terms)+(en?'<div style="font-size:.62em;opacity:.72;font-weight:400;margin-top:.15em">'+esc(en)+'</div>':'')+'</div>'
+    +'<div class="ncc-fx">'+(fx||'')+'</div>'
+    +'</div></div><div class="ncc-sug"'+(zh&&j.name_zh?' data-edit-key="name_zh"':'')+'></div>'
+    +'<div class="ncc-tag">'+esc(lab)+'</div></div>';
+}
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
   if(TPL && j.category==='Style') return styleCardHtml(r, terms, zh);
+  if(j.category==='Noncard Component' && !/standup/i.test(String(r.p||''))) return nccCardHtml(r, terms, zh);
   const ed=EDIT&&zh;
   const emo=EMO && r.t==='zh' && !ed;   // emoji 模式仅 zh 树、且编辑态下关（避免污染切分偏移）
   const name=(zh&&j.name_zh)?j.name_zh:(j.name||j.id||'');
