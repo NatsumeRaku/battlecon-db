@@ -184,7 +184,7 @@
 021099,DEV,name_zh,Dragon Burman,巨龙伯尔曼,官方,待核,无台账行
 021100,DEV,name_zh,Eligor Larington,埃力格,官方,待核,无台账行
 021100,DEV,title_zh,SUCCESSOR TO SAINT KELBRAN,圣凯尔布兰的继任者,官方,待核,无台账行
-021101b,DEV,name_zh,[blank],报仇之刃,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源
+021101b,DEV,name_zh,Sword of Vengeance,报仇之刃,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源
 021104,DEV,name_zh,Sweet Revenge,甜蜜的复仇,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
 021104b,DEV,name_zh,Sheet Lightning,斩雷,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
 021106,DEV,name_zh,Chained,链缠,官方,待核,无台账行
@@ -197,7 +197,7 @@
 0212,DEV,title_zh,The Collector,收藏家,官方,待核,无台账行
 021200,DEV,name_zh,Endrbyt,安德伯特,官方,待核,无台账行
 021200,DEV,title_zh,THE COLLECTOR,收藏家,官方,待核,无台账行
-021201b,DEV,name_zh,[blank],循环,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+021201b,DEV,name_zh,Some Assembly Required,循环,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
 021205,DEV,name_zh,Break,击破,官方,待核,无台账行
 021205b,DEV,name_zh,Acquisition Mode,获取模式,官方,待核,无台账行
 021206,DEV,name_zh,Vanish,隐没,官方,待核,无台账行
@@ -439,7 +439,7 @@
 0225,DEV,title_zh,Princess of the Dragons,龙族公主,官方,待核,无台账行
 022500,DEV,name_zh,Marmelee Greyheart,玛玫莉,官方,待核,无台账行
 022500,DEV,title_zh,PRINCESS OF THE DRAGONS,龙族公主,官方,待核,无台账行
-022501b,DEV,name_zh,[blank],专注,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+022501b,DEV,name_zh,Concentrated Casting,专注,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 022504,DEV,name_zh,Astral Barrier,星界障壁,官方,待核,无台账行
 022504b,DEV,name_zh,Astral Cannon,星界爆轰,官方,待核,无台账行
 022505,DEV,name_zh,Nullifying,抵消,官方,待核,无台账行
@@ -550,7 +550,7 @@
 0233,DEV,title_zh,Cursed Heroine,咒缚女杰,官方,待核,无台账行
 023300,DEV,name_zh,Shekhtur Lenmorre,谢珂图尔,官方,待核,无台账行
 023300,DEV,title_zh,CURSED HEROINE,咒缚女杰,官方,待核,无台账行
-023301b,DEV,name_zh,[blank],地狱之爪,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
+023301b,DEV,name_zh,Infernal Claw,地狱之爪,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 023304,DEV,name_zh,Coffin Nails,收殓千钉,官方,待核,无台账行
 023304b,DEV,name_zh,Soul Breaker,灵魂撕裂,官方,待核,无台账行
 023305,DEV,name_zh,Reaver,掠袭,官方,待核,无台账行
@@ -582,7 +582,6 @@
 023499,DEV,name_zh,Tanis,塔妮丝,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 0235,DEV,name_zh,Twilight Magdelina,暮色之玛格莉娜,官方,待核,无台账行
 0235,DEV,title_zh,Harbinger,预告者,官方,待核,无台账行
-023598,DEV,name_zh,[blank],[blank],官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 023599,DEV,name_zh,Twilight Magdelina,暮色之玛格莉娜,官方,待核,无台账行
 0236,DEV,name_zh,Udstad,犹斯塔,官方,待核,无台账行
 0236,DEV,title_zh,Dragonslayer,屠龙者,官方,待核,无台账行

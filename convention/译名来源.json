@@ -1,7 +1,7 @@
 {
  "version": 2,
  "policy": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
- "updatedAt": "2026-12-06T01:54:48+08:00",
+ "updatedAt": "2026-12-06T11:21:58+08:00",
  "entries": [
   {
    "key": "zh:00030101:name_zh",
@@ -590,6 +590,18 @@
    "status": "",
    "note": "赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一",
    "updatedAt": "2026-12-06T01:42:16+08:00"
+  },
+  {
+   "key": "zh:023598:name_zh",
+   "id": "023598",
+   "tree": "zh",
+   "field": "name_zh",
+   "value": "束缚圣卫",
+   "valueHash": "83a19723658fcaff637055042eea795c0a040eb0",
+   "source": "赤鸮",
+   "status": "待核",
+   "note": "赤鸮《斗士-BOSS》玛格莉娜行「Bound Guardians / 束缚圣卫」；官方卡面中文名缺（原 [blank]）",
+   "updatedAt": "2026-12-06T11:21:58+08:00"
   }
  ]
 }
