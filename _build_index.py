@@ -270,20 +270,27 @@ def load_ledger(recs):
         doc = {'entries': []}
 
     zh_by_id = {str(r['j'].get('id')): r['j'] for r in recs if r['t'] == 'zh'}
-    for raw in (doc.get('entries') or []):
+    ents = doc.get('entries') or []
+    # v3：entries 为 {key: {value,hash,source,...}}；兼容 v1 的数组形式
+    pairs = ents.items() if isinstance(ents, dict) else [(None, x) for x in ents]
+    for key, raw in pairs:
         if not isinstance(raw, dict):
             continue
         rid = str(raw.get('id') or '')
         field = str(raw.get('field') or '')
+        if key and not rid:
+            parts = str(key).split(':')
+            if len(parts) >= 3:
+                rid, field = parts[-2], parts[-1]
         j = zh_by_id.get(rid)
         current = j.get(field) if isinstance(j, dict) else None
         if not isinstance(current, str):
             orphan += 1
             continue
-        want = str(raw.get('valueHash') or '')
+        want = str(raw.get('valueHash') or raw.get('hash') or '')
         got = hashlib.sha1(current.encode('utf-8')).hexdigest()
         item = {
-            'key': raw.get('key') or ('zh:%s:%s' % (rid, field)),
+            'key': key or raw.get('key') or ('zh:%s:%s' % (rid, field)),
             'id': rid,
             'field': field,
             'value': current,

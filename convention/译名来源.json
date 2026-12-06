@@ -1,1051 +1,703 @@
 {
-  "version": 2,
-  "policy": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
-  "updatedAt": "2026-12-06T21:30:00+08:00",
-  "entries": [
-    {
-      "key": "zh:00030101:name_zh",
-      "id": "00030101",
-      "tree": "zh",
-      "field": "name_zh",
+  "version": 3,
+  "updatedAt": "2026-12-07T00:47:08+08:00",
+  "note": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
+  "entries": {
+    "zh:00030101:name_zh": {
       "value": "强袭",
-      "valueHash": "864a87b74faacf34067121c490891a8805cebaa4",
+      "hash": "864a87b74faacf34067121c490891a8805cebaa4",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030102:name_zh",
-      "id": "00030102",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030102:name_zh": {
       "value": "猛冲",
-      "valueHash": "6aaa7b99d0d62083f5bc5ede70ea7dc2b0abb0eb",
+      "hash": "6aaa7b99d0d62083f5bc5ede70ea7dc2b0abb0eb",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030103:name_zh",
-      "id": "00030103",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030103:name_zh": {
       "value": "闪避",
-      "valueHash": "44dfb0ea348b6c06003aa8416a1ce7f96767f802",
+      "hash": "44dfb0ea348b6c06003aa8416a1ce7f96767f802",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030104:name_zh",
-      "id": "00030104",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030104:name_zh": {
       "value": "抓投",
-      "valueHash": "0bd8679b0018dba6908fb782ead8d52aae5d2202",
+      "hash": "0bd8679b0018dba6908fb782ead8d52aae5d2202",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030105:name_zh",
-      "id": "00030105",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030105:name_zh": {
       "value": "轰击",
-      "valueHash": "e324e79c6886a694ab0679f9379667c0b5268408",
+      "hash": "e324e79c6886a694ab0679f9379667c0b5268408",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030106:name_zh",
-      "id": "00030106",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030106:name_zh": {
       "value": "射击",
-      "valueHash": "877481078034235bd00c16fbbd98982163614134",
+      "hash": "877481078034235bd00c16fbbd98982163614134",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030201:name_zh",
-      "id": "00030201",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030201:name_zh": {
       "value": "还击",
-      "valueHash": "7f4133ebf489be077c440fc4dcbdadfaa17485df",
+      "hash": "7f4133ebf489be077c440fc4dcbdadfaa17485df",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030202:name_zh",
-      "id": "00030202",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030202:name_zh": {
       "value": "强打",
-      "valueHash": "5689a074540ba2130b5ad6f78d0eb75839be15bc",
+      "hash": "5689a074540ba2130b5ad6f78d0eb75839be15bc",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030203:name_zh",
-      "id": "00030203",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030203:name_zh": {
       "value": "格挡",
-      "valueHash": "02055b442fdcb0a0627b2c91201e7dea4292089a",
+      "hash": "02055b442fdcb0a0627b2c91201e7dea4292089a",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030204:name_zh",
-      "id": "00030204",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030204:name_zh": {
       "value": "刺击",
-      "valueHash": "df9c1c58250731cb88d1f4602e1d9359c4b79152",
+      "hash": "df9c1c58250731cb88d1f4602e1d9359c4b79152",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030205:name_zh",
-      "id": "00030205",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030205:name_zh": {
       "value": "掷投",
-      "valueHash": "2d4e20d06ba9101c9de0a6c9253b791764bebdeb",
+      "hash": "2d4e20d06ba9101c9de0a6c9253b791764bebdeb",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030206:name_zh",
-      "id": "00030206",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030206:name_zh": {
       "value": "发波",
-      "valueHash": "156264061046a56e532c2c8a1f07bdee72e16789",
+      "hash": "156264061046a56e532c2c8a1f07bdee72e16789",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030301:name_zh",
-      "id": "00030301",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030301:name_zh": {
       "value": "碎击",
-      "valueHash": "0757735e937b704920279f3e2fd1cf2d8445ec6b",
+      "hash": "0757735e937b704920279f3e2fd1cf2d8445ec6b",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030302:name_zh",
-      "id": "00030302",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030302:name_zh": {
       "value": "攫取",
-      "valueHash": "5b3108abbc2be28fab952467387808505d9c88e7",
+      "hash": "5b3108abbc2be28fab952467387808505d9c88e7",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030303:name_zh",
-      "id": "00030303",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030303:name_zh": {
       "value": "回击",
-      "valueHash": "180442b98432e5ea173cbba92018868b9a0243ad",
+      "hash": "180442b98432e5ea173cbba92018868b9a0243ad",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030304:name_zh",
-      "id": "00030304",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030304:name_zh": {
       "value": "滑步",
-      "valueHash": "fcfbe69b8f2567edc2153a368b6e6eb732a78ca6",
+      "hash": "fcfbe69b8f2567edc2153a368b6e6eb732a78ca6",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030305:name_zh",
-      "id": "00030305",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030305:name_zh": {
       "value": "闪击",
-      "valueHash": "3488bbe17aa76c74f1e54ac35a2a263f539aed7d",
+      "hash": "3488bbe17aa76c74f1e54ac35a2a263f539aed7d",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030306:name_zh",
-      "id": "00030306",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030306:name_zh": {
       "value": "魔弹",
-      "valueHash": "912e09abeab835f4d613790771da372002f11307",
+      "hash": "912e09abeab835f4d613790771da372002f11307",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030401:name_zh",
-      "id": "00030401",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030401:name_zh": {
       "value": "崩击",
-      "valueHash": "d6fff46df39d13b041f5bfd827644e5f07e1a4ef",
+      "hash": "d6fff46df39d13b041f5bfd827644e5f07e1a4ef",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030402:name_zh",
-      "id": "00030402",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030402:name_zh": {
       "value": "奔袭",
-      "valueHash": "aef956d5075232b7036c09c4ee4b9c2063b78828",
+      "hash": "aef956d5075232b7036c09c4ee4b9c2063b78828",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030403:name_zh",
-      "id": "00030403",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030403:name_zh": {
       "value": "翻滚",
-      "valueHash": "676f262ddcf438f9b11d489a5127a79f2681850e",
+      "hash": "676f262ddcf438f9b11d489a5127a79f2681850e",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030404:name_zh",
-      "id": "00030404",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030404:name_zh": {
       "value": "投撞",
-      "valueHash": "79b6fc4113c4a6b8dd79546cd86f857793097f6b",
+      "hash": "79b6fc4113c4a6b8dd79546cd86f857793097f6b",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030405:name_zh",
-      "id": "00030405",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030405:name_zh": {
       "value": "暴击",
-      "valueHash": "5e5427d6751f582f0bb53c812a6cebd5d74046f6",
+      "hash": "5e5427d6751f582f0bb53c812a6cebd5d74046f6",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:00030406:name_zh",
-      "id": "00030406",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:00030406:name_zh": {
       "value": "炮轰",
-      "valueHash": "87723ee2133b946cc35c9b22ea6a0bba1727c730",
+      "hash": "87723ee2133b946cc35c9b22ea6a0bba1727c730",
       "source": "官方",
       "status": "已确认",
       "note": "实卡录入官方译名（用户 2026-12-06 确认）",
       "updatedAt": "2026-12-06T01:54:48+08:00"
     },
-    {
-      "key": "zh:011805:name_zh",
-      "id": "011805",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:011805:name_zh": {
       "value": "恶意",
-      "valueHash": "f9a474bf2d6515bbcc8cfa004929d2ac5fd5193a",
+      "hash": "f9a474bf2d6515bbcc8cfa004929d2ac5fd5193a",
       "source": "赤鸮",
       "status": "",
       "note": "WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:020605:name_zh",
-      "id": "020605",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:020605:name_zh": {
       "value": "帝王的",
-      "valueHash": "78f54b349f85b01a797e892b47d6e030ba83bb85",
+      "hash": "78f54b349f85b01a797e892b47d6e030ba83bb85",
       "source": "赤鸮",
       "status": "",
       "note": "2026-12-04 用户裁定卡名读作 Overlord's 无误（去[待核]）；中文取赤鸮用词库官方斗士卡表（斗士-浩劫 v2.xls）风格「帝王的」",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0211:full_name_zh",
-      "id": "0211",
-      "tree": "zh",
-      "field": "full_name_zh",
+    "zh:0211:full_name_zh": {
       "value": "埃力格·拉灵顿",
-      "valueHash": "ebda2c7ad3874891342dc68320e49b9a638a588f",
+      "hash": "ebda2c7ad3874891342dc68320e49b9a638a588f",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:0211:title_zh",
-      "id": "0211",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:0211:title_zh": {
       "value": "圣凯尔布兰的继任者",
-      "valueHash": "0a893e9bd2b0f032e6ba48a671ac3270ff4dcb01",
+      "hash": "0a893e9bd2b0f032e6ba48a671ac3270ff4dcb01",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021105:name_zh",
-      "id": "021105",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021105:name_zh": {
       "value": "报复",
-      "valueHash": "56f5a7e806f1449f5ce4017aff290249c99061b9",
+      "hash": "56f5a7e806f1449f5ce4017aff290249c99061b9",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:0301:name_zh",
-      "id": "0301",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0301:name_zh": {
       "value": "阿露米丝",
-      "valueHash": "2eeb57c392bce28cd74312fce1986b6f528f9504",
+      "hash": "2eeb57c392bce28cd74312fce1986b6f528f9504",
       "source": "赤鸮",
       "status": "",
       "note": "FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:030205:name_zh",
-      "id": "030205",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:030205:name_zh": {
       "value": "诅咒",
-      "valueHash": "cdeb2e9e8983c694eb6baea335670e62f0936543",
+      "hash": "cdeb2e9e8983c694eb6baea335670e62f0936543",
       "source": "赤鸮",
       "status": "",
       "note": "FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:030514:name_zh",
-      "id": "030514",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:030514:name_zh": {
       "value": "血月狂怒",
-      "valueHash": "bd81d5f1421ec456d227bd7e3836803a0d25d6f8",
+      "hash": "bd81d5f1421ec456d227bd7e3836803a0d25d6f8",
       "source": "赤鸮",
       "status": "",
       "note": "赤鸮用词库对照_已覆盖.csv「Red Moon Rage」→「血月狂怒」",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:030604b:name_zh",
-      "id": "030604b",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:030604b:name_zh": {
       "value": "龙焰",
-      "valueHash": "16b08d86bc407bcdb98f658210db5f5c34bc0216",
+      "hash": "16b08d86bc407bcdb98f658210db5f5c34bc0216",
       "source": "赤鸮",
       "status": "",
       "note": "FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:030814:name_zh",
-      "id": "030814",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:030814:name_zh": {
       "value": "变形",
-      "valueHash": "6ef23d32aa4e46e78669775b8dc0b0890a9d09a6",
+      "hash": "6ef23d32aa4e46e78669775b8dc0b0890a9d09a6",
       "source": "赤鸮",
       "status": "",
       "note": "FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0405:full_name_zh",
-      "id": "0405",
-      "tree": "zh",
-      "field": "full_name_zh",
+    "zh:0405:full_name_zh": {
       "value": "德拉维尔·寒水",
-      "valueHash": "f103966d5752f659c47772e3ab8745c8fcb95f2c",
+      "hash": "f103966d5752f659c47772e3ab8745c8fcb95f2c",
       "source": "赤鸮",
       "status": "",
       "note": "chronicler=编年史家（赤鸮用词库）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0405:name_zh",
-      "id": "0405",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0405:name_zh": {
       "value": "德拉维尔",
-      "valueHash": "1a70f4fd789fa9c9ee7e962df16834c8344c479c",
+      "hash": "1a70f4fd789fa9c9ee7e962df16834c8344c479c",
       "source": "赤鸮",
       "status": "",
       "note": "chronicler=编年史家（赤鸮用词库）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0405:title_zh",
-      "id": "0405",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:0405:title_zh": {
       "value": "北方编年史家",
-      "valueHash": "24d2efe5848493f889cfdd32a321011ddcfb54f7",
+      "hash": "24d2efe5848493f889cfdd32a321011ddcfb54f7",
       "source": "赤鸮",
       "status": "",
       "note": "chronicler=编年史家（赤鸮用词库）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0502:full_name_zh",
-      "id": "0502",
-      "tree": "zh",
-      "field": "full_name_zh",
+    "zh:0502:full_name_zh": {
       "value": "齐奥瑙·奥齐奥明",
-      "valueHash": "6ea5fb783bd1bc3c1fab4cc6b0763188415b6353",
+      "hash": "6ea5fb783bd1bc3c1fab4cc6b0763188415b6353",
       "source": "赤鸮",
       "status": "",
       "note": "phantom thief=幻影神偷（赤鸮用词库）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0502:name_zh",
-      "id": "0502",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0502:name_zh": {
       "value": "齐奥瑙",
-      "valueHash": "8e1ee1923b005b7e9482a0b0bc80d6e15518739f",
+      "hash": "8e1ee1923b005b7e9482a0b0bc80d6e15518739f",
       "source": "赤鸮",
       "status": "",
       "note": "phantom thief=幻影神偷（赤鸮用词库）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0502:title_zh",
-      "id": "0502",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:0502:title_zh": {
       "value": "幻影神偷",
-      "valueHash": "b94892bcf0f10e8fe80c56bb58ddc7f1749ffe4b",
+      "hash": "b94892bcf0f10e8fe80c56bb58ddc7f1749ffe4b",
       "source": "赤鸮",
       "status": "",
       "note": "phantom thief=幻影神偷（赤鸮用词库）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0503:full_name_zh",
-      "id": "0503",
-      "tree": "zh",
-      "field": "full_name_zh",
+    "zh:0503:full_name_zh": {
       "value": "达金·妮达拉",
-      "valueHash": "878c518f65868228ade2c4fc31b6c836606136b4",
+      "hash": "878c518f65868228ade2c4fc31b6c836606136b4",
       "source": "赤鸮",
       "status": "",
       "note": "genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0503:name_zh",
-      "id": "0503",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0503:name_zh": {
       "value": "达金",
-      "valueHash": "d9ef6ba1d5d4ab6fae2bd552b4621c2c10638585",
+      "hash": "d9ef6ba1d5d4ab6fae2bd552b4621c2c10638585",
       "source": "赤鸮",
       "status": "",
       "note": "genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0503:title_zh",
-      "id": "0503",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:0503:title_zh": {
       "value": "不羁灵仆",
-      "valueHash": "835e7b945407e2a343e8dda188c9192cf6e07d26",
+      "hash": "835e7b945407e2a343e8dda188c9192cf6e07d26",
       "source": "赤鸮",
       "status": "",
       "note": "genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0504:full_name_zh",
-      "id": "0504",
-      "tree": "zh",
-      "field": "full_name_zh",
+    "zh:0504:full_name_zh": {
       "value": "菲拉娜·乔吉茨",
-      "valueHash": "2f364bf12b6bca09c6c5fc949127beaba8bd4a93",
+      "hash": "2f364bf12b6bca09c6c5fc949127beaba8bd4a93",
       "source": "赤鸮",
       "status": "",
       "note": "regulamancer=律法师（赤鸮用词库，regular+mancer）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0504:name_zh",
-      "id": "0504",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0504:name_zh": {
       "value": "菲拉娜",
-      "valueHash": "62dc93be4bc8a5551763214dee6416dbcee53c05",
+      "hash": "62dc93be4bc8a5551763214dee6416dbcee53c05",
       "source": "赤鸮",
       "status": "",
       "note": "regulamancer=律法师（赤鸮用词库，regular+mancer）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0504:title_zh",
-      "id": "0504",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:0504:title_zh": {
       "value": "律法师",
-      "valueHash": "62a3dca1024dfcc3cff1c0a7fa67eae7faf06aa3",
+      "hash": "62a3dca1024dfcc3cff1c0a7fa67eae7faf06aa3",
       "source": "赤鸮",
       "status": "",
       "note": "regulamancer=律法师（赤鸮用词库，regular+mancer）",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0508:full_name_zh",
-      "id": "0508",
-      "tree": "zh",
-      "field": "full_name_zh",
+    "zh:0508:full_name_zh": {
       "value": "凛·寒水",
-      "valueHash": "12c641044b5e5ff693c95b15467fc823b4f3e11f",
+      "hash": "12c641044b5e5ff693c95b15467fc823b4f3e11f",
       "source": "赤鸮",
       "status": "",
       "note": "赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:0508:name_zh",
-      "id": "0508",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0508:name_zh": {
       "value": "凛",
-      "valueHash": "7e96cc0e342b138d63b12d74f3ca4691e5f9c8d3",
+      "hash": "7e96cc0e342b138d63b12d74f3ca4691e5f9c8d3",
       "source": "赤鸮",
       "status": "",
       "note": "赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一",
       "updatedAt": "2026-12-06T01:42:16+08:00"
     },
-    {
-      "key": "zh:023598:name_zh",
-      "id": "023598",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023598:name_zh": {
       "value": "束缚圣卫",
-      "valueHash": "83a19723658fcaff637055042eea795c0a040eb0",
+      "hash": "83a19723658fcaff637055042eea795c0a040eb0",
       "source": "赤鸮",
       "status": "待核",
       "note": "赤鸮《斗士-BOSS》玛格莉娜行「Bound Guardians / 束缚圣卫」；官方卡面中文名缺（原 [blank]）",
       "updatedAt": "2026-12-06T11:21:58+08:00"
     },
-    {
-      "key": "zh:021201b:name_zh",
-      "id": "021201b",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021201b:name_zh": {
       "value": "尚需装配",
-      "valueHash": "fd4aac7648e19f3be05df4aad20f266577aa4e3f",
+      "hash": "fd4aac7648e19f3be05df4aad20f266577aa4e3f",
       "source": "官方",
       "status": "已确认",
       "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
       "updatedAt": "2026-12-06T18:25:18+08:00"
     },
-    {
-      "key": "zh:020910:name_zh",
-      "id": "020910",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:020910:name_zh": {
       "value": "扳钳",
-      "valueHash": "0a64b9decc5be03eab22964fb79b888a05e32cc3",
+      "hash": "0a64b9decc5be03eab22964fb79b888a05e32cc3",
       "source": "官方",
       "status": "已确认",
       "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
       "updatedAt": "2026-12-06T18:25:18+08:00"
     },
-    {
-      "key": "zh:022204:name_zh",
-      "id": "022204",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:022204:name_zh": {
       "value": "玛扎洛斯",
-      "valueHash": "d1b80671dc73a77ae6fd27e31a1ad7f2e0dcd4e0",
+      "hash": "d1b80671dc73a77ae6fd27e31a1ad7f2e0dcd4e0",
       "source": "官方",
       "status": "已确认",
       "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
       "updatedAt": "2026-12-06T18:25:18+08:00"
     },
-    {
-      "key": "zh:022280:name_zh",
-      "id": "022280",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:022280:name_zh": {
       "value": "玛扎洛斯将至……",
-      "valueHash": "d4615430ada7dac41e18e467c3890beb8500d383",
+      "hash": "d4615430ada7dac41e18e467c3890beb8500d383",
       "source": "官方",
       "status": "已确认",
       "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
       "updatedAt": "2026-12-06T18:25:18+08:00"
     },
-    {
-      "key": "zh:023005:name_zh",
-      "id": "023005",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023005:name_zh": {
       "value": "地构",
-      "valueHash": "74fe2b5592b2024405fa0bf6d5916ebabb9d1254",
+      "hash": "74fe2b5592b2024405fa0bf6d5916ebabb9d1254",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021101b:name_zh",
-      "id": "021101b",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021101b:name_zh": {
       "value": "报仇之刃",
-      "valueHash": "2eeb1daca5e31d9fc29ec159b5666cebf45ad252",
+      "hash": "2eeb1daca5e31d9fc29ec159b5666cebf45ad252",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021104:name_zh",
-      "id": "021104",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021104:name_zh": {
       "value": "甜蜜的复仇",
-      "valueHash": "a1b6dc8bc78e8937a024583916f45806dccbf768",
+      "hash": "a1b6dc8bc78e8937a024583916f45806dccbf768",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021100:name_zh",
-      "id": "021100",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021100:name_zh": {
       "value": "埃力格",
-      "valueHash": "848b664c8a5be7abbab88526d16fc9092334524c",
+      "hash": "848b664c8a5be7abbab88526d16fc9092334524c",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021100:title_zh",
-      "id": "021100",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:021100:title_zh": {
       "value": "圣凯尔布兰的继任者",
-      "valueHash": "0a893e9bd2b0f032e6ba48a671ac3270ff4dcb01",
+      "hash": "0a893e9bd2b0f032e6ba48a671ac3270ff4dcb01",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021104b:name_zh",
-      "id": "021104b",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021104b:name_zh": {
       "value": "斩雷",
-      "valueHash": "eb60dbb6bde7bc5b9561b4688963139fd5de4a38",
+      "hash": "eb60dbb6bde7bc5b9561b4688963139fd5de4a38",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021106:name_zh",
-      "id": "021106",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021106:name_zh": {
       "value": "链缠",
-      "valueHash": "408f9a83c4f0d132415c2ae3f0bf173eaa992e77",
+      "hash": "408f9a83c4f0d132415c2ae3f0bf173eaa992e77",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021107:name_zh",
-      "id": "021107",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021107:name_zh": {
       "value": "雪恨",
-      "valueHash": "32bb12e46812d1d7f2a31de9bee4ff317f1cf539",
+      "hash": "32bb12e46812d1d7f2a31de9bee4ff317f1cf539",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021108:name_zh",
-      "id": "021108",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021108:name_zh": {
       "value": "反攻",
-      "valueHash": "578a5292548f56b7b68b1e033419b3bace1c9750",
+      "hash": "578a5292548f56b7b68b1e033419b3bace1c9750",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021109:name_zh",
-      "id": "021109",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021109:name_zh": {
       "value": "武技",
-      "valueHash": "d65be91f600d77ab067cfee0491021eecdb2d038",
+      "hash": "d65be91f600d77ab067cfee0491021eecdb2d038",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021110:name_zh",
-      "id": "021110",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021110:name_zh": {
       "value": "庇护",
-      "valueHash": "9bd3a41cfaa6c6efcb508f501411fe20d49ff0b3",
+      "hash": "9bd3a41cfaa6c6efcb508f501411fe20d49ff0b3",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021180:name_zh",
-      "id": "021180",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021180:name_zh": {
       "value": "雷霆一击",
-      "valueHash": "f42b8001ebf2aafe110abb9dea915c587c478552",
+      "hash": "f42b8001ebf2aafe110abb9dea915c587c478552",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021198:name_zh",
-      "id": "021198",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021198:name_zh": {
       "value": "报仇",
-      "valueHash": "1e94fe0b7eaea8d1cde7ee056faf63c713edce85",
+      "hash": "1e94fe0b7eaea8d1cde7ee056faf63c713edce85",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:021199:name_zh",
-      "id": "021199",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:021199:name_zh": {
       "value": "埃力格",
-      "valueHash": "848b664c8a5be7abbab88526d16fc9092334524c",
+      "hash": "848b664c8a5be7abbab88526d16fc9092334524c",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:0211:name_zh",
-      "id": "0211",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0211:name_zh": {
       "value": "埃力格",
-      "valueHash": "848b664c8a5be7abbab88526d16fc9092334524c",
+      "hash": "848b664c8a5be7abbab88526d16fc9092334524c",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:0211:unique_ability_zh",
-      "id": "0211",
-      "tree": "zh",
-      "field": "unique_ability_zh",
+    "zh:0211:unique_ability_zh": {
       "value": "报仇",
-      "valueHash": "1e94fe0b7eaea8d1cde7ee056faf63c713edce85",
+      "hash": "1e94fe0b7eaea8d1cde7ee056faf63c713edce85",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023000:name_zh",
-      "id": "023000",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023000:name_zh": {
       "value": "潘卓罗斯",
-      "valueHash": "51302bb0f818261497bd08f182a126e67fe04732",
+      "hash": "51302bb0f818261497bd08f182a126e67fe04732",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023000:title_zh",
-      "id": "023000",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:023000:title_zh": {
       "value": "流浪德鲁伊",
-      "valueHash": "946c31161036f58d9f5e080096cdba68a1188385",
+      "hash": "946c31161036f58d9f5e080096cdba68a1188385",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023001b:name_zh",
-      "id": "023001b",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023001b:name_zh": {
       "value": "生态魔法",
-      "valueHash": "a77101d51df0986771acd9412c3513cb075d33db",
+      "hash": "a77101d51df0986771acd9412c3513cb075d33db",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023004b:name_zh",
-      "id": "023004b",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023004b:name_zh": {
       "value": "地裂破",
-      "valueHash": "a45bf52a4f69c5a273a65d769843c42efed9a572",
+      "hash": "a45bf52a4f69c5a273a65d769843c42efed9a572",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023004:name_zh",
-      "id": "023004",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023004:name_zh": {
       "value": "崩山拳",
-      "valueHash": "6e37b977805e2aaf76b9a7a80b139c7906c54686",
+      "hash": "6e37b977805e2aaf76b9a7a80b139c7906c54686",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023006:name_zh",
-      "id": "023006",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023006:name_zh": {
       "value": "生态",
-      "valueHash": "014a015ae588c5c8f21e9b7daa44b46a2dac75ff",
+      "hash": "014a015ae588c5c8f21e9b7daa44b46a2dac75ff",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023007:name_zh",
-      "id": "023007",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023007:name_zh": {
       "value": "流浪",
-      "valueHash": "8fa470d6f292f447e007ee0088511e3ab937f5c3",
+      "hash": "8fa470d6f292f447e007ee0088511e3ab937f5c3",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023008:name_zh",
-      "id": "023008",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023008:name_zh": {
       "value": "树栖",
-      "valueHash": "26e2c1edf7fd21656db14acdc66528ea6440f4db",
+      "hash": "26e2c1edf7fd21656db14acdc66528ea6440f4db",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023009:name_zh",
-      "id": "023009",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023009:name_zh": {
       "value": "变形",
-      "valueHash": "6ef23d32aa4e46e78669775b8dc0b0890a9d09a6",
+      "hash": "6ef23d32aa4e46e78669775b8dc0b0890a9d09a6",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023010:name_zh",
-      "id": "023010",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023010:name_zh": {
       "value": "强击",
-      "valueHash": "ce7daa75ed47cf18f97dd852190dc660ab3abb74",
+      "hash": "ce7daa75ed47cf18f97dd852190dc660ab3abb74",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023095:name_zh",
-      "id": "023095",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023095:name_zh": {
       "value": "大地之墙",
-      "valueHash": "232837fc2d5ff95fb62c8411d7035fb8d5b40b78",
+      "hash": "232837fc2d5ff95fb62c8411d7035fb8d5b40b78",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023096:name_zh",
-      "id": "023096",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023096:name_zh": {
       "value": "春之薰风",
-      "valueHash": "f084029d2bd9a92024d018b4e2321bce9c325be0",
+      "hash": "f084029d2bd9a92024d018b4e2321bce9c325be0",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023097:name_zh",
-      "id": "023097",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023097:name_zh": {
       "value": "闪电风暴",
-      "valueHash": "f4b10c224062cc6d5cfb7e719a8d9626ae90a20a",
+      "hash": "f4b10c224062cc6d5cfb7e719a8d9626ae90a20a",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023098:name_zh",
-      "id": "023098",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023098:name_zh": {
       "value": "间歇喷泉",
-      "valueHash": "cafb8e3becf6f4f2a6feca653ebde37eff23876e",
+      "hash": "cafb8e3becf6f4f2a6feca653ebde37eff23876e",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:023099:name_zh",
-      "id": "023099",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:023099:name_zh": {
       "value": "潘卓罗斯",
-      "valueHash": "51302bb0f818261497bd08f182a126e67fe04732",
+      "hash": "51302bb0f818261497bd08f182a126e67fe04732",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:0230:name_zh",
-      "id": "0230",
-      "tree": "zh",
-      "field": "name_zh",
+    "zh:0230:name_zh": {
       "value": "潘卓罗斯",
-      "valueHash": "51302bb0f818261497bd08f182a126e67fe04732",
+      "hash": "51302bb0f818261497bd08f182a126e67fe04732",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:0230:title_zh",
-      "id": "0230",
-      "tree": "zh",
-      "field": "title_zh",
+    "zh:0230:title_zh": {
       "value": "流浪德鲁伊",
-      "valueHash": "946c31161036f58d9f5e080096cdba68a1188385",
+      "hash": "946c31161036f58d9f5e080096cdba68a1188385",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     },
-    {
-      "key": "zh:0230:full_name_zh",
-      "id": "0230",
-      "tree": "zh",
-      "field": "full_name_zh",
+    "zh:0230:full_name_zh": {
       "value": "潘卓罗斯·沙拉",
-      "valueHash": "552e78d2aa0acf02417b9990fd4ac053882d86ab",
+      "hash": "552e78d2aa0acf02417b9990fd4ac053882d86ab",
       "source": "官方",
       "status": "已确认",
       "note": "实卡逐字段核验（photo 2026-12-06/07）",
       "updatedAt": "2026-12-07T00:46:00+08:00"
     }
-  ]
+  }
 }
