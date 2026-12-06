@@ -5197,7 +5197,76 @@
    ],
    "note": "穿护甲韧性，不穿眩晕免疫",
    "variants": []
+  },
+  {
+   "key": "Force",
+   "en": "Force",
+   "zh": "能量",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "卷二",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "Force",
+    "能量"
+   ],
+   "note": "资源；官方中文「能量」；计数物见 Force Counter",
+   "variants": [],
+   "updatedAt": "2026-12-06T10:48:31+08:00"
+  },
+  {
+   "key": "Force Counter",
+   "en": "Force Counter",
+   "zh": "能量计数物",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "卷二",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "Force Counter",
+    "能量计数物"
+   ],
+   "note": "官方中文「能量计数物」；回合结束整理第 4 步发放",
+   "variants": [],
+   "updatedAt": "2026-12-06T10:48:31+08:00"
+  },
+  {
+   "key": "Discard Pile",
+   "en": "Discard Pile",
+   "zh": "弃牌堆",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "卷二",
+   "page_en": "12",
+   "confidence": "high",
+   "aliases": [
+    "Discard Pile",
+    "弃牌堆"
+   ],
+   "note": "弃牌堆1=最近、弃牌堆2=最远；英文 first/innermost、second/outermost",
+   "variants": [],
+   "updatedAt": "2026-12-06T10:48:31+08:00"
+  },
+  {
+   "key": "Round",
+   "en": "Round",
+   "zh": "轮",
+   "category": "术语",
+   "type": "核心词补录",
+   "page_zh": "p4",
+   "page_en": "9",
+   "confidence": "medium",
+   "aliases": [
+    "Round",
+    "轮",
+    "大轮"
+   ],
+   "note": "多回合组成一轮；与 beat（回合）区分",
+   "variants": [],
+   "updatedAt": "2026-12-06T10:48:31+08:00"
   }
  ],
- "updatedAt": "2026-12-06T03:19:14+08:00"
+ "updatedAt": "2026-12-06T10:48:31+08:00"
 }
