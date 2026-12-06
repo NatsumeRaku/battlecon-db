@@ -240,14 +240,16 @@ main.collapsed #listwrap{display:none!important;}
 /* ===== 本轮：卡框外左上角ID / finisher镜像图标 / standup填字 ===== */
 /* ── 非卡配件：按实卡形状显示（圆/方/五边形），尺寸比例＝实卡 63×89mm 基准 ── */
 .ncc-wrap{container-type:inline-size;position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
-.ncc{position:relative;margin:0 auto;display:flex;color:#1b1f27;
-  background:#f2ede1;box-shadow:0 6px 18px rgba(0,0,0,.35),inset 0 0 0 1px rgba(0,0,0,.12);
+.ncc{position:relative;margin:0 auto;display:flex;color:var(--fg);
+  background:linear-gradient(155deg,#20273a 0%,#141926 60%,#10141d 100%);
+  border:1px solid #4b5670;
+  box-shadow:0 8px 26px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.03);
   overflow:hidden}
 .ncc.round{width:50.79%;aspect-ratio:1/1;border-radius:50%;}
 .ncc.square{width:44.44%;aspect-ratio:1/1;border-radius:9px;}
 .ncc.pentagon{width:51.43%;aspect-ratio:1.618/1.539;
   clip-path:polygon(50% 0,100% 38.2%,81% 100%,19% 100%,0 38.2%);}
-.ncc-in{display:flex;flex-direction:column;justify-content:space-between;width:100%;text-align:center;}
+.ncc-in{display:flex;flex-direction:column;align-items:center;width:100%;height:100%;text-align:center;}
 .ncc.round .ncc-in{padding:10% 12%;}
 .ncc-arc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:inherit;}
 .ncc-arc .arc-nm{font-size:8.8px;font-weight:700;fill:#1b1f27;letter-spacing:.02em;}
@@ -258,13 +260,14 @@ main.collapsed #listwrap{display:none!important;}
 .ncc.round .ncc-in-fx .ncc-fx,.ncc.arc .ncc-in-fx .ncc-fx{font-size:4.3cqw;}
 .ncc.square .ncc-in{padding:9% 10%;}
 .ncc.pentagon .ncc-in{padding:19% 15% 21%;}
-.ncc-nm{font-weight:700;letter-spacing:.01em;line-height:1.15;font-size:5.6cqw;}
+.ncc-nm{font-weight:700;letter-spacing:.01em;line-height:1.15;font-size:5.6cqw;flex:none;}
 .ncc.round .ncc-nm{font-size:4.6cqw;}
 .ncc.pentagon .ncc-nm{font-size:4.4cqw;}
-.ncc-fx{font-size:3.1cqw;line-height:1.3;max-height:58%;overflow:hidden;}
+.ncc-fx{font-size:3.1cqw;line-height:1.3;max-height:58%;overflow:hidden;flex:1 1 auto;display:flex;align-items:center;justify-content:center;width:100%;}
+.ncc-fxt{display:block;width:100%;}
 .ncc-fx .eff,.ncc-fx .eff *{background:none!important;border:0!important;box-shadow:none!important;}
 .ncc-fx .eff{padding:0!important;margin:0!important;}
-.ncc-fx .tx,.ncc-fx .tx *{color:#1b1f27!important;}
+.ncc-fx .tx,.ncc-fx .tx *{color:inherit!important;}
 .ncc-fx .eff+.eff{margin-top:.25em!important;}
 .ncc.square .ncc-fx,.ncc.round .ncc-fx{font-size:3.2cqw;}
 .ncc.round.long .ncc-fx{font-size:2.95cqw;line-height:1.26;}
@@ -1687,12 +1690,12 @@ function nccCardHtml(r, terms, zh){
   if(Array.isArray(rawEff)) rawEff.forEach(pushEff);
   else if(rawEff&&typeof rawEff==='object') for(const k in rawEff){ const v=rawEff[k]; (Array.isArray(v)?v:[v]).forEach(pushEff); }
   const plainFx=lines.join(' ');
-  const fx=lines.length?('<div class="ncc-fx">'+lines.map(l=>esc(l)).join('<br>')+'</div>'):'';
+  const fx=lines.length?('<div class="ncc-fx"><span class="ncc-fxt">'+lines.map(l=>esc(l)).join('<br>')+'</span></div>'):'';
   const lab=(zh?'非卡配件':'Noncard Component')+' · '+(j.kind||j.shape||'');
   const long=plainFx.length>34?' long':'';
   const nmTxt=String(name||'').replace(/\s+/g,' ').trim();
   // 圆形：文字沿弧线排（上弧卡名、下弧效果），与实卡一致；过长则退回直排
-  const arcOK = cls==='round' && nmTxt.length<=18;
+  const arcOK = false;  // 文字不沿弧排：卡名在上、效果居中
   const fxArc = false;  // 下弧文字会被 CJK 自动包裹 span 打断，效果文字一律直排
   let inner;
   if(arcOK){
@@ -2020,7 +2023,7 @@ function detail(r) {
   fitFighterNameEn($('#detail'));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); });
   fitCardText($('#detail'));
-  fitStyleText($('#detail')); fitNccText($('#detail'));
+  fitStyleText($('#detail'));
   $('#detail').scrollTop = 0;
   const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
   const nc = $('#nextCard'); if (nc) nc.onclick = () => goCard(1);
@@ -2194,12 +2197,12 @@ if (EMO && TPL) { EMO = false; persistModes(); }   // 旧缓存可能两个都�
 syncTplTog(); syncEmoTog(); setTheme(THEME, false);
 renderCartChip();
 
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitStyleText($('#detail')); fitNccText($('#detail')); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitStyleText($('#detail')); });
 let _fitTimer = 0;
 window.addEventListener('resize', () => {
   clearTimeout(_fitTimer);
   _fitTimer = setTimeout(() => {
-    fitCardText($('#detail')); fitStyleText($('#detail')); fitNccText($('#detail'));
+    fitCardText($('#detail')); fitStyleText($('#detail'));
     const b = $('#edBar'); if (b && !b.hidden) applyBarPos(b);
   }, 120);
 });
