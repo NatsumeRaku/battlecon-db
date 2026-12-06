@@ -10,7 +10,7 @@
  "shape": "Round",
  "count": 2,
  "effects": [
-  "石肤：使用 1 个<i-sb>石肤</i-sb>，给自己或对手<b>护甲 2</b>与「当该斗士本回合首次移动时，阻止该移动」。"
+  "护甲 2，阻止首次移动。"
  ],
  "source": "Official Card (TTS Mod)"
 }

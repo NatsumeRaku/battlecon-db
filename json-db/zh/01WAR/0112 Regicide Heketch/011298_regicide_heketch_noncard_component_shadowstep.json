@@ -10,7 +10,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "使用 <i-sb>影步</i-sb>（<i-sb>+3 速度</i-sb>。瞬移至与对手相邻的任意一格。）"
+  "+3 速度，瞬移至相邻。"
  ],
  "source": "Official Card (TTS Mod)"
 }

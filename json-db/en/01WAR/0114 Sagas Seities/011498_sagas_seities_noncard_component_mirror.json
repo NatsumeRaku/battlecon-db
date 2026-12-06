@@ -8,7 +8,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "Use Mirror (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing Mirror)."
+  "Copy the bonuses and penalties on your opponent."
  ],
  "source": "Official Card (TTS Mod)"
 }

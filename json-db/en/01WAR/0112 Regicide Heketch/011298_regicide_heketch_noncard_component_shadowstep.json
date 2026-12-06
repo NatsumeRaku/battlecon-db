@@ -8,7 +8,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "Use Shadowstep (<i-sb>+3 Priority</i-sb>. Teleport to any space adjacent to the Opponent.)"
+  "+3 Priority, teleport adjacent."
  ],
  "source": "Official Card (TTS Mod)"
 }

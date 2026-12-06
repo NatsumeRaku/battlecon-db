@@ -10,7 +10,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "使用 <i-sb>洞察</i-sb>（造成一次激斗。若无法造成，则 <i-sb>+2 威力</i-sb>。）"
+  "展示：激斗。否则 +2 威力。"
  ],
  "source": "Official Card (TTS Mod)"
 }

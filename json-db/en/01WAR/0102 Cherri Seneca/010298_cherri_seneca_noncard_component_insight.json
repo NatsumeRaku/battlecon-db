@@ -8,7 +8,7 @@
  "shape": "Round",
  "count": 1,
  "effects": [
-  "Use Insight (Cause a Clash. <i-sb>+2 Power</i-sb> if you could not.)"
+  "Reveal: Clash. +2 Power otherwise."
  ],
  "source": "Official Card (TTS Mod)"
 }
