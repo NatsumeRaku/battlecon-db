@@ -3,7 +3,11 @@
 010100,WAR,name_zh,Cadenza,华彩乐段,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 010110,WAR,name_zh,Press,冲压,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 010199,WAR,name_zh,Cadenza,华彩乐段,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010207,WAR,name_zh,Dreamscape,梦域,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
+010411,WAR,name_zh,Inevitable,不当,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
+010413,WAR,name_zh,Almighty,无限,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
 010504,WAR,name_zh,Wrath of the Elements,元素之怒,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010806,WAR,name_zh,Blight,疫病,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
 011005,WAR,name_zh,Eternal,不朽,赤鸮,,台账：WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对
 011210,WAR,name_zh,Knives,小刀,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 011805,WAR,name_zh,Malicious,恶意,赤鸮,,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对
@@ -33,6 +37,7 @@
 0503,WAN,full_name_zh,Dajiin Nidala,达金·妮达拉,赤鸮,,genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神
 0503,WAN,name_zh,Dajiin,达金,赤鸮,,genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神
 0503,WAN,title_zh,Unbound Genie,不羁灵仆,赤鸮,,genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神
+050305,WAN,name_zh,Almighty,无限,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
 0504,WAN,full_name_zh,Feylana Chorgitz,菲拉娜·乔吉茨,赤鸮,,regulamancer=律法师（赤鸮用词库，regular+mancer）
 0504,WAN,name_zh,Feylana,菲拉娜,赤鸮,,regulamancer=律法师（赤鸮用词库，regular+mancer）
 0504,WAN,title_zh,Regulamancer,律法师,赤鸮,,regulamancer=律法师（赤鸮用词库，regular+mancer）
