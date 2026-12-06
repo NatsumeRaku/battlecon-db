@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ea3ecf7",
+   "eid": "edfd40a",
    "timing": "Start",
    "condition": "",
-   "effect": "Resolve one Poison tick, then halve the opponent's Poison (round down).",
-   "text": "<g-b>开始：</g-b>立刻结算一次<i-sb>毒发</i-sb>，然后对手的中毒层数减半（向下取整）。"
+   "effect": "<g-b>开始：</g-b>立刻结算一次<i-sb>毒发</i-sb>，然后移除对手一半的<i-sb>中毒标记</i-sb>（向下取整）。",
+   "text": "<g-b>开始：</g-b>立刻结算一次<i-sb>毒发</i-sb>，然后移除对手一半的<i-sb>中毒标记</i-sb>（向下取整）。"
   }
  ],
  "source": "DIY"

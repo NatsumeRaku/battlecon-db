@@ -15,18 +15,18 @@
  },
  "effects": [
   {
-   "eid": "ed3f540",
+   "eid": "ee91823",
    "timing": "Start",
    "condition": "",
-   "effect": "+X Power; X = the opponent's Poison x2.",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是对手中毒层数的两倍。"
+   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是对手<i-sb>中毒标记</i-sb>数的两倍。",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是对手<i-sb>中毒标记</i-sb>数的两倍。"
   },
   {
-   "eid": "e1bb60f",
+   "eid": "ebe1559",
    "timing": "Hit",
    "condition": "",
-   "effect": "Clear the opponent's Poison. This card cannot be countered.",
-   "text": "<r-b>命中：</r-b>清空对手的中毒层数。本牌不能被反击。"
+   "effect": "<r-b>命中：</r-b>移除对手的所有<i-sb>中毒标记</i-sb>。本牌不能被反击。",
+   "text": "<r-b>命中：</r-b>移除对手的所有<i-sb>中毒标记</i-sb>。本牌不能被反击。"
   }
  ],
  "linked": {

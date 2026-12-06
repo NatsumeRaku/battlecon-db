@@ -9,25 +9,25 @@
  "mechanic_summary": "Silent applies Poison (public, max 5) to the opponent. Poison ticks at the opponent's End phase; if the opponent Hits you this beat, it ticks early.",
  "effects": [
   {
-   "eid": "ebc98f5",
+   "eid": "e981ea2",
    "timing": "Setup",
    "condition": "",
-   "effect": "The opponent has 0 Poison (max 5), declared openly.",
-   "text": "<b>初始设置：</b>对手拥有 <i-sb>0 层中毒</i-sb>（上限 5），公开摆放。"
+   "effect": "<b>初始设置：</b>对手拥有 <i-sb>0 个中毒标记</i-sb>（上限 5，公开摆放，必要时使用额外计数物）。",
+   "text": "<b>初始设置：</b>对手拥有 <i-sb>0 个中毒标记</i-sb>（上限 5，公开摆放，必要时使用额外计数物）。"
   },
   {
-   "eid": "ea5c2e6",
+   "eid": "e040def",
    "timing": "Hit",
    "condition": "",
-   "effect": "The opponent gains 1 Poison.",
-   "text": "<r-b>命中：</r-b>对手获得 <i-sb>1 层中毒</i-sb>。"
+   "effect": "<r-b>命中：</r-b>对手获得 <i-sb>1 个中毒标记</i-sb>。",
+   "text": "<r-b>命中：</r-b>对手获得 <i-sb>1 个中毒标记</i-sb>。"
   },
   {
-   "eid": "ec962a5",
+   "eid": "ea21db6",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "During the opponent's End phase, each Poison deals 1 damage, ignoring Armor. If the opponent Hits you this beat, resolve one Poison tick right after that Hit.",
-   "text": "对手的<i-sb>结束阶段</i-sb>：每层中毒对其造成 <i-sb>1 伤害</i-sb>（无视护甲）。若对手本回合命中你，其毒发在命中后立即结算一次。"
+   "effect": "对手的<i-sb>结束阶段</i-sb>：对手每有 1 个<i-sb>中毒标记</i-sb>，就受到 <i-sb>1 伤害</i-sb>（无视护甲）。若对手本回合命中你，该结算在命中后立即触发一次。",
+   "text": "对手的<i-sb>结束阶段</i-sb>：对手每有 1 个<i-sb>中毒标记</i-sb>，就受到 <i-sb>1 伤害</i-sb>（无视护甲）。若对手本回合命中你，该结算在命中后立即触发一次。"
   }
  ],
  "source": "DIY"

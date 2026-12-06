@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e934abc",
+   "eid": "e775cfe",
    "timing": "Hit",
    "condition": "",
-   "effect": "The opponent gains 2 Poison.",
-   "text": "<r-b>命中：</r-b>对手获得 <i-sb>2 层中毒</i-sb>。"
+   "effect": "<r-b>命中：</r-b>对手获得 <i-sb>2 个中毒标记</i-sb>。",
+   "text": "<r-b>命中：</r-b>对手获得 <i-sb>2 个中毒标记</i-sb>。"
   }
  ],
  "source": "DIY"
