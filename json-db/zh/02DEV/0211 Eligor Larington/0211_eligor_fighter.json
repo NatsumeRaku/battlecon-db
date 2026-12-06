@@ -14,9 +14,9 @@
  "level_zh": "初级",
  "fighting_styles": "Slugger",
  "special_mechanic": "Vengeance",
- "unique_ability": "[blank]",
- "unique_ability_zh": "[blank]",
- "flavor": "\"我将报仇……\"",
+ "unique_ability": "Vengeance",
+ "unique_ability_zh": "报复",
+ "flavor": "\"我将报复……\"",
  "component_list": [
   "021101b",
   "021104",

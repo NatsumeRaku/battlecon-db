@@ -33,7 +33,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Regain 2 Vengeance",
-   "text": "<r-b>命中：</r-b>回收 <i-sb>2 报仇</i-sb>。"
+   "text": "<r-b>命中：</r-b>回收 <i-sb>2 报复</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

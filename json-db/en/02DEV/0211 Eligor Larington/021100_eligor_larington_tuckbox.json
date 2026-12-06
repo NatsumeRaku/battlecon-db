@@ -15,6 +15,13 @@
   "SUCCESSOR TO SAINT KEL BRAN"
  ],
  "quote_on_box": "\"Who is worthy to stand and face me?\"",
- "kit_content": [],
+ "kit_content": [
+  "Aegis",
+  "Martial",
+  "Counter",
+  "Vengeful",
+  "Chained",
+  "Retribution"
+ ],
  "source": "Official Card (TTS Mod)"
 }

@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Regain 2 Vengeance",
-   "text": "<p-b>当</p-b>你被命中时，回收 <i-sb>2 报仇</i-sb>。",
+   "text": "<p-b>当</p-b>你被命中时，回收 <i-sb>2 报复</i-sb>。",
    "background": "Gray Bar"
   },
   {
