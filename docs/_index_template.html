@@ -1439,13 +1439,39 @@ function makeNsrcDot(e) {
   }
   return b;
 }
-function makeAltSpan(e) {
+function makeAltSpan(e, ctx) {
   const a = nsrcAlts(e)[0];
   const s = document.createElement('span');
   s.className = 'nsrc-alt ' + (ALT_SRC_CLS[a.source] || 'src-draft');
   s.textContent = a.value;
-  s.title = '其他译法：' + a.value + '（' + (a.source || '') + (a.note ? ' · ' + a.note : '') + '）';
+  s.title = '其他译法：' + a.value + '（' + (a.source || '') + '）——点击采纳（加入改动篮）';
+  s.setAttribute('role', 'button');
+  s.tabIndex = 0;
+  const act = ev => {
+    ev.preventDefault(); ev.stopPropagation();
+    const r0 = hits[sel];
+    const cur = (r0 && r0.j && getPath(r0.j, ctx.field)) || e.value || '';
+    if (ctx && ctx.id) adoptAlt(ctx.id, ctx.field, cur, a);
+  };
+  s.onclick = act;
+  s.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') act(ev); };
   return s;
+}
+/* 采纳「其他译法」：整字段替换，直接进改动篮（可直接修正提交） */
+function adoptAlt(id, field, oldVal, a) {
+  const exists = CART.findIndex(it => it.id === id && it.field === field && it.mode === 'direct' && it.selected_new === a.value);
+  if (exists >= 0) { sugToast('这条已经在改动篮里了'); return; }
+  CART.push({
+    id: id, tree: 'zh', field: field,
+    mode: 'direct', source: (a.source || '社区') + (a.note ? ' · ' + a.note : ''),
+    selected_old: String(oldVal || ''), selected_new: a.value,
+    full_old: String(oldVal || ''), full_new: a.value,
+    reason: '采纳其他译法：' + a.value,
+    created_at: new Date().toISOString()
+  });
+  saveCart(); renderCartChip();
+  sugToast('已采纳「' + a.value + '」，加入改动篮');
+  hideNsrc();
 }
 function decorateNsrc(root, r) {
   if (!root || !r) return;
@@ -1469,7 +1495,7 @@ function decorateNsrc(root, r) {
     if (!e) return;
     const old = vc.querySelector('.nsrc-dot'); if (old) old.remove();
     vc.appendChild(makeNsrcDot(e));
-    if (nsrcAlts(e).length) vc.appendChild(makeAltSpan(e));
+    if (nsrcAlts(e).length) vc.appendChild(makeAltSpan(e, { id: id, field: k }));
   });
   /* 2) 卡面上的名称/称号：塞进元素内部，圆点紧跟译名（不被 flex 挤到下一行） */
   root.querySelectorAll('.card-wrap [data-edit-key]').forEach(el => {
@@ -1483,10 +1509,10 @@ function decorateNsrc(root, r) {
     const alts = nsrcAlts(e);
     if (en) {
       el.insertBefore(makeNsrcDot(e), en);
-      if (alts.length) el.insertBefore(makeAltSpan(e), en);
+      if (alts.length) el.insertBefore(makeAltSpan(e, { id: id, field: k }), en);
     } else {
       el.appendChild(makeNsrcDot(e));
-      if (alts.length) el.appendChild(makeAltSpan(e));
+      if (alts.length) el.appendChild(makeAltSpan(e, { id: id, field: k }));
     }
   });
 }
