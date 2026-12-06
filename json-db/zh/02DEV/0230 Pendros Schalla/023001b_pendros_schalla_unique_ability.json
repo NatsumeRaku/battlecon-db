@@ -9,6 +9,13 @@
  "mechanic_summary": "Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step.",
  "effects": [
   {
+   "timing": "",
+   "condition": "",
+   "effect": "Pendros has 4 different Environment Markers. Place them face-down. They flip face-up during the Reveal Step and are performed in the next Reveal Step.",
+   "text": "潘卓罗斯拥有 4 个不同的<i-sb>环境</i-sb>标记物，将它们面朝下放置。它们会在展示步骤中翻到面朝上，然后在下一个展示步骤中执行。",
+   "eid": "ee2da38"
+  },
+  {
    "eid": "ebec80b",
    "timing": "Setup",
    "condition": "",

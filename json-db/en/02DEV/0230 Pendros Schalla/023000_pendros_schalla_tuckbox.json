@@ -18,6 +18,13 @@
   "shifting terrain to your advantage to win!"
  ],
  "quote_on_box": "\"Don't turn back now-adventure awaits us!\"",
- "kit_content": [],
+ "kit_content": [
+  "Haymaker",
+  "Polymorphed",
+  "Arboreal",
+  "Wandering",
+  "Eco",
+  "Tectonic"
+ ],
  "source": "Official Card (TTS Mod)"
 }
