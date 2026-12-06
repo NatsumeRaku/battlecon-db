@@ -3,7 +3,7 @@
  "name": "Netherworld",
  "name_zh": "殁境",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": 1,
   "power": 3,

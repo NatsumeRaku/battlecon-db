@@ -134,7 +134,7 @@ FILES.append(('250101b_hermit_unique_ability.json', u))
 
 # --- Finisher α 连发 / β 绝响 ---
 fa = base('250104', 'Burst', '连发', 'Finisher')
-fa['crest'] = '<star8-alpha>'
+fa['crest'] = '<white-star8>'
 fa['stats'] = {'range': '1~3', 'power': 5, 'priority': 5, 'guard': 1}
 fa['effects'] = [{'timing': 'Reveal', 'condition': '', 'effect': 'For each bullet: +2 Power; fire all bullets.',
                   'text': '每有 1 弹：<i-sb>+2 威力</i-sb>；射出全部弹。'}]
@@ -143,7 +143,7 @@ fa['source'] = 'DIY'
 FILES.append(('250104_hermit_finisher_a_burst.json', fa))
 
 fb = base('250104b', 'Requiem', '绝响', 'Finisher')
-fb['crest'] = '<star8-beta>'
+fb['crest'] = '<gray-star8>'
 fb['stats'] = {'range': '1~2', 'power': 'X', 'priority': '6<initiative>', 'guard': 0}
 fb['effects'] = [{'timing': 'Start', 'condition': '',
                   'effect': 'Power +X. X = bullets in the Cylinder x3 (max 6); fire all bullets and reset the marker to slot 1.',

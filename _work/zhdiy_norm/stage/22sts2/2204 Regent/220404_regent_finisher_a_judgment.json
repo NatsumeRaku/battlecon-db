@@ -3,7 +3,7 @@
  "name": "Judgment",
  "name_zh": "裁决",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~2",
   "power": 6,

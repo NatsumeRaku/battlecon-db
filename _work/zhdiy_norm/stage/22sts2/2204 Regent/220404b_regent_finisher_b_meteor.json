@@ -3,7 +3,7 @@
  "name": "Meteor",
  "name_zh": "陨星",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": "2~5",
   "power": "X",

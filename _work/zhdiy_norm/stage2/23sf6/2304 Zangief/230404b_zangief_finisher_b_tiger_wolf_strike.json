@@ -3,7 +3,7 @@
  "name": "Tiger Wolf Strike",
  "name_zh": "伏虎击狼",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": "1~2",
   "power": "X",

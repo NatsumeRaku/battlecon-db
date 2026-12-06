@@ -3,7 +3,7 @@
  "name": "Molten Fist",
  "name_zh": "熔融之拳",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~2",
   "power": 5,

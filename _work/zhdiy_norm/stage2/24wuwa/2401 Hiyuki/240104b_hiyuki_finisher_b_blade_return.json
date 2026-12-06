@@ -3,7 +3,7 @@
  "name": "Blade Return",
  "name_zh": "<i-sb>归刃</i-sb>",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": "1~2",
   "power": "X",

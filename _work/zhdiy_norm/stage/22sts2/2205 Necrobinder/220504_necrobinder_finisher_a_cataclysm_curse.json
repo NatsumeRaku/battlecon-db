@@ -3,7 +3,7 @@
  "name": "Cataclysm Curse",
  "name_zh": "灾变之咒",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "2~4",
   "power": "X",

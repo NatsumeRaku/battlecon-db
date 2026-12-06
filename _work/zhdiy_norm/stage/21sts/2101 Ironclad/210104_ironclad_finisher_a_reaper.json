@@ -3,7 +3,7 @@
  "name": "Reaper",
  "name_zh": "死神",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~2",
   "power": 4,

@@ -3,7 +3,7 @@
  "name": "Treble",
  "name_zh": "高音",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~5",
   "power": "X",

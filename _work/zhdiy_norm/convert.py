@@ -446,7 +446,7 @@ def main():
                         obj['name'] = en_pair.get(side, en_name_card)
                         obj['name_zh'] = name_pair.get(side, zh_name)
                         obj['crest'] = (crest.get(side, '') if isinstance(crest, dict)
-                                        else ('<star8-alpha>' if i == 0 else '<star8-beta>')) if cat == 'Finisher' else ''
+                                        else ('<white-star8>' if i == 0 else '<gray-star8>')) if cat == 'Finisher' else ''
                         obj['stats'] = stat.get(side, {}) if (isinstance(stat, dict) and set(stat) & SIDES) else stat
                         obj['effects'] = conv_effects(side_eff, fid)
                         obj['linked'] = {'side': 'face' if i == 0 else 'back',

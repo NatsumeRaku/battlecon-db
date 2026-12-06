@@ -3,7 +3,7 @@
  "name": "Shatter",
  "name_zh": "碎裂",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": 1,
   "power": 2,

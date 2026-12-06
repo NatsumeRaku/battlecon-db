@@ -3,7 +3,7 @@
  "name": "Pale Rider",
  "name_zh": "苍白骑士",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": "1~5",
   "power": 7,

@@ -3,7 +3,7 @@
  "name": "Wraith",
  "name_zh": "幽魂",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": "1~3",
   "power": 3,

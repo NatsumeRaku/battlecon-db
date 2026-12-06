@@ -3,7 +3,7 @@
  "name": "Meteor Strike",
  "name_zh": "流星撞击",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": "2~4",
   "power": 9,

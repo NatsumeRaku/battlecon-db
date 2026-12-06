@@ -3,7 +3,7 @@
  "name": "Crescent",
  "name_zh": "月牙",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": "1~3",
   "power": "X",

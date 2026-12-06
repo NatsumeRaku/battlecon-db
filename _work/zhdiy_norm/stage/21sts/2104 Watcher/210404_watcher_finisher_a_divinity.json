@@ -3,7 +3,7 @@
  "name": "Divinity",
  "name_zh": "<i-sb>神格</i-sb>",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~2",
   "power": 4,

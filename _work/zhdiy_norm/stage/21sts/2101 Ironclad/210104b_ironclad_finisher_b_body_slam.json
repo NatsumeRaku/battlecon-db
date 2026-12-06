@@ -3,7 +3,7 @@
  "name": "Body Slam",
  "name_zh": "全身撞击",
  "category": "Finisher",
- "crest": "<star8-beta>",
+ "crest": "<gray-star8>",
  "stats": {
   "range": 1,
   "power": "2X",

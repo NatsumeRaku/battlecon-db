@@ -3,7 +3,7 @@
  "name": "Heart Sight",
  "name_zh": "见心",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~3",
   "power": 5,

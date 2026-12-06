@@ -3,7 +3,7 @@
  "name": "Poison Burst",
  "name_zh": "毒爆",
  "category": "Finisher",
- "crest": "<star8-alpha>",
+ "crest": "<white-star8>",
  "stats": {
   "range": "1~2",
   "power": "X",
