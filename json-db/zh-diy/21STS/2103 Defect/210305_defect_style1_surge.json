@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "eb4a2a0",
-   "timing": "Hit",
+   "eid": "eac6fa1",
+   "timing": "Ongoing",
    "condition": "",
-   "effect": "Push or Pull 1. Evoke 1 Lightning Orb.",
-   "text": "<r-b>命中：</r-b>推动或拉动 1。激发 <i-sb>1 闪电球</i-sb>。"
+   "effect": "If the opponent shares a band with any Orb, +2 Power; otherwise +0.",
+   "text": "若对手与任一球同带，<i-sb>+2 威力</i-sb>；否则 <i-sb>+0</i-sb>。"
   }
  ],
  "source": "DIY"

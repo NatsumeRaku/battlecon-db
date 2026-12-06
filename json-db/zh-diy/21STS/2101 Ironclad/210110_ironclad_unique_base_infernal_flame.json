@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e01d85f",
+   "eid": "ee11de3",
    "timing": "Reveal",
    "condition": "",
-   "effect": "You may discard any number of Style cards from your hand (max 2); +2 Power for each.",
-   "text": "<gy-b>展示：</gy-b>你可以弃置手牌中任意数量的风格牌（至多 2 张），每弃置 1 张就 <i-sb>+2 威力</i-sb>。"
+   "effect": "Discard up to 2 Style cards; for each, +2 Power and Regain 1 Ember.",
+   "text": "<gy-b>展示：</gy-b>你可以弃置至多 2 张风格牌，每弃置 1 张就 <i-sb>+2 威力</i-sb> 并获得 <i-sb>1 余烬</i-sb>。"
   }
  ],
  "source": "DIY"

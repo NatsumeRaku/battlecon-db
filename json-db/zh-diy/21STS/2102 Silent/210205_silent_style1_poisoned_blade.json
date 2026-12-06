@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "eabea72",
+   "eid": "e934abc",
    "timing": "Hit",
    "condition": "",
-   "effect": "Gain 2 Poison. Advance 1-2.",
-   "text": "<r-b>命中：</r-b>你获得 <i-sb>2 毒素</i-sb>。前进 1-2。"
+   "effect": "The opponent gains 2 Poison.",
+   "text": "<r-b>命中：</r-b>对手获得 <i-sb>2 层中毒</i-sb>。"
   }
  ],
  "source": "DIY"

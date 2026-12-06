@@ -15,18 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e106a18",
-   "timing": "Reveal",
+   "eid": "e6adc28",
+   "timing": "Start",
    "condition": "",
-   "effect": "Generate 1 Lightning Orb.",
-   "text": "<gy-b>展示：</gy-b>生成 <i-sb>1 闪电球</i-sb>。"
-  },
-  {
-   "eid": "e637800",
-   "timing": "Ongoing",
-   "condition": "",
-   "effect": "+X Power; X = the number of Lightning Orbs in your Orb Slots.",
-   "text": "<i-sb>+X 威力</i-sb>，X 是你充能球槽中闪电球的数量。"
+   "effect": "Move 1 Orb to any band, then +1 Armor.",
+   "text": "<g-b>开始：</g-b>将一个球移到任意一条带，然后 <i-sb>+1 护甲</i-sb>。"
   }
  ],
  "source": "DIY"

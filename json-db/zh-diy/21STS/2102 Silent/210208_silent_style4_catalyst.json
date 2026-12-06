@@ -15,19 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e4dbbc4",
-   "timing": "Reveal",
+   "eid": "ea3ecf7",
+   "timing": "Start",
    "condition": "",
-   "effect": "Double your Poison (max 6).",
-   "text": "<gy-b>展示：</gy-b>你的<i-sb>毒素</i-sb>翻倍（至多 6）。"
-  },
-  {
-   "eid": "e9e7f93",
-   "timing": "Before",
-   "condition": "",
-   "effect": "Discard 1 Style from your hand; gain 1 Energy.",
-   "text": "<bl-b>前置，可选：</bl-b>弃置 1 张手牌中的风格牌，获得 1 能量。",
-   "optional": true
+   "effect": "Resolve one Poison tick, then halve the opponent's Poison (round down).",
+   "text": "<g-b>开始：</g-b>立刻结算一次<i-sb>毒发</i-sb>，然后对手的中毒层数减半（向下取整）。"
   }
  ],
  "source": "DIY"

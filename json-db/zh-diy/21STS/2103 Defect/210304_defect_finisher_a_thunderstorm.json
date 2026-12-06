@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e115a89",
+   "eid": "e4ccd0e",
    "timing": "Start",
    "condition": "",
-   "effect": "+X Power; X = twice the number of Lightning Orbs in your discard zone.",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你消耗区中闪电球数的两倍。"
+   "effect": "+X Power; X = 3 + 2 per Orb in the opponent's band.",
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X = 3 + 与对手同带的球数 ×2。"
   }
  ],
  "linked": {

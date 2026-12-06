@@ -15,25 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ed66792",
-   "timing": "Ongoing",
+   "eid": "ee7d5e9",
+   "timing": "Hit",
    "condition": "",
-   "effect": "Armor 2",
-   "text": "<b>护甲 2</b>"
-  },
-  {
-   "eid": "e1f0cab",
-   "timing": "Before",
-   "condition": "",
-   "effect": "Retreat 1-3.",
-   "text": "<bl-b>前置：</bl-b>后退 1-3。"
-  },
-  {
-   "eid": "e2da1b0",
-   "timing": "End",
-   "condition": "your Armor was not fully consumed",
-   "effect": "Next beat, you have Armor X; X = your Armor this beat (max 2).",
-   "text": "<g-b>结束，护甲未被完全消耗：</g-b>下回合，你拥有 <b>护甲 X</b>，X 是你本回合的护甲值（至多 2）。"
+   "effect": "Gain 2 Armor. Burn this card.",
+   "text": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>。"
   }
  ],
  "source": "DIY"

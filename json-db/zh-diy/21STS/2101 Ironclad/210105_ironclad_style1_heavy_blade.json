@@ -22,11 +22,11 @@
    "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
-   "eid": "ebe1336",
+   "eid": "e722b60",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "For each Blood Rage spent on this attack: +1 Power.",
-   "text": "本攻击每消耗 <i-sb>1 血怒</i-sb>，就 <i-sb>+1 威力</i-sb>。"
+   "effect": "Burn this card. For each Ember spent on this attack: +1 Power.",
+   "text": "本牌<i-sb>烧毁</i-sb>。本攻击每消耗 <i-sb>1 余烬</i-sb>，就 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

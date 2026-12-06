@@ -6,30 +6,28 @@
  "series": "STS",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "mechanic_summary": "Ironclad has up to 5 Blood Rage counters and starts with 2. He can ante to take Chip 1 and Regain 1 Blood Rage (max 3 times per beat), or ante to spend 1 Blood Rage for +1 Power.",
+ "mechanic_summary": "Ironclad uses Ember: cards with Burn go to the Burn Pile instead of the loop. Ember is public (max 5) and can be spent for Power.",
  "effects": [
   {
-   "eid": "eb8222d",
+   "eid": "e023ec4",
    "timing": "Setup",
    "condition": "",
-   "effect": "You have 2 Blood Rage; consume the rest.",
-   "text": "<b>初始设置：</b>你拥有 <i-sb>2 血怒</i-sb>，消耗其余。"
+   "effect": "You have 0 Ember (max 5), declared openly.",
+   "text": "<b>初始设置：</b>你拥有 <i-sb>0 余烬</i-sb>（上限 5），公开摆放。"
   },
   {
-   "eid": "ef65231",
-   "timing": "Ante",
+   "eid": "e5a4367",
+   "timing": "Ongoing",
    "condition": "",
-   "effect": "Suffer Chip 1 to Regain 1 Blood Rage (max 3 per beat).",
-   "text": "<o-b>投注：</o-b>受到 <b>削命 1</b> 来回收 <i-sb>1 血怒</i-sb>（每回合最多 3 次）。",
-   "background": "Orange Bar"
+   "effect": "Whenever a card with Burn enters the Burn Pile, Regain 1 Ember.",
+   "text": "每当一张带<i-sb>烧毁</i-sb>的牌进入<i-sb>烧毁区</i-sb>，你获得 <i-sb>1 余烬</i-sb>。"
   },
   {
-   "eid": "eecb2bf",
+   "eid": "efbc44a",
    "timing": "Ante",
    "condition": "",
-   "effect": "Spend 1 Blood Rage: +1 Power.",
-   "text": "<o-b>投注：</o-b>支付 <i-sb>1 血怒</i-sb> 来 <i-sb>+1 威力</i-sb>。",
-   "background": "Orange Bar"
+   "effect": "Spend 2 Ember: this attack gets +2 Power.",
+   "text": "<o-b>投注：</o-b>支付 <b>2 余烬</b>，本次攻击 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "DIY"

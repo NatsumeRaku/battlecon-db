@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e66739c",
-   "timing": "Reveal",
+   "eid": "e72066c",
+   "timing": "Start",
    "condition": "",
-   "effect": "Suffer Chip 1; +2 Priority.",
-   "text": "<gy-b>展示：</gy-b>受到 <b>削命 1</b>，<i-sb>+2 速度</i-sb>。"
+   "effect": "You may burn 1 card from your hand: Regain 2 Ember.",
+   "text": "<g-b>开始：</g-b>你可以<i-sb>烧毁</i-sb>手牌中 1 张牌，获得 <i-sb>2 余烬</i-sb>。"
   }
  ],
  "source": "DIY"
