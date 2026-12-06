@@ -1,0 +1,24 @@
+{
+ "id": "023606",
+ "name": "Targeting Arm",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+3",
+  "priority": "0<initiative>",
+  "guard": 6
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack can target and hit any Opponent in its Range (not just the closest one).",
+   "text": "This attack can target and hit any Opponent in its Range (not just the closest one).",
+   "eid": "ec4a813"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

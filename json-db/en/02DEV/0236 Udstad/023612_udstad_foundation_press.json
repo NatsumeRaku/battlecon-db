@@ -1,0 +1,29 @@
+{
+ "id": "023612",
+ "name": "Press",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 1
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
+   "text": "<b>Unbreakable</b> (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
+   "eid": "e09f597"
+  },
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+1 Power per damage this attack has taken this beat.",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+1 Power</i-sb> per damage this attack has taken this beat.",
+   "eid": "ed6b21e"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

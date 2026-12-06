@@ -1,0 +1,24 @@
+{
+ "id": "023607",
+ "name": "Swift Arm",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "6<initiative>",
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "Ante",
+   "condition": "Limited",
+   "effect": "Trash 1 Force to give a Platform +2 Priority.",
+   "text": "<o-b>Limited Ante:</o-b> Trash 1 <i-sb>Force</i-sb> to give a <i>Platform</i> <i-sb>+2 Priority</i-sb>.",
+   "eid": "e983992"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

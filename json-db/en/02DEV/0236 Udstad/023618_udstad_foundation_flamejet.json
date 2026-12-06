@@ -1,0 +1,22 @@
+{
+ "id": "023618",
+ "name": "Flamejet",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": 1,
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~1 Range per Force in your supply.",
+   "text": "<bl-b>Before:</bl-b> <i-sb>+0~1 Range</i-sb> per <i-sb>Force</i-sb> in your supply.",
+   "eid": "ec438d1"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

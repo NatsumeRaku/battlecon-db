@@ -1,0 +1,22 @@
+{
+ "id": "023601",
+ "name": "Whirligig",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Return another unrevealed Foundation to your hand. Then replace it with this one, face-down.",
+   "text": "<r-b>Hit, Optional:</r-b> Return another unrevealed <i>Foundation</i> to your hand. Then replace it with this one, face-down.",
+   "eid": "ed73f2d"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

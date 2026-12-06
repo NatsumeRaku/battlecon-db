@@ -1,0 +1,22 @@
+{
+ "id": "023617",
+ "name": "Jab",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Armor 3. Give another Platform +3 Power.",
+   "text": "<b>Break:</b> <b>Armor 3</b>. Give another <i>Platform</i> <i-sb>+3 Power</i-sb>.",
+   "eid": "e3e0cd4"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

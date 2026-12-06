@@ -1,0 +1,29 @@
+{
+ "id": "023622",
+ "name": "Double Crush",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~3",
+  "power": 5
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
+   "text": "<b>Unbreakable</b> (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
+   "eid": "e09f597"
+  },
+  {
+   "timing": "Before",
+   "condition": "Choose One",
+   "effect": "Return another unrevealed Foundation to your hand. / Return this to your hand.",
+   "text": "<bl-b>Before, Choose One:</bl-b> Return another unrevealed <i>Foundation</i> to your hand. / Return this to your hand.",
+   "eid": "e6c03db"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

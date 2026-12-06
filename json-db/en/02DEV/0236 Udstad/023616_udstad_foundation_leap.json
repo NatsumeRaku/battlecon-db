@@ -1,0 +1,29 @@
+{
+ "id": "023616",
+ "name": "Leap",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "3~5",
+  "power": 2
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Advance or Retreat 1.",
+   "text": "<b>Break:</b> Advance or Retreat 1.",
+   "eid": "ec7cc66"
+  },
+  {
+   "timing": "End",
+   "condition": "",
+   "effect": "Teleport to any space.",
+   "text": "<b>End:</b> Teleport to any space.",
+   "eid": "e74b7c7"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

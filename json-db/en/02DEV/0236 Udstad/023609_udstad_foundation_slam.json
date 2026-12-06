@@ -1,0 +1,22 @@
+{
+ "id": "023609",
+ "name": "Slam",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "3~4",
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1.",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance or Retreat 1.",
+   "eid": "e52750d"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

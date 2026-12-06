@@ -1,0 +1,24 @@
+{
+ "id": "023624",
+ "name": "Charging Arm",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "5<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Gain 2 Force.",
+   "text": "<r-b>Hit:</r-b> Gain 2 <i-sb>Force</i-sb>.",
+   "eid": "e5f0ab1"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

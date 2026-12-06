@@ -1,0 +1,40 @@
+{
+ "id": "023604",
+ "name": "Recalibration",
+ "category": "Setup",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {},
+ "effects": [
+  {
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Activate a number of Platforms equal to the number of opposing fighters.",
+   "text": "<p-b>Setup:</p-b> Activate a number of <i>Platforms</i> equal to the number of opposing fighters.",
+   "eid": "e9cef97"
+  },
+  {
+   "timing": "Ante",
+   "condition": "Limited",
+   "effect": "Trash 1 Force to deactivate a Platform, activate a different Platform, and move any attached Foundation from the old Platform to the new one. All Bonuses and Penalties on the old attack are applied to the new one (other effects no longer apply).",
+   "text": "<o-b>Ante:</o-b> Trash 1 <i-sb>Force</i-sb> to deactivate a <i>Platform</i>, activate a different <i>Platform</i>, and move any attached <i>Foundation</i> from the old <i>Platform</i> to the new one. All Bonuses and Penalties on the old attack are applied to the new one (other effects no longer apply).",
+   "eid": "e7eab58"
+  },
+  {
+   "timing": "End",
+   "condition": "Optional",
+   "effect": "Close 1.",
+   "text": "<b>End, Optional:</b> Close 1.",
+   "eid": "e7a4f63"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Udstad’s attacks cannot be avoided.",
+   "text": "Udstad’s attacks cannot be avoided.",
+   "eid": "e6db38f"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "023615",
+ "name": "Lunge",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~2",
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Each",
+   "effect": "Push 2.",
+   "text": "<r-b>Hit, Each:</r-b> Push 2.",
+   "eid": "e05743a"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance 1.",
+   "text": "<bl-b>After:</bl-b> Advance 1.",
+   "eid": "e4f9e8a"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

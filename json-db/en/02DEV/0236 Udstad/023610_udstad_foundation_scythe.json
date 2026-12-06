@@ -1,0 +1,22 @@
+{
+ "id": "023610",
+ "name": "Scythe",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "2~3",
+  "power": 2
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 3. +3 Power if you pulled the Opponent past you.",
+   "text": "<r-b>Hit:</r-b> Pull 3. <i-sb>+3 Power</i-sb> if you pulled the Opponent past you.",
+   "eid": "ec6e5a3"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

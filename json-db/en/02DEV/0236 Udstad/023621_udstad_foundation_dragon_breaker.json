@@ -1,0 +1,29 @@
+{
+ "id": "023621",
+ "name": "Dragon Breaker",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "3~5",
+  "power": 8
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
+   "text": "<b>Unbreakable</b> (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
+   "eid": "e09f597"
+  },
+  {
+   "timing": "Before",
+   "condition": "this attack did not take damage",
+   "effect": "This attack’s Range becomes N/A.",
+   "text": "<bl-b>Before, this attack did not take damage:</bl-b> This attack’s Range becomes N/A.",
+   "eid": "ef21409"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

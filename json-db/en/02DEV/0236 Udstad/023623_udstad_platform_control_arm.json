@@ -1,0 +1,24 @@
+{
+ "id": "023623",
+ "name": "Control Arm",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "4<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Opponents cannot Advance past Udstad if this Platform is unbroken.",
+   "text": "Opponents cannot Advance past Udstad if this <i>Platform</i> is unbroken.",
+   "eid": "e8ec829"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

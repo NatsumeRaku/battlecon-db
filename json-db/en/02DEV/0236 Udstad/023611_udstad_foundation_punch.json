@@ -1,0 +1,14 @@
+{
+ "id": "023611",
+ "name": "Punch",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "2~4",
+  "power": 5
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

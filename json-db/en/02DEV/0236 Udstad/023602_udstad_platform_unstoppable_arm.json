@@ -1,0 +1,31 @@
+{
+ "id": "023602",
+ "name": "Unstoppable Arm",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+2",
+  "priority": "2<initiative>",
+  "guard": "<stun-shield>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable",
+   "text": "<b>Unbreakable</b>",
+   "eid": "eb21c42"
+  },
+  {
+   "timing": "Recycle",
+   "condition": "this attack hit",
+   "effect": "Activate an inactive Platform, then attach this card’s Foundation to it. Discard this Platform (it cycles normally). This Platform cannot be activated until it returns to your hand.",
+   "text": "<b>Recycle, this attack hit:</b> Activate an inactive <i>Platform</i>, then attach this card’s <i>Foundation</i> to it. Discard this <i>Platform</i> (it cycles normally). This <i>Platform</i> cannot be activated until it returns to your hand.",
+   "eid": "e41203e"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

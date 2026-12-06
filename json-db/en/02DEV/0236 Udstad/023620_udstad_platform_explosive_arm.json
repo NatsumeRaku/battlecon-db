@@ -1,0 +1,24 @@
+{
+ "id": "023620",
+ "name": "Explosive Arm",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "2<initiative>",
+  "guard": 5
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Inflict 2 Damage to each Opponent.",
+   "text": "<b>Break:</b> Inflict 2 Damage to each Opponent.",
+   "eid": "e42c4e0"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "023613",
+ "name": "Power Overload",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "1~3",
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Gain 1 Force per damage dealt by the attack that broke this.",
+   "text": "<b>Break:</b> Gain 1 <i-sb>Force</i-sb> per damage dealt by the attack that broke this.",
+   "eid": "e2e2904"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Deplete 2 Force.",
+   "text": "<bl-b>After:</bl-b> Deplete 2 <i-sb>Force</i-sb>.",
+   "eid": "e2bfcb9"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

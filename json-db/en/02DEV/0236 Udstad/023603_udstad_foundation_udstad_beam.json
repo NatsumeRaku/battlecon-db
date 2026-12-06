@@ -1,0 +1,22 @@
+{
+ "id": "023603",
+ "name": "Udstad Beam",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "5~8",
+  "power": 7
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "This attack’s Range becomes 3*. Then, perform this attack immediately.",
+   "text": "<b>Break:</b> This attack’s Range becomes 3*. Then, perform this attack immediately.",
+   "eid": "e30d463"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
