@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e4184ef",
+   "eid": "ec51661",
    "timing": "Reveal",
    "condition": "Frostflow not anted",
-   "effect": "+1 Power per depleted Frostflow",
-   "text": "<gy-b>Reveal,</gy-b> <i-sb>Frostflow</i-sb> not anted: <i-sb>+1 Power</i-sb> per depleted <i-sb>Frostflow</i-sb>."
+   "effect": "Reveal, Frostflow not Used: +1 Power per depleted Frostflow",
+   "text": "<gy-b>Reveal, <i-sb>Frostflow</i-sb> not Used:</gy-b> <i-sb>+1 Power</i-sb> per depleted <i-sb>Frostflow</i-sb>."
   },
   {
    "eid": "e5f4681",

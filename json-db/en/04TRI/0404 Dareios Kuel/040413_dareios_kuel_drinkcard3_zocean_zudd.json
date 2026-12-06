@@ -8,11 +8,11 @@
  "flavor": "“Perception is just a matter of perspective.”",
  "effects": [
   {
-   "eid": "e402775",
+   "eid": "e36fd0b",
    "timing": "Reveal",
    "condition": "",
-   "effect": "+1 Range",
-   "text": "<gy-b>Reveal:</gy-b> <i-sb>+1 Range</i-sb>, <i-sb>+1 Power</i-sb>"
+   "effect": "（删除该 Reveal 效果；+1 Power/+1 Range 改由卡面 stat box 常驻提供）",
+   "text": "（删除该 Reveal 效果；+1 Power/+1 Range 改由卡面 stat box 常驻提供）"
   },
   {
    "eid": "e22ba7d",

@@ -20,11 +20,11 @@
    "text": "<bl-b>Before:</bl-b> Withdraw all Go on and adjacent to the Opponent. <i-sb>+2 Power</i-sb> if any Go was withdrawn."
   },
   {
-   "eid": "ef3ec70",
+   "eid": "ef5026c",
    "timing": "End",
    "condition": "",
-   "effect": "Teleport to a space within Range",
-   "text": "<g-b>End:</g-b> Teleport to a space within Range."
+   "effect": "Teleport to a space within attack Range",
+   "text": "<g-b>End:</g-b> Teleport to a space within attack Range."
   }
  ],
  "source": "Official Card (TTS Mod)"

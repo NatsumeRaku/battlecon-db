@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e8514b6",
+   "eid": "ea57b04",
    "timing": "",
    "condition": "",
-   "effect": "Stun Immunity, Ignore Guard, Ignore Armor",
-   "text": "<b>Stun Immunity</b>, <b>Ignore Guard</b>, <b>Ignore Armor</b>"
+   "effect": "Stun Immunity, Ignore Guard, Ignore Armor（stats.guard 改为 \"\"）",
+   "text": "<b>Stun Immunity</b>, <b>Ignore Guard</b>, <b>Ignore Armor</b>（stats.guard 改为 \"<stun-shield>\"）"
   },
   {
    "eid": "e855bf9",

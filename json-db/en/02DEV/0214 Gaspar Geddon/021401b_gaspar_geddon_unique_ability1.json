@@ -14,26 +14,26 @@
    "text": "<b>Setup:</b> Place the <i-sb>Clone</i-sb> in the furthest space in the arena. Duplicated is inactive. (Gaspar's kit does not include a Dodge Base.)"
   },
   {
-   "eid": "e11a987",
+   "eid": "ea7ce98",
    "timing": "Ante",
    "condition": "",
-   "effect": "Activate Duplicated and place a Base from your hand on it face-up",
-   "text": "<o-b>Ante:</o-b> Activate Duplicated and place a Base from your hand on it face-up.",
+   "effect": "timing 改为 Ante (Limited)；Limited Ante: Activate Duplicated and place a Base from your hand on it face-up",
+   "text": "timing 改为 Ante (Limited)；<o-b>Limited Ante:</o-b> Activate Duplicated and place a Base from your hand on it face-up.",
    "background": "Orange Bar"
   },
   {
-   "eid": "ed56432",
+   "eid": "e5d91ce",
    "timing": "Reveal",
    "condition": "Clone in an unoccupied space, Duplicated",
-   "effect": "Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information",
-   "text": "<gy-b>Reveal, Clone in an unoccupied space, Duplicated:</gy-b> <i-sb>Clone</i-sb> becomes an allied fighter that executes the attack pair on your Duplicated card. While <i-sb>Clone</i-sb> is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information."
+   "effect": "同现有 Reveal 文本，在 “It can be stunned, but has no life and cannot be eliminated.” 后补一句：While Clone is a fighter, it is not considered a marker",
+   "text": "同现有 Reveal 文本，在 “It can be stunned, but has no life and cannot be eliminated.” 后补一句：While <i-sb>Clone</i-sb> is a fighter, it is not considered a marker."
   },
   {
-   "eid": "e18c9fc",
+   "eid": "eb06284",
    "timing": "Recycle",
    "condition": "Duplicated",
-   "effect": "Discard the Base on Duplicated and deactivate it",
-   "text": "<gy-b>Recycle, Duplicated:</gy-b> Discard the Base on <i-sb>Duplicated</i-sb> and deactivate it."
+   "effect": "Discard the Base on Duplicated and deactivate it. Clone becomes a marker instead of a fighter",
+   "text": "<gy-b>Recycle, Duplicated:</gy-b> Discard the Base on <i-sb>Duplicated</i-sb> and deactivate it. <i-sb>Clone</i-sb> becomes a marker instead of a fighter."
   }
  ],
  "source": "Official Card (TTS Mod)"

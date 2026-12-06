@@ -22,11 +22,11 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e03dcfc",
+   "eid": "eeef18f",
    "timing": "End",
    "condition": "Wings Depleted, Choose One",
-   "effect": "Choose One",
-   "text": "<g-b>End, Wings Depleted, Choose One:</g-b>"
+   "effect": "End, Wings Depleted, Choose One: · Regain 1 Force. · Trash 3 Force. If you do, regain your Wings",
+   "text": "<g-b>End, Wings Depleted, Choose One:</g-b> · Regain 1 Force. · Trash 3 Force. If you do, regain your <i-sb>Wings</i-sb>."
   },
   {
    "eid": "e65aae1",

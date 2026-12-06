@@ -37,11 +37,11 @@
    "text": "<gy-b>Reveal, 1+ active Embellishments:</gy-b> <i-sb>-3 Priority</i-sb> if. you have 2 active Embellishments. Otherwise, <i-sb>-1 Priority</i-sb>. Revealed Embellishments are applied to your attack."
   },
   {
-   "eid": "e4080c8",
+   "eid": "e414526",
    "timing": "Recycle",
    "condition": "",
-   "effect": "Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1."
+   "effect": "Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1. Embellishments are deactivated when they move to a Discard Pile",
+   "text": "<gy-b>Recycle:</gy-b> Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1. Embellishments are deactivated when they move to a Discard Pile."
   }
  ],
  "source": "Official Card (TTS Mod)"

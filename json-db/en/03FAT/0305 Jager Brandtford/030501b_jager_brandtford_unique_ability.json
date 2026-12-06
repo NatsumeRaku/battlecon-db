@@ -22,11 +22,11 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e53f8a0",
+   "eid": "e476088",
    "timing": "Recycle",
    "condition": "",
-   "effect": "If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally",
-   "text": "<gy-b>Recycle:</gy-b> If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally."
+   "effect": "If you executed a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally",
+   "text": "<gy-b>Recycle:</gy-b> If you executed a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally."
   }
  ],
  "source": "Pending Verification"

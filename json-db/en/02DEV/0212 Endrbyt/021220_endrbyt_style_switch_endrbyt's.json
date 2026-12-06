@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "ea456f6",
+   "eid": "e1c264c",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Spend Force equal to your life to replace your attack with your Finisher, remove this card from play, and pick up your Base",
-   "text": "<gy-b>Reveal:</gy-b> Spend <i-sb>Force</i-sb> equal to your life to replace your attack with your <i-sb>Finisher</i-sb>, remove this card from play, and pick up your <i-sb>Base</i-sb>."
+   "effect": "Trash Force equal to your life to replace your Attack Pair with your Finisher, remove this card from play, and pick up your Base",
+   "text": "<gy-b>Reveal:</gy-b> Trash <i-sb>Force</i-sb> equal to your life to replace your Attack Pair with your <i-sb>Finisher</i-sb>, remove this card from play, and pick up your <i-sb>Base</i-sb>."
   },
   {
    "eid": "e5aa941",

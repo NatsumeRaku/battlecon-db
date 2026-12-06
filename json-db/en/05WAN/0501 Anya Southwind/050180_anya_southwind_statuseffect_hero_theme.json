@@ -8,11 +8,11 @@
  "stats": {},
  "effects": [
   {
-   "eid": "ed51743",
+   "eid": "e3f86e8",
    "timing": "",
    "condition": "",
-   "effect": "Whenever you become Grounded or Flying, Advance or Retreat 0-3.",
-   "text": "(Whenever you become Grounded or Flying, Advance or Retreat 0-3.)"
+   "effect": "(When you become Grounded or Flying, Advance or Retreat 0-3.)",
+   "text": "(When you become Grounded or Flying, Advance or Retreat 0-3.)"
   }
  ],
  "source": "Official Card (TTS Mod)",

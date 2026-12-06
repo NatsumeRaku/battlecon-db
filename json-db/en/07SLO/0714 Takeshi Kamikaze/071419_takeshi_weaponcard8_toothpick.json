@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e6a3d52",
+   "eid": "ea75d7a",
    "timing": "Damage",
    "condition": "",
-   "effect": "Push 1 per damage dealt. Push as possible if you could not. Then, Chip 1 if the Opponent is on an edge of the arena",
-   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt. Push as possible if you could not. Then, <i-sb>Chip 1</i-sb> if the Opponent is on an edge of the arena."
+   "effect": "Push 1 per damage dealt. Push as far as possible if you could not. Then, Chip 1 if the Opponent is on an edge of the arena",
+   "text": "<r-b>Damage:</r-b> Push 1 per damage dealt. Push as far as possible if you could not. Then, <i-sb>Chip 1</i-sb> if the Opponent is on an edge of the arena."
   }
  ],
  "source": "Official Card (TTS Mod)"

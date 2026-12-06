@@ -14,11 +14,11 @@
    "text": "<b>Setup:</b> You have <i-sb>Insight</i-sb>."
   },
   {
-   "eid": "e13ad45",
+   "eid": "e659047",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Use Insight (Cause a Clash. +2 Power if you could not)",
-   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Insight</i-sb> (Cause a Clash. <i-sb>+2 Power</i-sb> if you could not).",
+   "effect": "Use Insight (Reveal: Cause a Clash. +2 Power if you could not)",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Insight</i-sb> (<gy-b>Reveal:</gy-b> Cause a Clash. <i-sb>+2 Power</i-sb> if you could not).",
    "background": "Orange Bar"
   },
   {

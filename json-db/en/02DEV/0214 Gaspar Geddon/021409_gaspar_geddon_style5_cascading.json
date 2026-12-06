@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e3c0db1",
+   "eid": "e76de53",
    "timing": "Before",
    "condition": "",
-   "effect": "Teleport or Shift Clone to any unoccupied space",
-   "text": "<bl-b>Before:</bl-b> Teleport or Shift <i-sb>Clone</i-sb> to any unoccupied space."
+   "effect": "Teleport Clone or Shift Clone to any unoccupied space",
+   "text": "<bl-b>Before:</bl-b> Teleport <i-sb>Clone</i-sb> or Shift <i-sb>Clone</i-sb> to any unoccupied space."
   }
  ],
  "source": "Official Card (TTS Mod)"

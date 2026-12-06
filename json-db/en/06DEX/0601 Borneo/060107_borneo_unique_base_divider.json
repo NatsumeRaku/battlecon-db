@@ -9,21 +9,14 @@
   "range": 1,
   "power": 4,
   "priority": 2,
-  "guard": 0
+  "guard": "<stun-shield>"
  },
  "effects": [
   {
    "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
-   "effect": "Stun Immunity",
-   "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
-  },
-  {
-   "eid": "e26b207",
-   "timing": "",
-   "condition": "",
-   "effect": "Armor 2",
+   "effect": "Stun Immunity, Armor 2",
    "text": "<b>Stun Immunity</b>, <b>Armor 2</b>"
   },
   {

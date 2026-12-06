@@ -6,7 +6,7 @@
  "series_full": "Trials of Indines",
  "crest": "<yellow-hexagon>",
  "stats": {
-  "range": "0~1",
+  "range": "+0~1",
   "power": "+1",
   "priority": "-1",
   "guard": "+0"

@@ -20,11 +20,11 @@
    "text": "<gy-b>Reveal, Range 1:</gy-b> The Opponent cannot Retreat."
   },
   {
-   "eid": "ed8f98a",
+   "eid": "e78fce8",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Negate Power and Priority bonuses from Chivalry",
-   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
+   "effect": "Negate Power and Priority bonuses from your unique ability's Ante effect",
+   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from your unique ability's <i-sb>Ante</i-sb> effect."
   }
  ],
  "source": "Official Card (TTS Mod)"

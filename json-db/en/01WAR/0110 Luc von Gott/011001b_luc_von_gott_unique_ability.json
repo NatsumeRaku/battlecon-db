@@ -22,11 +22,11 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e5d0c20",
+   "eid": "e5700d3",
    "timing": "Reveal",
    "condition": "1-2 Time anted",
-   "effect": "+1 Priority",
-   "text": "<g-b>Reveal, 1-2 Time anted:</g-b> <i-sb>+1 Priority</i-sb>."
+   "effect": "Reveal, 1-2 Time spent during ante: +1 Priority. | Start, 3-4 Time spent during ante, Optional: Advance 1-2. | Start, 5 Time spent during ante: Become Active Player",
+   "text": "<g-b>Reveal, 1-2 Time spent during ante:</g-b> <i-sb>+1 Priority</i-sb>. | <g-b>Start, 3-4 Time spent during ante, Optional:</g-b> Advance 1-2. | <g-b>Start, 5 Time spent during ante:</g-b> Become Active Player."
   },
   {
    "eid": "eb23c4f",

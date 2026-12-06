@@ -14,11 +14,11 @@
    "text": "<b>Setup:</b> Place the <i-sb>Ice</i-sb> Marker on the edge of the arena behind Dravil, and the <i-sb>Steam</i-sb> Marker on the edge of the arena in front of him."
   },
   {
-   "eid": "e1417b1",
+   "eid": "eb276fe",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Dravil's Ice triggers activate if he is closer to the Ice Marker than the Opponent. Dravil's Steam triggers activate if he is closer to the Steam Marker than the Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)",
-   "text": "Dravil's <i-sb>Ice</i-sb> triggers activate if he is closer to the <i-sb>Ice</i-sb> Marker than the Opponent. Dravil's <i-sb>Steam</i-sb> triggers activate if he is closer to the <i-sb>Steam</i-sb> Marker than the Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)"
+   "effect": "Dravil's Ice triggers activate if he is closer to the Ice Marker than any Opponent. Dravil's Steam triggers activate if he is closer to the Steam Marker than any Opponent",
+   "text": "Dravil's <i-sb>Ice</i-sb> triggers activate if he is closer to the <i-sb>Ice</i-sb> Marker than any Opponent. Dravil's <i-sb>Steam</i-sb> triggers activate if he is closer to the <i-sb>Steam</i-sb> Marker than any Opponent."
   }
  ],
  "source": "Official Card (TTS Mod)"

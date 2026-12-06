@@ -29,11 +29,11 @@
    "text": "· <i-sb>Rimehazard</i-sb>: <i-sb>+0~1 Range</i-sb> and \"Hit: <b>Armor 2</b>.\" · <i-sb>Demonclaw</i-sb>: <i-sb>+2 Power</i-sb> and \"Hit: You have <i-sb>+1 Priority</i-sb> next beat.\""
   },
   {
-   "eid": "e1c5dc5",
+   "eid": "e748874",
    "timing": "Recycle",
    "condition": "",
-   "effect": "Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion into Discard Pile 1."
+   "effect": "Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion, but not in your Discard Piles, into Discard Pile 1",
+   "text": "<gy-b>Recycle:</gy-b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion, but not in your Discard Piles, into Discard Pile 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

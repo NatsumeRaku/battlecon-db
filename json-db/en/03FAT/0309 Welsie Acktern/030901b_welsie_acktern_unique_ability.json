@@ -22,18 +22,18 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e43bd8b",
+   "eid": "e5599d2",
    "timing": "Hit",
    "condition": "",
-   "effect": "Regain a Recursion, placing it on your Attack",
-   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Recursion</i-sb>, placing it on your Attack."
+   "effect": "Regain a Recursion, placing it on your Attack Pair",
+   "text": "<r-b>Hit:</r-b> Regain a <i-sb>Recursion</i-sb>, placing it on your Attack Pair."
   },
   {
-   "eid": "e572264",
+   "eid": "e7605f5",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Recursion: P Recursion cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your Decisions, Recursions on that pair follow the cards",
-   "text": "<i-sb>Recursion</i-sb>: P <i-sb>Recursion</i-sb> cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your Decisions, <i-sb>Recursions</i-sb> on that pair follow the cards."
+   "effect": "Recursion can be placed on your Attack Pair; when the Attack Pair cycles to Discard 1, move Recursion on it to Discard 1 as well. When all cards in a Discard move to another location, Recursion in that Discard moves to the new location of the cards. Recursion moved to your Hand becomes depleted. Recursions in Discard Piles are considered to be in your supply (they can be spent and depleted)",
+   "text": "<i-sb>Recursion</i-sb>: <i-sb>Recursion</i-sb> can be placed on your Attack Pair; when the Attack Pair cycles to Discard 1, move <i-sb>Recursion</i-sb> on it to Discard 1 as well. When all cards in a Discard move to another location, <i-sb>Recursion</i-sb> in that Discard moves to the new location of the cards. <i-sb>Recursion</i-sb> moved to your Hand becomes depleted. <i-sb>Recursions</i-sb> in Discard Piles are considered to be in your supply (they can be spent and depleted)."
   }
  ],
  "source": "Official Card (TTS Mod)"

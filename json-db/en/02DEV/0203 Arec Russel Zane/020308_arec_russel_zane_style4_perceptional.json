@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "ec12779",
+   "eid": "ee08de7",
    "timing": "Start",
    "condition": "",
-   "effect": "Use an Influence (even if you anted another Influence this beat). The used Influence cannot be regained this beat",
-   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Influence</i-sb> <i>(even if you anted another <i-sb>Influence</i-sb> this beat)</i>. The used <i-sb>Influence</i-sb> cannot be regained this beat.",
+   "effect": "Use an Influence (even if you anted another Influence this beat). It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat",
+   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Influence</i-sb> <i>(even if you anted another <i-sb>Influence</i-sb> this beat)</i>. It affects Styles and Bases for both you and the Opponent. The used <i-sb>Influence</i-sb> cannot be regained this beat.",
    "optional": true
   },
   {

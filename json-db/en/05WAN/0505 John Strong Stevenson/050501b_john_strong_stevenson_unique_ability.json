@@ -14,11 +14,11 @@
    "text": "<b>Setup:</b> You have a <i-sb>Stoneskin</i-sb>. Deplete the remaining <i-sb>Stoneskin</i-sb>."
   },
   {
-   "eid": "e8d1c07",
+   "eid": "e222fe2",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Use a Stoneskin to give yourself or the Opponent Armor 2 and “When this fighter would move for the first time this beat, prevent that movement.”",
-   "text": "<o-b>Limited Ante:</o-b> Use a <i-sb>Stoneskin</i-sb> to give yourself or the Opponent <b>Armor 2</b> and “When this fighter would move for the first time this beat, prevent that movement.”",
+   "effect": "Spend a Stoneskin to give yourself or the Opponent Armor 2 and \"When this fighter would move for the first time this beat, prevent that movement.\"",
+   "text": "<o-b>Limited Ante:</o-b> Spend a <i-sb>Stoneskin</i-sb> to give yourself or the Opponent <b>Armor 2</b> and \"When this fighter would move for the first time this beat, prevent that movement.\"",
    "background": "Orange Bar"
   },
   {

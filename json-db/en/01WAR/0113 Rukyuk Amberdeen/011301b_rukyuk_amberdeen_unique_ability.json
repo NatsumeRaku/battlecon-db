@@ -22,11 +22,11 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e90a38e",
+   "eid": "ece9d14",
    "timing": "Before",
    "condition": "Ammo not anted",
    "effect": "This attack does not hit",
-   "text": "<bl-b>Before, Ammo not anted:</bl-b> This attack does not hit."
+   "text": "<bl-b>Before, Ammo not Used:</bl-b> This attack does not hit."
   }
  ],
  "source": "Official Card (TTS Mod)"

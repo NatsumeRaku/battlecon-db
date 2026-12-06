@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "ec80e6f",
+   "eid": "ea61c68",
    "timing": "Start",
    "condition": "",
-   "effect": "+2 Guard per Blade anted",
-   "text": "<g-b>Start:</g-b> <i-sb>+2 Guard</i-sb> per <i-sb>Blade</i-sb> anted."
+   "effect": "+2 Guard per Blade used this beat",
+   "text": "<g-b>Start:</g-b> <i-sb>+2 Guard</i-sb> per <i-sb>Blade</i-sb> used this beat."
   },
   {
    "eid": "eb5fb7b",

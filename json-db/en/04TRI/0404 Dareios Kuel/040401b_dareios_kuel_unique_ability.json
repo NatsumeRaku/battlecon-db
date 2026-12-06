@@ -29,11 +29,11 @@
    "text": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles."
   },
   {
-   "eid": "e41e5e3",
+   "eid": "e828455",
    "timing": "Recycle",
    "condition": "",
-   "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put any active Drinks into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put any active Drinks into Discard Pile 1."
+   "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put active Drinks that are not in your Discard into Discard Pile 1",
+   "text": "<gy-b>Recycle:</gy-b> Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put active Drinks that are not in your Discard into Discard Pile 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

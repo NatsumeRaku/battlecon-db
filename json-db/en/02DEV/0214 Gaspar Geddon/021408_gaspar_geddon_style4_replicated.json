@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "eb7704e",
+   "eid": "e7d65ee",
    "timing": "After",
    "condition": "Duplicated inactive, Clone's space unoccupied",
-   "effect": "Activate Duplicated and move the Base from this attack to it. Clone becomes an allied fighter that performs the Duplicated Attack Pair after this Attack Step ends",
-   "text": "<bl-b>After, <i-sb>Duplicated</i-sb> inactive, <i-sb>Clone</i-sb>'s space unoccupied:</bl-b> Activate <i-sb>Duplicated</i-sb> and move the Base from this attack to it. <i-sb>Clone</i-sb> becomes an allied fighter that performs the <i-sb>Duplicated</i-sb> Attack Pair after this Attack Step ends."
+   "effect": "After, Duplicated inactive, Clone's space unoccupied: Activate Duplicated and move the Base from this attack to it. Clone becomes an allied fighter that performs the Attack of Duplicated's Attack Pair after this Attack Step ends",
+   "text": "<bl-b>After, <i-sb>Duplicated</i-sb> inactive, <i-sb>Clone</i-sb>'s space unoccupied:</bl-b> Activate <i-sb>Duplicated</i-sb> and move the Base from this attack to it. <i-sb>Clone</i-sb> becomes an allied fighter that performs the Attack of <i-sb>Duplicated</i-sb>'s Attack Pair after this Attack Step ends."
   }
  ],
  "source": "Official Card (TTS Mod)"

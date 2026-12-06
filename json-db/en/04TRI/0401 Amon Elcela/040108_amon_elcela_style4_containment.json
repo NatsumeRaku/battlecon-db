@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e906049",
+   "eid": "ed91364",
    "timing": "",
    "condition": "",
-   "effect": "If the Opponent would Advance 2 or more spaces, instead they Advance 1. If the Opponent would Retreat 2 or more spaces, instead they Retreat 1",
-   "text": "If the Opponent would Advance 2 or more spaces, instead they Advance 1. If the Opponent would Retreat 2 or more spaces, instead they Retreat 1."
+   "effect": "Whenever an Opponent would Advance/Retreat with a single Movement effect, they Advance/Retreat 1 instead",
+   "text": "Whenever an Opponent would Advance/Retreat with a single Movement effect, they Advance/Retreat 1 instead."
   }
  ],
  "source": "Official Card (TTS Mod)"

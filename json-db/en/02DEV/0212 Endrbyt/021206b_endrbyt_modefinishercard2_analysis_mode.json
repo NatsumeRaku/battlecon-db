@@ -13,11 +13,11 @@
  "flavor": "\"I'll need to confiscate those relics for 'science'.\"",
  "effects": [
   {
-   "eid": "e6c8bf2",
+   "eid": "e298b2c",
    "timing": "Ante",
    "condition": "",
-   "effect": "Spend 2 Energy to add an Endrbyt Style from outside the game to your hand",
-   "text": "<o-b>Ante:</o-b> Spend <i-sb>2 Energy</i-sb> to add an Endrbyt Style from outside the game to your hand."
+   "effect": "Spend 2 Energy to add an Endrbyt Style that was removed from the game during this game to your hand",
+   "text": "<o-b>Ante:</o-b> Spend <i-sb>2 Energy</i-sb> to add an Endrbyt Style that was removed from the game during this game to your hand."
   },
   {
    "eid": "ecf2ec8",

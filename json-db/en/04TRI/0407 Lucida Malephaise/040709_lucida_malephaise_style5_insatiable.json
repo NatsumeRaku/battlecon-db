@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e86944d",
+   "eid": "e1948c3",
    "timing": "Whenever",
    "condition": "you are hit at Range 1",
-   "effect": "Stun Immunity",
-   "text": "<p-b>When</p-b> you are hit at Range 1, <b>Stun Immunity</b>."
+   "effect": "When you are hit by an attack at Range 1, Stun Immunity",
+   "text": "<p-b>When</p-b> you are hit by an attack at Range 1, <b>Stun Immunity</b>."
   },
   {
    "eid": "efa7b44",

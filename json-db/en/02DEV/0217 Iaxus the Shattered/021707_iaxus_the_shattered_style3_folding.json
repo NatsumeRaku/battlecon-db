@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e310141",
+   "eid": "ecb3542",
    "timing": "Hit",
    "condition": "Choose One",
-   "effect": "Range 1: Push 1-5. Range 2+: Pull 1-2",
-   "text": "<r-b>Hit, Choose One:</r-b> Range 1: Push 1-5. Range 2+: Pull 1-2."
+   "effect": "Push 1-5 if you are at Range 1. Otherwise, Pull 1-2",
+   "text": "<r-b>Hit:</r-b> Push 1-5 if you are at Range 1. Otherwise, Pull 1-2."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -14,11 +14,11 @@
    "text": "<b>Setup:</b> Deplete all Rend/Consume Tokens and place them with their Rend side up."
   },
   {
-   "eid": "ec0fa80",
+   "eid": "ee9daa5",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Use a Consume Token, and flip it to its Rend side as you deplete it",
-   "text": "<o-b>Limited Ante:</o-b> Use a Consume Token, and flip it to its Rend side as you deplete it.",
+   "effect": "Use up to 2 Consume Tokens, and flip them to their Rend side as you deplete them",
+   "text": "<o-b>Limited Ante:</o-b> Use up to 2 <i-sb>Consume</i-sb> Tokens, and flip them to their <i-sb>Rend</i-sb> side as you deplete them.",
    "background": "Orange Bar"
   },
   {

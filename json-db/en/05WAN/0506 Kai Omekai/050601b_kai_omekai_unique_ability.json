@@ -22,11 +22,11 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "ee795a3",
+   "eid": "e1680bc",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Perplexed: -1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat",
-   "text": "Perplexed: <i-sb>-1 Priority</i-sb> for each active Function, then deactivate all Functions. You may not ante more Functions this beat."
+   "effect": "The moment you become Perplexed, gain -1 Priority to yourself for each active Function, then deactivate all Functions. You may not use your unique ability's Ante",
+   "text": "<b>Perplexed:</b> The moment you become Perplexed, gain <i-sb>-1 Priority</i-sb> to yourself for each active Function, then deactivate all Functions. You may not use your unique ability's Ante."
   },
   {
    "eid": "e36e310",

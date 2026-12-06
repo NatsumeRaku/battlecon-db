@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "eb635e0",
+   "eid": "eafc11f",
    "timing": "Before",
    "condition": "Range not N/A",
-   "effect": "Swap your Base with a Base from your Stockpile. Continue resolving this attack using the new Base",
-   "text": "<bl-b>Before, Range not N/A:</bl-b> Swap your Base with a Base from your <i-sb>Stockpile</i-sb>. Continue resolving this attack using the new Base."
+   "effect": "Swap your attack's Base with a Base from your Stockpile. Continue resolving this attack using the new Base",
+   "text": "<bl-b>Before, Range not N/A:</bl-b> Swap your attack's Base with a Base from your <i-sb>Stockpile</i-sb>. Continue resolving this attack using the new Base."
   }
  ],
  "source": "Official Card (TTS Mod)"

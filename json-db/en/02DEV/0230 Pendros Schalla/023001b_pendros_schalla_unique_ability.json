@@ -28,11 +28,11 @@
    "text": "<gy-b>Reveal:</gy-b> Perform the effects of each face-up Environment on the fighter occupying that Environment's space. Withdraw all face-up Environments. Flip all face-down Environments face-up."
   },
   {
-   "eid": "ea79ba8",
+   "eid": "e62ac49",
    "timing": "Before",
    "condition": "",
-   "effect": "Place an Environment in a space without another Environment",
-   "text": "<bl-b>Before, Optional:</bl-b> Place an Environment in a space without another Environment.",
+   "effect": "Place an Environment face-down in a space without another Environment",
+   "text": "<bl-b>Before, Optional:</bl-b> Place an <i>Environment</i> face-down in a space without another <i>Environment</i>.",
    "optional": true
   }
  ],

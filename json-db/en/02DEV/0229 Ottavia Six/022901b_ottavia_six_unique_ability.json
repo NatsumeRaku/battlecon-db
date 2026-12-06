@@ -7,11 +7,11 @@
  "mechanic_summary": "Ottavia can guess the opponent's Priority. If correct, she gains a huge boost to speed.",
  "effects": [
   {
-   "eid": "ea3d0f7",
+   "eid": "ee8a8d4",
    "timing": "Ante",
    "condition": "",
-   "effect": "Choose a number as your Target Lock (replacing any previous selection). Then you pass (if the Opponent passes, this ends the ante)",
-   "text": "<o-b>Ante:</o-b> Choose a number as your Target Lock (replacing any previous selection). Then you pass (if the Opponent passes, this ends the ante).",
+   "effect": "Choose a number as your Target Lock (replacing any previous selection). If the Opponent's next ante is a pass, the Ante phase/step ends",
+   "text": "<o-b>Ante:</o-b> Choose a number as your Target Lock (replacing any previous selection). If the Opponent's next ante is a pass, the Ante phase/step ends.",
    "background": "Orange Bar"
   },
   {

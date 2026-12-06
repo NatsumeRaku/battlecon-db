@@ -21,11 +21,11 @@
    "text": "Possessed: The Puppet in your supply is considered Possessed."
   },
   {
-   "eid": "e99a588",
+   "eid": "e109556",
    "timing": "Recycle",
    "condition": "",
-   "effect": "Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left",
-   "text": "<gy-b>Recycle:</gy-b> Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left."
+   "effect": "Withdraw a Puppet in an unoccupied space to place the other Puppet from your supply into your space, then teleport to the space the withdrawn Puppet left",
+   "text": "<gy-b>Recycle:</gy-b> Withdraw a <i-sb>Puppet</i-sb> in an unoccupied space to place the other <i-sb>Puppet</i-sb> from your supply into your space, then teleport to the space the withdrawn <i-sb>Puppet</i-sb> left."
   },
   {
    "eid": "e642e3e",

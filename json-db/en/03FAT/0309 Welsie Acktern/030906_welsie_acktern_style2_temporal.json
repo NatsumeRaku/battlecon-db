@@ -9,15 +9,15 @@
   "range": "+0~1",
   "power": "+0",
   "priority": "-3",
-  "guard": "+0"
+  "guard": "<stun-shield>"
  },
  "effects": [
   {
-   "eid": "eee43e2",
+   "eid": "eb1ae8c",
    "timing": "",
    "condition": "",
-   "effect": "Stun Immunity, Recursion cannot be placed on this attack. This effect still works while it is in your Discard Piles",
-   "text": "<b>Stun Immunity</b>, <i-sb>Recursion</i-sb> cannot be placed on this attack. This effect still works while it is in your Discard Piles."
+   "effect": "Stun Immunity, Recursion cannot be placed on this Attack Pair. The clause preventing Recursion from being placed on this Attack Pair still works while this card is in your Discard Piles",
+   "text": "<b>Stun Immunity</b>, <i-sb>Recursion</i-sb> cannot be placed on this Attack Pair. The clause preventing Recursion from being placed on this Attack Pair still works while this card is in your Discard Piles."
   },
   {
    "eid": "e1e82a5",

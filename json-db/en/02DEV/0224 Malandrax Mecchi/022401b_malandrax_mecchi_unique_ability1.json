@@ -22,19 +22,19 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "eb68a1d",
+   "eid": "edd70af",
    "timing": "Whenever",
    "condition": "the opponent fulfills the Trigger condition on a set Trap Card",
-   "effect": "Reveal it and perform its Spring effect, then pick it up",
-   "text": "<p-b>Whenever</p-b> the opponent fulfills the Trigger condition on a set Trap Card, reveal it and perform its Spring effect, then pick it up.",
+   "effect": "When the Opponent fulfills the Trigger condition on a set Trap Card, you may reveal it and perform its Spring effect. If you do, pick it up",
+   "text": "When the Opponent fulfills the Trigger condition on a set Trap Card, you may reveal it and perform its Spring effect. If you do, pick it up.",
    "background": "Gray Bar"
   },
   {
-   "eid": "e39f19b",
+   "eid": "e3ad337",
    "timing": "End",
    "condition": "",
-   "effect": "Pick up any Traps which are still set",
-   "text": "<g-b>End:</g-b> Pick up any Traps which are still set."
+   "effect": "Pick up all Traps which are still set",
+   "text": "<g-b>End:</g-b> Pick up all Traps which are still set."
   }
  ],
  "source": "Official Card (TTS Mod)"

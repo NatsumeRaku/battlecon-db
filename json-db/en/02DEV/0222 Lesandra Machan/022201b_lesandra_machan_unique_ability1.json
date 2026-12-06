@@ -14,11 +14,11 @@
    "text": "<b>Setup:</b> Borneo is active. Other Familiars are inactive."
   },
   {
-   "eid": "e59b0eb",
+   "eid": "e50c72d",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Blood: Your Blood is equal to the damage you dealt during this beat (it re sets to 0 after Recycle)",
-   "text": "Blood: Your Blood is equal to the damage you dealt during this beat (it re sets to 0 after Recycle)."
+   "effect": "Each point of damage you deal provides +1 Blood. (Blood resets to 0 after the Recycle step)",
+   "text": "Blood: Each point of damage you deal provides <i-sb>+1 Blood</i-sb>. (<i-sb>Blood</i-sb> resets to 0 after the Recycle step)"
   },
   {
    "eid": "eac78c8",

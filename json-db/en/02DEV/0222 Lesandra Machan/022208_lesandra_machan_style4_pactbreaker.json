@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "ef3ec87",
+   "eid": "e78b831",
    "timing": "Start",
    "condition": "[blank]",
-   "effect": "Spend 3 life for +3 Blood",
-   "text": "<g-b>Start, did not Ante a <i>Familiar</i>:</g-b> Spend 3 life for <i-sb>+3 Blood</i-sb>."
+   "effect": "Start, did not use a Familiar's Ante: Spend 3 life for +3 Blood",
+   "text": "<g-b>Start, did not use a <i>Familiar</i>'s Ante:</g-b> Spend 3 life for <i-sb>+3 Blood</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

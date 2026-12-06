@@ -9,7 +9,7 @@
   "range": "2~5",
   "power": "<draw>",
   "priority": 1,
-  "guard": 0
+  "guard": "<stun-shield>"
  },
  "flavor": "Such a fragile thread that binds us...",
  "effects": [

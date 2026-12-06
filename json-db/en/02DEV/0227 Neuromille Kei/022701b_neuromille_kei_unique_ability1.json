@@ -7,11 +7,11 @@
  "mechanic_summary": "Kei has 6 Gel Markers, which it uses to extend its range. It picks up Gel by moving around the board and using its styles.",
  "effects": [
   {
-   "eid": "ecc4834",
+   "eid": "e61dae4",
    "timing": "Setup",
    "condition": "",
-   "effect": "All Gel is in your supply",
-   "text": "<b>Setup:</b> All <i-sb>Gel</i-sb> is in your supply."
+   "effect": "All Gel is in your supply. Placed Gel must come from your supply",
+   "text": "<b>Setup:</b> All <i-sb>Gel</i-sb> is in your supply. Placed <i-sb>Gel</i-sb> must come from your supply."
   },
   {
    "eid": "e17a867",

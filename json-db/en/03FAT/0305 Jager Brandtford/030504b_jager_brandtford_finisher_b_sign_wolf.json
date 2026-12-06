@@ -14,11 +14,11 @@
  "flavor": "I've been looking forward to this!",
  "effects": [
   {
-   "eid": "e82ee20",
+   "eid": "e9fb96f",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Recover any Signature Move. Replace this attack with a Signature Move of your choice",
-   "text": "<p-b>Reveal, Optional:</p-b> Recover any <b>Signature Move</b>. Replace this attack with a <b>Signature Move</b> of your choice.",
+   "effect": "Recover any Signature Move. Execute a Signature Move from your hand instead of this finisher",
+   "text": "<p-b>Reveal, Optional:</p-b> Recover any <b>Signature Move</b>. Execute a <b>Signature Move</b> from your hand instead of this finisher.",
    "optional": true
   }
  ],

@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e9b4a3e",
+   "eid": "ecc4e37",
    "timing": "",
    "condition": "",
-   "effect": "Drinks in your Discard Piles do not cycle",
-   "text": "<i-sb>Drinks</i-sb> in your Discard Piles do not cycle."
+   "effect": "Drinks in Discard Piles do not move during recycle",
+   "text": "<i-sb>Drinks</i-sb> in Discard Piles do not move during recycle."
   },
   {
    "eid": "e49225a",

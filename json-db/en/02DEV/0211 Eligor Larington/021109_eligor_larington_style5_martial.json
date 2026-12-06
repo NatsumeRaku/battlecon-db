@@ -20,11 +20,11 @@
    "text": "<bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>."
   },
   {
-   "eid": "e43da911b",
+   "eid": "e9d1072",
    "timing": "Before",
    "condition": "5 Vengeance",
-   "effect": "+2 Power",
-   "text": "<bl-b>Before, 5 <i-sb>Vengeance</i-sb>:</bl-b> <i-sb>+2 Power</i-sb>."
+   "effect": "Before, 5+ Vengeance Held: +2 Power",
+   "text": "<bl-b>Before, 5+ <i-sb>Vengeance</i-sb> Held:</bl-b> <i-sb>+2 Power</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

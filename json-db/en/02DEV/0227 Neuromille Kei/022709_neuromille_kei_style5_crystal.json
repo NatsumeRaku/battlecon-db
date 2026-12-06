@@ -13,11 +13,11 @@
  },
  "effects": [
   {
-   "eid": "e7feda8",
+   "eid": "e7d099c",
    "timing": "When",
    "condition": "you are hit",
-   "effect": "Place a Gel in your space and Retreat 1-2. If you did, +2 Power",
-   "text": "<p-b>When</p-b> you are hit, place a <i-sb>Gel</i-sb> in your space and Retreat 1-2. If you did, <i-sb>+2 Power</i-sb>.",
+   "effect": "When you are hit, place a Gel in your space, then Retreat 1-2. If you placed Gel and Retreated, +2 Power",
+   "text": "<p-b>When</p-b> you are hit, place a <i-sb>Gel</i-sb> in your space, then Retreat 1-2. If you placed <i-sb>Gel</i-sb> and Retreated, <i-sb>+2 Power</i-sb>.",
    "background": "Gray Bar"
   },
   {
