@@ -216,6 +216,35 @@ def inject_l10n(html, l10n):
     return html[:pos] + script + html[pos:]
 
 
+def load_verified():
+    """读 convention/斗士核验状态.json：列出「逐字段对照实卡核验过」的斗士 id。
+
+    返回 {4位斗士id: {...}}；缺文件返回空表（页面不标绿，不影响构建）。
+    """
+    path = os.path.join(ROOT, 'convention', '斗士核验状态.json')
+    try:
+        doc = json.load(open(path, encoding='utf-8-sig'))
+    except FileNotFoundError:
+        return {}
+    except Exception as e:
+        print('!! 核验状态读取失败:', e)
+        return {}
+    return doc.get('verified') or {}
+
+
+def inject_verified(html, verified):
+    """把已核验斗士表注入 <head>（页面在 tile 上标深绿）。"""
+    if not verified:
+        return html
+    script = '<script>window.__VERIFIED__=' + js_literal(sorted(verified.keys())) + ';</script>'
+    marker = '<head>'
+    idx = html.find(marker)
+    if idx < 0:
+        return script + html
+    pos = idx + len(marker)
+    return html[:pos] + script + html[pos:]
+
+
 def load_ledger(recs):
     """读 convention/译名来源.json，校验 valueHash，产出页面用的来源索引。
 
@@ -319,13 +348,14 @@ def main():
     sug = load_suggestions()
     nsrc = load_ledger(recs)
     l10n = load_l10n()
+    verified = load_verified()
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
-    browse = inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n)
+    browse = inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified)
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
-    home = inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n)
+    home = inject_verified(inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n), verified)
     home_out = os.path.join(OUT, 'index.html')
     open(home_out, 'w', encoding='utf-8', newline='\n').write(home)
     # 斗士卡牌总览（每斗士一页，数据按 fighter 分包，不含全库 k 字段）
@@ -333,7 +363,7 @@ def main():
     ftpl = open(FIGHTER_TEMPLATE, encoding='utf-8').read()
     fighter_out = os.path.join(OUT, 'fighter.html')
     open(fighter_out, 'w', encoding='utf-8', newline='\n').write(
-        inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n))
+        inject_verified(inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n), verified))
     print('records', len(recs))
     print('suggestions', len(sug['items']), 'build', sug['buildSha'] or '(no git)')
     print('nsrc', nsrc['coverage'])

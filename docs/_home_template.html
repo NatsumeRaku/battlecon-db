@@ -131,6 +131,8 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 [data-theme="light"] .tabs button.on{color:#182230;border-color:var(--acc);background:#dbe8ff}
 [data-theme="light"] .series{background:#fff}
 [data-theme="light"] .tile{background:#fff}
+.tile.verified{background:linear-gradient(155deg,rgba(24,68,44,.85),rgba(15,46,30,.92));border-color:#2f6b4a;box-shadow:inset 0 0 0 1px rgba(70,170,110,.18)}
+[data-theme="light"] .tile.verified{background:linear-gradient(155deg,#e3f5e9,#d2ecdb);border-color:#3f8a5f}
 [data-theme="light"] .tile:hover{background:#f2f6fc}
 [data-theme="light"] .htitle,[data-theme="light"] .mech{color:#475467}
 </style>
@@ -187,6 +189,7 @@ function mech(f, byId, zh){
   }
   return '';
 }
+const VERIFIED=new Set(window.__VERIFIED__||[]);
 function tile(f, byId, zh, tree){
   const id = f.id||'';
   const tre = tree || (zh?'zh':'en');
@@ -202,7 +205,8 @@ function tile(f, byId, zh, tree){
     });
     if (ncs.length === 1) mid = ncs[0];
   }
-  return '<a class="tile" data-nid="'+esc(id)+'" href="fighter.html?tree='+tre+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌总览"><div class="info">'
+  const ver=VERIFIED.has(String(id).slice(0,4))?' verified':'';
+  return '<a class="tile'+ver+'" data-nid="'+esc(id)+'" href="fighter.html?tree='+tre+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌总览"><div class="info">'
     +'<div class="hid">ID '+esc(id)+'</div>'
     +'<div class="hname">'+esc(name)+'</div>'
     +(title?'<div class="htitle">'+esc(title)+'</div>':'')
