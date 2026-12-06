@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to any space",
-   "text": "<bl-b>前置，响应玩家：</bl-b>瞬移至任意格。"
+   "text": "<bl-b>前置，后手玩家：</bl-b>瞬移至任意格。"
   }
  ],
  "source": "Official Card (TTS Mod)"

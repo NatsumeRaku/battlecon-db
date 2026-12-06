@@ -40,7 +40,7 @@
    "timing": "End",
    "condition": "后手玩家",
    "effect": "Regain Mirror",
-   "text": "<g-b>结束，响应玩家：</g-b>回收<i-sb>镜</i-sb>。"
+   "text": "<g-b>结束，后手玩家：</g-b>回收<i-sb>镜</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

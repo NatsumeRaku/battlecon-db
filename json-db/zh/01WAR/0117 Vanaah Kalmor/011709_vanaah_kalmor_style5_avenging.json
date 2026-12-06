@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "后手玩家",
    "effect": "+3 Power",
-   "text": "<r-b>命中，响应玩家：</r-b> <i-sb>+3 威力</i-sb>。"
+   "text": "<r-b>命中，后手玩家：</r-b> <i-sb>+3 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"
