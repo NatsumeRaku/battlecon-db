@@ -22,11 +22,11 @@
    "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
-   "eid": "e722b60",
+   "eid": "ebdfbf8",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Burn this card. For each Ember spent on this attack: +1 Power.",
-   "text": "本牌<i-sb>烧毁</i-sb>。本攻击每消耗 <i-sb>1 余烬</i-sb>，就 <i-sb>+1 威力</i-sb>。"
+   "effect": "本牌<i-sb>烧毁</i-sb>（结算后进入<i-sb>烧毁区</i-sb>）。本攻击每消耗 <i-sb>1 余烬</i-sb>，就 <i-sb>+1 威力</i-sb>。",
+   "text": "本牌<i-sb>烧毁</i-sb>（结算后进入<i-sb>烧毁区</i-sb>）。本攻击每消耗 <i-sb>1 余烬</i-sb>，就 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

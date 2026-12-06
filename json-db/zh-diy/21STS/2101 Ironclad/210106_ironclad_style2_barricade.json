@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ee7d5e9",
+   "eid": "eccae15",
    "timing": "Hit",
    "condition": "",
-   "effect": "Gain 2 Armor. Burn this card.",
-   "text": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>。"
+   "effect": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>（结算后进入<i-sb>烧毁区</i-sb>）。",
+   "text": "<r-b>命中：</r-b>获得 <i-sb>2 护甲</i-sb>。本牌<i-sb>烧毁</i-sb>（结算后进入<i-sb>烧毁区</i-sb>）。"
   }
  ],
  "source": "DIY"

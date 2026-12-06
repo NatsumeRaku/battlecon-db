@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e72066c",
+   "eid": "e6f41b4",
    "timing": "Start",
    "condition": "",
-   "effect": "You may burn 1 card from your hand: Regain 2 Ember.",
-   "text": "<g-b>开始：</g-b>你可以<i-sb>烧毁</i-sb>手牌中 1 张牌，获得 <i-sb>2 余烬</i-sb>。"
+   "effect": "<g-b>开始：</g-b>你可以将手牌中 1 张牌置于<i-sb>烧毁区</i-sb>，获得 <i-sb>2 余烬</i-sb>。",
+   "text": "<g-b>开始：</g-b>你可以将手牌中 1 张牌置于<i-sb>烧毁区</i-sb>，获得 <i-sb>2 余烬</i-sb>。"
   }
  ],
  "source": "DIY"

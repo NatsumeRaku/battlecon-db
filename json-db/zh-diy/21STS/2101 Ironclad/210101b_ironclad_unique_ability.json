@@ -9,24 +9,38 @@
  "mechanic_summary": "Ironclad uses Ember: cards with Burn go to the Burn Pile instead of the loop. Ember is public (max 5) and can be spent for Power.",
  "effects": [
   {
-   "eid": "e023ec4",
+   "eid": "e7be967",
    "timing": "Setup",
    "condition": "",
-   "effect": "You have 0 Ember (max 5), declared openly.",
-   "text": "<b>初始设置：</b>你拥有 <i-sb>0 余烬</i-sb>（上限 5），公开摆放。"
+   "effect": "<b>初始设置：</b><i-sb>烧毁区</i-sb>为空，公开摆放。你拥有 <i-sb>0 余烬</i-sb>（上限 5），公开摆放。",
+   "text": "<b>初始设置：</b><i-sb>烧毁区</i-sb>为空，公开摆放。你拥有 <i-sb>0 余烬</i-sb>（上限 5），公开摆放。"
   },
   {
-   "eid": "e5a4367",
+   "eid": "e243bd8",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Whenever a card with Burn enters the Burn Pile, Regain 1 Ember.",
-   "text": "每当一张带<i-sb>烧毁</i-sb>的牌进入<i-sb>烧毁区</i-sb>，你获得 <i-sb>1 余烬</i-sb>。"
+   "effect": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你获得 <i-sb>1 余烬</i-sb>。",
+   "text": "每当一张带<i-sb>烧毁</i-sb>的牌进入弃牌堆时，改为将其置于<i-sb>烧毁区</i-sb>。每有 1 张牌进入<i-sb>烧毁区</i-sb>，你获得 <i-sb>1 余烬</i-sb>。"
   },
   {
-   "eid": "efbc44a",
+   "eid": "ed9e658",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "<gy-b>展示：</gy-b><i-sb>烧毁区</i-sb>每有 1 张牌，就 <i-sb>+1 威力</i-sb>，至多 <i-sb>+3</i-sb>。",
+   "text": "<gy-b>展示：</gy-b><i-sb>烧毁区</i-sb>每有 1 张牌，就 <i-sb>+1 威力</i-sb>，至多 <i-sb>+3</i-sb>。"
+  },
+  {
+   "eid": "eb64d8f",
+   "timing": "End",
+   "condition": "",
+   "effect": "<g-b>结束，可选：</g-b>支付 <b>2 生命</b>，将<i-sb>烧毁区</i-sb>中的所有牌加入手牌。",
+   "text": "<g-b>结束，可选：</g-b>支付 <b>2 生命</b>，将<i-sb>烧毁区</i-sb>中的所有牌加入手牌。"
+  },
+  {
+   "eid": "e23fb08",
    "timing": "Ante",
    "condition": "",
-   "effect": "Spend 2 Ember: this attack gets +2 Power.",
+   "effect": "<o-b>投注：</o-b>支付 <b>2 余烬</b>，本次攻击 <i-sb>+2 威力</i-sb>。",
    "text": "<o-b>投注：</o-b>支付 <b>2 余烬</b>，本次攻击 <i-sb>+2 威力</i-sb>。"
   }
  ],
