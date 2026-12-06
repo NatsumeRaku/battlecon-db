@@ -439,6 +439,7 @@ body.edit-mode .ed-seg .sym{user-select:none}
 .nsrc-alt.src-owl{color:#4a90ff}
 .nsrc-alt.src-official{color:#3bbd57}
 .nsrc-alt.src-draft{color:#9aa4b2}
+.nsrc-alt.no-adopt{cursor:default}
 body.hide-alt .nsrc-alt{display:none}
 .nsrc-dot.is-stale::before{background:#e0a800;box-shadow:0 0 0 1px rgba(0,0,0,.35),0 0 0 3px rgba(224,168,0,.18)}
 .nsrc-dot:hover::before{transform:scale(1.35)}
@@ -1444,7 +1445,10 @@ function makeAltSpan(e, ctx) {
   const s = document.createElement('span');
   s.className = 'nsrc-alt ' + (ALT_SRC_CLS[a.source] || 'src-draft');
   s.textContent = a.value;
-  s.title = '其他译法：' + a.value + '（' + (a.source || '') + '）——点击采纳（加入改动篮）';
+  /* 只有「社区」别译可采纳；官方/赤鸮/拟定只作展示（用户 2026-12-07 明确） */
+  const adoptable = a.source === '社区';
+  s.title = '其他译法：' + a.value + '（' + (a.source || '') + '）' + (adoptable ? '——点击采纳（加入改动篮）' : '（仅展示）');
+  if (!adoptable) { s.classList.add('no-adopt'); return s; }
   s.setAttribute('role', 'button');
   s.tabIndex = 0;
   const act = ev => {
