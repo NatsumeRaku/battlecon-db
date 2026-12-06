@@ -18,7 +18,7 @@
   {
    "eid": "ed34595",
    "timing": "Whenever",
-   "condition": "the Opponent would perform a trigger",
+   "condition": "对手将执行触发",
    "effect": "Prevent that trigger and regain a Time",
    "text": "每当对手将执行一次触发时，阻止该触发并回收 <i-sb>1 时间</i-sb>。"
   }

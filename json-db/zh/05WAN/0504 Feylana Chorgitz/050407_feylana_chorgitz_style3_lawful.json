@@ -17,7 +17,7 @@
   {
    "eid": "e9cdbaf",
    "timing": "Reveal",
-   "condition": "Conviction",
+   "condition": "信念",
    "effect": "+1 Power and +1 Priority",
    "text": "<gy-b>展示，信念：</gy-b><i-sb>+1 威力</i-sb> 与 <i-sb>+1 速度</i-sb>。"
   },

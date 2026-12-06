@@ -24,7 +24,7 @@
   {
    "eid": "e00d41e",
    "timing": "Hit",
-   "condition": "1 or fewer Crescendo held",
+   "condition": "持有 1 或更少渐强",
    "effect": "Regain 2 life",
    "text": "<r-b>命中，持有渐强 1 或更少：</r-b>回复 2 生命。"
   }

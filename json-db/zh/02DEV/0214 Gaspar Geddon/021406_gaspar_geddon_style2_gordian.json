@@ -15,17 +15,17 @@
  },
  "effects": [
   {
-   "eid": "ef0127d",
+   "eid": "ed6b2cd",
    "timing": "Before",
    "condition": "",
-   "effect": "前置：前进或后退 1。",
+   "effect": "Advance or Retreat 1",
    "text": "<bl-b>前置：</bl-b>前进或后退 1。"
   },
   {
-   "eid": "e29ef35",
+   "eid": "e30a207",
    "timing": "Hit",
    "condition": "",
-   "effect": "命中，二重生效：克隆前进或后退 1。克隆拥有+2 威力。",
+   "effect": "Advance or Retreat Clone 1. Clone has +2 Power",
    "text": "<r-b>命中，<i-sb>二重</i-sb>生效：</r-b><i-sb>克隆</i-sb>前进或后退 1。<i-sb>克隆</i-sb>拥有<i-sb>+2 威力</i-sb>。"
   }
  ],

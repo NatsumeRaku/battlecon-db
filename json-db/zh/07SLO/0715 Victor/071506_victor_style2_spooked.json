@@ -17,7 +17,7 @@
   {
    "eid": "e095670",
    "timing": "Whenever",
-   "condition": "You are hit",
+   "condition": "你被命中",
    "effect": "Armor 1 for each space behind the Opponent",
    "text": "<p-b>当</p-b>你被命中时，对手身后每有 1 格就获得 <b>护甲 1</b>。"
   }

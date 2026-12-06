@@ -33,7 +33,7 @@
   {
    "eid": "e7e132e",
    "timing": "End",
-   "condition": "your attack hit",
+   "condition": "你的攻击命中",
    "effect": "Activate a Shackle that was not anted this beat",
    "text": "<g-b>结束，你的攻击命中：</g-b>激活 1 个本回合未投注的灵铐。"
   }

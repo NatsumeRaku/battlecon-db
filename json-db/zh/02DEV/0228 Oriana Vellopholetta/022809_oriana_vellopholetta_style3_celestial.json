@@ -15,24 +15,24 @@
  },
  "effects": [
   {
-   "eid": "ed5efa0",
+   "eid": "e1f7ad7",
    "timing": "",
    "condition": "",
-   "effect": "眩晕免疫",
+   "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
   },
   {
-   "eid": "ee45cda",
+   "eid": "e5dd555",
    "timing": "Start",
    "condition": "",
-   "effect": "开始，3+ 混沌：护甲 1。",
+   "effect": "Start, 3+ Chaos: Armor 1.",
    "text": "<g-b>开始，3+ <i-sb>混沌</i-sb>：</g-b><b>护甲 1</b>。"
   },
   {
-   "eid": "e2e1b00",
+   "eid": "e06d0cb",
    "timing": "Start",
    "condition": "",
-   "effect": "开始，7+ 混沌：护甲 2。",
+   "effect": "Start, 7+ Chaos: Armor 2.",
    "text": "<g-b>开始，7+ <i-sb>混沌</i-sb>：</g-b><b>护甲 2</b>。"
   }
  ],

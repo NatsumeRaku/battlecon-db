@@ -31,7 +31,7 @@
   {
    "eid": "e4e82e1",
    "timing": "Hit",
-   "condition": "no Crescendo held",
+   "condition": "未持有渐强",
    "effect": "Regain a Crescendo",
    "text": "<r-b>命中，未持有渐强：</r-b>回收 <i-sb>1 渐强</i-sb>。"
   }

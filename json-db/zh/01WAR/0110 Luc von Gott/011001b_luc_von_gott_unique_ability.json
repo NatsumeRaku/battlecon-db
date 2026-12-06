@@ -26,14 +26,14 @@
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
-   "condition": "1-2 Time anted",
+   "condition": "已投注 1-2 时间",
    "effect": "+1 Priority",
    "text": "<g-b>展示，投注 1-2 时间：</g-b> <i-sb>+1 速度</i-sb>。"
   },
   {
    "eid": "eb23c4f",
    "timing": "Start",
-   "condition": "3-4 Time anted",
+   "condition": "已投注 3-4 时间",
    "effect": "Advance 1-2",
    "text": "<g-b>开始，投注 3-4 时间，可选：</g-b>前进 1-2。",
    "optional": true
@@ -41,7 +41,7 @@
   {
    "eid": "e855bf9",
    "timing": "Start",
-   "condition": "5 Time anted",
+   "condition": "已投注 5 时间",
    "effect": "Become Active Player",
    "text": "<g-b>开始，投注 5 时间：</g-b>成为先手玩家。"
   },

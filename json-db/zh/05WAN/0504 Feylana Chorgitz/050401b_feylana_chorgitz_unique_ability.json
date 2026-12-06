@@ -18,7 +18,7 @@
   {
    "eid": "ee63c43",
    "timing": "Ante",
-   "condition": "Limited Ante",
+   "condition": "限定投注",
    "effect": "Put a Base from your hand into the Geas Pile",
    "text": "<o-b>限定投注：</o-b>将你手中的 1 张招式放入<i-sb>缚约区</i-sb>。",
    "background": "Orange Bar"

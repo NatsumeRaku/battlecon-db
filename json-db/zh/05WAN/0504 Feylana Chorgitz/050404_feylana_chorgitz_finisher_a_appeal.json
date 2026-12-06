@@ -25,7 +25,7 @@
   {
    "eid": "e18f3e1",
    "timing": "Start",
-   "condition": "Conviction",
+   "condition": "信念",
    "effect": "+5 Power",
    "text": "<g-b>开始，信念：</g-b><i-sb>+5 威力</i-sb>。"
   }

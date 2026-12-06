@@ -14,21 +14,23 @@
   {
    "timing": "Setup",
    "condition": "",
-   "effect": "你拥有 40 生命和 8 能量。你的能量上限为 20。",
+   "effect": "You have 40 Life and 8 Force. Your maximum Force is 20.",
    "text": "你拥有 40 生命和 8 能量。你的能量上限为 20。",
-   "eid": "e190efd"
+   "eid": "e876294"
   },
   {
    "timing": "",
    "condition": "",
-   "effect": "<b>Recycle:</b> 21+ Life: Gain 4 Force. 11-20 Life: Gain 5 Force. 10 or less Life: Gain 6 Force.",
-   "text": "护甲 2，在同一个回合中，你可以为每个超载投注 3 次。"
+   "effect": "Armor 2, you can ante each Overload 3 times in one beat.",
+   "text": "护甲 2，在同一个回合中，你可以为每个超载投注 3 次。",
+   "eid": "e520de9"
   },
   {
    "timing": "Recycle",
    "condition": "",
    "effect": "<b>Recycle:</b> 21+ Life: Gain 4 Force. 11-20 Life: Gain 5 Force. 10 or less Life: Gain 6 Force.",
-   "text": "<b>循环：</b>生命 21+：获得 4 能量。生命 11-20：获得 5 能量。生命 10 或更少：获得 6 能量。"
+   "text": "<b>循环：</b>生命 21+：获得 4 能量。生命 11-20：获得 5 能量。生命 10 或更少：获得 6 能量。",
+   "eid": "e127a16"
   }
  ],
  "source": "Official Card (TTS Mod)"

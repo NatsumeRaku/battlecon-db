@@ -15,16 +15,16 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "展示：移除等于你生命的能量，来将你的攻击组合替换为你的终结技、移除本牌并拿起你的招式。",
+   "effect": "Reveal: Trash Force equal to your life to replace your Attack Pair with your Finisher. Remove this card and pick up your Base.",
    "text": "<gy-b>展示：</gy-b>移除等于你生命的能量，来将你的攻击组合替换为你的终结技、移除本牌并拿起你的招式。",
-   "eid": "e3693a6"
+   "eid": "ebf9965"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "结束：获得 1 能量。你可以翻转你的终结技。",
+   "effect": "End: Regain 1 Force. You may flip your Finisher.",
    "text": "<g-b>结束：</g-b>获得 1 能量。你可以翻转你的终结技。",
-   "eid": "e1bbf2e"
+   "eid": "e6cd6e3"
   }
  ],
  "source": "Official Card (Scan)"

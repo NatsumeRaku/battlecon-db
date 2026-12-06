@@ -14,24 +14,24 @@
  },
  "effects": [
   {
-   "eid": "e145159",
+   "eid": "e9c84bf",
    "timing": "When",
    "condition": "克隆被眩晕时",
-   "effect": "当克隆被眩晕时，加斯帕变为眩晕并受到削命 2。",
+   "effect": "Gaspar becomes stunned and suffers Chip 2",
    "text": "<p-b>当</p-b><i-sb>克隆</i-sb>被眩晕时，加斯帕变为眩晕并受到<i-sb>削命 2</i-sb>。"
   },
   {
-   "eid": "e2e6fa1",
+   "eid": "ea7b8c0",
    "timing": "",
    "condition": "",
-   "effect": "脆弱（克隆受到的任何伤害都会使其眩晕，除非它拥有眩晕免疫）",
+   "effect": "Vulnerable (any damage taken by Clone will stun it, unless it has Stun Immunity)",
    "text": "<b>脆弱</b>（<i-sb>克隆</i-sb>受到的任何伤害都会使其眩晕，除非它拥有<b>眩晕免疫</b>）"
   },
   {
-   "eid": "ea3aace",
+   "eid": "efd2a2d",
    "timing": "Before",
    "condition": "",
-   "effect": "前置，加斯帕被眩晕：你的距离变为 N/A。",
+   "effect": "Your range becomes N/A",
    "text": "<bl-b>前置，加斯帕被眩晕：</bl-b>你的距离变为 N/A。"
   }
  ],

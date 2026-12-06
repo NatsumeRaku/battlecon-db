@@ -24,7 +24,7 @@
   {
    "eid": "ee00b5e",
    "timing": "Hit",
-   "condition": "1 Shadowstep held",
+   "condition": "持有 1 影步",
    "effect": "Avoid the Opponent's attacks",
    "text": "<r-b>命中，持有 1 影步：</r-b>回避对手的攻击。"
   }

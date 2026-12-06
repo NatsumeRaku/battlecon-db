@@ -17,14 +17,14 @@
   {
    "eid": "e22ba7d",
    "timing": "Reveal",
-   "condition": "1+ Thorns depleted this beat",
+   "condition": "本回合耗尽 1+ 荆棘",
    "effect": "+1 Power",
    "text": "<gy-b>展示，本回合消耗 1+ <i-sb>毒刺</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
   },
   {
    "eid": "e7285fa",
    "timing": "Reveal",
-   "condition": "1+ Thorns depleted this beat",
+   "condition": "本回合耗尽 1+ 荆棘",
    "effect": "+2 Priority",
    "text": "<gy-b>展示，本回合消耗 1+ <i-sb>毒刺</i-sb>：</gy-b><i-sb>+1 威力</i-sb>与<i-sb>+2 速度</i-sb>。"
   },

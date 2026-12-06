@@ -31,10 +31,10 @@
    "text": "· <i-sb>霜险</i-sb>：<i-sb>+0~1 距离</i-sb> 与「命中：<b>护甲 2</b>。」· <i-sb>魔爪</i-sb>：<i-sb>+2 威力</i-sb> 与「命中：下回合你获得 <i-sb>+1 速度</i-sb>。」"
   },
   {
-   "eid": "e12ec40",
+   "eid": "e4903da",
    "timing": "Recycle",
    "condition": "",
-   "effect": "循环：回收弃牌堆 2 中的任何刀刃。将弃牌堆 1 中的任何刀刃放入弃牌堆 2。将消耗区中任何不在你弃牌堆中的刀刃放入弃牌堆 1。",
+   "effect": "Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion, but not in your Discard Piles, into Discard Pile 1",
    "text": "<gy-b>循环：</gy-b>回收弃牌堆 2 中的任何刀刃。将弃牌堆 1 中的任何刀刃放入弃牌堆 2。将消耗区中任何不在你弃牌堆中的刀刃放入弃牌堆 1。"
   }
  ],

@@ -26,7 +26,7 @@
   {
    "eid": "e4b4ee6",
    "timing": "Whenever",
-   "condition": "you Clash or extend a Clash",
+   "condition": "你激斗或延长激斗",
    "effect": "Chip 1",
    "text": "<p-b>每当</p-b>你激斗或延长激斗时，<b>削命 1</b>。",
    "background": "Gray Bar"
@@ -34,7 +34,7 @@
   {
    "eid": "ea34152",
    "timing": "End",
-   "condition": "3+ damage taken",
+   "condition": "受到 3+ 伤害",
    "effect": "Regain Insight",
    "text": "<g-b>结束，受到 3+ 伤害：</g-b>回收 <i-sb>洞察</i-sb>。"
   }

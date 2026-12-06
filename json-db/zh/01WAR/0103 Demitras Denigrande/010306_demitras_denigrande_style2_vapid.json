@@ -17,7 +17,7 @@
   {
    "eid": "ecdb5e8",
    "timing": "Damage",
-   "condition": "the Opponent is not stunned",
+   "condition": "对手未被眩晕",
    "effect": "Chip 2",
    "text": "<r-b>伤害，对手未被眩晕：</r-b> <b>削命 2</b>。"
   },

@@ -31,10 +31,10 @@
    "text": "饮品牌：饮品牌保持激活并适用于攻击，即使位于弃牌堆中。"
   },
   {
-   "eid": "e69b289",
+   "eid": "ea55fbb",
    "timing": "Recycle",
    "condition": "",
-   "effect": "循环：移除弃牌堆 2 中的所有饮品牌。将弃牌堆 1 中的所有饮品牌放入弃牌堆 2。将所有不在你弃牌堆中的激活饮品牌放入弃牌堆 1。",
+   "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put active Drinks that are not in your Discard into Discard Pile 1",
    "text": "<gy-b>循环：</gy-b>移除弃牌堆 2 中的所有饮品牌。将弃牌堆 1 中的所有饮品牌放入弃牌堆 2。将所有不在你弃牌堆中的激活饮品牌放入弃牌堆 1。"
   }
  ],

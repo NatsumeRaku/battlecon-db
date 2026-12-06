@@ -32,7 +32,7 @@
   {
    "eid": "e6cf9f5",
    "timing": "End",
-   "condition": "your attack hit",
+   "condition": "你的攻击命中",
    "effect": "Activate a Suggestion. It is not discarded this beat",
    "text": "<g-b>结束，你的攻击命中：</g-b>激活 1 张<i-sb>建议</i-sb>。它本回合不被弃置。"
   }

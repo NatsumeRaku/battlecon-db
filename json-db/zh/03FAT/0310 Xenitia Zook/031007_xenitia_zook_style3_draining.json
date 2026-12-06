@@ -17,14 +17,14 @@
   {
    "eid": "e08e0e2",
    "timing": "Damage",
-   "condition": "Range <draw>",
+   "condition": "距离 <draw>",
    "effect": "Regain 2 life",
    "text": "<r-b>伤害，距离 <draw>：</r-b>回收 <i-sb>2 生命</i-sb> 且<b>削命 2</b>。"
   },
   {
    "eid": "ecdb5e8",
    "timing": "Damage",
-   "condition": "Range <draw>",
+   "condition": "距离 <draw>",
    "effect": "Chip 2",
    "text": "<r-b>伤害，距离 <draw>：</r-b>回收 <i-sb>2 生命</i-sb> 且<b>削命 2</b>。"
   }

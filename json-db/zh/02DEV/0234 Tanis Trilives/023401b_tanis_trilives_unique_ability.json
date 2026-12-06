@@ -23,10 +23,10 @@
    "text": "附身：你供应区中的木偶被视为已附身。"
   },
   {
-   "eid": "e863b98",
+   "eid": "ea92cb0",
    "timing": "Recycle",
    "condition": "",
-   "effect": "循环：撤回 1 个位于未被占据格的木偶，以将你供应区中的另一个木偶放入你的格，然后瞬移至被撤回的木偶离开的格。",
+   "effect": "Withdraw a Puppet in an unoccupied space to place the other Puppet from your supply into your space, then teleport to the space the withdrawn Puppet left",
    "text": "<gy-b>循环：</gy-b>撤回 1 个位于未被占据格的<i-sb>木偶</i-sb>，以将你供应区中的另一个<i-sb>木偶</i-sb>放入你的格，然后瞬移至被撤回的<i-sb>木偶</i-sb>离开的格。"
   }
  ],

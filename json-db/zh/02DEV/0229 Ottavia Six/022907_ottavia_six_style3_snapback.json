@@ -17,7 +17,7 @@
   {
    "eid": "e929d57",
    "timing": "Start",
-   "condition": "<i-sb>Locked On</i-sb>",
+   "condition": "<i-sb>锁定</i-sb>",
    "effect": "The opponent cannot Advance or Retreat",
    "text": "<g-b>开始，<i-sb>锁定目标</i-sb>：</g-b>对手不能移动。"
   },

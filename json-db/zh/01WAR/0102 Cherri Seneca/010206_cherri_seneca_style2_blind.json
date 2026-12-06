@@ -17,7 +17,7 @@
   {
    "eid": "ee9e818",
    "timing": "After",
-   "condition": "the Opponent's printed Priority is 3 or less",
+   "condition": "对手印刷速度为 3 或更低",
    "effect": "Avoid the Opponent's attacks",
    "text": "<bl-b>后置，对手的印刷速度为 3 或更低：</bl-b>回避对手的攻击。"
   }

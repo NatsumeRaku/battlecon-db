@@ -15,17 +15,17 @@
  },
  "effects": [
   {
-   "eid": "e08acfd",
+   "eid": "e73b725",
    "timing": "When",
    "condition": "克隆命中对手时",
-   "effect": "当克隆命中对手时，推动或拉动 1-2。",
+   "effect": "Push or Pull 1–2",
    "text": "<p-b>当</p-b><i-sb>克隆</i-sb>命中对手时，推动或拉动 1-2。"
   },
   {
-   "eid": "ee8c7d2",
+   "eid": "e603a93",
    "timing": "Hit",
    "condition": "",
-   "effect": "命中，可选：推动或拉动 1。",
+   "effect": "Push or Pull 1",
    "text": "<r-b>命中，可选：</r-b>推动或拉动 1。"
   }
  ],

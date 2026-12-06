@@ -15,10 +15,10 @@
  },
  "effects": [
   {
-   "eid": "e699fb8",
+   "eid": "e0d32b4",
    "timing": "After",
    "condition": "",
-   "effect": "后置，二重失效，克隆所在格未被占据：激活二重，并将本攻击的招式移动到二重上。克隆变为在本攻击步骤结束后执行二重的攻击组合的一名友方斗士。",
+   "effect": "After, Duplicated inactive, Clone's space unoccupied: Activate Duplicated and move the Base from this attack to it. Clone becomes an allied fighter that performs the Attack of Duplicated's Attack Pair after this Attack Step ends",
    "text": "<bl-b>后置，<i-sb>二重</i-sb>失效，<i-sb>克隆</i-sb>所在格未被占据：</bl-b>激活<i-sb>二重</i-sb>，并将本攻击的招式移动到<i-sb>二重</i-sb>上。<i-sb>克隆</i-sb>变为在本攻击步骤结束后执行<i-sb>二重</i-sb>的攻击组合的一名友方斗士。"
   }
  ],

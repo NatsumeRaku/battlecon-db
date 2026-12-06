@@ -31,7 +31,7 @@
   {
    "eid": "e0247b9",
    "timing": "Reveal",
-   "condition": "Powerless",
+   "condition": "无力",
    "effect": "+3 Guard",
    "text": "<gy-b>展示，<i-sb>无力</i-sb>：</gy-b><i-sb>+3 韧性</i-sb>。"
   },

@@ -15,10 +15,10 @@
  },
  "effects": [
   {
-   "eid": "e436ec2",
+   "eid": "ec8f78e",
    "timing": "",
    "condition": "",
-   "effect": "眩晕免疫，递归不能被放置在此攻击组合上。此条款在其位于你的弃牌堆时仍然生效。",
+   "effect": "Stun Immunity, Recursion cannot be placed on this Attack Pair. The clause preventing Recursion from being placed on this Attack Pair still works while this card is in your Discard Piles",
    "text": "<b>眩晕免疫</b>，<i-sb>递归</i-sb>不能被放置在此攻击组合上。此条款在其位于你的弃牌堆时仍然生效。"
   },
   {

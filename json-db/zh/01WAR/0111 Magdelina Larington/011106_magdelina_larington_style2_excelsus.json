@@ -32,7 +32,7 @@
   {
    "eid": "e290e25",
    "timing": "Hit",
-   "condition": "Level 2+",
+   "condition": "等级 2+",
    "effect": "Push 1-2",
    "text": "<r-b>命中，等级 2+，可选：</r-b>推动 1-2。",
    "optional": true

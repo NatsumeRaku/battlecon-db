@@ -9,31 +9,31 @@
  "mechanic_summary": "Gaspar has a Duplicated Card and Clone Marker. These together can perform additional attacks during the beat, if he uses Bases to activate them.",
  "effects": [
   {
-   "eid": "e9a7c37",
+   "eid": "e23aef4",
    "timing": "Setup",
    "condition": "",
-   "effect": "初始设置：将克隆放置到战场的最远格。二重处于失效状态。（加斯帕的套件中不包含闪避，以翘曲替代。）",
+   "effect": "Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar's kit does not include a Dodge Base.)",
    "text": "<b>初始设置：</b>将<i-sb>克隆</i-sb>放置到战场的最远格。<i-sb>二重</i-sb>处于失效状态。（加斯帕的套件中不包含闪避，以<i-sb>翘曲</i-sb>替代。）"
   },
   {
-   "eid": "e318594",
+   "eid": "e934911",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "投注：激活二重，并从你手中将 1 张招式面朝上放置在二重牌上。",
+   "effect": "Limited Ante: Activate Duplicated and place a Base from your hand on it face-up.",
    "text": "<o-b>投注：</o-b>激活<i-sb>二重</i-sb>，并从你手中将 1 张<i-sb>招式</i-sb>面朝上放置在<i-sb>二重</i-sb>牌上。"
   },
   {
-   "eid": "e6dec88",
+   "eid": "ed0cc02",
    "timing": "Reveal",
    "condition": "",
-   "effect": "展示，克隆位于未占据格，二重：克隆变为一名会结算你的二重牌上的攻击组合的友方斗士。克隆作为一名斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被消灭。更多信息请查看多人模式规则。",
+   "effect": "Reveal, Clone in an unoccupied space, Duplicated: Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. While Clone is a fighter, it is not considered a marker. See Multiplayer rules for more information.",
    "text": "<gy-b>展示，<i-sb>克隆</i-sb>位于未占据格，<i-sb>二重</i-sb>：</gy-b><i-sb>克隆</i-sb>变为一名会结算你的<i-sb>二重</i-sb>牌上的攻击组合的友方斗士。<i-sb>克隆</i-sb>作为一名斗士时，对手在移动时将它视为一个立像，并可以将它作为攻击的目标。它可以被眩晕，但没有生命，也不会被消灭。更多信息请查看多人模式规则。"
   },
   {
-   "eid": "e6d329b",
+   "eid": "e66e895",
    "timing": "Recycle",
    "condition": "",
-   "effect": "循环，二重：弃置二重上的招式，并停用二重。",
+   "effect": "Recycle, Duplicated: Discard the Base on Duplicated and deactivate it. Clone becomes a marker instead of a fighter.",
    "text": "<gy-b>循环，<i-sb>二重</i-sb>：</gy-b>弃置<i-sb>二重</i-sb>上的招式，并停用<i-sb>二重</i-sb>。"
   }
  ],

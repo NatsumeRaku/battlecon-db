@@ -18,7 +18,7 @@
   {
    "eid": "e406898",
    "timing": "Ante",
-   "condition": "Limited Ante",
+   "condition": "限定投注",
    "effect": "Become Flying or Grounded. After changing to Grounded, you have -1 Power during this beat",
    "text": "<o-b>限定投注：</o-b>变为飞行或地面。变为地面后，本回合你获得<i-sb>-1 威力</i-sb>。",
    "background": "Orange Bar"

@@ -24,17 +24,17 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e71573c",
+   "eid": "e272aa2",
    "timing": "Hit",
    "condition": "",
-   "effect": "命中：回收 1 个递归，放在你的攻击组合上。",
+   "effect": "Regain a Recursion, placing it on your Attack Pair",
    "text": "<r-b>命中：</r-b>回收 1 个<i-sb>递归</i-sb>，放在你的攻击组合上。"
   },
   {
-   "eid": "e572264",
+   "eid": "ecd8bfe",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Recursion: P Recursion cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your Decisions, Recursions on that pair follow the cards",
+   "effect": "Recursion can be placed on your Attack Pair; when the Attack Pair cycles to Discard 1, move Recursion on it to Discard 1 as well. When all cards in a Discard move to another location, Recursion in that Discard moves to the new location of the cards. Recursion moved to your Hand becomes depleted. Recursions in Discard Piles are considered to be in your supply (they can be spent and depleted)",
    "text": "<i-sb>递归</i-sb>：P 张<i-sb>递归</i-sb>随你的弃牌堆循环。当它们从弃牌堆循环出去时，将其耗尽。当你用决策交换攻击组合时，该攻击组合上的<i-sb>递归</i-sb>随卡牌一同移动。"
   }
  ],

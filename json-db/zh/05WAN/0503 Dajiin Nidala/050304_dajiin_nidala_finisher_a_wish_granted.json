@@ -25,7 +25,7 @@
   {
    "eid": "e28090f",
    "timing": "Reveal",
-   "condition": "Powerless",
+   "condition": "无力",
    "effect": "+4 Priority",
    "text": "<p-b>展示，无力：</p-b><i-sb>+4 速度</i-sb>。"
   }

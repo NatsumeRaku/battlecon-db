@@ -17,7 +17,7 @@
   {
    "eid": "e00d41e",
    "timing": "Hit",
-   "condition": "1+ active Pacts",
+   "condition": "1+ 激活契约",
    "effect": "Regain 2 life",
    "text": "<r-b>命中，已激活契约 1+：</r-b>回复 2 生命。"
   }

@@ -17,7 +17,7 @@
   {
    "eid": "e5ab32c",
    "timing": "Whenever",
-   "condition": "the Opponent would Advance",
+   "condition": "对手将要前进",
    "effect": "Retreat the same distance first, as far as possible",
    "text": "每当对手将前进时，先后退相同距离，尽可能远。"
   },
