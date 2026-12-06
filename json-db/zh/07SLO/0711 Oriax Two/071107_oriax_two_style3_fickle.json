@@ -19,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor Vulnerable (Opponents ignore your Guard and Armor)",
-   "text": "<i-sb>无视韧性，无视护甲</i-sb> <i-sb>易伤</i-sb>（对手无视你的韧性与护甲）"
+   "text": "<i-sb>无视韧性，无视护甲</i-sb> <i-sb>易伤</i-sb><i>（对手无视你的韧性与护甲）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

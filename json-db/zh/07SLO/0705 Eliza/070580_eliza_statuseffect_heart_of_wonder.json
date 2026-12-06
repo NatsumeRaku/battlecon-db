@@ -15,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "You have +2 Power next beat.",
-   "text": "<i>（下回合你获得 +2 威力。）</i>"
+   "text": "<i><i>（下回合你获得 +2 威力。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

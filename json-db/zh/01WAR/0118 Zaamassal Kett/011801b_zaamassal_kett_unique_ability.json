@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Are Tranquil (other Paradigms remain inactive). Gate Opened is inactive",
-   "text": "<b>初始设置：</b>你处于平静（其它范式保持未激活）。<i-sb>门径</i-sb>敞开处于未激活状态。"
+   "text": "<b>初始设置：</b>你处于平静<i>（其它范式保持未激活）</i>。<i-sb>门径</i-sb>敞开处于未激活状态。"
   },
   {
    "eid": "e3c0b68",

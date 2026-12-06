@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent cannot Advance or Retreat.",
-   "text": "<i>（下回合，对手不能前进或后退。）</i>"
+   "text": "<i><i>（下回合，对手不能前进或后退。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

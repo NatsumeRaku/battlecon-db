@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Spellbreaker (Return set Styles to a players' hand. In this case, fighters will execute only their Bases, and any effects that would care about a Style's stats see them as +0)",
-   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>破咒者</i-sb>（将已设置的风格返回玩家手牌。此时，斗士只执行其招式，任何会关注风格数值的效果将其视为 +0）。",
+   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>破咒者</i-sb><i>（将已设置的风格返回玩家手牌。此时，斗士只执行其招式，任何会关注风格数值的效果将其视为 +0）</i>。",
    "background": "Orange Bar"
   }
  ],

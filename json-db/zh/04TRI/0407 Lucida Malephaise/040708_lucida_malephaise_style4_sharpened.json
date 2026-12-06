@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Spend a Consume to Pull 1 (flip it to its Rend side as you deplete it)",
-   "text": "<bl-b>前置，可选：</bl-b>支付 1 个<i-sb>吞噬</i-sb>以拉动 1（消耗时将其翻面至<i-sb>撕裂</i-sb>面）。",
+   "text": "<bl-b>前置，可选：</bl-b>支付 1 个<i-sb>吞噬</i-sb>以拉动 1<i>（消耗时将其翻面至<i-sb>撕裂</i-sb>面）</i>。",
    "optional": true
   },
   {

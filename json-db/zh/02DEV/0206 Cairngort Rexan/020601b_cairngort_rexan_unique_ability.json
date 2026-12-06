@@ -27,7 +27,7 @@
    "timing": "When",
    "condition": "你被命中",
    "effect": "If no Curses were anted, regain a Curse. If you could not (due to having all Curses already), Chip 2",
-   "text": "<p-b>当</p-b>你被命中时，若未投注任何<i-sb>诅咒</i-sb>，回收 1 个<i-sb>诅咒</i-sb>。若无法做到（因已持有全部<i-sb>诅咒</i-sb>），<b>削命 2</b>。",
+   "text": "<p-b>当</p-b>你被命中时，若未投注任何<i-sb>诅咒</i-sb>，回收 1 个<i-sb>诅咒</i-sb>。若无法做到<i>（因已持有全部<i-sb>诅咒</i-sb>）</i>，<b>削命 2</b>。",
    "background": "Gray Bar"
   },
   {

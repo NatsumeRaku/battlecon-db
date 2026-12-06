@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Shield for Stun Immunity",
-   "text": "<o-b>限定投注：</o-b>使用 <i-sb>1 护盾</i-sb><i>（来获得</i> <i-sb>眩晕免疫</i-sb> <i>）</i>。",
+   "text": "<o-b>限定投注：</o-b>使用 <i-sb>1 护盾</i-sb><i><i>（来获得</i> <i-sb>眩晕免疫</i-sb> <i>）</i></i>。",
    "background": "Orange Bar"
   },
   {

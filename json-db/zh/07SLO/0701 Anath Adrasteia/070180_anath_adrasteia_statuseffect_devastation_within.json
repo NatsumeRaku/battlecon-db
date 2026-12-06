@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "+3 Power next beat.",
-   "text": "<i>（下回合 +3 威力。）</i>"
+   "text": "<i><i>（下回合 +3 威力。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

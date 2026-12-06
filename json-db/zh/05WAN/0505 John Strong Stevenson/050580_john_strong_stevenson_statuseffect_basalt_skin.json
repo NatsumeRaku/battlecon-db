@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "(Stoneskin provides you with Armor 3, instead of the usual 2).",
-   "text": "<i>（石肤为你提供护甲 3，而非通常的 2。）</i>"
+   "text": "<i><i>（石肤为你提供护甲 3，而非通常的 2。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "+0~X Range, where X is half the number of held Trance (rounded up)",
-   "text": "<bl-b>前置：</bl-b> <i-sb>+0~X 距离</i-sb>，X 为所持有<i-sb>凝神</i-sb>数量的一半<i>（向上取整）</i>。"
+   "text": "<bl-b>前置：</bl-b> <i-sb>+0~X 距离</i-sb>，X 为所持有<i-sb>凝神</i-sb>数量的一半<i><i>（向上取整）</i></i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

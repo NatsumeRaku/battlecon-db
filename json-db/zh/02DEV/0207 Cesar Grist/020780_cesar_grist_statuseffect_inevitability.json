@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 2",
-   "text": "<i>（护甲 2。）</i>"
+   "text": "<i><i>（护甲 2。）</i></i>"
   }
  ],
  "source": "Official Card (Scan)",

@@ -16,7 +16,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "[Opponent] Limited Ante: Deactivate a Wish (flip it face-down) to perform its Granted effect",
-   "text": "<p-b>[对手] 限定投注：</p-b>停用 1 个<i-sb>愿望</i-sb>（<i>将其翻面朝下</i>）以执行其<i-sb>被实现</i-sb>效果。"
+   "text": "<p-b>[对手] 限定投注：</p-b>停用 1 个<i-sb>愿望</i-sb><i>（<i>将其翻面朝下</i>）</i>以执行其<i-sb>被实现</i-sb>效果。"
   },
   {
    "eid": "e1661cd",

@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Frostflow (+2 Power and Armor 2)",
-   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>霜流</i-sb>（<i-sb>+2 威力</i-sb>且<b>护甲 2</b>）。",
+   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>霜流</i-sb><i>（<i-sb>+2 威力</i-sb>且<b>护甲 2</b>）</i>。",
    "background": "Orange Bar"
   }
  ],

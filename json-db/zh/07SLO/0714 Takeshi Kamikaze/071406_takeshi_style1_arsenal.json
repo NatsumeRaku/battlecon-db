@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Activate a Weapon (you can have more than one active Weapon)",
-   "text": "<g-b>开始，可选：</g-b>激活 1 张 <i-sb>武器</i-sb>（你可以同时拥有多张已激活 <i-sb>武器</i-sb>）。",
+   "text": "<g-b>开始，可选：</g-b>激活 1 张 <i-sb>武器</i-sb><i>（你可以同时拥有多张已激活 <i-sb>武器</i-sb>）</i>。",
    "optional": true
   },
   {

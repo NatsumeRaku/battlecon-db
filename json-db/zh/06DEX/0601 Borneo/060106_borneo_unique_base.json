@@ -19,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1~6 and cannot be modified by any other effect or your Style.)",
-   "text": "（<i>本次攻击的距离为 <i-sb>1~6</i-sb>，不能被任何其他效果或你的风格改变。</i>）"
+   "text": "<i>（<i>本次攻击的距离为 <i-sb>1~6</i-sb>，不能被任何其他效果或你的风格改变。</i>）</i>"
   },
   {
    "eid": "e7d830a",

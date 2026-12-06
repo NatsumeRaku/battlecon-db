@@ -27,7 +27,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Chip 2 per inactive Wish. Activate all Wishes (flip them to the active side, they are not Granted)",
-   "text": "<bl-b>后置：</bl-b>每有 1 个未激活<i-sb>愿望</i-sb>就<b>削命 2</b>。激活所有<i-sb>愿望</i-sb>（翻面至激活面，它们不是<i-sb>已被实现</i-sb>）。"
+   "text": "<bl-b>后置：</bl-b>每有 1 个未激活<i-sb>愿望</i-sb>就<b>削命 2</b>。激活所有<i-sb>愿望</i-sb><i>（翻面至激活面，它们不是<i-sb>已被实现</i-sb>）</i>。"
   }
  ],
  "linked": {

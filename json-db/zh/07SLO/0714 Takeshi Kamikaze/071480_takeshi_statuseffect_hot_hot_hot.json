@@ -13,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "The Opponent is Vulnerable next beat.",
-   "text": "<i>（下回合对手易伤。）</i>"
+   "text": "<i><i>（下回合对手易伤。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

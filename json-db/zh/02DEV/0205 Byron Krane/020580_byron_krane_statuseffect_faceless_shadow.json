@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "+4 Priority next beat.",
-   "text": "<i>（+4 速度 下回合。）</i>"
+   "text": "<i><i>（+4 速度 下回合。）</i></i>"
   }
  ],
  "source": "Official Card (Scan)",

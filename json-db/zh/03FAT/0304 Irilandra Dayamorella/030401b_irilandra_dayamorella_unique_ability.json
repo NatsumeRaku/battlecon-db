@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "You are Magical (other Facades remain inactive)",
-   "text": "<b>初始设置：</b>你处于<i-sb>魔法</i-sb>形态（<i>其它表相保持未激活</i>）。"
+   "text": "<b>初始设置：</b>你处于<i-sb>魔法</i-sb>形态<i>（<i>其它表相保持未激活</i>）</i>。"
   },
   {
    "eid": "e07632a",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Become a Facade of your choice and apply that Facade's Transform (you cannot become your current Facade), or apply your Facade's Stabilize",
-   "text": "<o-b>限定投注：</o-b>选择一项：<br>• 变为你选择的 1 种<i-sb>表相</i-sb>，并应用该<i-sb>表相</i-sb>的<i-sb>转化</i-sb>（<i>你不能变为当前<i-sb>表相</i-sb></i>）。<br>• 应用你的<i-sb>表相</i-sb>的<i-sb>稳定</i-sb>。"
+   "text": "<o-b>限定投注：</o-b>选择一项：<br>• 变为你选择的 1 种<i-sb>表相</i-sb>，并应用该<i-sb>表相</i-sb>的<i-sb>转化</i-sb><i>（<i>你不能变为当前<i-sb>表相</i-sb></i>）</i>。<br>• 应用你的<i-sb>表相</i-sb>的<i-sb>稳定</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

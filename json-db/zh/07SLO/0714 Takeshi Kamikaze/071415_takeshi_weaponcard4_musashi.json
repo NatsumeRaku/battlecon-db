@@ -19,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (Opponents ignore your Guard and Armor)",
-   "text": "<i-sb>易伤</i-sb>（对手无视你的韧性与护甲）"
+   "text": "<i-sb>易伤</i-sb><i>（对手无视你的韧性与护甲）</i>"
   },
   {
    "eid": "e279bf8",

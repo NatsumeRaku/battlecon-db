@@ -19,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 3~4*, regardless of your Base and other effects.) This attack does not hit if your Base's Range is N/A",
-   "text": "（本次攻击的距离为 3~4*，无视你的招式和其他效果。）若你的招式距离为 N/A，本次攻击不命中。"
+   "text": "<i>（本次攻击的距离为 3~4*，无视你的招式和其他效果。）</i>若你的招式距离为 N/A，本次攻击不命中。"
   },
   {
    "eid": "e5fbd23",

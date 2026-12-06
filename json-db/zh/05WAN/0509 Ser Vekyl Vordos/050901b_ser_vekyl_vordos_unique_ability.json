@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place a Wisp on or adjacent to you (a space cannot ever contain more than 1 Wisp)",
-   "text": "<o-b>限定投注：</o-b>将 1 个<i-sb>魂奴</i-sb>放在你所在格或其相邻格（任意 1 格永远不能容纳超过 <i-sb>1 个魂奴</i-sb>）。",
+   "text": "<o-b>限定投注：</o-b>将 1 个<i-sb>魂奴</i-sb>放在你所在格或其相邻格<i>（任意 1 格永远不能容纳超过 <i-sb>1 个魂奴</i-sb>）</i>。",
    "background": "Orange Bar"
   },
   {

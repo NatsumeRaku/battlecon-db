@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Wings (Close or Retreat 1 immediately. +1 Priority during the beat)",
-   "text": "<o-b>限定投注：</o-b>使用 <i-sb>双翼</i-sb>（立即逼近或后退 1。本回合 <i-sb>+1 速度</i-sb>）。",
+   "text": "<o-b>限定投注：</o-b>使用 <i-sb>双翼</i-sb><i>（立即逼近或后退 1。本回合 <i-sb>+1 速度</i-sb>）</i>。",
    "background": "Orange Bar"
   },
   {

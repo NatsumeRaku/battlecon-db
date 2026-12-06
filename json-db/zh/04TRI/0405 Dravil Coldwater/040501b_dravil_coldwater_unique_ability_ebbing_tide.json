@@ -20,7 +20,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Dravil's Ice triggers activate if he is closer to the Ice Marker than the Opponent. Dravil's Steam triggers activate if he is closer to the Steam Marker than the Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)",
-   "text": "若德拉维尔比对手更接近<i-sb>冰</i-sb>标记，则德拉维尔的<i-sb>冰</i-sb>触发生效。若他比对手更接近<i-sb>蒸汽</i-sb>标记，则德拉维尔的<i-sb>蒸汽</i-sb>触发生效。（若德拉维尔两侧都有对手，则两种触发都激活。）"
+   "text": "若德拉维尔比对手更接近<i-sb>冰</i-sb>标记，则德拉维尔的<i-sb>冰</i-sb>触发生效。若他比对手更接近<i-sb>蒸汽</i-sb>标记，则德拉维尔的<i-sb>蒸汽</i-sb>触发生效。<i>（若德拉维尔两侧都有对手，则两种触发都激活。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

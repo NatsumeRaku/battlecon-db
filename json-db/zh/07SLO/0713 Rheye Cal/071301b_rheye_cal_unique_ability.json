@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "8 Talisman Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, Talismans are considered Markers)",
-   "text": "<b>初始设置：</b>你的供给区中有 <i-sb>8 个护符</i-sb>指示物（报应、寂静、锁链与威力各 2 个）。（虽然它们采用小卡的形式，但 <i-sb>护符</i-sb>被视为指示物。）"
+   "text": "<b>初始设置：</b>你的供给区中有 <i-sb>8 个护符</i-sb>指示物<i>（报应、寂静、锁链与威力各 2 个）</i>。<i>（虽然它们采用小卡的形式，但 <i-sb>护符</i-sb>被视为指示物。）</i>"
   },
   {
    "eid": "e0971b1",

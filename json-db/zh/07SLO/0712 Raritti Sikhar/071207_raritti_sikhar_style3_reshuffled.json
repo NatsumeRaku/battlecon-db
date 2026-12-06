@@ -26,7 +26,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Activate Fates until you have 5 active Fates (do not perform their Flip Triggers)",
-   "text": "<bl-b>后置：</bl-b>激活 <i-sb>命运</i-sb>，直到你有 5 个已激活 <i-sb>命运</i-sb>（不执行其翻面触发）。"
+   "text": "<bl-b>后置：</bl-b>激活 <i-sb>命运</i-sb>，直到你有 5 个已激活 <i-sb>命运</i-sb><i>（不执行其翻面触发）</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

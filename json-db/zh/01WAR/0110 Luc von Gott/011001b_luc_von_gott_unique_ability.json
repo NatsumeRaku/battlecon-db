@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend any amount of Time for no effect (your Unique Ability's triggers are affected by how much Time is spent using this ante)",
-   "text": "<o-b>限定投注：</o-b>支付任意数量的<i-sb>时间</i-sb>，不产生任何效果（你的特技触发受用此投注支付的<i-sb>时间</i-sb>数量影响）。",
+   "text": "<o-b>限定投注：</o-b>支付任意数量的<i-sb>时间</i-sb>，不产生任何效果<i>（你的特技触发受用此投注支付的<i-sb>时间</i-sb>数量影响）</i>。",
    "background": "Orange Bar"
   },
   {

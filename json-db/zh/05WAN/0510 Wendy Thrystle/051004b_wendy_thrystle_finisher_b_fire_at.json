@@ -20,7 +20,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 2, Targets inflict Chip 2 (instead of the usual Chip 1)",
-   "text": "<b>护甲 2</b>，<i-sb>目标</i-sb>造成<b>削命 2</b>（而非通常的<b>削命 1</b>）。"
+   "text": "<b>护甲 2</b>，<i-sb>目标</i-sb>造成<b>削命 2</b><i>（而非通常的<b>削命 1</b>）</i>。"
   },
   {
    "eid": "e6fefbc",

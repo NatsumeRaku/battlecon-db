@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Put the Gate in your supply (it is not on the arena)",
-   "text": "<b>初始设置：</b>将<i-sb>门径</i-sb>放入你的供给区（它不在竞技场上）。"
+   "text": "<b>初始设置：</b>将<i-sb>门径</i-sb>放入你的供给区<i>（它不在竞技场上）</i>。"
   },
   {
    "eid": "e9de45f",

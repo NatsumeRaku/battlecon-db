@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select an inactive Draw then deactivate your current Draw. Activate the selected Draw when you reveal your Attack Pair (keep it hidden until then)",
-   "text": "<o-b>限定投注：</o-b>选择 1 个未激活的血注，然后停用你当前的血注。当你展示攻击组合时激活所选的血注（在此之前保持隐藏）。",
+   "text": "<o-b>限定投注：</o-b>选择 1 个未激活的血注，然后停用你当前的血注。当你展示攻击组合时激活所选的血注<i>（在此之前保持隐藏）</i>。",
    "background": "Orange Bar"
   },
   {
@@ -36,7 +36,7 @@
    "timing": "When",
    "condition": "你被眩晕",
    "effect": "Must spend any combination of life and/or Force equal to your Draw (you may be forced to spend your last life in this way)",
-   "text": "<p-b>当</p-b>你被眩晕时，你必须支付等同于你血注值的生命和/或能量组合（你可能因此被迫支付最后 1 点生命）。",
+   "text": "<p-b>当</p-b>你被眩晕时，你必须支付等同于你血注值的生命和/或能量组合<i>（你可能因此被迫支付最后 1 点生命）</i>。",
    "background": "Gray Bar"
   }
  ],

@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Double the stats on active Stims (not their Rush effects)",
-   "text": "<gy-b>展示：</gy-b>生效的<i-sb>刺激剂</i-sb>数值变为双倍（不包括其急涌效果）。"
+   "text": "<gy-b>展示：</gy-b>生效的<i-sb>刺激剂</i-sb>数值变为双倍<i>（不包括其急涌效果）</i>。"
   },
   {
    "eid": "ef92b69",

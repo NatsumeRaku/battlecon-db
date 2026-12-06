@@ -20,7 +20,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Trash Force from the Force Counter Pile until only 4 Force remains (do not trash if there is 4 or less Force)",
-   "text": "开始：移除能量计数物堆中的能量，直到只剩 4 能量（若为 4 或更少则不移除）。"
+   "text": "开始：移除能量计数物堆中的能量，直到只剩 4 能量<i>（若为 4 或更少则不移除）</i>。"
   },
   {
    "eid": "ec07e1c",

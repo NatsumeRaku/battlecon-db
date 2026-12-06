@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Shadowstep (+3 Priority. Teleport to any space adjacent to the Opponent)",
-   "text": "<o-b>限定投注：</o-b>使用<i-sb>影步</i-sb>（<i-sb>+3 速度</i-sb>。瞬移至与对手相邻的任意一格）。",
+   "text": "<o-b>限定投注：</o-b>使用<i-sb>影步</i-sb><i>（<i-sb>+3 速度</i-sb>。瞬移至与对手相邻的任意一格）</i>。",
    "background": "Orange Bar"
   },
   {

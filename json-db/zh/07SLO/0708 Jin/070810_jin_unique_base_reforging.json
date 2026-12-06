@@ -19,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 1 If a Scouter would be withdrawn, instead it remains on the board (you still gain Armor)",
-   "text": "<b>护甲 1</b> 若 1 个 <i-sb>侦察器</i-sb>将被撤回，改为让它留在场上（你仍获得 <i-sb>护甲</i-sb>）。"
+   "text": "<b>护甲 1</b> 若 1 个 <i-sb>侦察器</i-sb>将被撤回，改为让它留在场上<i>（你仍获得 <i-sb>护甲</i-sb>）</i>。"
   },
   {
    "eid": "e6e50f0",

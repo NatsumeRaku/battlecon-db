@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Put a Tracker on 2 different Traits (1 each Trait). Deplete the rest",
-   "text": "<b>初始设置：</b>将<i-sb>追踪器</i-sb>放在 2 个不同的特性上（每个特性 1 个）。将其余的耗尽。"
+   "text": "<b>初始设置：</b>将<i-sb>追踪器</i-sb>放在 2 个不同的特性上<i>（每个特性 1 个）</i>。将其余的耗尽。"
   },
   {
    "eid": "e41be65",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Deplete all Trackers on a Trait. Gain a bonus from that trait based on the number of Trackers depleted this way (bonuses are not cumulative)",
-   "text": "<o-b>限定投注：</o-b>耗尽某一特性上的所有<i-sb>追踪器</i-sb>。根据以此方式耗尽的<i-sb>追踪器</i-sb>数量，获得该特性的加成（加成不累加）。",
+   "text": "<o-b>限定投注：</o-b>耗尽某一特性上的所有<i-sb>追踪器</i-sb>。根据以此方式耗尽的<i-sb>追踪器</i-sb>数量，获得该特性的加成<i>（加成不累加）</i>。",
    "background": "Orange Bar"
   },
   {

@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, gain \"Reveal: Apply your Facade's Exceed to your attack.\"",
-   "text": "<i>（本场对决剩余时间内，获得「展示：对你的攻击应用你的表相的超越。」）</i>"
+   "text": "<i><i>（本场对决剩余时间内，获得「展示：对你的攻击应用你的表相的超越。」）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

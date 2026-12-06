@@ -28,7 +28,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: -2 Guard (treat negative Guard as 0). Evil Wind: -1 Priority. Evil Fire: -1 Power",
-   "text": "<i-sb>邪恶水</i-sb>：获得「开始：前进 1。」<i-sb>邪恶土</i-sb>：<i-sb>-2 韧性</i-sb>（将负韧性视为 0）。<i-sb>邪恶风</i-sb>：<i-sb>-1 速度</i-sb>。<i-sb>邪恶火</i-sb>：<i-sb>-1 威力</i-sb>。"
+   "text": "<i-sb>邪恶水</i-sb>：获得「开始：前进 1。」<i-sb>邪恶土</i-sb>：<i-sb>-2 韧性</i-sb><i>（将负韧性视为 0）</i>。<i-sb>邪恶风</i-sb>：<i-sb>-1 速度</i-sb>。<i-sb>邪恶火</i-sb>：<i-sb>-1 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

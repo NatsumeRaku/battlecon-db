@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, Ignore Guard.",
-   "text": "<i>（下回合，无视韧性。）</i>"
+   "text": "<i><i>（下回合，无视韧性。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

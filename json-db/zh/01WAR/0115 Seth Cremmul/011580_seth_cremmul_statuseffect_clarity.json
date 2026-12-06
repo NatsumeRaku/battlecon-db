@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent must set their Style face-up before you choose and set your attack for the beat.",
-   "text": "<i>（本场对决剩余时间内，对手必须在你于本回合选择并设置攻击之前，正面朝上设置其风格。）</i>"
+   "text": "<i><i>（本场对决剩余时间内，对手必须在你于本回合选择并设置攻击之前，正面朝上设置其风格。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

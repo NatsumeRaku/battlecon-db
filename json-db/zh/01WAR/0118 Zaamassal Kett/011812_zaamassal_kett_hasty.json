@@ -16,7 +16,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "(You have a tiebreaker.)",
-   "text": "（你拥有一次破局。）"
+   "text": "<i>（你拥有一次破局。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

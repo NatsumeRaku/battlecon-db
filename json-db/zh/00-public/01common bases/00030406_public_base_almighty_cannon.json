@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "<bl-b>After:</bl-b> Advance or Retreat 1.",
-   "text": "（<group-attack>群体攻击：分别命中距离内的每名斗士）"
+   "text": "<i>（<group-attack>群体攻击：分别命中距离内的每名斗士）</i>"
   },
   {
    "timing": "After",

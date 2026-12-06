@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, when you set a Trap, you may set an additional Trap.",
-   "text": "<i>（本场对决剩余时间内，当你设置 1 张陷阱时，你可以额外设置 1 张陷阱。）</i>"
+   "text": "<i><i>（本场对决剩余时间内，当你设置 1 张陷阱时，你可以额外设置 1 张陷阱。）</i></i>"
   }
  ],
  "source": "Official Card (Scan)",

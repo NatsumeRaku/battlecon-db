@@ -15,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "Each surviving team member has +1 Power, +0<initiative> Priority (a tiebreaker) on all attacks.",
-   "text": "每名存活的队伍成员在攻击上拥有 +1 威力、+0<initiative> 速度（平局裁决）。"
+   "text": "每名存活的队伍成员在攻击上拥有 +1 威力、+0<initiative> 速度<i>（平局裁决）</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -13,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, you have Armor 2.",
-   "text": "<i>（下回合， 你拥有 护甲 2。）</i>"
+   "text": "<i><i>（下回合， 你拥有 护甲 2。）</i></i>"
   }
  ],
  "source": "Official Card (Scan)",

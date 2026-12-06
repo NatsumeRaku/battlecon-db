@@ -20,7 +20,7 @@
    "timing": "When",
    "condition": "你被眩晕",
    "effect": "Deplete 3 Concentration (or as much as possible, if you have less than 3)",
-   "text": "<p-b>当</p-b>你被眩晕时，消耗<i-sb>3 专注</i-sb>（若少于 3，则尽可能多地消耗）。",
+   "text": "<p-b>当</p-b>你被眩晕时，消耗<i-sb>3 专注</i-sb><i>（若少于 3，则尽可能多地消耗）</i>。",
    "background": "Gray Bar"
   },
   {

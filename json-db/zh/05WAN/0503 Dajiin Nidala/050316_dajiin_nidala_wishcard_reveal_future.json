@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Look at Dajiin's attack pair (do not perform Reveal triggers yet). You may put it into his Discard Pile 1. If you did, Dajiin sets a new attack pair",
-   "text": "<i-sb>被实现：</i-sb>查看达金的攻击组合（<i>暂不执行展示触发</i>）。你可将其放入他的弃牌堆 1。若如此，达金设置新的攻击组合。"
+   "text": "<i-sb>被实现：</i-sb>查看达金的攻击组合<i>（<i>暂不执行展示触发</i>）</i>。你可将其放入他的弃牌堆 1。若如此，达金设置新的攻击组合。"
   }
  ],
  "source": "Official Card (TTS Mod)"

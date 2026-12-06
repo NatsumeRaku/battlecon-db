@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, gain \"End: Regain Shadowstep.\"",
-   "text": "<i>（本场对决剩余时间内，获得「结束：回收影步。」）</i>"
+   "text": "<i><i>（本场对决剩余时间内，获得「结束：回收影步。」）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

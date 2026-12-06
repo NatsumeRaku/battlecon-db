@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete any 1~4 Recursion (from this attack or your Discard Piles) for +1 Power each",
-   "text": "<r-b>命中，可选：</r-b>耗尽任意 <i-sb>1~4 递归</i-sb>（来自此攻击或你的弃牌堆），每点<i-sb>+1 威力</i-sb>。",
+   "text": "<r-b>命中，可选：</r-b>耗尽任意 <i-sb>1~4 递归</i-sb><i>（来自此攻击或你的弃牌堆）</i>，每点<i-sb>+1 威力</i-sb>。",
    "optional": true
   },
   {

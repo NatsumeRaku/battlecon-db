@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "The Opponent has -1 Range (maximum and minimum Range)",
-   "text": "<g-b>开始：</g-b>对手拥有 <i-sb>-1 距离</i-sb> <i>（距离上限与下限）</i>。"
+   "text": "<g-b>开始：</g-b>对手拥有 <i-sb>-1 距离</i-sb> <i><i>（距离上限与下限）</i></i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

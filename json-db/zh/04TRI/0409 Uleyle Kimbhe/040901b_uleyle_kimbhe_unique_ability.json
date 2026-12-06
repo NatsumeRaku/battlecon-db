@@ -20,7 +20,7 @@
    "timing": "Whenever",
    "condition": "任一斗士命中（在其他命中触发之后）",
    "effect": "If that fighter is on the Staff they gain +2 Power",
-   "text": "<p-b>每当</p-b>任意斗士命中（在其他命中触发后），若该斗士站在法杖上，他们获得<i-sb>+2 威力</i-sb>。",
+   "text": "<p-b>每当</p-b>任意斗士命中<i>（在其他命中触发后）</i>，若该斗士站在法杖上，他们获得<i-sb>+2 威力</i-sb>。",
    "background": "Gray Bar"
   }
  ],

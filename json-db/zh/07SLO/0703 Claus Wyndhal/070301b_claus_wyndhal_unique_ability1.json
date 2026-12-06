@@ -20,7 +20,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "If you would Advance past the Opponent, instead you may end your movement adjacent to them (without Advancing past). Push 1 per point of movement you had remaining. Then, Chip 1 per space the Opponent moved due to the Push",
-   "text": "若你将越过对手，你可以改为在其相邻位置结束移动（不越过）。你每剩余 1 点移动力就推动 1。然后，对手因此次推动每移动 1 格就 <b>削命 1</b>。"
+   "text": "若你将越过对手，你可以改为在其相邻位置结束移动<i>（不越过）</i>。你每剩余 1 点移动力就推动 1。然后，对手因此次推动每移动 1 格就 <b>削命 1</b>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

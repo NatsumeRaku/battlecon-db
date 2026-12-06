@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "6 inactive Embellishments (3 Beginnings and 3 Endings). Embellishments in your supply are always hidden from Opponents",
-   "text": "<b>初始设置：</b>你拥有 6 个未激活的饰彩（3 个起始与 3 个终结）。补给区中的饰彩始终对对手隐藏。"
+   "text": "<b>初始设置：</b>你拥有 6 个未激活的饰彩<i>（3 个起始与 3 个终结）</i>。补给区中的饰彩始终对对手隐藏。"
   },
   {
    "eid": "ed888be",

@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "You cannot Advance, Retreat, Push, or Pull.",
-   "text": "<i>（你不能前进、后退、推动或拉动。）</i>"
+   "text": "<i><i>（你不能前进、后退、推动或拉动。）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

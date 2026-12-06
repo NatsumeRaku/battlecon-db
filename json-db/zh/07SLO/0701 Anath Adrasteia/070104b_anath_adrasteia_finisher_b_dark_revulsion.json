@@ -20,14 +20,14 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1 and is not modified by any other effect, your Style or your Aspect.)",
-   "text": "（本次攻击的距离为 1，不受任何其他效果、你的风格或你的面相影响。）"
+   "text": "<i>（本次攻击的距离为 1，不受任何其他效果、你的风格或你的面相影响。）</i>"
   },
   {
    "eid": "e3907b6",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent's Life cannot fall below 1 this beat. Push as far as possible (they still take full damage)",
-   "text": "<r-b>命中：</r-b>本回合对手的生命不能降至 1 以下。尽可能推动（他们仍受到全部伤害）。"
+   "text": "<r-b>命中：</r-b>本回合对手的生命不能降至 1 以下。尽可能推动<i>（他们仍受到全部伤害）</i>。"
   }
  ],
  "linked": {

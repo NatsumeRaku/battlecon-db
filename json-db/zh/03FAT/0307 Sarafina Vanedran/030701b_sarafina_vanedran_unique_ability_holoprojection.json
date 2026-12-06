@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Put the Projection in your supply (it is not on the arena)",
-   "text": "<b>初始设置：</b>将<i-sb>投影</i-sb>放入你的补给区（它不在竞技场上）。"
+   "text": "<b>初始设置：</b>将<i-sb>投影</i-sb>放入你的补给区<i>（它不在竞技场上）</i>。"
   },
   {
    "eid": "ef9f97c",
@@ -28,7 +28,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Projection X: Place the Projection on a space at Range X (in either direction)",
-   "text": "<i-sb>投影</i-sb> X：将<i-sb>投影</i-sb>放置在距离 X 的一格（任一方向）。"
+   "text": "<i-sb>投影</i-sb> X：将<i-sb>投影</i-sb>放置在距离 X 的一格<i>（任一方向）</i>。"
   }
  ],
  "source": "Pending Verification"

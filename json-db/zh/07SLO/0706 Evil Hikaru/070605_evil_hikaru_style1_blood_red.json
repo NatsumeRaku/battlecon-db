@@ -26,7 +26,7 @@
    "timing": "End",
    "condition": "威力高于对手",
    "effect": "Regain an Evil Element (N/A is treated as 0)",
-   "text": "<g-b>结束，<i-sb>威力</i-sb>高于对手：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb>（N/A 视为 0）。"
+   "text": "<g-b>结束，<i-sb>威力</i-sb>高于对手：</g-b>回收 1 个 <i-sb>邪恶元素</i-sb><i>（N/A 视为 0）</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

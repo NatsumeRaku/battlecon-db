@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Use an Influence (even if you anted another Influence this beat). The used Influence cannot be regained this beat",
-   "text": "<g-b>开始，可选：</g-b>使用<i-sb>1 影响</i-sb><i>（即使你本回合已投注另一枚<i-sb>影响</i-sb>）</i>。使用过的<i-sb>影响</i-sb>本回合不能回收。",
+   "text": "<g-b>开始，可选：</g-b>使用<i-sb>1 影响</i-sb><i><i>（即使你本回合已投注另一枚<i-sb>影响</i-sb>）</i></i>。使用过的<i-sb>影响</i-sb>本回合不能回收。",
    "optional": true
   },
   {

@@ -20,7 +20,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "(Each space can contain only one Zombie.)",
-   "text": "（每格只能容纳 1 个<i-sb>僵尸</i-sb>。）"
+   "text": "<i>（每格只能容纳 1 个<i-sb>僵尸</i-sb>。）</i>"
   }
  ],
  "source": "Official Card (Scan)"

@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Mirror (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing Mirror)",
-   "text": "<o-b>限定投注：</o-b>使用<i-sb>镜</i-sb>（获得当前施加于对手的距离、威力、速度与韧性上的所有强化与弱化。不获得在投注<i-sb>镜</i-sb>之后施加的强化与弱化）。",
+   "text": "<o-b>限定投注：</o-b>使用<i-sb>镜</i-sb><i>（获得当前施加于对手的距离、威力、速度与韧性上的所有强化与弱化。不获得在投注<i-sb>镜</i-sb>之后施加的强化与弱化）</i>。",
    "background": "Orange Bar"
   },
   {

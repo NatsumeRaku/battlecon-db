@@ -27,7 +27,7 @@
    "timing": "Damage",
    "condition": "",
    "effect": "The Opponent's life becomes equal to your life (after damage is dealt)",
-   "text": "<r-b>伤害：</r-b>对手的生命变为与你的生命相等（在伤害结算后）。"
+   "text": "<r-b>伤害：</r-b>对手的生命变为与你的生命相等<i>（在伤害结算后）</i>。"
   }
  ],
  "linked": {

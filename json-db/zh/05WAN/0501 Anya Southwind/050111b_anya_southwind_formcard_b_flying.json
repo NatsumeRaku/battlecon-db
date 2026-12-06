@@ -21,14 +21,14 @@
    "timing": "",
    "condition": "",
    "effect": "The opponent has -1 Maximum Range (maximum range cannot be reduced below minimum range)",
-   "text": "对手获得<b>-1 最大距离</b>（最大距离不能低于最小距离）。"
+   "text": "对手获得<b>-1 最大距离</b><i>（最大距离不能低于最小距离）</i>。"
   },
   {
    "eid": "e144dee",
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (opponents ignore your Guard and Armor)",
-   "text": "<b>易伤</b>（对手无视你的韧性与护甲）。"
+   "text": "<b>易伤</b><i>（对手无视你的韧性与护甲）</i>。"
   }
  ],
  "linked": {

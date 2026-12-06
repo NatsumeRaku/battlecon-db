@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, gain \"Ante: Trash 2 Force to activate a Pact.\"",
-   "text": "<i>（本场对决剩余时间内，获得「投注：移除 2 能量来激活 1 个契约。」）</i>"
+   "text": "<i><i>（本场对决剩余时间内，获得「投注：移除 2 能量来激活 1 个契约。」）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

@@ -20,7 +20,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Base. (Discarded cards go into the Discard Pile alongside the Opponent's Attack Pair during recycle.)",
-   "text": "<r-b>命中：</r-b>对手弃置 1 张招式。（被弃置的牌在循环时与对手的攻击组合一同进入弃牌堆。）"
+   "text": "<r-b>命中：</r-b>对手弃置 1 张招式。<i>（被弃置的牌在循环时与对手的攻击组合一同进入弃牌堆。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

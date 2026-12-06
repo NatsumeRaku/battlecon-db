@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Place Target A on the center of the arena. Place Target B on the far edge of the arena (behind the Opponent). Place Target C in your supply. It can be placed only by the effect of your Finisher",
-   "text": "<b>初始设置：</b>将<i-sb>目标 A</i-sb>放在场地中央。将<i-sb>目标 B</i-sb>放在场地远端（对手身后）。将<i-sb>目标 C</i-sb>放入你的供应区。它只能由你的终结技的效果放置。"
+   "text": "<b>初始设置：</b>将<i-sb>目标 A</i-sb>放在场地中央。将<i-sb>目标 B</i-sb>放在场地远端<i>（对手身后）</i>。将<i-sb>目标 C</i-sb>放入你的供应区。它只能由你的终结技的效果放置。"
   },
   {
    "eid": "e42436f",
    "timing": "Whenever",
    "condition": "目标进入对手所在格",
    "effect": "The Opponent may Advance or Retreat 1 in the direction the Target moved (away from the space the Target left). After this, if the opponent is on a Target, Chip 1",
-   "text": "<p-b>每当</p-b>目标进入对手所在格时，对手可沿目标移动的方向前进或后退 1（远离目标原先所在格）。此后，若对手位于目标上，<b>削命 1</b>。",
+   "text": "<p-b>每当</p-b>目标进入对手所在格时，对手可沿目标移动的方向前进或后退 1<i>（远离目标原先所在格）</i>。此后，若对手位于目标上，<b>削命 1</b>。",
    "background": "Gray Bar"
   },
   {
@@ -28,7 +28,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Shift a Target 1. (Multiple Targets may occupy the same space)",
-   "text": "<g-b>结束：</g-b>将 1 个目标转移 1 格。（多个目标可占据同一格。）"
+   "text": "<g-b>结束：</g-b>将 1 个目标转移 1 格。<i>（多个目标可占据同一格。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

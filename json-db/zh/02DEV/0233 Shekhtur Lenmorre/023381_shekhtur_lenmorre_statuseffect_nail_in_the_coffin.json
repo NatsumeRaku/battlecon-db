@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
-   "text": "<i>（无视 韧性， 无视 护甲。）</i>"
+   "text": "<i><i>（无视 韧性， 无视 护甲。）</i></i>"
   }
  ],
  "source": "Official Card (Scan)",

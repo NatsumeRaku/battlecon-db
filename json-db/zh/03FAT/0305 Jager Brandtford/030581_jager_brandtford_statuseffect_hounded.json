@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, gain \"Reveal, Signature Move anted: +3 Priority.\"",
-   "text": "<i>（下个回合，获得「展示，已投注招牌招式：+3 速度。」）</i>"
+   "text": "<i><i>（下个回合，获得「展示，已投注招牌招式：+3 速度。」）</i></i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

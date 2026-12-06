@@ -26,7 +26,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "+X Range, X is your Chaos. (This increases both your maximum and minimum range.)",
-   "text": "<bl-b>前置：</bl-b>+X 距离，X 是你的<i-sb>混沌</i-sb>。（这会同时提高你的最大与最小距离。）"
+   "text": "<bl-b>前置：</bl-b>+X 距离，X 是你的<i-sb>混沌</i-sb>。<i>（这会同时提高你的最大与最小距离。）</i>"
   },
   {
    "eid": "e20b393",

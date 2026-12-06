@@ -26,7 +26,7 @@
    "timing": "Whenever",
    "condition": "对手前进或后退",
    "effect": "Chip 1 (regardless of how many spaces moved)",
-   "text": "<p-b>当</p-b>对手前进或后退时，<i-sb>削命 1</i-sb>（无论移动多少格）。"
+   "text": "<p-b>当</p-b>对手前进或后退时，<i-sb>削命 1</i-sb><i>（无论移动多少格）</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

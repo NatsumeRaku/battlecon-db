@@ -20,7 +20,7 @@
    "timing": "",
    "condition": "",
    "effect": "Your life cannot fall below 1. (You still take all damage dealt.)",
-   "text": "<b>你的生命不会减少到 1 以下。</b>（你依然会受到全部伤害。）"
+   "text": "<b>你的生命不会减少到 1 以下。</b><i>（你依然会受到全部伤害。）</i>"
   },
   {
    "eid": "efd3f91",

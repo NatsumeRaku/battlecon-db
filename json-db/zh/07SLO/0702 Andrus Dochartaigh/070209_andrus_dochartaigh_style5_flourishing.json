@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "已投注刀刃",
    "effect": "Avoid attacks at Ranges outside this attack's Range (ignore if your Range is N/A)",
-   "text": "<g-b>开始，已投注 <i-sb>刀刃</i-sb>：</g-b>回避距离在本攻击距离之外的攻击（若你的距离为 N/A 则忽略）。"
+   "text": "<g-b>开始，已投注 <i-sb>刀刃</i-sb>：</g-b>回避距离在本攻击距离之外的攻击<i>（若你的距离为 N/A 则忽略）</i>。"
   },
   {
    "eid": "eedc01e",
