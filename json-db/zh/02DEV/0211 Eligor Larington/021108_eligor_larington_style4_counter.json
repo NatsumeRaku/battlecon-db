@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "the Opponent's Base has the same name as yours",
    "effect": "Stun the Opponent",
-   "text": "<g-b>开始，对手的 <i-sb>招式</i-sb>与你的同名：</g-b>眩晕对手。"
+   "text": "<g-b>开始，对手的<i-sb>招式</i-sb>与你的<i-sb>招式</i-sb>同名：</g-b>眩晕对手。"
   },
   {
    "eid": "e82a1fb",
