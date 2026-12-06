@@ -1,7 +1,7 @@
 {
  "version": 2,
  "policy": "拟定＝默认不入台账；官方一般由 series==DEV 推导不入台账，但公共牌（series=PUB）的中文名经实卡录入且用户确认，按官方登记；只登记官方/赤鸮/社区与异议",
- "updatedAt": "2026-12-06T17:36:14+08:00",
+ "updatedAt": "2026-12-06T18:25:18+08:00",
  "entries": [
   {
    "key": "zh:00030101:name_zh",
@@ -590,6 +590,66 @@
    "status": "待核",
    "note": "赤鸮《斗士-BOSS》玛格莉娜行「Bound Guardians / 束缚圣卫」；官方卡面中文名缺（原 [blank]）",
    "updatedAt": "2026-12-06T11:21:58+08:00"
+  },
+  {
+   "key": "zh:021201b:name_zh",
+   "id": "021201b",
+   "tree": "zh",
+   "field": "name_zh",
+   "value": "尚需装配",
+   "valueHash": "fd4aac7648e19f3be05df4aad20f266577aa4e3f",
+   "source": "官方",
+   "status": "已确认",
+   "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
+   "updatedAt": "2026-12-06T18:25:18+08:00"
+  },
+  {
+   "key": "zh:020910:name_zh",
+   "id": "020910",
+   "tree": "zh",
+   "field": "name_zh",
+   "value": "扳钳",
+   "valueHash": "0a64b9decc5be03eab22964fb79b888a05e32cc3",
+   "source": "官方",
+   "status": "已确认",
+   "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
+   "updatedAt": "2026-12-06T18:25:18+08:00"
+  },
+  {
+   "key": "zh:022204:name_zh",
+   "id": "022204",
+   "tree": "zh",
+   "field": "name_zh",
+   "value": "玛扎洛斯",
+   "valueHash": "d1b80671dc73a77ae6fd27e31a1ad7f2e0dcd4e0",
+   "source": "官方",
+   "status": "已确认",
+   "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
+   "updatedAt": "2026-12-06T18:25:18+08:00"
+  },
+  {
+   "key": "zh:022280:name_zh",
+   "id": "022280",
+   "tree": "zh",
+   "field": "name_zh",
+   "value": "玛扎洛斯将至……",
+   "valueHash": "d4615430ada7dac41e18e467c3890beb8500d383",
+   "source": "官方",
+   "status": "已确认",
+   "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
+   "updatedAt": "2026-12-06T18:25:18+08:00"
+  },
+  {
+   "key": "zh:023005:name_zh",
+   "id": "023005",
+   "tree": "zh",
+   "field": "name_zh",
+   "value": "地构",
+   "valueHash": "74fe2b5592b2024405fa0bf6d5916ebabb9d1254",
+   "source": "官方",
+   "status": "已确认",
+   "note": "实卡核对；用户 2026-12-06 口头确认为官方译名",
+   "updatedAt": "2026-12-06T18:25:18+08:00"
   }
  ]
 }

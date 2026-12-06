@@ -169,7 +169,7 @@
 020907,DEV,name_zh,Upgradeable,升级,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
 020908,DEV,name_zh,Rocket Boots,火箭靴,官方,待核,无台账行
 020909,DEV,name_zh,Burnout,耗竭,官方,待核,无台账行
-020910,DEV,name_zh,Wrench,撤销,官方,待核,无台账行
+020910,DEV,name_zh,Wrench,扳钳,官方,已确认,实卡核对；用户 2026-12-06 口头确认为官方译名
 020911,DEV,name_zh,Extending Arms,延展手臂,官方,待核,无台账行
 020912,DEV,name_zh,Synapse Boost,突触强化,官方,待核,无台账行
 020913,DEV,name_zh,Atomic Reactor,原子反应炉,官方,待核,无台账行
@@ -197,7 +197,7 @@
 0212,DEV,title_zh,The Collector,收藏家,官方,待核,无台账行
 021200,DEV,name_zh,Endrbyt,安德伯特,官方,待核,无台账行
 021200,DEV,title_zh,THE COLLECTOR,收藏家,官方,待核,无台账行
-021201b,DEV,name_zh,Some Assembly Required,尚需装配,官方,官方来源,用户2026-12-06实卡核对：旧记「循环」为串卡，官方作「尚需装配」
+021201b,DEV,name_zh,Some Assembly Required,尚需装配,官方,已确认,实卡核对；用户 2026-12-06 口头确认为官方译名
 021205,DEV,name_zh,Break,击破,官方,待核,无台账行
 021205b,DEV,name_zh,Acquisition Mode,获取模式,官方,待核,无台账行
 021206,DEV,name_zh,Vanish,隐没,官方,待核,无台账行
@@ -385,7 +385,7 @@
 022200,DEV,name_zh,Lesandra Machan,莱姗德拉,官方,待核,无台账行
 022200,DEV,title_zh,APPRENTICE SUMMONER,学徒召唤师,官方,待核,无台账行
 022201b,DEV,name_zh,Blood Pact,血之契约,官方,待核,无台账行
-022204,DEV,name_zh,Mazzaroth,玛扎洛斯将至,官方,待核,无台账行
+022204,DEV,name_zh,Mazzaroth,玛扎洛斯,官方,已确认,实卡核对；用户 2026-12-06 口头确认为官方译名
 022204b,DEV,name_zh,Invoke Duskstalker,恭请薄暮巡者,官方,待核,无台账行
 022205,DEV,name_zh,Guardian,守卫,官方,待核,无台账行
 022206,DEV,name_zh,Window,门户,官方,待核,无台账行
@@ -398,7 +398,7 @@
 022213,DEV,name_zh,Rune Knight,符文骑士,官方,待核,无台账行
 022214,DEV,name_zh,Salamander,火蜥蜴,官方,待核,无台账行
 022215,DEV,name_zh,Raven Guide,暗鸦向导,官方,待核,无台账行
-022280,DEV,name_zh,Mazzaroth Comes...,Mazzaroth Comes!,官方,待核,无台账行
+022280,DEV,name_zh,Mazzaroth Comes...,玛扎洛斯将至……,官方,已确认,实卡核对；用户 2026-12-06 口头确认为官方译名
 022299,DEV,name_zh,Lesandra,莱姗德拉,官方,沿用旧zh/人工,旧zh树参考（未直接恢复）；无现成译名表条目
 0223,DEV,full_name_zh,Lymn,灵牧,官方,待核,无台账行
 0223,DEV,name_zh,Lymn,灵牧,官方,待核,无台账行
@@ -517,7 +517,7 @@
 023000,DEV,title_zh,WANDERING DRUID,漫游德鲁伊,官方,待核,无台账行
 023004,DEV,name_zh,Landslide Punch,山崩拳,官方,待核,无台账行
 023004b,DEV,name_zh,Continental Divide,重岭裂破,官方,待核,无台账行
-023005,DEV,name_zh,Tectonic,筑石,官方,官方来源,用户2026-12-03确认 zh_old 为官方翻译来源；据旧中文卡名修正
+023005,DEV,name_zh,Tectonic,地构,官方,已确认,实卡核对；用户 2026-12-06 口头确认为官方译名
 023006,DEV,name_zh,Eco,生态,官方,待核,无台账行
 023007,DEV,name_zh,Wandering,流浪,官方,待核,无台账行
 023008,DEV,name_zh,Arboreal,树栖,官方,待核,无台账行
