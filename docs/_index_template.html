@@ -252,8 +252,8 @@ main.collapsed #listwrap{display:none!important;}
 .ncc-in{display:flex;flex-direction:column;align-items:center;width:100%;height:100%;text-align:center;}
 .ncc.round .ncc-in{padding:10% 12%;}
 .ncc-arc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:inherit;}
-.ncc-arc .arc-nm{font-size:8.8px;font-weight:700;fill:#1b1f27;letter-spacing:.02em;}
-.ncc-arc .arc-fx{font-size:7.6px;fill:#1b1f27;}
+.ncc-arc .arc-nm{font-size:9.6px;font-weight:700;fill:#e8ecf4;letter-spacing:.02em;}
+.ncc-arc .arc-fxc{fill:#c9d2e3;text-anchor:middle;dominant-baseline:central;}
 .ncc.round.arc .ncc-in:not(.ncc-in-fx){display:none;}
 .ncc-in-fx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:0 14% 10%;text-align:center;}
 .ncc-in-fx .ncc-fx{max-height:58%;line-height:1.3;}
@@ -1695,8 +1695,8 @@ function nccCardHtml(r, terms, zh){
   const long=plainFx.length>34?' long':'';
   const nmTxt=String(name||'').replace(/\s+/g,' ').trim();
   // 圆形：文字沿弧线排（上弧卡名、下弧效果），与实卡一致；过长则退回直排
-  const arcOK = false;  // 文字不沿弧排：卡名在上、效果居中
-  const fxArc = false;  // 下弧文字会被 CJK 自动包裹 span 打断，效果文字一律直排
+  const arcOK = cls==='round' && nmTxt.length<=18;  // 圆形：上弧卡名，短效果下弧
+  const fxArc = arcOK && plainFx.length<=16 && !/[<>]/.test(plainFx);  // 短效果沿下弧，长文本退回直排
   let inner;
   if(arcOK){
     const u='arc'+(++NCC_ARC);
@@ -1704,7 +1704,7 @@ function nccCardHtml(r, terms, zh){
       +'<defs><path id="'+u+'a" d="M 22,38 A 34,34 0 0 1 78,38"/>'
       +'<path id="'+u+'b" d="M 18,62 A 40,40 0 0 0 82,62"/></defs>'
       +'<text class="arc-nm"><textPath href="#'+u+'a" startOffset="50%" text-anchor="middle">'+esc(nmTxt)+'</textPath></text>'
-      +(fxArc?'<text class="arc-fx"><textPath href="#'+u+'b" startOffset="50%" text-anchor="middle">'+esc(plainFx)+'</textPath></text>':'')
+      +(fxArc?(()=>{const cs=[...plainFx].filter(ch=>ch.trim());const n=cs.length;const spread=Math.min(126,Math.max(64,n*12));const r=41.5;const arcLen=spread*Math.PI/180*r;const fs=Math.max(5.6,Math.min(9.2,arcLen/n*0.9));const startA=(90+spread/2)*Math.PI/180;const step=spread/(n-1||1)*Math.PI/180;let s='';cs.forEach((ch,i)=>{const a=startA-step*i;const x=50+r*Math.cos(a),y=50+r*Math.sin(a);s+='<text class="arc-fxc" style="font-size:'+fs.toFixed(2)+'px" x="'+x.toFixed(2)+'" y="'+y.toFixed(2)+'">'+esc(ch)+'</text>';});return s;})():'')
       +'</svg>'
       +(fxArc?'':'<div class="ncc-in ncc-in-fx">'+(fx||'')+'</div>');
   } else {
@@ -1876,7 +1876,7 @@ function applyWrap(root, zh) {
       acceptNode(n) {
         if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
         const p = n.parentElement;
-        if (!p || p.closest('pre,script,style,.zw,.sc-effect')) return NodeFilter.FILTER_REJECT;
+        if (!p || p.closest('pre,script,style,.zw,.sc-effect,.ncc-arc')) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
       }
     });
