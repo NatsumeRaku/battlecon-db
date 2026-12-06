@@ -1769,10 +1769,11 @@ function styleCardHtml(r, terms, zh, kind){
     +';height:'+scy(tb[3])+';text-align:'+ta+'"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
   for(const s of SC_STATS){
     const k=s[0]; if(!(k in st)) continue;
-    const lw=zh?(s[12]-s[10]):360;
-    const lx=base?fx(s[10],lw):(zh?s[10]:1084);
+    const lw=base?(s[16]-s[14]):(zh?(s[12]-s[10]):360);
+    const lx=base?fx(s[14],lw):(zh?s[10]:1084);
+    const la=base?(zh?'center':'left'):'';
     h+='<div class="sc-txt sc-lab" style="left:'+scx(lx)+';top:'+scy(s[11])+';width:'+scx(lw)
-      +';height:'+scy(s[13]-s[11])+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
+      +';height:'+scy(s[13]-s[11])+(la?';text-align:'+la:'')+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
     const vw=s[16]-s[14], vx=base?fx(s[14],vw):s[14];
     h+='<div class="sc-txt sc-val" style="left:'+scx(vx)+';top:'+scy(s[15])+';width:'+scx(vw)
       +';height:'+scy(s[17]-s[15])+';text-align:'+(base?'left':'right')+'">'+rt(String(st[k]),terms)+'</div>';

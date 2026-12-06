@@ -18,8 +18,8 @@
  },
  "en": {},
  "version": 2,
- "note": "「全信息核验」名单，按语言分树维护：zh＝对照官方中文实卡照片逐字段核过；en＝对照 TTS 切片图逐字段核过。两条路互相独立，中文核过不代表英文核过（en 的来源就是 TTS，不是实卡）。总览页按当前语言树决定是否标深绿。新增前必须真的逐字段核过，不得只因『改过几张卡』就列入。",
+ "note": "zh = 用户拍照核验；en = 维护者对照 TTS 切片核对（非用户核验，不加锁）。",
  "updatedAt": "2026-12-07T00:58:51+08:00",
  "scope": "card-face text: name / name_zh / flavor / flavor_zh / effects[].text / effects[].effect / effects[].condition",
- "lockPolicy": "卡面文本禁止改动；元数据（level/archetype/series/intro/kit_content/component_list/source/id/stats）可维护。授权：提交信息 [核验授权:<4位id,...>]"
+ "lockPolicy": "锁定只覆盖用户拍照核验的斗士（记录在 zh 下）的卡面文本：name/name_zh/flavor/flavor_zh/effects[].text|effect|condition。en 下的条目是对照 TTS 切图的内部核对记录，不解锁也不加锁。元数据（level/archetype/series/intro/kit_content/component_list/source/id/stats）始终可维护。"
 }

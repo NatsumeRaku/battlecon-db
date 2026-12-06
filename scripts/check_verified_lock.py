@@ -5,7 +5,7 @@
     name / name_zh / flavor / flavor_zh
     effects[].text / effects[].effect / effects[].condition
 其余元数据（level、archetype、series、intro、kit_content、component_list、
-source、id、stats 等）不在锁定范围，可正常维护——用户只核验过卡面文本。
+source、id、stats 等）不在锁定范围，可正常维护——用户只核验过「自己拍照提供的那些卡面文本」。
 
 授权方式：提交信息里带 ``[核验授权:0211,0230]``。
 
@@ -37,8 +37,9 @@ def load_verified() -> set[str]:
     ids: set[str] = set()
     if 'verified' in data:  # 旧格式
         ids |= {str(k).zfill(4) for k in data['verified']}
-    for tree in ('zh', 'en'):
-        ids |= {str(k).zfill(4) for k in (data.get(tree) or {})}
+    # 只有「用户拍照核验」的斗士才锁定：记录在 zh 下；
+    # en 下的条目是我自己对照 TTS 切图的核对记录，不作锁定依据。
+    ids |= {str(k).zfill(4) for k in (data.get('zh') or {})}
     return ids
 
 
