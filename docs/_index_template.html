@@ -330,9 +330,9 @@ main.collapsed #listwrap{display:none!important;}
 .sc-foot.fr{text-align:right}
 /* en Style 卡：标题手写体 Angry、正文 Times、页脚全大写 */
 .style-card-wrap .sc-title{white-space:nowrap}
-.style-card-wrap.lang-en .sc-title{font-family:'BC Angry',sans-serif;font-weight:400;font-size:9.2cqw;letter-spacing:0}
+.style-card-wrap.lang-en .sc-title{font-family:'BC Angry',sans-serif;font-weight:400;font-size:8cqw;letter-spacing:0}
 .style-card-wrap.lang-en .sc-effect{font-family:'BC Times','Times New Roman',serif;font-size:5.4cqw;line-height:1.22}
-.style-card-wrap.lang-en .sc-lab{font-size:5cqw;letter-spacing:.01em}
+.style-card-wrap.lang-en .sc-lab{font-size:5cqw;letter-spacing:.01em;text-align:right;padding-right:2%}
 .style-card-wrap.lang-en .sc-foot{text-transform:uppercase}
 /* ===== 终结技（全框）/ 招式（镜像）/ 专属能力 卡面 ===== */
 .face-badge-lb{position:absolute;z-index:7;display:flex;align-items:center;justify-content:center;
@@ -350,12 +350,12 @@ main.collapsed #listwrap{display:none!important;}
   color:#0f0d0b;letter-spacing:.01em;margin-bottom:2.2cqw}
 .ua-sum{font-family:'BC Times','Times New Roman',serif;font-style:italic;font-size:4.4cqw;line-height:1.45;
   color:#3d372f;margin-bottom:2.8cqw}
-.ua-effs{flex:1;font-family:'BC SourceSerifCN','Songti SC',serif;font-size:4.7cqw;line-height:1.52;color:#171512}
+.ua-effs{flex:1;display:flex;flex-direction:column;justify-content:center;font-family:'BC SourceSerifCN','Songti SC',serif;font-size:4.7cqw;line-height:1.52;color:#171512}
 .ua-eff{margin:0 0 1.7cqw}
 .ua-eff.ua-orange{background:rgba(214,168,88,.24);padding:.5cqw 1.5cqw;border-radius:.9cqw}
 .ua-eff.ua-gray{background:rgba(150,160,175,.22);padding:.5cqw 1.5cqw;border-radius:.9cqw}
 .ua-foot{margin:2.4cqw -5.6cqw 0;background:#14120f;color:#f3efe6;font-family:'BC SimHei',sans-serif;
-  font-weight:700;font-size:2.5cqw;padding:1.2cqw 3.8cqw;display:flex;justify-content:space-between;align-items:center;gap:1cqw}
+  font-weight:700;font-size:2.9cqw;padding:1.35cqw 3.8cqw;display:flex;justify-content:space-between;align-items:center;gap:1cqw}
 .ua-foot .ua-fl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ua-foot .ua-fr{white-space:nowrap;opacity:.92}
 body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashed var(--acc);outline-offset:1px}
@@ -1693,6 +1693,8 @@ const SC_CREST={
   'tri-down':{i:'tri-down.png',c:'#609745',wm:'tri-down.png'},
   moon:{i:'moon.png',c:'#6b6b6c',wm:'moon.png'},
   star8:{i:'star8.png',c:'#8a898a',wm:'star8.png'},
+  'white-star8':{i:'star8.png',c:'#e6e6e6',wm:'star8.png'},
+  'gray-star8':{i:'star8.png',c:'#8a898a',wm:'star8.png'},
   star4:{i:'star4.png',c:'#ebeaeb',wm:'star4.png'},
   star5:{i:'star5.png',c:'#9c6fb2',wm:'star5.png'}
 };
@@ -1741,8 +1743,9 @@ function styleCardHtml(r, terms, zh, kind){
   else { h+=im(fin?'full-frame.png':'left-frame.png',0,0,1504,2106,fin?0:20); }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
+  /* 水印只镜像位置、不镜像图形：月亮等不对称角标必须与角标同向 */
   h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251'+fl+'">';
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251">';
   h+=im('title-shadow.png',-1,238,1511,151,3);
   h+=im('title-top.png',-43,123,1607,19,4);
   h+=im('title-mid.png',-43,146,1607,96,4);
@@ -1776,9 +1779,11 @@ function styleCardHtml(r, terms, zh, kind){
   }
   h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1330)+';width:'+scx(1312)+';height:'+scy(590)+'">';
   const e=Array.isArray(j.effects)?j.effects:[];
+  let prev='';
   e.forEach((o,i)=>{
     const text=(typeof o==='string')?o:((o&&(o.text||o.effect))||'');
-    if(!text) return;
+    if(!text || text===prev) return;
+    prev=text;
     const bar=(o&&o.background==='Gray Bar')?' sc-bar-gray':'';
     h+='<div class="sc-eff'+bar+'"'+(zh?' data-edit-key="effects.'+i+'.text"':'')+'>'+rt(text,terms)+'</div>';
   });

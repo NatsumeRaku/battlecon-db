@@ -27,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -36,6 +38,8 @@ jobs:
         run: python scripts/check_terms.py
       - name: Audit flavor text (report only)
         run: python scripts/check_flavor.py
+      - name: Enforce verified-fighter lock
+        run: python scripts/check_verified_lock.py --base HEAD~1
       - name: Build index
         run: python _build_index.py
       - uses: actions/configure-pages@v5
