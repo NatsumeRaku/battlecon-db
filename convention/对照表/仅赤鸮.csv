@@ -3,34 +3,72 @@
 010100,WAR,name_zh,Cadenza,华彩乐段,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 010110,WAR,name_zh,Press,冲压,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 010199,WAR,name_zh,Cadenza,华彩乐段,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010200,WAR,name_zh,Cherri Seneca,雪莉,赤鸮,已确认,简名，取自赤鸮全名「雪莉·塞内卡」（2026-12-07 用户裁定）
 010207,WAR,name_zh,Dreamscape,梦域,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
+010300,WAR,name_zh,Demitras Denigrande,德米特拉斯,赤鸮,已确认,简名，取自赤鸮全名「德米特拉斯·丹尼格兰德」（2026-12-07 用户裁定）
+010400,WAR,name_zh,Hepzibah Culotre,赫普兹巴,赤鸮,已确认,简名，取自赤鸮全名「赫普兹巴·库洛特」（2026-12-07 用户裁定）
 010411,WAR,name_zh,Inevitable,不当,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
 010413,WAR,name_zh,Almighty,无限,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
+010500,WAR,name_zh,Hikaru Sorayama,光,赤鸮,已确认,简称，取自赤鸮「空山光」（2026-12-07 用户裁定）
 010504,WAR,name_zh,Wrath of the Elements,元素之怒,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+010600,WAR,name_zh,Kallistar Flarechild,凯莉斯妲,赤鸮,已确认,简名，取自赤鸮全名「凯莉斯妲·火儿」（2026-12-07 用户裁定）
+010700,WAR,name_zh,Kehrolyn Ross,凯洛琳,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+010800,WAR,name_zh,Khadath Ahemusei,卡达斯,赤鸮,已确认,简名，取自赤鸮全名「卡达斯·阿赫姆塞」（2026-12-07 用户裁定）
 010806,WAR,name_zh,Blight,疫病,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
+010900,WAR,name_zh,Lixis Ran Kanda,莉克希斯,赤鸮,已确认,简名，取自赤鸮全名「莉克希斯·兰·坎达」（2026-12-07 用户裁定）
+011000,WAR,name_zh,Luc von Gott,卢克,赤鸮,已确认,简名，取自赤鸮全名「卢克·冯·格特」（2026-12-07 用户裁定）
 011005,WAR,name_zh,Eternal,不朽,赤鸮,,台账：WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对
+011100,WAR,name_zh,Magdelina Larington,玛格莉娜,赤鸮,已确认,简名，取自赤鸮全名「玛格莉娜·拉灵顿」（2026-12-07 用户裁定）
+011109,WAR,name_zh,Safety,自护,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 011210,WAR,name_zh,Knives,小刀,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+011300,WAR,name_zh,Rukyuk Amberdeen,路基客,赤鸮,已确认,简名，取自赤鸮全名「路基客·安伯丁」（2026-12-07 用户裁定）
+011400,WAR,name_zh,Sagas Seities,萨迦斯,赤鸮,已确认,简名，取自赤鸮全名「萨迦斯·塞提斯」（2026-12-07 用户裁定）
+011609,WAR,name_zh,Wave,射波,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+011698,WAR,name_zh,Juto,树斗,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+011700,WAR,name_zh,Vanaah Kalmor,瓦娜,赤鸮,已确认,简名，取自赤鸮全名「瓦娜·卡莫尔」（2026-12-07 用户裁定）
+011704,WAR,name_zh,Hand of Divinity,天神之手,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+011710,WAR,name_zh,Scythe,镰割,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+011798,WAR,name_zh,Divinity,神圣,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+011800,WAR,name_zh,Zaamassal Kett,扎马萨尔,赤鸮,已确认,简名，取自赤鸮全名「扎马萨尔·凯特」（2026-12-07 用户裁定）
 011805,WAR,name_zh,Malicious,恶意,赤鸮,,WAR 批量汉化；无官方源或仅赤鸮3.5级，待实卡/官方核对
 020605,DEV,name_zh,Overlord's,帝王的,赤鸮,,2026-12-04 用户裁定卡名读作 Overlord's 无误（去[待核]）；中文取赤鸮用词库官方斗士卡表（斗士-浩劫 v2.xls）风格「帝王的」
 023598,DEV,name_zh,Bound Guardians,束缚圣卫,赤鸮,待核,赤鸮《斗士-BOSS》玛格莉娜行「Bound Guardians / 束缚圣卫」；官方卡面中文名缺（原 [blank]）
 0301,FAT,name_zh,Alumis,阿露米丝,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030100,FAT,name_zh,Alumis,阿露米丝,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030199,FAT,name_zh,Alumis,阿露米丝,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030200,FAT,name_zh,Baenvier Marlgrove,贝恩维尔,赤鸮,已确认,简名，取自赤鸮全名「贝恩维尔·玛尔森园」（2026-12-07 用户裁定）
 030205,FAT,name_zh,Curse,诅咒,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030210,FAT,name_zh,Spire,尖峰,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+0303,FAT,name_zh,Baron Eustace Kherdoza,尤斯塔斯,赤鸮,已确认,简名，取自赤鸮全名「尤斯塔斯·科尔多萨男爵」（2026-12-07 用户裁定）
+030399,FAT,name_zh,Baron Eustace Kherdoza,尤斯塔斯,赤鸮,已确认,简名，取自赤鸮全名「尤斯塔斯·科尔多萨男爵」（2026-12-07 用户裁定）
 0305,FAT,name_zh,Jager,雅格,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030514,FAT,name_zh,Red Moon Rage,血月狂怒,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030599,FAT,name_zh,Jager,雅格,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030600,FAT,name_zh,Larimore Burman,拉里莫尔,赤鸮,已确认,简名，取自赤鸮全名「拉里莫尔·伯尓曼」（2026-12-07 用户裁定）
 030604b,FAT,name_zh,Dragonflare,龙焰,赤鸮,,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟
 030606,FAT,name_zh,Dire,暴虐,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030700,FAT,name_zh,Sarafina Vanedran,萨拉菲娜,赤鸮,已确认,简名，取自赤鸮全名「萨拉菲娜·范娜德兰」（2026-12-07 用户裁定）
 030704,FAT,name_zh,Ritherwhyte Infusion,瑞泽怀特注射,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 0308,FAT,name_zh,Thessala Three,赛萨拉·三,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030800,FAT,name_zh,Thessala Three,赛萨拉·三,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 030814,FAT,name_zh,Morphing,变形,赤鸮,,FAT 批量汉化；双树/裁决/赤鸮均无该卡名，自拟
 030899,FAT,name_zh,Thessala Three,赛萨拉·三,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+030900,FAT,name_zh,Welsie Acktern,薇尔西,赤鸮,已确认,简名，取自赤鸮全名「薇尔西·阿克特恩」（2026-12-07 用户裁定）
+030913,FAT,name_zh,Past,穿过,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+031000,FAT,name_zh,Xenitia Zook,泽妮提娅,赤鸮,已确认,简名，取自赤鸮全名「泽妮提娅·祖克」（2026-12-07 用户裁定）
+040100,TRI,name_zh,Amon Elcela,阿蒙,赤鸮,已确认,简名，取自赤鸮全名「阿蒙·埃尔塞拉」（2026-12-07 用户裁定）
+040300,TRI,name_zh,Cindra Flama,辛德拉,赤鸮,已确认,简名，取自赤鸮全名「辛德拉·芙拉玛」（2026-12-07 用户裁定）
+040400,TRI,name_zh,Dareios Kuel,达里奥斯,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 0405,TRI,full_name_zh,Dravil Coldwater,德拉维尔·寒水,赤鸮,,chronicler=编年史家（赤鸮用词库）
 0405,TRI,name_zh,Dravil,德拉维尔,赤鸮,,chronicler=编年史家（赤鸮用词库）
 0405,TRI,title_zh,Chronicler from the North,北方编年史家,赤鸮,,chronicler=编年史家（赤鸮用词库）
+040500,TRI,name_zh,Dravil Coldwater,德拉维,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+040600,TRI,name_zh,Hayden Morgan,海登,赤鸮,已确认,简名，取自赤鸮全名「海登·摩根」（2026-12-07 用户裁定）
+040700,TRI,name_zh,Lucida Malephaise,露西达,赤鸮,已确认,简名，取自赤鸮全名「露西达·玛勒菲斯」（2026-12-07 用户裁定）
+040701b,TRI,name_zh,JAWS OF MALEPHAISE,玛勒菲斯之颌,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+040800,TRI,name_zh,Trias Blackwind,特里亚斯,赤鸮,已确认,简名，取自赤鸮全名「特里亚斯·黑风」（2026-12-07 用户裁定）
+040900,TRI,name_zh,Uleyle Kimbhe,金碧,赤鸮,已确认,简称，取自赤鸮「优莱尔·金碧」（2026-12-07 用户裁定）
+040909,TRI,name_zh,Quake,轰震,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 0502,WAN,full_name_zh,Cionaodh O'Ciaominh,齐奥瑙·奥齐奥明,赤鸮,,phantom thief=幻影神偷（赤鸮用词库）
 0502,WAN,name_zh,Cionaodh,齐奥瑙,赤鸮,,phantom thief=幻影神偷（赤鸮用词库）
 0502,WAN,title_zh,Phantom Thief,幻影神偷,赤鸮,,phantom thief=幻影神偷（赤鸮用词库）
@@ -38,20 +76,42 @@
 0503,WAN,name_zh,Dajiin,达金,赤鸮,,genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神
 0503,WAN,title_zh,Unbound Genie,不羁灵仆,赤鸮,,genie=灵仆（赤鸮用词库）；Unbound=不羁，角色为脱缚灯神
 050305,WAN,name_zh,Almighty,无限,赤鸮,已确认,按用户裁定统一赤鸮口径（2026-12-07）
+050311,WAN,name_zh,Empowered,汲能,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 0504,WAN,full_name_zh,Feylana Chorgitz,菲拉娜·乔吉茨,赤鸮,,regulamancer=律法师（赤鸮用词库，regular+mancer）
 0504,WAN,name_zh,Feylana,菲拉娜,赤鸮,,regulamancer=律法师（赤鸮用词库，regular+mancer）
 0504,WAN,title_zh,Regulamancer,律法师,赤鸮,,regulamancer=律法师（赤鸮用词库，regular+mancer）
 0508,WAN,full_name_zh,Rin Coldwater,凛·寒水,赤鸮,,赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一
 0508,WAN,name_zh,Rin,凛,赤鸮,,赤鸮用词库0381「凛·寒水」；与0405「德拉维尔·寒水」同姓统一
+050998,WAN,name_zh,Wisp,幽魂,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 0601,DEX,name_zh,Borneo,婆罗,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+060105,DEX,name_zh,Knuckle,指虎,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+060106,DEX,name_zh,Hex,六咒,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+060107,DEX,name_zh,Divider,分割者,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+060108,DEX,name_zh,Claw,爪,赤鸮,已确认,简名，取自赤鸮全名「爪击」（2026-12-07 用户裁定）
+060109,DEX,name_zh,Smoke,烟雾,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 060110,DEX,name_zh,Scene Shift,转场,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+060111,DEX,name_zh,Master Plan,总策,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 060199,DEX,name_zh,Borneo,婆罗,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+0602,DEX,name_zh,Juto,树斗,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 060204b,DEX,name_zh,Press,冲压,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+060211,DEX,name_zh,Scythe,镰割,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+060299,DEX,name_zh,Juto,树斗,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 070110,SLO,name_zh,Havoc,浩劫,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+070297,SLO,name_zh,Demonclaw,狱爪,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+070298,SLO,name_zh,Rimehazard,霜灾,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 0703,SLO,name_zh,Claus,克劳斯,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 070399,SLO,name_zh,Claus,克劳斯,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 0705,SLO,name_zh,Eliza,伊丽莎,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+070510,SLO,name_zh,Worldbook,尘世书,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 070599,SLO,name_zh,Eliza,伊丽莎,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+070610,SLO,name_zh,Devastator,摧折,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+0708,SLO,name_zh,Jin,京,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+070805,SLO,name_zh,Dimensional,维度,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+070899,SLO,name_zh,Jin,京,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+070906,SLO,name_zh,Lightning,射线,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+071111,SLO,name_zh,Tamaris,塔玛蕊丝,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
 071112,SLO,name_zh,Djare,珈芮,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 071113,SLO,name_zh,Sanghalia,桑格哈丽娅,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
 071115,SLO,name_zh,Gan'tzurn,甘祖恩,赤鸮,待核,与赤鸮词库一致（BC用词库 v3）
+071410,SLO,name_zh,Heavy,重型,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名
+071411,SLO,name_zh,Throw,掷投,赤鸮,已确认,按用户裁定全改赤鸮口径（2026-12-07）；斗士保持简名

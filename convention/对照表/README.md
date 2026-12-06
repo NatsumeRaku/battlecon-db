@@ -1,11 +1,11 @@
 # 译名对照表（按来源维护）
 
-> 生成：2026-12-07 01:09 · 脚本 `_plans/scripts/name_tables.py` · 权威顺序：台账 `译名来源.json` > `_plans/translation-source-coverage-refined.csv`
+> 生成：2026-12-07 01:12 · 脚本 `_plans/scripts/name_tables.py` · 权威顺序：台账 `译名来源.json` > `_plans/translation-source-coverage-refined.csv`
 
 | 表 | 文件 | 行数 | 含义 |
 |---|---|---|---|
 | 官方 | [官方.csv](官方.csv) | 612 | 官方实卡 / 官方规则书译文，唯一标准 |
-| 赤鸮 | [仅赤鸮.csv](仅赤鸮.csv) | 56 | 差集：仅赤鸮有译文、尚无官方来源 |
+| 赤鸮 | [仅赤鸮.csv](仅赤鸮.csv) | 116 | 差集：仅赤鸮有译文、尚无官方来源 |
 | 社区 | [社区.csv](社区.csv) | 0 | 社区译文（非赤鸮、非官方）；目前为空，待补 |
 
 ## 维护规则
