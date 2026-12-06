@@ -9,11 +9,11 @@
  "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning.",
  "effects": [
   {
-   "eid": "e127cc9",
+   "eid": "ea24653",
    "timing": "Setup",
    "condition": "",
-   "effect": "Place Target A on the center of the arena. Place Target B on the far edge of the arena (behind the Opponent). Place Target C in your Depletion Area. It can be placed only by the effect of your Finisher",
-   "text": "<b>初始设置：</b>将<i-sb>目标 A</i-sb>放在场地中央。将<i-sb>目标 B</i-sb>放在场地远端（对手身后）。将<i-sb>目标 C</i-sb>放入你的消耗区。它只能由你的终结技效果放置。"
+   "effect": "初始设置：将目标 A放在场地中央。将目标 B放在场地远端（对手身后）。将目标 C放入你的供应区。它只能由你的终结技的效果放置。",
+   "text": "<b>初始设置：</b>将<i-sb>目标 A</i-sb>放在场地中央。将<i-sb>目标 B</i-sb>放在场地远端（对手身后）。将<i-sb>目标 C</i-sb>放入你的供应区。它只能由你的终结技的效果放置。"
   },
   {
    "eid": "e42436f",

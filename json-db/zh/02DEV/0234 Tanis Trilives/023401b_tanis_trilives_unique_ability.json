@@ -23,18 +23,11 @@
    "text": "附身：你供应区中的木偶被视为已附身。"
   },
   {
-   "eid": "e99a588",
+   "eid": "e863b98",
    "timing": "Recycle",
    "condition": "",
-   "effect": "Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left",
-   "text": "<gy-b>循环：</gy-b>撤回 1 个位于未被占据格的木偶，以瞬移至其所在格。若你移动了，则将供应区中的另一个木偶放入你离开前的所在格。"
-  },
-  {
-   "eid": "e642e3e",
-   "timing": "Ongoing",
-   "condition": "",
-   "effect": "E",
-   "text": "E"
+   "effect": "循环：撤回 1 个位于未被占据格的木偶，以将你供应区中的另一个木偶放入你的格，然后瞬移至被撤回的木偶离开的格。",
+   "text": "<gy-b>循环：</gy-b>撤回 1 个位于未被占据格的<i-sb>木偶</i-sb>，以将你供应区中的另一个<i-sb>木偶</i-sb>放入你的格，然后瞬移至被撤回的<i-sb>木偶</i-sb>离开的格。"
   }
  ],
  "source": "Official Card (Scan)"

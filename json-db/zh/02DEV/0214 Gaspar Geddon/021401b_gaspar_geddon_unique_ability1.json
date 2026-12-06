@@ -16,26 +16,25 @@
    "text": "<b>初始设置：</b>将<i-sb>克隆</i-sb>放置于竞技场最远的一格。二重处于失效状态。（加斯帕的套件不含闪避招式。）"
   },
   {
-   "eid": "e11a987",
-   "timing": "Ante",
+   "eid": "e7cf343",
+   "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Activate Duplicated and place a Base from your hand on it face-up",
-   "text": "<o-b>投注：</o-b>激活二重，并将你手牌中的 1 张招式正面朝上放在其上。",
-   "background": "Orange Bar"
+   "effect": "限定投注：激活二重，并将你手牌中的 1 张招式正面朝上放在其上。",
+   "text": "<o-b>限定投注：</o-b>激活二重，并将你手牌中的 1 张招式正面朝上放在其上。"
   },
   {
-   "eid": "ed56432",
+   "eid": "efe0253",
    "timing": "Reveal",
-   "condition": "Clone in an unoccupied space, Duplicated",
-   "effect": "Clone becomes an allied fighter that executes the attack pair on your Duplicated card. While Clone is a fighter, Opponents treat it as a standup when moving and can target it with attacks. It can be stunned, but has no life and cannot be eliminated. See Multiplayer rules for more information",
-   "text": "<gy-b>展示，克隆位于未被占据的一格，二重：</gy-b><i-sb>克隆</i-sb>成为友方斗士，执行你二重卡上的攻击组合。当<i-sb>克隆</i-sb>为斗士时，对手移动时将其视作立像，并可用攻击指定它。它可被眩晕，但没有生命且不能被消灭。详见多人模式规则。"
+   "condition": "",
+   "effect": "展示，克隆位于未被占据的一格，二重：克隆成为友方斗士，执行你二重卡上的攻击组合。当克隆为斗士时，对手移动时将其视作立像，并可用攻击指定它。它可被眩晕，但没有生命且不能被消灭。当克隆为斗士时，它不被视为标记物。详见多人模式规则。",
+   "text": "<gy-b>展示，克隆位于未被占据的一格，二重：</gy-b><i-sb>克隆</i-sb>成为友方斗士，执行你二重卡上的攻击组合。当<i-sb>克隆</i-sb>为斗士时，对手移动时将其视作立像，并可用攻击指定它。它可被眩晕，但没有生命且不能被消灭。当<i-sb>克隆</i-sb>为斗士时，它不被视为标记物。详见多人模式规则。"
   },
   {
-   "eid": "e18c9fc",
+   "eid": "e281c0b",
    "timing": "Recycle",
-   "condition": "Duplicated",
-   "effect": "Discard the Base on Duplicated and deactivate it",
-   "text": "<gy-b>循环，二重：</gy-b>弃置<i-sb>二重</i-sb>上的招式并使其失效。"
+   "condition": "",
+   "effect": "循环，二重：弃置二重上的招式并使其失效。克隆由斗士变为标记物。",
+   "text": "<gy-b>循环，二重：</gy-b>弃置<i-sb>二重</i-sb>上的招式并使其失效。<i-sb>克隆</i-sb>由斗士变为标记物。"
   }
  ],
  "source": "Official Card (Scan)"

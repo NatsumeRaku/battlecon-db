@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ee78b76",
+   "eid": "e53539e",
    "timing": "Start",
    "condition": "",
-   "effect": "Duplicated (inactive): Teleport to Clone's space. If you did, place Clone in the space you left. If you moved past the Opponent, avoid attacks",
-   "text": "<g-b>开始：</g-b> 二重 (失效)： 瞬移 <i-sb>克隆</i-sb>'s 格. 若如此， 放置 <i-sb>克隆</i-sb> 在 格 你 . 若 你 越过 对手， 回避 攻击."
+   "effect": "开始：二重（失效）：瞬移至克隆所在格。若你如此做，将克隆放置在你离开的格。若你移动越过对手，回避攻击。",
+   "text": "<g-b>开始：</g-b>二重（失效）：瞬移至<i-sb>克隆</i-sb>所在格。若你如此做，将<i-sb>克隆</i-sb>放置在你离开的格。若你移动越过对手，回避攻击。"
   },
   {
    "eid": "e3cb39f",
