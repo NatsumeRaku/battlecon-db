@@ -1760,7 +1760,8 @@ function styleCardHtml(r, terms, zh, kind){
     +'<div class="card sc-card" style="background:#fff">';
   /* 牌框在最上层：风格=左半框（带左角标缺口）；招式/终结技=全框（四角圆角+底部黑栏） */
   if(fin){ h+=im('full-frame.png',0,0,1504,2106,20); }
-  else if(base){ h+=im('right-frame.png',0,0,1504,2106,20); }
+  /* 招式卡用右半框，且框本身不能跟着内容镜像 */
+  else if(base){ h+='<img class="sc-ly" src="assets/style/right-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'; }
   else { h+=im('left-frame.png',0,0,1504,2106,20); }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
