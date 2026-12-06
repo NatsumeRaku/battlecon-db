@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 from collections import Counter
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -101,10 +102,23 @@ def main():
 
     rows.sort(key=lambda r: (r['bucket'] != '可执行', r['kind'], r['id']))
     if rows:
-        with io.open(OUT, 'w', encoding='utf-8-sig', newline='') as fh:
-            w = csv.DictWriter(fh, fieldnames=['id', 'series', 'bucket', 'kind', 'detail', 'zh', 'en'])
-            w.writeheader()
-            w.writerows(rows)
+        # CI 里仓库外没有 _plans/，写不进去就退回临时目录（报告模式不得因此阻断构建）
+        out = OUT
+        try:
+            d = os.path.dirname(out)
+            if d and not os.path.isdir(d):
+                os.makedirs(d, exist_ok=True)
+            with io.open(out, 'w', encoding='utf-8-sig', newline='') as fh:
+                w = csv.DictWriter(fh, fieldnames=['id', 'series', 'bucket', 'kind', 'detail', 'zh', 'en'])
+                w.writeheader()
+                w.writerows(rows)
+        except OSError:
+            out = os.path.join(tempfile.gettempdir(), 'flavor-issues.csv')
+            with io.open(out, 'w', encoding='utf-8-sig', newline='') as fh:
+                w = csv.DictWriter(fh, fieldnames=['id', 'series', 'bucket', 'kind', 'detail', 'zh', 'en'])
+                w.writeheader()
+                w.writerows(rows)
+            print('（仓库外不可写，清单写到 %s）' % out)
 
     dev = sum(1 for r in rows if r['bucket'] == 'DEV待核')
     todo = len(rows) - dev
