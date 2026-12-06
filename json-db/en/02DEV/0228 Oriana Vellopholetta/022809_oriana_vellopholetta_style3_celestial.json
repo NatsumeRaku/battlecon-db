@@ -20,18 +20,18 @@
    "text": "<b>Stun Immunity</b>"
   },
   {
-   "eid": "ef7dfc5",
+   "eid": "e5dd555",
    "timing": "Start",
-   "condition": "3+ <i-sb>Chaos</i-sb>",
-   "effect": "Armor 1",
-   "text": "<b>Armor 1</b>."
+   "condition": "",
+   "effect": "Start, 3+ Chaos: Armor 1.",
+   "text": "<g-b>Start, 3+ <i-sb>Chaos</i-sb>:</g-b> <b>Armor 1</b>."
   },
   {
-   "eid": "ea80e19",
+   "eid": "e06d0cb",
    "timing": "Start",
-   "condition": "7+ <i-sb>Chaos</i-sb>",
-   "effect": "Armor 2",
-   "text": "<b>Armor 2</b>."
+   "condition": "",
+   "effect": "Start, 7+ Chaos: Armor 2.",
+   "text": "<g-b>Start, 7+ <i-sb>Chaos</i-sb>:</g-b> <b>Armor 2</b>."
   }
  ],
  "source": "Official Card (TTS Mod)"
