@@ -10,7 +10,7 @@
     var e = (data().byKey || {})[tree + ':' + id + ':' + field] || null;
     if (e) return e;
     /* 中文树未登记即默认拟定（灰点）；英文树不显示 */
-    return tree === 'zh' ? DRAFT : null;
+    return /^zh/.test(tree || '') ? DRAFT : null;
   }
   function cls(e) { return SRC[e && e.source] || 'src-draft'; }
   function status(e) { return (e && e.stale) ? '值已改·待复核' : ((e && e.status) || '待核'); }

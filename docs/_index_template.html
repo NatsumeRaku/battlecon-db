@@ -423,6 +423,9 @@ body.edit-mode .ed-seg .sym{user-select:none}
 [data-theme="light"] .sug-badge.st-deployed{color:#067647;border-color:#2f7d46}
 [data-theme="light"] .sug-badge.st-rejected{color:#b42318;border-color:#c26b6b}
 /* ===== 译名来源小标（__NSRC__）：圆点 + 桌面浮层 / 手机底部 sheet ===== */
+/* 总览页小卡：圆点缩小，避免占位过大 */
+.tile .nsrc-dot{width:13px;height:13px;margin:-1px 0 -1px 2px;vertical-align:middle}
+.tile .nsrc-dot::before{width:4px;height:4px;margin:-2px 0 0 -2px}
 .nsrc-dot{position:relative;display:inline-block;width:24px;height:24px;margin:-8px 0 -8px 3px;padding:0;border:0;
   background:none;cursor:pointer;vertical-align:middle;touch-action:manipulation;line-height:0}
 .nsrc-dot::before{content:'';position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;
@@ -1323,7 +1326,7 @@ function decorateSug(root, r) {
 /* ===== 译名来源小标：__NSRC__（构建期注入） =====
    圆点始终显示（有台账条目才显示）；桌面 hover 浮层、手机点按底部 sheet；编辑条里再兜底一行。 */
 const NSRC_SRC = { '官方': 'src-official', '赤鸮': 'src-owl', '社区': 'src-community', '拟定': 'src-draft' };
-const NSRC_FIELDS = ['name_zh', 'title_zh', 'full_name_zh', 'unique_ability_zh', 'special_mechanic_zh'];
+const NSRC_FIELDS = ['name_zh', 'title_zh', 'full_name_zh', 'unique_ability_zh', 'special_mechanic_zh', 'series_full_zh', 'level_zh', 'category_zh'];
 function nsrcData() {
   const v = (typeof window !== 'undefined') ? window.__NSRC__ : null;
   return (v && v.byKey) ? v : { byKey: {}, entries: [], coverage: {} };
@@ -1334,7 +1337,7 @@ function nsrcFor(tree, id, field) {
   const e = (d.byKey || {})[tree + ':' + id + ':' + field];
   if (e) return e;
   /* 中文树：未登记即默认拟定，补灰点；英文树不显示 */
-  return tree === 'zh' ? NSRC_DRAFT : null;
+  return /^zh/.test(tree || '') ? NSRC_DRAFT : null;
 }
 const nsrcCls = e => NSRC_SRC[e && e.source] || 'src-draft';
 const nsrcStatus = e => (e && e.stale) ? '值已改·待复核' : ((e && e.status) || '待核');
