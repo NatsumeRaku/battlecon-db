@@ -15,19 +15,18 @@
  },
  "effects": [
   {
-   "eid": "e73b725",
+   "eid": "e08acfd",
    "timing": "When",
-   "condition": "Clone hits the Opponent",
-   "effect": "Push or Pull 1–2",
-   "text": "<p-b>当</p-b>你受到伤害时， <i-sb>克隆</i-sb> 对手， 推动 或 拉动 1–2."
+   "condition": "克隆命中对手时",
+   "effect": "当克隆命中对手时，推动或拉动 1-2。",
+   "text": "<p-b>当</p-b><i-sb>克隆</i-sb>命中对手时，推动或拉动 1-2。"
   },
   {
-   "eid": "e603a93",
+   "eid": "ee8c7d2",
    "timing": "Hit",
    "condition": "",
-   "effect": "Push or Pull 1",
-   "text": "<r-b>命中，可选：</r-b>推动或拉动 1。",
-   "optional": true
+   "effect": "命中，可选：推动或拉动 1。",
+   "text": "<r-b>命中，可选：</r-b>推动或拉动 1。"
   }
  ],
  "source": "Official Card (Scan)"
