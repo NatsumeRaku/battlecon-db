@@ -39,11 +39,11 @@
    "text": "<gy-b>展示，1+ 激活饰彩：</gy-b>若你有 2 个激活饰彩，<i-sb>-3 速度</i-sb>。否则，<i-sb>-1 速度</i-sb>。展示的饰彩适用于你的攻击。"
   },
   {
-   "eid": "e4080c8",
+   "eid": "eda27c8",
    "timing": "Recycle",
    "condition": "",
-   "effect": "Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1",
-   "text": "<gy-b>循环：</gy-b>将弃牌堆 2 中的所有饰彩放入你的补给区。将弃牌堆 1 中的所有饰彩放入弃牌堆 2。将所有激活的饰彩放入弃牌堆 1。"
+   "effect": "循环：将弃牌堆 2 中的所有饰彩放入你的补给区。将弃牌堆 1 中的所有饰彩放入弃牌堆 2。将所有激活的饰彩放入弃牌堆 1。饰彩进入弃牌堆时即停用。",
+   "text": "<gy-b>循环：</gy-b>将弃牌堆 2 中的所有饰彩放入你的补给区。将弃牌堆 1 中的所有饰彩放入弃牌堆 2。将所有激活的饰彩放入弃牌堆 1。饰彩进入弃牌堆时即停用。"
   }
  ],
  "source": "Official Card (TTS Mod)"

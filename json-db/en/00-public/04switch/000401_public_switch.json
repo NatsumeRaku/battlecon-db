@@ -14,14 +14,16 @@
   {
    "timing": "Reveal",
    "condition": "",
-   "effect": "<gy-b>Reveal:</gy-b> Remove Force equal to your life to replace your attack with your Finisher. Remove this card and pick up your Base.",
-   "text": "<gy-b>Reveal:</gy-b> Remove Force equal to your life to replace your attack with your Finisher. Remove this card and pick up your Base."
+   "effect": "Reveal: Trash Force equal to your life to replace your Attack Pair with your Finisher. Remove this card and pick up your Base.",
+   "text": "<gy-b>Reveal:</gy-b> Trash Force equal to your life to replace your Attack Pair with your Finisher. Remove this card and pick up your Base.",
+   "eid": "ebf9965"
   },
   {
    "timing": "End",
    "condition": "",
-   "effect": "<g-b>End:</g-b> Regain 1 Force. You may flip your Finisher.",
-   "text": "<g-b>End:</g-b> Regain 1 Force. You may flip your Finisher."
+   "effect": "End: Regain 1 Force. You may flip your Finisher.",
+   "text": "<g-b>End:</g-b> Regain 1 Force. You may flip your Finisher.",
+   "eid": "e6cd6e3"
   }
  ],
  "source": "Official Card (Scan)"

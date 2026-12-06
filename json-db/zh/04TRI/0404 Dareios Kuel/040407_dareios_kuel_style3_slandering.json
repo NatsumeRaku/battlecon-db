@@ -8,7 +8,7 @@
  "series_full_zh": "因甸斯的试炼",
  "crest": "<yellow-hexagon>",
  "stats": {
-  "range": "0~1",
+  "range": "+0~1",
   "power": "+1",
   "priority": "-1",
   "guard": "+0"

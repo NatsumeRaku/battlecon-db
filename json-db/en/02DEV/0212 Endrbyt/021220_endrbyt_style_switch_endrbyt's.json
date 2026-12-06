@@ -13,17 +13,17 @@
  },
  "effects": [
   {
-   "eid": "e1c264c",
+   "eid": "e265ba5",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Trash Force equal to your life to replace your Attack Pair with your Finisher, remove this card from play, and pick up your Base",
+   "effect": "Reveal: Trash Force equal to your life to replace your Attack Pair with your Finisher, remove this card from play, and pick up your Base.",
    "text": "<gy-b>Reveal:</gy-b> Trash <i-sb>Force</i-sb> equal to your life to replace your Attack Pair with your <i-sb>Finisher</i-sb>, remove this card from play, and pick up your <i-sb>Base</i-sb>."
   },
   {
-   "eid": "e5aa941",
+   "eid": "effb617",
    "timing": "End",
    "condition": "",
-   "effect": "Regain a Force. You may flip both your Finisher and Mode to their reverse sides",
+   "effect": "End: Regain a Force. You may flip both your Finisher and Mode to their reverse sides.",
    "text": "<g-b>End:</g-b> Regain a <i-sb>Force</i-sb>. You may flip both your <i-sb>Finisher</i-sb> and <i-sb>Mode</i-sb> to their reverse sides."
   }
  ],

@@ -24,11 +24,11 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e43bd8b",
+   "eid": "e71573c",
    "timing": "Hit",
    "condition": "",
-   "effect": "Regain a Recursion, placing it on your Attack",
-   "text": "<r-b>命中：</r-b>回收 1 个<i-sb>递归</i-sb>，放在你的攻击上。"
+   "effect": "命中：回收 1 个递归，放在你的攻击组合上。",
+   "text": "<r-b>命中：</r-b>回收 1 个<i-sb>递归</i-sb>，放在你的攻击组合上。"
   },
   {
    "eid": "e572264",

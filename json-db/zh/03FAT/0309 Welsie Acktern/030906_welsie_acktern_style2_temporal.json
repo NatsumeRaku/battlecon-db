@@ -11,15 +11,15 @@
   "range": "+0~1",
   "power": "+0",
   "priority": "-3",
-  "guard": "+0"
+  "guard": "<stun-shield>"
  },
  "effects": [
   {
-   "eid": "eee43e2",
+   "eid": "e436ec2",
    "timing": "",
    "condition": "",
-   "effect": "Stun Immunity, Recursion cannot be placed on this attack. This effect still works while it is in your Discard Piles",
-   "text": "<b>眩晕免疫</b>，<i-sb>递归</i-sb>不能被放置在此攻击上。此效果在其位于你的弃牌堆时仍然生效。"
+   "effect": "眩晕免疫，递归不能被放置在此攻击组合上。此条款在其位于你的弃牌堆时仍然生效。",
+   "text": "<b>眩晕免疫</b>，<i-sb>递归</i-sb>不能被放置在此攻击组合上。此条款在其位于你的弃牌堆时仍然生效。"
   },
   {
    "eid": "e1e82a5",

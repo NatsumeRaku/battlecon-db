@@ -15,17 +15,17 @@
  },
  "effects": [
   {
-   "eid": "ea456f6",
+   "eid": "ecf13a3",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Spend Force equal to your life to replace your attack with your Finisher, remove this card from play, and pick up your Base",
-   "text": "<gy-b>展示：</gy-b>支付等于你生命的<i-sb>原力</i-sb>来将你的攻击替换为你的<i-sb>终结技</i-sb>，将本卡移出游戏，并拿起你的<i-sb>招式</i-sb>。"
+   "effect": "展示：支付等于你生命的原力来将你的攻击组合替换为你的终结技，将本卡移出游戏，并拿起你的招式。",
+   "text": "<gy-b>展示：</gy-b>支付等于你生命的<i-sb>原力</i-sb>来将你的攻击组合替换为你的<i-sb>终结技</i-sb>，将本卡移出游戏，并拿起你的<i-sb>招式</i-sb>。"
   },
   {
-   "eid": "e5aa941",
+   "eid": "e0c831e",
    "timing": "End",
    "condition": "",
-   "effect": "Regain a Force. You may flip both your Finisher and Mode to their reverse sides",
+   "effect": "结束：回收1 原力。你可以翻转你的终结技与模式至背面。",
    "text": "<g-b>结束：</g-b>回收<i-sb>1 原力</i-sb>。你可以翻转你的<i-sb>终结技</i-sb>与<i-sb>模式</i-sb>至背面。"
   }
  ],

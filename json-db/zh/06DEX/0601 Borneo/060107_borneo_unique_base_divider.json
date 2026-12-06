@@ -11,7 +11,7 @@
   "range": 1,
   "power": 4,
   "priority": 2,
-  "guard": 0
+  "guard": "<stun-shield>"
  },
  "effects": [
   {

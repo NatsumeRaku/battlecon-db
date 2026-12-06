@@ -6,23 +6,12 @@
  "series": "TRI",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
- "stats": {},
+ "stats": {
+  "range": "+1",
+  "power": "+1"
+ },
  "flavor": "「感知只是视角问题。」",
  "effects": [
-  {
-   "eid": "e402775",
-   "timing": "Reveal",
-   "condition": "",
-   "effect": "+1 Range",
-   "text": "<gy-b>展示：</gy-b><i-sb>+1 距离</i-sb>、<i-sb>+1 威力</i-sb>"
-  },
-  {
-   "eid": "e22ba7d",
-   "timing": "Reveal",
-   "condition": "",
-   "effect": "+1 Power",
-   "text": "<gy-b>展示：</gy-b><i-sb>+1 距离</i-sb>、<i-sb>+1 威力</i-sb>"
-  },
   {
    "eid": "ebd3164",
    "timing": "Before",

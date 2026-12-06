@@ -11,7 +11,7 @@
   "range": "1~2",
   "power": 7,
   "priority": 0,
-  "guard": 0
+  "guard": "<stun-shield>"
  },
  "flavor": "你永远无法理解真正的力量！",
  "effects": [
