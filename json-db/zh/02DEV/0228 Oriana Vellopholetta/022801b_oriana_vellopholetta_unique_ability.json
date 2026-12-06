@@ -16,11 +16,11 @@
    "text": "<b>初始设置：</b>将<i-sb>6 魔力</i-sb>放入你的供应区，其余 4 个放入消耗区。"
   },
   {
-   "eid": "ead3377",
+   "eid": "e297a1c",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Spend any amount of Magic and/or Force. Your Chaos is the amount spent",
-   "text": "<o-b>限定投注：</o-b>支付任意数量的<i-sb>魔力</i-sb>和／或原力。你的混沌等于支付的总量。",
+   "effect": "限定投注：支付任意数量的魔力和／或能量。你的混沌等于支付的总量。",
+   "text": "<o-b>限定投注：</o-b>支付任意数量的<i-sb>魔力</i-sb>和／或<i-sb>能量</i-sb>。你的混沌等于支付的总量。",
    "background": "Orange Bar"
   },
   {

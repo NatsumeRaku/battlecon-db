@@ -15,25 +15,25 @@
  },
  "effects": [
   {
-   "eid": "e53d2ca",
+   "eid": "e6cdfb7",
    "timing": "",
    "condition": "",
-   "effect": "Cannot be Pushed or Pulled",
-   "text": "你不能被推动或拉动。"
+   "effect": "You cannot be Pushed or Pulled.",
+   "text": "<b>你不能被推动或拉动。</b>"
   },
   {
    "eid": "ea9da6e",
    "timing": "Before",
    "condition": "",
    "effect": "+X Range, X is your Chaos. (This increases both your maximum and minimum range.)",
-   "text": "<bl-b>前置：</bl-b> + 距离， 你的 . (本 你的 与 距离.)"
+   "text": "<bl-b>前置：</bl-b>+X 距离，X 是你的<i-sb>混沌</i-sb>。（这会同时提高你的最大与最小距离。）"
   },
   {
-   "eid": "e8c1f5c",
+   "eid": "e20b393",
    "timing": "After",
    "condition": "",
-   "effect": "Regain 2 Magic",
-   "text": "回收 <i-sb>2 魔力</i-sb>。"
+   "effect": "Regain 2 Magic.",
+   "text": "<bl-b>后置：</bl-b>回收 <i-sb>2 魔力</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"
