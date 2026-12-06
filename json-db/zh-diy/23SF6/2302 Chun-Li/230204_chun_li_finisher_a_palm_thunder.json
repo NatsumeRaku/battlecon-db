@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "edd032c",
+   "eid": "e9f9a20",
    "timing": "Start",
    "condition": "",
-   "effect": "威力+X，X=<i-sb>流转</i-sb>数 +2，至多 8",
-   "text": "威力+X，X=<i-sb>流转</i-sb>数 +2，至多 8"
+   "effect": "威力+X，X 为你的<i-sb>流转</i-sb>数加 2，至多 8",
+   "text": "威力+X，X 为你的<i-sb>流转</i-sb>数加 2，至多 8"
   }
  ],
  "linked": {
