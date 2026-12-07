@@ -14,12 +14,32 @@
    "date": "2026-12-07",
    "basis": "用户实拍全套：UA 现实迷失、终结技 原始归一/空白无限、风格 递归/斩棘/引证/重复/串联、Unique Base 剑旋/翘曲、克隆牌 二重、克隆与加斯帕标记物、斗士卡与盒背",
    "notes": "二重＝Duplicated 卡名兼状态词；脆弱（非「易伤」）；克隆为友方斗士时视为立像、可被指定；盒面 殴斗型/高级。"
+  },
+  "0202": {
+   "date": "2026-12-07",
+   "basis": "用户实拍全套（斗士卡与卡背、UA 骑士精神与指示物、终结技 君王万岁/帝国斩断、风格 威猛/坚定/全力/王者/钢铁、Unique Base 重斩）+ TTS 切片逐卡比对",
+   "notes": "强攻型/初级（Slugger/Novice）；Chivalry＝骑士精神，卡面作『骑士精神』指示物；020204b 与 020210 曾有重复条目，已按卡面去重。"
+  },
+  "0206": {
+   "date": "2026-12-07",
+   "basis": "用户实拍（斗士卡、UA 凯恩戈特的诅咒与诅咒指示物、终结技 零时/漆黑星蚀、风格 帝王的/自负/不屈/肃清/削弱、Unique Base 咒言）+ TTS 切片逐卡比对",
+   "notes": "法师型/中级（Mage/Intermediate）；Curse＝诅咒；020610 的减伤句按卡面属 Hit 段，不单列。"
+  },
+  "0229": {
+   "date": "2026-12-07",
+   "basis": "用户实拍（斗士卡、UA 一射一杀、终结技 即刻处决/双重霰射、风格 对人/赛博/回跃/爆破/掩蔽、Unique Base 开枪、状态牌 双发快射）+ TTS 切片逐卡比对",
+   "notes": "Target Lock＝锁定目标；Vulnerable＝脆弱；022905 结束句为『沿选定方向尽可能远』。"
+  },
+  "0234": {
+   "date": "2026-12-07",
+   "basis": "用户实拍（斗士卡、UA 盛大演出与三木偶标记 厄里斯/洛基/梅菲斯特、终结技 谢幕/共情心弦、风格 嬉戏/叙事/英勇/高潮/焦虑、Unique Base 转场）+ TTS 切片逐卡比对",
+   "notes": "Puppet＝木偶；三木偶标记无规则文本；023404『每与 1 个木偶相邻就 +4 威力』指塔妮丝与木偶相邻。"
   }
  },
  "en": {},
  "version": 2,
  "note": "zh = 用户拍照核验；en = 维护者对照 TTS 切片核对（非用户核验，不加锁）。",
- "updatedAt": "2026-12-07T00:58:51+08:00",
+ "updatedAt": "2026-12-07T13:10:07+08:00",
  "scope": "card-face text: name / name_zh / flavor / flavor_zh / effects[].text / effects[].effect / effects[].condition",
  "lockPolicy": "锁定只覆盖用户拍照核验的斗士（记录在 zh 下）的卡面文本：name/name_zh/flavor/flavor_zh/effects[].text|effect|condition。en 下的条目是对照 TTS 切图的内部核对记录，不解锁也不加锁。元数据（level/archetype/series/intro/kit_content/component_list/source/id/stats）始终可维护。"
 }
