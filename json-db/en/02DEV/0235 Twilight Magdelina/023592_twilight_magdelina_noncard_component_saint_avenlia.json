@@ -1,12 +1,14 @@
 {
- "id": "023598",
- "name": "Bound Guardians",
+ "id": "023592",
+ "name": "Saint Avenlia",
+ "name_zh": "圣阿汶莉雅",
  "category": "Noncard Component",
  "series": "DEV",
  "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
  "kind": "Marker",
  "shape": "Square",
- "count": 4,
+ "count": 1,
  "effects": [],
  "source": "Official Card (Scan)"
 }

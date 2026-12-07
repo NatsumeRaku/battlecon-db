@@ -1,15 +1,16 @@
 {
- "id": "023524",
- "name": "Burning Wrath",
- "name_zh": "金刚怒目",
+ "id": "023511b",
+ "name": "Blessed Bullet",
+ "name_zh": "祝圣子弹",
  "category": "Platform",
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "kind": "Unbound",
+ "opponent_count": "4",
  "stats": {
-  "range": "0~1",
-  "power": 1,
+  "range": "1~2",
+  "power": 2,
   "priority": "3<initiative>"
  },
  "effects": [
@@ -23,16 +24,16 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "This attack calculates Range from St. Kelbran’s Marker.",
-   "text": "本攻击从<i-sb>圣凯尔布兰</i-sb>的标记物处结算距离。",
-   "eid": "e446a21"
+   "effect": "This attack calculates Range from St. Delgado’s Marker.",
+   "text": "本攻击从<i-sb>圣德尔迦多</i-sb>的标记物处结算距离。",
+   "eid": "e664855"
   },
   {
-   "timing": "Hit",
+   "timing": "",
    "condition": "",
-   "effect": "Magdelina gains Armor 3.",
-   "text": "<r-b>命中：</r-b><i-sb>玛格莉娜</i-sb>获得<b>护甲 3</b>。",
-   "eid": "e7c9971"
+   "effect": "Ignore Guard",
+   "text": "<b>无视韧性</b>",
+   "eid": "e36afa6"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -1,0 +1,14 @@
+{
+ "id": "023594",
+ "name": "Saint Kelbran",
+ "name_zh": "圣凯尔布兰",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

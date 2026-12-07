@@ -1,0 +1,14 @@
+{
+ "id": "023591",
+ "name": "Saint Velori",
+ "name_zh": "圣沃洛里",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": [],
+ "source": "Official Card (Scan)"
+}

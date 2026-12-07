@@ -1,15 +1,14 @@
 {
- "id": "023525",
- "name": "Blessed Bullet",
+ "id": "023510b",
+ "name": "Burning Wrath",
  "category": "Platform",
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "kind": "Unbound",
- "opponent_count": "4",
  "stats": {
-  "range": "1~2",
-  "power": 2,
+  "range": "0~1",
+  "power": 1,
   "priority": "3<initiative>"
  },
  "effects": [
@@ -23,16 +22,16 @@
   {
    "timing": "",
    "condition": "",
-   "effect": "This attack calculates Range from St. Delgado’s Marker.",
-   "text": "This attack calculates Range from <i>St. Delgado’s Marker</i>.",
-   "eid": "e664855"
+   "effect": "This attack calculates Range from St. Kelbran’s Marker.",
+   "text": "This attack calculates Range from <i>St. Kelbran’s Marker</i>.",
+   "eid": "e446a21"
   },
   {
-   "timing": "",
+   "timing": "Hit",
    "condition": "",
-   "effect": "Ignore Guard",
-   "text": "<b>Ignore Guard</b>",
-   "eid": "e36afa6"
+   "effect": "Magdelina gains Armor 3.",
+   "text": "<r-b>Hit:</r-b> Magdelina gains <b>Armor 3</b>.",
+   "eid": "e7c9971"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -1,0 +1,14 @@
+{
+ "id": "023593",
+ "name": "Saint Delgado",
+ "name_zh": "圣德尔迦多",
+ "category": "Noncard Component",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Marker",
+ "shape": "Square",
+ "count": 1,
+ "effects": [],
+ "source": "Official Card (Scan)"
+}
