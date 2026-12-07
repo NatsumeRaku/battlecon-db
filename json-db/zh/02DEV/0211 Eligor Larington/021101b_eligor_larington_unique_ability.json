@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "2 Vengeance. Deplete all remaining Vengeance",
-   "text": "<b>初始设置：</b>你拥有 <i-sb>2 报仇</i-sb>。消耗其余所有报仇。"
+   "text": "<b>初始设置：</b>你拥有 <i-sb>2 报仇</i-sb>。消耗其余所有<i-sb>报仇</i-sb>。"
   },
   {
    "eid": "e095f3c",

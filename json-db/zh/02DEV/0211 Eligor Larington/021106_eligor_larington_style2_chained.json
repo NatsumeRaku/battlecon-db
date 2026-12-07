@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Spend any amount of Vengeance for Pull 1 each",
-   "text": "<bl-b>前置，可选：</bl-b>支付任意数量的 <i-sb>报仇</i-sb>，每支付 1 报仇就拉动 1。",
+   "text": "<bl-b>前置，可选：</bl-b>支付任意数量的 <i-sb>报仇</i-sb>，每支付 1 <i-sb>报仇</i-sb>就拉动 1。",
    "optional": true
   }
  ],

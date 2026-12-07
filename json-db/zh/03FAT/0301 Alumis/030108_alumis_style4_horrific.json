@@ -26,7 +26,7 @@
    "timing": "Start",
    "condition": "对手不在阴影上",
    "effect": "Push or Pull 1 towards the Shadow",
-   "text": "<g-b>开始，对手不在暗影上：</g-b>朝<i-sb>暗影</i-sb>推动或拉动 1。"
+   "text": "<g-b>开始，对手不在<i-sb>暗影</i-sb>上：</g-b>朝<i-sb>暗影</i-sb>推动或拉动 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

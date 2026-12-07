@@ -33,7 +33,7 @@
    "timing": "Hit",
    "condition": "未持有渐强",
    "effect": "Regain a Crescendo",
-   "text": "<r-b>命中，未持有渐强：</r-b>回收 <i-sb>1 渐强</i-sb>。"
+   "text": "<r-b>命中，未持有<i-sb>渐强</i-sb>：</r-b>回收 <i-sb>1 渐强</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Consume Token, and flip it to its Rend side as you deplete it",
-   "text": "<o-b>限定投注：</o-b>使用 1 个吞噬指示物，并在消耗时将其翻面至撕裂面。",
+   "text": "<o-b>限定投注：</o-b>使用 1 个吞噬指示物，并在消耗时将其翻面至<i-sb>撕裂</i-sb>面。",
    "background": "Orange Bar"
   },
   {
