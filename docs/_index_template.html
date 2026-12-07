@@ -403,7 +403,7 @@ body.edit-mode .sc-title:hover,body.edit-mode .sc-effect:hover{outline:1px dashe
 body.edit-mode .ed-seg{cursor:text;border-bottom:1px dashed transparent;border-radius:2px}
 body.edit-mode .ed-seg:hover{background:rgba(110,168,254,.14);border-bottom-color:var(--acc);border-bottom-style:solid}
 body.edit-mode .ed-seg .sym{user-select:none}
-.ed-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;width:min(680px,94vw);
+.ed-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;width:min(680px,94vw);
   background:var(--ed-panel);border:1px solid var(--acc);border-radius:10px;padding:10px 12px;
   box-shadow:0 12px 40px rgba(0,0,0,.6);font-size:13px}
 .ed-bar[hidden]{display:none}
@@ -507,7 +507,7 @@ body.hide-alt .nsrc-alt{display:none}
 .nsrc-dot:hover::before{transform:scale(1.35)}
 .nsrc-dot:focus-visible{outline:2px solid var(--acc);outline-offset:0;border-radius:50%}
 @media (max-width:640px){ .nsrc-dot::before{width:7px;height:7px;margin:-3.5px 0 0 -3.5px} }
-#nsrcTip{position:fixed;z-index:45;width:min(360px,92vw);background:var(--ed-panel);border:1px solid var(--acc);
+#nsrcTip{position:fixed;z-index:61;width:min(360px,92vw);background:var(--ed-panel);border:1px solid var(--acc);
   border-radius:10px;padding:10px 12px;box-shadow:0 16px 48px rgba(0,0,0,.65);font-size:12px;color:var(--fg)}
 #nsrcTip[hidden]{display:none}
 .nsrc-hd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
@@ -523,9 +523,9 @@ body.hide-alt .nsrc-alt{display:none}
 .nsrc-src.src-community .sw{background:#f59e0b}
 .nsrc-src.src-draft .sw{background:#9aa4b2}
 .nsrc-stale{color:#e0a800}
-#nsrcBack{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45)}
+#nsrcBack{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.45)}
 #nsrcBack[hidden]{display:none}
-#nsrcSheet{position:fixed;left:0;right:0;bottom:0;z-index:51;background:var(--ed-panel);color:var(--fg);
+#nsrcSheet{position:fixed;left:0;right:0;bottom:0;z-index:71;background:var(--ed-panel);color:var(--fg);
   border-top:1px solid var(--acc);border-radius:14px 14px 0 0;padding:14px 16px calc(16px + env(safe-area-inset-bottom));
   box-shadow:0 -12px 40px rgba(0,0,0,.6);font-size:13px}
 #nsrcSheet[hidden]{display:none}
