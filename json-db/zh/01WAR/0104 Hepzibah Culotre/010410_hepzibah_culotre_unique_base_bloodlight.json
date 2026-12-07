@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "1+ 激活契约",
    "effect": "Regain 2 life",
-   "text": "<r-b>命中，已激活契约 1+：</r-b>回复 2 生命。"
+   "text": "<r-b>命中，1+ 已激活<i-sb>契约</i-sb>：</r-b>回复 2 生命。"
   }
  ],
  "source": "Official Card (TTS Mod)"

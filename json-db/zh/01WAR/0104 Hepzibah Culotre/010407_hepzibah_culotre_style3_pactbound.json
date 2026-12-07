@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "2+ 激活契约",
    "effect": "Regain 2 life",
-   "text": "<g-b>开始，已激活契约 2+：</g-b>回复 2 生命。"
+   "text": "<g-b>开始，2+ 已激活<i-sb>契约</i-sb>：</g-b>回复 2 生命。"
   },
   {
    "eid": "e2c699f",
