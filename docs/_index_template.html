@@ -315,8 +315,8 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
 /* 背景斜纹：用角标平均色着色（蒙版保留原图 alpha） */
-.sc-arttop{background:linear-gradient(180deg,rgba(250,248,244,.16),rgba(250,248,244,.5))}
-.sc-artpanel{background:linear-gradient(180deg,rgba(247,245,240,.42),rgba(247,245,240,.80) 32%,rgba(247,245,240,.9))}
+.sc-arttop{background:linear-gradient(180deg,rgba(250,248,244,.10),rgba(250,248,244,.34))}
+.sc-artpanel{background:linear-gradient(180deg,rgba(247,245,240,.34),rgba(247,245,240,.76) 32%,rgba(247,245,240,.9))}
 .sc-fancy{position:absolute;display:block;pointer-events:none;z-index:1;
   background-color:var(--fancy-c,#c5c263);
   -webkit-mask-image:url('assets/style/fancy-bg-mask.png');mask-image:url('assets/style/fancy-bg-mask.png');
@@ -1807,8 +1807,12 @@ function styleCardHtml(r, terms, zh, kind){
     const hasFig=window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0;
     if(hasFig){
       const d=(ap&&(base?ap.base:ap.style))||(base?[2051,60,13]:[2047,-513,14]);
-      h+='<img class="sc-ly sc-art" src="assets/figures/'+fid+'.webp" alt="" style="left:'+scx(d[1])+';top:'+scy(d[2])
-        +';width:'+scx(d[0])+';height:auto;z-index:0'+(base?';filter:grayscale(1) contrast(1.05)':'')+'">';
+      /* 卡图＝立绘线稿（已按角标色预着色，白底），用 multiply 叠在白卡上；招式卡再转灰 */
+      const lh=Math.round(d[0]*950/650);
+      const AV='?v=2026-12-08a';   /* 线稿重生成后改这个版本号，破缓存 */
+      h+='<img class="sc-ly sc-art sc-artline" src="assets/figures/line/'+fid+'.webp'+AV+'" alt="" style="left:'+scx(d[1])+';top:'+scy(d[2])
+        +';width:'+scx(d[0])+';height:'+scy(lh)+';z-index:0;mix-blend-mode:multiply'
+        +(base?';filter:grayscale(1)':'')+'">';
     }
   }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
@@ -1954,6 +1958,10 @@ function tplKindOf(cat){
   if(cat==='Finisher') return 'fin';
   if(cat==='Unique Base'||cat==='Base') return 'base';
   if(cat==='Unique Ability') return 'ua';
+  /* BOSS 套牌：架势＝风格版式；套路＝招式（镜像）版式；设置卡按风格版式排 */
+  if(cat==='Platform') return 'style';
+  if(cat==='Foundation') return 'base';
+  if(cat==='Setup') return 'style';
   return '';
 }
 
@@ -2007,9 +2015,10 @@ function nccCardHtml(r, terms, zh){
 }
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
-  /* 有立绘的斗士：4 位 id 一律走立绘卡（不再依赖模板模式） */
-  { const fig=fighterCardHtml(r, zh); if(fig) return fig; }
   if(TPL){
+    /* 立绘卡只在 PSD 模板模式下使用；普通模式仍走旧卡面（2026-12-08 用户要求回滚） */
+    const fig=fighterCardHtml(r, zh);
+    if(fig) return fig;
     const kk=tplKindOf(j.category);
     if(kk==='ua') return uaCardHtml(r, terms, zh);
     if(kk) return styleCardHtml(r, terms, zh, kk);
