@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "2+ 功能激活",
    "effect": "Swap your active and inactive Functions",
-   "text": "<gy-b>展示，2+ 已激活<i-sb>功能牌</i-sb>：</gy-b>交换你激活与未激活的<i-sb>功能牌</i-sb>。"
+   "text": "<gy-b>展示，2+ 功能牌激活：</gy-b>交换你激活与未激活的<i-sb>功能牌</i-sb>。"
   },
   {
    "eid": "e6435ef",
