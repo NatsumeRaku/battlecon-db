@@ -26,7 +26,7 @@
    "timing": "",
    "condition": "",
    "effect": "And the Opponent cannot enter Loki's space",
-   "text": "你与对手不能进入<i-sb>洛基</i-sb>所在格。"
+   "text": "<b>你与对手不能进入<i-sb>洛基</i-sb>所在格。</b>"
   }
  ],
  "source": "Official Card (Scan)"

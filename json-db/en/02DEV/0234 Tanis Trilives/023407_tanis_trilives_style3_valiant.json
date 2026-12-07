@@ -24,7 +24,7 @@
    "timing": "",
    "condition": "",
    "effect": "And the Opponent cannot enter Loki's space",
-   "text": "You and the Opponent cannot enter <i-sb>Loki</i-sb>'s space."
+   "text": "<b>You and the Opponent cannot enter <i-sb>Loki</i-sb>'s space.</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"
