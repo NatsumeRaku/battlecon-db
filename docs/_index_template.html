@@ -319,7 +319,11 @@ main.collapsed #listwrap{display:none!important;}
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
-.sc-wm-w{filter:brightness(2.4) saturate(0) contrast(.9)}   /* 白色角标的水印跟着提亮 */
+.sc-wm-w{filter:brightness(2.4) saturate(0) contrast(.9)}
+/* PSD 卡不要通用卡的内描边/白边——会在卡图边上留一条 1~2px 的亮缝 */
+.card.sc-card{box-shadow:0 8px 26px rgba(0,0,0,.55)}
+.card.sc-card::before{display:none}
+   /* 白色角标的水印跟着提亮 */
 /* 背景斜纹：用角标平均色着色（蒙版保留原图 alpha） */
 .sc-arttop{background:linear-gradient(180deg,rgba(250,248,244,.10),rgba(250,248,244,.34))}
 .sc-artpanel{background:linear-gradient(180deg,rgba(247,245,240,.34),rgba(247,245,240,.76) 32%,rgba(247,245,240,.9))}
@@ -1797,7 +1801,8 @@ function styleCardHtml(r, terms, zh, kind){
   /* 招式卡＝风格卡的镜像：所有图层 x 起点翻转，图片横向翻转（角标/文字另处理） */
   const fx=(x,w)=> base?(1504-x-w):x;
   const fl=base?';transform:scaleX(-1)':'';
-  const im=(src,x,y,w,h,z,op,cls)=>'<img class="sc-ly'+(cls?' '+cls:'')+'" src="assets/style/'+src+'" alt="" style="left:'+scx(fx(x,w))+';top:'+scy(y)
+  const FRMV='?v=2026-12-08a';   /* 牌框/花边等 PSD 资产改过就改这里，破缓存 */
+  const im=(src,x,y,w,h,z,op,cls)=>'<img class="sc-ly'+(cls?' '+cls:'')+'" src="assets/style/'+src+FRMV+'" alt="" style="left:'+scx(fx(x,w))+';top:'+scy(y)
     +';width:'+scx(w)+';height:'+scy(h)+';z-index:'+z+(op?';opacity:'+op:'')+fl+'">';
   let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-'+(base?'base':(fin?'finisher':'style'))+' style-card-wrap'+(base?' sc-base':'')
     +(fin?' sc-fin':'')+'" lang="'+(zh?'zh-CN':'en')+'">'
@@ -1805,7 +1810,7 @@ function styleCardHtml(r, terms, zh, kind){
   /* 牌框在最上层：风格=左半框（带左角标缺口）；招式/终结技=全框（四角圆角+底部黑栏） */
   if(fin){ h+=im('full-frame.png',0,0,1504,2106,20); }
   /* 招式卡用右半框，且框本身不能跟着内容镜像 */
-  else if(base){ h+='<img class="sc-ly" src="assets/style/right-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'; }
+  else if(base){ h+='<img class="sc-ly" src="assets/style/right-frame.png'+FRMV+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'; }
   else { h+=im('left-frame.png',0,0,1504,2106,20); }
   /* 卡图：用该斗士立绘按 TTS 卡图的平移/放大参数摆放（SIFT 拟合，见 assets/figures/artpos.json）；招式卡另加黑白 */
   {
