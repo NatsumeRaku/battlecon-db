@@ -26,7 +26,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per held Curse",
-   "text": "<g-b>展示：</g-b> <b>护甲 1</b>就<i-sb>诅咒</i-sb>。"
+   "text": "<g-b>展示：</g-b>每持有 1 个<i-sb>诅咒</i-sb>就获得 <b>护甲 1</b>。"
   },
   {
    "eid": "e4af15c",

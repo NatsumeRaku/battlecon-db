@@ -11,10 +11,12 @@
  "title_zh": "赛博狙击手",
  "level": "Novice",
  "level_zh": "初级",
+ "archetype": "Marksman",
  "fighting_styles": "Brawler",
  "special_mechanic": "Locked On/Target Lock",
  "unique_ability": "Target Lock",
  "mechanic_summary": "投注时设定锁定数字；对手的印刷速度与之相同即处于「锁定」，触发额外效果。",
+ "intro_zh": "奥塔维娅靠重型步枪与赛博义体，在近身与远程都能有效作战。只要能算准敌人的精确速度，她就能破坏对方的攻击，抢先出手。借此逼对手放弃最强的打法，或惩罚他们暴露出来的破绽。锁定敌人，以射程与力量的双重优势将他们击落！",
  "component_list": [
   "022901b",
   "022904",

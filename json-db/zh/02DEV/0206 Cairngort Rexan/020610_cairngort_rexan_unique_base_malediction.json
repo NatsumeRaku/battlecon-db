@@ -26,7 +26,7 @@
    "timing": "",
    "condition": "",
    "effect": "This beat, whenever you would take more than 3 damage, take 3 damage instead",
-   "text": "本回合， 每当 你将要受到 更多 比 3 伤害， 3 伤害 作为代替."
+   "text": "本回合，每当你将要受到多于 3 伤害时，你改为受到 3 伤害。"
   },
   {
    "eid": "e5e5632",

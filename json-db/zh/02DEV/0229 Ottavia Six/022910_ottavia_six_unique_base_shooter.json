@@ -19,7 +19,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Opponent stunned: Chip 2",
-   "text": "<bl-b>后置：</bl-b> 对手 被眩晕： 削命 2."
+   "text": "<bl-b>后置，对手被眩晕：</bl-b>削命 2。"
   }
  ],
  "source": "Official Card (Scan)"

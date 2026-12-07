@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "You may specify two consecutive numbers for your Target Lock.",
-   "text": "<i><i>（你可以 2 为 你的 。）</i></i>"
+   "text": "<i>（你可以指定两个连续的数字作为你的<i-sb>锁定目标</i-sb>。）</i>"
   }
  ],
  "source": "Official Card (Scan)",

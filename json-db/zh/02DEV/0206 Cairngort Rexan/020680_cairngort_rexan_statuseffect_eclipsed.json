@@ -13,8 +13,8 @@
    "eid": "e74276e",
    "timing": "",
    "condition": "",
-   "effect": "For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.",
-   "text": "<i><i>（本场对决剩余时间内， 对手' 风格 拥有 +0 距离， +0 威力， +0 速度， 与 +0 韧性 作为代替 的 印刷 。）</i></i>"
+   "effect": "(For the rest of the duel, the Opponent’s Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.)",
+   "text": "<i>（本场对决剩余时间内，对手的风格拥有 <i-sb>+0 距离</i-sb>、<i-sb>+0 威力</i-sb>、<i-sb>+0 速度</i-sb>与 <i-sb>+0 韧性</i-sb> 以取代其印刷数值。）</i>"
   }
  ],
  "source": "Official Card (Scan)",
