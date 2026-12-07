@@ -20,14 +20,14 @@
    "timing": "Reveal",
    "condition": "许愿已投注",
    "effect": "Stun Immunity. Your life cannot fall below 1",
-   "text": "<p-b>展示，愿望已投注：</p-b><b>眩晕免疫</b>。你的生命不能降至 <i-sb>1</i-sb> 以下。"
+   "text": "<gy-b>展示，愿望已投注：</gy-b><b>眩晕免疫</b>。你的生命不能降至 <i-sb>1</i-sb> 以下。"
   },
   {
    "eid": "e28090f",
    "timing": "Reveal",
    "condition": "无力",
    "effect": "+4 Priority",
-   "text": "<p-b>展示，无力：</p-b><i-sb>+4 速度</i-sb>。"
+   "text": "<gy-b>展示，无力：</gy-b><i-sb>+4 速度</i-sb>。"
   }
  ],
  "linked": {

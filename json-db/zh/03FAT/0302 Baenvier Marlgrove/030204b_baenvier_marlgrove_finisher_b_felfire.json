@@ -20,7 +20,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent discards their set Style. (Its stats and text no longer apply. Status effects still apply.)",
-   "text": "<p-b>展示：</p-b>对手弃置其已设置的风格。<i>（<i>其数值与文本不再生效。状态效果仍然生效。</i>）</i>"
+   "text": "<gy-b>展示：</gy-b>对手弃置其已设置的风格。<i>（<i>其数值与文本不再生效。状态效果仍然生效。</i>）</i>"
   },
   {
    "eid": "e82a1fb",

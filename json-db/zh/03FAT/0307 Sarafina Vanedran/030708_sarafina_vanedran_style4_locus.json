@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "你前进越过对手",
    "effect": "+4 Priority",
-   "text": "<p-b>展示，你前进越过了对手：</p-b> <i-sb>+4 速度</i-sb>。"
+   "text": "<gy-b>展示，你前进越过了对手：</gy-b> <i-sb>+4 速度</i-sb>。"
   },
   {
    "eid": "e689ce2",

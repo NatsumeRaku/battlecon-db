@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "已投注霜流",
    "effect": "Negate Power and Armor bonuses from Frostflow. Regain a Frostflow",
-   "text": "<p-b>展示，已投注<i-sb>霜流</i-sb>：</p-b>取消<i-sb>霜流</i-sb>提供的威力与护甲加成。回收 1 <i-sb>霜流</i-sb>。"
+   "text": "<gy-b>展示，已投注<i-sb>霜流</i-sb>：</gy-b>取消<i-sb>霜流</i-sb>提供的威力与护甲加成。回收 1 <i-sb>霜流</i-sb>。"
   },
   {
    "eid": "ede92b9",

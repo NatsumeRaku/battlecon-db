@@ -28,7 +28,7 @@
    "timing": "Reveal",
    "condition": "已投注 1-2 时间",
    "effect": "+1 Priority",
-   "text": "<g-b>展示，投注 1-2 时间：</g-b> <i-sb>+1 速度</i-sb>。"
+   "text": "<gy-b>展示，投注 1-2 时间：</gy-b> <i-sb>+1 速度</i-sb>。"
   },
   {
    "eid": "eb23c4f",

@@ -35,7 +35,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Spend a Concentration to Advance or Retreat 1",
-   "text": "<o-b>结束，可选：</o-b>支付 <i-sb>1 专注</i-sb>，前进或后退 1。",
+   "text": "<g-b>结束，可选：</g-b>支付 <i-sb>1 专注</i-sb>，前进或后退 1。",
    "optional": true
   }
  ],

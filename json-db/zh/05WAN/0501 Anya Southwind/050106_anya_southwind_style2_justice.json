@@ -19,21 +19,21 @@
    "timing": "Reveal",
    "condition": "飞行",
    "effect": "+2 Priority",
-   "text": "<p-b>展示，飞行：</p-b><i-sb>+2 速度</i-sb>。"
+   "text": "<gy-b>展示，飞行：</gy-b><i-sb>+2 速度</i-sb>。"
   },
   {
    "eid": "e0247b9",
    "timing": "Reveal",
    "condition": "接地",
    "effect": "+3 Guard",
-   "text": "<p-b>展示，地面：</p-b><i-sb>+3 韧性</i-sb>与<b>护甲 1</b>。"
+   "text": "<gy-b>展示，地面：</gy-b><i-sb>+3 韧性</i-sb>与<b>护甲 1</b>。"
   },
   {
    "eid": "e77c453",
    "timing": "Reveal",
    "condition": "接地",
    "effect": "Armor 1",
-   "text": "<p-b>展示，地面：</p-b><i-sb>+3 韧性</i-sb>与<b>护甲 1</b>。"
+   "text": "<gy-b>展示，地面：</gy-b><i-sb>+3 韧性</i-sb>与<b>护甲 1</b>。"
   },
   {
    "eid": "ef53e44",

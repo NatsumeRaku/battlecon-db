@@ -20,7 +20,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power and Armor bonuses from Frostflow",
-   "text": "<p-b>展示：</p-b>取消<i-sb>霜流</i-sb>提供的<i-sb>威力</i-sb>与<b>护甲</b>加成。"
+   "text": "<gy-b>展示：</gy-b>取消<i-sb>霜流</i-sb>提供的<i-sb>威力</i-sb>与<b>护甲</b>加成。"
   },
   {
    "eid": "ea1bfaf",

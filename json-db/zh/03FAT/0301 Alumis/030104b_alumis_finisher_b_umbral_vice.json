@@ -20,7 +20,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent may not leave spaces adjacent to the Shadow, except to enter the Shadow's space",
-   "text": "<p-b>展示：</p-b>对手不能离开与<i-sb>暗影</i-sb>相邻的格子，除非进入<i-sb>暗影</i-sb>所在格。"
+   "text": "<gy-b>展示：</gy-b>对手不能离开与<i-sb>暗影</i-sb>相邻的格子，除非进入<i-sb>暗影</i-sb>所在格。"
   }
  ],
  "linked": {
