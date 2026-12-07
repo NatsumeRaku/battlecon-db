@@ -338,6 +338,13 @@ main.collapsed #listwrap{display:none!important;}
 .sc-nc-name{font-family:'BC YouShe',sans-serif;font-size:4.6cqw;color:#14161a;line-height:1.05}
 .lang-en .sc-nc-name{font-family:'BC Copperplate',serif;font-size:4.2cqw;letter-spacing:.02em}
 .sc-nc-sub{font-family:'BC SourceSerifCN',serif;font-size:2.9cqw;color:#3b3f47;line-height:1.1;max-height:3.4cqw;overflow:hidden}
+.sc-fm-lab{position:absolute;z-index:6;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;
+  font-family:'BC SimHei',sans-serif;font-weight:700;font-size:3.1cqw;color:#1c1f26;letter-spacing:.06em}
+.lang-en .sc-fm-lab{font-family:'BC Copperplate',serif;font-size:2.6cqw;writing-mode:horizontal-tb}
+.sc-fm-txt{position:absolute;z-index:6;font-family:'BC SourceSerifCN',serif;font-size:3.4cqw;line-height:1.35;color:#15181d;overflow:hidden}
+.sc-fm-chip{position:absolute;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:4px;
+  background:var(--c);border-radius:6px;padding:0 .5cqw;color:#0d0f13;font-family:'BC SimHei',sans-serif;font-size:2.7cqw}
+.sc-fm-chip i{font-style:normal;opacity:.85}.sc-fm-chip b{font-family:'BC Charlemagne',serif;font-size:3.2cqw}
 .sc-title-stt{font-size:5.2cqw!important;letter-spacing:.02em;line-height:1.1}
 .sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
   font-size:8.987cqw;letter-spacing:.01em;line-height:1.14;overflow:visible}
@@ -1973,6 +1980,65 @@ function noncardTplHtml(r, terms, zh){
     +'<img class="sc-ly" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'
     +'</div></div>';
 }
+/* ===== 形态卡（Form）：三行 Transform / Stabilize / Exceed =====
+   参考 TTS 030411：全框 + 上方卡图 + 居中标题 + 三行（左竖排阶段名 / 中效果 / 右数值） + 黑底栏 */
+function formCardHtml(r, terms, zh){
+  const j=r.j||{}, cr=scCrest(j.crest), fid=String(j.id||'').slice(0,4);
+  const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en')); const fj=(fg&&fg.j)||null;
+  const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):'';
+  const series=zh?seriesShort(j):(j.series||'');
+  const nm=zh?(j.name_zh||j.name||''):(j.name||'');
+  const st=j.stats||{}, ef=j.effects||{};
+  const ROWS=[['Transform',zh?'转变':'Transform'],['Stabilize',zh?'稳定':'Stabilize'],['Exceed',zh?'超越':'Exceed']];
+  let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-form style-card-wrap sc-form" lang="'+(zh?'zh-CN':'en')+'">'
+    +'<div class="card sc-card" style="background:#0b0d12">';
+  /* 卡图（沿用立绘取景参数） */
+  const ap=(window.__ARTPOS__||{})[fid], hasFig=window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0;
+  if(hasFig){
+    const d=(ap&&ap.style)||[2047,-513,14];
+    let L=d[1]; if(L+d[0]<1512) L=1512-d[0]; if(L>0) L=0;
+    const artH=Math.round(d[0]*835/650);
+    h+='<div class="sc-ly sc-artclip" style="left:'+scx(L)+';top:'+scy(d[2])+';width:'+scx(d[0])+';height:'+scy(artH)
+      +';overflow:hidden;z-index:0"><img class="sc-art" src="assets/figures/'+fid+'.webp" alt="" style="display:block;width:100%;height:auto"></div>';
+  }
+  h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+'"></div>';
+  h+=im2('full-frame.png',0,0,1504,2106,20);
+  /* 标题带 */
+  h+='<div class="sc-ly" style="left:-43px;top:'+scy(123)+';width:'+scx(1607)+';height:'+scy(143)+';z-index:4;'
+    +'background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(255,255,255,.86))"></div>';
+  h+='<div class="sc-txt sc-title sc-title-stt" style="left:'+scx(140)+';top:'+scy(150)+';width:'+scx(1224)+';height:'+scy(120)
+    +';text-align:center"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
+  /* 三行 */
+  const TOP=1010, RH=252;
+  ROWS.forEach((row,i)=>{
+    const k=row[0], y=TOP+i*RH;
+    h+='<div class="sc-ly" style="left:'+scx(70)+';top:'+scy(y)+';width:'+scx(120)+';height:'+scy(RH-14)+';z-index:3;'
+      +'background:rgba(255,255,255,.5);border-radius:'+scx(10)+'"></div>';
+    h+='<div class="sc-fm-lab" style="left:'+scx(70)+';top:'+scy(y)+';width:'+scx(120)+';height:'+scy(RH-14)+'">'+esc(row[1])+'</div>';
+    h+='<div class="sc-ly" style="left:'+scx(200)+';top:'+scy(y)+';width:'+scx(980)+';height:'+scy(RH-14)+';z-index:3;'
+      +'background:rgba(255,255,255,.72);border-radius:'+scx(10)+'"></div>';
+    const txt=(Array.isArray(ef[k])?ef[k]:[]).map(o=>rt((o&&(o.text||o.effect))||'',terms)).filter(Boolean).join('<br>');
+    h+='<div class="sc-fm-txt" style="left:'+scx(215)+';top:'+scy(y+18)+';width:'+scx(950)+';height:'+scy(RH-45)+'">'+(txt||'&nbsp;')+'</div>';
+    /* 右侧四条数值（距离/威力/速度/韧性），有符号就显示 */
+    const s4=st[k]||{};
+    ['range','power','priority','guard'].forEach((kk,ci)=>{
+      const v=s4[kk]; if(!v) return;
+      const cy=y+ci*54;
+      h+='<div class="sc-fm-chip" style="left:'+scx(1140)+';top:'+scy(cy)+';width:'+scx(240)+';height:'+scy(46)
+        +';--c:'+SC_STAT_C[kk]+'"><i>'+esc(zh?SC_STAT_ZH[kk]:SC_LAB_EN[kk])+'</i><b>'+rt(String(v),terms)+'</b></div>';
+    });
+  });
+  /* 底栏 */
+  h+=im2('foot-white.png',0,0,1,1,0,'');
+  h+='<div class="sc-txt sc-foot" style="left:'+scx(146)+';top:'+scy(2030)+';width:'+scx(520)+';height:'+scy(48)+'">'+esc(fighter)+'</div>';
+  h+='<div class="sc-txt sc-foot fr" style="left:'+scx(964)+';top:'+scy(2030)+';width:'+scx(380)+';height:'+scy(48)+'">'+(series?'·'+esc(series):'')+'</div>';
+  h+='</div></div>';
+  return h;
+}
+const SC_STAT_C={range:'#1f9fd0',power:'#d1503c',priority:'#e8c11a',guard:'#59a845'};
+const SC_STAT_ZH={range:'距离',power:'威力',priority:'速度',guard:'韧性'};
+function im2(src,x,y,w,h,z,cls){ return '<img class="sc-ly'+(cls?' '+cls:'')+'" src="assets/style/'+src+'" alt="" style="left:'
+  +scx(x)+';top:'+scy(y)+';width:'+scx(w)+';height:'+scy(h)+';z-index:'+z+'">'; }
 function fighterCardHtml(r, zh){
   const j=r.j||{}, id=String(j.id||'');
   if(!FIG_IDS.has(id)) return '';
@@ -2017,6 +2083,7 @@ function tplKindOf(cat){
   if(cat==='Unique Ability') return 'ua';
   if(cat==='Status Effect') return 'status';
   if(cat==='Noncard Component') return 'noncard';
+  if(cat==='Form') return 'form';
   /* BOSS 套牌：架势＝风格版式；套路＝招式（镜像）版式；设置卡按风格版式排 */
   if(cat==='Platform') return 'style';
   if(cat==='Foundation') return 'base';
@@ -2081,6 +2148,7 @@ function cardHtml(r){
     const kk=tplKindOf(j.category);
     if(kk==='ua') return uaCardHtml(r, terms, zh);
     if(kk==='noncard'){ const nc=noncardTplHtml(r, terms, zh); if(nc) return nc; }
+    if(kk==='form') return formCardHtml(r, terms, zh);
     if(kk) return styleCardHtml(r, terms, zh, kk);
   }
   if(j.category==='Noncard Component' && !/standup/i.test(String(r.p||''))) return nccCardHtml(r, terms, zh);
