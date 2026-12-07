@@ -1768,8 +1768,10 @@ const SC_CREST={
   star5:{i:'star5.png',c:'#9c6fb2',wm:'star5.png'}
 };
 function scCrest(crest){
-  const m=String(crest||'').match(/-([a-z0-9-]+)>\s*$/);
-  return SC_CREST[m?m[1]:'']||{i:'diamond.png',c:'#6b7280',wm:'wm-diamond.png'};
+  /* 数据里写的是 <white-star8> / <red-diamond> 这类整词，先整词查表，再退到去掉颜色前缀 */
+  const t=String(crest||'').trim().replace(/^<|>$/g,'');
+  const k=SC_CREST[t]?t:t.replace(/^(red|white|gray|grey|black|blue|green|purple|yellow|orange|pink|brown)-/,'');
+  return SC_CREST[k]||{i:'diamond.png',c:'#6b7280',wm:'wm-diamond.png'};
 }
 const scx=x=>(x/1504*100).toFixed(3)+'%';
 const scy=y=>(y/2106*100).toFixed(3)+'%';
