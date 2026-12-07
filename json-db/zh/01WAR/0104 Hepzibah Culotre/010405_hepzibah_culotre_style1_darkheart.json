@@ -18,8 +18,15 @@
    "eid": "e86e0d5",
    "timing": "Hit",
    "condition": "",
-   "effect": "Regain 2 life. Hit: Trash 1 Force from the Opponent",
-   "text": "<r-b>命中：</r-b>回复 2 生命。命中：从对手处移除 1 能量。"
+   "effect": "回复 2 生命",
+   "text": "<r-b>命中：</r-b>回复 2 生命。"
+  },
+  {
+   "eid": "e73f4d6",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "从对手处移除 1 能量",
+   "text": "<r-b>命中：</r-b>从对手处移除 1 能量。"
   }
  ],
  "source": "Official Card (TTS Mod)"

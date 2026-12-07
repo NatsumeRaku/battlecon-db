@@ -18,14 +18,14 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the effects of all active Pacts again",
-   "text": "Apply the effects of all active Pacts again."
+   "text": "<gy-b>Reveal:</gy-b> Apply the effects of all active Pacts again."
   },
   {
    "eid": "efc4af5",
    "timing": "Start",
    "condition": "",
    "effect": "Your life becomes 1",
-   "text": "Your life becomes 1."
+   "text": "<g-b>Start:</g-b> Your life becomes 1."
   }
  ],
  "linked": {

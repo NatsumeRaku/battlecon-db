@@ -16,8 +16,15 @@
    "eid": "e86e0d5",
    "timing": "Hit",
    "condition": "",
-   "effect": "Regain 2 life. Hit: Trash 1 Force from the Opponent",
-   "text": "<r-b>Hit:</r-b> Regain 2 life. Hit: Trash 1 Force from the Opponent."
+   "effect": "Regain 2 life",
+   "text": "<r-b>Hit:</r-b> Regain 2 life."
+  },
+  {
+   "eid": "e73f4d6",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Trash 1 Force from the Opponent",
+   "text": "<r-b>Hit:</r-b> Trash 1 Force from the Opponent."
   }
  ],
  "source": "Official Card (TTS Mod)"

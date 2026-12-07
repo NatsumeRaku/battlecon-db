@@ -20,14 +20,14 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Apply the effects of all active Pacts again",
-   "text": "再次应用所有已激活契约的效果。"
+   "text": "<gy-b>展示：</gy-b>再次应用所有已激活契约的效果。"
   },
   {
    "eid": "efc4af5",
    "timing": "Start",
    "condition": "",
    "effect": "Your life becomes 1",
-   "text": "你的生命变为 1。"
+   "text": "<g-b>开始：</g-b>你的生命变为 1。"
   }
  ],
  "linked": {
