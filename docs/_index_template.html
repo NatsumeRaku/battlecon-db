@@ -1813,9 +1813,14 @@ function styleCardHtml(r, terms, zh, kind){
     const hasFig=window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0;
     if(hasFig){
       const d=(ap&&(base?ap.base:ap.style))||(base?[2051,60,13]:[2047,-513,14]);
+      /* 没有黑框的一侧必须把卡图顶到边：招式左边敞、风格右边敞 */
+      let L=d[1]; const W=d[0];
+      if(base && L>-10) L=-10;               /* 招式：左侧敞口，压到 0 以外（10px 出血） */
+      if(L+W < 1514) L = 1514-W;             /* 右边顶到边并多出血，避免露白缝 */
+      if(!base && L>0) L=0;                  /* 风格/终结技：左边缘不出框 */
       /* PSD 模板卡用彩色立绘（线稿只用于普通模式卡） */
-      h+='<img class="sc-ly sc-art" src="assets/figures/'+fid+'.webp" alt="" style="left:'+scx(d[1])+';top:'+scy(d[2])
-        +';width:'+scx(d[0])+';height:auto;z-index:0'+(base?';filter:grayscale(1) contrast(1.05)':'')+'">';
+      h+='<img class="sc-ly sc-art" src="assets/figures/'+fid+'.webp" alt="" style="left:'+scx(L)+';top:'+scy(d[2])
+        +';width:'+scx(W)+';height:auto;z-index:0'+(base?';filter:grayscale(1) contrast(1.05)':'')+'">';
     }
   }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
