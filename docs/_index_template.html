@@ -1852,8 +1852,9 @@ function styleCardHtml(r, terms, zh, kind){
   h+=im('title-mid.png',-43,146,1607,96,4);
   h+=im('title-bottom.png',-43,247,1607,19,4);
   const stSlot = stt ? SC_STATS[0].slice() : null;   /* 状态卡用最上面那条的位置摆 priority */
+  const stKey = stt ? (['priority','range','power','guard'].find(k=>k in (j.stats||{})) || '') : '';
   for(const s0 of SC_STATS){
-    if(stt && s0[0]!=='priority') continue;
+    if(stt && (s0[0]!=='priority' || !stKey)) continue;
     const s = stt ? Object.assign(stSlot, {0:'priority'}) : s0;
     h+=im('stat-line-'+s[0]+'.png',s[2],s[3],s[4]-s[2],s[5]-s[3],4);
     h+=im('stat-box-'+s[0]+'.png',s[6],s[7],s[8]-s[6],s[9]-s[7],4);
@@ -1881,7 +1882,7 @@ function styleCardHtml(r, terms, zh, kind){
   h+='<div class="sc-txt sc-title'+(stt?' sc-title-stt':'')+'" style="left:'+scx(tb[0])+';top:'+scy(tb[1])+';width:'+scx(tb[2])
     +';height:'+scy(tb[3])+';text-align:'+ta+'"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
   for(const s0 of SC_STATS){
-    const k=s0[0]; if(stt && k!=='priority') continue; if(!(k in st)) continue;
+    const k=s0[0]; if(stt && (k!=='priority' || !stKey)) continue; if(!(k in st)) continue;
     const s = stt ? Object.assign(SC_STATS[0].slice(), {0:k,1:'速度'}) : s0;
     const vw0=s[16]-s[14];
     const lw=base?((zh?vw0:430)):(zh?(s[12]-s[10]):360);
