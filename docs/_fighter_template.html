@@ -72,12 +72,13 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .en .item .nm{font-family:'BC Copperplate','Times New Roman',serif;font-weight:600}
 /* 第一块：tuckbox 信息 */
 .tb{display:flex;flex-direction:column;gap:10px}
-.tbwrap{position:relative;display:block;color:inherit;text-decoration:none;border-radius:10px;
-  padding:6px 8px;margin:-6px -8px 0;transition:background .15s}
-.tbwrap:hover{background:rgba(255,255,255,.035)}
+.tbwrap{position:relative;display:block;color:inherit;text-decoration:none;
+  border:1px solid var(--line);border-radius:8px;background:#12161d;
+  padding:10px 12px;margin:0;transition:background .15s,border-color .15s}
+.tbwrap:hover{background:#19212d;border-color:var(--acc)}
 .tbwrap .tb{min-width:0}
-.tbwrap.withport{padding-right:164px}
-.tbwrap .fport{position:absolute;right:8px;top:6px;bottom:6px;width:150px;border-radius:8px;overflow:hidden;
+.tbwrap.withport{padding-right:168px}
+.tbwrap .fport{position:absolute;right:1px;top:1px;bottom:1px;width:150px;border-radius:0 7px 7px 0;overflow:hidden;
   background:#0c1119;
   -webkit-mask-image:linear-gradient(115deg,transparent 0 16%,#000 54%);
   mask-image:linear-gradient(115deg,transparent 0 16%,#000 54%)}
@@ -89,8 +90,8 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .fport img{display:block;width:100%;height:100%;object-fit:cover;object-position:42% 6%}
 [data-theme="light"] .fport{background:#e9edf3}
 @media(max-width:640px){
-  .tbwrap.withport{padding-right:8px;padding-top:158px}
-  .tbwrap .fport{right:8px;left:8px;top:6px;bottom:auto;width:auto;height:150px;
+  .tbwrap.withport{padding:8px;padding-top:160px}
+  .tbwrap .fport{right:1px;left:1px;top:1px;bottom:auto;width:auto;height:152px;border-radius:7px 7px 0 0;
     -webkit-mask-image:linear-gradient(180deg,#000 0 78%,transparent);mask-image:linear-gradient(180deg,#000 0 78%,transparent)}
 }
 .tbn{font-size:1.375rem;font-weight:700;line-height:1.2;word-break:break-word}
