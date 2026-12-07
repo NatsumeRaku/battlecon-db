@@ -367,7 +367,7 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap .t-o{color:#a36311}
 .style-card-wrap .t-g{color:#024e15}
 .sc-effect{font-family:'BC SourceSerifCN','Songti SC',serif;color:#111;text-align:center;
-  font-size:6.655cqw;letter-spacing:.1em;line-height:1.28;z-index:7;display:flex;flex-direction:column;justify-content:center}
+  font-size:6.2cqw;letter-spacing:.06em;line-height:1.2;z-index:7;display:flex;flex-direction:column;justify-content:flex-start}
 .sc-eff{margin:0 0 .3em;padding:.1em 12%;font-size:calc(1em * var(--sc-k,1));text-align:center;overflow-wrap:break-word}
 .sc-eff.sc-bar-gray{position:relative;isolation:isolate}
 .sc-eff.sc-bar-gray::before{content:"";position:absolute;left:5%;right:5%;top:0;bottom:0;
@@ -1894,7 +1894,7 @@ function styleCardHtml(r, terms, zh, kind){
     h+=crestImg(base?1228:110);
     if(fin) h+=crestImg(1228);
   }
-  const tb=stt?[150,168,900,120]:(fin?[0,122,1504,150]:(base?[134,122,520,150]:(zh?[1010,122,420,150]:[420,122,1010,150])));
+  const tb=stt?[150,168,900,120]:(fin?[0,126,1504,131]:(base?[134,130,520,133]:(zh?[944,126,420,131]:[420,126,1010,131])));
   const ta=stt?'left':(fin?'center':(base?'left':'right'));
   h+='<div class="sc-txt sc-title'+(stt?' sc-title-stt':'')+'" style="left:'+scx(tb[0])+';top:'+scy(tb[1])+';width:'+scx(tb[2])
     +';height:'+scy(tb[3])+';text-align:'+ta+'"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
@@ -1909,7 +1909,7 @@ function styleCardHtml(r, terms, zh, kind){
       /* 中文标签直接用 PSD 文字层导出的图，像素级一致（这些字不会随数据变） */
       const lw2=s[12]-s[10], lx2=base?fx(s[10],lw2):s[10];
       h+='<img class="sc-ly sc-labimg" src="assets/style/lab-'+k+'.png" style="left:'+scx(lx2)+';top:'+scy(s[11])
-        +';width:'+scx(lw2)+';height:'+scy(s[13]-s[11])+';z-index:6;object-fit:fill">';
+        +';width:'+scx(lw2)+';height:'+scy(s[13]-s[11])+';z-index:6;object-fit:contain">';
     }else{
       h+='<div class="sc-txt sc-lab" style="left:'+scx(lx)+';top:'+scy(s[11])+';width:'+scx(lw)
         +';height:'+scy(s[13]-s[11])+(la?';text-align:'+la:'')+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
@@ -1919,7 +1919,7 @@ function styleCardHtml(r, terms, zh, kind){
       +';height:'+scy(s[17]-s[15])+';text-align:'+(base?'left':'right')+'">'
       +rt(String(st[k]),terms).replace(/▲/g,'<span class="sc-sym">▲</span>')+'</div>';
   }
-  h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1330)+';width:'+scx(1312)+';height:'+scy(590)+'">';
+  h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1367)+';width:'+scx(1312)+';height:'+scy(553)+'">';
   const e=Array.isArray(j.effects)?j.effects:[];
   let prev='';
   e.forEach((o,i)=>{
