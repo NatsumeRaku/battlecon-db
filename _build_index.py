@@ -239,6 +239,25 @@ def inject_figs(html, figs):
     return html[:pos] + script + html[pos:]
 
 
+def inject_noncard(html):
+    """注入非卡配件 id 列表（docs/assets/noncard/ids.json），前端据此走非卡配件模板。"""
+    idsf = os.path.join(OUT, 'assets', 'noncard', 'ids.json')
+    try:
+        with open(idsf, encoding='utf-8') as f:
+            ids = json.load(f)
+    except Exception:
+        return html
+    if not ids:
+        return html
+    script = '<script>window.__NONCARD__=' + js_literal(ids) + ';</script>'
+    marker = '<head>'
+    idx = html.find(marker)
+    if idx < 0:
+        return script + html
+    pos = idx + len(marker)
+    return html[:pos] + script + html[pos:]
+
+
 def load_verified():
     """读 convention/斗士核验状态.json：按语言树分列「逐字段核验过」的斗士 id。
 
@@ -477,7 +496,7 @@ def main():
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
     figs = load_figs()
-    browse = inject_artpos(inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs))
+    browse = inject_noncard(inject_artpos(inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs)))
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()

@@ -333,6 +333,11 @@ main.collapsed #listwrap{display:none!important;}
   -webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;
   -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .sc-txt{position:absolute;z-index:6;line-height:1.06;overflow:hidden;white-space:normal}
+.sc-nc-band{position:absolute;left:7%;top:86.7%;width:86%;height:10.6%;z-index:6;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;pointer-events:none}
+.sc-nc-name{font-family:'BC YouShe',sans-serif;font-size:4.6cqw;color:#14161a;line-height:1.05}
+.lang-en .sc-nc-name{font-family:'BC Copperplate',serif;font-size:4.2cqw;letter-spacing:.02em}
+.sc-nc-sub{font-family:'BC SourceSerifCN',serif;font-size:2.9cqw;color:#3b3f47;line-height:1.1;max-height:3.4cqw;overflow:hidden}
 .sc-title-stt{font-size:5.2cqw!important;letter-spacing:.02em;line-height:1.1}
 .sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
   font-size:8.987cqw;letter-spacing:.01em;line-height:1.14;overflow:visible}
@@ -1952,6 +1957,22 @@ function uaCardHtml(r, terms, zh){
    全卡框 + 立绘填满内边 + 原位覆盖新横幅（只放斗士全名与称号，各一行）。
    角标、水印、底栏、文本框一律不画。图源：docs/assets/figures/<id>.webp（650x950）。 */
 const FIG_IDS = new Set((window.__FIGS__ || []).map(String));
+/* ===== 非卡配件：直接用 TTS 卡图（webp），zh 在图上覆盖中文名 ===== */
+function noncardTplHtml(r, terms, zh){
+  const j=r.j||{}, id=String(j.id||'');
+  const list=(window.__NONCARD__||[]);
+  if(list.indexOf(id)<0) return '';
+  const nm=zh?(j.name_zh||j.name||''):(j.name||'');
+  const sub=zh?(j.effects&&j.effects[0]&&j.effects[0].text||''):((j.effects&&j.effects[0]&&j.effects[0].text)||'');
+  return '<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-noncard style-card-wrap sc-nc" lang="'+(zh?'zh-CN':'en')+'">'
+    +'<div class="card sc-card" style="background:#fff">'
+    +'<div class="sc-ly sc-nc-art" style="left:7.0%;top:4.7%;width:86.0%;height:82.0%;z-index:0;'
+      +'background:#fff url(assets/noncard/'+esc(id)+'.webp) center/contain no-repeat"></div>'
+    +'<div class="sc-nc-band"><div class="sc-nc-name">'+rt(nm,terms)+'</div>'
+      +(sub?'<div class="sc-nc-sub">'+rt(sub,terms)+'</div>':'')+'</div>'
+    +'<img class="sc-ly" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'
+    +'</div></div>';
+}
 function fighterCardHtml(r, zh){
   const j=r.j||{}, id=String(j.id||'');
   if(!FIG_IDS.has(id)) return '';
@@ -1995,6 +2016,7 @@ function tplKindOf(cat){
   if(cat==='Unique Base'||cat==='Base') return 'base';
   if(cat==='Unique Ability') return 'ua';
   if(cat==='Status Effect') return 'status';
+  if(cat==='Noncard Component') return 'noncard';
   /* BOSS 套牌：架势＝风格版式；套路＝招式（镜像）版式；设置卡按风格版式排 */
   if(cat==='Platform') return 'style';
   if(cat==='Foundation') return 'base';
@@ -2058,6 +2080,7 @@ function cardHtml(r){
     if(fig) return fig;
     const kk=tplKindOf(j.category);
     if(kk==='ua') return uaCardHtml(r, terms, zh);
+    if(kk==='noncard'){ const nc=noncardTplHtml(r, terms, zh); if(nc) return nc; }
     if(kk) return styleCardHtml(r, terms, zh, kk);
   }
   if(j.category==='Noncard Component' && !/standup/i.test(String(r.p||''))) return nccCardHtml(r, terms, zh);
