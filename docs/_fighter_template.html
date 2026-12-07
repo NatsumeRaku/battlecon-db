@@ -290,8 +290,6 @@ function render(){
     +(quote?'<blockquote class="quote">'+esc(quote)+'</blockquote>':'')
     +(kit.length?'<div class="kit">'+kit.map(function(x){return '<span class="tag">'+esc(x)+'</span>';}).join('')+'</div>':'')
     +'</div>'+(hasFig?'<span class="fport"><img loading="lazy" decoding="async" src="assets/figures/'+encodeURIComponent(fid)+'.webp" alt="" style="object-position:'+FPOS[0]+'% '+FPOS[1]+'%"></span>':'')+'</a>';
-  if(orders.UA.length) b1+='<div class="sub">'+esc(ZH?'专属能力':'Unique Ability')+'</div>'+items(orders.UA);
-  if(orders.SE.length) b1+='<div class="sub">'+esc(ZH?'状态牌':'Status Effect')+'</div>'+items(orders.SE);
 
   var html='<div class="fhead"><div class="fn">'+esc(name)+'</div>'
     +(name2?'<div class="fe">'+esc(name2)+'</div>':'')
@@ -306,6 +304,8 @@ function render(){
         +(orders.NC.length?'<div class="sub">'+esc(ZH?'非卡配件':'Noncard Component')+'</div>'+ncGrid(orders.NC):'')
         +((orders.Stand.length||orders.NC.length)?'':'<div class="empty">'+(ZH?'无':'None')+'</div>')
         +(other.length?'<div class="sub">'+esc(ZH?'其他':'Other')+'</div>'+items(other):''), true)
+    + blk(ZH?'⑥ 状态牌':'6 Status Effects', orders.SE.length+' 张', orders.SE.length?items(orders.SE):'<div class="empty">'+(ZH?'无':'None')+'</div>', true)
+    + blk(ZH?'⑦ 独有招式':'7 Unique Abilities', orders.UA.length+' 张', orders.UA.length?items(orders.UA):'<div class="empty">'+(ZH?'无':'None')+'</div>', true)
     +'</div>';
   root.innerHTML=html;
   document.documentElement.className=ZH?'zh':'en';
