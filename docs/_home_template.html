@@ -218,8 +218,8 @@ function tile(f, byId, zh, tree){
     const sum = (window.__BOSSUM__ || {})[id] || {};
     const parts = [];
     if (sum.s) parts.push((zh?'设置 ':'Setup ')+sum.s);
-    if (sum.p) parts.push((zh?'平台 ':'Platform ')+sum.p);
-    if (sum.f) parts.push((zh?'基础 ':'Foundation ')+sum.f);
+    if (sum.p) parts.push((zh?'架势 ':'Platform ')+sum.p);
+    if (sum.f) parts.push((zh?'套路 ':'Foundation ')+sum.f);
     if (sum.n) parts.push((zh?'配件 ':'Component ')+sum.n);
     const num = parts.length ? '<div class="boss-num">'+esc(parts.join(' · '))+'</div>' : '';
     return '<a class="tile boss'+ver+'" data-nid="'+esc(id)+'" href="boss.html?tree='+tre+'&amp;id='+encodeURIComponent(id)+'" title="'+(zh?'查看该首领的套牌总览':'View this Boss deck')+'"><div class="info">'

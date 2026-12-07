@@ -282,8 +282,8 @@ function render(){
     +'<div class="grid">'
     + blk(ZH?'① 斗士信息':'1 Fighter', '', b1, true)
     + blk(ZH?'② 设置卡（机制）':'2 Setup', REC.setup.length+' 张', bossItems(REC.setup), true)
-    + blk(ZH?'③ 平台':'3 Platforms', REC.platform.length+' 张', bossItems(REC.platform))
-    + blk(ZH?'④ 基础':'4 Foundations', REC.foundation.length+' 张', bossItems(REC.foundation))
+    + blk(ZH?'③ 架势':'3 Platforms', REC.platform.length+' 张', bossItems(REC.platform))
+    + blk(ZH?'④ 套路':'4 Foundations', REC.foundation.length+' 张', bossItems(REC.foundation))
     + blk(ZH?'⑤ 立像与配件':'5 Tokens', (REC.nc||[]).length+' 件',
         ((REC.nc&&REC.nc.length)?ncGrid(REC.nc):'<div class="empty">'+(ZH?'无':'None')+'</div>'), true)
     +'</div>';
