@@ -84,12 +84,12 @@
    "updatedAt": "2026-12-06T01:42:16+08:00"
   },
   "zh:0405:full_name_zh": {
-   "value": "德拉维尔·寒水",
-   "hash": "f103966d5752f659c47772e3ab8745c8fcb95f2c",
+   "value": "德拉维·寒水",
+   "hash": "ef36d2b467a6384345c2a79b98e48d82a26af1e4",
    "source": "赤鸮",
    "status": "",
-   "note": "chronicler=编年史家（赤鸮用词库）",
-   "updatedAt": "2026-12-06T01:42:16+08:00"
+   "note": "赤鸮词库（BC用词库 v3 行 0378）",
+   "updatedAt": "2026-12-08T02:56:21+08:00"
   },
   "zh:0405:name_zh": {
    "value": "德拉维尔",
@@ -2618,6 +2618,30 @@
    "status": "已确认",
    "note": "用户实拍核验（2026-12-07）",
    "updatedAt": "2026-12-07T15:29:11+08:00"
+  },
+  "zh:0404:full_name_zh": {
+   "value": "达里奥斯·库尔",
+   "hash": "d2291042fc84dbbcee25b1f7bc8969650a738cda",
+   "source": "赤鸮",
+   "status": "已确认",
+   "note": "赤鸮词库（BC用词库 v3 行 0563）",
+   "updatedAt": "2026-12-08T02:56:21+08:00"
+  },
+  "zh:0307:full_name_zh": {
+   "value": "萨拉菲娜·范纳德兰",
+   "hash": "def627cf2300d8e8483d69cf2389243cea26cc48",
+   "source": "模式指南",
+   "status": "已确认",
+   "note": "模式指南.md:502「大魔导师萨拉菲娜·范纳德兰」；模式指南优先级高于赤鸮",
+   "updatedAt": "2026-12-08T02:56:21+08:00"
+  },
+  "zh:0107:full_name_zh": {
+   "value": "凯洛琳·罗斯",
+   "hash": "7d083580ad1fee8d196c9be31f2fda99014e571e",
+   "source": "赤鸮",
+   "status": "已确认",
+   "note": "赤鸮词库（BC用词库 v3 行 0403）",
+   "updatedAt": "2026-12-08T02:56:21+08:00"
   }
  }
 }
