@@ -271,7 +271,7 @@ function render(){
   row('ID',f.id||tb.id);
   var fid=String(f.id||'');
   var hasFig=(window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0);
-  var port=hasFig?('<a class="fport" href="browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(fid)+'&tpl=1" title="'+(ZH?'查看立绘卡':'Open portrait card')+'">'
+  var port=hasFig?('<a class="fport" href="browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(fid)+'" title="'+(ZH?'查看立绘卡':'Open portrait card')+'">'
     +'<img loading="lazy" decoding="async" src="assets/figures/'+encodeURIComponent(fid)+'.webp" alt=""'
     +' style="object-position:42% 6%;transform:scale(1.15);transform-origin:42% 6%"></a>'):'';
   var b1='<div class="tbwrap">'+'<div class="tb">'
