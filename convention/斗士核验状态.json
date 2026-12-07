@@ -34,12 +34,17 @@
    "date": "2026-12-07",
    "basis": "用户实拍（斗士卡、UA 盛大演出与三木偶标记 厄里斯/洛基/梅菲斯特、终结技 谢幕/共情心弦、风格 嬉戏/叙事/英勇/高潮/焦虑、Unique Base 转场）+ TTS 切片逐卡比对",
    "notes": "Puppet＝木偶；三木偶标记无规则文本；023404『每与 1 个木偶相邻就 +4 威力』指塔妮丝与木偶相邻。"
+  },
+  "0235": {
+   "date": "2026-12-08",
+   "basis": "用户实拍 30 张（4 英灵架势＋4 解放面＋14 套路＋1 setup＋4 标记物）",
+   "notes": "英灵架势/解放架势按同一张卡的正反面重编号（509b/510b/511b/512b）；023517 无反面；架势带 guard、解放面无 guard"
   }
  },
  "en": {},
  "version": 2,
  "note": "zh = 用户拍照核验；en = 维护者对照 TTS 切片核对（非用户核验，不加锁）。",
- "updatedAt": "2026-12-07T13:10:07+08:00",
+ "updatedAt": "2026-12-08",
  "scope": "card-face text: name / name_zh / flavor / flavor_zh / effects[].text / effects[].effect / effects[].condition",
  "lockPolicy": "锁定只覆盖用户拍照核验的斗士（记录在 zh 下）的卡面文本：name/name_zh/flavor/flavor_zh/effects[].text|effect|condition。en 下的条目是对照 TTS 切图的内部核对记录，不解锁也不加锁。元数据（level/archetype/series/intro/kit_content/component_list/source/id/stats）始终可维护。"
 }
