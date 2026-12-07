@@ -28,7 +28,7 @@
    "timing": "Recycle",
    "condition": "距离 1，你未被眩晕",
    "effect": "Regain a Petrify",
-   "text": "<gy-b>循环，距离 1，你未被眩晕：</gy-b>回收 <i-sb>1 晶化</i-sb>。"
+   "text": "<b>循环，距离 1，你未被眩晕：</b>回收 <i-sb>1 晶化</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

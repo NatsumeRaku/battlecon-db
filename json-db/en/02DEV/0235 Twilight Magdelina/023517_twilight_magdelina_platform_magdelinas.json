@@ -16,7 +16,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "This attack has +1 Guard per Unbound Spirit.",
-   "text": "<g-b>Reveal:</g-b> This attack has <i-sb>+1 Guard</i-sb> per <i>Unbound Spirit</i>.",
+   "text": "<gy-b>Reveal:</gy-b> This attack has <i-sb>+1 Guard</i-sb> per <i>Unbound Spirit</i>.",
    "eid": "ec3cde3"
   },
   {

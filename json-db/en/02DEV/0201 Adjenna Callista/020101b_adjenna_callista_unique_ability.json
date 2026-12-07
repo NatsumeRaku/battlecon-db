@@ -26,7 +26,7 @@
    "timing": "Recycle",
    "condition": "Range 1, you are not stunned",
    "effect": "Regain a Petrify",
-   "text": "<gy-b>Recycle, Range 1, you are not stunned:</gy-b> Regain a <i-sb>Petrify</i-sb>."
+   "text": "<b>Recycle, Range 1, you are not stunned:</b> Regain a <i-sb>Petrify</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -17,7 +17,7 @@
    "timing": "Reveal",
    "condition": "Eris Possessed",
    "effect": "Cause a Clash. If a Clash could not occur, Chip 2",
-   "text": "<b>Reveal, <i-sb>Eris</i-sb> Possessed:</b> Cause a Clash. If a Clash could not occur, <b>Chip 2</b>."
+   "text": "<gy-b>Reveal, <i-sb>Eris</i-sb> Possessed:</gy-b> Cause a Clash. If a Clash could not occur, <b>Chip 2</b>."
   },
   {
    "eid": "e473b7a",

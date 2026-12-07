@@ -43,7 +43,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1. Embellishments are deactivated when they move to a Discard Pile",
-   "text": "<gy-b>循环：</gy-b>将弃牌堆 2 中的所有饰彩放入你的补给区。将弃牌堆 1 中的所有饰彩放入弃牌堆 2。将所有激活的饰彩放入弃牌堆 1。饰彩进入弃牌堆时即停用。"
+   "text": "<b>循环：</b>将弃牌堆 2 中的所有饰彩放入你的补给区。将弃牌堆 1 中的所有饰彩放入弃牌堆 2。将所有激活的饰彩放入弃牌堆 1。饰彩进入弃牌堆时即停用。"
   }
  ],
  "source": "Official Card (TTS Mod)"

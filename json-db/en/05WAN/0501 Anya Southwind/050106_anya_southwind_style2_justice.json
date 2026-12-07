@@ -17,21 +17,21 @@
    "timing": "Reveal",
    "condition": "Flying",
    "effect": "+2 Priority",
-   "text": "<p-b>Reveal, Flying:</p-b> <i-sb>+2 Priority</i-sb>."
+   "text": "<gy-b>Reveal, Flying:</gy-b> <i-sb>+2 Priority</i-sb>."
   },
   {
    "eid": "e0247b9",
    "timing": "Reveal",
    "condition": "Grounded",
    "effect": "+3 Guard",
-   "text": "<p-b>Reveal, Grounded:</p-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
+   "text": "<gy-b>Reveal, Grounded:</gy-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
   },
   {
    "eid": "e77c453",
    "timing": "Reveal",
    "condition": "Grounded",
    "effect": "Armor 1",
-   "text": "<p-b>Reveal, Grounded:</p-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
+   "text": "<gy-b>Reveal, Grounded:</gy-b> <i-sb>+3 Guard</i-sb> and <b>Armor 1</b>."
   },
   {
    "eid": "ef53e44",

@@ -17,14 +17,14 @@
    "timing": "Reveal",
    "condition": "Mephisto Possessed",
    "effect": "Ignore Guard",
-   "text": "<b>Reveal, <i-sb>Mephisto</i-sb> Possessed:</b> Ignore Guard."
+   "text": "<gy-b>Reveal, <i-sb>Mephisto</i-sb> Possessed:</gy-b> Ignore Guard."
   },
   {
    "eid": "e01405f",
    "timing": "Reveal",
    "condition": "Loki Possessed",
    "effect": "Avoid attacks at Range 1",
-   "text": "<b>Reveal, <i-sb>Loki</i-sb> Possessed:</b> Avoid attacks at Range 1."
+   "text": "<gy-b>Reveal, <i-sb>Loki</i-sb> Possessed:</gy-b> Avoid attacks at Range 1."
   },
   {
    "eid": "e82a1fb",

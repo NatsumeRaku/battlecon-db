@@ -17,7 +17,7 @@
    "timing": "Reveal",
    "condition": "Duplicated active",
    "effect": "Clone has +2 Priority",
-   "text": "<g-b>Reveal, <i-sb>Duplicated</i-sb> active:</g-b> <i-sb>Clone</i-sb> has <i-sb>+2 Priority</i-sb>."
+   "text": "<gy-b>Reveal, <i-sb>Duplicated</i-sb> active:</gy-b> <i-sb>Clone</i-sb> has <i-sb>+2 Priority</i-sb>."
   },
   {
    "eid": "e905bfd",

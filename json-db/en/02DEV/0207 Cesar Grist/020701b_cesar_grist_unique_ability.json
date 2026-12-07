@@ -53,7 +53,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain a Threat. If you have 5 or more Threat, regain 2 life and deplete 5 Threat",
-   "text": "<gy-b>Recycle:</gy-b> Regain a <i-sb>Threat</i-sb>. If you have 5 or more <i-sb>Threat</i-sb>, regain 2 life and deplete <i-sb>5 Threat</i-sb>."
+   "text": "<b>Recycle:</b> Regain a <i-sb>Threat</i-sb>. If you have 5 or more <i-sb>Threat</i-sb>, regain 2 life and deplete <i-sb>5 Threat</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

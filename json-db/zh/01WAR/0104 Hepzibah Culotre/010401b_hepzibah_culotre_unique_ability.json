@@ -28,7 +28,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Deactivate all Pacts",
-   "text": "<gy-b>循环：</gy-b>停用所有契约。"
+   "text": "<b>循环：</b>停用所有契约。"
   }
  ],
  "source": "Official Card (TTS Mod)"

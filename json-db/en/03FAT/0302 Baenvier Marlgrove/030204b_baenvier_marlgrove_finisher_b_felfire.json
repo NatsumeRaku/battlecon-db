@@ -18,7 +18,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent discards their set Style. (Its stats and text no longer apply. Status effects still apply.)",
-   "text": "<p-b>Reveal:</p-b> The Opponent discards their set Style. <i>(<i>Its stats and text no longer apply. Status effects still apply.</i>)</i>"
+   "text": "<gy-b>Reveal:</gy-b> The Opponent discards their set Style. <i>(<i>Its stats and text no longer apply. Status effects still apply.</i>)</i>"
   },
   {
    "eid": "e82a1fb",

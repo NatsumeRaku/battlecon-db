@@ -17,7 +17,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 3",
-   "text": "<g-b>Reveal, 2+ <i-sb>Artifacts</i-sb> inactive:</g-b> <b>Armor 3</b>."
+   "text": "<gy-b>Reveal, 2+ <i-sb>Artifacts</i-sb> inactive:</gy-b> <b>Armor 3</b>."
   },
   {
    "eid": "eb5fb7b",

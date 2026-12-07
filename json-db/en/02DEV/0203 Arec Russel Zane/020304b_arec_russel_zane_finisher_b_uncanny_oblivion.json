@@ -25,7 +25,7 @@
    "timing": "Recycle",
    "condition": "hit the Opponent",
    "effect": "Trash the Opponent's attack pair. The Opponent skips cycling their Discard Piles",
-   "text": "<p-b>Recycle, hit the Opponent:</p-b> Trash the Opponent's attack pair. The Opponent skips cycling their Discard Piles."
+   "text": "<b>Recycle, hit the Opponent:</b> Trash the Opponent's attack pair. The Opponent skips cycling their Discard Piles."
   }
  ],
  "linked": {

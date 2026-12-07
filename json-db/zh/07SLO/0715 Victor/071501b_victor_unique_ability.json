@@ -20,7 +20,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Suggestions in Discard Pile 2 into your supply. Put any Suggestions in Discard Pile 1 into Discard Pile 2. Put any active Suggestions into Discard Pile 1. Then, you may activate a Suggestion",
-   "text": "<gy-b>循环：</gy-b>将弃牌堆 2 中的任何建议放入你的供给区。将弃牌堆 1 中的任何建议放入弃牌堆 2。将任何已激活建议放入弃牌堆 1。然后，你可以激活 1 张建议。"
+   "text": "<b>循环：</b>将弃牌堆 2 中的任何建议放入你的供给区。将弃牌堆 1 中的任何建议放入弃牌堆 2。将任何已激活建议放入弃牌堆 1。然后，你可以激活 1 张建议。"
   },
   {
    "eid": "ed4eac3",

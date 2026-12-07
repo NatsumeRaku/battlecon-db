@@ -18,7 +18,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable",
-   "text": "<gy-b>Recycle:</gy-b> Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable."
+   "text": "<b>Recycle:</b> Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable."
   }
  ],
  "source": "Official Card (TTS Mod)"

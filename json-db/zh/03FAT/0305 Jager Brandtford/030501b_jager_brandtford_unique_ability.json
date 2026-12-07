@@ -28,7 +28,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally",
-   "text": "<gy-b>循环：</gy-b>若你打出过招牌招式，将其移除，并如同正常打出一般面朝上循环你的攻击组合。"
+   "text": "<b>循环：</b>若你打出过招牌招式，将其移除，并如同正常打出一般面朝上循环你的攻击组合。"
   }
  ],
  "source": "Pending Verification"

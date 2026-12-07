@@ -26,7 +26,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain any Divinity in Discard Pile 2. Put any Divinity in Discard Pile 1 into Discard Pile 2. Put any Divinity depleted this beat into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Regain any <i-sb>Divinity</i-sb> in Discard Pile 2. Put any <i-sb>Divinity</i-sb> in Discard Pile 1 into Discard Pile 2. Put any <i-sb>Divinity</i-sb> depleted this beat into Discard Pile 1."
+   "text": "<b>Recycle:</b> Regain any <i-sb>Divinity</i-sb> in Discard Pile 2. Put any <i-sb>Divinity</i-sb> in Discard Pile 1 into Discard Pile 2. Put any <i-sb>Divinity</i-sb> depleted this beat into Discard Pile 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

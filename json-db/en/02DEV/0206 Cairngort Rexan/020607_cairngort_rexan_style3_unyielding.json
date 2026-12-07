@@ -17,7 +17,7 @@
    "timing": "Reveal",
    "condition": "3 Curses held:",
    "effect": "Avoid attacks",
-   "text": "<g-b>Reveal, 3 Curses held:</g-b> Avoid attacks."
+   "text": "<gy-b>Reveal, 3 Curses held:</gy-b> Avoid attacks."
   },
   {
    "eid": "e4db460",

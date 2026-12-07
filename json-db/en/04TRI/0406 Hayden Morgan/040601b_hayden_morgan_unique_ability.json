@@ -25,7 +25,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain all Fury/Control. They remain on their current side",
-   "text": "<gy-b>Recycle:</gy-b> Regain all <i-sb>Fury</i-sb>/Control. They remain on their current side."
+   "text": "<b>Recycle:</b> Regain all <i-sb>Fury</i-sb>/Control. They remain on their current side."
   }
  ],
  "source": "Official Card (TTS Mod)"

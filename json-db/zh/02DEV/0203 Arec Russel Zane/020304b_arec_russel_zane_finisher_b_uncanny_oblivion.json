@@ -27,7 +27,7 @@
    "timing": "Recycle",
    "condition": "命中对手",
    "effect": "Trash the Opponent's attack pair. The Opponent skips cycling their Discard Piles",
-   "text": "<p-b>循环，命中对手：</p-b>移除对手的攻击组合。对手跳过循环其弃牌堆。"
+   "text": "<b>循环，命中对手：</b>移除对手的攻击组合。对手跳过循环其弃牌堆。"
   }
  ],
  "linked": {

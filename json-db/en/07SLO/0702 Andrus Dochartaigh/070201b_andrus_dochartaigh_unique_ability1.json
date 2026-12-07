@@ -33,7 +33,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion, but not in your Discard Piles, into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion, but not in your Discard Piles, into Discard Pile 1."
+   "text": "<b>Recycle:</b> Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion, but not in your Discard Piles, into Discard Pile 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -20,7 +20,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Become the Morph listed on your Style if it has a Morph. Otherwise, become Stable",
-   "text": "<gy-b>循环：</gy-b>若你的风格列有变身，则变为该变身。否则，变为稳定。"
+   "text": "<b>循环：</b>若你的风格列有变身，则变为该变身。否则，变为稳定。"
   }
  ],
  "source": "Official Card (TTS Mod)"

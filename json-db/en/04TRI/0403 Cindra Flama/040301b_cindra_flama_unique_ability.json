@@ -18,7 +18,7 @@
    "timing": "Recycle",
    "condition": "10 or less life",
    "effect": "Your life becomes 10. Become Phoenix",
-   "text": "<gy-b>Recycle, 10 or less life:</gy-b> Your life becomes 10. Become Phoenix."
+   "text": "<b>Recycle, 10 or less life:</b> Your life becomes 10. Become Phoenix."
   }
  ],
  "source": "Official Card (TTS Mod)"

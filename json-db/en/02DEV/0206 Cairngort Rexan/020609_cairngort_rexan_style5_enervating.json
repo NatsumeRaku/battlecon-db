@@ -24,7 +24,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per held Curse",
-   "text": "<g-b>Reveal:</g-b> <b>Armor 1</b> per held <i-sb>Curse</i-sb>."
+   "text": "<gy-b>Reveal:</gy-b> <b>Armor 1</b> per held <i-sb>Curse</i-sb>."
   },
   {
    "eid": "e4af15c",

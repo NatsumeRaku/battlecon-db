@@ -17,7 +17,7 @@
    "timing": "Reveal",
    "condition": "you Advanced past the Opponent",
    "effect": "+4 Priority",
-   "text": "<p-b>Reveal, you Advanced past the Opponent:</p-b> <i-sb>+4 Priority</i-sb>."
+   "text": "<gy-b>Reveal, you Advanced past the Opponent:</gy-b> <i-sb>+4 Priority</i-sb>."
   },
   {
    "eid": "e689ce2",

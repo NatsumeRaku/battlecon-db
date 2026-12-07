@@ -33,7 +33,7 @@
    "timing": "Recycle",
    "condition": "you were not hit and you did not hit any Opponent",
    "effect": "Regain all anted Curses",
-   "text": "<gy-b>Recycle, you were not hit and you did not hit any Opponent:</gy-b> Regain all anted <i-sb>Curses</i-sb>."
+   "text": "<b>Recycle, you were not hit and you did not hit any Opponent:</b> Regain all anted <i-sb>Curses</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

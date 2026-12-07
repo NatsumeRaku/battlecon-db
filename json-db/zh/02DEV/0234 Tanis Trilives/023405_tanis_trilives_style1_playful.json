@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "厄里斯被附身",
    "effect": "Cause a Clash. If a Clash could not occur, Chip 2",
-   "text": "<b>展示，<i-sb>厄里斯</i-sb>被操控：</b>造成一次激斗。若你无法做到，<b>削命 2</b>。"
+   "text": "<gy-b>展示，<i-sb>厄里斯</i-sb>被操控：</gy-b>造成一次激斗。若你无法做到，<b>削命 2</b>。"
   },
   {
    "eid": "e473b7a",

@@ -55,7 +55,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain a Threat. If you have 5 or more Threat, regain 2 life and deplete 5 Threat",
-   "text": "<gy-b>循环：</gy-b>回收 1 个<i-sb>威胁</i-sb>。若你拥有 5 个或更多<i-sb>威胁</i-sb>，回复 2 生命并消耗<i-sb>5 威胁</i-sb>。"
+   "text": "<b>循环：</b>回收 1 个<i-sb>威胁</i-sb>。若你拥有 5 个或更多<i-sb>威胁</i-sb>，回复 2 生命并消耗<i-sb>5 威胁</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

@@ -18,7 +18,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Suggestions in Discard Pile 2 into your supply. Put any Suggestions in Discard Pile 1 into Discard Pile 2. Put any active Suggestions into Discard Pile 1. Then, you may activate a Suggestion",
-   "text": "<gy-b>Recycle:</gy-b> Put any Suggestions in Discard Pile 2 into your supply. Put any Suggestions in Discard Pile 1 into Discard Pile 2. Put any active Suggestions into Discard Pile 1. Then, you may activate a Suggestion."
+   "text": "<b>Recycle:</b> Put any Suggestions in Discard Pile 2 into your supply. Put any Suggestions in Discard Pile 1 into Discard Pile 2. Put any active Suggestions into Discard Pile 1. Then, you may activate a Suggestion."
   },
   {
    "eid": "ed4eac3",

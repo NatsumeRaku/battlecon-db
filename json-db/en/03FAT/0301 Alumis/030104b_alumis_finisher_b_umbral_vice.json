@@ -18,7 +18,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "The Opponent may not leave spaces adjacent to the Shadow, except to enter the Shadow's space",
-   "text": "<p-b>Reveal:</p-b> The Opponent may not leave spaces adjacent to the <i-sb>Shadow</i-sb>, except to enter the <i-sb>Shadow</i-sb>'s space."
+   "text": "<gy-b>Reveal:</gy-b> The Opponent may not leave spaces adjacent to the <i-sb>Shadow</i-sb>, except to enter the <i-sb>Shadow</i-sb>'s space."
   }
  ],
  "linked": {

@@ -27,7 +27,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain all Fury/Control. They remain on their current side",
-   "text": "<gy-b>循环：</gy-b>回收所有<i-sb>狂怒</i-sb>/控制。它们保持当前所在面。"
+   "text": "<b>循环：</b>回收所有<i-sb>狂怒</i-sb>/控制。它们保持当前所在面。"
   }
  ],
  "source": "Official Card (TTS Mod)"

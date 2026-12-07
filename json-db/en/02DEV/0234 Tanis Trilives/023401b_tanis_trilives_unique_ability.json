@@ -25,7 +25,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Withdraw a Puppet in an unoccupied space to place the other Puppet from your supply into your space, then teleport to the space the withdrawn Puppet left",
-   "text": "<gy-b>Recycle:</gy-b> Withdraw a <i-sb>Puppet</i-sb> in an unoccupied space to place the other <i-sb>Puppet</i-sb> from your supply into your space, then teleport to the space the withdrawn <i-sb>Puppet</i-sb> left."
+   "text": "<b>Recycle:</b> Withdraw a <i-sb>Puppet</i-sb> in an unoccupied space to place the other <i-sb>Puppet</i-sb> from your supply into your space, then teleport to the space the withdrawn <i-sb>Puppet</i-sb> left."
   }
  ],
  "source": "Official Card (TTS Mod)"

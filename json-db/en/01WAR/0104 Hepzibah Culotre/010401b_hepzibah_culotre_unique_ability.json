@@ -26,7 +26,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Deactivate all Pacts",
-   "text": "<gy-b>Recycle:</gy-b> Deactivate all Pacts."
+   "text": "<b>Recycle:</b> Deactivate all Pacts."
   }
  ],
  "source": "Official Card (TTS Mod)"

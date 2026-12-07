@@ -18,7 +18,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect",
-   "text": "<gy-b>Recycle:</gy-b> Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect."
+   "text": "<b>Recycle:</b> Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect."
   },
   {
    "eid": "ef887f8",

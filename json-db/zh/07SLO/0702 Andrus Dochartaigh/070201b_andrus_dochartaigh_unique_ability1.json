@@ -35,7 +35,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain any Blades in Discard Pile 2. Put any Blades in Discard Pile 1 into Discard Pile 2. Put any Blades in depletion, but not in your Discard Piles, into Discard Pile 1",
-   "text": "<gy-b>循环：</gy-b>回收弃牌堆 2 中的任何刀刃。将弃牌堆 1 中的任何刀刃放入弃牌堆 2。将消耗区中任何不在你弃牌堆中的刀刃放入弃牌堆 1。"
+   "text": "<b>循环：</b>回收弃牌堆 2 中的任何刀刃。将弃牌堆 1 中的任何刀刃放入弃牌堆 2。将消耗区中任何不在你弃牌堆中的刀刃放入弃牌堆 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -32,7 +32,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Recycle, Duplicated: Discard the Base on Duplicated and deactivate it. Clone becomes a marker instead of a fighter.",
-   "text": "<gy-b>Recycle, Duplicated:</gy-b> Discard the Base on <i-sb>Duplicated</i-sb> and deactivate it. <i-sb>Clone</i-sb> becomes a marker instead of a fighter."
+   "text": "<b>Recycle, Duplicated:</b> Discard the Base on <i-sb>Duplicated</i-sb> and deactivate it. <i-sb>Clone</i-sb> becomes a marker instead of a fighter."
   }
  ],
  "source": "Official Card (TTS Mod)"

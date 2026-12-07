@@ -19,14 +19,14 @@
    "timing": "Reveal",
    "condition": "墨菲斯托被附身",
    "effect": "Ignore Guard",
-   "text": "<b>展示，<i-sb>梅菲斯特</i-sb>被操控：</b>无视韧性。"
+   "text": "<gy-b>展示，<i-sb>梅菲斯特</i-sb>被操控：</gy-b>无视韧性。"
   },
   {
    "eid": "e01405f",
    "timing": "Reveal",
    "condition": "洛基被附身",
    "effect": "Avoid attacks at Range 1",
-   "text": "<b>展示，<i-sb>洛基</i-sb>被操控：</b>回避在距离 1 的攻击。"
+   "text": "<gy-b>展示，<i-sb>洛基</i-sb>被操控：</gy-b>回避在距离 1 的攻击。"
   },
   {
    "eid": "e82a1fb",

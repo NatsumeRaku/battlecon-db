@@ -33,7 +33,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put active Drinks that are not in your Discard into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put active Drinks that are not in your Discard into Discard Pile 1."
+   "text": "<b>Recycle:</b> Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put active Drinks that are not in your Discard into Discard Pile 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

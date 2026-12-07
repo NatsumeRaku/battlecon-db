@@ -17,7 +17,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads",
-   "text": "<p-b>Reveal:</p-b> Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads."
+   "text": "<gy-b>Reveal:</gy-b> Negate Power, Priority, and Guard bonuses from the Opponent's Force Overloads."
   },
   {
    "eid": "ef53e44",

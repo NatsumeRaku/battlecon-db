@@ -28,7 +28,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain a Concentration",
-   "text": "<gy-b>循环：</gy-b>回收 1 个<i-sb>专注</i-sb>。"
+   "text": "<b>循环：</b>回收 1 个<i-sb>专注</i-sb>。"
   }
  ],
  "source": "Pending Verification"

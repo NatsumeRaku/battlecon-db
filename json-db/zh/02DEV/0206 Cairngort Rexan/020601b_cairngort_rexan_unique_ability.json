@@ -35,7 +35,7 @@
    "timing": "Recycle",
    "condition": "你未被命中，且没有命中任何对手",
    "effect": "Regain all anted Curses",
-   "text": "<gy-b>循环，你未被命中且未命中任何对手：</gy-b>回收所有已投注的<i-sb>诅咒</i-sb>。"
+   "text": "<b>循环，你未被命中且未命中任何对手：</b>回收所有已投注的<i-sb>诅咒</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

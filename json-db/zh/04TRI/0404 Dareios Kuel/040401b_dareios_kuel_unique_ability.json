@@ -35,7 +35,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Trash any Drinks in Discard Pile 2. Put any Drinks in Discard Pile 1 into Discard Pile 2. Put active Drinks that are not in your Discard into Discard Pile 1",
-   "text": "<gy-b>循环：</gy-b>移除弃牌堆 2 中的所有饮品牌。将弃牌堆 1 中的所有饮品牌放入弃牌堆 2。将所有不在你弃牌堆中的激活饮品牌放入弃牌堆 1。"
+   "text": "<b>循环：</b>移除弃牌堆 2 中的所有饮品牌。将弃牌堆 1 中的所有饮品牌放入弃牌堆 2。将所有不在你弃牌堆中的激活饮品牌放入弃牌堆 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

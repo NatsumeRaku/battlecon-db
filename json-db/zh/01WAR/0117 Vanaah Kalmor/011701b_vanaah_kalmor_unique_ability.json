@@ -28,7 +28,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain any Divinity in Discard Pile 2. Put any Divinity in Discard Pile 1 into Discard Pile 2. Put any Divinity depleted this beat into Discard Pile 1",
-   "text": "<gy-b>循环：</gy-b>回收弃牌堆 2 中的任何<i-sb>神性</i-sb>。将弃牌堆 1 中的任何<i-sb>神性</i-sb>放入弃牌堆 2。将在本次回合中消耗的任何<i-sb>神性</i-sb>放入弃牌堆 1。"
+   "text": "<b>循环：</b>回收弃牌堆 2 中的任何<i-sb>神性</i-sb>。将弃牌堆 1 中的任何<i-sb>神性</i-sb>放入弃牌堆 2。将在本次回合中消耗的任何<i-sb>神性</i-sb>放入弃牌堆 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

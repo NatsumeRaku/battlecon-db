@@ -35,7 +35,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain Firepower equal to your Charge",
-   "text": "<gy-b>循环：</gy-b>回收等同于你充能值的<i-sb>火力</i-sb>。"
+   "text": "<b>循环：</b>回收等同于你充能值的<i-sb>火力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -26,7 +26,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain all Insects in your Discard Pile 2. Chip 1 per Insect regained this way. Move all Insects in Discard 1 into Discard Pile 2. Place all Insects depleted this beat into Discard Pile 1",
-   "text": "<gy-b>Recycle:</gy-b> Regain all <i-sb>Insects</i-sb> in your Discard Pile 2. <b>Chip 1</b> per <i-sb>Insect</i-sb> regained this way. Move all <i-sb>Insects</i-sb> in Discard 1 into Discard Pile 2. Place all <i-sb>Insects</i-sb> depleted this beat into Discard Pile 1."
+   "text": "<b>Recycle:</b> Regain all <i-sb>Insects</i-sb> in your Discard Pile 2. <b>Chip 1</b> per <i-sb>Insect</i-sb> regained this way. Move all <i-sb>Insects</i-sb> in Discard 1 into Discard Pile 2. Place all <i-sb>Insects</i-sb> depleted this beat into Discard Pile 1."
   }
  ],
  "source": "Official Card (TTS Mod)"
