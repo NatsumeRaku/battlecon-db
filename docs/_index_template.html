@@ -353,8 +353,9 @@ main.collapsed #listwrap{display:none!important;}
 .sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
   font-size:8.987cqw;letter-spacing:.01em;line-height:1.14;overflow:visible}
 .sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#0b0b0b;text-align:center;
-  /* 不再用实心白块：改成很淡的纸色柔光，压住卡图又不留方块 */
-  background:radial-gradient(120% 130% at 50% 50%,rgba(255,255,255,.72),rgba(255,255,255,.42) 70%,rgba(255,255,255,0) 100%);
+  /* 数值标签不要任何底色：靠白描边压住卡图/彩条，避免出现方块 */
+  background:none;white-space:nowrap;overflow:visible;
+  text-shadow:0 0 2px rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.85),0 0 10px rgba(255,255,255,.7);
   font-size:5.546cqw;line-height:.85}
 .sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:right;
   /* 破局（initiative）小三角：实卡是数字右上角的小记号，约为数字一半大 */
@@ -1901,7 +1902,7 @@ function styleCardHtml(r, terms, zh, kind){
     const k=s0[0]; if(stt && (k!=='priority' || !stKey)) continue; if(!(k in st)) continue;
     const s = stt ? Object.assign(SC_STATS[0].slice(), {0:k,1:'速度'}) : s0;
     const vw0=s[16]-s[14];
-    const lw=base?((zh?vw0:430)):(zh?(s[12]-s[10]):360);
+    const lw=base?((zh?vw0:430)):(zh?Math.max(s[12]-s[10], 230):360);
     const lx=base?fx(s[14],vw0):(zh?s[10]:1084);
     const la=base?(zh?'center':'left'):'';
     h+='<div class="sc-txt sc-lab" style="left:'+scx(lx)+';top:'+scy(s[11])+';width:'+scx(lw)
