@@ -19,14 +19,14 @@
    "timing": "When",
    "condition": "你被命中",
    "effect": "+2 Guard and Armor 2 if Loki is between you and the Opponent",
-   "text": "<p-b>当</p-b>你被命中时， <i-sb>+2 韧性</i-sb>与<b>护甲 2</b> 若 <i-sb>洛基</i-sb> 之间 你 与 对手."
+   "text": "<p-b>当</p-b>你被命中时，若<i-sb>洛基</i-sb>位于你与对手之间，你获得 <i-sb>+2 韧性</i-sb>与<b>护甲 2</b>。"
   },
   {
    "eid": "e9e2e54",
    "timing": "",
    "condition": "",
    "effect": "And the Opponent cannot enter Loki's space",
-   "text": "你 与 对手不能 <i-sb>洛基</i-sb>所在格。"
+   "text": "你与对手不能进入<i-sb>洛基</i-sb>所在格。"
   }
  ],
  "source": "Official Card (Scan)"

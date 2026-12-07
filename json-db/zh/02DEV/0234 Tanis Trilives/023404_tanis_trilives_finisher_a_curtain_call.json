@@ -20,7 +20,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "+4 Power per adjacent Puppet",
-   "text": "<bl-b>前置：</bl-b> <i-sb>+4 威力</i-sb> 每 相邻 <i-sb>木偶</i-sb>。"
+   "text": "<bl-b>前置：</bl-b>每与 1 个<i-sb>木偶</i-sb>相邻就 <i-sb>+4 威力</i-sb>。"
   }
  ],
  "linked": {

@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Puppet in each space adjacent to your Standup. The third Puppet remains in your supply",
-   "text": "<b>初始设置：</b>在你的立像相邻的每一格放置 1 个木偶。第三个木偶留在你的供应区。"
+   "text": "<b>初始设置：</b>在你的立像的两个相邻格中各放置 1 个<i-sb>木偶</i-sb>。第三个<i-sb>木偶</i-sb>放在你的供应区。"
   },
   {
    "eid": "ea32ee1",

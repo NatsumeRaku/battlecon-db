@@ -26,7 +26,7 @@
    "timing": "Hit",
    "condition": "对手在<i-sb>木偶</i-sb>上",
    "effect": "Ignore Armor",
-   "text": "<r-b>命中， 对手 在 1 个 <i-sb>木偶</i-sb>：</r-b>无视护甲。"
+   "text": "<r-b>命中，对手位于 1 个<i-sb>木偶</i-sb>所在格：</r-b>无视护甲。"
   }
  ],
  "source": "Official Card (Scan)"
