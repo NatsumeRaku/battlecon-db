@@ -72,8 +72,16 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .en .item .nm{font-family:'BC Copperplate','Times New Roman',serif;font-weight:600}
 /* 第一块：tuckbox 信息 */
 .tb{display:flex;flex-direction:column;gap:10px}
-.tbwrap{display:flex;gap:14px;align-items:flex-start}
-.tbwrap .tb{flex:1 1 auto;min-width:0}
+.tbwrap{position:relative;display:block;color:inherit;text-decoration:none;border-radius:10px;
+  padding:6px 8px;margin:-6px -8px 0;transition:background .15s}
+.tbwrap:hover{background:rgba(255,255,255,.035)}
+.tbwrap .tb{min-width:0}
+.tbwrap.withport{padding-right:164px}
+.tbwrap .fport{position:absolute;right:8px;top:6px;bottom:6px;width:150px;border-radius:8px;overflow:hidden;
+  background:#0c1119;
+  -webkit-mask-image:linear-gradient(115deg,transparent 0 16%,#000 54%);
+  mask-image:linear-gradient(115deg,transparent 0 16%,#000 54%)}
+.tbwrap .fport img{display:block;width:100%;height:100%;object-fit:cover;object-position:42% 6%;transform:scale(1.15)}
 /* 斗士立绘缩略：带框、点进 4 位 id 的立绘卡 */
 .fport{flex:0 0 auto;width:118px;height:158px;border-radius:8px;overflow:hidden;position:relative;
   border:1px solid var(--line);background:#0c1119;display:block;transition:border-color .15s,transform .15s}
@@ -81,9 +89,9 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .fport img{display:block;width:100%;height:100%;object-fit:cover;object-position:42% 6%}
 [data-theme="light"] .fport{background:#e9edf3}
 @media(max-width:640px){
-  .tbwrap{flex-direction:column-reverse;gap:10px}
-  .fport{width:100%;height:150px}
-  .fport img{object-position:38% 12%}
+  .tbwrap.withport{padding-right:8px;padding-top:158px}
+  .tbwrap .fport{right:8px;left:8px;top:6px;bottom:auto;width:auto;height:150px;
+    -webkit-mask-image:linear-gradient(180deg,#000 0 78%,transparent);mask-image:linear-gradient(180deg,#000 0 78%,transparent)}
 }
 .tbn{font-size:1.375rem;font-weight:700;line-height:1.2;word-break:break-word}
 .tbn .en{display:block;font-size:0.8125rem;font-weight:400;color:var(--dim);margin-top:2px}
@@ -274,16 +282,14 @@ function render(){
   /* 逐人取景：默认 42/6；主体偏下的个别斗士单独给焦点 */
   var FIGF={'0223':[42,58],'0301':[26,34]};
   var FPOS=FIGF[fid]||[42,6];
-  var port=hasFig?('<a class="fport" href="browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(fid)+'" title="'+(ZH?'查看立绘卡':'Open portrait card')+'">'
-    +'<img loading="lazy" decoding="async" src="assets/figures/'+encodeURIComponent(fid)+'.webp" alt=""'
-    +' style="object-position:'+FPOS[0]+'% '+FPOS[1]+'%;transform:scale(1.15);transform-origin:'+FPOS[0]+'% '+FPOS[1]+'%"></a>'):'';
-  var b1='<div class="tbwrap">'+'<div class="tb">'
+
+  var b1='<a class="tbwrap'+(hasFig?' withport':'')+'" href="browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(fid)+'&tpl=1" title="'+(ZH?'打开该斗士的立绘卡':'Open portrait card')+'">'+'<div class="tb">'
     +(title?'<div class="tbt">'+esc(title)+(title2&&title2!==title?' · '+esc(title2):'')+'</div>':'')
     +(meta.length?'<dl class="meta">'+meta.join('')+'</dl>':'')
     +(intro?'<p class="intro">'+esc(intro)+'</p>':'')
     +(quote?'<blockquote class="quote">'+esc(quote)+'</blockquote>':'')
     +(kit.length?'<div class="kit">'+kit.map(function(x){return '<span class="tag">'+esc(x)+'</span>';}).join('')+'</div>':'')
-    +'</div>'+port+'</div>';
+    +'</div>'+(hasFig?'<span class="fport"><img loading="lazy" decoding="async" src="assets/figures/'+encodeURIComponent(fid)+'.webp" alt="" style="object-position:'+FPOS[0]+'% '+FPOS[1]+'%"></span>':'')+'</a>';
   if(orders.UA.length) b1+='<div class="sub">'+esc(ZH?'专属能力':'Unique Ability')+'</div>'+items(orders.UA);
   if(orders.SE.length) b1+='<div class="sub">'+esc(ZH?'状态牌':'Status Effect')+'</div>'+items(orders.SE);
 
