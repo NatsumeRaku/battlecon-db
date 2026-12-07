@@ -18,7 +18,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Close 6. The Opponent cannot move next beat",
-   "text": "<r-b>Hit:</r-b> Close 6. The Opponent cannot move next beat."
+   "text": "<r-b>Hit:</r-b> Close 6. <b>The Opponent cannot move next beat.</b>"
   }
  ],
  "linked": {

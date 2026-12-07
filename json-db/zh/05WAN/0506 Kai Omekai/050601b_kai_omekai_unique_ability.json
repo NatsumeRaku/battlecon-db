@@ -28,7 +28,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "The moment you become Perplexed, gain -1 Priority to yourself for each active Function, then deactivate all Functions. You may not use your unique ability's Ante",
-   "text": "困惑：当你陷入困惑时，每有 1 张激活的功能牌，你获得 <i-sb>-1 速度</i-sb>，然后停用所有功能牌。你不能使用专属能力的投注。"
+   "text": "<b>困惑：</b>当你陷入困惑时，每有 1 张激活的功能牌，你获得 <i-sb>-1 速度</i-sb>，然后停用所有功能牌。你不能使用专属能力的投注。"
   },
   {
    "eid": "e36e310",

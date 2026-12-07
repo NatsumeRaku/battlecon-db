@@ -24,7 +24,7 @@
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
-   "text": "You cannot be Pushed or Pulled."
+   "text": "<b>You cannot be Pushed or Pulled.</b>"
   },
   {
    "eid": "e264c77",

@@ -11,8 +11,8 @@
    "eid": "e74276e",
    "timing": "",
    "condition": "",
-   "effect": "For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.",
-   "text": "(For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values.)"
+   "effect": "For the rest of the duel, the Opponent's Styles have <b><i>+0 Range</i></b>, <b><i>+0 Power</i></b>, <b><i>+0 Priority</i></b>, and <b><i>+0 Guard</i></b> instead of their printed values.",
+   "text": "(For the rest of the duel, the Opponent's Styles have <b><i>+0 Range</i></b>, <b><i>+0 Power</i></b>, <b><i>+0 Priority</i></b>, and <b><i>+0 Guard</i></b> instead of their printed values.)"
   }
  ],
  "source": "Official Card (TTS Mod)",
