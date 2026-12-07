@@ -601,7 +601,8 @@ const $ = s => document.querySelector(s);
 /* ===== 编辑模式：仅 zh 中文层，补丁经 GitHub Issue 提交 ===== */
 let EDIT = localStorage.getItem('bcedit') === '1';
 /* 模板模式：开启时 Style 卡走 PSD 模板渲染；关闭时沿用旧卡面渲染（默认关） */
-let TPL = localStorage.getItem('bctpl') === '1';
+let TPL = localStorage.getItem('bctpl') === '1' || Q.get('tpl') === '1';
+if (Q.get('tpl') === '1') localStorage.setItem('bctpl', '1');   /* 从斗士页立绘缩略进来时保持模板模式 */
 /* emoji 模式：仅 zh 树详情页规则文本符号化；与模板模式互斥，默认关 */
 let EMO = localStorage.getItem('bcemoji') === '1';
 /* 亮/暗主题：默认暗色，localStorage 记忆；切模板模式不再自动改主题 */

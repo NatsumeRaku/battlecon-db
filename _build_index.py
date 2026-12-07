@@ -489,7 +489,7 @@ def main():
     ftpl = open(FIGHTER_TEMPLATE, encoding='utf-8').read()
     fighter_out = os.path.join(OUT, 'fighter.html')
     open(fighter_out, 'w', encoding='utf-8', newline='\n').write(
-        inject_verified(inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n), verified))
+        inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n), verified), figs))
     # Boss 小总览详情页（Setup / Platform / Foundation）
     bdata = json.dumps(bpack, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     if os.path.exists(BOSS_TEMPLATE):

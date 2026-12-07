@@ -72,6 +72,19 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .en .item .nm{font-family:'BC Copperplate','Times New Roman',serif;font-weight:600}
 /* 第一块：tuckbox 信息 */
 .tb{display:flex;flex-direction:column;gap:10px}
+.tbwrap{display:flex;gap:14px;align-items:flex-start}
+.tbwrap .tb{flex:1 1 auto;min-width:0}
+/* 斗士立绘缩略：带框、点进 4 位 id 的立绘卡 */
+.fport{flex:0 0 auto;width:118px;height:158px;border-radius:8px;overflow:hidden;position:relative;
+  border:1px solid var(--line);background:#0c1119;display:block;transition:border-color .15s,transform .15s}
+.fport:hover{border-color:var(--acc);transform:translateY(-1px)}
+.fport img{display:block;width:100%;height:100%;object-fit:cover;object-position:42% 6%}
+[data-theme="light"] .fport{background:#e9edf3}
+@media(max-width:640px){
+  .tbwrap{flex-direction:column-reverse;gap:10px}
+  .fport{width:100%;height:150px}
+  .fport img{object-position:38% 12%}
+}
 .tbn{font-size:1.375rem;font-weight:700;line-height:1.2;word-break:break-word}
 .tbn .en{display:block;font-size:0.8125rem;font-weight:400;color:var(--dim);margin-top:2px}
 .tbt{font-size:0.78125rem;color:#c9d4e3;letter-spacing:.02em}
@@ -256,13 +269,18 @@ function render(){
   var smZh=ZH?(tb.special_mechanic_zh||f.special_mechanic_zh||''):'';
   if(smZh) meta.push('<dt>'+esc(ZH?'特殊机制':'Special mechanic')+'</dt><dd><span id="smZh">'+esc(smZh)+'</span></dd>');
   row('ID',f.id||tb.id);
-  var b1='<div class="tb">'
+  var fid=String(f.id||'');
+  var hasFig=(window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0);
+  var port=hasFig?('<a class="fport" href="browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(fid)+'&tpl=1" title="'+(ZH?'查看立绘卡':'Open portrait card')+'">'
+    +'<img loading="lazy" decoding="async" src="assets/figures/'+encodeURIComponent(fid)+'.webp" alt=""'
+    +' style="object-position:42% 6%;transform:scale(1.15);transform-origin:42% 6%"></a>'):'';
+  var b1='<div class="tbwrap">'+'<div class="tb">'
     +(title?'<div class="tbt">'+esc(title)+(title2&&title2!==title?' · '+esc(title2):'')+'</div>':'')
     +(meta.length?'<dl class="meta">'+meta.join('')+'</dl>':'')
     +(intro?'<p class="intro">'+esc(intro)+'</p>':'')
     +(quote?'<blockquote class="quote">'+esc(quote)+'</blockquote>':'')
     +(kit.length?'<div class="kit">'+kit.map(function(x){return '<span class="tag">'+esc(x)+'</span>';}).join('')+'</div>':'')
-    +'</div>';
+    +'</div>'+port+'</div>';
   if(orders.UA.length) b1+='<div class="sub">'+esc(ZH?'专属能力':'Unique Ability')+'</div>'+items(orders.UA);
   if(orders.SE.length) b1+='<div class="sub">'+esc(ZH?'状态牌':'Status Effect')+'</div>'+items(orders.SE);
 
