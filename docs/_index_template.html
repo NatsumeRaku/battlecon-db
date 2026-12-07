@@ -1390,7 +1390,7 @@ function decorateSug(root, r) {
 /* ===== 译名来源小标：__NSRC__（构建期注入） =====
    圆点始终显示（有台账条目才显示）；桌面 hover 浮层、手机点按底部 sheet；编辑条里再兜底一行。 */
 const NSRC_SRC = { '官方': 'src-official', '赤鸮': 'src-owl', '社区': 'src-community', '拟定': 'src-draft' };
-const NSRC_FIELDS = ['name_zh', 'title_zh', 'full_name_zh', 'unique_ability_zh', 'special_mechanic_zh', 'series_full_zh', 'level_zh', 'category_zh'];
+const NSRC_FIELDS = ['name_zh', 'title_zh', 'full_name_zh', 'unique_ability_zh', 'special_mechanic_zh'];
 function nsrcData() {
   const v = (typeof window !== 'undefined') ? window.__NSRC__ : null;
   return (v && v.byKey) ? v : { byKey: {}, entries: [], coverage: {} };
