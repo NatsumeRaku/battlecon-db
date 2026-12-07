@@ -319,7 +319,10 @@ main.collapsed #listwrap{display:none!important;}
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
-.sc-wm-w{filter:brightness(2.4) saturate(0) contrast(.9)}   /* 白色角标的水印跟着提亮 */
+.sc-wm-w{filter:brightness(2.4) saturate(0) contrast(.9)}
+/* 文本框三层左右各多铺 4%，避免右侧露底（牌框右侧是敞口） */
+.sc-tb-top,.sc-tb-mid,.sc-tb-bottom{width:108%!important;left:-4%!important}
+   /* 白色角标的水印跟着提亮 */
 /* 背景斜纹：用角标平均色着色（蒙版保留原图 alpha） */
 .sc-arttop{background:linear-gradient(180deg,rgba(250,248,244,.10),rgba(250,248,244,.34))}
 .sc-artpanel{background:linear-gradient(180deg,rgba(247,245,240,.34),rgba(247,245,240,.76) 32%,rgba(247,245,240,.9))}
