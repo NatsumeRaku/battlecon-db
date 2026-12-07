@@ -333,6 +333,13 @@ main.collapsed #listwrap{display:none!important;}
   -webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;
   -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .sc-txt{position:absolute;z-index:6;line-height:1.06;overflow:hidden;white-space:normal}
+.nc-plain{position:relative;width:100%;display:flex;align-items:center;justify-content:center;padding:3% 0}
+.nc-img{display:block;width:94%;height:auto}
+.nc-name{position:absolute;left:0;right:0;bottom:11%;text-align:center;font-family:'BC SimHei',sans-serif;
+  font-weight:700;font-size:4.4cqw;color:#14171c;letter-spacing:.04em;
+  text-shadow:0 0 3px rgba(255,255,255,.9),0 0 8px rgba(255,255,255,.7)}
+.nc-sub{position:absolute;left:6%;right:6%;bottom:2%;text-align:center;font-family:'BC SimHei',sans-serif;
+  font-size:3.1cqw;line-height:1.3;color:#1b1f26;text-shadow:0 0 3px rgba(255,255,255,.9)}
 .sc-nc-band{position:absolute;left:7%;top:86.7%;width:86%;height:10.6%;z-index:6;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;pointer-events:none}
 .sc-nc-name{font-family:'BC YouShe',sans-serif;font-size:4.6cqw;color:#14161a;line-height:1.05}
@@ -1970,14 +1977,14 @@ function noncardTplHtml(r, terms, zh){
   const list=(window.__NONCARD__||[]);
   if(list.indexOf(id)<0) return '';
   const nm=zh?(j.name_zh||j.name||''):(j.name||'');
-  const sub=zh?(j.effects&&j.effects[0]&&j.effects[0].text||''):((j.effects&&j.effects[0]&&j.effects[0].text)||'');
+  const sub=(j.effects&&j.effects[0]&&j.effects[0].text)||'';
+  /* 配件不套卡框、不铺纸底：就是 TTS 那张圆形/立牌图单独摆在页面上，
+     zh 的文字层直接盖在图上印着的英文位置（名字在下缘、效果在中部弧线） */
   return '<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-noncard style-card-wrap sc-nc" lang="'+(zh?'zh-CN':'en')+'">'
-    +'<div class="card sc-card" style="background:#fff">'
-    +'<div class="sc-ly sc-nc-art" style="left:7.0%;top:4.7%;width:86.0%;height:82.0%;z-index:0;'
-      +'background:#fff url(assets/noncard/'+esc(id)+'.webp) center/contain no-repeat"></div>'
-    +'<div class="sc-nc-band"><div class="sc-nc-name">'+rt(nm,terms)+'</div>'
-      +(sub?'<div class="sc-nc-sub">'+rt(sub,terms)+'</div>':'')+'</div>'
-    +'<img class="sc-ly" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'
+    +'<div class="nc-plain">'
+    +'<img class="nc-img" src="assets/noncard/'+esc(id)+'.webp" alt="">'
+    +'<div class="nc-name">'+rt(nm,terms)+'</div>'
+    +(sub?'<div class="nc-sub">'+rt(sub,terms)+'</div>':'')
     +'</div></div>';
 }
 /* ===== 形态卡（Form）：三行 Transform / Stabilize / Exceed =====
