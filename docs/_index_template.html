@@ -558,12 +558,11 @@ body.hide-alt .nsrc-alt{display:none}
   align-items:center;justify-content:center;gap:.3cqw;
   background:#f6f4ef;
   border-top:.16cqw solid rgba(24,22,19,.62);border-bottom:.16cqw solid rgba(24,22,19,.55)}
-.sc-fig .fc-name{font-family:'BC Copperplate',serif;color:#14120f;font-size:6.2cqw;font-weight:400;
-  line-height:1;letter-spacing:.07em;white-space:nowrap;max-width:92%}
-.sc-fig.lang-zh .fc-name{font-family:'BC YouShe',sans-serif;font-weight:400;font-size:7.4cqw;letter-spacing:.06em}
-.sc-fig .fc-sub{font-family:'BC Copperplate Light',sans-serif;color:#14120f;font-size:5.4cqw;font-weight:400;
-  line-height:1;letter-spacing:.084em;white-space:nowrap;max-width:92%}
-.sc-fig.lang-zh .fc-sub{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700;font-size:5.2cqw;letter-spacing:.10em}
+/* 立绘卡名条：字体/字重完全沿用正常斗士卡的 .fc-name/.fc-title，这里只覆盖字号、字距、颜色 */
+.sc-fig .fc-name{color:#14120f;font-size:6.2cqw;line-height:1;letter-spacing:.07em;white-space:nowrap;max-width:92%}
+.sc-fig .fc-title{color:#14120f;font-size:5.4cqw;line-height:1;letter-spacing:.084em;white-space:nowrap;max-width:92%;margin-top:0}
+.sc-fig.lang-zh .fc-name{font-size:7.4cqw;letter-spacing:.06em}
+.sc-fig.lang-zh .fc-title{font-size:5.2cqw;letter-spacing:.10em}
 </style>
 </head>
 <body>
@@ -1897,15 +1896,15 @@ function fighterCardHtml(r, zh){
   const WX=105, WY=99, WW=1296, WH=1909;
   /* 立绘自带白名条：顶边 87.9%、底边 98.0%（按图高），换算到窗口内 */
   /* 立绘自带白名条：实测 0101.webp 白条 y=836..918（图高 950），换算到牌框窗口 */
-  const BT=Math.round(WY+WH*0.880), BH=Math.round(WH*0.086);
-  return '<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-fighter style-card-wrap sc-fig" lang="'+(zh?'zh-CN':'en')+'">'
+  const BT=Math.round(WY+WH*0.880), BH=Math.round(WH*0.113);
+  return '<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' is-fighter cat-fighter style-card-wrap sc-fig" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card sc-card" style="background:#fff">'
     +'<div class="fc-art" style="left:'+scx(WX)+';top:'+scy(WY)+';width:'+scx(WW)+';height:'+scy(WH)+'">'
       +'<img src="assets/figures/'+esc(id)+'.webp" alt="'+esc(name)+'" loading="lazy" decoding="async">'
     +'</div>'
     +'<div class="fc-band" style="left:'+scx(WX)+';top:'+scy(BT)+';width:'+scx(WW)+';height:'+scy(BH)+'">'
       +'<div class="fc-name">'+esc(name)+'</div>'
-      +(title?'<div class="fc-sub">'+esc(title)+'</div>':'')
+      +(title?'<div class="fc-title">'+esc(title)+'</div>':'')
     +'</div>'
     +'<img class="sc-ly" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'
     +'</div></div>';
@@ -1913,7 +1912,7 @@ function fighterCardHtml(r, zh){
 /* 横幅两行各自单行显示：超宽就缩字号 */
 function fitFigBand(root){
   if(!root) return;
-  root.querySelectorAll('.fc-name,.fc-sub').forEach(el=>{
+  root.querySelectorAll('.fc-name,.fc-title').forEach(el=>{
     el.style.fontSize='';
     const base=parseFloat(getComputedStyle(el).fontSize)||30;
     let k=1;
