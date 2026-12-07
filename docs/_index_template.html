@@ -1793,7 +1793,7 @@ function styleCardHtml(r, terms, zh, kind){
   const j=r.j||{}, cr=scCrest(j.crest), fid=String(j.id||'').slice(0,4);
   const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
   const fj=(fg&&fg.j)||null;
-  const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):(zh?(j.category_zh||j.category||''):(j.category||''));
+  const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):(zh?(lo('category',j.category||'')||j.category||''):(j.category||''));
   const series=zh?seriesShort(j):(j.series||'');
   const st=j.stats||{}, nm=zh?(j.name_zh||j.name||''):(j.name||'');
   const base=kind==='base', fin=kind==='fin';
@@ -1820,9 +1820,13 @@ function styleCardHtml(r, terms, zh, kind){
       let L=d[1];
       if(L+d[0] < 1512) L = 1512-d[0];
       if(!base && L>0) L=0;
-      /* PSD 模板卡用彩色立绘（线稿只用于普通模式卡） */
-      h+='<img class="sc-ly sc-art" src="assets/figures/'+fid+'.webp" alt="" style="left:'+scx(L)+';top:'+scy(d[2])
-        +';width:'+scx(d[0])+';height:auto;z-index:0'+(base?';filter:grayscale(1) contrast(1.05)':'')+'">';
+      /* 立绘自带英文名条（y=835..931）与 19px 底边：裁剪容器只留 y<835 的画面
+         —— 101 张图统一 650×950、名条顶边 835（例外 2101~2104 无名条，见 data inbox） */
+      const hasBanner=!(/^21(01|02|03|04)$/.test(fid));
+      const artH=Math.round(d[0]*(hasBanner?835:950)/650);
+      h+='<div class="sc-ly sc-artclip" style="left:'+scx(L)+';top:'+scy(d[2])+';width:'+scx(d[0])+';height:'+scy(artH)
+        +';overflow:hidden;z-index:0"><img class="sc-art" src="assets/figures/'+fid+'.webp" alt="" style="display:block;width:100%;height:auto'
+        +(base?';filter:grayscale(1) contrast(1.05)':'')+'"></div>';
     }
   }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
@@ -1938,7 +1942,8 @@ function fighterCardHtml(r, zh){
   const WX=105, WY=99, WW=1296, WH=1909;
   /* 立绘自带白名条：顶边 87.9%、底边 98.0%（按图高），换算到窗口内 */
   /* 立绘自带白名条：实测 0101.webp 白条 y=836..918（图高 950），换算到牌框窗口 */
-  const BT=Math.round(WY+WH*0.880), BH=Math.round(WH*0.113);
+  /* 名条顶边略上移，盖住立绘自带英文条的上边缘（835/950≈0.879，取 0.872 留余量） */
+  const BT=Math.round(WY+WH*0.872), BH=Math.round(WH*0.119);
   return '<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' is-fighter cat-fighter style-card-wrap sc-fig" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card sc-card" style="background:#fff">'
     +'<div class="fc-art" style="left:'+scx(WX)+';top:'+scy(WY)+';width:'+scx(WW)+';height:'+scy(WH)+'">'
@@ -2310,7 +2315,7 @@ function detail(r) {
   push('id', j.id); push('name', j.name); push('name_zh', j.name_zh);
   push('full_name', j.full_name); push('full_name_zh', j.full_name_zh);
   push('title', j.title); push('title_zh', j.title_zh);
-  push('category', j.category); push('category_zh', j.category_zh);
+  push('category', j.category); push('category_zh', lo('category', j.category||''));
   push('series', j.series); push('series_full', j.series_full); push('series_full_zh', j.series_full_zh);
   push('level', j.level); push('level_zh', j.level_zh);
   push('fighting_styles', j.fighting_styles);
