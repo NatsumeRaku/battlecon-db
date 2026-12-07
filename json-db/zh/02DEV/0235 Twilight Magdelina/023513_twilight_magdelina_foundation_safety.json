@@ -1,0 +1,30 @@
+{
+ "id": "023513",
+ "name": "Safety",
+ "name_zh": "自护",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "2~4",
+  "power": 1
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Regain 2 Life.",
+   "text": "<r-b>击破：</r-b>回复 2 生命。",
+   "eid": "e4be3c9"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Each",
+   "effect": "Armor 1.",
+   "text": "<r-b>命中，每名：</r-b><b>护甲 1</b>",
+   "eid": "e1681f9"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

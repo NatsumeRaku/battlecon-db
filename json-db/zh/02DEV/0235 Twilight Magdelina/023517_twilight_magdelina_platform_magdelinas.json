@@ -1,0 +1,32 @@
+{
+ "id": "023517",
+ "name": "Magdelina’s",
+ "name_zh": "玛格莉娜的",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "+0~1",
+  "power": "+1",
+  "priority": "3<initiative>",
+  "guard": 3
+ },
+ "effects": [
+  {
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "This attack has +1 Guard per Unbound Spirit.",
+   "text": "<gy-b>展示：</gy-b>每有 1 个<i-sb>解放英灵</i-sb>，本攻击就<i-sb>+1 韧性</i-sb>。",
+   "eid": "ec3cde3"
+  },
+  {
+   "timing": "After",
+   "condition": "Optional",
+   "effect": "Advance or Retreat 1-2.",
+   "text": "<bl-b>后置，可选：</bl-b>前进或后退 1-2。",
+   "eid": "e67aacb"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

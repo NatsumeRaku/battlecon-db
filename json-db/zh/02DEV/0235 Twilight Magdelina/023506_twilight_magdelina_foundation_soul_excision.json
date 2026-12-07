@@ -1,0 +1,24 @@
+{
+ "id": "023506",
+ "name": "Soul Excision",
+ "name_zh": "灵魂割裂",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "opponent_count": "3-4",
+ "stats": {
+  "range": "2~5",
+  "power": 2
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "Each",
+   "effect": "The Opponent loses 1 Force. Magdelina gains 1 Force.",
+   "text": "<r-b>命中，每名：</r-b>对手失去 1 <i-sb>能量</i-sb>。<i-sb>玛格莉娜</i-sb>获得 1 <i-sb>能量</i-sb>。",
+   "eid": "ee1a10d"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

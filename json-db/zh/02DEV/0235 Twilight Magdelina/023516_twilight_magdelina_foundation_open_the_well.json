@@ -1,0 +1,24 @@
+{
+ "id": "023516",
+ "name": "Open the Well",
+ "name_zh": "开启魂井",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "opponent_count": "4",
+ "stats": {
+  "range": "1~2",
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push or Pull 1-8.",
+   "text": "<r-b>命中：</r-b>推动或拉动 1-8。",
+   "eid": "eb52d89"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

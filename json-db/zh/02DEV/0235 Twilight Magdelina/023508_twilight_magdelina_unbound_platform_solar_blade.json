@@ -1,0 +1,39 @@
+{
+ "id": "023508",
+ "name": "Solar Blade",
+ "name_zh": "阳光之刃",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Unbound",
+ "stats": {
+  "range": 0,
+  "power": 5,
+  "priority": "3<initiative>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable",
+   "text": "<b>不可击破</b>",
+   "eid": "eb21c42"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack calculates Range from St. Avenlia’s Marker.",
+   "text": "本攻击从<i-sb>圣阿汶莉雅</i-sb>的标记物处结算距离。",
+   "eid": "ec25c7f"
+  },
+  {
+   "timing": "Hit",
+   "condition": "Optional",
+   "effect": "Magdelina Advances or Retreats 1-2.",
+   "text": "<r-b>命中，可选：</r-b><i-sb>玛格莉娜</i-sb>前进或后退 1-2。",
+   "eid": "e4ba06f"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

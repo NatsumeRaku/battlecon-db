@@ -1,0 +1,23 @@
+{
+ "id": "023519",
+ "name": "Karmic Chains",
+ "name_zh": "宿业之链",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "3~5",
+  "power": 3
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "1+ Unbound Spirits",
+   "effect": "Push or Pull 1.",
+   "text": "<bl-b>前置，1+ <i-sb>解放英灵</i-sb>：</bl-b>推动或拉动 1。",
+   "eid": "ee393a6"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

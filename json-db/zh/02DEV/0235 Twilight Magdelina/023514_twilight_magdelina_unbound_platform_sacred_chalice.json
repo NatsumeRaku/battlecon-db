@@ -1,0 +1,40 @@
+{
+ "id": "023514",
+ "name": "Sacred Chalice",
+ "name_zh": "圣洁之杯",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Unbound",
+ "opponent_count": "3-4",
+ "stats": {
+  "range": "0~1",
+  "power": 2,
+  "priority": "3<initiative>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable",
+   "text": "<b>不可击破</b>",
+   "eid": "eb21c42"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack calculates Range from St. Velori’s Marker.",
+   "text": "本攻击从<i-sb>圣沃洛里</i-sb>的标记物处结算距离。",
+   "eid": "e5b9c0c"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The Opponent trashes 1 Force. Magdelina gains 1 Force.",
+   "text": "<r-b>命中：</r-b>对手移除 1 <i-sb>能量</i-sb>。<i-sb>玛格莉娜</i-sb>获得 1 <i-sb>能量</i-sb>。",
+   "eid": "e97f93a"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

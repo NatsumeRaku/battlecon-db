@@ -1,0 +1,31 @@
+{
+ "id": "023521",
+ "name": "Fetch",
+ "name_zh": "追寻",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "opponent_count": "4",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Push or Pull any Opponent 1-4.",
+   "text": "<bl-b>前置：</bl-b>将任意一名对手推动或拉动 1-4。",
+   "eid": "e5530f4"
+  },
+  {
+   "timing": "Before",
+   "condition": "this Foundation is on a Spirit Platform, Optional",
+   "effect": "Flip this attack’s Platform to its Unbound side. Place that Spirit’s marker on any Opponent’s space and gain 1 Force (perform its attack in its usual Priority Order, unless that timing has already passed).",
+   "text": "<bl-b>前置，本套路附属于一张<i-sb>英灵架势</i-sb>上，可选：</bl-b>将本攻击的<i-sb>架势</i-sb>翻至<i-sb>解放面</i-sb>。将对应英灵的标记物放置到任意一名对手的所在格，并获得 1 <i-sb>能量</i-sb>（按照正常的速度顺序执行它的攻击，除非该时间点已过）。",
+   "eid": "e19d139"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

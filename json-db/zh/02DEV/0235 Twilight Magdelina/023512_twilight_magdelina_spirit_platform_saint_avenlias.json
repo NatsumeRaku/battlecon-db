@@ -1,0 +1,18 @@
+{
+ "id": "023512",
+ "name": "Saint Avenlia’s",
+ "name_zh": "圣阿汶莉雅的",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Spirit",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "1<initiative>",
+  "guard": 5
+ },
+ "effects": [],
+ "source": "Official Card (TTS Mod)"
+}

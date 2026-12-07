@@ -1,0 +1,30 @@
+{
+ "id": "023522",
+ "name": "Chainbreaker",
+ "name_zh": "束缚破碎",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "this Foundation is on a Spirit Platform",
+   "effect": "Flip this attack’s Platform to its Unbound side. Place that Spirit’s marker at Range 0~1 from Magdelina. Then, perform its attack immediately.",
+   "text": "<r-b>击破，本套路附属于一张<i-sb>英灵架势</i-sb>上：</r-b>将本攻击的<i-sb>架势</i-sb>翻至<i-sb>解放面</i-sb>。将对应英灵的标记物放置到<i-sb>玛格莉娜</i-sb>的距离 0~1 处。然后，立即执行它的攻击。",
+   "eid": "e27c86d"
+  },
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Gain 2 Force.",
+   "text": "<bl-b>后置：</bl-b>获得 2 <i-sb>能量</i-sb>。",
+   "eid": "ead4af5"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

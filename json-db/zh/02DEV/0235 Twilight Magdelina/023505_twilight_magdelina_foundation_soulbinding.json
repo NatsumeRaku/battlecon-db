@@ -1,0 +1,23 @@
+{
+ "id": "023505",
+ "name": "Soulbinding",
+ "name_zh": "灵魂相系",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Chip 1. Remove a Spirit marker from the board and activate its Spirit Platform. Immediately set this Foundation face-down on that Platform if it has a Priority that is equal to or less than this attack.",
+   "text": "<bl-b>后置：</bl-b>削命 1。将一个<i-sb>英灵标记物</i-sb>移出战场，并激活它的<i-sb>英灵架势</i-sb>。若该架势的速度等于或小于本攻击，立即将本套路面朝下设置到该架势上。",
+   "eid": "e12e41e"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

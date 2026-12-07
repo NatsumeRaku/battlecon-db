@@ -1,0 +1,24 @@
+{
+ "id": "023518",
+ "name": "Lunar Ritual",
+ "name_zh": "秘月仪式",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "opponent_count": "4",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A"
+ },
+ "effects": [
+  {
+   "timing": "After",
+   "condition": "",
+   "effect": "Give another Platform +5 Power if Velori is in your space. Otherwise, give another Platform +2 Power.",
+   "text": "<bl-b>后置：</bl-b>若<i-sb>沃洛里</i-sb>与你同处一格，令另一张<i-sb>架势</i-sb>获得<i-sb>+5 威力</i-sb>。否则，令另一张<i-sb>架势</i-sb>获得<i-sb>+2 威力</i-sb>。",
+   "eid": "e5bd5e6"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

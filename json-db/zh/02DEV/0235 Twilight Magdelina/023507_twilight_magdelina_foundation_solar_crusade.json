@@ -1,0 +1,24 @@
+{
+ "id": "023507",
+ "name": "Solar Crusade",
+ "name_zh": "阳光圣战",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "opponent_count": "3-4",
+ "stats": {
+  "range": 1,
+  "power": 4
+ },
+ "effects": [
+  {
+   "timing": "Before",
+   "condition": "",
+   "effect": "Close 2. +3 Power if Avenlia is in your space.",
+   "text": "<bl-b>前置：</bl-b>逼近 2。若<i-sb>阿汶莉雅</i-sb>与你同处一格，<i-sb>+3 威力</i-sb>。",
+   "eid": "e1bc8ad"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

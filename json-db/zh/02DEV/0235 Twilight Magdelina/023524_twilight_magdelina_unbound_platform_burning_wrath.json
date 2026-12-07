@@ -1,0 +1,39 @@
+{
+ "id": "023524",
+ "name": "Burning Wrath",
+ "name_zh": "金刚怒目",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Unbound",
+ "stats": {
+  "range": "0~1",
+  "power": 1,
+  "priority": "3<initiative>"
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Unbreakable",
+   "text": "<b>不可击破</b>",
+   "eid": "eb21c42"
+  },
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "This attack calculates Range from St. Kelbran’s Marker.",
+   "text": "本攻击从<i-sb>圣凯尔布兰</i-sb>的标记物处结算距离。",
+   "eid": "e446a21"
+  },
+  {
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Magdelina gains Armor 3.",
+   "text": "<r-b>命中：</r-b><i-sb>玛格莉娜</i-sb>获得<b>护甲 3</b>。",
+   "eid": "e7c9971"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

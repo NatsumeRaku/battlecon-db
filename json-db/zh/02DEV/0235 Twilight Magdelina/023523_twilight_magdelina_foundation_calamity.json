@@ -1,0 +1,31 @@
+{
+ "id": "023523",
+ "name": "Calamity",
+ "name_zh": "灾祸",
+ "category": "Foundation",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "opponent_count": "3-4",
+ "stats": {
+  "range": 4,
+  "power": 5
+ },
+ "effects": [
+  {
+   "timing": "Break",
+   "condition": "",
+   "effect": "Perform this attack immediately.",
+   "text": "<r-b>击破：</r-b>立即执行本攻击。",
+   "eid": "e5f0f04"
+  },
+  {
+   "timing": "Before",
+   "condition": "Unbroken, Optional",
+   "effect": "Retreat 1.",
+   "text": "<bl-b>前置，未被击破，可选：</bl-b>后退 1。",
+   "eid": "ec85f66"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

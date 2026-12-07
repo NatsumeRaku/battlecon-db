@@ -1,0 +1,26 @@
+{
+ "id": "023510",
+ "name": "Saint Kelbran’s",
+ "name_zh": "圣凯尔布兰的",
+ "category": "Platform",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "series_full_zh": "因甸斯的毁灭",
+ "kind": "Spirit",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "4<initiative>",
+  "guard": 2
+ },
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Armor",
+   "text": "<b>无视护甲</b>",
+   "eid": "e27dfba"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
