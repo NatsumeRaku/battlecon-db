@@ -7,6 +7,8 @@
  "kind": "Token",
  "shape": "Round",
  "count": 3,
- "effects": [],
+ "effects": [
+  "+1 Power & Priority for Opponent."
+ ],
  "source": "Official Card (TTS Mod)"
 }
