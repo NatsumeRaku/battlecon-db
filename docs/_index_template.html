@@ -2152,7 +2152,13 @@ function cardHtml(r){
     const kk=tplKindOf(j.category);
     if(kk==='ua') return uaCardHtml(r, terms, zh);
     if(kk==='noncard'){ const nc=noncardTplHtml(r, terms, zh); if(nc) return nc; }
-    if(kk==='form') return formCardHtml(r, terms, zh);
+    if(kk==='form'){
+      /* 形态卡有两种数据形状：三行式（Transform/Stabilize/Exceed）走 form 模板；
+         升级形态（Level Form）只有扁平 stats，按风格卡渲染 */
+      const fs=(j.stats||{});
+      if(fs.Transform||fs.Stabilize||fs.Exceed) return formCardHtml(r, terms, zh);
+      return styleCardHtml(r, terms, zh, 'style');
+    }
     if(kk) return styleCardHtml(r, terms, zh, kk);
   }
   if(j.category==='Noncard Component' && !/standup/i.test(String(r.p||''))) return nccCardHtml(r, terms, zh);
