@@ -33,7 +33,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Recursion can be placed on your Attack Pair; when the Attack Pair cycles to Discard 1, move Recursion on it to Discard 1 as well. When all cards in a Discard move to another location, Recursion in that Discard moves to the new location of the cards. Recursion moved to your Hand becomes depleted. Recursions in Discard Piles are considered to be in your supply (they can be spent and depleted)",
-   "text": "<i-sb>Recursion</i-sb>: <i-sb>Recursion</i-sb> can be placed on your Attack Pair; when the Attack Pair cycles to Discard 1, move <i-sb>Recursion</i-sb> on it to Discard 1 as well. When all cards in a Discard move to another location, <i-sb>Recursion</i-sb> in that Discard moves to the new location of the cards. <i-sb>Recursion</i-sb> moved to your Hand becomes depleted. <i-sb>Recursions</i-sb> in Discard Piles are considered to be in your supply (they can be spent and depleted)."
+   "text": "<i-sb>Recursion</i-sb>: <i-sb>Recursion</i-sb> can be placed on your Attack Pair; when the Attack Pair cycles to Discard 1, move <i-sb>Recursion</i-sb> on it to Discard 1 as well. When all cards in a Discard move to another location, <i-sb>Recursion</i-sb> in that Discard moves to the new location of the cards. <i-sb>Recursion</i-sb> moved to your Hand becomes depleted. <i-sb>Recursions</i-sb> in Discard Piles are considered to be in your supply <i>(they can be spent and depleted)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

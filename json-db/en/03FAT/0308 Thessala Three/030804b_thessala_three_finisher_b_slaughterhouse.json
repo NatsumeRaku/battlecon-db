@@ -18,7 +18,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Deplete all Trackers on a Trait. Gain its 4+ Tracker bonus (regardless of how many Trackers were depleted)",
-   "text": "<p-b>Reveal:</p-b> Deplete all <b>Trackers</b> on a <b>Trait</b>. Gain its <i-sb>4+ Tracker</i-sb> bonus (regardless of how many <b>Trackers</b> were depleted)."
+   "text": "<p-b>Reveal:</p-b> Deplete all <b>Trackers</b> on a <b>Trait</b>. Gain its <i-sb>4+ Tracker</i-sb> bonus <i>(regardless of how many <b>Trackers</b> were depleted)</i>."
   }
  ],
  "linked": {

@@ -23,7 +23,7 @@
    "timing": "Recycle",
    "condition": "this attack hit",
    "effect": "Activate an inactive Platform, then attach this card’s Foundation to it. Discard this Platform (it cycles normally). This Platform cannot be activated until it returns to your hand.",
-   "text": "<b>Recycle, this attack hit:</b> Activate an inactive <i>Platform</i>, then attach this card’s <i>Foundation</i> to it. Discard this <i>Platform</i> (it cycles normally). This <i>Platform</i> cannot be activated until it returns to your hand.",
+   "text": "<b>Recycle, this attack hit:</b> Activate an inactive <i>Platform</i>, then attach this card’s <i>Foundation</i> to it. Discard this <i>Platform</i> <i>(it cycles normally)</i>. This <i>Platform</i> cannot be activated until it returns to your hand.",
    "eid": "e41203e"
   }
  ],

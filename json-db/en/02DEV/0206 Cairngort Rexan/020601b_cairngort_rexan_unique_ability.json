@@ -25,7 +25,7 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "If no Curses were anted, regain a Curse. If you could not (due to having all Curses already), Chip 2",
-   "text": "<p-b>When</p-b> you are hit, if no <i-sb>Curses</i-sb> were anted, regain a <i-sb>Curse</i-sb>. If you could not (due to having all <i-sb>Curses</i-sb> already), <b>Chip 2</b>.",
+   "text": "<p-b>When</p-b> you are hit, if no <i-sb>Curses</i-sb> were anted, regain a <i-sb>Curse</i-sb>. If you could not <i>(due to having all <i-sb>Curses</i-sb> already)</i>, <b>Chip 2</b>.",
    "background": "Gray Bar"
   },
   {

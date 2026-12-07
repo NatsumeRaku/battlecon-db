@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "If this attack would deal damage, it inflicts that much Chip instead (after damage mitigation from Armor).",
-   "text": "If this attack would deal damage, it inflicts that much <b>Chip</b> instead (after damage mitigation from Armor).",
+   "text": "If this attack would deal damage, it inflicts that much <b>Chip</b> instead <i>(after damage mitigation from Armor)</i>.",
    "eid": "eba4ce7"
   }
  ],

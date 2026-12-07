@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "6 inactive Embellishments (3 Beginnings and 3 Endings). Embellishments in your supply are always hidden from Opponents",
-   "text": "<b>Setup:</b> You have 6 inactive Embellishments (3 Beginnings and 3 Endings). Embellishments in your supply are always hidden from Opponents."
+   "text": "<b>Setup:</b> You have 6 inactive Embellishments <i>(3 Beginnings and 3 Endings)</i>. Embellishments in your supply are always hidden from Opponents."
   },
   {
    "eid": "ed888be",

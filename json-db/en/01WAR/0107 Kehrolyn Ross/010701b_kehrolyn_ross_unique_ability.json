@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "After initial Discards are revealed, become the Morph listed on the Style in your Discard Pile 1 if it has a Morph. Otherwise, become Stable (in both cases, other Morphs remain inactive)",
-   "text": "<b>Setup:</b> After initial Discards are revealed, become the Morph listed on the Style in your Discard Pile 1 if it has a Morph. Otherwise, become Stable (in both cases, other Morphs remain inactive)."
+   "text": "<b>Setup:</b> After initial Discards are revealed, become the Morph listed on the Style in your Discard Pile 1 if it has a Morph. Otherwise, become Stable <i>(in both cases, other Morphs remain inactive)</i>."
   },
   {
    "eid": "edcfec4",

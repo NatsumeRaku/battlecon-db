@@ -11,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, the Opponent is Vulnerable.",
-   "text": "(Next beat, the Opponent is Vulnerable.)"
+   "text": "<i>(Next beat, the Opponent is Vulnerable.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

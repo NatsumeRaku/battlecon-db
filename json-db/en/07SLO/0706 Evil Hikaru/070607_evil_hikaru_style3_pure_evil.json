@@ -24,7 +24,7 @@
    "timing": "End",
    "condition": "Maximum Range greater than the Opponent",
    "effect": "Regain an Evil Element (ignore if their Range is X)",
-   "text": "<g-b>End, Maximum Range greater than the Opponent:</g-b> Regain an <i-sb>Evil Element</i-sb> (ignore if their Range is X)."
+   "text": "<g-b>End, Maximum Range greater than the Opponent:</g-b> Regain an <i-sb>Evil Element</i-sb> <i>(ignore if their Range is X)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

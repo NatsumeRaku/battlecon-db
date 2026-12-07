@@ -17,7 +17,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Spend a Consume to Pull 1 (flip it to its Rend side as you deplete it)",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend a <i-sb>Consume</i-sb> to Pull 1 (flip it to its <i-sb>Rend</i-sb> side as you deplete it).",
+   "text": "<bl-b>Before, Optional:</bl-b> Spend a <i-sb>Consume</i-sb> to Pull 1 <i>(flip it to its <i-sb>Rend</i-sb> side as you deplete it)</i>.",
    "optional": true
   },
   {

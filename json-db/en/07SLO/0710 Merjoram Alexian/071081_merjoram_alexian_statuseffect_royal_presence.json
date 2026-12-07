@@ -12,7 +12,7 @@
    "timing": "",
    "condition": "",
    "effect": "You have Armor 2 next beat.",
-   "text": "(You have Armor 2 next beat.)"
+   "text": "<i>(You have Armor 2 next beat.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

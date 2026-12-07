@@ -33,7 +33,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "(In Multiplayer, it is possible that Juto may provide multiple bonuses simultaneously.)",
-   "text": "(In Multiplayer, it is possible that <i-sb>Juto</i-sb> may provide multiple bonuses simultaneously.)"
+   "text": "<i>(In Multiplayer, it is possible that <i-sb>Juto</i-sb> may provide multiple bonuses simultaneously.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -18,7 +18,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Name a card. Then, activate a Fate in your Spread (do not perform its Flip Trigger). If the named card was activated, +3 Power. If you have 4 or less active Fates, repeat this triggered effect",
-   "text": "<bl-b>Before:</bl-b> Name a card. Then, activate a <i-sb>Fate</i-sb> in your Spread (do not perform its Flip Trigger). If the named card was activated, <i-sb>+3 Power</i-sb>. If you have 4 or less active <i-sb>Fates</i-sb>, repeat this triggered effect."
+   "text": "<bl-b>Before:</bl-b> Name a card. Then, activate a <i-sb>Fate</i-sb> in your Spread <i>(do not perform its Flip Trigger)</i>. If the named card was activated, <i-sb>+3 Power</i-sb>. If you have 4 or less active <i-sb>Fates</i-sb>, repeat this triggered effect."
   }
  ],
  "linked": {

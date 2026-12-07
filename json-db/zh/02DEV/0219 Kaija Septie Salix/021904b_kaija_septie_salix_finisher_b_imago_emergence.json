@@ -27,7 +27,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete all Insects. Place half the Insects depleted this way (round up) in your Discard 1",
-   "text": "<r-b>命中：</r-b>耗尽某一特性上的所有<i-sb>飞虫</i-sb>. 放置 <i-sb>飞虫</i-sb> 消耗 本 (<i>向上</i>) 在 你的 弃置 1."
+   "text": "<r-b>命中：</r-b>耗尽某一特性上的所有<i-sb>飞虫</i-sb>. 放置 <i-sb>飞虫</i-sb> 消耗 本 <i>(<i>向上</i>)</i> 在 你的 弃置 1."
   }
  ],
  "linked": {

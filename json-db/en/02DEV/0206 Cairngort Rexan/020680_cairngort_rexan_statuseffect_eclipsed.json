@@ -12,7 +12,7 @@
    "timing": "",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent's Styles have <b><i>+0 Range</i></b>, <b><i>+0 Power</i></b>, <b><i>+0 Priority</i></b>, and <b><i>+0 Guard</i></b> instead of their printed values.",
-   "text": "(For the rest of the duel, the Opponent's Styles have <b><i>+0 Range</i></b>, <b><i>+0 Power</i></b>, <b><i>+0 Priority</i></b>, and <b><i>+0 Guard</i></b> instead of their printed values.)"
+   "text": "<i>(For the rest of the duel, the Opponent's Styles have <b><i>+0 Range</i></b>, <b><i>+0 Power</i></b>, <b><i>+0 Priority</i></b>, and <b><i>+0 Guard</i></b> instead of their printed values.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

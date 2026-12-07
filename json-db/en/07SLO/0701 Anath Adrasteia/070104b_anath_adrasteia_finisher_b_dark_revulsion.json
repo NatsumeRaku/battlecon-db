@@ -18,14 +18,14 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1 and is not modified by any other effect, your Style or your Aspect.)",
-   "text": "(This attack's Range is 1 and is not modified by any other effect, your Style or your Aspect.)"
+   "text": "<i>(This attack's Range is 1 and is not modified by any other effect, your Style or your Aspect.)</i>"
   },
   {
    "eid": "e3907b6",
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent's Life cannot fall below 1 this beat. Push as far as possible (they still take full damage)",
-   "text": "<r-b>Hit:</r-b> The Opponent's Life cannot fall below 1 this beat. Push as far as possible (they still take full damage)."
+   "text": "<r-b>Hit:</r-b> The Opponent's Life cannot fall below 1 this beat. Push as far as possible <i>(they still take full damage)</i>."
   }
  ],
  "linked": {

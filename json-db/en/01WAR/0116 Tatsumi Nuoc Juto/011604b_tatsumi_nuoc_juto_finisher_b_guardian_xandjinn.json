@@ -18,7 +18,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Ignore Guard, Check Range from Juto (this attack does not hit if Juto is not in the arena)",
-   "text": "Ignore Guard, Check Range from <i-sb>Juto</i-sb> (this attack does not hit if <i-sb>Juto</i-sb> is not in the arena)."
+   "text": "Ignore Guard, Check Range from <i-sb>Juto</i-sb> <i>(this attack does not hit if <i-sb>Juto</i-sb> is not in the arena)</i>."
   },
   {
    "eid": "e5e2eb9",

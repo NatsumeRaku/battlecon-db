@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (opponents ignore your Guard and Armor)",
-   "text": "<i>Vulnerable</i> (opponents ignore your Guard and Armor)"
+   "text": "<i>Vulnerable</i> <i>(opponents ignore your Guard and Armor)</i>"
   },
   {
    "eid": "e495cfe",

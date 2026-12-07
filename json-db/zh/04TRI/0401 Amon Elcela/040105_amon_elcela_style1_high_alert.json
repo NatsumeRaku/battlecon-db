@@ -27,7 +27,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "+X Power, where X is your Danger Level value (0, 1, 2, or 3)",
-   "text": "<r-b>命中：</r-b><i-sb>+X 威力</i-sb>，X 为你的<i-sb>危险等级</i-sb>值<i><i>（0、1、2 或 3）</i></i>。"
+   "text": "<r-b>命中：</r-b><i-sb>+X 威力</i-sb>，X 为你的<i-sb>危险等级</i-sb>值<i>（0、1、2 或 3）</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

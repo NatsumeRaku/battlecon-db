@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Pull 3 (if you cannot pull all 3 spaces, do not pull at all)",
-   "text": "<g-b>开始：</g-b> 拉动 3 (<i>若你无法做到 拉动 所有 3 格， 执行 不 拉动 在 所有</i>)."
+   "text": "<g-b>开始：</g-b> 拉动 3 <i>(<i>若你无法做到 拉动 所有 3 格， 执行 不 拉动 在 所有</i>)</i>."
   },
   {
    "eid": "e250127",

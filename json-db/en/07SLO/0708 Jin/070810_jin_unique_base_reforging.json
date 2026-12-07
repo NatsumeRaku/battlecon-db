@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 1 If a Scouter would be withdrawn, instead it remains on the board (you still gain Armor)",
-   "text": "<b>Armor 1</b> If a <i-sb>Scouter</i-sb> would be withdrawn, instead it remains on the board (you still gain <i-sb>Armor</i-sb>)."
+   "text": "<b>Armor 1</b> If a <i-sb>Scouter</i-sb> would be withdrawn, instead it remains on the board <i>(you still gain <i-sb>Armor</i-sb>)</i>."
   },
   {
    "eid": "e6e50f0",

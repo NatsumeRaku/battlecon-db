@@ -18,7 +18,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat)",
-   "text": "<p-b>When</p-b> you are stunned, trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat).",
+   "text": "<p-b>When</p-b> you are stunned, trash all active Weapons. Then, activate a Weapon <i>(you can only be stunned once per beat)</i>.",
    "background": "Gray Bar"
   }
  ],

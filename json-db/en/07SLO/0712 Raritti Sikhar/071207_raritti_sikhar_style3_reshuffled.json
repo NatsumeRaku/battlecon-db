@@ -24,7 +24,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Activate Fates until you have 5 active Fates (do not perform their Flip Triggers)",
-   "text": "<bl-b>After:</bl-b> Activate <i-sb>Fates</i-sb> until you have 5 active <i-sb>Fates</i-sb> (do not perform their Flip Triggers)."
+   "text": "<bl-b>After:</bl-b> Activate <i-sb>Fates</i-sb> until you have 5 active <i-sb>Fates</i-sb> <i>(do not perform their Flip Triggers)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

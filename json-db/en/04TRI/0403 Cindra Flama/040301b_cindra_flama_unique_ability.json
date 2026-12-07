@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "You are Human. Trash all Phoenix styles (Styles with red border)",
-   "text": "<b>Setup:</b> You are Human. Trash all Phoenix styles (Styles with red border)."
+   "text": "<b>Setup:</b> You are Human. Trash all Phoenix styles <i>(Styles with red border)</i>."
   },
   {
    "eid": "eaa68c4",

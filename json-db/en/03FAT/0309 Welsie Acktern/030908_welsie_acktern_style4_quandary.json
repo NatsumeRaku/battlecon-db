@@ -17,7 +17,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete any 1~4 Recursion (from this attack or your Discard Piles) for +1 Power each",
-   "text": "<r-b>Hit, Optional:</r-b> Deplete any <i-sb>1~4 Recursion</i-sb> (from this attack or your Discard Piles) for <i-sb>+1 Power</i-sb> each.",
+   "text": "<r-b>Hit, Optional:</r-b> Deplete any <i-sb>1~4 Recursion</i-sb> <i>(from this attack or your Discard Piles)</i> for <i-sb>+1 Power</i-sb> each.",
    "optional": true
   },
   {

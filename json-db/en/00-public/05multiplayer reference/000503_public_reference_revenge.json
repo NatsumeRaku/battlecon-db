@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Each surviving team member has +1 Power, +0<initiative> Priority (a tiebreaker) on all attacks.",
-   "text": "Each surviving team member has +1 Power, +0<initiative> Priority (a tiebreaker) on all attacks."
+   "text": "Each surviving team member has +1 Power, +0<initiative> Priority <i>(a tiebreaker)</i> on all attacks."
   }
  ],
  "source": "Official Card (TTS Mod)"

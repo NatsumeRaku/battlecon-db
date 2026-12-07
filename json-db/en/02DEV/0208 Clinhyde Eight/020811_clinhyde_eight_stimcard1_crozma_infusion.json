@@ -14,7 +14,7 @@
    "timing": "Rush",
    "condition": "",
    "effect": "+1 Power (in addition to the +1 this active card already provides)",
-   "text": "<b>Rush:</b> <i-sb>+1 Power</i-sb> (in addition to the <i-sb>+1</i-sb> this active card already provides)."
+   "text": "<b>Rush:</b> <i-sb>+1 Power</i-sb> <i>(in addition to the <i-sb>+1</i-sb> this active card already provides)</i>."
   },
   {
    "eid": "ef25e38",

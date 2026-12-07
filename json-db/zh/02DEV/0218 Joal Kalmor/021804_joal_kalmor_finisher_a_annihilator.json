@@ -20,7 +20,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Choose 3 Bases from your hand. This attack gains all triggers and the combined Power of all 3 Bases. (If you choose a Base with Power N/A, your whole attack's Power becomes N/A)",
-   "text": "<g-b>开始：</g-b> 选择 3 招式 从你的手牌中. 本 攻击 获得 所有 与 威力 的 所有 3 招式. (<i>若 你 选择 1 个 招式 与 威力 /1 个， 你的 攻击' 威力 变为 /1 个</i>）"
+   "text": "<g-b>开始：</g-b> 选择 3 招式 从你的手牌中. 本 攻击 获得 所有 与 威力 的 所有 3 招式. <i>(<i>若 你 选择 1 个 招式 与 威力 /1 个， 你的 攻击' 威力 变为 /1 个</i>）</i>"
   }
  ],
  "linked": {

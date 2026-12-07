@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Frostflow (+2 Power and Armor 2)",
-   "text": "<o-b>Limited Ante:</o-b> Use a <i-sb>Frostflow</i-sb> (<i-sb>+2 Power</i-sb> and <b>Armor 2</b>).",
+   "text": "<o-b>Limited Ante:</o-b> Use a <i-sb>Frostflow</i-sb> <i>(<i-sb>+2 Power</i-sb> and <b>Armor 2</b>)</i>.",
    "background": "Orange Bar"
   }
  ],

@@ -24,7 +24,7 @@
    "timing": "Reveal",
    "condition": "Perplexed",
    "effect": "Your Priority penalties become bonuses instead (all -X Priority becomes +X Priority)",
-   "text": "<gy-b>Reveal, <i-sb>Perplexed</i-sb>:</gy-b> Your Priority penalties become bonuses instead (all <i-sb>-X Priority</i-sb> becomes <i-sb>+X Priority</i-sb>)."
+   "text": "<gy-b>Reveal, <i-sb>Perplexed</i-sb>:</gy-b> Your Priority penalties become bonuses instead <i>(all <i-sb>-X Priority</i-sb> becomes <i-sb>+X Priority</i-sb>)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

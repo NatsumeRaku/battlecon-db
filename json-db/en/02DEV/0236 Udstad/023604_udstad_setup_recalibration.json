@@ -18,7 +18,7 @@
    "timing": "Ante",
    "condition": "Limited",
    "effect": "Trash 1 Force to deactivate a Platform, activate a different Platform, and move any attached Foundation from the old Platform to the new one. All Bonuses and Penalties on the old attack are applied to the new one (other effects no longer apply).",
-   "text": "<o-b>Ante:</o-b> Trash 1 <i-sb>Force</i-sb> to deactivate a <i>Platform</i>, activate a different <i>Platform</i>, and move any attached <i>Foundation</i> from the old <i>Platform</i> to the new one. All Bonuses and Penalties on the old attack are applied to the new one (other effects no longer apply).",
+   "text": "<o-b>Ante:</o-b> Trash 1 <i-sb>Force</i-sb> to deactivate a <i>Platform</i>, activate a different <i>Platform</i>, and move any attached <i>Foundation</i> from the old <i>Platform</i> to the new one. All Bonuses and Penalties on the old attack are applied to the new one <i>(other effects no longer apply)</i>.",
    "eid": "e7eab58"
   },
   {

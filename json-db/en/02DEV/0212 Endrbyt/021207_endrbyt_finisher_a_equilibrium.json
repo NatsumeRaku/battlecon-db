@@ -25,7 +25,7 @@
    "timing": "Damage",
    "condition": "",
    "effect": "The Opponent's life becomes equal to your life (after damage is dealt)",
-   "text": "<r-b>Damage:</r-b> The Opponent's life becomes equal to your life (after damage is dealt)."
+   "text": "<r-b>Damage:</r-b> The Opponent's life becomes equal to your life <i>(after damage is dealt)</i>."
   }
  ],
  "linked": {

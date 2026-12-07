@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Wings (Close or Retreat 1 immediately. +1 Priority during the beat)",
-   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Wings</i-sb> (Close or Retreat 1 immediately. <i-sb>+1 Priority</i-sb> during the beat).",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Wings</i-sb> <i>(Close or Retreat 1 immediately. <i-sb>+1 Priority</i-sb> during the beat)</i>.",
    "background": "Orange Bar"
   },
   {

@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend any amount of Time for no effect (your Unique Ability's triggers are affected by how much Time is spent using this ante)",
-   "text": "<o-b>Limited Ante:</o-b> Spend any amount of <i-sb>Time</i-sb> for no effect (your Unique Ability's triggers are affected by how much <i-sb>Time</i-sb> is spent using this ante).",
+   "text": "<o-b>Limited Ante:</o-b> Spend any amount of <i-sb>Time</i-sb> for no effect <i>(your Unique Ability's triggers are affected by how much <i-sb>Time</i-sb> is spent using this ante)</i>.",
    "background": "Orange Bar"
   },
   {

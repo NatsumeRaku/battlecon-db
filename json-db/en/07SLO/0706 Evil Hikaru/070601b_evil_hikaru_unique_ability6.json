@@ -26,7 +26,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: -2 Guard (treat negative Guard as 0). Evil Wind: -1 Priority. Evil Fire: -1 Power",
-   "text": "<i-sb>Evil Water</i-sb>: Gain \"Start: Advance 1.\" <i-sb>Evil Earth</i-sb>: <i-sb>-2 Guard</i-sb> (treat negative Guard as 0). <i-sb>Evil Wind</i-sb>: <i-sb>-1 Priority</i-sb>. <i-sb>Evil Fire</i-sb>: <i-sb>-1 Power</i-sb>."
+   "text": "<i-sb>Evil Water</i-sb>: Gain \"Start: Advance 1.\" <i-sb>Evil Earth</i-sb>: <i-sb>-2 Guard</i-sb> <i>(treat negative Guard as 0)</i>. <i-sb>Evil Wind</i-sb>: <i-sb>-1 Priority</i-sb>. <i-sb>Evil Fire</i-sb>: <i-sb>-1 Power</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -25,7 +25,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Chip 2 per inactive Wish. Activate all Wishes (flip them to the active side, they are not Granted)",
-   "text": "<bl-b>After:</bl-b> <b>Chip 2</b> per inactive <i-sb>Wish</i-sb>. Activate all <i-sb>Wishes</i-sb> (flip them to the active side, they are not <i-sb>Granted</i-sb>)."
+   "text": "<bl-b>After:</bl-b> <b>Chip 2</b> per inactive <i-sb>Wish</i-sb>. Activate all <i-sb>Wishes</i-sb> <i>(flip them to the active side, they are not <i-sb>Granted</i-sb>)</i>."
   }
  ],
  "linked": {

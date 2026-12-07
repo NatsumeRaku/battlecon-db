@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "(Use this card as a bluff. It has no effects.)",
-   "text": "(<i>Use this card as a bluff. It has no effects.</i>)"
+   "text": "<i>(<i>Use this card as a bluff. It has no effects.</i>)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

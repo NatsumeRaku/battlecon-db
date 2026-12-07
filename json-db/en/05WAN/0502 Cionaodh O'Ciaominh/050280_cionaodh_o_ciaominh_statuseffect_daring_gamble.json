@@ -15,7 +15,7 @@
    "timing": "",
    "condition": "",
    "effect": "If you reveal the named Style next beat, you have +2 Power and +1 Priority",
-   "text": "(If you reveal the named Style next beat, you have +2 Power and +1 Priority)"
+   "text": "<i>(If you reveal the named Style next beat, you have +2 Power and +1 Priority)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

@@ -18,7 +18,7 @@
    "timing": "Ante",
    "condition": "Limited",
    "effect": "Spend 1 Force to deactivate a Platform, activate a different Platform, and move any attached Foundation from the old Platform to the new one. All Bonuses and Penalties on the old Platform are applied to the new one (other effects no longer apply).",
-   "text": "<o-b>Ante:</o-b> Spend 1 <i-sb>Force</i-sb> to deactivate a <i>Platform</i>, activate a different <i>Platform</i>, and move any attached <i>Foundation</i> from the old <i>Platform</i> to the new one. All Bonuses and Penalties on the old <i>Platform</i> are applied to the new one (other effects no longer apply)."
+   "text": "<o-b>Ante:</o-b> Spend 1 <i-sb>Force</i-sb> to deactivate a <i>Platform</i>, activate a different <i>Platform</i>, and move any attached <i>Foundation</i> from the old <i>Platform</i> to the new one. All Bonuses and Penalties on the old <i>Platform</i> are applied to the new one <i>(other effects no longer apply)</i>."
   },
   {
    "eid": "ea22f1b",
@@ -32,7 +32,7 @@
    "timing": "",
    "condition": "",
    "effect": "Spaces behind Burman are considered occupied and cannot be entered by opposing fighters (Burman only occupies the space his standup is in). Burman can enter these spaces.",
-   "text": "Spaces behind Burman are considered occupied and cannot be entered by opposing fighters (Burman only occupies the space his standup is in). Burman can enter these spaces."
+   "text": "Spaces behind Burman are considered occupied and cannot be entered by opposing fighters <i>(Burman only occupies the space his standup is in)</i>. Burman can enter these spaces."
   },
   {
    "eid": "e780821",

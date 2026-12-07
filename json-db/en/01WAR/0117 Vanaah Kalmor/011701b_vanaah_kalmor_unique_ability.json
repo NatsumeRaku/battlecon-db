@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Divinity (+2 Power, +2 Priority)",
-   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Divinity</i-sb> (<i-sb>+2 Power</i-sb>, <i-sb>+2 Priority</i-sb>).",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Divinity</i-sb> <i>(<i-sb>+2 Power</i-sb>, <i-sb>+2 Priority</i-sb>)</i>.",
    "background": "Orange Bar"
   },
   {

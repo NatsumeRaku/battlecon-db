@@ -17,7 +17,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Use an Element. (Deplete the token, gain its innate effects.)",
-   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Element</i-sb>. (Deplete the token, gain its innate effects.)",
+   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Element</i-sb>. <i>(Deplete the token, gain its innate effects.)</i>",
    "optional": true
   }
  ],

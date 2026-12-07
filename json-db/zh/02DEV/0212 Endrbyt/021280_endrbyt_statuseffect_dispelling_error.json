@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.",
-   "text": "<i><i>（下回合，防止对手所有开始、前置、命中、伤害与后置触发。）</i></i>"
+   "text": "<i>（下回合，防止对手所有开始、前置、命中、伤害与后置触发。）</i>"
   }
  ],
  "source": "Official Card (Scan)",

@@ -17,7 +17,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Raise your Danger Level by activating the next one in sequence (White → Green → Yellow → Red)",
-   "text": "<g-b>Start, Optional:</g-b> Raise your <i-sb>Danger Level</i-sb> by activating the next one in sequence (White → Green → Yellow → Red).",
+   "text": "<g-b>Start, Optional:</g-b> Raise your <i-sb>Danger Level</i-sb> by activating the next one in sequence <i>(White → Green → Yellow → Red)</i>.",
    "optional": true
   },
   {

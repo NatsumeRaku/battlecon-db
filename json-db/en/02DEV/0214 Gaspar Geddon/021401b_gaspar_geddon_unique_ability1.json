@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Place the Clone in the furthest space in the arena. Duplicated is inactive. (Gaspar's kit does not include a Dodge Base.)",
-   "text": "<b>Setup:</b> Place the <i-sb>Clone</i-sb> in the furthest space in the arena. Duplicated is inactive. (Gaspar's kit does not include a Dodge Base.)"
+   "text": "<b>Setup:</b> Place the <i-sb>Clone</i-sb> in the furthest space in the arena. Duplicated is inactive. <i>(Gaspar's kit does not include a Dodge Base.)</i>"
   },
   {
    "eid": "e934911",

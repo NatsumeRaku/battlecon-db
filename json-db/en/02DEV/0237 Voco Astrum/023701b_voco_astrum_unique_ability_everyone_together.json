@@ -18,7 +18,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "(Each space can contain only one Zombie.)",
-   "text": "(Each space can contain only one <i-sb>Zombie</i-sb>.)"
+   "text": "<i>(Each space can contain only one <i-sb>Zombie</i-sb>.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

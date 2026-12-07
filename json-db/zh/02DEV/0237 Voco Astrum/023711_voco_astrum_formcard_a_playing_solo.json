@@ -21,7 +21,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Place a Zombie in each space in your attack's Range that doesn't contain one. (Range is only counted towards the Opponent)",
-   "text": "<bl-b>后置：</bl-b>将<i-sb>1 丧尸</i-sb> 在 每 格 在 你的 攻击' 距离 该 1. (距离 朝 对手)"
+   "text": "<bl-b>后置：</bl-b>将<i-sb>1 丧尸</i-sb> 在 每 格 在 你的 攻击' 距离 该 1. <i>(距离 朝 对手)</i>"
   }
  ],
  "linked": {

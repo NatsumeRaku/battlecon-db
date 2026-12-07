@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Mirror (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing Mirror)",
-   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Mirror</i-sb> (gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing <i-sb>Mirror</i-sb>).",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Mirror</i-sb> <i>(gain all bonuses and penalties to Range, Power, Priority, and Guard that are currently applied to the Opponent. Do not gain bonuses and penalties that are applied after anteing <i-sb>Mirror</i-sb>)</i>.",
    "background": "Orange Bar"
   },
   {

@@ -17,7 +17,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent is Vulnerable next beat (ignore their Guard and Armor)",
-   "text": "<r-b>Hit:</r-b> The Opponent is <i-sb>Vulnerable</i-sb> next beat (ignore their Guard and Armor)."
+   "text": "<r-b>Hit:</r-b> The Opponent is <i-sb>Vulnerable</i-sb> next beat <i>(ignore their Guard and Armor)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

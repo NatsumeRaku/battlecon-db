@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Select an inactive Draw then deactivate your current Draw. Activate the selected Draw when you reveal your Attack Pair (keep it hidden until then)",
-   "text": "<o-b>Limited Ante:</o-b> Select an inactive Draw then deactivate your current Draw. Activate the selected Draw when you reveal your Attack Pair (keep it hidden until then).",
+   "text": "<o-b>Limited Ante:</o-b> Select an inactive Draw then deactivate your current Draw. Activate the selected Draw when you reveal your Attack Pair <i>(keep it hidden until then)</i>.",
    "background": "Orange Bar"
   },
   {
@@ -34,7 +34,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "When you are stunned, you must spend life and/or trash Force equal to your Draw (you may be forced to spend your last life in this way)",
-   "text": "<p-b>When</p-b> you are stunned, you must spend life and/or trash Force equal to your Draw (you may be forced to spend your last life in this way).",
+   "text": "<p-b>When</p-b> you are stunned, you must spend life and/or trash Force equal to your Draw <i>(you may be forced to spend your last life in this way)</i>.",
    "background": "Gray Bar"
   }
  ],

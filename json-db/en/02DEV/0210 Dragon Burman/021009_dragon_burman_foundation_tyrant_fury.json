@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "Unbreakable (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
-   "text": "<b>Unbreakable</b> (this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers).",
+   "text": "<b>Unbreakable</b> <i>(this attack is no longer stunned and cannot be stunned. Do not perform Break Triggers)</i>.",
    "eid": "e09f597"
   }
  ],

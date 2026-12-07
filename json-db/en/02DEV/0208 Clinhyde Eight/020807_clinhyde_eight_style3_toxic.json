@@ -17,7 +17,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Double the stats on active Stims (not their Rush effects)",
-   "text": "<gy-b>Reveal:</gy-b> Double the stats on active <i-sb>Stims</i-sb> (not their Rush effects)."
+   "text": "<gy-b>Reveal:</gy-b> Double the stats on active <i-sb>Stims</i-sb> <i>(not their Rush effects)</i>."
   },
   {
    "eid": "ef92b69",

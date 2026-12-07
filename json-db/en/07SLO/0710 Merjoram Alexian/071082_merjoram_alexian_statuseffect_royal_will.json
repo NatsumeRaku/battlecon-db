@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "You have +1 Power next beat.",
-   "text": "(You have +1 Power next beat.)"
+   "text": "<i>(You have +1 Power next beat.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

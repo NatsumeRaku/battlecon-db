@@ -18,7 +18,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 2, Targets inflict Chip 2 (instead of the usual Chip 1)",
-   "text": "<b>Armor 2</b>, <i-sb>Targets</i-sb> inflict <b>Chip 2</b> (instead of the usual <b>Chip 1</b>)."
+   "text": "<b>Armor 2</b>, <i-sb>Targets</i-sb> inflict <b>Chip 2</b> <i>(instead of the usual <b>Chip 1</b>)</i>."
   },
   {
    "eid": "e6fefbc",

@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Are Tranquil (other Paradigms remain inactive). Gate Opened is inactive",
-   "text": "<b>Setup:</b> You are Tranquil (other Paradigms remain inactive). <i-sb>Gate</i-sb> Opened is inactive."
+   "text": "<b>Setup:</b> You are Tranquil <i>(other Paradigms remain inactive)</i>. <i-sb>Gate</i-sb> Opened is inactive."
   },
   {
    "eid": "e3c0b68",

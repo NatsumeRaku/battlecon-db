@@ -17,14 +17,14 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 2~4 and is not modified by any other effect, your Style, or your Weapon)",
-   "text": "(This attack's Range is 2~4 and is not modified by any other effect, your Style, or your <i-sb>Weapon</i-sb>)"
+   "text": "<i>(This attack's Range is 2~4 and is not modified by any other effect, your Style, or your <i-sb>Weapon</i-sb>)</i>"
   },
   {
    "eid": "e052563",
    "timing": "After",
    "condition": "",
    "effect": "Are stunned (you can only be stunned once per beat)",
-   "text": "<bl-b>After:</bl-b> You are stunned (you can only be stunned once per beat)."
+   "text": "<bl-b>After:</bl-b> You are stunned <i>(you can only be stunned once per beat)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

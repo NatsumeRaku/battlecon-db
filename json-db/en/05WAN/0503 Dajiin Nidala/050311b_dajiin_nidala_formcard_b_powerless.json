@@ -11,7 +11,7 @@
    "timing": "",
    "condition": "",
    "effect": "(The opponent cannot ante Wishes.)",
-   "text": "(<i>The opponent cannot ante Wishes.</i>)"
+   "text": "<i>(<i>The opponent cannot ante Wishes.</i>)</i>"
   },
   {
    "eid": "e51ad3e",

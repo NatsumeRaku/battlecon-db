@@ -14,7 +14,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "(You have a tiebreaker.)",
-   "text": "(You have a tiebreaker.)"
+   "text": "<i>(You have a tiebreaker.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

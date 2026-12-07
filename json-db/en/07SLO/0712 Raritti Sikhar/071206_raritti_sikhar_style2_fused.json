@@ -24,7 +24,7 @@
    "timing": "End",
    "condition": "this attack hit, 4 or fewer active Fates",
    "effect": "Activate a Fate (do not perform its Flip Trigger)",
-   "text": "<g-b>End, this attack hit, 4 or fewer active <i-sb>Fates</i-sb>, Optional:</g-b> Activate a <i-sb>Fate</i-sb> (do not perform its Flip Trigger).",
+   "text": "<g-b>End, this attack hit, 4 or fewer active <i-sb>Fates</i-sb>, Optional:</g-b> Activate a <i-sb>Fate</i-sb> <i>(do not perform its Flip Trigger)</i>.",
    "optional": true
   }
  ],

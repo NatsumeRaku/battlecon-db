@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Put the Projection in your supply (it is not on the arena)",
-   "text": "<b>Setup:</b> Put the <i-sb>Projection</i-sb> in your supply (it is not on the arena)."
+   "text": "<b>Setup:</b> Put the <i-sb>Projection</i-sb> in your supply <i>(it is not on the arena)</i>."
   },
   {
    "eid": "ef9f97c",
@@ -26,7 +26,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Projection X: Place the Projection on a space at Range X (in either direction)",
-   "text": "<i-sb>Projection</i-sb> X: Place the <i-sb>Projection</i-sb> on a space at Range X (in either direction)."
+   "text": "<i-sb>Projection</i-sb> X: Place the <i-sb>Projection</i-sb> on a space at Range X <i>(in either direction)</i>."
   }
  ],
  "source": "Pending Verification"

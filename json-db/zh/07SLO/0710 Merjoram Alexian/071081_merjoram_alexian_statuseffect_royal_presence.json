@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "You have Armor 2 next beat.",
-   "text": "<i><i>（下回合你获得护甲 2。）</i></i>"
+   "text": "<i>（下回合你获得护甲 2。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

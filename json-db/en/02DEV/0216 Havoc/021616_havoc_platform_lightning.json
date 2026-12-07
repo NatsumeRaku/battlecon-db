@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack’s Range is 3~6 and is not modified by any other effect or your Platform.) Opponents who have moved during this beat avoid this attack.",
-   "text": "(This attack’s Range is 3~6 and is not modified by any other effect or your <i>Platform</i>.) Opponents who have moved during this beat avoid this attack.",
+   "text": "<i>(This attack’s Range is 3~6 and is not modified by any other effect or your <i>Platform</i>.)</i> Opponents who have moved during this beat avoid this attack.",
    "eid": "e6faf06"
   }
  ],

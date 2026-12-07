@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Spellbreaker (Return set Styles to a players' hand. In this case, fighters will execute only their Bases, and any effects that would care about a Style's stats see them as +0)",
-   "text": "<o-b>Limited Ante:</o-b> Use a <i-sb>Spellbreaker</i-sb> (Return set Styles to a players' hand. In this case, fighters will execute only their Bases, and any effects that would care about a Style's stats see them as +0).",
+   "text": "<o-b>Limited Ante:</o-b> Use a <i-sb>Spellbreaker</i-sb> <i>(Return set Styles to a players' hand. In this case, fighters will execute only their Bases, and any effects that would care about a Style's stats see them as +0)</i>.",
    "background": "Orange Bar"
   }
  ],

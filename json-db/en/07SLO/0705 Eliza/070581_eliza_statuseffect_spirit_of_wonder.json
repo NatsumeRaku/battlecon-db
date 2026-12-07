@@ -13,7 +13,7 @@
    "timing": "",
    "condition": "",
    "effect": "You have +2 Priority next beat.",
-   "text": "(You have +2 Priority next beat.)"
+   "text": "<i>(You have +2 Priority next beat.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

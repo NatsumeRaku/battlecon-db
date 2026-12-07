@@ -17,7 +17,7 @@
    "timing": "Start",
    "condition": "Blade anted",
    "effect": "Avoid attacks at Ranges outside this attack's Range (ignore if your Range is N/A)",
-   "text": "<g-b>Start, <i-sb>Blade</i-sb> anted:</g-b> Avoid attacks at Ranges outside this attack's Range (ignore if your Range is N/A)."
+   "text": "<g-b>Start, <i-sb>Blade</i-sb> anted:</g-b> Avoid attacks at Ranges outside this attack's Range <i>(ignore if your Range is N/A)</i>."
   },
   {
    "eid": "eedc01e",

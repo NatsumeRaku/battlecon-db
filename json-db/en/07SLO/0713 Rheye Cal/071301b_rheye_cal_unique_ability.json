@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "8 Talisman Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, Talismans are considered Markers)",
-   "text": "<b>Setup:</b> You have <i-sb>8 Talisman</i-sb> Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, <i-sb>Talismans</i-sb> are considered Markers)."
+   "text": "<b>Setup:</b> You have <i-sb>8 Talisman</i-sb> Markers <i>(2 each of Retribution, Silence, Chains, and Might)</i> in your supply. <i>(Though they take the form of small cards, <i-sb>Talismans</i-sb> are considered Markers)</i>."
   },
   {
    "eid": "e0971b1",

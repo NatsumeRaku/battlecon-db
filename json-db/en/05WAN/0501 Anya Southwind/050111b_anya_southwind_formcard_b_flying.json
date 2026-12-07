@@ -19,14 +19,14 @@
    "timing": "",
    "condition": "",
    "effect": "The opponent has -1 Maximum Range (maximum range cannot be reduced below minimum range)",
-   "text": "The opponent has <b>-1 Maximum Range</b> (maximum range cannot be reduced below minimum range)."
+   "text": "The opponent has <b>-1 Maximum Range</b> <i>(maximum range cannot be reduced below minimum range)</i>."
   },
   {
    "eid": "e144dee",
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (opponents ignore your Guard and Armor)",
-   "text": "<b>Vulnerable</b> (opponents ignore your Guard and Armor)."
+   "text": "<b>Vulnerable</b> <i>(opponents ignore your Guard and Armor)</i>."
   }
  ],
  "linked": {

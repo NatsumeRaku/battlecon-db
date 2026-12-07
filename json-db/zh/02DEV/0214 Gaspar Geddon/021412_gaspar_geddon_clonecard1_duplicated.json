@@ -25,7 +25,7 @@
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (any damage taken by Clone will stun it, unless it has Stun Immunity)",
-   "text": "<b>脆弱</b>（<i-sb>克隆</i-sb>受到的任何伤害都会使其眩晕，除非它拥有<b>眩晕免疫</b>）"
+   "text": "<b>脆弱</b><i>（<i-sb>克隆</i-sb>受到的任何伤害都会使其眩晕，除非它拥有<b>眩晕免疫</b>）</i>"
   },
   {
    "eid": "efd2a2d",

@@ -24,7 +24,7 @@
    "timing": "Whenever",
    "condition": "the Opponent Advances or Retreats",
    "effect": "Chip 1 (regardless of how many spaces moved)",
-   "text": "<p-b>When</p-b> the Opponent Advances or Retreats, <i-sb>Chip 1</i-sb> (regardless of how many spaces moved)."
+   "text": "<p-b>When</p-b> the Opponent Advances or Retreats, <i-sb>Chip 1</i-sb> <i>(regardless of how many spaces moved)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

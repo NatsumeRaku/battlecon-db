@@ -17,7 +17,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Base",
-   "text": "<r-b>Hit:</r-b> The Opponent discards a <i-sb>Base</i-sb>. (<i>The discarded <i-sb>Base</i-sb> cycles with their current attack pair during recycle.</i>)"
+   "text": "<r-b>Hit:</r-b> The Opponent discards a <i-sb>Base</i-sb>. <i>(<i>The discarded <i-sb>Base</i-sb> cycles with their current attack pair during recycle.</i>)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

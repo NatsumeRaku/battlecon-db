@@ -17,7 +17,7 @@
    "timing": "Whenever",
    "condition": "you take damage",
    "effect": "+1 Power per damage taken (max 5)",
-   "text": "<p-b>Whenever</p-b> you take damage, <i-sb>+1 Power</i-sb> per damage taken (<i>max 5</i>).",
+   "text": "<p-b>Whenever</p-b> you take damage, <i-sb>+1 Power</i-sb> per damage taken <i>(<i>max 5</i>)</i>.",
    "background": "Gray Bar"
   },
   {

@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "X is all spaces between you and the Shadow (but not the Shadow's space)",
-   "text": "X is all spaces between you and the <i-sb>Shadow</i-sb> (but not the <i-sb>Shadow</i-sb>'s space)."
+   "text": "X is all spaces between you and the <i-sb>Shadow</i-sb> <i>(but not the <i-sb>Shadow</i-sb>'s space)</i>."
   },
   {
    "eid": "e329cc4",

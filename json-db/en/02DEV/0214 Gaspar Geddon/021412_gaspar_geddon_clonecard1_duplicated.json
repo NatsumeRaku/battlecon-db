@@ -23,7 +23,7 @@
    "timing": "",
    "condition": "",
    "effect": "Vulnerable (any damage taken by Clone will stun it, unless it has Stun Immunity)",
-   "text": "<b>Vulnerable</b> (any damage taken by <i-sb>Clone</i-sb> will stun it, unless it has <b>Stun Immunity</b>)"
+   "text": "<b>Vulnerable</b> <i>(any damage taken by <i-sb>Clone</i-sb> will stun it, unless it has <b>Stun Immunity</b>)</i>"
   },
   {
    "eid": "efd2a2d",

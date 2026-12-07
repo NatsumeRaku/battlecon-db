@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Put the Gate in your supply (it is not on the arena)",
-   "text": "<b>Setup:</b> Put the <i-sb>Gate</i-sb> in your supply (it is not on the arena)."
+   "text": "<b>Setup:</b> Put the <i-sb>Gate</i-sb> in your supply <i>(it is not on the arena)</i>."
   },
   {
    "eid": "e9de45f",

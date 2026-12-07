@@ -32,7 +32,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Activate Code Yellow (Lvl 2)",
-   "text": "<g-b>End:</g-b> Activate <i-sb>Code Yellow</i-sb> (Lvl 2)."
+   "text": "<g-b>End:</g-b> Activate <i-sb>Code Yellow</i-sb> <i>(Lvl 2)</i>."
   }
  ],
  "linked": {

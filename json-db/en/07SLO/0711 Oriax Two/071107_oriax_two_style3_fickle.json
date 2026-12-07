@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor Vulnerable (Opponents ignore your Guard and Armor)",
-   "text": "<i-sb>Ignore Guard, Ignore Armor</i-sb> <i-sb>Vulnerable</i-sb> (Opponents ignore your Guard and Armor)"
+   "text": "<i-sb>Ignore Guard, Ignore Armor</i-sb> <i-sb>Vulnerable</i-sb> <i>(Opponents ignore your Guard and Armor)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "If you reveal the named Style next beat, you have +2 Power and +1 Priority",
-   "text": "<i><i>（若你下回合展示指定风格，你获得 +2 威力和 +1 速度。）</i></i>"
+   "text": "<i>（若你下回合展示指定风格，你获得 +2 威力和 +1 速度。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

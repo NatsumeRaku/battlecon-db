@@ -18,7 +18,7 @@
    "timing": "",
    "condition": "",
    "effect": "Set: Choose and set Platforms up to the number of opposing fighters plus one (they are set face-down). Do not set Foundations.",
-   "text": "<b>Set:</b> Choose and set <i>Platforms</i> up to the number of opposing fighters plus one (they are set face-down). Do not set <i>Foundations</i>.",
+   "text": "<b>Set:</b> Choose and set <i>Platforms</i> up to the number of opposing fighters plus one <i>(they are set face-down)</i>. Do not set <i>Foundations</i>.",
    "eid": "e6dce89"
   },
   {
@@ -32,7 +32,7 @@
    "timing": "Whenever",
    "condition": "a Platform comes up in turn in priority order",
    "effect": "When a Platform in turn in priority order comes up, you may trash Force equal to a Foundation’s cost to attach it from your hand to that Platform, then perform that attack (the Foundation remains attached to the Platform and cycles normally). Otherwise, gain 2 Force and return the Platform to your hand.",
-   "text": "<p-b>Whenever</p-b> a <i>Platform</i> in turn in priority order comes up, you may trash <i-sb>Force</i-sb> equal to a <i>Foundation</i>’s cost to attach it from your hand to that <i>Platform</i>, then perform that attack (the <i>Foundation</i> remains attached to the <i>Platform</i> and cycles normally). Otherwise, gain 2 <i-sb>Force</i-sb> and return the <i>Platform</i> to your hand.",
+   "text": "<p-b>Whenever</p-b> a <i>Platform</i> in turn in priority order comes up, you may trash <i-sb>Force</i-sb> equal to a <i>Foundation</i>’s cost to attach it from your hand to that <i>Platform</i>, then perform that attack <i>(the <i>Foundation</i> remains attached to the <i>Platform</i> and cycles normally)</i>. Otherwise, gain 2 <i-sb>Force</i-sb> and return the <i>Platform</i> to your hand.",
    "eid": "eb61f91"
   },
   {
@@ -46,7 +46,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Pickup all of your attacks (Platform and Foundation pairs) that were not broken.",
-   "text": "<b>Recycle:</b> Pickup all of your attacks (<i>Platform</i> and <i>Foundation</i> pairs) that were not broken.",
+   "text": "<b>Recycle:</b> Pickup all of your attacks <i>(<i>Platform</i> and <i>Foundation</i> pairs)</i> that were not broken.",
    "eid": "ebd1ef5"
   },
   {

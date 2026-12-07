@@ -12,7 +12,7 @@
    "timing": "",
    "condition": "",
    "effect": "The Opponent cannot move next beat.",
-   "text": "(The Opponent cannot move next beat.)"
+   "text": "<i>(The Opponent cannot move next beat.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

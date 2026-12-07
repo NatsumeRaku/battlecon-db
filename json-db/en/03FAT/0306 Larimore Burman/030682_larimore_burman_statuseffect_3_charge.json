@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "You cannot Advance, Retreat, Push, or Pull.",
-   "text": "(You cannot Advance, Retreat, Push, or Pull.)"
+   "text": "<i>(You cannot Advance, Retreat, Push, or Pull.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

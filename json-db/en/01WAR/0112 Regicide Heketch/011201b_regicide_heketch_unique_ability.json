@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Shadowstep (+3 Priority. Teleport to any space adjacent to the Opponent)",
-   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Shadowstep</i-sb> (<i-sb>+3 Priority</i-sb>. Teleport to any space adjacent to the Opponent).",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Shadowstep</i-sb> <i>(<i-sb>+3 Priority</i-sb>. Teleport to any space adjacent to the Opponent)</i>.",
    "background": "Orange Bar"
   },
   {

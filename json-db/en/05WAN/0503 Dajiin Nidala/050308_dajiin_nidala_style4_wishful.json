@@ -17,7 +17,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Activate a Wish (flip it back to its active side, it is not Granted)",
-   "text": "<r-b>Hit:</r-b> Activate a <i-sb>Wish</i-sb> (flip it back to its active side, it is not <i-sb>Granted</i-sb>)."
+   "text": "<r-b>Hit:</r-b> Activate a <i-sb>Wish</i-sb> <i>(flip it back to its active side, it is not <i-sb>Granted</i-sb>)</i>."
   },
   {
    "eid": "e9c73e7",

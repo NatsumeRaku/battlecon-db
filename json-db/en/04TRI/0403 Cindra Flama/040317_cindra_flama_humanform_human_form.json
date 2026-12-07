@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Recycle, 10 or less life: Set your Life to 10. Exchange the positions of your current styles with the matching color Phoenix styles, wherever they are (Switch does not move). Become Phoenix",
-   "text": "Recycle, 10 or less life: Set your Life to 10. Exchange the positions of your current styles with the matching color Phoenix styles, wherever they are (Switch does not move). Become Phoenix."
+   "text": "Recycle, 10 or less life: Set your Life to 10. Exchange the positions of your current styles with the matching color Phoenix styles, wherever they are <i>(Switch does not move)</i>. Become Phoenix."
   }
  ],
  "linked": {

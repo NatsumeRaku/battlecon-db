@@ -11,7 +11,7 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Choose a number as your Target Lock (replacing any previous selection). If the Opponent's next ante is a pass, the Ante phase/step ends",
-   "text": "<o-b>Ante:</o-b> Choose a number as your Target Lock (replacing any previous selection). If the Opponent's next ante is a pass, the Ante phase/step ends.",
+   "text": "<o-b>Ante:</o-b> Choose a number as your Target Lock <i>(replacing any previous selection)</i>. If the Opponent's next ante is a pass, the Ante phase/step ends.",
    "background": "Orange Bar"
   },
   {
@@ -33,7 +33,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)",
-   "text": "(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)."
+   "text": "<i>(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

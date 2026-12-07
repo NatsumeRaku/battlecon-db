@@ -17,7 +17,7 @@
    "timing": "Before",
    "condition": "the Opponent has 4 or less Priority",
    "effect": "The Opponent may Retreat 1-3 (they choose how far to retreat)",
-   "text": "<bl-b>Before, the Opponent has 4 or less <i-sb>Priority</i-sb>:</bl-b> The Opponent may Retreat 1-3 (they choose how far to retreat)."
+   "text": "<bl-b>Before, the Opponent has 4 or less <i-sb>Priority</i-sb>:</bl-b> The Opponent may Retreat 1-3 <i>(they choose how far to retreat)</i>."
   },
   {
    "eid": "ef53e44",

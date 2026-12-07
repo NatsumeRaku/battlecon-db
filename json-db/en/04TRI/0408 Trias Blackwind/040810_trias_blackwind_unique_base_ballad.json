@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1~3 and cannot be modified by other effects, your Style, or your Embellishments.)",
-   "text": "(This attack's Range is 1~3 and cannot be modified by other effects, your Style, or your <i-sb>Embellishments</i-sb>.)"
+   "text": "<i>(This attack's Range is 1~3 and cannot be modified by other effects, your Style, or your <i-sb>Embellishments</i-sb>.)</i>"
   },
   {
    "eid": "e908e36",

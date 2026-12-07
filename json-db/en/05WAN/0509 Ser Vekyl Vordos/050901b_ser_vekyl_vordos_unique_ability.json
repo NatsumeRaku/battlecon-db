@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place a Wisp on or adjacent to you (a space cannot ever contain more than 1 Wisp)",
-   "text": "<o-b>Limited Ante:</o-b> Place a <i-sb>Wisp</i-sb> on or adjacent to you (a space cannot ever contain more than <i-sb>1 Wisp</i-sb>).",
+   "text": "<o-b>Limited Ante:</o-b> Place a <i-sb>Wisp</i-sb> on or adjacent to you <i>(a space cannot ever contain more than <i-sb>1 Wisp</i-sb>)</i>.",
    "background": "Orange Bar"
   },
   {

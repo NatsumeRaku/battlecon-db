@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "This attack can target and hit any Opponent in its Range (not just the closest one).",
-   "text": "This attack can target and hit any Opponent in its Range (not just the closest one).",
+   "text": "This attack can target and hit any Opponent in its Range <i>(not just the closest one)</i>.",
    "eid": "ec4a813"
   }
  ],

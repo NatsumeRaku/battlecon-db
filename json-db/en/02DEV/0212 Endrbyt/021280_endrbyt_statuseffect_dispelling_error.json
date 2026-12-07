@@ -12,7 +12,7 @@
    "timing": "",
    "condition": "",
    "effect": "Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.",
-   "text": "(Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.)"
+   "text": "<i>(Next beat, prevent all of the Opponent's Start, Before, Hit, Damage, and After triggers.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)",

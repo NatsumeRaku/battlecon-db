@@ -17,14 +17,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Start: If you have more Fury than Control (in supply and Depletion), +2 Power. Otherwise, +0~2 Range.",
-   "text": "<g-b>Start:</g-b> If you have more <i-sb>Fury</i-sb> than <i-sb>Control</i-sb> (in supply and Depletion), <i-sb>+2 Power</i-sb>. Otherwise, <i-sb>+0~2 Range</i-sb>."
+   "text": "<g-b>Start:</g-b> If you have more <i-sb>Fury</i-sb> than <i-sb>Control</i-sb> <i>(in supply and Depletion)</i>, <i-sb>+2 Power</i-sb>. Otherwise, <i-sb>+0~2 Range</i-sb>."
   },
   {
    "eid": "e25c697",
    "timing": "End",
    "condition": "",
    "effect": "End: Regain all Fury and Control, then you may spend any number of Fury and/or Control (for no effect).",
-   "text": "<g-b>End:</g-b> Regain all <i-sb>Fury</i-sb> and <i-sb>Control</i-sb>, then you may spend any number of <i-sb>Fury</i-sb> and/or <i-sb>Control</i-sb> (for no effect)."
+   "text": "<g-b>End:</g-b> Regain all <i-sb>Fury</i-sb> and <i-sb>Control</i-sb>, then you may spend any number of <i-sb>Fury</i-sb> and/or <i-sb>Control</i-sb> <i>(for no effect)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

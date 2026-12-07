@@ -18,7 +18,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Base. (Discarded cards go into the Discard Pile alongside the Opponent's Attack Pair during recycle.)",
-   "text": "<r-b>Hit:</r-b> The Opponent discards a Base. (Discarded cards go into the Discard Pile alongside the Opponent's Attack Pair during recycle.)"
+   "text": "<r-b>Hit:</r-b> The Opponent discards a Base. <i>(Discarded cards go into the Discard Pile alongside the Opponent's Attack Pair during recycle.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

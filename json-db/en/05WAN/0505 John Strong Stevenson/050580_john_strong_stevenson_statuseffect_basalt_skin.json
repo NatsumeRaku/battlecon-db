@@ -12,7 +12,7 @@
    "timing": "",
    "condition": "",
    "effect": "(Stoneskin provides you with Armor 3, instead of the usual 2).",
-   "text": "(Stoneskin provides you with Armor 3, instead of the usual 2)."
+   "text": "<i>(Stoneskin provides you with Armor 3, instead of the usual 2)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)",

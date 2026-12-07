@@ -14,7 +14,7 @@
    "timing": "Rush",
    "condition": "",
    "effect": "Armor 2 (in addition to the +2 Guard this active card already provides)",
-   "text": "<b>Rush:</b> <b>Armor 2</b> (in addition to the <i-sb>+2 Guard</i-sb> this active card already provides)."
+   "text": "<b>Rush:</b> <b>Armor 2</b> <i>(in addition to the <i-sb>+2 Guard</i-sb> this active card already provides)</i>."
   },
   {
    "eid": "ef25e38",
