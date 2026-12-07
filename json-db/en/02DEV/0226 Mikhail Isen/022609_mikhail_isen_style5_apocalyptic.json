@@ -31,7 +31,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "You cannot regain Seals",
-   "text": "You cannot regain <i-sb>Seals</i-sb>."
+   "text": "<b>You cannot regain <i-sb>Seals</i-sb>.</b>"
   },
   {
    "eid": "ede92b9",

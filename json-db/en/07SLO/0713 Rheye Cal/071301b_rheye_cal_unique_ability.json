@@ -33,7 +33,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Talismans in your supply or face-down Talismans on the board",
-   "text": "Opponents cannot look at <i-sb>Talismans</i-sb> in your supply or face-down <i-sb>Talismans</i-sb> on the board."
+   "text": "<b>Opponents cannot look at <i-sb>Talismans</i-sb> in your supply or face-down <i-sb>Talismans</i-sb> on the board.</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

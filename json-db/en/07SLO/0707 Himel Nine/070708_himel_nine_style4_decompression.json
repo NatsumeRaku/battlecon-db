@@ -17,14 +17,14 @@
    "timing": "",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled",
-   "text": "You cannot be Pushed or Pulled."
+   "text": "<b>You cannot be Pushed or Pulled.</b>"
   },
   {
    "eid": "e878016",
    "timing": "",
    "condition": "",
    "effect": "You cannot avoid attacks",
-   "text": "You cannot avoid attacks."
+   "text": "<b>You cannot avoid attacks.</b>"
   },
   {
    "eid": "ebea1b3",

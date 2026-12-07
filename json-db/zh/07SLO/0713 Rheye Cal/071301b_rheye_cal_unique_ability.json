@@ -35,7 +35,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Talismans in your supply or face-down Talismans on the board",
-   "text": "对手不能查看你供给区中的 <i-sb>护符</i-sb>或场上正面朝下的 <i-sb>护符</i-sb>。"
+   "text": "<b>对手不能查看你供给区中的 <i-sb>护符</i-sb>或场上正面朝下的 <i-sb>护符</i-sb>。</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

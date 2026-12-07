@@ -20,7 +20,7 @@
    "timing": "Start",
    "condition": "距离 5",
    "effect": "The Opponent cannot Advance or Retreat",
-   "text": "对手不能前进或后退。"
+   "text": "<b>对手不能前进或后退。</b>"
   }
  ],
  "linked": {

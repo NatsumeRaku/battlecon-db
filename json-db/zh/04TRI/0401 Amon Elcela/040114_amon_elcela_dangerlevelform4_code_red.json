@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
-   "text": "你不能被推动或拉动。"
+   "text": "<b>你不能被推动或拉动。</b>"
   },
   {
    "eid": "e502ffe",

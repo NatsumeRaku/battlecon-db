@@ -33,7 +33,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "You cannot regain Seals",
-   "text": "你不能回收<i-sb>封印</i-sb>。"
+   "text": "<b>你不能回收<i-sb>封印</i-sb>。</b>"
   },
   {
    "eid": "ede92b9",

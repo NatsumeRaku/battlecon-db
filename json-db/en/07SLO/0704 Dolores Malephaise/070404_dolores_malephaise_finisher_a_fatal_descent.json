@@ -18,7 +18,7 @@
    "timing": "Start",
    "condition": "Range 5",
    "effect": "The Opponent cannot Advance or Retreat",
-   "text": "The Opponent cannot Advance or Retreat."
+   "text": "<b>The Opponent cannot Advance or Retreat.</b>"
   }
  ],
  "linked": {

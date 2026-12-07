@@ -26,7 +26,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "The Opponent cannot Advance past you",
-   "text": "对手不能前进越过你。"
+   "text": "<b>对手不能前进越过你。</b>"
   },
   {
    "eid": "e61cb23",

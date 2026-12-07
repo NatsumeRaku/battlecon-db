@@ -35,7 +35,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Tactics in your hand or face-down Tactics",
-   "text": "对手不能查看你手牌中的战术牌或面朝下的战术牌。"
+   "text": "<b>对手不能查看你手牌中的战术牌或面朝下的战术牌。</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"
