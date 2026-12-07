@@ -604,5 +604,29 @@
   "file": "0715.webp",
   "w": 650,
   "h": 950
+ },
+ "2101": {
+  "kind": "art",
+  "file": "assets/figures/2101.webp",
+  "w": 650,
+  "h": 950
+ },
+ "2102": {
+  "kind": "art",
+  "file": "assets/figures/2102.webp",
+  "w": 650,
+  "h": 950
+ },
+ "2103": {
+  "kind": "art",
+  "file": "assets/figures/2103.webp",
+  "w": 650,
+  "h": 950
+ },
+ "2104": {
+  "kind": "art",
+  "file": "assets/figures/2104.webp",
+  "w": 650,
+  "h": 950
  }
 }
