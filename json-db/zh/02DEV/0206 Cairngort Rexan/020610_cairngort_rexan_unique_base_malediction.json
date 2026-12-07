@@ -19,14 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Curse",
-   "text": "<r-b>命中：</r-b>回收<i-sb>诅咒</i-sb>。"
-  },
-  {
-   "eid": "ebc9eb4",
-   "timing": "",
-   "condition": "",
-   "effect": "This beat, whenever you would take more than 3 damage, take 3 damage instead",
-   "text": "本回合，每当你将要受到多于 3 伤害时，你改为受到 3 伤害。"
+   "text": "<r-b>命中：</r-b>回收 1 <i-sb>诅咒</i-sb>。本回合，每当你将要受到多于 3 伤害时，你改为受到 3 伤害。"
   },
   {
    "eid": "e5e5632",
