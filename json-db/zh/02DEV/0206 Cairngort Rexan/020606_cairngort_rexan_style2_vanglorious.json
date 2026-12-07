@@ -16,10 +16,10 @@
  "effects": [
   {
    "eid": "e90676a",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "你被对手在距离 1 命中",
    "effect": "Armor 2",
-   "text": "<p-b>每当</p-b>你被对手在距离 1 命中：<b>护甲 2</b>。"
+   "text": "<p-b>当</p-b>你被对手在距离 1 命中：<b>护甲 2</b>。"
   },
   {
    "eid": "e329cc4",
