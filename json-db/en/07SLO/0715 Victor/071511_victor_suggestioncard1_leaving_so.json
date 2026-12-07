@@ -9,7 +9,7 @@
  "effects": [
   {
    "eid": "e5fd490",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "The Opponent Retreats",
    "effect": "Trash this Suggestion",
    "text": "<p-b>When</p-b> the Opponent Retreats, trash this <i-sb>Suggestion</i-sb>."

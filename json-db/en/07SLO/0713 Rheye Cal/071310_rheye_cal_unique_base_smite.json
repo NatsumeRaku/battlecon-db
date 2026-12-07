@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "e1c693a",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "an Opponent enters a Talisman's space",
    "effect": "Your Range becomes 1~6*",
    "text": "<p-b>When</p-b> an Opponent enters a <i-sb>Talisman</i-sb>'s space, your Range becomes 1~6*."

@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "eed833f",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "You are hit, if the Opponent's Power is <draw> or less",
    "effect": "Are stunned",
    "text": "<p-b>When</p-b> you are hit, if the Opponent's Power is <draw> or less, you are stunned."

@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "e9eb4eb",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "you are hit",
    "effect": "If the Opponent is at Range 2, Armor 3",
    "text": "<p-b>When</p-b> you are hit, if the Opponent is at Range 2, <b>Armor 3</b>."

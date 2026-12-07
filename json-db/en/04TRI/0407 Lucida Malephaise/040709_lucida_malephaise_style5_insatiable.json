@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "e1948c3",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "you are hit at Range 1",
    "effect": "When you are hit by an attack at Range 1, Stun Immunity",
    "text": "<p-b>When</p-b> you are hit by an attack at Range 1, <b>Stun Immunity</b>."

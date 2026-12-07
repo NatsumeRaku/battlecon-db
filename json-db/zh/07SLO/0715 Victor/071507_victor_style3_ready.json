@@ -16,7 +16,7 @@
  "effects": [
   {
    "eid": "eb443ee",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "对手前进",
    "effect": "+3 Guard",
    "text": "<p-b>当</p-b>对手前进时，<i-sb>+3 韧性</i-sb>。"

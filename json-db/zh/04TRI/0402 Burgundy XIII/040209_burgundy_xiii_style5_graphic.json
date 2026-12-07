@@ -16,7 +16,7 @@
  "effects": [
   {
    "eid": "e8b53e5",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "你被命中",
    "effect": "Armor 2 if there is Paint between you and the Opponent",
    "text": "<p-b>当</p-b>你被命中时，若你与对手之间有<i-sb>颜料</i-sb>，则<b>护甲 2</b>。"

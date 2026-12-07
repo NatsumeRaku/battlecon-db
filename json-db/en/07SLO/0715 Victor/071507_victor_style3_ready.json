@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "eb443ee",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "The Opponent Advances",
    "effect": "+3 Guard",
    "text": "<p-b>When</p-b> the Opponent Advances, <i-sb>+3 Guard</i-sb>."

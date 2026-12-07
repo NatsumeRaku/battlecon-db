@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "eee6582",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "the Opponent Advances past you",
    "effect": "Chip 2",
    "text": "<p-b>When</p-b> the Opponent Advances past you, <b>Chip 2</b>."

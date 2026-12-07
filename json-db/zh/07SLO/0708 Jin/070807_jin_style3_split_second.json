@@ -16,7 +16,7 @@
  "effects": [
   {
    "eid": "e121ec0",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "你被命中",
    "effect": "Teleport to a Scouter. If you did, place that Scouter in the space you left (you are still hit and may then withdraw Scouters with your UA)",
    "text": "<p-b>当</p-b>你被命中时，你可以瞬移至 1 个 <i-sb>侦察器</i-sb>处。若如此，将该 <i-sb>侦察器</i-sb>放在你离开的位置<i>（你仍被命中，之后可用你的特技撤回 <i-sb>侦察器</i-sb>）</i>。"

@@ -16,7 +16,7 @@
  "effects": [
   {
    "eid": "e1d26f9",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "你被命中",
    "effect": "+3 Power",
    "text": "<p-b>当</p-b>你被命中时，<i-sb>+3 威力</i-sb>。"

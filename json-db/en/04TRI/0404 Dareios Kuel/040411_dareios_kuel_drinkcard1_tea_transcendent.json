@@ -9,7 +9,7 @@
  "effects": [
   {
    "eid": "efbf5f8",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "activated",
    "effect": "Trash all Drinks in your Discard Piles. Pick up all cards in Discard Pile 1",
    "text": "<p-b>When</p-b> activated, trash all <i-sb>Drinks</i-sb> in your Discard Piles. Pick up all cards in Discard Pile 1."

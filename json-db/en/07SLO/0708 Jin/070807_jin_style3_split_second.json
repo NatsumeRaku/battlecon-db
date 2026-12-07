@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "e121ec0",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "you are hit",
    "effect": "Teleport to a Scouter. If you did, place that Scouter in the space you left (you are still hit and may then withdraw Scouters with your UA)",
    "text": "<p-b>When</p-b> you are hit, you may teleport to a <i-sb>Scouter</i-sb>. If you did, place that <i-sb>Scouter</i-sb> in the space you left <i>(you are still hit and may then withdraw <i-sb>Scouters</i-sb> with your UA)</i>."

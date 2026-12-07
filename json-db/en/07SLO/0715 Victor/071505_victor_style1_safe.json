@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "e1d26f9",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "You are hit",
    "effect": "+3 Power",
    "text": "<p-b>When</p-b> you are hit, <i-sb>+3 Power</i-sb>."

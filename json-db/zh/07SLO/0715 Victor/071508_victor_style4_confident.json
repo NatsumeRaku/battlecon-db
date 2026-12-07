@@ -16,14 +16,14 @@
  "effects": [
   {
    "eid": "ec72218",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "对手前进或后退",
    "effect": "-2 Power",
    "text": "<p-b>当</p-b>对手前进或后退时，<i-sb>-2 威力</i-sb> 且 <i-sb>+0~1 距离</i-sb>。"
   },
   {
    "eid": "ee7b757",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "对手前进或后退",
    "effect": "+0~1 Range",
    "text": "<p-b>当</p-b>对手前进或后退时，<i-sb>-2 威力</i-sb> 且 <i-sb>+0~1 距离</i-sb>。"

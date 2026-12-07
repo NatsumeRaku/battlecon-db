@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "e008680",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "the Opponent Advances past you",
    "effect": "This attack does not hit",
    "text": "<p-b>When</p-b> the Opponent Advances past you, this attack does not hit."

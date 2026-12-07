@@ -14,7 +14,7 @@
  "effects": [
   {
    "eid": "e54a3a8",
-   "timing": "Whenever",
+   "timing": "When",
    "condition": "you are hit",
    "effect": "The Opponent chooses and deactivates a Genre",
    "text": "<p-b>When</p-b> you are hit, the Opponent chooses and deactivates a <i-sb>Genre</i-sb>."
