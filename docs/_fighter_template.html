@@ -290,6 +290,7 @@ function render(){
     +(quote?'<blockquote class="quote">'+esc(quote)+'</blockquote>':'')
     +(kit.length?'<div class="kit">'+kit.map(function(x){return '<span class="tag">'+esc(x)+'</span>';}).join('')+'</div>':'')
     +'</div>'+(hasFig?'<span class="fport"><img loading="lazy" decoding="async" src="assets/figures/'+encodeURIComponent(fid)+'.webp" alt="" style="object-position:'+FPOS[0]+'% '+FPOS[1]+'%"></span>':'')+'</a>';
+  if(orders.UA.length) b1+='<div class="sub">'+esc(ZH?'独有技能':'Unique Ability')+'</div>'+items(orders.UA);
 
   var html='<div class="fhead"><div class="fn">'+esc(name)+'</div>'
     +(name2?'<div class="fe">'+esc(name2)+'</div>':'')
@@ -299,13 +300,12 @@ function render(){
     + blk(ZH?'② 终结技':'2 Finishers', orders.Finisher.length+' 张', items(orders.Finisher))
     + blk(ZH?'③ 风格':'3 Styles', orders.Style.length+' 张', items(orders.Style))
     + blk(ZH?'④ 招式':'4 Bases', orders.Base.length+' 张', items(orders.Base))
-    + blk(ZH?'⑤ 非卡配件与立像':'5 Tokens & Standups', (orders.NC.length+orders.Stand.length)+' 件',
+    + blk(ZH?'⑤ 状态牌':'5 Status Effects', orders.SE.length+' 张', orders.SE.length?items(orders.SE):'<div class="empty">'+(ZH?'无':'None')+'</div>')
+    + blk(ZH?'⑥ 非卡配件与立像':'6 Tokens & Standups', (orders.NC.length+orders.Stand.length)+' 件',
         (orders.Stand.length?'<div class="sub standup-label">'+esc(ZH?'立像':'Standup')+'</div>'+items(orders.Stand):'')
         +(orders.NC.length?'<div class="sub">'+esc(ZH?'非卡配件':'Noncard Component')+'</div>'+ncGrid(orders.NC):'')
         +((orders.Stand.length||orders.NC.length)?'':'<div class="empty">'+(ZH?'无':'None')+'</div>')
         +(other.length?'<div class="sub">'+esc(ZH?'其他':'Other')+'</div>'+items(other):''), true)
-    + blk(ZH?'⑥ 状态牌':'6 Status Effects', orders.SE.length+' 张', orders.SE.length?items(orders.SE):'<div class="empty">'+(ZH?'无':'None')+'</div>', true)
-    + blk(ZH?'⑦ 独有招式':'7 Unique Abilities', orders.UA.length+' 张', orders.UA.length?items(orders.UA):'<div class="empty">'+(ZH?'无':'None')+'</div>', true)
     +'</div>';
   root.innerHTML=html;
   document.documentElement.className=ZH?'zh':'en';
