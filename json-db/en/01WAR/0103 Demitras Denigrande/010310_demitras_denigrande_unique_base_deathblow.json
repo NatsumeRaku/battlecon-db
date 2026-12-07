@@ -17,7 +17,7 @@
    "timing": "Hit",
    "condition": "Range 1",
    "effect": "Spend any amount of Crescendo for +2 Power each",
-   "text": "<r-b>Hit, Range 1, Optional:</r-b> Spend any amount of <i-sb>Crescendo</i-sb> for <i-sb>+2 Power</i-sb> each.",
+   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Crescendo</i-sb> for <i-sb>+2 Power</i-sb> each.",
    "optional": true
   },
   {

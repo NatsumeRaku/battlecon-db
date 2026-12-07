@@ -20,7 +20,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Insight (Cause a Clash. +2 Power if you could not)",
-   "text": "<o-b>限定投注：</o-b>使用 <i-sb>洞察</i-sb><i>（造成一次激斗，若你无法做到，<i-sb>+2 威力</i-sb>）</i>。",
+   "text": "<o-b>限定投注：</o-b>使用 <i-sb>洞察</i-sb><i>（造成一次激斗；若你无法做到，<i-sb>+2 威力</i-sb>）</i>。",
    "background": "Orange Bar"
   },
   {
