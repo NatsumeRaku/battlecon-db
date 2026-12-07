@@ -7,6 +7,7 @@ docs/*
 !docs/_index_template.html
 !docs/_home_template.html
 !docs/_fighter_template.html
+!docs/_boss_template.html
 !docs/review.html
 !docs/fonts/
 !docs/fonts/*

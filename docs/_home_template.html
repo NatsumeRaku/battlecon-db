@@ -96,6 +96,10 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 .hid{font-size:10px;color:var(--dim);letter-spacing:.06em;line-height:1.2}
 .hname{font-size:18px;font-weight:700;line-height:1.25;word-break:break-word}
 .htitle{font-size:13px;color:#c9d4e3;line-height:1.25;margin-top:2px;word-break:break-word}
+/* 首领卡：右上角改为套牌构成计数 */
+.tile.boss .boss-num{font-size:11.5px;line-height:1.4;margin-top:3px;color:#9fbbdf;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.tile.boss{align-items:flex-start}
+.tile.boss .hid::after{content:'BOSS';margin-left:6px;font-size:.8em;letter-spacing:.08em;color:#6ea8fe}
 .mech{flex:0 1 42%;max-width:42%;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-size:13px;line-height:1.35;color:#e6e9ef;word-break:break-word}
 .lang-en .hname{font-family:'BC Copperplate',sans-serif}
 .lang-en .htitle{font-family:'BC Copperplate Light',sans-serif}
@@ -209,6 +213,21 @@ function tile(f, byId, zh, tree){
   }
   const verSet=(tre==='en')?VERIFIED_EN:VERIFIED_ZH;
   const ver=verSet.has(String(id).slice(0,4))?' verified':'';
+  /* 首领：链到 boss.html，右上角换成套牌构成（设置/平台/基础/配件），不再显示机制名 */
+  if (BOSSES.has(String(id))) {
+    const sum = (window.__BOSSUM__ || {})[id] || {};
+    const parts = [];
+    if (sum.s) parts.push((zh?'设置 ':'Setup ')+sum.s);
+    if (sum.p) parts.push((zh?'平台 ':'Platform ')+sum.p);
+    if (sum.f) parts.push((zh?'基础 ':'Foundation ')+sum.f);
+    if (sum.n) parts.push((zh?'配件 ':'Component ')+sum.n);
+    const num = parts.length ? '<div class="boss-num">'+esc(parts.join(' · '))+'</div>' : '';
+    return '<a class="tile boss'+ver+'" data-nid="'+esc(id)+'" href="boss.html?tree='+tre+'&amp;id='+encodeURIComponent(id)+'" title="'+(zh?'查看该首领的套牌总览':'View this Boss deck')+'"><div class="info">'
+      +'<div class="hid">ID '+esc(id)+'</div>'
+      +'<div class="hname">'+esc(name)+'</div>'
+      +(title?'<div class="htitle">'+esc(title)+'</div>':'')
+      +num+'</div></a>';
+  }
   return '<a class="tile'+ver+'" data-nid="'+esc(id)+'" href="fighter.html?tree='+tre+'&amp;id='+encodeURIComponent(id)+'" title="查看该斗士卡牌总览"><div class="info">'
     +'<div class="hid">ID '+esc(id)+'</div>'
     +'<div class="hname">'+esc(name)+'</div>'

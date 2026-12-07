@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23161a21'/%3E%3Cpath d='M8 2.5l5.5 5.5-5.5 5.5L2.5 8z' fill='%236ea8fe'/%3E%3C/svg%3E">
+<title>斗士卡牌总览</title>
+<script>try{if(localStorage.getItem('bctheme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
+<style>
+@font-face{font-family:'BC Angry';src:url('fonts/angryblue.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate';src:url('fonts/copperplate.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Copperplate Light';src:url('fonts/copperplate-light.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC Pangmen';src:url('fonts/pangmen.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC YouShe';src:url('fonts/youshe-biaotihei.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'BC STLiti';src:url('fonts/stliti.woff2') format('woff2');font-display:swap}
+:root{--bg:#0f1115;--panel:#161a21;--line:#262c37;--fg:#e6e9ef;--dim:#8b94a3;--acc:#6ea8fe;--tag:#1f2733}
+:root[data-theme="light"]{--bg:#f5f7fb;--panel:#fff;--line:#d9dee7;--fg:#182230;--dim:#667085;--acc:#2563eb;--tag:#eef2f7}
+.theme-tog{flex:none;width:28px;height:28px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--dim);cursor:pointer;font-size:0.9375rem;line-height:1;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.theme-tog:hover{border-color:var(--acc);color:var(--acc)}
+html{font-size:16px}
+/* 视口/设备自适应：宽屏按宽度平滑放大整体字号（移动端保持 16px） */
+@media(min-width:980px){html{font-size:clamp(16.5px,calc(0.85vw + 8px),24px)}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--fg);font:0.875rem/1.5 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:1.0625rem;font-weight:600;letter-spacing:.5px}
+h1 a{color:inherit;text-decoration:none}
+h1 a:hover{text-decoration:underline}
+.crumb{color:var(--dim);font-size:0.8125rem;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumb b{color:var(--fg);font-weight:600}
+.links{margin-left:auto;display:flex;gap:14px}
+.links a{color:var(--acc);text-decoration:none;font-size:0.8125rem}
+.links a:hover{text-decoration:underline}
+main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
+.fhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:2px 0 14px}
+.fhead .fn{font-size:1.625rem;font-weight:700;line-height:1.2}
+.zh .fhead .fn{font-weight:400}
+.fhead .fe{font-size:0.9375rem;color:var(--dim)}
+.fhead .fmeta{font-size:0.75rem;color:var(--dim);letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+.blk{border:1px solid var(--line);border-radius:10px;background:rgba(22,26,33,.62);padding:13px 15px 15px;display:flex;flex-direction:column;min-height:120px}
+.blk.wide{grid-column:1/-1}
+.blk.wide .item{flex:0 1 300px}
+.blk>h2{margin:0 0 10px;font-size:0.75rem;font-weight:700;letter-spacing:.12em;color:var(--dim);display:flex;align-items:center;gap:8px}
+.blk>h2 .cnt{font-weight:400;color:var(--dim);letter-spacing:0}
+.blk>h2 .rule{flex:1 1 auto;height:1px;background:var(--line)}
+.sub{margin:12px 0 7px;font-size:0.6875rem;letter-spacing:.1em;color:var(--dim)}
+/* 「立像」是分类标签不是斗士名：BC YouShe 只留给斗士名字 */
+.zh .sub.standup-label{font-family:'BC SourceSerifCN','Songti SC',serif;letter-spacing:.04em}
+.sub:first-of-type{margin-top:0}
+.items{display:flex;flex-wrap:wrap;gap:8px}
+.item{flex:1 1 236px;max-width:100%;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;color:inherit;text-decoration:none}
+.item:hover{border-color:var(--acc);background:#19212d}
+.item .tr{display:flex;align-items:center;gap:7px;min-width:0}
+.item .cr{font-size:1.1875rem;line-height:1;flex:none;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.item .cr.mir{transform:scaleX(-1);margin-left:auto}
+.item .nm{font-size:1.0625rem;font-weight:700;line-height:1.28;word-break:break-word;min-width:0}
+.item .nm .en{display:block;font-size:0.71875rem;font-weight:400;color:var(--dim);margin-top:1px}
+.item .bd{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.sv{font-size:0.71875rem;line-height:1.5;border-radius:5px;padding:1px 6px;font-weight:700;background:var(--tag);color:var(--fg);white-space:nowrap}
+.sv i{font-style:normal;font-weight:400;font-size:0.625rem;opacity:.72;margin-right:3px;letter-spacing:0}
+.sv.b{background:#54aef5;color:#0b0d11}
+.sv.r{background:#e8483c;color:#fff}
+.sv.g{background:#e8c33c;color:#0b0d11}
+.sv.gr{background:#3bbd57;color:#fff}
+.tag{font-size:0.65625rem;letter-spacing:.06em;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:1px 7px;white-space:nowrap}
+/* zh 树卡牌名统一正文宋体 700 */
+.zh .item .nm{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700}
+.en .item .nm{font-family:'BC Copperplate','Times New Roman',serif;font-weight:600}
+/* 第一块：tuckbox 信息 */
+.tb{display:flex;flex-direction:column;gap:10px}
+.tbn{font-size:1.375rem;font-weight:700;line-height:1.2;word-break:break-word}
+.tbn .en{display:block;font-size:0.8125rem;font-weight:400;color:var(--dim);margin-top:2px}
+.tbt{font-size:0.78125rem;color:#c9d4e3;letter-spacing:.02em}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:0.75rem;margin:0}
+.meta dt{color:var(--dim);white-space:nowrap}
+.meta dd{margin:0;color:var(--fg);min-width:0;word-break:break-word}
+.intro{margin:0;font-size:0.8125rem;line-height:1.65;color:#c9d4e3}
+.quote{margin:0;padding-left:10px;border-left:2px solid var(--line);font-size:0.75rem;line-height:1.6;color:var(--dim);font-style:italic}
+.kit{display:flex;flex-wrap:wrap;gap:4px}
+.empty{color:var(--dim);font-size:0.78125rem;padding:6px 0}
+.blk>.empty{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:70px}
+/* 键盘焦点可见 */
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+/* 手机端触摸目标 ≥44px */
+@media(max-width:640px){
+  header{gap:10px}
+  .theme-tog{width:44px;height:44px;font-size:1.125rem}
+  header h1 a,.links a{display:inline-flex;align-items:center;min-height:44px}
+  .links{gap:16px}
+  .zh .sub.standup-label{font-size:0.8125rem}
+}
+[data-theme="light"] .blk{background:#fff}
+[data-theme="light"] .item{background:#fff}
+[data-theme="light"] .item:hover{background:#f2f6fc}
+[data-theme="light"] .blk>h2 .cnt,[data-theme="light"] .sub{color:#667085}
+[data-theme="light"] .tbt,[data-theme="light"] .intro{color:#475467}
+[data-theme="light"] .empty{color:#98a2b3}
+/* 非卡配件：形状缩略（与卡库页一致：圆/方/五边形） */
+.nc-grid{display:flex;flex-wrap:wrap;gap:10px 14px;margin:6px 0 4px;}
+.nc-chip{display:flex;flex-direction:column;align-items:center;gap:5px;width:76px;text-decoration:none;color:inherit;}
+.nc-chip:hover .nc-shape{filter:brightness(1.06);}
+.nc-shape{width:56px;height:56px;background:linear-gradient(155deg,#20273a 0%,#141926 60%,#10141d 100%);border:1px solid #4b5670;box-shadow:0 4px 12px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.03);}
+.nc-shape.round{border-radius:50%;}
+.nc-shape.square{border-radius:6px;}
+.nc-shape.pentagon{clip-path:polygon(50% 100%,100% 61.8%,81% 0,19% 0,0 61.8%);filter:drop-shadow(0 0 0 1px #4b5670);}
+.nc-label{font-size:12px;line-height:1.2;text-align:center;}
+
+/* 专属能力（Unique Ability）列表：与卡面效果文字同款衬线体 */
+.item.c-Unique-Ability .nm,.item.c-Unique-Ability .nm .en{font-family:'BC Times','Times New Roman',serif;}
+.item .fx{display:block;margin-top:6px;font-size:12px;line-height:1.5;color:var(--dim)}
+.item .fx .tmn{color:var(--acc);font-weight:700}
+.fbnote{margin:6px 0 12px;padding:7px 10px;border:1px dashed var(--line);border-radius:8px;font-size:12px;color:var(--dim)}
+.items .item.c-Setup{flex:1 1 100%;max-width:100%}
+.items .item.c-Noncard{flex:0 1 190px}
+</style>
+<link rel="stylesheet" href="assets/nsrc.css">
+</head>
+<body>
+<header>
+  <h1><a href="index.html">BattleCON 斗士总览</a></h1>
+  <span class="crumb" id="crumb"></span>
+  <span class="links">
+    <a href="browse.html" id="lnk-browse">卡库查询 →</a>
+    <a href="review.html">修正审核 →</a>
+  </span>
+  <button id="themeTog" class="theme-tog" type="button" title="切换亮色/暗色">&#9728;</button>
+</header>
+<main id="fm"></main>
+<script src="assets/nsrc.js"></script>
+<script>
+const DATA = __BDATA__;
+const $ = function(s){ return document.querySelector(s); };
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+/* 角标图标：与 browse 卡片标题栏同一套字符与颜色 */
+const CREST={
+  'red-diamond':{i:'\u25C6',c:'#e8483c'},
+  'orange-pentagon':{i:'\u2B1F',c:'#ff8a3d'},
+  'yellow-hexagon':{i:'\u2B22',c:'#f4c430'},
+  'green-tri-down':{i:'\u25BC',c:'#3bbd57'},
+  'blue-circle':{i:'\u25CF',c:'#54aef5'},
+  'purple-diamond':{i:'\u25C6',c:'#b07bff'},
+  'purple-heart':{i:'\u2665',c:'#b07bff'},
+  'purple-star':{i:'\u2605',c:'#b07bff'},
+  'purple-square':{i:'\u25A0',c:'#b07bff'},
+  'green-club':{i:'\u2663',c:'#3bbd57'},
+  'black-spade':{i:'\u2660',c:'#0c0e12'},
+  'gray-moon':{i:'\u263E',c:'#9aa4b2'},
+  'star8-alpha':{i:'\u2733',c:'#6ea8fe'},
+  'star8-beta':{i:'\u2734',c:'#6ea8fe'}
+};
+const crestKey=function(c){ return String(c).replace(/^[<]/,'').replace(/[>]$/,''); };
+/* 数值栏内嵌符号（与 browse 的 SYM 同源） */
+const SYM={'initiative':'\u25B2','stun-shield':'\u{1F6E1}','red-diamond':'\u25C7','orange-pentagon':'\u2B20',
+  'yellow-hexagon':'\u2B21','green-tri-down':'\u25BD','blue-circle':'\u25CB','purple-square':'\u25A1',
+  'purple-diamond':'\u2666','black-spade':'\u2660','purple-heart':'\u2665','gray-moon':'\u263E'};
+const STAT_ORD=[['range','距离','距','b'],['power','威力','威','r'],['priority','速度','速','g'],['guard','韧性','韧','gr']];
+// 显示对照表（convention/显示对照表.json → window.__L10N__）：存储层英文枚举，zh 页面显示中文
+const L10N=window.__L10N__||{category:{},level:{},archetype:{}};
+const lo=function(kind,v){ return (L10N[kind]&&L10N[kind][v])||v; };
+const CAT_ZH=Object.assign({'Unique Base':'招式','Style':'风格','Finisher':'终结技','Unique Ability':'专属能力',
+  'Status Effect':'状态牌','Noncard Component':'非卡配件','Base':'招式','Tuckbox':'斗士盒','Fighter':'斗士'},L10N.category||{});
+
+const Q=new URLSearchParams(location.search);
+const TREE=Q.get('tree')==='en'?'en':(Q.get('tree')==='zh-diy'?'zh-diy':'zh');
+const ZH=TREE!=='en';
+const LIST=DATA[TREE]||[];
+const WANT=Q.get('id')||'';
+const REC=LIST.filter(function(x){return x.id===WANT;})[0]||LIST[0]||null;
+
+function nm(j){ return ZH?(j.name_zh||j.name||j.id||''):(j.name||j.id||''); }
+function nm2(j){ return ZH?(j.name||''):(j.name_zh||''); }
+function go(id){ return 'browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(id); }
+function catLabel(c){ return ZH?(CAT_ZH[c]||c):c; }
+function statVal(v){
+  return String(v==null?'':v).replace(/<([a-z0-9-]+)>/g,function(m,k){ return SYM[k]||m; });
+}
+function statsHtml(st){
+  if(!st||typeof st!=='object') return '';
+  var h='';
+  for(var i=0;i<STAT_ORD.length;i++){
+    var k=STAT_ORD[i][0];
+    if(!(k in st)) continue;
+    h+='<span class="sv '+STAT_ORD[i][3]+'" title="'+esc(STAT_ORD[i][1])+'"><i>'+esc(STAT_ORD[i][2])+'</i>'+esc(statVal(st[k]))+'</span>';
+  }
+  return h;
+}
+function ncChip(j){
+  var shape=String(j.shape||'').toLowerCase();
+  var cls=shape==='round'?'round':(shape==='pentagon'?'pentagon':'square');
+  return '<a class="nc-chip" data-nid="'+esc(j.id)+'" href="'+go(j.id)+'" title="'+esc(nm(j))+(j.kind?' · '+esc(j.kind):'')+'">'
+    +'<span class="nc-shape '+cls+'"></span>'
+    +'<span class="nc-label">'+esc(nm(j))+'</span>'
+    +'</a>';
+}
+function ncGrid(list){ return '<div class="nc-grid">'+list.map(ncChip).join('')+'</div>'; }
+function item(j){
+  var ck=j.crest?crestKey(j.crest):''; var cc=ck&&CREST[ck];
+  var cat=String(j.category||j.cat||'');
+  /* 终结技 A/B 面：A 白、B 灰（与 browse 卡面一致） */
+  var crColor = cc ? cc.c : '';
+  if (cat==='Finisher' && cc) crColor = /b\s*$/i.test(String(j.id||'')) ? '#9aa4b2' : '#f3f5f9';
+  var cr=cc?'<span class="cr" style="color:'+crColor+'">'+cc.i+'</span>':'';
+  var mir=(cat==='Finisher'&&cc)?'<span class="cr mir" style="color:'+crColor+'">'+cc.i+'</span>':'';
+  var en=nm2(j);
+  var sv=statsHtml(j.stats);
+  var tag=catLabel(cat)+(j.kind&&cat==='Noncard Component'?' · '+j.kind:'');
+  return '<a class="item c-'+cat.replace(/\s+/g,'-')+'" data-nid="'+esc(j.id)+'" href="'+go(j.id)+'" title="'+esc('在卡库中打开 '+nm(j))+'">'
+    +'<span class="tr">'+cr+'<span class="nm">'+esc(nm(j))+(en?'<span class="en">'+esc(en)+'</span>':'')+'</span>'+mir+'</span>'
+    +'<span class="bd">'+(sv||'')+'<span class="tag">'+esc(tag)+'</span></span>'
+    +'</a>';
+}
+function items(arr){
+  if(!arr||!arr.length) return '<div class="empty">'+(ZH?'无':'None')+'</div>';
+  return '<div class="items">'+arr.map(item).join('')+'</div>';
+}
+function blk(title, extra, body, wide){
+  return '<section class="blk'+(wide?' wide':'')+'"><h2>'+esc(title)+(extra?'<span class="cnt">'+esc(extra)+'</span>':'')
+    +'<span class="rule"></span></h2>'+body+'</section>';
+}
+const TM_ZH={'Setup':'初始设置','Ante':'投注','Break':'击破','Hit':'命中','After':'后置','Recycle':'循环',
+  'Ongoing':'持续','Start':'开始','Before':'前置','Damage':'伤害','End':'结束','Loop':'循环'};
+function tmLabel(e){
+  var t=e.t||'';
+  var lab=ZH?(TM_ZH[t]||t):t;
+  if(/^limited$/i.test(String(e.c||''))) lab+=(ZH?'（限定）':' (Limited)');
+  return lab;
+}
+function bossItem(j){
+  var cat=String(j.category||'');
+  var sv=statsHtml(j.stats);
+  var en=nm2(j);
+  var tag=catLabel(cat);
+  var fx=(j.fx||[]).map(function(e){
+    var lab=tmLabel(e);
+    var t=lab?('<b class="tmn">'+esc(lab)+(ZH?'：':': ')+'</b>'):'';
+    return '<div class="fxl">'+t+esc(e.x)+'</div>';
+  }).join('');
+  return '<a class="item c-'+cat.replace(/\s+/g,'-')+'" data-nid="'+esc(j.id)+'" href="'+go(j.id)+'" title="'+esc('在卡库中打开 '+nm(j))+'">'
+    +'<span class="tr"><span class="nm">'+esc(nm(j))+(en?'<span class="en">'+esc(en)+'</span>':'')+'</span></span>'
+    +'<span class="bd">'+(sv||'')+'<span class="tag">'+esc(tag)+'</span></span>'
+    +(fx?'<span class="fx">'+fx+'</span>':'')
+    +'</a>';
+}
+function bossItems(arr){
+  if(!arr||!arr.length) return '<div class="empty">'+(ZH?'无':'None')+'</div>';
+  return '<div class="items">'+arr.map(bossItem).join('')+'</div>';
+}
+function render(){
+  var root=$('#fm');
+  if(!REC){ root.innerHTML='<div class="empty">'+(ZH?'无该 Boss 数据':'No boss data')+'</div>'; return; }
+  var f=REC.f||{};
+  var name=ZH?(f.name_zh||f.name||f.id||''):(f.name||f.id||'');
+  var name2=ZH?(f.name||''):(f.name_zh||'');
+  var title=ZH?(f.title_zh||f.title||''):(f.title||f.title_zh||'');
+  var series=ZH?(f.series_full_zh||f.series_full||f.series||''):(f.series_full||f.series||'');
+  var level=ZH?(f.level_zh||f.level||''):(f.level||'');
+  var arch=f.fighting_styles||f.archetype||'';
+  var introV=ZH?(f.intro_zh&&f.intro_zh.length?f.intro_zh:(f.intro||[])):(f.intro||f.intro_zh||[]);
+  var intro=Array.isArray(introV)?introV.join(''):String(introV||'');
+  var quote=ZH?(f.quote_on_box_zh||f.quote_on_box||''):(f.quote_on_box||f.quote_on_box_zh||'');
+  var meta=[];
+  function row(k,v){ if(v) meta.push('<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>'); }
+  row(ZH?'系列':'Series',series);
+  row(ZH?'难度':'Level',ZH?lo('level',level):level);
+  row(ZH?'类型':'Archetype',ZH?lo('archetype',arch):arch);
+  row('ID',f.id||REC.id);
+  var fb=REC.fb?'<div class="fbnote">'+(ZH?'本 Boss 卡牌暂无中文数据，以下为英文原文（未汉化）':'Chinese data not available yet — showing English original')+'</div>':'';
+  var b1='<div class="tb">'
+    +(title?'<div class="tbt">'+esc(title)+'</div>':'')
+    +(meta.length?'<dl class="meta">'+meta.join('')+'</dl>':'')
+    +(intro?'<p class="intro">'+esc(intro)+'</p>':'')
+    +(quote?'<blockquote class="quote">'+esc(quote)+'</blockquote>':'')
+    +'</div>';
+  var html='<div class="fhead"><div class="fn">'+esc(name)+'</div>'
+    +(name2?'<div class="fe">'+esc(name2)+'</div>':'')
+    +'<div class="fmeta">'+esc([f.id,series,ZH?lo('level',level):level].filter(Boolean).join(' · '))+'</div></div>'
+    +fb
+    +'<div class="grid">'
+    + blk(ZH?'① 斗士信息':'1 Fighter', '', b1, true)
+    + blk(ZH?'② 设置卡（机制）':'2 Setup', REC.setup.length+' 张', bossItems(REC.setup), true)
+    + blk(ZH?'③ 平台':'3 Platforms', REC.platform.length+' 张', bossItems(REC.platform))
+    + blk(ZH?'④ 基础':'4 Foundations', REC.foundation.length+' 张', bossItems(REC.foundation))
+    + blk(ZH?'⑤ 立像与配件':'5 Tokens', (REC.nc||[]).length+' 件',
+        ((REC.nc&&REC.nc.length)?ncGrid(REC.nc):'<div class="empty">'+(ZH?'无':'None')+'</div>'), true)
+    +'</div>';
+  root.innerHTML=html;
+  document.documentElement.className=ZH?'zh':'en';
+  /* 译名来源圆点（有台账条目才出现）：斗士名 / 特殊机制 / 每张卡名 */
+  if (window.BCNSRC) {
+    var fnEl=root.querySelector('.fhead .fn');
+    if(fnEl) BCNSRC.decorate(fnEl, TREE, String(f.id||''), 'name_zh');
+    var smEl=root.querySelector('#smZh');
+    if(smEl) BCNSRC.decorate(smEl, TREE, String(f.id||''), 'special_mechanic_zh');
+    root.querySelectorAll('.item[data-nid]').forEach(function(a){
+      var nmEl=a.querySelector('.nm');
+      if(nmEl) BCNSRC.decorate(nmEl, TREE, a.getAttribute('data-nid'), 'name_zh');
+    });
+  }
+  document.title=name+' · BattleCON';
+  var c=$('#crumb');
+  c.innerHTML='<b>'+esc(name)+'</b>'+(title?' · '+esc(title):'');
+  if (window.BCNSRC) BCNSRC.decorate(c, TREE, String(f.id||''), 'title_zh');
+  $('#lnk-browse').href='browse.html?tree='+encodeURIComponent(TREE);
+}
+/* 亮/暗主题：默认暗色，localStorage 记忆 */
+const THEME_KEY='bctheme';
+let THEME=document.documentElement.getAttribute('data-theme')==='light'?'light':'dark';
+function setTheme(t,persist){
+  THEME=t==='light'?'light':'dark';
+  if(THEME==='light')document.documentElement.setAttribute('data-theme','light');
+  else document.documentElement.removeAttribute('data-theme');
+  if(persist){try{localStorage.setItem(THEME_KEY,THEME);}catch(e){}}
+  const b=document.getElementById('themeTog');
+  if(b){b.innerHTML=THEME==='light'?'&#9790;':'&#9728;';b.title=THEME==='light'?'当前亮色，点击切换暗色':'当前暗色，点击切换亮色';}
+}
+document.getElementById('themeTog').addEventListener('click',function(){setTheme(THEME==='light'?'dark':'light',true);});
+setTheme(THEME,false);
+/* __NSRC__ 注入在 </body> 前：首屏渲染延后，来源圆点才有数据 */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render);
+else render();
+</script>
+</body>
+</html>

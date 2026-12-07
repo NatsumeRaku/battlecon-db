@@ -365,6 +365,75 @@ def fighter_pack(recs):
 
 
 
+BOSS_IDS = ('0210', '0216', '0235', '0236')
+BOSS_TEMPLATE = os.path.join(OUT, '_boss_template.html')
+BOSS_CATS = ('Setup', 'Platform', 'Foundation')
+
+
+def _plain(s):
+    s = re.sub(r'<br\s*/?>', ' ', str(s or ''))
+    s = re.sub(r'<[^>]+>', '', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def _boss_card(j):
+    out = slim(j, ('id', 'name', 'name_zh', 'category', 'category_zh', 'stats', 'crest', 'kind', 'shape'))
+    fx = []
+    for e in (j.get('effects') or []):
+        if not isinstance(e, dict):
+            continue
+        t = e.get('timing') or e.get('when') or ''
+        x = _plain(e.get('effect') or '')
+        if not x:
+            x = _plain(e.get('text') or '')
+        if x:
+            fx.append({'t': str(t), 'c': str(e.get('condition') or ''), 'x': x})
+    if fx:
+        out['fx'] = fx
+    return out
+
+
+def boss_pack(recs):
+    """Boss 页数据：Setup/Platform/Foundation 分包；zh 缺卡时回落 en 并打标。"""
+    by_tree = {}
+    for tree in TREES:
+        by_tree[tree] = {str(r['j'].get('id')): r['j'] for r in recs if r['t'] == tree}
+    packs = {}
+    for tree in ('en', 'zh'):
+        rows = by_tree.get(tree, {})
+        arr = []
+        for fid in BOSS_IDS:
+            f = rows.get(fid)
+            if not f:
+                continue
+            buckets = {'setup': [], 'platform': [], 'foundation': [], 'nc': []}
+            for cid, cj in sorted(rows.items()):
+                if not cid.startswith(fid) or cid == fid or len(cid) != 6:
+                    continue
+                cat = cj.get('category')
+                if cat == 'Setup':
+                    buckets['setup'].append(_boss_card(cj))
+                elif cat == 'Platform':
+                    buckets['platform'].append(_boss_card(cj))
+                elif cat == 'Foundation':
+                    buckets['foundation'].append(_boss_card(cj))
+                elif cat == 'Noncard Component':
+                    buckets['nc'].append(_boss_card(cj))
+            arr.append({'id': fid, 'f': slim(f, FB_KEYS), **buckets, 'fb': 0})
+        packs[tree] = arr
+    # zh 树若整位 Boss 还没录入卡牌，就用 en 的内容并标 fb=1
+    en_by = {p['id']: p for p in packs['en']}
+    for p in packs['zh']:
+        src = en_by.get(p['id'])
+        if not src:
+            continue
+        if not (p['setup'] or p['platform'] or p['foundation']):
+            for k in ('setup', 'platform', 'foundation', 'nc'):
+                p[k] = src.get(k, [])
+            p['fb'] = 1
+    return packs
+
+
 def main():
     recs = collect()
     os.makedirs(OUT, exist_ok=True)
@@ -380,6 +449,15 @@ def main():
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
     home = inject_verified(inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n), verified)
+    bpack = boss_pack(recs)
+    bsum = {p['id']: {'s': len(p['setup']), 'p': len(p['platform']), 'f': len(p['foundation'])}
+            for p in bpack['en']}
+    _bs = '<script>window.__BOSSUM__=' + js_literal(bsum) + ';</script>'
+    _i = home.rfind('</body>')          # 模板注释里也出现了 </body> 字样，只能替换最后一个
+    if _i >= 0:
+        home = home[:_i] + _bs + home[_i:]
+    else:
+        home += _bs
     home_out = os.path.join(OUT, 'index.html')
     open(home_out, 'w', encoding='utf-8', newline='\n').write(home)
     # 斗士卡牌总览（每斗士一页，数据按 fighter 分包，不含全库 k 字段）
@@ -388,6 +466,14 @@ def main():
     fighter_out = os.path.join(OUT, 'fighter.html')
     open(fighter_out, 'w', encoding='utf-8', newline='\n').write(
         inject_verified(inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n), verified))
+    # Boss 小总览详情页（Setup / Platform / Foundation）
+    bdata = json.dumps(bpack, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    if os.path.exists(BOSS_TEMPLATE):
+        btpl = open(BOSS_TEMPLATE, encoding='utf-8').read()
+        boss_out = os.path.join(OUT, 'boss.html')
+        open(boss_out, 'w', encoding='utf-8', newline='\n').write(
+            inject_verified(inject_l10n(inject_ledger(inject_suggestions(btpl.replace('__BDATA__', bdata), sug), nsrc), l10n), verified))
+        print('boss', boss_out, round(os.path.getsize(boss_out) / 1048576, 2), 'MB')
     print('records', len(recs))
     print('suggestions', len(sug['items']), 'build', sug['buildSha'] or '(no git)')
     print('nsrc', nsrc['coverage'])
