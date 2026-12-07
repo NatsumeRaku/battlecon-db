@@ -1852,6 +1852,9 @@ function styleCardHtml(r, terms, zh, kind){
     h+=im('stat-line-'+s[0]+'.png',s[2],s[3],s[4]-s[2],s[5]-s[3],4);
     h+=im('stat-box-'+s[0]+'.png',s[6],s[7],s[8]-s[6],s[9]-s[7],4);
   }
+  /* 文本框底下先铺一层实纸色：挡住卡图/花边的边，避免半透明面板边上出现亮/暗竖条 */
+  h+='<div class="sc-ly sc-paperfill" style="left:'+scx(-43)+';top:'+scy(1207)+';width:'+scx(1607)+';height:'+scy(761)
+    +';background:linear-gradient(180deg,rgba(247,245,239,.55),rgba(247,245,239,.9) 7%,rgba(247,245,239,.9));border-radius:'+scx(8)+';z-index:3"></div>';
   h+=im('textbox-top.png',-43,1207,1607,21,4,'','sc-tb-top');
   h+=im('textbox-mid.png',-63,1231,1627,710,4,'','sc-tb-mid');
   h+=im('textbox-bottom.png',-43,1947,1607,21,4,'','sc-tb-bottom');
