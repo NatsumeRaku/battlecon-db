@@ -354,7 +354,7 @@ main.collapsed #listwrap{display:none!important;}
   font-size:8.987cqw;letter-spacing:.01em;line-height:1.14;overflow:visible}
 .sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#0b0b0b;text-align:center;
   /* 数值标签不要任何底色：靠白描边压住卡图/彩条，避免出现方块 */
-  background:none;white-space:nowrap;overflow:visible;
+  background:none;white-space:nowrap;overflow:visible;letter-spacing:.1em;
   text-shadow:0 0 2px rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.85),0 0 10px rgba(255,255,255,.7);
   font-size:5.546cqw;line-height:.85}
 .sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:right;
@@ -375,7 +375,7 @@ main.collapsed #listwrap{display:none!important;}
 .face-badge-bg{position:absolute;z-index:21;pointer-events:none;background:url(assets/style/face-badge-bg.png) center/100% 100% no-repeat}
 .sc-bottom-band{position:absolute;background:#100e0c;pointer-events:none;border-radius:0 0 2.6cqw 2.6cqw}
 .face-badge-glyph{position:absolute;pointer-events:none;z-index:22}
-.sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.6cqw;font-weight:700;z-index:21;
+.sc-foot{font-family:'BC SimHei',sans-serif;color:#fff;font-size:2.329cqw;font-weight:700;z-index:21;letter-spacing:-.1em;
   -webkit-text-stroke:.25px rgba(0,0,0,.6);text-shadow:0 .2cqw .5cqw rgba(0,0,0,.8);white-space:nowrap}
 .sc-foot.fr{text-align:right}
 /* en Style 卡：标题手写体 Angry、正文 Times、页脚全大写 */
@@ -1905,8 +1905,15 @@ function styleCardHtml(r, terms, zh, kind){
     const lw=base?((zh?vw0:430)):(zh?Math.max(s[12]-s[10], 230):360);
     const lx=base?fx(s[14],vw0):(zh?s[10]:1084);
     const la=base?(zh?'center':'left'):'';
-    h+='<div class="sc-txt sc-lab" style="left:'+scx(lx)+';top:'+scy(s[11])+';width:'+scx(lw)
-      +';height:'+scy(s[13]-s[11])+(la?';text-align:'+la:'')+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
+    if(zh && !stt){
+      /* 中文标签直接用 PSD 文字层导出的图，像素级一致（这些字不会随数据变） */
+      const lw2=s[12]-s[10], lx2=base?fx(s[10],lw2):s[10];
+      h+='<img class="sc-ly sc-labimg" src="assets/style/lab-'+k+'.png" style="left:'+scx(lx2)+';top:'+scy(s[11])
+        +';width:'+scx(lw2)+';height:'+scy(s[13]-s[11])+';z-index:6;object-fit:fill">';
+    }else{
+      h+='<div class="sc-txt sc-lab" style="left:'+scx(lx)+';top:'+scy(s[11])+';width:'+scx(lw)
+        +';height:'+scy(s[13]-s[11])+(la?';text-align:'+la:'')+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
+    }
     const vw=s[16]-s[14], vx=base?fx(s[14],vw):s[14];
     h+='<div class="sc-txt sc-val" style="left:'+scx(vx)+';top:'+scy(s[15])+';width:'+scx(vw)
       +';height:'+scy(s[17]-s[15])+';text-align:'+(base?'left':'right')+'">'
