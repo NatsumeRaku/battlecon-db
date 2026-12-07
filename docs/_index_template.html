@@ -97,7 +97,8 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 /* 普通模式：卡面背景的立绘线稿（颜色取角标色），整卡铺满、贴边裁切 */
 .card-artline{position:absolute;inset:0;border-radius:16px;overflow:hidden;pointer-events:none;z-index:0;
   background:var(--cc,#8b93a7);background:color-mix(in srgb,var(--cc,#8b93a7) 78%,#fff);opacity:.55;mix-blend-mode:screen;
-  -webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+  -webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .card > .card-up,.card > .card-box,.card > .card-foot,.card > .card-idrow{position:relative;z-index:1}
 .card-up{display:flex;flex-direction:column;align-items:stretch;gap:6px;position:relative;z-index:1;min-height:104px}
 .card-idrow{display:flex;align-items:center;flex:1 1 auto;min-width:0;padding-top:1px}
@@ -329,7 +330,7 @@ main.collapsed #listwrap{display:none!important;}
 .sc-fancy{position:absolute;display:block;pointer-events:none;z-index:1;
   background-color:var(--fancy-c,#c5c263);
   -webkit-mask-image:url('assets/style/fancy-bg-mask.png');mask-image:url('assets/style/fancy-bg-mask.png');
-  -webkit-mask-size:100% 100%;mask-size:100% 100%;
+  -webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;
   -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .sc-txt{position:absolute;z-index:6;line-height:1.06;overflow:hidden;white-space:normal}
 .sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
@@ -612,7 +613,7 @@ const RECORDS = __DATA__.filter(function(r){ return !/(?:00|99)$/.test(String((r
 const byId = {};
 for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).push(r); }
 const $ = s => document.querySelector(s);
-const ARTV='?v=2026-12-08c';   /* 立绘线稿重新生成后改这里，破缓存 */
+const ARTV='?v=2026-12-08e';   /* 立绘线稿重新生成后改这里，破缓存 */
 /* ===== 编辑模式：仅 zh 中文层，补丁经 GitHub Issue 提交 ===== */
 let EDIT = localStorage.getItem('bcedit') === '1';
 /* 模板模式：开启时 Style 卡走 PSD 模板渲染；关闭时沿用旧卡面渲染（默认关） */
