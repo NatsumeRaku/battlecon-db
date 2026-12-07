@@ -472,7 +472,7 @@ def main():
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
-    home = inject_verified(inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n), verified)
+    home = inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs)
     bpack = boss_pack(recs)
     bsum = {p['id']: {'s': len(p['setup']), 'p': len(p['platform']), 'f': len(p['foundation'])}
             for p in bpack['en']}

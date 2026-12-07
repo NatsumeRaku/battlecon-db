@@ -100,7 +100,12 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
 .tile.boss .boss-num{font-size:11.5px;line-height:1.4;margin-top:3px;color:#9fbbdf;font-variant-numeric:tabular-nums;letter-spacing:.01em}
 .tile.boss{align-items:flex-start}
 .tile.boss .hid::after{content:'BOSS';margin-left:6px;font-size:.8em;letter-spacing:.08em;color:#6ea8fe}
-.mech{flex:0 1 42%;max-width:42%;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-size:13px;line-height:1.35;color:#e6e9ef;word-break:break-word}
+.mech{flex:0 1 30%;max-width:30%;display:flex;align-items:center;justify-content:flex-end;text-align:right;font-size:13px;line-height:1.35;color:#e6e9ef;word-break:break-word}
+/* 斗士立绘缩略：右侧，裁到头部区域 */
+.pthumb{flex:0 0 auto;width:56px;height:76px;position:relative;overflow:hidden;border-radius:7px;background:#0c1119;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.pthumb img{position:absolute;left:50%;top:-2%;width:240%;max-width:none;height:auto;transform:translateX(-50%);display:block}
+[data-theme="light"] .pthumb{background:#e9edf3;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
 .lang-en .hname{font-family:'BC Copperplate',sans-serif}
 .lang-en .htitle{font-family:'BC Copperplate Light',sans-serif}
 .lang-en .mech{font-family:'BC Times','Times New Roman',serif}
@@ -114,7 +119,10 @@ main{max-width:1500px;margin:0 auto;padding:18px 16px 48px}
   .group>h3{font-size:11px;margin-bottom:7px}
   .series>h2{padding:8px 10px;font-size:13.5px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .tile{flex-direction:column;gap:3px;padding:7px 8px;min-height:0}
+  .tile{flex-direction:column;gap:3px;padding:7px 8px;min-height:0;position:relative}
+  .tile .info{padding-right:46px}
+  .tile .mech{flex:1 1 auto;max-width:100%;justify-content:flex-start;text-align:left}
+  .pthumb{position:absolute;right:7px;top:7px;width:42px;height:56px;border-radius:6px}
   .hid{font-size:8.5px}
   .hname{font-size:15px;line-height:1.22}
   .lang-zh .hname{font-size:16.5px}
@@ -232,7 +240,9 @@ function tile(f, byId, zh, tree){
     +'<div class="hid">ID '+esc(id)+'</div>'
     +'<div class="hname">'+esc(name)+'</div>'
     +(title?'<div class="htitle">'+esc(title)+'</div>':'')
-    +'</div>'+(m?'<div class="mech" data-mid="'+esc(mid)+'">'+esc(m)+'</div>':'')+'</a>';
+    +'</div>'+(m?'<div class="mech" data-mid="'+esc(mid)+'">'+esc(m)+'</div>':'')
+    +((window.__FIGS__&&window.__FIGS__.indexOf(String(id))>=0)?'<div class="pthumb"><img loading="lazy" decoding="async" src="assets/figures/'+esc(id)+'.webp" alt=""></div>':'')
+    +'</a>';
 }
 function groupHtml(title, fighters, byId, zh, tree){
   if(!fighters.length) return '';
