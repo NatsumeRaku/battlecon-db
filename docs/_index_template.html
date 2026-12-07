@@ -1341,7 +1341,11 @@ function showSugBubble(it, anchor) {
   b.style.top = Math.max(8, top) + 'px';
   const cl = b.querySelector('#sbClose'); if (cl) cl.onclick = hideSugBubble;
 }
+/* 卡面上的建议徽标（待处理/已采纳·待上线/已上线 + 字段建议带）2026-12-07 用户要求下线：
+   在手机上与卡图/卡框抢位置、影响排版。建议本身仍在「建议」模式里查看，这里直接不渲染。 */
+const SUG_BADGES_ON = false;
 function decorateSug(root, r) {
+  if (!SUG_BADGES_ON) return;
   if (!root || !r || !window.__SUG__) return;
   hideSugBubble();
   const tree = r.t, id = String(r.j.id || '');
