@@ -479,10 +479,10 @@ body.edit-mode .ed-seg .sym{user-select:none}
 /* ===== 译名来源小标（__NSRC__）：圆点 + 桌面浮层 / 手机底部 sheet ===== */
 /* 总览页小卡：圆点缩小，避免占位过大 */
 .tile .nsrc-dot{width:13px;height:13px;margin:-1px 0 -1px 2px;vertical-align:middle}
-.tile .nsrc-dot::before{width:4px;height:4px;margin:-2px 0 0 -2px}
+.tile .nsrc-dot::before{width:5px;height:5px;margin:-2.5px 0 0 -2.5px}
 .nsrc-dot{position:relative;display:inline-block;width:24px;height:24px;margin:-8px 0 -8px 3px;padding:0;border:0;
   background:none;cursor:pointer;vertical-align:middle;touch-action:manipulation;line-height:0}
-.nsrc-dot::before{content:'';position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;
+.nsrc-dot::before{content:'';position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;box-shadow:0 0 0 1px rgba(8,10,14,.9);
   background:#9aa4b2;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 .nsrc-dot.src-official::before{background:#3bbd57}
 .nsrc-dot.src-owl::before{background:#4a90ff}
@@ -498,7 +498,7 @@ body.hide-alt .nsrc-alt{display:none}
 .nsrc-dot.is-stale::before{background:#e0a800;box-shadow:0 0 0 1px rgba(0,0,0,.35),0 0 0 3px rgba(224,168,0,.18)}
 .nsrc-dot:hover::before{transform:scale(1.35)}
 .nsrc-dot:focus-visible{outline:2px solid var(--acc);outline-offset:0;border-radius:50%}
-@media (max-width:640px){ .nsrc-dot::before{width:6px;height:6px;margin:-3px 0 0 -3px} }
+@media (max-width:640px){ .nsrc-dot::before{width:7px;height:7px;margin:-3.5px 0 0 -3.5px} }
 #nsrcTip{position:fixed;z-index:45;width:min(360px,92vw);background:var(--ed-panel);border:1px solid var(--acc);
   border-radius:10px;padding:10px 12px;box-shadow:0 16px 48px rgba(0,0,0,.65);font-size:12px;color:var(--fg)}
 #nsrcTip[hidden]{display:none}
