@@ -28,7 +28,7 @@
    "timing": "Reveal",
    "condition": "锁定",
    "effect": "+10<initiative> Priority. The opponent cannot avoid attacks",
-   "text": "<gy-b>展示，锁定：</gy-b>+10<initiative> 速度。对手不能回避攻击。"
+   "text": "<gy-b>展示，锁定：</gy-b>+10<initiative> 速度。<b>对手不能回避攻击。</b>"
   },
   {
    "eid": "eba5478",
