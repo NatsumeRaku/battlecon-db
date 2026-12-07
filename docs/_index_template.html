@@ -558,6 +558,7 @@ body.hide-alt .nsrc-alt{display:none}
   align-items:center;justify-content:center;gap:.3cqw;
   background:#f6f4ef;
   border-top:.16cqw solid rgba(24,22,19,.62);border-bottom:.16cqw solid rgba(24,22,19,.55)}
+#lnk-fighter{white-space:nowrap;width:auto;padding:0 10px;text-decoration:none;gap:4px}
 /* 立绘卡名条：字体/字重完全沿用正常斗士卡的 .fc-name/.fc-title，这里只覆盖字号、字距、颜色 */
 .sc-fig .fc-name{color:#14120f;font-size:6.2cqw;line-height:1;letter-spacing:.07em;white-space:nowrap;max-width:92%}
 .sc-fig .fc-title{color:#14120f;font-size:5.4cqw;line-height:1;letter-spacing:.084em;white-space:nowrap;max-width:92%;margin-top:0}
@@ -573,6 +574,7 @@ body.hide-alt .nsrc-alt{display:none}
   <button id="tplTog" class="ltog" title="模板模式">&#9638;</button>
   <button id="emoTog" class="ltog" title="emoji 模式">&#128512;</button>
   <h1><a href="index.html" title="回到总览">BattleCON 卡库</a></h1>
+  <a id="lnk-fighter" class="ltog" href="#" style="display:none" title="打开该斗士的总览页">斗士页</a>
   <button id="sugTog" class="ltog" title="提建议（点选卡片文字后生成 JSON）">建议</button>
   <button id="directTog" class="ltog" title="直接修正（点选文字，填 source 后提交）" style="color:var(--hit);border-color:var(--hit)">直接修正</button>
   <button id="altTog" class="ltog" title="显示/隐藏社区等其他译法">其他译法</button>
@@ -1983,9 +1985,9 @@ function nccCardHtml(r, terms, zh){
 }
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
+  /* 有立绘的斗士：4 位 id 一律走立绘卡（不再依赖模板模式） */
+  { const fig=fighterCardHtml(r, zh); if(fig) return fig; }
   if(TPL){
-    const fig=fighterCardHtml(r, zh);
-    if(fig) return fig;
     const kk=tplKindOf(j.category);
     if(kk==='ua') return uaCardHtml(r, terms, zh);
     if(kk) return styleCardHtml(r, terms, zh, kk);
@@ -2294,6 +2296,19 @@ function detail(r) {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); });
   fitCardText($('#detail'));
   fitStyleText($('#detail'));
+  /* 斗士页入口：任意卡（含 6 位卡）都能回到其 4 位斗士的总览页；公共/无归属隐藏 */
+  (function(){
+    const lf=$('#lnk-fighter'); if(!lf) return;
+    const cid=String((j&&j.id)||'');
+    const fid=cid.slice(0,4);
+    const hasFighter=fid && /^\d{4}$/.test(fid) && !/^0003/.test(fid);
+    if(hasFighter){
+      const ft=(r&&r.t)||$('#tree').value||'zh';
+      lf.href='fighter.html?tree='+encodeURIComponent(ft)+'&id='+encodeURIComponent(fid);
+      lf.style.display='';
+      lf.title=(ft==='zh'?'打开斗士页：':'Fighter page: ')+fid;
+    } else { lf.style.display='none'; }
+  })();
   fitFigBand($('#detail'));
   $('#detail').scrollTop = 0;
   const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
