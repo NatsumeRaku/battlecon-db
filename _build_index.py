@@ -216,6 +216,29 @@ def inject_l10n(html, l10n):
     return html[:pos] + script + html[pos:]
 
 
+def load_figs():
+    """扫描 docs/assets/figures/<4位id>.webp，返回可用立绘的 id 列表。"""
+    path = os.path.join(OUT, 'assets', 'figures')
+    try:
+        names = os.listdir(path)
+    except FileNotFoundError:
+        return []
+    return sorted(f[:-5] for f in names if f.lower().endswith('.webp'))
+
+
+def inject_figs(html, figs):
+    """把可用立绘 id 注入 <head>：前端据此决定斗士卡是否画立绘卡面。"""
+    if not figs:
+        return html
+    script = '<script>window.__FIGS__=' + js_literal(figs) + ';</script>'
+    marker = '<head>'
+    idx = html.find(marker)
+    if idx < 0:
+        return script + html
+    pos = idx + len(marker)
+    return html[:pos] + script + html[pos:]
+
+
 def load_verified():
     """读 convention/斗士核验状态.json：按语言树分列「逐字段核验过」的斗士 id。
 
@@ -444,7 +467,8 @@ def main():
     verified = load_verified()
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
-    browse = inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified)
+    figs = load_figs()
+    browse = inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs)
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()

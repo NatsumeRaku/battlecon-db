@@ -137,7 +137,7 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 .style-card-wrap.lang-zh .sc-effect .t-sb,.ua-card-wrap.lang-zh .t-sb{font-weight:700;font-style:italic}
 .style-card-wrap.lang-zh .sc-effect .t-b,.style-card-wrap.lang-zh .sc-effect .t-bi,
 .ua-card-wrap.lang-zh .t-b,.ua-card-wrap.lang-zh .t-bi{font-weight:900}
-.style-card-wrap.lang-en .sc-effect{font-weight:500}
+.style-card-wrap.lang-en .sc-effect{font-weight:400}
 .style-card-wrap.lang-en .sc-effect .t-b{font-weight:700}
 .style-card-wrap.lang-en .sc-effect .t-sb{font-weight:700;font-style:italic}
 /* ===== 断行规则 =====
@@ -550,6 +550,20 @@ body.hide-alt .nsrc-alt{display:none}
 [data-theme="light"] .ed-bar button.direct{color:#15803d}
 /* emoji 模式：符号不继承斜/粗，统一素色等宽表情字 */
 .emo{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji","Segoe UI Symbol",sans-serif;font-style:normal;font-weight:400;letter-spacing:0}
+
+/* ===== 立绘卡面（斗士卡）：立绘填满牌框内边 + 原位新横幅 ===== */
+.sc-fig .fc-art{position:absolute;overflow:hidden;z-index:1}
+.sc-fig .fc-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.sc-fig .fc-band{position:absolute;z-index:2;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:.3cqw;
+  background:#f6f4ef;
+  border-top:.16cqw solid rgba(24,22,19,.62);border-bottom:.16cqw solid rgba(24,22,19,.55)}
+.sc-fig .fc-name{font-family:'BC Copperplate',serif;color:#14120f;font-size:6.2cqw;font-weight:400;
+  line-height:1;letter-spacing:.07em;white-space:nowrap;max-width:92%}
+.sc-fig.lang-zh .fc-name{font-family:'BC YouShe',sans-serif;font-weight:400;font-size:7.4cqw;letter-spacing:.06em}
+.sc-fig .fc-sub{font-family:'BC Copperplate Light',sans-serif;color:#14120f;font-size:5.4cqw;font-weight:400;
+  line-height:1;letter-spacing:.084em;white-space:nowrap;max-width:92%}
+.sc-fig.lang-zh .fc-sub{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700;font-size:5.2cqw;letter-spacing:.10em}
 </style>
 </head>
 <body>
@@ -1870,6 +1884,46 @@ function uaCardHtml(r, terms, zh){
     +'<span class="ua-fr">'+esc(series?('·'+series):'')+'</span></div>';
   return h+'</div></div>';
 }
+/* ===== 立绘卡（斗士卡，4 位 id）=====
+   全卡框 + 立绘填满内边 + 原位覆盖新横幅（只放斗士全名与称号，各一行）。
+   角标、水印、底栏、文本框一律不画。图源：docs/assets/figures/<id>.webp（650x950）。 */
+const FIG_IDS = new Set((window.__FIGS__ || []).map(String));
+function fighterCardHtml(r, zh){
+  const j=r.j||{}, id=String(j.id||'');
+  if(!FIG_IDS.has(id)) return '';
+  const name = zh ? (j.full_name_zh||j.name_zh||j.name||'') : (j.full_name||j.name||'');
+  const title = zh ? (j.title_zh||j.title||'') : (j.title||'');
+  /* 牌框窗口（实测 full-frame.png 透明区）：x 105..1401，y 99..2008 */
+  const WX=105, WY=99, WW=1296, WH=1909;
+  /* 立绘自带白名条：顶边 87.9%、底边 98.0%（按图高），换算到窗口内 */
+  /* 立绘自带白名条：实测 0101.webp 白条 y=836..918（图高 950），换算到牌框窗口 */
+  const BT=Math.round(WY+WH*0.880), BH=Math.round(WH*0.086);
+  return '<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-fighter style-card-wrap sc-fig" lang="'+(zh?'zh-CN':'en')+'">'
+    +'<div class="card sc-card" style="background:#fff">'
+    +'<div class="fc-art" style="left:'+scx(WX)+';top:'+scy(WY)+';width:'+scx(WW)+';height:'+scy(WH)+'">'
+      +'<img src="assets/figures/'+esc(id)+'.webp" alt="'+esc(name)+'" loading="lazy" decoding="async">'
+    +'</div>'
+    +'<div class="fc-band" style="left:'+scx(WX)+';top:'+scy(BT)+';width:'+scx(WW)+';height:'+scy(BH)+'">'
+      +'<div class="fc-name">'+esc(name)+'</div>'
+      +(title?'<div class="fc-sub">'+esc(title)+'</div>':'')
+    +'</div>'
+    +'<img class="sc-ly" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'
+    +'</div></div>';
+}
+/* 横幅两行各自单行显示：超宽就缩字号 */
+function fitFigBand(root){
+  if(!root) return;
+  root.querySelectorAll('.fc-name,.fc-sub').forEach(el=>{
+    el.style.fontSize='';
+    const base=parseFloat(getComputedStyle(el).fontSize)||30;
+    let k=1;
+    for(let i=0;i<24 && el.scrollWidth>el.clientWidth+2 && k>0.42;i++){
+      k-=0.04;
+      el.style.fontSize=(base*k).toFixed(2)+'px';
+    }
+  });
+}
+
 function tplKindOf(cat){
   if(cat==='Style') return 'style';
   if(cat==='Finisher') return 'fin';
@@ -1929,6 +1983,8 @@ function nccCardHtml(r, terms, zh){
 function cardHtml(r){
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
   if(TPL){
+    const fig=fighterCardHtml(r, zh);
+    if(fig) return fig;
     const kk=tplKindOf(j.category);
     if(kk==='ua') return uaCardHtml(r, terms, zh);
     if(kk) return styleCardHtml(r, terms, zh, kk);
@@ -2237,6 +2293,7 @@ function detail(r) {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); });
   fitCardText($('#detail'));
   fitStyleText($('#detail'));
+  fitFigBand($('#detail'));
   $('#detail').scrollTop = 0;
   const pc = $('#prevCard'); if (pc) pc.onclick = () => goCard(-1);
   const nc = $('#nextCard'); if (nc) nc.onclick = () => goCard(1);
