@@ -1,4 +1,4 @@
-# 战链DIY 数据库 v2.0（清洗版）
+# BattleCON 卡库（battlecon-db）
 
 > 2026-11-22 清洗重组：删除对话内容/冗余注释，JSON只存卡面数据，准则独立归档
 
@@ -9,7 +9,7 @@
 ## 目录结构
 
 ```
-battlecon-diy-zh/
+battlecon-db/
 ├── json-db/                 # 卡面数据库（JSON，按 en/zh 双树 + 角色分目录）
 │   ├── en/                  # 英文树（目录名全英文）
 │   │   ├── 战争篇-WAR/  毁灭篇-DEV/  毁灭篇扩展-DEX/  命运篇-FAT/  独立-SLO/  试炼篇-TRI/  流浪者篇-WAN/
