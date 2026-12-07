@@ -319,6 +319,7 @@ main.collapsed #listwrap{display:none!important;}
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
+.sc-wm-w{filter:brightness(2.4) saturate(0) contrast(.9)}   /* 白色角标的水印跟着提亮 */
 /* 背景斜纹：用角标平均色着色（蒙版保留原图 alpha） */
 .sc-arttop{background:linear-gradient(180deg,rgba(250,248,244,.10),rgba(250,248,244,.34))}
 .sc-artpanel{background:linear-gradient(180deg,rgba(247,245,240,.34),rgba(247,245,240,.76) 32%,rgba(247,245,240,.9))}
@@ -1824,9 +1825,11 @@ function styleCardHtml(r, terms, zh, kind){
     h+='<div class="sc-ly sc-artpanel" style="left:-43px;top:'+scy(1207)+';width:'+scx(1607)+';height:'+scy(801)+';z-index:2"></div>';
   }
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
+  /* 白色角标（white-star8 / star4）的水印要跟着提亮，否则在浅色文本面板上是一坨灰 */
+  const wmWhite=/white-star8|star4/.test(String(j.crest||''));
   /* 水印只镜像位置、不镜像图形：月亮等不对称角标必须与角标同向 */
-  h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:.251">';
+  h+='<img class="sc-ly'+(wmWhite?' sc-wm-w':'')+'" src="'+wmSrc+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:'+(wmWhite?'.5':'.251')+'">';
   h+=im('title-shadow.png',-1,238,1511,151,3);
   h+=im('title-top.png',-43,123,1607,19,4);
   h+=im('title-mid.png',-43,146,1607,96,4);
