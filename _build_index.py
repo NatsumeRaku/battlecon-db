@@ -261,6 +261,15 @@ def load_verified():
     return out
 
 
+def inject_artpos(html):
+    """把立绘→卡面的平移/放大参数注入页面（_plans/artpos.json，SIFT 拟合 TTS 卡图得到）"""
+    p = os.path.join(OUT, 'assets', 'figures', 'artpos.json')
+    if not os.path.exists(p):
+        return html
+    data = json.load(open(p, encoding='utf-8'))
+    return html.replace('</head>', '<script>window.__ARTPOS__=' + json.dumps(data, ensure_ascii=False) + ';</script>\n</head>', 1)
+
+
 def inject_verified(html, verified):
     """把分语言的已核验斗士表注入 <head>（页面在 tile 上标深绿）。"""
     if not verified or not (verified.get('zh') or verified.get('en')):
@@ -468,7 +477,7 @@ def main():
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
     figs = load_figs()
-    browse = inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs)
+    browse = inject_artpos(inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs))
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()

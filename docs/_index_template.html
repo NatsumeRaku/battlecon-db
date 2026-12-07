@@ -315,6 +315,8 @@ main.collapsed #listwrap{display:none!important;}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
 /* 背景斜纹：用角标平均色着色（蒙版保留原图 alpha） */
+.sc-arttop{background:linear-gradient(180deg,rgba(250,248,244,.16),rgba(250,248,244,.5))}
+.sc-artpanel{background:linear-gradient(180deg,rgba(247,245,240,.42),rgba(247,245,240,.80) 32%,rgba(247,245,240,.9))}
 .sc-fancy{position:absolute;display:block;pointer-events:none;z-index:1;
   background-color:var(--fancy-c,#c5c263);
   -webkit-mask-image:url('assets/style/fancy-bg-mask.png');mask-image:url('assets/style/fancy-bg-mask.png');
@@ -1794,7 +1796,22 @@ function styleCardHtml(r, terms, zh, kind){
   /* 招式卡用右半框，且框本身不能跟着内容镜像 */
   else if(base){ h+='<img class="sc-ly" src="assets/style/right-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">'; }
   else { h+=im('left-frame.png',0,0,1504,2106,20); }
+  /* 卡图：用该斗士立绘按 TTS 卡图的平移/放大参数摆放（SIFT 拟合，见 assets/figures/artpos.json）；招式卡另加黑白 */
+  {
+    const ap=(window.__ARTPOS__||{})[fid];
+    const hasFig=window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0;
+    if(hasFig){
+      const d=(ap&&(base?ap.base:ap.style))||(base?[2051,60,13]:[2047,-513,14]);
+      h+='<img class="sc-ly sc-art" src="assets/figures/'+fid+'.webp" alt="" style="left:'+scx(d[1])+';top:'+scy(d[2])
+        +';width:'+scx(d[0])+';height:auto;z-index:0'+(base?';filter:grayscale(1) contrast(1.05)':'')+'">';
+    }
+  }
   h+='<div class="sc-fancy" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(1971)+';z-index:1;--fancy-c:'+cr.c+fl+'"></div>';
+  if(window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0){
+    /* 有卡图时补一层半透明白，压住卡图、让标题带与文本框接近实卡 */
+    h+='<div class="sc-ly sc-arttop" style="left:0;top:'+scy(58)+';width:100%;height:'+scy(220)+';z-index:2"></div>';
+    h+='<div class="sc-ly sc-artpanel" style="left:-43px;top:'+scy(1207)+';width:'+scx(1607)+';height:'+scy(801)+';z-index:2"></div>';
+  }
   const wmSrc=(cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm;
   /* 水印只镜像位置、不镜像图形：月亮等不对称角标必须与角标同向 */
   h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
