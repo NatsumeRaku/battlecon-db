@@ -1899,8 +1899,8 @@ function psdStackHtml(r, terms, zh, kind){
     /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
     const k=549/161, wl=Math.round(482-110*k), wt=Math.round(1309-113*k);
-    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=4" alt="" style="left:'+wl+'px;top:'+wt+'px;width:1504px;height:2106px;transform-origin:0 0;transform:scale('+k.toFixed(4)+');opacity:.45">';   /* 水印在文本框之下 */
-    h+=base?('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:2;transform:scaleX(-1)">'+wmImg+'</div>'):('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:2">'+wmImg+'</div>');
+    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=4" alt="" style="left:'+wl+'px;top:'+wt+'px;width:1504px;height:2106px;transform-origin:0 0;transform:scale('+k.toFixed(4)+');opacity:.25">';   /* 水印在文本框之下 */
+    h+=base?('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:0;transform:scaleX(-1)">'+wmImg+'</div>'):('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:0">'+wmImg+'</div>');
   }else{
     h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6'+(base?';transform:scaleX(-1)':'')+'">';
   }
@@ -2033,13 +2033,13 @@ function styleCardHtml(r, terms, zh, kind){
   const wmColor={'diamond':'tb-red','pentagon':'tb-orange','circle':'tb-blue','hexagon':'tb-yellow'}[wmShape]||null;
   const wmSrc=wmColor?('assets/style2/'+wmColor+'.png?v=1'):((cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm);
   if(wmColor){
-    h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:5;opacity:.55">';
+    h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:2;opacity:.25">';
   } else {
   /* 白色角标（white-star8 / star4）的水印要跟着提亮，否则在浅色文本面板上是一坨灰 */
   const wmWhite=/white-star8|star4/.test(String(j.crest||''));
   /* 水印只镜像位置、不镜像图形：月亮等不对称角标必须与角标同向 */
   h+='<img class="sc-ly'+(wmWhite?' sc-wm-w':'')+'" src="'+wmSrc+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:5;opacity:'+(wmWhite?'.5':'.251')+'">';
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:2;opacity:'+(wmWhite?'.28':'.25')+'">';
   }
   h+=im('title-shadow.png',-1,238,1511,151,3);
   h+=im('title-top.png',-43,123,1607,19,4);
