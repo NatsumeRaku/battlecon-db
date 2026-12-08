@@ -368,7 +368,7 @@ main.collapsed #listwrap{display:none!important;}
   /* 破局（initiative）小三角：实卡是数字右上角的小记号，约为数字一半大 */
   
   /* PSD 数值层实测 166.83px = 11.092cqw */
-  font-size:11.092cqw;line-height:1}
+  font-size:11.092cqw;line-height:1}   /* PSD 数值层实测 166.83px = 11.092cqw */
 /* 时点文字取色：来自正模板色卡层名（橙背景/橙/蓝/绿/红） */
 .style-card-wrap .t-bl{color:#004a80}
 .style-card-wrap .t-r{color:#801212}
@@ -2478,6 +2478,8 @@ function fitStyleText(root) {
     // 长数值（+1▲ / N/A / shield）按容器自动缩字号，避免裁切
     card.querySelectorAll('.sc-val').forEach(v => {
       v.style.fontSize = '';
+      /* 纯数字/带符号的短数值不自动缩，严格按 PSD 字号；只有 N/A、护盾等长串才缩 */
+      if ((v.textContent || '').trim().length <= 3) return;
       const base = parseFloat(getComputedStyle(v).fontSize) || 22;
       let k = 1;
       for (let i = 0; i < 16 && (v.scrollWidth > v.clientWidth + 2 || v.scrollHeight > v.clientHeight + 2) && k > 0.45; i++) {
