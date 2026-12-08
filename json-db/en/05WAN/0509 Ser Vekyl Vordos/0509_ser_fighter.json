@@ -1,9 +1,10 @@
 {
  "id": "0509",
- "name": "Ser Vekyl Vordos",
+ "name": "Vekyl",
  "category": "Fighter",
  "series": "WAN",
  "series_full": "Wanderers of Indines",
+ "full_name": "Ser Vekyl Vordos",
  "special_mechanic": "Wisps",
  "unique_ability": "ETERNAL SERVITUDE",
  "component_list": [

@@ -1,11 +1,12 @@
 {
  "id": "0308",
  "name": "Thessala Three",
- "name_zh": "赛萨拉·三",
+ "name_zh": "赛萨拉",
  "category": "Fighter",
  "series": "FAT",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
+ "full_name_zh": "赛萨拉·三",
  "title": "Special Operative",
  "title_zh": "特种特工",
  "stats": {},

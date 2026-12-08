@@ -1,11 +1,12 @@
 {
  "id": "0210",
  "name": "Dragon Burman",
- "name_zh": "巨龙伯尔曼",
+ "name_zh": "伯尔曼",
  "category": "Fighter",
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
+ "full_name_zh": "巨龙伯尔曼",
  "title": "He Who Tests Heroes",
  "title_zh": "试炼英雄者",
  "fighting_styles": "Boss",
