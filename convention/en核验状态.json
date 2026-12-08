@@ -1349,5 +1349,178 @@
    "notes": "2026-12-09 已补 Suggestion(s)/Transgression 标签、Ongoing 整段 <b>、mechanic_summary af→If，并补 0715 level/fighting_styles。",
    "fixed": true
   }
+ },
+ "suspects": {
+  "010804": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0108 Khadath Ahemusei/010804_khadath_ahemusei_finisher_a_dimensional_exile.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "2026-12-09 已按卡图修复并复核。四值一致；卡面正文为 `Stun Immunity, X is on the Gate.`（**逗号**），`effects[0].text` 作 `</b>. X`（句号），`effects[0].effect` 同。另：卡面有 flavor `“What you need is an extended vacati",
+   "fixed": true
+  },
+  "011504b": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0115 Seth Cremmul/011504b_seth_cremmul_finisher_b_fortune_buster.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "四值一致；Start/Hit 两条条件均为 `the Opponent's attack is a Finisher`，与卡面一致。`text` 省略了 `Start,/Hit,` 前缀，但渲染器 `effBlock`（`_index_template.html` 1790 行）会用 timing+condition 自动补头，非缺文；zh 标签序列镜像 OK",
+   "fixed": false
+  },
+  "020704b": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0207 Cesar Grist/020704b_cesar_grist_finisher_b_level_4.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "2026-12-09 已按卡图修复并复核。四值一致；卡面句末为 `...on your UA).`（句号在右括号**外**），JSON `text` 作 `...UA.)</i>`、`effect` 同，括号/句号顺序颠倒",
+   "fixed": true
+  },
+  "022104b": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0221 Karin Brandtford/022104b_karin_brandtford_finisher_b_red_moon.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "四值一致；`Before, Jager in nearest space behind the Opponent: +10 Power.` 时点、条件、Jager 斜体、+10 Power 加粗均对；zh 标签镜像 OK",
+   "fixed": false
+  },
+  "022806b": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0228 Oriana Vellopholetta/022806b_oriana_vellopholetta_finisher_b_null_eraser.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "2026-12-09 已按卡图修复并复核。四值一致。卡面 `Spend 10 Magic` 中 **`10 Magic` 整体斜体**；en `text` 仅包 `<i-sb>Magic</i-sb>`，`10` 在标签外；zh 包的是 `<i-sb>10 魔力</i-sb>`。en/zh 标签范围不一致，且违反「数字+数量词整体入 `<i-sb>`」规范",
+   "fixed": true
+  },
+  "040704b": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0407 Lucida Malephaise/040704b_lucida_malephaise_finisher_b_embalming.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "四值一致；`Stun Immunity` 与 `Before, you were not hit: Advance 1-2.` 均对；zh 标签镜像 OK。附：en `flavor` 缺卡面弯引号（卡面 `“Let's lighten your load...”`）",
+   "fixed": false
+  },
+  "070104b": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0701 Anath Adrasteia/070104b_anath_adrasteia_finisher_b_dark_revulsion.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "四值一致（`*` 确在卡面）；`(This attack's Range is 1 and is not modified...)` 与 `Hit: ...` 全文、斜体、时点均对；zh 标签镜像 OK",
+   "fixed": false
+  },
+  "070704b": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0707 Himel Nine/070704b_himel_nine_finisher_b_i_k_38.png",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "四值一致；`<b>Vulnerable</b>` 对；大段 flavour 全大写逐字保留。附：en `name` 为 `I.K.38`，卡面与译名对照表均为 `I.K. 38`（zh 有空格）",
+   "fixed": false
+  },
+  "071204": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0712 Raritti Sikhar/071204_raritti_sikhar_finisher_a_xiii_death.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "四值一致；Before 段与 `1~4*`（斜体）逐字对；zh 标签镜像 OK",
+   "fixed": false
+  },
+  "071504": {
+   "date": "2026-12-09",
+   "batch": "stats-batch",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0715 Victor/071504_victor_finisher_a_stroke_midnight.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "notes": "**stats 本身正确**，但本行 image 内容实为 Thrill of a Lifetime（1~2 / 3 / 6+先制 / 0）；`..._b_thrill_lifetime.jpg` 内容才是 Stroke of Midnight（57/58/59/60）。参考卡 `071502b_victor_reference_finishers.jpg` 亦证：Thrill 1~2/3/6*/0、Stroke 57/58/59/60",
+   "fixed": false
+  },
+  "010404": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0104 Hepzibah Culotre/010404_hepzibah_culotre_finisher_a_seal_pact.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "卡面：`Armor 2`（居中、无句点）／`After: For the rest of the duel, gain \"Ante: Trash 2 Force to activate a Pact.\"`；en `\"<b>Armor 2</b>.\"`、zh `\"<b>护甲 2</b>。\"`，Pact/契约为纯文本。",
+   "fixed": false
+  },
+  "020305": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0203 Arec Russel Zane/020305_arec_russel_zane_style1_manipulative.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "卡面放大：`Name a Base in the Opponent's hand.`／`the named Base` 均为正体；en text `<i-sb>Base</i-sb>`×2。对照同卡「Influence」明显斜体。",
+   "fixed": false
+  },
+  "030404": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0304 Irilandra Dayamorella/030404_irilandra_dayamorella_finisher_a.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "卡面：`Ignore Guard`（无句点）／`Hit: For the rest of the duel, gain \"Reveal: Apply your Facade's Exceed to your attack.\"`；en `\"<b>Ignore Guard</b>.\"`、zh `\"<b>无视韧性</b>。\"`。",
+   "fixed": false
+  },
+  "030507": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0305 Jager Brandtford/030507_jager_brandtford_style3_refined.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "卡面三段与 json 三条 effects 顺序、时点、文本一致；`optional: true` 仅挂在 Hit 条。",
+   "fixed": false
+  },
+  "030508": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0305 Jager Brandtford/030508_jager_brandtford_style4_hounding.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "2026-12-09 已按卡图修复并复核。卡面放大：`\"Reveal, Signature Move anted: +3 Priority.\"`；en text `<gy-b>Reveal Signature Move placed by Ante:</gy-b>`，en effect 字段同错；同角色 030507 en 已用 `<gy-b>Reveal, ",
+   "fixed": true
+  },
+  "040804": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0408 Trias Blackwind/040804_trias_blackwind_finisher_a_jetstream.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "2026-12-09 已按卡图修复并复核。卡面：`Before, Optional: Trash an Embellishment to Advance 3.`＋`Before, Range 1~3: Trash any number of Embellishments for +2 Power each.`（均无 in your supply）；en e0e",
+   "fixed": true
+  },
+  "050317": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0503 Dajiin Nidala/050317_dajiin_nidala_wishcard_grant_me_flight.png",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "卡面：`Granted: Gain the following effects:`＋两个 `• Before:/• After:` 子弹；en 单条 text 用 `<br>•` 还原，zh 镜像。",
+   "fixed": false
+  },
+  "070104": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0701 Anath Adrasteia/070104_anath_adrasteia_finisher_a_devastation_now.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "2026-12-09 已按卡图修复并复核。卡面放大：`\"Start: Suffer Chip 2.\"` 的 `Chip 2` 为正体加粗；符号映射表明确 `<b>Chip 2</b>`；全库 `<b>Chip N</b>` 64 处 vs `<i-sb>Chip N</i-sb>` 10 处。",
+   "fixed": true
+  },
+  "071516b": {
+   "date": "2026-12-09",
+   "batch": "timing-batch",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0715 Victor/071516b_victor_transgressioncard_b_transgression.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "notes": "2026-12-09 已按卡图修复并复核。卡面放大：`2. Reveal: +0▲ Priority.`（小实心三角）；同卡第 5 条才是 `1~6*`（星号）。符号映射表 `<initiative>`＝▲，先例 000503「+0<initiative> Priority」、022901b「+10<initiative> Priority」。",
+   "fixed": true
+  }
  }
 }

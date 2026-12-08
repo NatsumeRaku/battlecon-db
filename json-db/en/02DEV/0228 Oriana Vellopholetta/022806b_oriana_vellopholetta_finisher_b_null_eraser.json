@@ -18,7 +18,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend 10 Magic. If you did, your Range becomes 2~5*",
-   "text": "<g-b>Start:</g-b> Spend 10 <i-sb>Magic</i-sb>. If you did, your Range becomes 2~5*."
+   "text": "<g-b>Start:</g-b> Spend <i-sb>10 Magic</i-sb>. If you did, your Range becomes 2~5*."
   }
  ],
  "linked": {

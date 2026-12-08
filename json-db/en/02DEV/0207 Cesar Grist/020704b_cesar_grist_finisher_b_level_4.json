@@ -17,8 +17,8 @@
    "eid": "ee8af91",
    "timing": "",
    "condition": "",
-   "effect": "Stun Immunity (You can't be stunned, even by the Start trigger on your UA.)",
-   "text": "<b>Stun Immunity</b> <i>(You can't be stunned, even by the Start trigger on your UA.)</i>"
+   "effect": "Stun Immunity (You can't be stunned, even by the Start trigger on your UA).",
+   "text": "<b>Stun Immunity</b> <i>(You can't be stunned, even by the Start trigger on your UA).</i>"
   }
  ],
  "linked": {

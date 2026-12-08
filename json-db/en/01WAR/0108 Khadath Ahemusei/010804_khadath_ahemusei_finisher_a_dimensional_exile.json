@@ -11,13 +11,14 @@
   "priority": "0<initiative>",
   "guard": "<stun-shield>"
  },
+ "flavor": "\"What you need is an extended vacation!\"",
  "effects": [
   {
    "eid": "e360d3d",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Stun Immunity. X is on the Gate",
-   "text": "<b>Stun Immunity</b>. X is on the <i-sb>Gate</i-sb>."
+   "effect": "Stun Immunity, X is on the Gate",
+   "text": "<b>Stun Immunity</b>, X is on the <i-sb>Gate</i-sb>."
   }
  ],
  "linked": {
