@@ -360,6 +360,10 @@ main.collapsed #listwrap{display:none!important;}
 .sc-psdtxt.sc-vv{font-family:'BC Charlemagne',serif;font-weight:700}
 .sc-psdtxt.sc-ft{color:#fff;font-family:'Microsoft YaHei','SimHei','BC SourceSerifCN',sans-serif;font-weight:600;-webkit-text-stroke:.7px #2e2e2e;text-shadow:0 0 4px rgba(45,45,45,.95),0 0 4px rgba(45,45,45,.85)}
 .sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;line-height:1.05;background:#111;border-radius:6px}
+.sc-effbox{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-weight:550;font-size:100.1px;line-height:1.34;color:#141414;text-align:center}
+.sc-effline{position:relative;padding:6px 20px}
+.sc-effline.bg-gray{background:url(assets/style2/panel-var.png) center/100% 100% no-repeat}
+.sc-effline.bg-orange{background:rgba(214,168,88,.28);border-radius:14px}
 .sc-fm-line{position:absolute;height:1px;background:rgba(20,24,30,.18);z-index:6}
 /* 数值标签后的白色渐变条带（PSD 矩形3 的渐变叠加） */
 .sc-labhaze{background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45));pointer-events:none}
@@ -1893,6 +1897,16 @@ function psdStackHtml(r, terms, zh, kind){
       h+='<img class="sc-ly" src="assets/style2/'+bd+'.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:9">';
     } else if(j.discard_pile===1 || j.discard_pile===2){
       h+='<img class="sc-ly" src="assets/style2/badge-'+j.discard_pile+'.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:9">';
+    }
+    /* 效果正文：PSD 坐标 181,1367 起，100.1px；灰色背景段用「可变文本框」拉伸 */
+    {
+      const effs=(r.j&&r.j.effects)||[];
+      if(effs.length){
+        const lines=effs.map(e=>({t:rt((e&&(e.text||e.effect))||'',terms), bg:String((e&&e.background)||'').toLowerCase()}));
+        h+='<div class="sc-effbox" style="left:181px;top:1367px;width:1150px">'
+          + lines.map(o=>'<div class="sc-effline'+(o.bg==='gray'?' bg-gray':'')+(o.bg==='orange'?' bg-orange':'')+'">'+o.t+'</div>').join('')
+          + '</div>';
+      }
     }
     /* 页脚：左=斗士名，右=·系列（PSD y=1972，35.03px） */
     const fp=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
