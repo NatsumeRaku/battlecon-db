@@ -1898,7 +1898,7 @@ function psdStackHtml(r, terms, zh, kind){
     const ap=(window.__ARTPOS__||{})[fid]||{};
     const d=ap[kind==='base'?'base':(kind==='fin'?'fin':'style')]||ap.style||[2047,-513,14];
     const w=Math.round(d[0]), l=Math.round(d[1]), t=Math.round(d[2]);   /* artpos 已是 1504 设计坐标 */
-    h+='<img class="sc-ly" src="assets/figures/'+fid+'.webp" alt="" style="left:'+(base?l-60:l)+'px;top:'+t+'px;width:'+w+'px;height:auto;z-index:1'+(base?';filter:grayscale(1)':'' )+'">';
+    h+='<img class="sc-ly" src="assets/figures/'+fid+'.webp" alt="" style="left:'+(base?l-140:l)+'px;top:'+t+'px;width:'+w+'px;height:auto;z-index:1'+(base?';filter:grayscale(1)':'' )+'">';
   }
   /* 斜纹：按角标主色着色，透明度保持 .85 */
   const ST_C={diamond:'#d97052',pentagon:'#c6811f',hexagon:'#a6a916',circle:'#45abba','tri-down':'#609745',
