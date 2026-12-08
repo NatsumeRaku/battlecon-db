@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "e7feda8",
+   "eid": "e7d099c",
    "timing": "When",
    "condition": "你被命中",
    "effect": "Place a Gel in your space and Retreat 1-2. If you did, +2 Power",

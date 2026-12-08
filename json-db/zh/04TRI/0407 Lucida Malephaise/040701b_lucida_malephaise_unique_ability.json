@@ -16,7 +16,7 @@
    "text": "<b>初始设置：</b>消耗所有撕裂/吞噬指示物，并以撕裂面朝上放置。"
   },
   {
-   "eid": "ec0fa80",
+   "eid": "ee9daa5",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use a Consume Token, and flip it to its Rend side as you deplete it",

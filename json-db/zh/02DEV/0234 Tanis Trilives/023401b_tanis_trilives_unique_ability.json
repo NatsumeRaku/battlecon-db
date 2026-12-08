@@ -23,7 +23,7 @@
    "text": "附身：你供应区中的木偶被视为已附身。"
   },
   {
-   "eid": "ea92cb0",
+   "eid": "e109556",
    "timing": "Recycle",
    "condition": "",
    "effect": "Withdraw a Puppet in an unoccupied space to place the other Puppet from your supply into your space, then teleport to the space the withdrawn Puppet left",

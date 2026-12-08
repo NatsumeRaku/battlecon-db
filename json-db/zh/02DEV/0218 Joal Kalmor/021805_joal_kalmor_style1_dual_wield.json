@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "eb635e0",
+   "eid": "eafc11f",
    "timing": "Before",
    "condition": "距离不是 N/A",
    "effect": "Swap your Base with a Base from your Stockpile. Continue resolving this attack using the new Base",

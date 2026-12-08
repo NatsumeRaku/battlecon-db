@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "e86944d",
+   "eid": "e1948c3",
    "timing": "When",
    "condition": "你在距离 1 被命中",
    "effect": "Stun Immunity",

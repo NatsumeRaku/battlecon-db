@@ -21,13 +21,15 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 2, you can ante each Overload 3 times in one beat.",
-   "text": "Armor 2, you can ante each Overload 3 times in one beat."
+   "text": "Armor 2, you can ante each Overload 3 times in one beat.",
+   "eid": "e520de9"
   },
   {
    "timing": "Recycle",
    "condition": "",
    "effect": "<b>Recycle:</b> 21+ Life: Gain 4 Force. 11-20 Life: Gain 5 Force. 10 or less Life: Gain 6 Force.",
-   "text": "<b>Recycle:</b> 21+ Life: Gain 4 Force. 11-20 Life: Gain 5 Force. 10 or less Life: Gain 6 Force."
+   "text": "<b>Recycle:</b> 21+ Life: Gain 4 Force. 11-20 Life: Gain 5 Force. 10 or less Life: Gain 6 Force.",
+   "eid": "e127a16"
   }
  ],
  "source": "Official Card (TTS Mod)"

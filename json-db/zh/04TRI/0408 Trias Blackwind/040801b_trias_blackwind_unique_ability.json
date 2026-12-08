@@ -39,7 +39,7 @@
    "text": "<gy-b>展示，1+ 激活饰彩：</gy-b>若你有 2 个激活饰彩，<i-sb>-3 速度</i-sb>。否则，<i-sb>-1 速度</i-sb>。展示的饰彩适用于你的攻击。"
   },
   {
-   "eid": "e2b021f",
+   "eid": "e414526",
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Embellishments in Discard Pile 2 into your supply. Put any Embellishments in Discard Pile 1 into Discard Pile 2. Put any active Embellishments into Discard Pile 1. Embellishments are deactivated when they move to a Discard Pile",

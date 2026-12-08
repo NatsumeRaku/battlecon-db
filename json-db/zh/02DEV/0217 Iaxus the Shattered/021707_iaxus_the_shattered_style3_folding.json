@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "e310141",
+   "eid": "ecb3542",
    "timing": "Hit",
    "condition": "二选一",
    "effect": "Range 1: Push 1-5. Range 2+: Pull 1-2",

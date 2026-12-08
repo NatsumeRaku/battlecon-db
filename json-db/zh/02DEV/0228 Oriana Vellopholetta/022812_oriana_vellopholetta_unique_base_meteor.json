@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "e6cdfb7",
+   "eid": "e53d2ca",
    "timing": "",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled.",
@@ -29,7 +29,7 @@
    "text": "<bl-b>前置：</bl-b>+X 距离，X 是你的<i-sb>混沌</i-sb>。<i>（这会同时提高你的最大与最小距离。）</i>"
   },
   {
-   "eid": "e20b393",
+   "eid": "e8c1f5c",
    "timing": "After",
    "condition": "",
    "effect": "Regain 2 Magic.",

@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "e010f8e",
+   "eid": "e4fd037",
    "timing": "Before",
    "condition": "",
    "effect": "Advance 3 if you anted both Blades. Otherwise, Advance 2 if you anted a Blade",

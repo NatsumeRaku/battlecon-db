@@ -16,7 +16,7 @@
    "text": "<b>初始设置：</b>将<i-sb>冰</i-sb>标记放在德拉维尔身后的场地边缘，将<i-sb>蒸汽</i-sb>标记放在他身前的场地边缘。"
   },
   {
-   "eid": "e1417b1",
+   "eid": "eb276fe",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Dravil's Ice triggers activate if he is closer to the Ice Marker than the Opponent. Dravil's Steam triggers activate if he is closer to the Steam Marker than the Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)",

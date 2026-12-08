@@ -9,7 +9,7 @@
  "mechanic_summary": "Cindra has a Human and Phoenix Form. She starts in her safer Human form, then changes to her dangerous Phoenix Form at half life. Each Form has its own set of Styles.",
  "effects": [
   {
-   "eid": "e44a3aa",
+   "eid": "ebed8ae",
    "timing": "Setup",
    "condition": "",
    "effect": "Are Human",

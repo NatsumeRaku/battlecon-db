@@ -31,7 +31,7 @@
    "text": "<gy-b>展示：</gy-b>获得任何已激活灵铐上的加成。"
   },
   {
-   "eid": "e7e132e",
+   "eid": "e203dd9",
    "timing": "End",
    "condition": "你的攻击命中",
    "effect": "Activate a Shackle that was not anted this beat",

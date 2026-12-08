@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "e4184ef",
+   "eid": "ec51661",
    "timing": "Reveal",
    "condition": "未投注霜流",
    "effect": "+1 Power per depleted Frostflow",

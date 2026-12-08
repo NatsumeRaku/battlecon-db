@@ -24,14 +24,14 @@
    "background": "Orange Bar"
   },
   {
-   "eid": "e272aa2",
+   "eid": "e5599d2",
    "timing": "Hit",
    "condition": "",
    "effect": "Regain a Recursion, placing it on your Attack Pair",
    "text": "<r-b>命中：</r-b>回收 1 个<i-sb>递归</i-sb>，放在你的攻击组合上。"
   },
   {
-   "eid": "ecd8bfe",
+   "eid": "e7605f5",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Recursion can be placed on your Attack Pair; when the Attack Pair cycles to Discard 1, move Recursion on it to Discard 1 as well. When all cards in a Discard move to another location, Recursion in that Discard moves to the new location of the cards. Recursion moved to your Hand becomes depleted. Recursions in Discard Piles are considered to be in your supply (they can be spent and depleted)",

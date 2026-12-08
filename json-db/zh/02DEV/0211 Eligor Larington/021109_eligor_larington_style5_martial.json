@@ -22,7 +22,7 @@
    "text": "<bl-b>前置，你被命中：</bl-b> <i-sb>+2 威力</i-sb>。"
   },
   {
-   "eid": "ee2b01c",
+   "eid": "e9d1072",
    "timing": "Before",
    "condition": "5 Vengeance",
    "effect": "Before, 5+ Vengeance Held: +2 Power",

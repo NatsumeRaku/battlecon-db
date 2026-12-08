@@ -22,7 +22,7 @@
    "text": "<bl-b>前置：</bl-b>撤回所有位于对手身上及相邻格的「前进」。若撤回过任何「前进」，则<i-sb>+2 威力</i-sb>。"
   },
   {
-   "eid": "ef3ec70",
+   "eid": "ef5026c",
    "timing": "End",
    "condition": "",
    "effect": "Teleport to a space within Range",

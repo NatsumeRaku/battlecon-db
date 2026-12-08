@@ -15,7 +15,7 @@
  },
  "effects": [
   {
-   "eid": "e129925",
+   "eid": "e081a25",
    "timing": "Reveal",
    "condition": "已投注霜流",
    "effect": "Negate Power and Armor bonuses from Frostflow. Regain a Frostflow",

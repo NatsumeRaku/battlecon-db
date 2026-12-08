@@ -9,7 +9,7 @@
  "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning.",
  "effects": [
   {
-   "eid": "ea4e41e",
+   "eid": "ee4577c",
    "timing": "Setup",
    "condition": "",
    "effect": "Place Target A on the center of the arena. Place Target B on the far edge of the arena (behind the Opponent). Place Target C in your supply. It can be placed only by the effect of your Finisher",

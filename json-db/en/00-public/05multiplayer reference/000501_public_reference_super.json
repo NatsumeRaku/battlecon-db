@@ -21,13 +21,15 @@
    "timing": "",
    "condition": "",
    "effect": "You can ante each Overload 2 times in one beat.",
-   "text": "You can ante each Overload 2 times in one beat."
+   "text": "You can ante each Overload 2 times in one beat.",
+   "eid": "eca9f12"
   },
   {
    "timing": "Recycle",
    "condition": "",
    "effect": "<b>Recycle:</b> 16+ Life: Gain 2 Force. 8-15 Life: Gain 3 Force. 7 or less Life: Gain 4 Force.",
-   "text": "<b>Recycle:</b> 16+ Life: Gain 2 Force. 8-15 Life: Gain 3 Force. 7 or less Life: Gain 4 Force."
+   "text": "<b>Recycle:</b> 16+ Life: Gain 2 Force. 8-15 Life: Gain 3 Force. 7 or less Life: Gain 4 Force.",
+   "eid": "e727ddd"
   }
  ],
  "source": "Official Card (TTS Mod)"
