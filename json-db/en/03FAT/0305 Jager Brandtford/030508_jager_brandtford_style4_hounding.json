@@ -16,8 +16,8 @@
    "eid": "eb7315a",
    "timing": "Hit",
    "condition": "",
-   "effect": "Next beat, gain \"Reveal Signature Move placed by Ante: +3 Priority.\"",
-   "text": "<r-b>Hit:</r-b> Next beat, gain \"<gy-b>Reveal Signature Move placed by Ante:</gy-b> <i-sb>+3 Priority</i-sb>.\""
+   "effect": "Next beat, gain \"Reveal, Signature Move anted: +3 Priority.\"",
+   "text": "<r-b>Hit:</r-b> Next beat, gain \"<gy-b>Reveal, Signature Move anted:</gy-b> <i-sb>+3 Priority</i-sb>.\""
   },
   {
    "eid": "eb70190",

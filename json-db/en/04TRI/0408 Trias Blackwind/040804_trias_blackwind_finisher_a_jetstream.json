@@ -18,14 +18,14 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Ignore Priority penalties applied by your Unique Ability",
-   "text": "<gy-b>Reveal:</gy-b> <i-sb>Ignore</i-sb> Priority penalties applied by your Unique Ability."
+   "text": "<gy-b>Reveal:</gy-b> Ignore Priority penalties applied by your Unique Ability."
   },
   {
    "eid": "e0eb520",
    "timing": "Before",
    "condition": "",
-   "effect": "Trash an Embellishment in your supply to Advance 3. | Before, Range 1~3: Trash any number of Embellishments in your supply for +2 Power each",
-   "text": "<bl-b>Before, Optional:</bl-b> Trash an <i-sb>Embellishment</i-sb> in your supply to Advance 3. | <bl-b>Before, Range 1~3:</bl-b> Trash any number of <i-sb>Embellishments</i-sb> in your supply for <i-sb>+2 Power</i-sb> each.",
+   "effect": "Trash an Embellishment to Advance 3",
+   "text": "<bl-b>Before, Optional:</bl-b> Trash an <i-sb>Embellishment</i-sb> to Advance 3.",
    "optional": true
   },
   {

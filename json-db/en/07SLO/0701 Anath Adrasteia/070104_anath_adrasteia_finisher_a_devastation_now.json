@@ -25,7 +25,7 @@
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, +4 Power and gain “Start: Suffer Chip 2.”",
-   "text": "<bl-b>After:</bl-b> For the rest of the duel, <i-sb>+4 Power</i-sb> and gain “<g-b>Start:</g-b> Suffer <i-sb>Chip 2</i-sb>.”"
+   "text": "<bl-b>After:</bl-b> For the rest of the duel, <i-sb>+4 Power</i-sb> and gain “<g-b>Start:</g-b> Suffer <b>Chip 2</b>.”"
   }
  ],
  "linked": {

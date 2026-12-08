@@ -27,7 +27,7 @@
    "timing": "After",
    "condition": "",
    "effect": "For the rest of the duel, +4 Power and gain “Start: Suffer Chip 2.”",
-   "text": "<bl-b>后置：</bl-b>本场对决剩余时间内，获得 <i-sb>+4 威力</i-sb> 与「<g-b>开始：</g-b>受到<i-sb>削命 2</i-sb>」。"
+   "text": "<bl-b>后置：</bl-b>本场对决剩余时间内，获得 <i-sb>+4 威力</i-sb> 与「<g-b>开始：</g-b>受到<b>削命 2</b>」。"
   }
  ],
  "linked": {
