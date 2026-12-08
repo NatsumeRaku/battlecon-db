@@ -103,9 +103,9 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 .card::before{content:'';position:absolute;inset:5px;border:1px solid rgba(255,255,255,.06);border-radius:11px;pointer-events:none}
 /* 普通模式：卡面背景的立绘线稿（颜色取角标色），整卡铺满、贴边裁切 */
 .card-artline{position:absolute;inset:0;border-radius:16px;overflow:hidden;pointer-events:none;z-index:0;
-  background:var(--cc,#8b93a7);background:color-mix(in srgb,var(--cc,#8b93a7) 78%,#fff);opacity:.55;mix-blend-mode:screen;
+  background:var(--cc,#8b93a7);background:color-mix(in srgb,var(--cc,#8b93a7) 78%,#fff);opacity:.25;mix-blend-mode:screen;
   -webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center;
-  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:.55}
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:.25}
 .card > .card-up,.card > .card-box,.card > .card-foot,.card > .card-idrow{position:relative;z-index:1}
 .card-up{display:flex;flex-direction:column;align-items:stretch;gap:6px;position:relative;z-index:1;min-height:104px}
 .card-idrow{display:flex;align-items:center;flex:1 1 auto;min-width:0;padding-top:1px}
@@ -1915,7 +1915,7 @@ function psdStackHtml(r, terms, zh, kind){
     /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
     const wmCls='sc-ly'+(wm==='crest-star8'?' sc-wm-w':'');
-    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.7">';
+    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.25">';
     h+=base?('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4;transform:scaleX(-1)">'+wmImg+'</div>'):('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImg+'</div>');
   }else{
     h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6'+(base?';transform:scaleX(-1)':'')+'">';
