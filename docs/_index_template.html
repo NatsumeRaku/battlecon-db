@@ -358,7 +358,7 @@ main.collapsed #listwrap{display:none!important;}
 .sc-psdtxt{position:absolute;z-index:12;color:#0b0b0b;line-height:1;white-space:nowrap;pointer-events:none}
 .sc-psdtxt.sc-tt{font-family:'BC Pangmen','BC YouShe',serif;font-weight:400}
 .sc-psdtxt.sc-vv{font-family:'BC Charlemagne',serif;font-weight:700}
-.sc-psdtxt.sc-ft{color:#fff;font-family:'BC SourceSerifCN',serif;font-weight:600;-webkit-text-stroke:.7px #2e2e2e;text-shadow:0 0 3px rgba(45,45,45,.95),0 0 2px rgba(45,45,45,.9)}
+.sc-psdtxt.sc-ft{color:#fff;font-family:'Microsoft YaHei','SimHei','BC SourceSerifCN',sans-serif;font-weight:600;-webkit-text-stroke:.7px #2e2e2e;text-shadow:0 0 3px rgba(45,45,45,.95),0 0 2px rgba(45,45,45,.9)}
 .sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;line-height:1.05;background:#111;border-radius:6px}
 .sc-fm-line{position:absolute;height:1px;background:rgba(20,24,30,.18);z-index:6}
 /* 数值标签后的白色渐变条带（PSD 矩形3 的渐变叠加） */
@@ -1890,17 +1890,17 @@ function psdStackHtml(r, terms, zh, kind){
     /* 角标：α/β=终结技正反；1/2 是「初始弃牌堆」标记，需数据给出后才印（规则书 p27/p29） */
     if(kind==='fin'){
       const bd = /b$/.test(String(j.id||'')) ? 'badge-beta' : 'badge-alpha';
-      h+=L('assets/style2/'+bd+'.png?v=1', 9);
+      h+='<img class="sc-ly" src="assets/style2/'+bd+'.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:9">';
     } else if(j.discard_pile===1 || j.discard_pile===2){
-      h+=L('assets/style2/badge-'+j.discard_pile+'.png?v=1', 9);
+      h+='<img class="sc-ly" src="assets/style2/badge-'+j.discard_pile+'.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:9">';
     }
     /* 页脚：左=斗士名，右=·系列（PSD y=1972，35.03px） */
     const fp=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
     const fJ=(fp&&fp.j)||null;
     const fName=fJ?String((zh?(fJ.full_name_zh||fJ.name_zh):(fJ.full_name||fJ.name))||''):'';
     const fSer=fJ?String((zh?seriesShort(fJ):(fJ.series||''))||''):'';
-    h+=T(esc(fName), 146, 1982, 780, 35.03, 'left', 0, 'sc-ft');
-    h+=T(fSer?'·'+esc(fSer):'', 746, 1982, 600, 35.03, 'right', '-.1em', 'sc-ft');
+    h+=T(esc(fName), 146, 1970, 780, 35.03, 'left', 0, 'sc-ft');
+    h+=T(fSer?'·'+esc(fSer):'', 746, 1970, 600, 35.03, 'right', '-.1em', 'sc-ft');
   }
   const cf={'diamond':'crest-red','pentagon':'crest-orange','circle':'crest-blue','hexagon':'crest-yellow'}[shape];
   h+=L('assets/style2/'+frame+'?v=1', 20);
