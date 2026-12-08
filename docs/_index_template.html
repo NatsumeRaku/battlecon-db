@@ -1915,12 +1915,12 @@ function psdStackHtml(r, terms, zh, kind){
     /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
     const wmCls='sc-ly';
-    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.25">';
+    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.15">';
     const wmUse=(base && wm==='tb-moon')?'tb-moon-r':wm;
     const wmImgOut=wmImg.replace('assets/style2/'+wm+'.png','assets/style2/'+wmUse+'.png');
     h+='<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImgOut+'</div>';
   }else{
-    h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:4;opacity:1">';
+    h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:4;opacity:.6">';
   }
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
   const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
