@@ -356,6 +356,7 @@ main.collapsed #listwrap{display:none!important;}
 .sc-fm-chip i{font-style:normal;opacity:.85}.sc-fm-chip b{font-family:'BC Charlemagne',serif;font-size:3.2cqw}
 .sc-fm-chipv{justify-content:center}.sc-fm-chipv b{font-size:4.6cqw}
 .sc-psdtxt{position:absolute;z-index:12;color:#0b0b0b;line-height:1;white-space:nowrap;pointer-events:none}
+.sc-psdtxt.sc-vv .sc-init{font-size:.42em;vertical-align:super;line-height:0;margin-left:.02em}
 .sc-psdtxt.sc-tt{font-family:'BC Pangmen','BC YouShe',serif;font-weight:400}
 .sc-psdtxt.sc-vv{font-family:'BC Charlemagne',serif;font-weight:700}
 .sc-psdtxt.sc-ft{color:#fff;font-family:'Microsoft YaHei','SimHei','BC SourceSerifCN',sans-serif;font-weight:600;-webkit-text-stroke:.7px #2e2e2e;text-shadow:0 0 4px rgba(45,45,45,.95),0 0 4px rgba(45,45,45,.85)}
@@ -1889,8 +1890,14 @@ function psdStackHtml(r, terms, zh, kind){
     +'text-align:'+(align||'right')+';letter-spacing:'+(ls||0)+'">'+html+'</div>';
   if(kind!=='status'){
     h+=T(esc(nm), base?120:640, 120, base?620:724, 135.13, base?'left':'right', '.09em', 'sc-tt');
-    const rv=k=>{const v=stt0[k]; return (v===undefined||v===null||v==='')?null:rt(String(v),terms);};
-    const rows=[[rv('range'),429.5],[rv('power'),661.5],[rv('priority'),892.5],[rv('guard'),1124.5]];
+    const rv=k=>{const v=stt0[k]; if(v===undefined||v===null||v==='') return null;
+      let t=rt(String(v),terms);
+      /* 破局三角：做成上标小三角，贴着数值上沿 */
+      t=t.replace(/▲/g,'<span class="sc-init">▲</span>');
+      return t;};
+    const hasStun=/眩晕免疫|stun immunity/i.test(effAll);
+    const guardVal=(hasStun && /^\s*<[^>]+>\s*$/.test(String(stt0.guard||''))) ? null : rv('guard');
+    const rows=[[rv('range'),429.5],[rv('power'),661.5],[rv('priority'),892.5],[guardVal,1124.5]];
     rows.forEach(function(pair){
       if(pair[0]===null||pair[0]==='') return;
       h+=T(pair[0], base?118:1010, pair[1]-85, base?430:360, 166.83, base?'left':'right', 0, 'sc-vv');
