@@ -441,7 +441,7 @@ main.collapsed #listwrap{display:none!important;}
 .ua-card-wrap .card.ua-card{border:16px solid #0b0d12;border-radius:26px;box-sizing:border-box;display:flex;flex-direction:column;height:100%;box-sizing:border-box;
   padding:5.6% 7.8% 0;color:#171512;border:16px solid #0b0d12;border-radius:26px;
   background:radial-gradient(circle at 22% 12%,#fffefa 0%,#f7f2e6 58%,#efe8d8 100%)}
-.ua-title{font-family:'BC SourceSerifCN','Songti SC',serif;font-weight:700;font-size:6.8cqw;line-height:1.22;
+.ua-title{font-family:'BC STLiti','LiSu','隶书',serif;font-weight:400;font-size:6.8cqw;line-height:1.22;
   color:#0f0d0b;letter-spacing:.01em;margin-bottom:2.2cqw}
 .ua-sum{font-family:'BC Times','Times New Roman',serif;font-style:italic;font-size:4.4cqw;line-height:1.45;
   color:#3d372f;margin-bottom:2.8cqw}
@@ -1914,7 +1914,7 @@ function psdStackHtml(r, terms, zh, kind){
   if(REF){
   }
   /* 文字：严格按 PSD 的 bbox / 字号（1504×2106 设计像素） */
-  const nm=zh?(j.name_zh||j.name||''):(j.name||'');
+  const nm=zh?(j.ua_name||j.name_zh||j.name||''):(j.ua_name||j.name||'');
   const stt0=j.stats||{};
   const T=(html,x,y,w,size,align,ls,cls)=>'<div class="sc-psdtxt '+(cls||'')+'" style="left:'+x+'px;top:'+y+'px;width:'+w+'px;font-size:'+size+'px;'
     +'text-align:'+(align||'right')+';letter-spacing:'+(ls||0)+'">'+html+'</div>';
@@ -2146,7 +2146,7 @@ function uaCardHtml(r, terms, zh){
   let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-ua ua-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card-stage" style="width:100%;overflow:hidden"><div class="card ua-card" style="width:1504px;height:2106px;max-width:none;aspect-ratio:auto">';
   h+='<div class="ua-main">';
-  h+='<div class="ua-title"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
+  h+='<div class="ua-title"'+(zh?' data-edit-key="ua_name"':'')+'>'+rt(nm,terms)+'</div>';
   if(sum) h+='<div class="ua-sum">'+rt(sum,terms)+'</div>';
   h+='<div class="ua-effs">';
   const e=Array.isArray(j.effects)?j.effects:[];
