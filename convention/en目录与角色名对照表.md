@@ -47,7 +47,7 @@
 |---|---|---|---|
 | `0301` | Alumis | 阿露弥斯 | ALUMIS |
 | `0302` | Baenvier Marlgrove | 班维尔·马格罗夫 | BAENVIER |
-| `0303` | Baron Eustace Kherdoza | 尤斯提斯勋爵 | EUSTACE |
+| `0303` | Baron Eustace Kherdoza | 尤斯塔斯 | EUSTACE |
 | `0304` | Irilandra Dayamorella | *（zh 树缺目录）* | IRIALANDRA |
 | `0305` | Jager Brandtford | 雅格·布兰德福德 | JAGER |
 | `0306` | Larimore Burman | 拉里莫尔·伯曼 | LARIMORE |
