@@ -317,7 +317,7 @@ main.collapsed #listwrap{display:none!important;}
 
 /* ===== Style 卡新卡面：正模板 1504×2106，cqw 随卡宽缩放 ===== */
 /* 状态效果卡：实物 43×65mm（普通卡 65×90），按宽度比 0.662 整卡缩放 */
-.card.sc-card.sc-sm{width:64.5%!important;margin:0 auto}
+.card.sc-card.sc-sm{width:64.5%!important;margin:0 auto;aspect-ratio:129/200!important;height:auto!important}
 .style-card-wrap .card{aspect-ratio:1504/2106!important;min-height:0!important;border:0;border-radius:0;
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .style-card-wrap .card::before{display:none}
@@ -357,6 +357,11 @@ main.collapsed #listwrap{display:none!important;}
 /* 数值标签后的白色渐变条带（PSD 矩形3 的渐变叠加） */
 .sc-labhaze{background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45));pointer-events:none}
 .sc-title-stt{font-size:5.2cqw!important;letter-spacing:.02em;line-height:1.1}
+.sc-stband{position:absolute;z-index:4;left:47%;top:15.4%;width:52%;height:11.6%;background:#f7e11c;
+  -webkit-transform:skewX(-20deg);transform:skewX(-20deg);border-radius:1px}
+.sc-sm .sc-val{padding-right:3%}
+.sc-sm .sc-labimg{left:auto!important;right:10%!important;top:10.4%!important;width:20%!important}
+.sc-sm .sc-val{left:auto!important;right:12%!important;top:15.4%!important;width:24%!important;font-size:8cqw!important;text-align:center;padding-right:0}
 .sc-title{font-family:'BC Pangmen',sans-serif;font-weight:700;text-align:right;color:#111;
   font-size:8.985cqw;letter-spacing:.09em;line-height:1.14;overflow:visible}
 .sc-lab{font-family:'BC Pangmen',sans-serif;font-weight:700;color:#0b0b0b;text-align:center;
@@ -403,7 +408,8 @@ main.collapsed #listwrap{display:none!important;}
 
 .sc-artpanel{box-shadow:0 -3px 10px rgba(30,26,20,.16)}
 .sc-footbar{background:linear-gradient(180deg,rgba(12,14,17,.05),rgba(12,14,17,.78) 55%,rgba(12,14,17,.9));pointer-events:none}
-.style-card-wrap .sc-foot{-webkit-text-stroke:0;text-shadow:0 1px 2px rgba(0,0,0,.55);text-shadow:none;letter-spacing:.02em;color:#fff}
+.style-card-wrap .sc-foot{-webkit-text-stroke:0;text-shadow:0 1px 2px rgba(0,0,0,.55);text-shadow:none;letter-spacing:0;color:#fff}
+.style-card-wrap .sc-foot.fr{letter-spacing:-.1em}
 /* 白星角标（white-star8）：实卡是白底黑边，先提亮凑合 */
 .sc-ly.sc-crest-w{filter:brightness(2.1) saturate(.25) contrast(.92)}
 /* 角标（不含文本框水印）整体上移 10px */
@@ -1899,10 +1905,8 @@ function styleCardHtml(r, terms, zh, kind){
   const stKey = stt ? (['priority','range','power','guard'].find(k=>k in (j.stats||{})) || '') : '';
   /* 属性条：改用 PSD 导出的整层（右侧=风格/终结技/状态，左侧=招式/逆模板） */
   if(stt){
-    /* 状态效果牌只印一条（速度），不能铺整套四色条 */
-    const sp=SC_STATS[0];
-    h+=im('stat-line-priority.png',sp[2],sp[3],sp[4]-sp[2],sp[5]-sp[3],4);
-    h+=im('stat-box-priority.png',sp[6],sp[7],sp[8]-sp[6],sp[9]-sp[7],4);
+    /* 状态效果牌：独立一条速度带（左上斜切，位置按 TTS 状态卡比例） */
+    h+='<div class="sc-stband"></div>';
   } else {
     const valBg=base?'stat-l-val.png':'stat-r-valbg.png';
     const txtBg=base?'stat-l-textbg.png':'stat-r-textbg.png';
