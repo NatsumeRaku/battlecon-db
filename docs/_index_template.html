@@ -1990,9 +1990,12 @@ function psdStackHtml(r, terms, zh, kind){
   const cf=(isWhiteStar||isGrayStar)?'crest-star8':CREST_IMG[shape];
   h+=L('assets/style2/'+frame+'?v=1', 20);
   const psdCrest=['crest-red','crest-orange','crest-blue','crest-yellow'].includes(cf);
-  const crestCls='sc-ly sc-crest'+(isWhiteStar?' sc-crest-w':'')+(cf&&!psdCrest?' sc-crest-fb':'');
-  if(cf) h+='<img class="'+crestCls+'" src="assets/style2/'+cf+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21'+(base?';transform:scaleX(-1)':'')+'">';
-  if(cf && kind==='fin') h+='<img class="'+crestCls+'" src="assets/style2/'+cf+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21;transform:scaleX(-1)">';
+  /* 角标：直接用图标库原图（1024），只缩放到 PSD 角标框，不加任何滤镜 */
+  if(cf){
+    const box='left:110px;top:113px;width:161px;height:162px;z-index:21';
+    h+='<img class="sc-ly" src="assets/style2/'+cf+'.png?v=6" alt="" style="'+box+(base?';transform:scaleX(-1)':'')+'">';
+    if(kind==='fin') h+='<img class="sc-ly" src="assets/style2/'+cf+'.png?v=6" alt="" style="left:1233px;top:113px;width:161px;height:162px;z-index:21">';
+  }
   return h+'</div>';
 }
 function styleCardHtml(r, terms, zh, kind){
