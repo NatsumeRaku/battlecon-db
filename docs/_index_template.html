@@ -358,7 +358,7 @@ main.collapsed #listwrap{display:none!important;}
 .sc-psdtxt{position:absolute;z-index:12;color:#0b0b0b;line-height:1;white-space:nowrap;pointer-events:none}
 .sc-psdtxt.sc-tt{font-family:'BC Pangmen','BC YouShe',serif;font-weight:400}
 .sc-psdtxt.sc-vv{font-family:'BC Charlemagne',serif;font-weight:700}
-.sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;background:#111;border-radius:6px;line-height:1.05}
+.sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;line-height:1;text-shadow:0 0 2px #222,0 0 2px #222,1px 0 2px #222,-1px 0 2px #222,0 1px 2px #222,0 -1px 2px #222}
 .sc-fm-line{position:absolute;height:1px;background:rgba(20,24,30,.18);z-index:6}
 /* 数值标签后的白色渐变条带（PSD 矩形3 的渐变叠加） */
 .sc-labhaze{background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45));pointer-events:none}
@@ -1884,7 +1884,7 @@ function psdStackHtml(r, terms, zh, kind){
     });
     if(kind==='fin'){
       const lb=/b$/.test(String(j.id||''))?'β':'α';
-      h+=T(lb, 1300, 1829, 90, 89.25, 'center', 0, 'sc-bd');
+      h+=T(lb, 1300, 1840, 120, 89.25, 'center', 0, 'sc-bd');
     }
   }
   const cf={'diamond':'crest-red','pentagon':'crest-orange','circle':'crest-blue','hexagon':'crest-yellow'}[shape];
