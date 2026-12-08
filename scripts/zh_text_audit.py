@@ -12,9 +12,8 @@ import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-REPO = os.path.join(ROOT, 'battlecon-diy-zh')
-OUT = os.path.join(ROOT, '_plans', 'zh-text-audit.csv')
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(os.path.dirname(REPO), '_plans', 'zh-text-audit.csv')
 TABLE = os.path.join(REPO, 'convention', '条件对照表.json')
 
 

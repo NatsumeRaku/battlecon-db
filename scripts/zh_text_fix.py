@@ -10,8 +10,7 @@ import json
 import os
 import re
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-REPO = os.path.join(ROOT, 'battlecon-diy-zh')
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CJK = re.compile(r'[\u4e00-\u9fff]')
 FIX_PUNCT = [('，', ','), ('；', ';'), ('：', ':')]
 

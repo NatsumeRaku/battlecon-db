@@ -25,8 +25,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-REPO = os.path.join(ROOT, 'battlecon-diy-zh')
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(REPO, 'json-db')
 SCHEMA = os.path.join(REPO, 'convention', 'schema.json')
 

@@ -19,9 +19,9 @@ import re
 import sys
 import json
 
-BASE = r"D:\Arkham Horror PSD\BattleConDB"
-DB = os.path.join(BASE, "battlecon-diy-zh", "json-db")
-NOTE = os.path.join(BASE, "battlecon-diy-zh", "convention", "id_note.json")
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DB = os.path.join(REPO, "json-db")
+NOTE = os.path.join(REPO, "convention", "id_note.json")
 META = ("_说明", "_用法", "_维护")
 
 
