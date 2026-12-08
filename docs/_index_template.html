@@ -1841,19 +1841,19 @@ function psdStackHtml(r, terms, zh, kind){
   kind = kind || 'style';
   const j=r.j||{}, fid=String(j.id||'').slice(0,4);
   const base = (kind==='base');
-  const frame = base ? 'right-frame.png' : (kind==='fin' ? 'full-frame.png' : 'left-frame.png');
+  const frame = base ? 'frame-right.png' : 'frame-full.png';
   const stripes = base ? 'base-stripes.png' : 'yellow-stripes.png';
   const shape=(String(j.crest||'').match(/-([a-z0-9-]+)>/)||[])[1]||'';
   const wm={'diamond':'tb-red','pentagon':'tb-orange','circle':'tb-blue','hexagon':'tb-yellow'}[shape]||'tb-red';
   let h='<div class="card sc-card" style="background:#0b0d12">';
-  const L=(src,z)=>'<img class="sc-ly" src="'+src+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:'+z+'">';
-  h+=L('assets/style2/'+stripes+'?v=2', 0);
+  const L=(src,z,op)=>'<img class="sc-ly" src="'+src+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:'+z+(op?';opacity:'+op:'')+'">';
   if(window.__FIGS__ && window.__FIGS__.indexOf(fid)>=0){
     const ap=(window.__ARTPOS__||{})[fid]||{};
     const d=ap[kind==='base'?'base':(kind==='fin'?'fin':'style')]||ap.style||[2047,-513,14];
     const w=Math.round(d[0]), l=Math.round(d[1]), t=Math.round(d[2]);   /* artpos 已是 1504 设计坐标 */
     h+='<img class="sc-ly" src="assets/figures/'+fid+'.webp" alt="" style="left:'+(base?l-60:l)+'px;top:'+t+'px;width:'+w+'px;height:auto;z-index:1">';
   }
+  h+=L('assets/style2/'+stripes+'?v=2', 1, .85);
   h+=L('assets/style2/title-bg.png?v=2', 2);
   h+=L('assets/style2/panel2.png?v=1', 3);
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
@@ -1861,8 +1861,9 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/'+wm+'.png?v=2', 6);
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
   const cf={'diamond':'crest-red','pentagon':'crest-orange','circle':'crest-blue','hexagon':'crest-yellow'}[shape];
-  h+=L('assets/style/'+frame+'?v=3', 20);
+  h+=L('assets/style2/'+frame+'?v=1', 20);
   if(cf) h+=L('assets/style2/'+cf+'.png?v=1', 21);
+  if(cf && kind==='fin') h+='<img class="sc-ly" src="assets/style2/'+cf+'.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21;transform:scaleX(-1)">';
   return h+'</div>';
 }
 function styleCardHtml(r, terms, zh, kind){
