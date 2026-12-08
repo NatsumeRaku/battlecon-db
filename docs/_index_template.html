@@ -182,6 +182,8 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 .card-foot .fr{flex:none;text-align:right;letter-spacing:.05em;font-weight:600}
 .card-stage{width:330px;max-width:94%;margin:0 auto;aspect-ratio:1504/2106;display:flex;align-items:center;justify-content:center}
 .card-stage>.card-wrap{width:100%}
+.ua-card-wrap{width:100%;max-width:351px;margin:0 auto}
+.ua-card-wrap .card-stage{width:330px!important;max-width:94%!important}
 /* PSD 模板卡：本体固定 1504×2106 原生像素，只用 zoom 整体显示缩放；内部尺寸/坐标全部等于 PSD */
 .card.sc-card{width:1504px!important;height:2106px!important;max-width:none!important;aspect-ratio:auto!important;min-height:0!important;flex:none}
 .card-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;width:330px;max-width:94%;margin:0 auto;
@@ -1838,7 +1840,9 @@ function scCrest(crest){
 function fitScCards(){
   document.querySelectorAll('.card-stage').forEach(st=>{
     const c=st.querySelector('.sc-card')||st.querySelector('.ua-card'); if(!c) return;
-    c.style.zoom=(st.clientWidth/1504).toFixed(4);
+    /* UA 的 stage 在部分布局里拿到的是父级宽度，统一按 330 基准，保证与风格/终结技同尺寸 */
+    const w=(c.classList.contains('ua-card')?Math.min(Math.max(st.clientWidth,330),330):st.clientWidth);
+    c.style.zoom=(w/1504).toFixed(4);
   });
 }
 const scx=x=>(x/1504*100).toFixed(3)+'%';   /* 坐标仍用 %，卡片本体已是 1504×2106 原生尺寸 */
@@ -2144,7 +2148,7 @@ function uaCardHtml(r, terms, zh){
   const nm=zh?(j.name_zh||j.name||''):(j.name||'');
   const sum=zh?(j.mechanic_summary_zh||j.flavor||''):(j.mechanic_summary||'');
   let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-ua ua-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
-    +'<div class="card-stage" style="width:100%;overflow:hidden"><div class="card ua-card" style="width:1504px;height:2106px;max-width:none;aspect-ratio:auto">';
+    +'<div class="card-stage" style="width:330px;max-width:94%;overflow:hidden"><div class="card ua-card" style="width:1504px;height:2106px;max-width:none;aspect-ratio:auto">';
   h+='<div class="ua-main">';
   h+='<div class="ua-title"'+(zh?' data-edit-key="ua_name"':'')+'>'+rt(nm,terms)+'</div>';
   if(sum) h+='<div class="ua-sum">'+rt(sum,terms)+'</div>';
