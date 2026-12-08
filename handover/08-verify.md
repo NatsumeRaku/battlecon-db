@@ -4,7 +4,7 @@
 
 ## 1. 版本基线
 
-- 仓库 HEAD：`99516381`（`main`，2026-12-09 01:08；验收基线为 `dff29696`）。
+- 仓库 HEAD：`7f382c28`（`main`，2026-12-09 01:17；验收基线为 `dff29696`）。
 - `origin/main` 与本机同步；`git status` 只剩本轮改动 + 未跟踪的 `_work/`（历史证据，已忽略）。
 - 运行时：Python 3.12.1、Node v24.14.0、git 2.56.0.windows.4；细节见 `07-env.md`。
 
@@ -24,6 +24,7 @@
 - 交接前的最新成功 run：`48099611208`（commit `507ee6ed`，2026-12-08T15:56Z），页面 `buildSha=507ee6e`、`builtAt=2026-12-08T15:56:12Z`，与线上一致。
 - 交接提交 `7518470` 的 run `48111592322`：**success**；线上 `buildSha=7518470`、`builtAt=2026-12-08T16:53:59Z`，锁检查修复已过 CI。
 - 0235 提交 `99516381` 的 run `48114545835`：**success**；线上 `buildSha=9951638`、`builtAt=2026-12-08T17:08:19Z`，`[核验授权:0235]` 锁检查通过。
+- APP 导出层提交 `7f382c28` 的 run `48116431923`：**success**；线上 `buildSha=7f382c2`，`app-export.json` 已发布。
 - 交接文档的三个 commit（`f059a2f2`/`5a370813`/`dff29696`）只动 `HANDOVER.md` 与 `handover/`，**不触发** Pages workflow（路径过滤：`json-db/**`、`docs/**`、`scripts/**`、`convention/**`、`_build_index.py`、workflow 自身）。
 - 失败 run `48098620570`（commit `dd456a28`）：锁检查误报（P12），实际 diff 只有 `intro_zh` / `quote_on_box_zh`，没有锁定字段变更。随后 `507ee6ed` 是网页提交，`--base HEAD~1` 只比较最后一次提交，所以放行了上一提交并部署——这正是 P13 的绕过口子，已记入待办。
 
@@ -42,6 +43,7 @@
 ## 6. APP 导出层（阶段 B）
 
 - `python scripts/export_app.py --check` → exit 0；导出 218 个斗士档（en/zh/diy）、3140 张卡、4697 条 effect，3.24 MB。
+- 线上地址：<https://natsumeraku.github.io/battlecon-db/app-export.json>（`schema_version=1`，`source_commit` 与页面 build sha 同源）。
 - `effect_uid`（`tree:card_id:eid`）全导出唯一；同卡内 `eid` 冲突 0，`id` 同树冲突 0，`component_list` 断链 0。
 - **eid 不是全局唯一**：它是 `timing|effect` 的短哈希，相同效果跨卡共号；APP 必须用 `effect_uid`。此条已写进 `APP接入建议-2026-12-09.md` 勘误与 `09-app-plan.md`。
 - 0206 的 zh 树 `name` 仍是 `Cairngort`（en 已 `Rexan`）；因属已核验锁定文本未改，导出层用 `convention/app_aliases.json` 给出 `short_name=Rexan/雷克森` 与旧名别名。
@@ -49,4 +51,4 @@
 
 ## 7. 结论
 
-环境通，数据 0 违规，中文层 A1–A6 全 0；可以直接从 `05-todo.md` A1（0216/0236 补拍转录）开始。0235 的 12 处英文 `condition` 已按用户授权修复（`[核验授权:0235]`，台账行 604），不再是阻塞项。APP 侧下一步是接 `docs/app-export.json`，确认字段后再决定是否把 `short_name`/`deck` 落源库（阶段 C）。
+环境通，数据 0 违规，中文层 A1–A6 全 0；可以直接从 `05-todo.md` A1（0216/0236 补拍转录）开始。0235 的 12 处英文 `condition` 已按用户授权修复（`[核验授权:0235]`，台账行 604），不再是阻塞项。APP 侧下一步是接线上 `docs/app-export.json`（已发布），确认字段后再决定是否把 `short_name` / `deck` 落源库（阶段 C）。

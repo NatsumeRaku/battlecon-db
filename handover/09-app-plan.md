@@ -14,9 +14,10 @@
 
 - 交接文档 01–08、验收记录、核验锁误报修复、010405 A3、0235 A1、工作区归档、push 失败改用 `http.sslBackend=openssl`。
 
-## 2. 阶段 B（先做，低风险）：只读 APP 导出层
+## 2. 阶段 B（已完成，2026-12-09）：只读 APP 导出层
 
 **目标**：APP 不再从 3358 个 JSON 里猜字段，改读一个稳定、带版本号的导出文件。
+**状态**：`scripts/export_app.py` 已入库，CI 已加 `Export app data` 步骤；线上 <https://natsumeraku.github.io/battlecon-db/app-export.json> 可读（218 斗士档 / 3140 卡 / 4697 effect，约 3.24 MB）。
 
 - 新增 `scripts/export_app.py`，读 `json-db/{en,zh,zh-diy}`，生成 `docs/app-export.json`（CI 构建后随 Pages 发布，本地不入库）。
 - 导出内容：
