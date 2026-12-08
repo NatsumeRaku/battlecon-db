@@ -161,6 +161,31 @@ def main():
             files += 1
             validate_file(path, doc, tree, schema, issues)
 
+    # R8 en/zh effects 对齐（条数 + eid 序列）：防脚本整份重写时丢条/多条/换号
+    if 'en' in trees and 'zh' in trees:
+        for path in sorted(glob.glob(os.path.join(DB, 'zh', '**', '*.json'), recursive=True)):
+            rel = os.path.relpath(path, os.path.join(DB, 'zh'))
+            enpath = os.path.join(DB, 'en', rel)
+            if not os.path.exists(enpath):
+                continue
+            try:
+                z = json.load(io.open(path, encoding='utf-8'))
+                e = json.load(io.open(enpath, encoding='utf-8'))
+            except Exception:
+                continue
+            ze, ee = z.get('effects'), e.get('effects')
+            if not isinstance(ze, list) or not isinstance(ee, list):
+                continue
+            ze = [x for x in ze if isinstance(x, dict)]
+            ee = [x for x in ee if isinstance(x, dict)]
+            if len(ze) != len(ee):
+                issues['R8 en/zh effects 对齐'].append('%s 条数 en=%d zh=%d' % (rel, len(ee), len(ze)))
+                continue
+            for i, (a, b) in enumerate(zip(ee, ze)):
+                if a.get('eid') != b.get('eid'):
+                    issues['R8 en/zh effects 对齐'].append(
+                        '%s effects[%d] eid en=%s zh=%s' % (rel, i, a.get('eid'), b.get('eid')))
+
     total = sum(len(v) for v in issues.values())
     print('检查 %d 个文件，违规 %d 条\n' % (files, total))
     for rule in sorted(issues):
