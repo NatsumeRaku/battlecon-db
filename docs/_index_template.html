@@ -363,7 +363,8 @@ main.collapsed #listwrap{display:none!important;}
 .sc-effbox{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-weight:550;font-size:100.1px;line-height:1.34;color:#141414;text-align:center}
 .sc-effline{position:relative;padding:6px 20px}
 .sc-effline.bg-gray{background:url(assets/style2/panel-var.png) center/100% 100% no-repeat}
-.sc-effline.bg-orange{background:rgba(214,168,88,.28);border-radius:14px}
+.sc-effline.bg-orange{position:relative}
+.sc-effline.bg-orange::before{content:'';position:absolute;inset:0;background:#f0d9bd;border-radius:14px;-webkit-mask:url(assets/style2/panel-var.png) center/100% 100% no-repeat;mask:url(assets/style2/panel-var.png) center/100% 100% no-repeat}
 .sc-fm-line{position:absolute;height:1px;background:rgba(20,24,30,.18);z-index:6}
 /* 数值标签后的白色渐变条带（PSD 矩形3 的渐变叠加） */
 .sc-labhaze{background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45));pointer-events:none}
