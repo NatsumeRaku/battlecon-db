@@ -1338,6 +1338,16 @@
    "fields": "en/zh effects[2].text（引句 `Hit:` 漏红粗）",
    "notes": "卡面两条 bullet 的 `Rimehazard:`/`Demonclaw:` 为粗体正体（按 2026-12-02「配件名一律 `<i-sb>`」口径保留现状）；`+0~1 Range`/`+2 Power`/`+1 Priority` 标签符。引句 `Hit:` 卡面为红色粗体（放大截图明显红），DB 两处均裸词，zh 同。其余 Setup/Ante/Recycle 逐字符。",
    "fixed": false
+  },
+  "071501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0715 Victor/071501b_victor_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "effects[].text / mechanic_summary / fighter level+fighting_styles",
+   "notes": "2026-12-09 已补 Suggestion(s)/Transgression 标签、Ongoing 整段 <b>、mechanic_summary af→If，并补 0715 level/fighting_styles。",
+   "fixed": true
   }
  }
 }

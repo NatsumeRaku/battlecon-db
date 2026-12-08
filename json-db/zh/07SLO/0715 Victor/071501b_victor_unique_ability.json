@@ -6,28 +6,28 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "mechanic_summary": "Victor has 5 Suggestion Cards, each of which has a condition. af the Opponent breaks the condition on the card, it becomes a Transgression instead and gives Victor permanent bonuses for the rest of the duel.",
+ "mechanic_summary": "Victor has 5 Suggestion Cards, each of which has a condition. If the Opponent breaks the condition on the card, it becomes a Transgression instead and gives Victor permanent bonuses for the rest of the duel.",
  "effects": [
   {
    "eid": "e234034",
    "timing": "Setup",
    "condition": "",
    "effect": "Activate one Suggestion. The rest are inactive. Your Transgression card is in play",
-   "text": "<b>初始设置：</b>激活 1 张建议。其余建议未激活。你的越界牌处于在场状态。"
+   "text": "<b>初始设置：</b>激活 1 张<i-sb>建议</i-sb>。其余<i-sb>建议</i-sb>未激活。你的<i-sb>越界</i-sb>牌处于在场状态。"
   },
   {
    "eid": "e9c9102",
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Suggestions in Discard Pile 2 into your supply. Put any Suggestions in Discard Pile 1 into Discard Pile 2. Put any active Suggestions into Discard Pile 1. Then, you may activate a Suggestion",
-   "text": "<b>循环：</b>将弃牌堆 2 中的任何建议放入你的供给区。将弃牌堆 1 中的任何建议放入弃牌堆 2。将任何已激活建议放入弃牌堆 1。然后，你可以激活 1 张建议。"
+   "text": "<b>循环：</b>将弃牌堆 2 中的任何<i-sb>建议</i-sb>放入你的供给区。将弃牌堆 1 中的任何<i-sb>建议</i-sb>放入弃牌堆 2。将任何已激活<i-sb>建议</i-sb>放入弃牌堆 1。然后，你可以激活 1 张<i-sb>建议</i-sb>。"
   },
   {
    "eid": "ed4eac3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "While a Suggestion is in your discard piles, it is inactive and cannot be activated. Suggestions put into your supply are inactive",
-   "text": "当建议位于你的弃牌堆中时，它处于未激活状态且无法被激活。放入供给区的建议处于未激活状态。"
+   "text": "<b>当<i-sb>建议</i-sb>位于你的弃牌堆中时，它处于未激活状态且无法被激活。放入供给区的<i-sb>建议</i-sb>处于未激活状态。</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

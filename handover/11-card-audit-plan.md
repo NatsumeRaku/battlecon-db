@@ -46,7 +46,7 @@
   4. `name` / `name_zh` / `title` 与卡图
 - 登记：`en核验状态.json` 的 `ua` 段（按 id 索引）；有疑点写 `verdict=needs-fix`。
 - 批量：每批 12 张，报告写 `_plans/ua-audit/batch-NN-report.md`。
-- 2026-12-09 进度：batch 01–08 已完成，96/97 登记（ok 63 / needs-fix 23 / uncertain 3 / locked 7）；batch 05–08 共 20 张已修（台账行 609/610）。batch 09（最后 1 张）待跑。
+- 2026-12-09 进度：**UA 97/97 全覆盖**（ok 64 / needs-fix 23 / uncertain 3 / locked 7）；batch 05–09 共 21 张已修（台账行 609/610/611），加上 01–04 的 11 张，累计 32 张。剩余 needs-fix 多为斜半粗标签/术语项。
 - zh 同步：非 DEV 按 en 镜像；DEV 只照实卡；锁定斗士先报告。
 
 ## 4. 阶段 3：疑点卡（启发式 + 目视）
