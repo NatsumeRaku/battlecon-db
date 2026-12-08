@@ -2145,7 +2145,7 @@ function tplKindOf(cat){
   if(cat==='Finisher') return 'fin';
   if(cat==='Unique Base'||cat==='Base') return 'base';
   if(cat==='Unique Ability') return 'ua';
-  if(cat==='Status Effect') return 'status';
+  /* 状态卡不做模板，走普通卡面 */
   if(cat==='Noncard Component') return 'noncard';
   if(cat==='Form') return 'form';
   /* BOSS 套牌：架势＝风格版式；套路＝招式（镜像）版式；设置卡按风格版式排 */
