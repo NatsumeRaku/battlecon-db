@@ -1915,7 +1915,7 @@ function psdStackHtml(r, terms, zh, kind){
     /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
     const wmCls='sc-ly'+(wm==='crest-star8'?' sc-wm-w':'');
-    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.45">';
+    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.7">';
     h+=base?('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4;transform:scaleX(-1)">'+wmImg+'</div>'):('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImg+'</div>');
   }else{
     h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6'+(base?';transform:scaleX(-1)':'')+'">';
