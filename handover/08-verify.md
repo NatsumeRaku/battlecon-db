@@ -14,10 +14,10 @@
 |---|---|
 | `python scripts/validate_json.py --strict` | **3358 个文件，违规 0** |
 | `python scripts/zh_text_audit.py` | **A1–A6 全 0**（0235 的 12 处 A1 经 `[核验授权:0235]` 修复；010405 的 A3 已修） |
-| `python scripts/check_terms.py` | **R1 1**（022601b「展示的架势」，疑似误报）；R2/R2b/R3/R4/R5 0 |
-| `python scripts/check_flavor.py` | 325 条 flavor 审计，**10 条**（DEV 只记录 2 / 可执行 8） |
+| `python scripts/check_terms.py` | **R1–R5 全 0**（022601b「展示的架势」已把「展示」登记为「架势」允许动词） |
+| `python scripts/check_flavor.py` | 325 条 flavor 审计，**2 条**（均为 DEV 只记录：0208/0209 英文残留，待官方中文源；可执行 0） |
 
-规模（JSON 文件数，含斗士/塔盒/立像）：`en` 1626、`zh` 1560、`zh-diy` 172；立绘 105 张 WebP（101 位斗士 + 4 张 DIY）；台账最后一行 604。
+规模（JSON 文件数，含斗士/塔盒/立像）：`en` 1626、`zh` 1560、`zh-diy` 172；立绘 105 张 WebP（101 位斗士 + 4 张 DIY）；台账最后一行 605。
 
 ## 3. CI 与线上
 
@@ -52,4 +52,4 @@
 
 ## 7. 结论
 
-环境通，数据 0 违规，中文层 A1–A6 全 0；可以直接从 `05-todo.md` A1（0216/0236 补拍转录）开始。0235 的 12 处英文 `condition` 已按用户授权修复（`[核验授权:0235]`，台账行 604），不再是阻塞项。APP 侧下一步是用 `handover/app-export.sample.json` 接适配器，再切线上 `docs/app-export.json`；确认字段后再决定是否把 `shortName` / `deck` 落源库（阶段 C）。
+环境通，数据 0 违规；中文层 A1–A6 全 0，用语 R1–R5 全 0，flavor 可执行 0（剩 2 条 DEV F1 待官方中文源）。可以直接从 `05-todo.md` A1（0216/0236 补拍转录）开始。0235 的 12 处英文 `condition` 已按用户授权修复（`[核验授权:0235]`，台账行 604），不再是阻塞项；非 DEV flavor 引号已统一（台账行 605）。APP 侧下一步是用 `handover/app-export.sample.json` 接适配器，再切线上 `docs/app-export.json`；确认字段后再决定是否把 `shortName` / `deck` 落源库（阶段 C）。

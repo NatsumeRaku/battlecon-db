@@ -13,7 +13,7 @@
   "priority": "0<initiative>",
   "guard": "<stun-shield>"
  },
- "flavor": "\"启动火箭推进器。\"",
+ "flavor": "「启动火箭推进器。」",
  "effects": [
   {
    "eid": "ea1c963",

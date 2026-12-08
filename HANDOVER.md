@@ -47,7 +47,7 @@ python -m http.server 8790 --directory docs  # 只预览旧构建产物
 - push 必须走本机代理（直连 GitHub 会 502 / schannel 握手失败）：
   `git -c http.proxy=http://127.0.0.1:7897 -c http.version=HTTP/1.1 push origin main`
   若 schannel 仍握手失败，加 `-c http.sslBackend=openssl`（2026-12-09 实测有效）。
-- 台账 `战链json-db标准化修改表-2026-11-23.md`：每次改库追加一行，**行号 = 当前最大 + 1，不复用**（当前到行 604）。
+- 台账 `战链json-db标准化修改表-2026-11-23.md`：每次改库追加一行，**行号 = 当前最大 + 1，不复用**（当前到行 605）。
 - CI（`.github/workflows/pages.yml`）在 push 到 main 时：schema 严格校验 → 用语审计（报告）→ 风味审计（报告）→ 锁检查 → `_build_index.py` → `scripts/export_app.py`（生成 `docs/app-export.json`）→ 发布 Pages。
 
 ## 5. 交接时必须知道的三件事
