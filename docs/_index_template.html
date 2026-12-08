@@ -1891,7 +1891,7 @@ function psdStackHtml(r, terms, zh, kind){
   const WM_MAP={diamond:'tb-red',pentagon:'tb-orange',circle:'tb-blue',hexagon:'tb-yellow',
     'star8':'crest-star8','white-star8':'crest-white-star8','gray-star8':'crest-gray-star8',
     'star4':'crest-star4','star5':'crest-star5','moon':'crest-moon','tri-down':'crest-tri-down'};
-  const wm=isWhiteStar?'crest-white-star8':(isGrayStar?'crest-gray-star8':(WM_MAP[shape]||'tb-red'));
+  const wm=(isWhiteStar||isGrayStar)?'crest-white-star8':(WM_MAP[shape]||'tb-red');
   let h='<div class="card sc-card" style="background:#0b0d12">';
   const L=(src,z,op)=>'<img class="sc-ly" src="'+src+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:'+z+(op?';opacity:'+op:'')+'">';
   if(window.__FIGS__ && window.__FIGS__.indexOf(fid)>=0){
