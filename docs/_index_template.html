@@ -1900,7 +1900,7 @@ function psdStackHtml(r, terms, zh, kind){
     const fName=fJ?String((zh?(fJ.full_name_zh||fJ.name_zh):(fJ.full_name||fJ.name))||''):'';
     const fSer=fJ?String((zh?seriesShort(fJ):(fJ.series||''))||''):'';
     h+=T(esc(fName), 146, 1961, 780, 35.03, 'left', 0, 'sc-ft');
-    h+=T(fSer?'·'+esc(fSer):'', 746, 1961, 600, 35.03, 'right', '-.1em', 'sc-ft');
+    h+=T(fSer?'· '+esc(fSer):'', 746, 1961, 600, 35.03, 'right', '-.1em', 'sc-ft');
   }
   const cf={'diamond':'crest-red','pentagon':'crest-orange','circle':'crest-blue','hexagon':'crest-yellow'}[shape];
   h+=L('assets/style2/'+frame+'?v=1', 20);
