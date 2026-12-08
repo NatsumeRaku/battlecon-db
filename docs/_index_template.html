@@ -358,7 +358,8 @@ main.collapsed #listwrap{display:none!important;}
 .sc-psdtxt{position:absolute;z-index:12;color:#0b0b0b;line-height:1;white-space:nowrap;pointer-events:none}
 .sc-psdtxt.sc-tt{font-family:'BC Pangmen','BC YouShe',serif;font-weight:400}
 .sc-psdtxt.sc-vv{font-family:'BC Charlemagne',serif;font-weight:700}
-.sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;line-height:1;text-shadow:0 0 2px #222,0 0 2px #222,1px 0 2px #222,-1px 0 2px #222,0 1px 2px #222,0 -1px 2px #222}
+.sc-psdtxt.sc-ft{color:#fff;font-family:'BC SourceSerifCN',serif;font-weight:600;text-shadow:0 0 2px #2b2b2b,0 0 2px #2b2b2b,1px 0 2px #2b2b2b,-1px 0 2px #2b2b2b,0 1px 2px #2b2b2b,0 -1px 2px #2b2b2b}
+.sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;line-height:1.05;background:#111;border-radius:6px}
 .sc-fm-line{position:absolute;height:1px;background:rgba(20,24,30,.18);z-index:6}
 /* 数值标签后的白色渐变条带（PSD 矩形3 的渐变叠加） */
 .sc-labhaze{background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.45));pointer-events:none}
@@ -1864,10 +1865,13 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/'+(base?'stat-l-val':'stat-r-valbg')+'.png?v=2', 5);
   h+=L('assets/style2/'+wm+'.png?v=2', 6);
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
+  const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
   /* 眩晕免疫图标：卡面效果里出现「眩晕免疫」时叠上，招式卡用镜像 */
   const effAll=((r.j&&r.j.effects)||[]).map(e=>String((e&&(e.text||e.effect))||'')).join(' ');
   if(/眩晕免疫|stun immunity/i.test(effAll)){
     h+='<img class="sc-ly" src="assets/style2/stun-immune.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:22'+(base?';transform:scaleX(-1)':'')+'">';
+  }
+  if(REF){
   }
   /* 文字：严格按 PSD 的 bbox / 字号（1504×2106 设计像素） */
   const nm=zh?(j.name_zh||j.name||''):(j.name||'');
@@ -1886,6 +1890,13 @@ function psdStackHtml(r, terms, zh, kind){
       const lb=/b$/.test(String(j.id||''))?'β':'α';
       h+=T(lb, 1300, 1840, 120, 89.25, 'center', 0, 'sc-bd');
     }
+    /* 页脚：左=斗士名，右=·系列（PSD y=1972，35.03px） */
+    const fp=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
+    const fJ=(fp&&fp.j)||null;
+    const fName=fJ?String((zh?(fJ.full_name_zh||fJ.name_zh):(fJ.full_name||fJ.name))||''):'';
+    const fSer=fJ?String((zh?seriesShort(fJ):(fJ.series||''))||''):'';
+    h+=T(esc(fName), 146, 1982, 780, 35.03, 'left', 0, 'sc-ft');
+    h+=T(fSer?'·'+esc(fSer):'', 746, 1982, 600, 35.03, 'right', '-.1em', 'sc-ft');
   }
   const cf={'diamond':'crest-red','pentagon':'crest-orange','circle':'crest-blue','hexagon':'crest-yellow'}[shape];
   h+=L('assets/style2/'+frame+'?v=1', 20);
