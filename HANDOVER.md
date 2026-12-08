@@ -20,7 +20,7 @@ BattleCON（桌游）的**中英双语卡牌数据库 + 查询站**。数据在 
 
 规模（2026-12-09）：`en` 1626 个 JSON、`zh` 1560 个、`zh-diy` 172 个（均含斗士/塔盒/立像）；站点 3034 条 id、101 位斗士；立绘 105 张（101 位斗士 + 4 张 DIY），均为 650×950 WebP。
 
-> App 接入建议（`short_name` / `name_aliases` / `deck.finishers` / `*_key` 等）见仓库根 `APP接入建议-2026-12-09.md`；文中 0206 的「name=Cairngort」是旧值，实际已在行 600 改为 `Rexan`（`full_name` 保留 `Cairngort Rexan`）。
+> App 接入建议（`shortName` / `nameAliases` / `deck.finishers` / `*Key` 等）见仓库根 `APP接入建议-2026-12-09.md`；实际导出契约为 camelCase，样例在 `handover/app-export.sample.json`，线上完整包在 `app-export.json`。0206 的 zh `name` 仍是 `Cairngort`（锁定未改），en 已是 `Rexan`；导出层用 `shortName=Rexan/雷克森` 覆盖显示。
 
 ## 2. 五分钟跑起来
 
