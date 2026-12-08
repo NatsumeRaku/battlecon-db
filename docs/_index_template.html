@@ -333,7 +333,7 @@ main.collapsed #listwrap{display:none!important;}
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
-.sc-wm-w{filter:brightness(2.4) saturate(0) contrast(.9)}
+.sc-wm-w{filter:brightness(.72) saturate(.15) drop-shadow(6px 8px 5px rgba(0,0,0,.35))}
 /* 文本框三层左右各多铺 4%，避免右侧露底（牌框右侧是敞口） */
 .sc-tb-top,.sc-tb-mid,.sc-tb-bottom{width:108%!important;left:-4%!important}
    /* 白色角标的水印跟着提亮 */
@@ -373,7 +373,6 @@ main.collapsed #listwrap{display:none!important;}
 .sc-crest-fb{filter:drop-shadow(6px 8px 5px rgba(0,0,0,.65))}
 .sc-crest{filter:drop-shadow(6px 8px 5px rgba(0,0,0,.6))}
 .sc-crest.sc-crest-w{filter:drop-shadow(9px 11px 9px rgba(0,0,0,.55))}
-.sc-wm-w{filter:drop-shadow(0 0 2px rgba(60,60,60,.55))}
 .sc-flavor{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-style:italic;font-weight:500;font-size:53px;line-height:1.3;color:#2b2b2b;text-align:center;white-space:normal}
 .sc-effbox{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-weight:550;font-size:80px;line-height:1.34;color:#141414;text-align:center}
 .sc-effbox .t-r{color:#801212 !important}.sc-effbox .t-g{color:#024e15 !important}
@@ -1915,8 +1914,8 @@ function psdStackHtml(r, terms, zh, kind){
   if(/^crest-/.test(wm)){
     /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
-    const k=549/161, wl=Math.round(482-110*k), wt=Math.round(1309-113*k);
-    const wmImg='<img class="'+(wm==='crest-star8'?'sc-ly sc-wm-w':'sc-ly')+'" src="assets/style2/'+wm+'.png?v=5" alt="" style="left:'+wl+'px;top:'+wt+'px;width:1504px;height:2106px;transform-origin:0 0;transform:scale('+k.toFixed(4)+');opacity:.45">';   /* 水印在文本框之下 */
+    const wmCls='sc-ly'+(wm==='crest-star8'?' sc-wm-w':'');
+    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.45">';
     h+=base?('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4;transform:scaleX(-1)">'+wmImg+'</div>'):('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImg+'</div>');
   }else{
     h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6'+(base?';transform:scaleX(-1)':'')+'">';
