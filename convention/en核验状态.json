@@ -175,9 +175,9 @@
     "effects[].text"
    ],
    "bold": true,
-   "enNeedsFix": true,
-   "zhStatus": "locked",
-   "notes": "Avoid attacks at range 1. 整句加粗；en/zh 均缺 <b>。 卡图确认整句加粗；0230 属已核验锁定，待用户授权后再改。"
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at range 1. 卡图确认整句加粗；用户 2026-12-09 授权 [核验授权:0230]，en/zh 已补 bold（中文实卡同样加粗）。"
   },
   "023204b": {
    "date": "2026-12-09",

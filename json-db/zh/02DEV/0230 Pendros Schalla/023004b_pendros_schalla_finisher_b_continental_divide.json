@@ -20,7 +20,7 @@
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at range 1",
-   "text": "回避在距离 1 的攻击。"
+   "text": "<b>回避在距离 1 的攻击。</b>"
   },
   {
    "eid": "e1629a0",
