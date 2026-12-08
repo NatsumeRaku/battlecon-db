@@ -1864,7 +1864,7 @@ function psdStackHtml(r, terms, zh, kind){
     const ap=(window.__ARTPOS__||{})[fid]||{};
     const d=ap[kind==='base'?'base':(kind==='fin'?'fin':'style')]||ap.style||[2047,-513,14];
     const w=Math.round(d[0]), l=Math.round(d[1]), t=Math.round(d[2]);   /* artpos 已是 1504 设计坐标 */
-    h+='<img class="sc-ly" src="assets/figures/'+fid+'.webp" alt="" style="left:'+(base?l-60:l)+'px;top:'+t+'px;width:'+w+'px;height:auto;z-index:1">';
+    h+='<img class="sc-ly" src="assets/figures/'+fid+'.webp" alt="" style="left:'+(base?l-60:l)+'px;top:'+t+'px;width:'+w+'px;height:auto;z-index:1'+(base?';filter:grayscale(1)':'' )+'">';
   }
   h+=L('assets/style2/'+stripes+'?v=2', 1, .85);
   h+=L('assets/style2/title-bg.png?v=2', 2);
@@ -1906,7 +1906,9 @@ function psdStackHtml(r, terms, zh, kind){
     {
       const effs=(r.j&&r.j.effects)||[];
       if(effs.length){
-        const lines=effs.map(e=>({t:rt((e&&(e.text||e.effect))||'',terms), bg:String((e&&e.background)||'').toLowerCase()}));
+        const seen=new Set();
+        const lines=effs.map(e=>({t:rt((e&&(e.text||e.effect))||'',terms), bg:String((e&&e.background)||'').toLowerCase()}))
+                       .filter(o=>{const k=o.t.replace(/<[^>]+>/g,''); if(!k||seen.has(k)) return false; seen.add(k); return true;});
         h+='<div class="sc-effbox" style="left:181px;top:1367px;width:1150px">'
           + lines.map(o=>'<div class="sc-effline'+(o.bg==='gray'?' bg-gray':'')+(o.bg==='orange'?' bg-orange':'')+'">'+o.t+'</div>').join('')
           + '</div>';
