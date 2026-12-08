@@ -7,6 +7,7 @@
 1. **0216 Havoc / 0236 Udstad 的 44 张卡在 zh 树缺失**
    - 现状：`json-db/zh/02DEV/0216*`、`0236*` 只有 `*_fighter.json` 与立像，en 侧 48 档齐全。
    - 规则：DEV 中文必须**照实卡转录**，不许翻译。需要用户补拍两套卡。
+   - 待拍清单：`10-photo-list.md`（0216 21 张 + 0236 23 张；Boss 套牌只有 Platform/Foundation/Setup，没有 styleN/unique_base）。
    - 入口：`_plans/scripts/prep_photos.py` → 读图/OCR → 建 zh JSON（`eid` 用 `add_effect_ids.py` 生成）。
    - 验收：`validate_json.py --strict` 0 违规；`zh_text_audit.py` A1–A6 全 0。
 
