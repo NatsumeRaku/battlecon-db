@@ -17,9 +17,9 @@
 ## 2. 阶段 B（已完成，2026-12-09）：只读 APP 导出层
 
 **目标**：APP 不再从 3358 个 JSON 里猜字段，改读一个稳定、带版本号的导出文件。
-**状态**：`scripts/export_app.py` 已按共享契约重写；本地生成到 `_shared/battlecon/app-export.json`，CI 仍生成 `docs/app-export.json`。当前合并后：117 位斗士、1681 张卡、2266 条 effect，约 1.7 MB。
+**状态**：`scripts/export_app.py` 已按共享契约重写；共享文件 `_shared/battlecon/app-export.json` 当前是 **0202/0206 试点（2 斗士 + 5 卡，App 导入 7 条、0 警告）**；CI 的 `docs/app-export.json` 仍是全量（117 位斗士、1681 张卡、2266 条 effect，约 1.7 MB）。
 
-- 新增 `scripts/export_app.py`，读 `json-db/{en,zh,zh-diy}`，按 id 合并 en/zh 后输出；`--sample` 生成 `handover/app-export.sample.json`，`--shared` 写到 `D:\BattleConProject\_shared\battlecon\app-export.json`。
+- 新增 `scripts/export_app.py`，读 `json-db/{en,zh,zh-diy}`，按 id 合并 en/zh 后输出；`--sample` / `--pilot` 只导 0202/0206 试点，`--shared` 写到 `D:\BattleConProject\_shared\battlecon\app-export.json`（默认试点；加 `--full` 写全量）。
 - 导出契约（**camelCase + id 对象 + 本地化对象**，以 `_shared/battlecon/app-export.schema.json` 为准）：
   - 顶层：`schemaVersion`、`generatedAt`、`source`、`sourceHash`、`counts`、`eidNote`。
   - `fighters`：**对象**，键是 4 位 id；每项有 `id`、`shortName`（`{zh,en}`）、`nameAliases`（`[{zh,en}]`）、`deck`、`name`（`{zh,en}`）、`fullName`、`verified`、`images`、`componentList`。

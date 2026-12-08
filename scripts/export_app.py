@@ -249,7 +249,7 @@ def validate(payload):
     return errors
 
 
-def export(out_path: str, check_only: bool = False, sample: bool = False):
+def export(out_path: str, check_only: bool = False, sample: bool = False, pilot: bool = False):
     verified = load_verified()
     aliases = load_aliases()
     trees = {tree: load_tree(tree) for tree in TREES}
@@ -364,8 +364,10 @@ def export(out_path: str, check_only: bool = False, sample: bool = False):
             print(' -', err, file=sys.stderr)
         payload['_errors'] = errors
 
-    if sample:
-        payload['sample'] = True
+    if sample or pilot:
+        payload['pilot'] = True
+        if sample:
+            payload['sample'] = True
         keep_fighters = {'0202', '0206'}
         keep_cards = {'000401', '020204', '020204b', '020604', '020604b'}
         payload['fighters'] = {k: v for k, v in payload['fighters'].items() if k in keep_fighters}
@@ -388,7 +390,9 @@ def main():
     parser.add_argument('--out', default=None)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--sample', action='store_true')
-    parser.add_argument('--shared', action='store_true', help='写到 _shared/battlecon/app-export.json')
+    parser.add_argument('--shared', action='store_true', help='写到 _shared/battlecon/app-export.json（默认只写 0202/0206 试点）')
+    parser.add_argument('--pilot', action='store_true', help='只导出 0202/0206 试点')
+    parser.add_argument('--full', action='store_true', help='--shared 时写全量，而不是试点')
     args = parser.parse_args()
     if args.out:
         out = args.out
@@ -396,7 +400,8 @@ def main():
         out = SHARED_OUT
     else:
         out = SAMPLE_OUT if args.sample else DEFAULT_OUT
-    payload = export(out, args.check, args.sample)
+    pilot = args.pilot or (args.shared and not args.full)
+    payload = export(out, args.check, args.sample, pilot)
     counts = payload['counts']
     errors = payload.get('_errors') or []
     if errors or counts['duplicateIds'] or counts['duplicateEidsInCard']:

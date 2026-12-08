@@ -54,3 +54,11 @@
 4. 配 Clash 代理 7897，写 `.git-credentials`。
 5. 拷 `_plans/`、`_refs/`（如果交接包含素材）到同路径，脚本里有少量相对路径依赖工作区结构。
 6. 跑 `python scripts/validate_json.py --strict` 确认 0 违规，再开 `python -m http.server 8790 --directory docs` 看页面。
+
+## 8. 2026-12-09 目录迁移
+
+- 旧工作区：`D:\Arkham Horror PSD\BattleConDB` → 新工作区：`D:\BattleConProject\BattleConDB`。
+- 依赖收拢：PaddleOCR venv → `D:\BattleConProject\paddle-ocr-venv`；`ws3703186364` → `BattleConDB\_refs\art\`；`steamcmd` → `BattleConDB\_tools\`；顶层空 `_refs`/`_tools` 已删。
+- `mt-venv` / PaddleOCR venv 的 `pyvenv.cfg`、`Scripts\activate*` 已按新路径改写；`pip.exe` / `paddleocr.exe` 已重建。
+- 全局 WorkBuddy 技能保留在 `C:\Users\Natsume\.workbuddy\skills\`（harness 读取位置），项目内镜像在 `_tools\workbuddy-skills\`。
+- 历史台账、`backup/`、旧 `.workbuddy/memory` 里的旧路径按历史记录保留；运行依赖已不再指向旧路径。
