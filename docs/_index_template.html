@@ -1892,7 +1892,7 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
   h+=L('assets/style2/'+(base?'stat-l-val':'stat-r-valbg')+'.png?v=2', 5);
   const wmCls='sc-ly';
-  h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6">';
+  h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6'+(base?';transform:scaleX(-1)':'')+'">';
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
   const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
   /* 眩晕免疫图标：卡面效果里出现「眩晕免疫」时叠上，招式卡用镜像 */
@@ -1962,7 +1962,7 @@ function psdStackHtml(r, terms, zh, kind){
   const cf=(isWhiteStar||isGrayStar)?'crest-star8':CREST_IMG[shape];
   h+=L('assets/style2/'+frame+'?v=1', 20);
   const crestCls='sc-ly sc-crest'+(isWhiteStar?' sc-crest-w':'');
-  if(cf) h+='<img class="'+crestCls+'" src="assets/style2/'+cf+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21">';
+  if(cf) h+='<img class="'+crestCls+'" src="assets/style2/'+cf+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21'+(base?';transform:scaleX(-1)':'')+'">';
   if(cf && kind==='fin') h+='<img class="'+crestCls+'" src="assets/style2/'+cf+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21;transform:scaleX(-1)">';
   return h+'</div>';
 }
