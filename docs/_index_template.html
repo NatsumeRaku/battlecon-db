@@ -1707,6 +1707,8 @@ let hits = [], sel = -1;
 function search() {
   const terms = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const tr = $('#tree').value, se = $('#series').value, ca = $('#cat').value, lv = $('#lv').value;
+  /* 切换语言/树时尽量停留在同一张卡（同 id），而不是回到第一张 */
+  const prevId = window.__curId || ((sel >= 0 && hits[sel]) ? String(hits[sel].j.id) : null);
   hits = RECORDS.filter(r => {
     if (tr && r.t !== tr) return false;
     if (se && r.j.series !== se) return false;
@@ -1717,7 +1719,11 @@ function search() {
     return true;
   });
   hits.sort((a, b) => String(a.j.id).localeCompare(String(b.j.id)) || a.t.localeCompare(b.t));
-  if (sel < 0 || sel >= hits.length) sel = hits.length ? 0 : -1;
+  if (prevId) {
+    const k = hits.findIndex(r => String(r.j.id) === prevId);
+    if (k >= 0) sel = k;
+    else if (sel < 0 || sel >= hits.length) sel = hits.length ? 0 : -1;
+  } else if (sel < 0 || sel >= hits.length) sel = hits.length ? 0 : -1;
   render();
   if (sel >= 0) detail(hits[sel]);
   else $('#detail').innerHTML = '<div class="empty">无匹配结果</div>';
@@ -2666,6 +2672,7 @@ function fitStyleText(root) {
 }
 
 function detail(r) {
+  try{ window.__curId = String((r&&r.j&&r.j.id)||''); }catch(e){}
   const j = r.j;
   const terms = $('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const kv = [];
