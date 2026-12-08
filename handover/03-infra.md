@@ -7,8 +7,9 @@
 - 工作流：`.github/workflows/pages.yml`（push main 触发；也可 `workflow_dispatch`）
 
 ```
-checkout(fetch-depth 20) → validate --strict → check_terms(报告) → check_flavor(报告)
-→ check_verified_lock --base HEAD~1 → _build_index.py → scripts/export_app.py → upload-pages → deploy
+checkout(fetch-depth 0) → validate --strict → check_terms(报告) → check_flavor(报告)
+→ check_verified_lock --base github.event.before（全历史 checkout；首推/手动运行回退 HEAD~1）
+→ _build_index.py → scripts/export_app.py → upload-pages → deploy
 ```
 
 - 查 CI 失败要拿日志：`GET /actions/runs/<id>/logs` 会 302 到 Azure blob，需要手动跟随 Location，且**不能带 Authorization**（否则 blob 报错）。

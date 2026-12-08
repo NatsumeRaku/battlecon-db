@@ -28,7 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 20
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -39,7 +39,13 @@ jobs:
       - name: Audit flavor text (report only)
         run: python scripts/check_flavor.py
       - name: Enforce verified-fighter lock
-        run: python scripts/check_verified_lock.py --base HEAD~1
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: |
+          if [ -z "$BASE_SHA" ] || [ "$BASE_SHA" = "0000000000000000000000000000000000000000" ]; then
+            BASE_SHA=HEAD~1
+          fi
+          python scripts/check_verified_lock.py --base "$BASE_SHA"
       - name: Build index
         run: python _build_index.py
       - name: Export app data

@@ -66,5 +66,5 @@
 
 ## P13 锁检查只看 HEAD~1，补提交可绕过
 - **风险**：`check_verified_lock.py --base HEAD~1` 只比较最近一次提交。若数据提交改了锁定文本但没有授权、CI 失败，随后再推一个无关的网页/文档提交，新 run 只比较最后一次提交 → 通过并部署，把上一次的改动一起放行。2026-12-08 的 `dd456a28` 失败、`507ee6ed` 成功就是这种形态（那次实际未改锁定字段，属误报）。
-- **修法/待办**：workflow 改用 `--base ${{ github.event.before }}`（或 push 的 before SHA），覆盖整段推送；本地多提交核查时用 `--base <远端旧 SHA>`。
+- **修法（2026-12-09 已落地）**：workflow 改用 `--base ${{ github.event.before }}`，checkout 改为 `fetch-depth: 0`；首推/手动运行（before 为空或全 0）回退 `HEAD~1`。本地多提交核查时用 `--base <远端旧 SHA>`。
 - **防再犯**：CI 红了修因，不要用「补一个无关提交」顶绿。

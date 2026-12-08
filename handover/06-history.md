@@ -10,6 +10,7 @@
 - **统一非 DEV flavor 引号**（台账行 605）：8 张 `flavor` 由 ASCII/弯引号改为「」，只动标点；`check_flavor` F4 8→0，只剩 2 条 DEV F1。
 - **R1 清零**：`官方搭配表.json` 的「架势」允许动词补「展示」，022601b「展示的架势」不再误报；R1–R5 全 0。
 - **0211 盒面核验**：用户补拍 tuckbox 照片，`021100` 的 `intro_zh` / `quote_on_box_zh` 与实拍逐字一致，无需改库；核验状态 notes 补记。
+- **锁检查覆盖整段推送**（P13）：workflow 改用 `github.event.before` + `fetch-depth: 0`，首推/手动运行回退 `HEAD~1`。
 - **整理**：根目录 44 个预览 HTML + 33 张截图归档到 `_retired/2026-12-09-scratch/`；根目录旧模板、`_plans/handover` 草稿同步归档；`_work/`、`nohup.out` 加入 `.gitignore`。
 - 编写交接文档（本目录）；此前 12-08 修好 CI 硬编码路径、改名 `battlecon-db`、补齐 101 张立绘的几何统一。
 

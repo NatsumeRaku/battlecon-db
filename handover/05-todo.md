@@ -44,9 +44,8 @@
 
 ## D. 基建
 
-9. **锁检查的 base 范围**
-   - `check_verified_lock.py` 现在固定 `--base HEAD~1`，只比较最近一次提交；多提交一次 push 或「补一个网页提交」会跳过上一提交的锁检查（见 `04-pitfalls.md` P13）。
-   - 建议：workflow 改用 `--base ${{ github.event.before }}`，覆盖整段推送。
+9. ~~**锁检查的 base 范围**~~ **已完成（2026-12-09）**
+   - workflow 已改为 `--base ${{ github.event.before }}` + `fetch-depth: 0`，首推/手动运行回退 `HEAD~1`，覆盖整段推送（见 `04-pitfalls.md` P13）。
 
 10. **协作会话可以关掉**
     - 现在就一个写者（lead）。`data` / `frontend` 会话已长期不在写，接手后不必重建；`_plans/inbox-*.md`、`notes-*.md` 保留作历史。

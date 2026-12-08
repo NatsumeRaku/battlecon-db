@@ -33,6 +33,7 @@
 - `python scripts/check_verified_lock.py --base 2668db19` → exit 0（修复前会误报 0206/0229/0234 的 `name, name_zh`）。
 - 临时 worktree 删除 0211 的 tuckbox → 修复后 exit 1，报 `0211 ... :: file deleted`；测试 worktree 已删除。
 - 本提交改了 `scripts/check_verified_lock.py`，触发 build-index `48111592322` 并已 success（见 §3）。
+- 2026-12-09 进一步把 workflow 的 base 改为 `github.event.before`（覆盖整段推送），checkout 改为全历史；首推/手动运行回退 `HEAD~1`。
 
 ## 5. 工作区整理
 
