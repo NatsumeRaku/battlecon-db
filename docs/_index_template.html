@@ -1841,7 +1841,7 @@ function fitScCards(){
   document.querySelectorAll('.card-stage').forEach(st=>{
     const c=st.querySelector('.sc-card')||st.querySelector('.ua-card'); if(!c) return;
     /* UA 的 stage 在部分布局里拿到的是父级宽度，统一按 330 基准，保证与风格/终结技同尺寸 */
-    const w=(c.classList.contains('ua-card')?Math.min(Math.max(st.clientWidth,330),330):st.clientWidth);
+    const w=(c.classList.contains('ua-card')?362:st.clientWidth);   /* UA 有 16px 内框，整体放大到 362 才与风格卡观感一致 */
     c.style.zoom=(w/1504).toFixed(4);
   });
 }
