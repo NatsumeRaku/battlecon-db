@@ -42,6 +42,8 @@ jobs:
         run: python scripts/check_verified_lock.py --base HEAD~1
       - name: Build index
         run: python _build_index.py
+      - name: Export app data
+        run: python scripts/export_app.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

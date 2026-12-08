@@ -2,7 +2,7 @@
 
 > 交接时间：2026-12-09　|　代码仓库：`battlecon-db`（本地目录名仍是 `battlecon-diy-zh`）
 > 线上：<https://natsumeraku.github.io/battlecon-db/>
-> 详细分册见 `handover/`（已入库）：`01-data.md`（数据）、`02-web.md`（网页）、`03-infra.md`（基建）、`04-pitfalls.md`（踩坑）、`05-todo.md`（未完成）、`06-history.md`（大事记）、`07-env.md`（本机环境）、`08-verify.md`（2026-12-09 验收记录）。
+> 详细分册见 `handover/`（已入库）：`01-data.md`（数据）、`02-web.md`（网页）、`03-infra.md`（基建）、`04-pitfalls.md`（踩坑）、`05-todo.md`（未完成）、`06-history.md`（大事记）、`07-env.md`（本机环境）、`08-verify.md`（2026-12-09 验收记录）、`09-app-plan.md`（APP 接入与结构整理计划）。
 
 ---
 
@@ -46,8 +46,9 @@ python -m http.server 8790 --directory docs  # 只预览旧构建产物
 - 提交用 `commit` 工具（DSH 插件 `dsh-commit`）：自动跑校验/用语审计/台账行号，只暂存指定文件，push 带 HTTP/1.1 重试。
 - push 必须走本机代理（直连 GitHub 会 502 / schannel 握手失败）：
   `git -c http.proxy=http://127.0.0.1:7897 -c http.version=HTTP/1.1 push origin main`
+  若 schannel 仍握手失败，加 `-c http.sslBackend=openssl`（2026-12-09 实测有效）。
 - 台账 `战链json-db标准化修改表-2026-11-23.md`：每次改库追加一行，**行号 = 当前最大 + 1，不复用**（当前到行 604）。
-- CI（`.github/workflows/pages.yml`）在 push 到 main 时：schema 严格校验 → 用语审计（报告）→ 风味审计（报告）→ 锁检查 → `_build_index.py` → 发布 Pages。
+- CI（`.github/workflows/pages.yml`）在 push 到 main 时：schema 严格校验 → 用语审计（报告）→ 风味审计（报告）→ 锁检查 → `_build_index.py` → `scripts/export_app.py`（生成 `docs/app-export.json`）→ 发布 Pages。
 
 ## 5. 交接时必须知道的三件事
 

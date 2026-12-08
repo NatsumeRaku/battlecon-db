@@ -8,7 +8,7 @@
 
 ```
 checkout(fetch-depth 20) → validate --strict → check_terms(报告) → check_flavor(报告)
-→ check_verified_lock --base HEAD~1 → _build_index.py → upload-pages → deploy
+→ check_verified_lock --base HEAD~1 → _build_index.py → scripts/export_app.py → upload-pages → deploy
 ```
 
 - 查 CI 失败要拿日志：`GET /actions/runs/<id>/logs` 会 302 到 Azure blob，需要手动跟随 Location，且**不能带 Authorization**（否则 blob 报错）。
@@ -17,6 +17,8 @@ checkout(fetch-depth 20) → validate --strict → check_terms(报告) → check
 
 - 本机**直连 GitHub 不通**（502 / `schannel: failed to receive handshake`），必须走 Clash：`127.0.0.1:7897`。
 - push：`git -c http.proxy=http://127.0.0.1:7897 -c http.version=HTTP/1.1 push origin main`
+- **2026-12-09 实测**：Clash 正常、`curl` 走代理 200 时，git 的 schannel 仍可能 `failed to receive handshake`；加 `-c http.sslBackend=openssl` 后稳定成功：
+  `git -c http.proxy=http://127.0.0.1:7897 -c http.sslBackend=openssl -c http.version=HTTP/1.1 push origin main`
 - GitHub API / Pages 校验同理走代理（脚本里用 `urllib` + `ProxyHandler`）。
 - token 在 `C:\Users\Natsume\.git-credentials`（93 字符 fine-grained），改名时验证过 `admin` 权限可用。
 

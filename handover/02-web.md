@@ -29,6 +29,8 @@
 
 改这些数据后不需要改模板，重新构建即可。
 
+`docs/app-export.json` 是 APP 只读数据包（`scripts/export_app.py` 生成），不是手工维护文件；字段与 `schema_version` 见 `handover/09-app-plan.md`。
+
 ## 3. 视觉与字体
 
 - 中文卡名：`BC YouShe`（仅斗士名用）；正文/公共牌名/非斗士标签：`BC SourceSerifCN`；stats 四栏文字为深色无描边。

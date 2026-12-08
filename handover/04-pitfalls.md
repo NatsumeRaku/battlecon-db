@@ -11,6 +11,7 @@
 ## P2 push 502 / `schannel: failed to receive handshake`
 - **根因**：本机直连 GitHub 不通，必须走代理。
 - **修法**：`git -c http.proxy=http://127.0.0.1:7897 -c http.version=HTTP/1.1 push origin main`。
+- **2026-12-09 补充**：代理在线（`curl` 200）时 schannel 仍可能握手失败；加 `-c http.sslBackend=openssl` 后稳定成功。
 - **反例**：早期文档写「去掉代理」——现在恰恰相反，去掉代理必失败。
 
 ## P3 立绘黑框 / 局部放大 / 底部黑带
