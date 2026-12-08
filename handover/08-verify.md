@@ -4,7 +4,7 @@
 
 ## 1. 版本基线
 
-- 仓库 HEAD：`dff29696`（`main`，2026-12-09 00:31）→ 本目录提交后为新 HEAD。
+- 仓库 HEAD：`7518470c`（`main`，2026-12-09 00:53；验收基线为 `dff29696`）。
 - `origin/main` 与本机同步；`git status` 只剩本轮改动 + 未跟踪的 `_work/`（历史证据，已忽略）。
 - 运行时：Python 3.12.1、Node v24.14.0、git 2.56.0.windows.4；细节见 `07-env.md`。
 
@@ -21,7 +21,8 @@
 
 ## 3. CI 与线上
 
-- 最新成功 run：`48099611208`（commit `507ee6ed`，2026-12-08T15:56Z），页面 `buildSha=507ee6e`、`builtAt=2026-12-08T15:56:12Z`，与线上一致。
+- 交接前的最新成功 run：`48099611208`（commit `507ee6ed`，2026-12-08T15:56Z），页面 `buildSha=507ee6e`、`builtAt=2026-12-08T15:56:12Z`，与线上一致。
+- 交接提交 `7518470` 的 run `48111592322`：**success**；线上 `buildSha=7518470`、`builtAt=2026-12-08T16:53:59Z`，锁检查修复已过 CI。
 - 交接文档的三个 commit（`f059a2f2`/`5a370813`/`dff29696`）只动 `HANDOVER.md` 与 `handover/`，**不触发** Pages workflow（路径过滤：`json-db/**`、`docs/**`、`scripts/**`、`convention/**`、`_build_index.py`、workflow 自身）。
 - 失败 run `48098620570`（commit `dd456a28`）：锁检查误报（P12），实际 diff 只有 `intro_zh` / `quote_on_box_zh`，没有锁定字段变更。随后 `507ee6ed` 是网页提交，`--base HEAD~1` 只比较最后一次提交，所以放行了上一提交并部署——这正是 P13 的绕过口子，已记入待办。
 
@@ -29,7 +30,7 @@
 
 - `python scripts/check_verified_lock.py --base 2668db19` → exit 0（修复前会误报 0206/0229/0234 的 `name, name_zh`）。
 - 临时 worktree 删除 0211 的 tuckbox → 修复后 exit 1，报 `0211 ... :: file deleted`；测试 worktree 已删除。
-- 本提交改了 `scripts/check_verified_lock.py`，会触发一次 build-index，以 Actions 最新 run 为准。
+- 本提交改了 `scripts/check_verified_lock.py`，触发 build-index `48111592322` 并已 success（见 §3）。
 
 ## 5. 工作区整理
 
