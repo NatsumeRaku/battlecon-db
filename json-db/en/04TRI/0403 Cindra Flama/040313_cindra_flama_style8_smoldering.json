@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Avoid attacks at Range 2~3. Ignore Guard",
-   "text": "Avoid attacks at Range 2~3. <i-sb>Ignore Guard</i-sb>"
+   "text": "<b>Avoid attacks at Range 2~3. <i-sb>Ignore Guard</i-sb></b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

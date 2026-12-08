@@ -39,7 +39,7 @@
    "timing": "",
    "condition": "4+ Tracker",
    "effect": "+2 Guard, Armor 2, you cannot be Pushed or Pulled",
-   "text": "<i-sb>+2 Guard</i-sb>, <b>Armor 2</b>, you cannot be Pushed or Pulled."
+   "text": "<b><i-sb>+2 Guard</i-sb>, Armor 2, you cannot be Pushed or Pulled.</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

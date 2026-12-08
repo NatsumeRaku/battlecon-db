@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "Havoc cannot be Pushed or Pulled if this Platform is unbroken.",
-   "text": "Havoc cannot be Pushed or Pulled if this <i>Platform</i> is unbroken.",
+   "text": "<b>Havoc cannot be Pushed or Pulled if this <i>Platform</i> is unbroken.</b>",
    "eid": "e5be99a"
   }
  ],

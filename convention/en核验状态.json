@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-09",
+ "note": "TTS 卡图目视核验台账（en 树）。id=6 位卡 id；bold=卡面限制句是否整句加粗；enNeedsFix=当前 en 文本与卡图不一致；zhStatus=中文同步状态（ok/needs-bold/locked/missing-file）。",
+ "cards": {
+  "010206": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0102 Cherri Seneca/010206_cherri_seneca_style2_blind.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "After, priority ≤3: Avoid the Opponent's attacks. 条件句正文常规字重；当前 en/zh 正确。"
+  },
+  "010307": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0103 Demitras Denigrande/010307_demitras_denigrande_style3_darkside.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 4+. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "010807": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0108 Khadath Ahemusei/010807_khadath_ahemusei_style3_evacuation.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks from Opponents on the Gate. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "010808": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0108 Khadath Ahemusei/010808_khadath_ahemusei_style4_portal.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks from Opponents on the opposite side of the Gate. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "011207": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0112 Regicide Heketch/011207_regicide_heketch_style3_merciless.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Hit, 1 Shadowstep held: Avoid the Opponent's attacks. 条件句正文常规字重；当前正确。"
+  },
+  "011506": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0115 Seth Cremmul/011506_seth_cremmul_style2_vanishing.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 4+. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "011816": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0118 Zaamassal Kett/011816_zaamassal_kett_paradigmform4_distorted.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 4+. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "020108": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0201 Adjenna Callista/020108_adjenna_callista_style4_arresting.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Reveal, 4+ Petrify held: You cannot be Pushed or Pulled. 条件句正文常规字重；当前正确。"
+  },
+  "020710": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0207 Cesar Grist/020710_cesar_grist_unique_base_suppression.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "The Opponent cannot Advance past you. 整句加粗；当前 en/zh 已加粗。"
+  },
+  "021007": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0210 Dragon Burman/021007_dragon_burman_setup_unstoppable_force.png",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "missing-file",
+   "notes": "Burman cannot be Pushed or Pulled. 首句整句加粗；第二句 Spaces behind... 常规。当前 en/zh 首句缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "021018": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0210 Dragon Burman/021018_dragon_burman_platform_guarded.png",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "missing-file",
+   "notes": "This Platform avoids all attacks if no other Platform is broken. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "021606": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0216 Havoc/021606_havoc_platform_unyielding_stone.png",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "missing-file",
+   "notes": "Havoc cannot be Pushed or Pulled if this Platform is unbroken. 整句加粗；en 缺 <b>，zh 卡文件缺失。 2026-12-09 已补 bold。"
+  },
+  "021708": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0217 Iaxus the Shattered/021708_iaxus_the_shattered_style4_seismic.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "The Opponent cannot advance. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "022212": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0222 Lesandra Machan/022212_lesandra_machan_familiarcard2_wyvern.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 4. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "022411": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0224 Malandrax Mecchi/022411_malandrax_mecchi_trapcard1_alarm_trap.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Spring: Retreat 1-3. Avoid attacks at Range 3+. 整行加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "023004b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0230 Pendros Schalla/023004b_pendros_schalla_finisher_b_continental_divide.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": true,
+   "zhStatus": "locked",
+   "notes": "Avoid attacks at range 1. 整句加粗；en/zh 均缺 <b>。 卡图确认整句加粗；0230 属已核验锁定，待用户授权后再改。"
+  },
+  "023204b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0232 Runika Zenanen/023204b_runika_zenanen_finisher_b_artifice_avarice.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Your Artifacts cannot be deactivated. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "023604": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0236 Udstad/023604_udstad_setup_recalibration.png",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "missing-file",
+   "notes": "Udstad's attacks cannot be avoided. 整句加粗；en 缺 <b>，zh 卡文件缺失。 2026-12-09 已补 bold。"
+  },
+  "023623": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0236 Udstad/023623_udstad_platform_control_arm.png",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "missing-file",
+   "notes": "Opponents cannot Advance past Udstad if this Platform is unbroken. 整句加粗；en 缺 <b>，zh 卡文件缺失。 2026-12-09 已补 bold。"
+  },
+  "030204": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0302 Baenvier Marlgrove/030204_baenvier_marlgrove_finisher_a_spellbreak.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Stun Immunity, you cannot be Pushed or Pulled. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "030509": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0305 Jager Brandtford/030509_jager_brandtford_style5_blood_moon.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "When... 段常规；Armor 2, Avoid attacks at Range 4+ 整行加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "030511": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0305 Jager Brandtford/030511_jager_brandtford_signaturemovecard1_mist_step.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 5+. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "030604": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0306 Larimore Burman/030604_larimore_burman_finisher_a_dragon's_descent.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks from Opponents who have not moved. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "030709": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0307 Sarafina Vanedran/030709_sarafina_vanedran_style5_implosion.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 1. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "030812": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0308 Thessala Three/030812_thessala_three_traitcard2_plating.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "4+ 档 +2 Guard, Armor 2, you cannot be Pushed or Pulled. 整行加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "030814": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0308 Thessala Three/030814_thessala_three_traitcard4_morphing.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "4+ 档 +0~1 Range, Avoid attacks at Range 1. 整行加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "040208": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0402 Burgundy XIII/040208_burgundy_xiii_style4_flattened.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 3+. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "040308": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0403 Cindra Flama/040308_cindra_flama_style3_ashen.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 3+. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "040313": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0403 Cindra Flama/040313_cindra_flama_style8_smoldering.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 2-3. Ignore Guard. 两句均加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "050306": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0503 Dajiin Nidala/050306_dajiin_nidala_style2_overpowering.png",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Armor 1 常规；You cannot be Pushed or Pulled. 加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "050511": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0505 John Strong Stevenson/050511_john_strong_stevenson_unique_base_figure.png",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "The opponent cannot Advance past you. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "070804": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0708 Jin/070804_jin_finisher_a_siphon.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Stun Immunity. You cannot be Pushed or Pulled. 两句均加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "070909": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0709 Lucius/070909_lucius_style5_agile.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Avoid attacks at Range 2-3. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "071410": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0714 Takeshi Kamikaze/071410_takeshi_style5_heavy.jpg",
+   "checked": [
+    "effects[].text"
+   ],
+   "bold": true,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Armor 1 常规；You cannot be Pushed or Pulled. 加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  }
+ }
+}

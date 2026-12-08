@@ -19,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 1. You cannot be Pushed or Pulled",
-   "text": "<b>护甲 1</b>。你不能被推动或拉动。"
+   "text": "<b>护甲 1</b>。<b>你不能被推动或拉动。</b>"
   },
   {
    "eid": "ec965d9",

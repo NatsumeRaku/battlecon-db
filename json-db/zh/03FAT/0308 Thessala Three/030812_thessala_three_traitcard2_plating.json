@@ -41,7 +41,7 @@
    "timing": "",
    "condition": "4+ 追踪",
    "effect": "+2 Guard, Armor 2, you cannot be Pushed or Pulled",
-   "text": "<i-sb>+2 韧性</i-sb>，<b>护甲 2</b>，你不能被推动或拉动。"
+   "text": "<b><i-sb>+2 韧性</i-sb>，护甲 2，你不能被推动或拉动。</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

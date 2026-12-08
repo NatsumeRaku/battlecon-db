@@ -18,7 +18,7 @@
    "timing": "",
    "condition": "",
    "effect": "Your Artifacts cannot be deactivated",
-   "text": "Your <i-sb>Artifacts</i-sb> cannot be deactivated."
+   "text": "<b>Your <i-sb>Artifacts</i-sb> cannot be deactivated.</b>"
   },
   {
    "eid": "eba8fb2",

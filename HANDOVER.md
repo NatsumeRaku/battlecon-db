@@ -2,7 +2,7 @@
 
 > 交接时间：2026-12-09　|　代码仓库：`battlecon-db`（本地目录名仍是 `battlecon-diy-zh`）
 > 线上：<https://natsumeraku.github.io/battlecon-db/>
-> 详细分册见 `handover/`（已入库）：`01-data.md`（数据）、`02-web.md`（网页）、`03-infra.md`（基建）、`04-pitfalls.md`（踩坑）、`05-todo.md`（未完成）、`06-history.md`（大事记）、`07-env.md`（本机环境）、`08-verify.md`（2026-12-09 验收记录）、`09-app-plan.md`（APP 接入与结构整理计划）、`10-photo-list.md`（0216/0236 待补拍卡表）。
+> 详细分册见 `handover/`（已入库）：`01-data.md`（数据）、`02-web.md`（网页）、`03-infra.md`（基建）、`04-pitfalls.md`（踩坑）、`05-todo.md`（未完成）、`06-history.md`（大事记）、`07-env.md`（本机环境）、`08-verify.md`（2026-12-09 验收记录）、`09-app-plan.md`（APP 接入与结构整理计划）、`10-photo-list.md`（0216/0236 待补拍卡表）、`11-card-audit-plan.md`（bold/UA/疑点/_back 核验计划）。
 
 ---
 

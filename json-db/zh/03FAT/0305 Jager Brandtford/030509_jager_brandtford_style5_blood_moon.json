@@ -26,7 +26,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 2, Avoid attacks at Range 4+",
-   "text": "<b>护甲 2</b>，回避距离 <i-sb>4+</i-sb>的攻击"
+   "text": "<b>护甲 2，回避距离 <i-sb>4+</i-sb>的攻击</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "This Platform avoids all attacks if no other Platform is broken.",
-   "text": "This <i>Platform</i> avoids all attacks if no other <i>Platform</i> is broken.",
+   "text": "<b>This <i>Platform</i> avoids all attacks if no other <i>Platform</i> is broken.</b>",
    "eid": "e2f4553"
   }
  ],

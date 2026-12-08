@@ -24,7 +24,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 2, Avoid attacks at Range 4+",
-   "text": "<b>Armor 2</b>, Avoid attacks at Range <i-sb>4+</i-sb>"
+   "text": "<b>Armor 2, Avoid attacks at Range <i-sb>4+</i-sb></b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

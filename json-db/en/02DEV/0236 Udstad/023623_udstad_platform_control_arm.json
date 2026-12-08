@@ -16,7 +16,7 @@
    "timing": "",
    "condition": "",
    "effect": "Opponents cannot Advance past Udstad if this Platform is unbroken.",
-   "text": "Opponents cannot Advance past Udstad if this <i>Platform</i> is unbroken.",
+   "text": "<b>Opponents cannot Advance past Udstad if this <i>Platform</i> is unbroken.</b>",
    "eid": "e8ec829"
   }
  ],

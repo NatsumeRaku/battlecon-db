@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Armor 1 You cannot be Pushed or Pulled",
-   "text": "<b>Armor 1</b> You cannot be Pushed or Pulled."
+   "text": "<b>Armor 1</b> <b>You cannot be Pushed or Pulled.</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

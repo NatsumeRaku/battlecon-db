@@ -32,7 +32,7 @@
    "timing": "",
    "condition": "4+ Tracker",
    "effect": "+0~1 Range, Avoid attacks at Range 1",
-   "text": "<i-sb>+0~1 Range</i-sb>, Avoid attacks at Range <i-sb>1</i-sb>."
+   "text": "<b><i-sb>+0~1 Range</i-sb>, Avoid attacks at Range <i-sb>1</i-sb>.</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

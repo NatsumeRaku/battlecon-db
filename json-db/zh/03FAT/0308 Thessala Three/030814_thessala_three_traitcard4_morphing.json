@@ -34,7 +34,7 @@
    "timing": "",
    "condition": "4+ 追踪",
    "effect": "+0~1 Range, Avoid attacks at Range 1",
-   "text": "<i-sb>+0~1 距离</i-sb>，回避距离 <i-sb>1</i-sb> 的攻击。"
+   "text": "<b><i-sb>+0~1 距离</i-sb>，回避距离 <i-sb>1</i-sb> 的攻击。</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -20,7 +20,7 @@
    "timing": "",
    "condition": "",
    "effect": "Your Artifacts cannot be deactivated",
-   "text": "<i-sb>神器</i-sb>不能被停用。"
+   "text": "<b><i-sb>神器</i-sb>不能被停用。</b>"
   },
   {
    "eid": "eba8fb2",
