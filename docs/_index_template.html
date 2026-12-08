@@ -1876,7 +1876,12 @@ function psdStackHtml(r, terms, zh, kind){
     const w=Math.round(d[0]), l=Math.round(d[1]), t=Math.round(d[2]);   /* artpos 已是 1504 设计坐标 */
     h+='<img class="sc-ly" src="assets/figures/'+fid+'.webp" alt="" style="left:'+(base?l-60:l)+'px;top:'+t+'px;width:'+w+'px;height:auto;z-index:1'+(base?';filter:grayscale(1)':'' )+'">';
   }
-  h+=L('assets/style2/'+stripes+'?v=2', 1, .85);
+  /* 斜纹：按角标主色着色，透明度保持 .85 */
+  const ST_C={diamond:'#d97052',pentagon:'#c6811f',hexagon:'#a6a916',circle:'#45abba','tri-down':'#609745',
+    moon:'#6b6b6c',star8:'#8a898a','white-star8':'#efefef','gray-star8':'#8a898a',star4:'#ebeaeb',star5:'#9c6fb2'};
+  const stc=isWhiteStar?'#efefef':(isGrayStar?'#8a898a':(ST_C[shape]||'#6b6b6c'));
+  h+='<div class="sc-ly sc-stripe" style="left:0;top:0;width:100%;height:100%;z-index:1;background-color:'+stc
+    +';-webkit-mask:url(assets/style2/'+stripes+'?v=2) center/100% 100% no-repeat;mask:url(assets/style2/'+stripes+'?v=2) center/100% 100% no-repeat;opacity:.85"></div>';
   h+=L('assets/style2/title-bg.png?v=2', 2);
   h+=L('assets/style2/panel2.png?v=1', 3);
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
