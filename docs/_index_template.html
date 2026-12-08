@@ -1890,7 +1890,7 @@ function psdStackHtml(r, terms, zh, kind){
   const isWhiteStar=/white-star8/i.test(crestRaw), isGrayStar=/gray-star8/i.test(crestRaw);
   const WM_MAP={diamond:'tb-red',pentagon:'tb-orange',circle:'tb-blue',hexagon:'tb-yellow',
     'star8':'crest-star8','white-star8':'crest-white-star8','gray-star8':'crest-gray-star8',
-    'star4':'crest-star4','star5':'crest-star5','moon':'crest-moon','tri-down':'crest-tri-down'};
+    'star4':'crest-star4','star5':'crest-star5','moon':'tb-moon','tri-down':'crest-tri-down'};
   const wm=isWhiteStar?'crest-white-star8':(isGrayStar?'crest-gray-star8':(WM_MAP[shape]||'tb-red'));
   let h='<div class="card sc-card" style="background:#0b0d12">';
   const L=(src,z,op)=>'<img class="sc-ly" src="'+src+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:'+z+(op?';opacity:'+op:'')+'">';
@@ -1911,8 +1911,7 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
   h+=L('assets/style2/'+(base?'stat-l-val':'stat-r-valbg')+'.png?v=2', 5);
   const wmCls='sc-ly';
-  if(base){ /* 招式卡 TTS 无文本框水印 */ }
-  else if(/^crest-/.test(wm)){
+  if(/star8/.test(wm) && !/crest-star8\.png/.test(wm)){
     /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
     const wmCls='sc-ly';
