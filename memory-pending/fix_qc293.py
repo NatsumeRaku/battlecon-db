@@ -14,7 +14,7 @@ import json, glob, os, re, shutil, sys
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APPLY = '--apply' in sys.argv
-BK = r'D:/Arkham Horror PSD/BattleConDB/backup/pre-qc293-2026-11-28'
+BK = r'D:/BattleConProject/BattleConDB/backup/pre-qc293-2026-11-28'
 
 SKIP_MARKERS = ('_旧版待核', '_作废存证', '/backup/', '\\backup\\')
 ABS_KALEI = {'专属招式', '终结技', '终结技(双面)', '独有招式', '通用招式', '招式'}

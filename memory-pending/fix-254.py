@@ -2,7 +2,7 @@
 # 行254: Feylana五风格正名+补录(格15-19实读)
 import json, os, glob
 
-ROOT = r'D:\Arkham Horror PSD\BattleConDB\battlecon-diy-zh'
+ROOT = r'D:\BattleConProject\BattleConDB\battlecon-diy-zh'
 EN = os.path.join(ROOT, 'json-db/en/流浪者篇-WAN/Feylana')
 ZH = os.path.join(ROOT, 'json-db/zh/流浪者篇-WAN/Feylana')
 SRC = '官方实卡（TTS图包）'

@@ -1,6 +1,6 @@
 import json, re, os, glob
 
-ROOT = r"D:/Arkham Horror PSD/BattleConDB/battlecon-diy-zh/json-db/zh/战争篇-WAR"
+ROOT = r"D:/BattleConProject/BattleConDB/battlecon-diy-zh/json-db/zh/战争篇-WAR"
 ALLOWED = {"", "初始设置", "投注", "展示", "开始", "前置", "命中", "伤害", "后置", "结束", "循环", "当", "每当", "持续", "击破", "限定投注"}
 EN_TERMS = re.compile(r"\b(Power|Priority|Range|Guard|Armor|Stun|Advance|Retreat|Push|Pull|Hit|Reveal|End|Before|After|Setup|Ante|Recycle|Opponent|Force|Life|Space|Base|Style|Finisher|Trash|Discard|Teleport|Shift|Clash)\b", re.I)
 

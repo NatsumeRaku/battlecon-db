@@ -2,7 +2,7 @@
 # base64+atob同步解码注入（绕fetch挂起/CSP/文件权限）
 import base64, json, subprocess, time, os, sys
 
-ROOT = r'D:\Arkham Horror PSD\BattleConDB\battlecon-diy-zh'
+ROOT = r'D:\BattleConProject\BattleConDB\battlecon-diy-zh'
 B64 = os.path.join(ROOT, 'memory-pending/_b64')
 TAB = 1863426789
 SES = 'deepseek-translate'

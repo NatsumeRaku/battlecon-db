@@ -2,7 +2,7 @@
 # 行252: 官方中文实卡照片大浪修正
 import json, os, glob, re
 
-ROOT = r'D:\Arkham Horror PSD\BattleConDB\battlecon-diy-zh'
+ROOT = r'D:\BattleConProject\BattleConDB\battlecon-diy-zh'
 DRAFT = os.path.join(ROOT, 'memory-pending/mt-draft-qwen/draft-final.json')
 
 # 全局替换(顺序敏感,长的在前)

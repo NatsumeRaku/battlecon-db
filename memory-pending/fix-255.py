@@ -2,7 +2,7 @@
 # 行255: WAN批大结构修正——draft旧"特技(UA)"实为终结技α,补真UA+β
 import json, os, glob
 
-ROOT = r'D:\Arkham Horror PSD\BattleConDB\battlecon-diy-zh'
+ROOT = r'D:\BattleConProject\BattleConDB\battlecon-diy-zh'
 DRAFT = os.path.join(ROOT, 'memory-pending/mt-draft-qwen/draft-final.json')
 ENW = os.path.join(ROOT, 'json-db/en/流浪者篇-WAN')
 ZHW = os.path.join(ROOT, 'json-db/zh/流浪者篇-WAN')

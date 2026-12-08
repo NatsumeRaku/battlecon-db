@@ -8,7 +8,7 @@ agent_created: true
 
 ## 适用对象
 
-仓库根：`D:/Arkham Horror PSD/BattleConDB/battlecon-diy-zh`（下列相对路径均以此为准）。
+仓库根：`D:/BattleConProject/BattleConDB/battlecon-diy-zh`（下列相对路径均以此为准）。
 
 | 树 | 规范强度 |
 |---|---|
@@ -63,7 +63,7 @@ python scripts/db_audit.py <db_root>
 
 ## 收尾
 
-- 追加简短日志到 `D:/Arkham Horror PSD/BattleConDB/.workbuddy/memory/<YYYY-MM-DD.md>`（append-only）。
+- 追加简短日志到 `D:/BattleConProject/BattleConDB/.workbuddy/memory/<YYYY-MM-DD.md>`（append-only）。
 - 未获用户明确指令不得 git commit / push。
 
 ## 资源

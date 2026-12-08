@@ -20,7 +20,7 @@
 |---|---|---|
 | 系统 Python | 3.12.1（`python`） | 跑 `scripts/*.py` |
 | OCR venv | `mt-venv\Scripts\python.exe` → 3.12.16 | rapidocr + CUDA；GPU 静默期 14:00–17:30 不要跑 |
-| PaddleOCR venv | `D:\paddle-ocr-venv` | 备用，本项目基本用 rapidocr |
+| PaddleOCR venv | `D:\BattleConProject\paddle-ocr-venv` | 备用，本项目基本用 rapidocr；2026-12-09 从 `D:\paddle-ocr-venv` 迁入，`pip.exe`/`paddleocr.exe` 已按新路径重建 |
 | Node | v24.14.0 | `node --check` 校验前端脚本 |
 | git | 2.56.0.windows.4（niugit） | push 必须走代理 |
 | Playwright | `_plugins/browser-mcp/node_modules/playwright` | 用本机 Edge（`channel:'msedge'`），持久化 profile 目录在 `%TEMP%\dsh-edge-probe` |
@@ -34,7 +34,7 @@
 ## 4. Steam 相关
 
 - Slay the Spire 安装：`D:\SteamLibrary\steamapps\common\SlayTheSpire`（取 DIY 素材时看过 `desktop-1.0.jar`，里面只有低分辨率 sprite）。
-- Steam Workshop 下载用 `steamcmd`（未随项目保存，用时临时装；命令 `+workshop_download_item 2868840 <id>`）。
+- Steam Workshop 下载用 `D:\BattleConProject\BattleConDB\_tools\steamcmd`（2026-12-09 从工作区外的 `_tools` 迁入；命令 `+workshop_download_item 2868840 <id>`）。
 - 已下载的 Workshop 素材存于 `_refs\art\ws*`（例如 `ws307075212` 立绘 216 张、`ws3703186364` 约 2.8GB）。
 
 ## 5. 字体

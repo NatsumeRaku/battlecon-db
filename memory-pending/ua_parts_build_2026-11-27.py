@@ -6,7 +6,7 @@
 """
 import os, json
 
-ROOT = r'D:/Arkham Horror PSD/BattleConDB/battlecon-diy-zh/json-db'
+ROOT = r'D:/BattleConProject/BattleConDB/battlecon-diy-zh/json-db'
 NOTE_SRC = 'TTS图包'
 
 # 字段: (系列, en角色, zh角色, 配件中文名, 英文原词, 类别, 数量, 数量待核, 效果句(指示物), 证据备注)

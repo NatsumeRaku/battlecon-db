@@ -2,8 +2,8 @@
 # 行255b: zh树UA档重命名(?非法字符) + John旧英文β档删除 + character.json重建
 import json, os, glob
 
-ZHW = r'D:\Arkham Horror PSD\BattleConDB\battlecon-diy-zh\json-db\zh\流浪者篇-WAN'
-ENW = r'D:\Arkham Horror PSD\BattleConDB\battlecon-diy-zh\json-db\en\流浪者篇-WAN'
+ZHW = r'D:\BattleConProject\BattleConDB\battlecon-diy-zh\json-db\zh\流浪者篇-WAN'
+ENW = r'D:\BattleConProject\BattleConDB\battlecon-diy-zh\json-db\en\流浪者篇-WAN'
 
 REN = {  # (角色, 截断文件名前缀) -> 新UA中文档名
  ('Cionaodh'): '特技(UA)_驰骋一生[待核].json',
