@@ -12,8 +12,8 @@
    "eid": "eb0c922",
    "timing": "Setup",
    "condition": "",
-   "effect": "5 Paint. Place a Paint in front of you",
-   "text": "<b>初始设置：</b>你拥有 5 颜料。在你面前放置 1 颜料。"
+   "effect": "5 Paint. Place a Paint in your space and a Paint in front of you",
+   "text": "<b>初始设置：</b>你拥有 5 颜料。在你所在格放置 1 颜料，并在你正前方的格放置 1 颜料。"
   },
   {
    "eid": "e8bbfd7",

@@ -11,14 +11,15 @@
    "timing": "Setup",
    "condition": "",
    "effect": "You are Magical (other Facades remain inactive)",
-   "text": "<b>Setup:</b> You are <i-sb>Magical</i-sb> <i>(<i>other Facades remain inactive</i>)</i>."
+   "text": "<b>Setup:</b> You are <i-sb>Magical</i-sb> <i>(other Facades remain inactive)</i>."
   },
   {
    "eid": "e07632a",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Become a Facade of your choice and apply that Facade's Transform (you cannot become your current Facade), or apply your Facade's Stabilize",
-   "text": "<o-b>Limited Ante:</o-b> Choose one:<br>• Become a <i-sb>Facade</i-sb> of your choice and apply that <i-sb>Facade</i-sb>'s <i-sb>Transform</i-sb> <i>(<i>you cannot become your current <i-sb>Facade</i-sb></i>)</i>.<br>• Apply your <i-sb>Facade</i-sb>'s <i-sb>Stabilize</i-sb>."
+   "text": "<o-b>Limited Ante:</o-b> Choose one:<br>• Become a <i-sb>Facade</i-sb> of your choice and apply that <i-sb>Facade</i-sb>'s <i-sb>Transform</i-sb> <i>(you cannot become your current <i-sb>Facade</i-sb>)</i>.<br>• Apply your <i-sb>Facade</i-sb>'s <i-sb>Stabilize</i-sb>.",
+   "background": "Orange Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

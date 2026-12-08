@@ -17,8 +17,8 @@
    "eid": "ed888be",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Select 3 Beginning. It is activated when you reveal your Attack Pair",
-   "text": "<o-b>Limited Ante:</o-b> Select 3 Beginning. It is activated when you reveal your Attack Pair.",
+   "effect": "Select a Beginning. It is activated when you reveal your Attack Pair",
+   "text": "<o-b>Limited Ante:</o-b> Select a Beginning. It is activated when you reveal your Attack Pair.",
    "background": "Orange Bar"
   },
   {

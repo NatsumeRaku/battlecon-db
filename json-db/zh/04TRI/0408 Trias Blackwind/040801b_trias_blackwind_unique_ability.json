@@ -19,8 +19,8 @@
    "eid": "ed888be",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Select 3 Beginning. It is activated when you reveal your Attack Pair",
-   "text": "<o-b>限定投注：</o-b>选择 3 个起始。它将在你展示攻击组合时激活。",
+   "effect": "Select a Beginning. It is activated when you reveal your Attack Pair",
+   "text": "<o-b>限定投注：</o-b>选择 1 个起始。它将在你展示攻击组合时激活。",
    "background": "Orange Bar"
   },
   {

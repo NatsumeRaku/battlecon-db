@@ -27,8 +27,8 @@
    "eid": "eafc2ea",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Gain a penalty based on your Charge: 1 Charge: 1 Priority. 2 Charge: -1 Power, -1 Priority. 3 Charge: -2 Power, -4 Priority, you cannot Advance, Retreat, Push, or Pull",
-   "text": "<gy-b>展示：</gy-b>根据你的充能获得减值：充能 1：1 速度。充能 2：<i-sb>-1 威力</i-sb>，<i-sb>-1 速度</i-sb>。充能 3：<i-sb>-2 威力</i-sb>，<i-sb>-4 速度</i-sb>，你不能前进、后退、推动或拉动。"
+   "effect": "Gain a penalty based on your Charge: 1 Charge: -1 Priority. 2 Charge: -1 Power, -1 Priority. 3 Charge: -2 Power, -4 Priority, you cannot Advance, Retreat, Push, or Pull",
+   "text": "<gy-b>展示：</gy-b>根据你的<i-sb>充能</i-sb>获得减值：<br>• <i-sb>充能 1</i-sb>：<i-sb>-1 速度</i-sb>。<br>• <i-sb>充能 2</i-sb>：<i-sb>-1 威力</i-sb>，<i-sb>-1 速度</i-sb>。<br>• <i-sb>充能 3</i-sb>：<i-sb>-2 威力</i-sb>，<i-sb>-4 速度</i-sb>，你不能前进、后退、推动或拉动。"
   },
   {
    "eid": "e2450ba",

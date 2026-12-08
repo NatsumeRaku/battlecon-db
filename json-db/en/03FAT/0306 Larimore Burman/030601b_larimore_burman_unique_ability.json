@@ -25,8 +25,8 @@
    "eid": "eafc2ea",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Gain a penalty based on your Charge: 1 Charge: 1 Priority. 2 Charge: -1 Power, -1 Priority. 3 Charge: -2 Power, -4 Priority, you cannot Advance, Retreat, Push, or Pull",
-   "text": "<gy-b>Reveal:</gy-b> Gain a penalty based on your Charge: 1 Charge: 1 Priority. 2 Charge: <i-sb>-1 Power</i-sb>, <i-sb>-1 Priority</i-sb>. 3 Charge: <i-sb>-2 Power</i-sb>, <i-sb>-4 Priority</i-sb>, you cannot Advance, Retreat, Push, or Pull."
+   "effect": "Gain a penalty based on your Charge: 1 Charge: -1 Priority. 2 Charge: -1 Power, -1 Priority. 3 Charge: -2 Power, -4 Priority, you cannot Advance, Retreat, Push, or Pull",
+   "text": "<gy-b>Reveal:</gy-b> Gain a penalty based on your <i-sb>Charge</i-sb>:<br>• <i-sb>1 Charge</i-sb>: <i-sb>-1 Priority</i-sb>.<br>• <i-sb>2 Charge</i-sb>: <i-sb>-1 Power</i-sb>, <i-sb>-1 Priority</i-sb>.<br>• <i-sb>3 Charge</i-sb>: <i-sb>-2 Power</i-sb>, <i-sb>-4 Priority</i-sb>, you cannot Advance, Retreat, Push, or Pull."
   },
   {
    "eid": "e2450ba",

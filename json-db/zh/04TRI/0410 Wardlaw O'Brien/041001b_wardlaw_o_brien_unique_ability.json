@@ -32,7 +32,7 @@
   {
    "eid": "e4c9437",
    "timing": "Reveal",
-   "condition": "你位于竞技场边缘",
+   "condition": "你位于场地边缘",
    "effect": "+2 Priority and \"Before: Advance 1\"",
    "text": "<gy-b>展示，你位于场地边缘：</gy-b><i-sb>+2 速度</i-sb>与「前置：前进 1」。"
   }

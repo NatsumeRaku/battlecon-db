@@ -24,8 +24,8 @@
    "eid": "e9bf70c",
    "timing": "End",
    "condition": "",
-   "effect": "Raise your Danger Level by activating the next one in this sequence (White → Green > Yellow > Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow > Green > White)",
-   "text": "<g-b>End:</g-b> Raise your Danger Level by activating the next one in this sequence <i>(White → Green > Yellow > Red)</i> if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence <i>(Red → Yellow > Green > White)</i>."
+   "effect": "Raise your Danger Level by activating the next one in this sequence (White → Green → Yellow → Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow → Green → White)",
+   "text": "<g-b>End:</g-b> Raise your Danger Level by activating the next one in this sequence <i>(White → Green → Yellow → Red)</i> if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence <i>(Red → Yellow → Green → White)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -858,6 +858,366 @@
    "fields": "name / category / stats / effects（en+zh）",
    "notes": "卡面 `Setup: You have 3 Malice. Deplete all remaining Malice.`、`Ante: Use a Malice for +1 Priority.`、`Damage: Regain one Malice per damage dealt.` 三条逐字一致；`<o-b>Ante:</o-b>`、`<r-b>Damage:</r-b>` 正确；zh 的 Priority→速度 为官方译名。",
    "fixed": false
+  },
+  "023401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0234 Tanis Trilives/023401b_tanis_trilives_unique_ability.jpg",
+   "verdict": "locked",
+   "locked": true,
+   "zhStatus": "locked",
+   "fields": "en effects[2]（Recycle 语义）；en/zh `Possessed` 未标",
+   "notes": "**locked，仅报告。** 卡面 Recycle：`Withdraw a Puppet in an unoccupied space to Teleport to its space. If you moved, place the other Puppet from your supply into the space you left.`；en 写成 `…place the other Puppet from your supp",
+   "fixed": false
+  },
+  "023701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0237 Voco Astrum/023701b_voco_astrum_unique_ability_everyone_together.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: All Zombies are in your supply. You are Playing Solo.`、`(Each space can contain only one Zombie.)` 与 en 逐字一致；`<i-sb>Zombies</i-sb>` 覆盖正确；`Playing Solo` 卡面为正体斜写（非粗），en 裸写正确。zh 的 `<b>初始设置：</b>`、`<i>（…）</i>` 内嵌 `",
+   "fixed": false
+  },
+  "030101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0301 Alumis/030101b_alumis_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: Place the Shadow in the center of the arena.` 与 `Whenever the Opponent leaves a space, if they are not on or adjacent to the Shadow, shift the Shadow towards the Opponent until it is adjacent to them.` 逐字一致；`<",
+   "fixed": false
+  },
+  "030201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0302 Baenvier Marlgrove/030201b_baenvier_marlgrove_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: You have 3 Spellbreaker.`、`Limited Ante: Use a Spellbreaker (Return set Styles to a players' hand. In this case, fighters will execute only their Bases, and any effects that would care about a Style's stats se",
+   "fixed": false
+  },
+  "030301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0303 Baron Eustace Kherdoza/030301b_baron_eustace_kherdoza_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: You have 3 Frostflow.`、`Limited Ante: Use a Frostflow (+2 Power and Armor 2).` 与 en 一致；`<i-sb>3 Frostflow</i-sb>`、`+2 Power` 斜半粗、`<b>Armor 2</b>` 黑粗、外层括注 `<i>` 均对。zh 的 `+2 威力`/`护甲 2` 镜像。",
+   "fixed": false
+  },
+  "030401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0304 Irilandra Dayamorella/030401b_irilandra_dayamorella_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0].text、effects[1].text（嵌套 `<i>`）；effects[1].background",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面括注只有一层斜体：`(other Facades remain inactive)`、`(you cannot become your current Facade)`；en/zh 都写成 `<i>(<i>…</i>)</i>`、`<i>(<i>…<i-sb>Facade</",
+   "fixed": true
+  },
+  "030501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0305 Jager Brandtford/030501b_jager_brandtford_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[2].text / effect（played→executed）；en/zh `Signature Move(s)` 未标",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面 Recycle：`Recycle: If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally.`；en 写成 ",
+   "fixed": true
+  },
+  "030601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0306 Larimore Burman/030601b_larimore_burman_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[2].text / effect（漏负号、漏 bullet、Charge 未标）",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面为三条 bullet：`• 1 Charge: -1 Priority.` `• 2 Charge: -1 Power, -1 Priority.` `• 3 Charge: -2 Power, -4 Priority, you cannot Advance, Retreat",
+   "fixed": true
+  },
+  "030701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0307 Sarafina Vanedran/030701b_sarafina_vanedran_unique_ability_holoprojection.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: Put the Projection in your supply (it is not on the arena).`、`Ante: Teleport to the Projection. Withdraw the Projection.`、`Projection X: Place the Projection on a space at Range X (in either direction).` 与 en ",
+   "fixed": false
+  },
+  "030801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0308 Thessala Three/030801b_thessala_three_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh 三处 `Traits`/`Trait` 未标粗",
+   "notes": "卡面 `Traits`（`2 different Traits`、`2 different Traits.`、`Choose 2 different Traits.`）与括注里的 `Trait` 均为斜半粗，与同句 `<i-sb>Tracker</i-sb>` 同级；en/zh 只标了 Tracker，`Traits`/`Trait`/「特性」全部裸写。其余文字（含 `that trait` 小写、`bonuses are not cu",
+   "fixed": false
+  },
+  "030901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0309 Welsie Acktern/030901b_welsie_acktern_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[2]/[3].text+effect（卡面为短版）；en/zh `Decisions` 未标；zh `P 张` 疑残留",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面 Hit：`Hit: Regain a Recursion, placing it on your Attack.`（卡面写 `Attack`，非 `Attack Pair`）；Ongoing 卡面只有三句：`Recursion: Recursion cycles with ",
+   "fixed": true
+  },
+  "031001b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/03FAT/0310 Xenitia Zook/031001b_xenitia_zook_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[3].text / effect（When 句）；en/zh `Draw(s)` 未标；Setup `<draw>` 引号",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面 When：`When you are stunned, you must spend any combination of life and/or Force equal to your Draw (you may be forced to spend your last ",
+   "fixed": true
+  },
+  "040101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0401 Amon Elcela/040101b_amon_elcela_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en `effects[2].text`/`effect`；zh `effects[2].text`",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡图两条序列全部是 `→`：`(White → Green → Yellow → Red)`、`(Red → Yellow → Green → White)`；JSON 写成 `White → Green > Yellow > Red` / `Red → Yellow > Gre",
+   "fixed": true
+  },
+  "040201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0402 Burgundy XIII/040201b_burgundy_xiii_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en `effects[0].text`/`effect`；zh `effects[0].text`",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面：`Setup: You have 5 Paint. Place a Paint in your space and a Paint in the space directly in front of you.`；JSON 只写 `Place a Paint in front",
+   "fixed": true
+  },
+  "040301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0403 Cindra Flama/040301b_cindra_flama_unique_ability.jpg",
+   "verdict": "uncertain",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "zh `effects[0].text`；en `effects[1]`（结构待裁定）",
+   "notes": "2026-12-09 已修 zh Setup；Recycle 与 errata 冲突，待裁定。卡图 Setup 只有 `You are Human.`；en 已按官方勘误补第二句 `Trash all Phoenix styles (Styles with red border).`（正确），zh 仍只有「你是人形。」。**另**：",
+   "fixed": false
+  },
+  "040401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0404 Dareios Kuel/040401b_dareios_kuel_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "—",
+   "notes": "四段与卡图一致；`Limited Ante:` 橙粗正确；`Drinks:` 放大核对后与正文同权重（非粗），JSON 裸文正确；Recycle 的 `that are not in your Discard` 是官方勘误原文，卡图为勘误前版本，en 正确、zh 已镜像。5 张饮品牌与弃牌堆 1/2 顺序符。",
+   "fixed": false
+  },
+  "040501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0405 Dravil Coldwater/040501b_dravil_coldwater_unique_ability_ebbing_tide.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en `effects[1].text`/`effect`",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面第二段末尾有 `(If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)`；en 整句缺失，zh 有「（若德拉维尔两侧都有对手，则两种触发都激活。）」。en 的",
+   "fixed": true
+  },
+  "040601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0406 Hayden Morgan/040601b_hayden_morgan_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "—",
+   "notes": "Setup/Ongoing/Recycle 三段逐字对卡；`2 Fury`/`1 Fury`、7 枚双面指示物、`Fury/Control` 斜半粗均符。卡面 `remaning` 为原卡拼写错误，en 照录（符合逐字口径），zh「剩余」正确。无空标签/嵌套粗体。",
+   "fixed": false
+  },
+  "040701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0407 Lucida Malephaise/040701b_lucida_malephaise_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "zh `effects[1].text`/`effect`",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡图（TTS 版）写 `Limited Ante: Use a Consume Token`，但官方 errata 明确印刷版为 `Use up to 2 Consume Tokens…`，en 已按勘误写 `up to 2`；zh 仍是「使用 1 个吞噬指示物」，与 en/勘误",
+   "fixed": true
+  },
+  "040801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0408 Trias Blackwind/040801b_trias_blackwind_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en `effects[1].text`/`effect`；zh `effects[1].text`/`effect`",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面：`Limited Ante: Select a Beginning. It is activated when you reveal your Attack Pair.`（放大复核为单数 `a`）；en 写成 `Select 3 Beginning.`（数字错且语法不通），",
+   "fixed": true
+  },
+  "040901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0409 Uleyle Kimbhe/040901b_uleyle_kimbhe_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "—",
+   "notes": "Setup/Whenever 两段逐字对卡；`<p-b>Whenever</p-b>` 紫粗、`(after other Hit triggers)` 斜体、`+2 Power` 斜半粗均符；zh 镜像（`<p-b>每当</p-b>`、`+2 威力`）。数值 2 正确，时点条件齐全。",
+   "fixed": false
+  },
+  "041001b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0410 Wardlaw O'Brien/041001b_wardlaw_o_brien_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en `effects[2].text`/`effect`、`effects[3].condition`/`text`/`effect`；zh `effects[3].condition`",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。三处文本污染：①卡面 `while they are already on an edge`，en 多出赘余句点 `while they are. already`；②卡面 `Reveal, you are on an edge of the arena:`，en 的 condi",
+   "fixed": true
+  },
+  "050101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0501 Anya Southwind/050101b_anya_southwind_unique_ability.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh `effects[0].text`、`effects[1].text`；en/zh `effects[1].timing`/`condition`",
+   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面 `Grounded`、`Flying` 为斜半粗关键词，同 kit 其他卡（050110、050111b、050107 等）均写 `<i-sb>Grounded</i-sb>` / `<i-sb>地面</i-sb>`，本卡 en/zh 全裸。时点元数据：全库 41 处同类用",
+   "fixed": true
+  },
+  "050201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0502 Cionaodh O'Ciaominh/050201b_cionaodh_o_ciaominh_unique_ability_ride_lifetime.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "—",
+   "notes": "Setup/Whenever/Limited Ante 三段逐字对卡；`Motorcycle` 斜半粗、`<p-b>Whenever</p-b>`、`<o-b>Limited Ante</o-b>`、`0-1`/`1-3` 数值均符；zh 镜像（「转移」= Shift，合对照表）。卡面用 en dash `0–1`/`1–3`，全库统一 ASCII 连字符，不作差异。",
+   "fixed": false
+  },
+  "070301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0703 Claus Wyndhal/070301b_claus_wyndhal_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `GALE FORCE`；`Setup: No special rules.`；`If you would Advance past the Opponent, instead you may end your movement adjacent to them (without Advancing past). Push 1 per point of movement you had remaining. Then, Chip ",
+   "fixed": false
+  },
+  "070401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0704 Dolores Malephaise/070401b_dolores_malephaise_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[eeef18f].text/effect（旧版/错文）；en/zh 选项重复；zh efed2e5 漏 `·`",
+   "notes": "卡面 End 段只有两条 bullet：`• Regain 1 Force.` / `• Spend 3 Force to regain your Wings.`；en `eeef18f` 却写 `· Regain 1 Force. · Trash 3 Force. If you do, regain your Wings.`——第二句规则与卡面不同（Spend→Trash、少了“支付 3 能量”），且 `· Regain 1 Forc",
+   "fixed": false
+  },
+  "070501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0705 Eliza/070501b_eliza_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[0..3].text（`Genre(s)` 缺 `<i-sb>`）",
+   "notes": "卡面 `Genres`/`Genre` 四处均为斜半粗（`All of your Genres are active.`、`You cannot activate a Genre that was deactivated this beat.`、`Your attacks have the triggers on your active Genres.`、`Activate a Genre.`）；zh 已全部套 `<i-sb>流派</i",
+   "fixed": false
+  },
+  "070601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0706 Evil Hikaru/070601b_evil_hikaru_unique_ability6.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0][1]（`Evil Element(s)` 缺 `<i-sb>`）；effects[2] bullet 丢分隔；元素名字重存疑",
+   "notes": "卡面 `Evil Elements`/`Evil Element` 斜半粗，en/zh 全裸（同斗士 070604/070606/070609 均写 `<i-sb>Evil Element</i-sb>`）。四条 `•` bullet 在 DB 里仅用空格连写、无 `·` 分隔（同系列 070201b 用 `·`）。卡面 `Evil Water/Earth/Wind/Fire` 为黑粗直立而非斜体，DB 用 `<i-sb>`（斜半粗），",
+   "fixed": false
+  },
+  "070701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0707 Himel Nine/070701b_himel_nine_unique_ability.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面仅一条 `Setup: You are Invincible.`，下方 `SO GOOD.` 为漫画字画、非规则文；en `You are <i-sb>Invincible</i-sb>.` 对齐，zh `<b>初始设置：</b>你处于<i-sb>无敌</i-sb>状态。` 镜像；无 Ongoing 段、无漏时点。",
+   "fixed": false
+  },
+  "070801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0708 Jin/070801b_jin_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: Place your Scouters on the two opposite edge spaces of the arena.`、`When you are hit by an Opponent, withdraw each Scouter between you and that Opponent. Armor 2 per Scouter withdrawn this way.` 与 en 逐字一致；`Whe",
+   "fixed": false
+  },
+  "070901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0709 Lucius/070901b_lucius_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en e203dd9.text/effect（`anted`）；en/zh `Shackle(s)`/`Bind` 缺 `<i-sb>`",
+   "notes": "卡面 `End, your attack hit: Activate a Shackle that was not anted this beat.`；en 写成 `that was not deactivated during your ante this beat`，把 `anted` 改写成“本次投注中被停用”，语义偏移；zh「本回合未投注的灵铐」与卡面一致。另卡面 `Shackle(s)`、`Bind` 均斜半粗，en/zh 裸",
+   "fixed": false
+  },
+  "071001b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0710 Merjoram Alexian/071001b_merjoram_alexian_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en e3a1d7f.text/effect（`anted`）；en/zh `Tactics` 缺 `<i-sb>`",
+   "notes": "卡面 `End: Return any anted Tactics to your hand.`；en 写成 `Return any Tactics set this beat to your hand.`，把 `anted` 改写成 `set this beat`；zh「已投注的战术牌」与卡面一致，且 zh `effect` 字段本身写的就是 `Return any anted Tactics to your hand`，可证 en ",
+   "fixed": false
+  },
+  "071101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0711 Oriax Two/071101b_oriax_two_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh `Deity/Deities`、`Desperation` 缺 `<i-sb>`；zh e72b438 多 `<i>`",
+   "notes": "卡面 `All of your Deities are inactive.`、`Activate a Deity.`、`Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play.`、`End: Trash all active Deities.` 中 Deities/Deity/Despera",
+   "fixed": false
+  },
+  "071201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0712 Raritti Sikhar/071201b_raritti_sikhar_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh `Fate(s)/Spread/Fate Deck` 缺 `<i-sb>`；zh 量词不统一",
+   "notes": "卡面 Setup/End/Ongoing 三段中 `Fate`、`Fates`、`Spread`、`Fate Deck` 均斜半粗；en/zh 全裸（同斗士 071204/071204b/071205 均写 `<i-sb>Fate</i-sb>`）。文字与卡面逐字一致，6/5/6 数值正确。zh 同一段命运量词「张」「个」混用（`1 张命运` vs `1 个命运`/`6 个命运`）。",
+   "fixed": false
+  },
+  "071301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0713 Rheye Cal/071301b_rheye_cal_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: You have 8 Talisman Markers (2 each of Retribution, Silence, Chains, and Might) in your supply. (Though they take the form of small cards, Talismans are considered Markers).`、`Limited Ante: Place a Talisman fa",
+   "fixed": false
+  },
+  "071401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0714 Takeshi Kamikaze/071401b_takeshi_unique_ability_armed_teeth.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh `Weapon(s)` 缺 `<i-sb>`",
+   "notes": "卡面 `Setup: Select one Weapon and activate it. The rest are inactive.`、`When you are stunned, trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat).` 中 Weapon(s) 均斜半粗；en/zh 裸词（同斗士 07140",
+   "fixed": false
   }
  }
 }

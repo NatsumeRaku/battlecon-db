@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Are Human",
-   "text": "<b>初始设置：</b>你是人形。"
+   "text": "<b>初始设置：</b>你是人形。移除所有凤凰风格<i>（红边风格）</i>。"
   },
   {
    "eid": "eaa68c4",

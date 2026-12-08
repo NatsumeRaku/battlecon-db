@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Are Grounded",
-   "text": "<b>Setup:</b> You are Grounded."
+   "text": "<b>Setup:</b> You are <i-sb>Grounded</i-sb>."
   },
   {
    "eid": "e406898",
-   "timing": "Ante",
-   "condition": "Limited Ante",
+   "timing": "Ante (Limited)",
+   "condition": "",
    "effect": "Become Flying or Grounded. After changing to Grounded, you have -1 Power during this beat",
-   "text": "<o-b>Limited Ante:</o-b> Become Flying or Grounded. After changing to Grounded, you have <i-sb>-1 Power</i-sb> during this beat.",
+   "text": "<o-b>Limited Ante:</o-b> Become <i-sb>Flying</i-sb> or <i-sb>Grounded</i-sb>. After changing to <i-sb>Grounded</i-sb>, you have <i-sb>-1 Power</i-sb> during this beat.",
    "background": "Orange Bar"
   }
  ],

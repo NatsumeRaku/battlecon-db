@@ -10,8 +10,8 @@
    "eid": "eb0c922",
    "timing": "Setup",
    "condition": "",
-   "effect": "5 Paint. Place a Paint in front of you",
-   "text": "<b>Setup:</b> You have 5 Paint. Place a Paint in front of you."
+   "effect": "5 Paint. Place a Paint in your space and a Paint in front of you",
+   "text": "<b>Setup:</b> You have 5 Paint. Place a Paint in your space and a Paint in the space directly in front of you."
   },
   {
    "eid": "e8bbfd7",

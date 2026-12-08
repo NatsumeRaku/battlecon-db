@@ -26,8 +26,8 @@
    "eid": "e9bf70c",
    "timing": "End",
    "condition": "",
-   "effect": "Raise your Danger Level by activating the next one in this sequence (White → Green > Yellow > Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow > Green > White)",
-   "text": "<g-b>结束：</g-b>若你受到伤害，通过激活此顺序中的下一个等级来提升你的危险等级<i>（白色 → 绿色 > 黄色 > 红色）</i>。否则，通过激活此顺序中的下一个等级来降低你的危险等级<i>（红色 → 黄色 > 绿色 > 白色）</i>。"
+   "effect": "Raise your Danger Level by activating the next one in this sequence (White → Green → Yellow → Red) if you took any damage. Otherwise, lower your Danger Level by activating the next one in this sequence (Red → Yellow → Green → White)",
+   "text": "<g-b>结束：</g-b>若你受到伤害，通过激活此顺序中的下一个等级来提升你的危险等级<i>（白色 → 绿色 → 黄色 → 红色）</i>。否则，通过激活此顺序中的下一个等级来降低你的危险等级<i>（红色 → 黄色 → 绿色 → 白色）</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

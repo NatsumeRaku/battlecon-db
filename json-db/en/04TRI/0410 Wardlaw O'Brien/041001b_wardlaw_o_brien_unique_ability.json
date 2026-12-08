@@ -24,15 +24,15 @@
    "eid": "e324717",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead Chip 2",
-   "text": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead <b>Chip 2</b>."
+   "effect": "If Wardlaw would apply a movement effect to the Opponent while they are already on an edge of the arena, he may instead Chip 2",
+   "text": "If Wardlaw would apply a movement effect to the Opponent while they are already on an edge of the arena, he may instead <b>Chip 2</b>."
   },
   {
    "eid": "e4c9437",
    "timing": "Reveal",
-   "condition": "you are on n an e edge of the arena",
+   "condition": "you are on an edge of the arena",
    "effect": "+2 Priority and \"Before: Advance 1\"",
-   "text": "<gy-b>Reveal, you are on n an e edge of the arena:</gy-b> <i-sb>+2 Priority</i-sb> and \"Before: Advance 1\"."
+   "text": "<gy-b>Reveal, you are on an edge of the arena:</gy-b> <i-sb>+2 Priority</i-sb> and \"Before: Advance 1\"."
   }
  ],
  "source": "Official Card (TTS Mod)"
