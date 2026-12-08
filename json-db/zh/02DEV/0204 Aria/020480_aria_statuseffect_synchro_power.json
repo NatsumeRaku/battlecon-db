@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "You have +1 Power and +1 Guard for the rest of the duel.",
-   "text": "<i>（你拥有 +1 威力 与 +1 韧性 本场对决剩余时间内。）</i>"
+   "text": "<i>（本场对决剩余时间内，你拥有 +1 威力与 +1 韧性。）</i>"
   }
  ],
  "source": "Official Card (Scan)",

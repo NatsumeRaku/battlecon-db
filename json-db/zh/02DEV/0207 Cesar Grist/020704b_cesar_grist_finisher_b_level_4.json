@@ -20,7 +20,7 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity (You can't be stunned, even by the Start trigger on your UA.)",
-   "text": "<b>眩晕免疫</b> <i>(你 可以' 被 被眩晕， 通过 开始 在 你的 .)</i>"
+   "text": "<b>眩晕免疫</b><i>（你不会被眩晕，即便是你特技上的开始触发也不行。）</i>"
   }
  ],
  "linked": {

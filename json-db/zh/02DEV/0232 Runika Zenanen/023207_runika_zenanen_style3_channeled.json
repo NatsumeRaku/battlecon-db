@@ -19,7 +19,7 @@
    "timing": "",
    "condition": "",
    "effect": "You choose which Artifact to deactivate instead of the opponent",
-   "text": "当 你被命中时， 你 选择 <i-sb>1 神器</i-sb> 停用 作为代替 的 对手."
+   "text": "当你被命中时，由你而非对手选择停用哪个<i-sb>神器</i-sb>。"
   },
   {
    "eid": "e580fa2",

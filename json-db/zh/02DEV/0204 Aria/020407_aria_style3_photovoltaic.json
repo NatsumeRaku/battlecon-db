@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Withdraw any number of Droids for +1 Power each",
-   "text": "<r-b>命中，可选：</r-b> 撤回 任意数量的 <i-sb>无人机</i-sb>来<i-sb>+1 威力</i-sb> 每.",
+   "text": "<r-b>命中，可选：</r-b>撤回任意数量的<i-sb>无人机</i-sb>，每撤回 1 架获得<i-sb>+1 威力</i-sb>。",
    "optional": true
   },
   {
@@ -27,7 +27,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Place a Droid in your space",
-   "text": "<g-b>结束，可选：</g-b>将<i-sb>无人机</i-sb>放置在你所在格。",
+   "text": "<g-b>结束，可选：</g-b>将 1 架<i-sb>无人机</i-sb>放置在你所在格。",
    "optional": true
   }
  ],

@@ -20,7 +20,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Teleport to Jager. Place Jager in the space you left. If you moved past the Opponent, your Range becomes 1~6*",
-   "text": "<bl-b>前置：</bl-b>瞬移至<i-sb>雅格</i-sb>. 放置 <i-sb>雅格</i-sb> 在 格 你 . 若 你 越过 对手， 你的 距离 变为 1~6*."
+   "text": "<bl-b>前置：</bl-b>瞬移至<i-sb>雅格</i-sb>所在格。将<i-sb>雅格</i-sb>放入你离开的格。若你越过对手，你的距离变为 1~6*。"
   }
  ],
  "linked": {

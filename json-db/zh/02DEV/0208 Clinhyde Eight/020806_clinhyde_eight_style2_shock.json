@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance or Retreat 3+. (If you cannot move at least 3 spaces, don't move at all.)",
-   "text": "<bl-b>前置：</bl-b> 前进 或 后退 3+. <i>(若你无法做到 在 最少 3 格， 在 所有.)</i>"
+   "text": "<bl-b>前置：</bl-b>前进或后退 3 格或更多。<i>（若你无法移动至少 3 格，则完全不移动。）</i>"
   },
   {
    "eid": "ed99e1f",

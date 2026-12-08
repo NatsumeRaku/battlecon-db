@@ -19,21 +19,21 @@
    "timing": "Reveal",
    "condition": "你位于炮塔上",
    "effect": "+2 Power",
-   "text": "<gy-b>展示， 你 在 <i-sb></i-sb>：</gy-b> <i-sb>+2 威力</i-sb>。"
+   "text": "<gy-b>展示，你在<i-sb>防卫塔</i-sb>上：</gy-b><i-sb>+2 威力</i-sb>。"
   },
   {
    "eid": "e151d5a",
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1 toward Magnetron. Otherwise, Push or Pull 1-2 if the Opponent is on Magnetron",
-   "text": "<g-b>开始：</g-b> 推动 或 拉动 1 朝 <i-sb></i-sb>. 否则， 推动 或 拉动 1-2 若 对手 在 <i-sb></i-sb>。"
+   "text": "<g-b>开始：</g-b>朝<i-sb>磁控管</i-sb>推动或拉动 1。否则，若对手位于<i-sb>磁控管</i-sb>上，推动或拉动 1~2。"
   },
   {
    "eid": "e42c16a",
    "timing": "After",
    "condition": "",
    "effect": "Shift a Droid 1",
-   "text": "<bl-b>后置，可选：</bl-b> 转移 1 个 <i-sb>无人机</i-sb> 1.",
+   "text": "<bl-b>后置，可选：</bl-b>转移 1 架<i-sb>无人机</i-sb> 1 格。",
    "optional": true
   }
  ],

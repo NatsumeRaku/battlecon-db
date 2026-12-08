@@ -13,22 +13,22 @@
    "timing": "Setup",
    "condition": "",
    "effect": "3 Seals",
-   "text": "<b>初始设置：</b>你拥有<i-sb>3</i-sb>。"
+   "text": "<b>初始设置：</b>你拥有<i-sb>3 封印</i-sb>。"
   },
   {
    "eid": "e061aee",
    "timing": "Ante",
    "condition": "",
    "effect": "Use a Seal Token",
-   "text": "<o-b>投注，限定：</o-b>使用 <i-sb>1 封印</i-sb>。",
+   "text": "<o-b>投注：</o-b>使用 1 个<i-sb>封印</i-sb>指示物。",
    "background": "Orange Bar"
   },
   {
-   "eid": "e139d02",
+   "eid": "e728324",
    "timing": "Reveal",
    "condition": "未投注封印",
    "effect": "If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)",
-   "text": "<gy-b>展示， 无 投注：</gy-b> 若 你 1 个 风格 比 '， 你的 风格 <i>( +0 与 执行 不 )</i>."
+   "text": "<gy-b>展示，未使用封印：</gy-b>若你展示的架势不是「切换」，则你的架势被无效化<i>（数值修正视为 +0，效果不触发）</i>。"
   },
   {
    "eid": "e2f6b14",

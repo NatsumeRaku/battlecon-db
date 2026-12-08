@@ -19,7 +19,7 @@
    "timing": "When",
    "condition": "你被命中，且阻尼机位于你与对手之间",
    "effect": "Armor 3",
-   "text": "<p-b>当</p-b> 你被命中时， 若 <i-sb>无人机</i-sb> 之间 你 与 对手， <b>护甲 3</b>。",
+   "text": "<p-b>当</p-b>你被命中时，若<i-sb>阻尼无人机</i-sb>位于你与对手之间，则你拥有<b>护甲 3</b>。",
    "background": "Gray Bar"
   },
   {
@@ -27,7 +27,7 @@
    "timing": "Reveal",
    "condition": "你位于磁控机甲上",
    "effect": "+4 Priority",
-   "text": "<gy-b>展示， 你 在 <i-sb>无人机</i-sb>：</gy-b> <i-sb>+4 速度</i-sb>。"
+   "text": "<gy-b>展示，你位于<i-sb>磁控管</i-sb>上：</gy-b><i-sb>+4 速度</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

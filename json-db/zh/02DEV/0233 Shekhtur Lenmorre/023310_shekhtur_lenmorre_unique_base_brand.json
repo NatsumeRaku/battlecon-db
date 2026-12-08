@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Ignore Guard",
-   "text": "<g-b>开始：</g-b> 可选： 无视 韧性.",
+   "text": "<g-b>开始：</g-b>可选：无视韧性。",
    "optional": true
   },
   {
@@ -27,7 +27,7 @@
    "timing": "After",
    "condition": "",
    "effect": "The Opponent: Spend 2 or 4 Malice. For every 2 Malice spent, regain 1 life and Chip 1",
-   "text": "<bl-b>后置：</bl-b> 对手： 支付 2 或 <i-sb>4</i-sb>. 为 <i-sb>2</i-sb> ， 回收 1 生命 与 削命 1."
+   "text": "<bl-b>后置：</bl-b>对手：支付 2 或<i-sb>4 恶意</i-sb>。每支付<i-sb>2 恶意</i-sb>，回收 1 点生命并削命 1。"
   }
  ],
  "source": "Official Card (Scan)"

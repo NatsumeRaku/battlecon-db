@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Your Power becomes Δ. The Opponent's Power becomes Δ",
-   "text": "<g-b>开始：</g-b> 你的 威力 变为 Δ. 对手's 威力 变为 Δ."
+   "text": "<g-b>开始：</g-b>你的威力变为 Δ。对手的威力变为 Δ。"
   },
   {
    "eid": "ea80e19",

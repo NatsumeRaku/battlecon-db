@@ -20,7 +20,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Deactivate up to 4 Mercenaries for +2 Power each",
-   "text": "<r-b>命中：</r-b> 停用 向上 4 <i>佣兵</i>来<i-sb>+2 威力</i-sb> 每."
+   "text": "<r-b>命中：</r-b>停用至多 4 个<i>佣兵</i>，每停用 1 个获得<i-sb>+2 威力</i-sb>。"
   }
  ],
  "linked": {

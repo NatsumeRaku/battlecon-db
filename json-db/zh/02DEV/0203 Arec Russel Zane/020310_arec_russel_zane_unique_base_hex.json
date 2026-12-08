@@ -33,7 +33,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Push or Pull 1. Regain an Influence",
-   "text": "<r-b>命中：</r-b> 推动 或 拉动 1. 回收 1 个 ."
+   "text": "<r-b>命中：</r-b>推动或拉动 1。回收 1 个<i-sb>影响</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

@@ -19,14 +19,14 @@
    "timing": "",
    "condition": "",
    "effect": "Check range from any Droid or your standup",
-   "text": "<b>距离 从 任意 <i-sb>无人机</i-sb> 或 你的 .</b>"
+   "text": "<b>从任意<i-sb>无人机</i-sb>或你的立像测量距离。</b>"
   },
   {
    "eid": "e4e70cd",
    "timing": "End",
    "condition": "对手距炮塔 3 格",
    "effect": "Chip 3",
-   "text": "<g-b>结束， 对手 在 距离 3 从 <i-sb></i-sb>：</g-b> <b>削命 3</b>。"
+   "text": "<g-b>结束，对手距<i-sb>防卫塔</i-sb> 3 格：</g-b><b>削命 3</b>。"
   }
  ],
  "source": "Official Card (Scan)"

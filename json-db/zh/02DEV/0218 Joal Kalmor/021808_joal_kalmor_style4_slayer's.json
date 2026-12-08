@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Pick up a Base from your Stockpile",
-   "text": "<r-b>命中：</r-b> 拿起 1 个 招式 从 你的 <i-sb>储备区</i-sb>。"
+   "text": "<r-b>命中：</r-b>从你的<i-sb>储备区</i-sb>拾取 1 张招式。"
   }
  ],
  "source": "Official Card (Scan)"

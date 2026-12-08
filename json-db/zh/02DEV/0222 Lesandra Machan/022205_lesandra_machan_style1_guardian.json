@@ -19,14 +19,14 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "+2 Guard",
-   "text": "<gy-b>展示， 1+ 生效 使魔：</gy-b> <i-sb>+2 韧性</i-sb>。"
+   "text": "<gy-b>展示，1+ 已激活<i>使魔</i>：</gy-b><i-sb>+2 韧性</i-sb>。"
   },
   {
    "eid": "e9a4b59",
    "timing": "End",
    "condition": "",
    "effect": "+2 Blood",
-   "text": "<g-b>结束：</g-b> <i-sb>+2</i-sb>。"
+   "text": "<g-b>结束：</g-b><i-sb>+2 鲜血</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

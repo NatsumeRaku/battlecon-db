@@ -20,7 +20,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Your life becomes 1. Trash all active Familiars for Armor 1 each",
-   "text": "<g-b>开始：</g-b> 你的 生命 变为 1. 移除 所有 生效 <i>使魔</i>来<b>护甲 1</b> 每."
+   "text": "<g-b>开始：</g-b>你的生命变为 1。移除所有已激活的<i>使魔</i>，每移除 1 个获得<b>护甲 1</b>。"
   },
   {
    "eid": "e99ad04",

@@ -19,21 +19,21 @@
    "timing": "Reveal",
    "condition": "弃牌堆 1 有 1+ 虫",
    "effect": "Ignore Armor",
-   "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 1：</gy-b>无视护甲。"
+   "text": "<gy-b>展示，弃牌堆 1 中有 1+ <i-sb>飞虫</i-sb>：</gy-b>无视护甲。"
   },
   {
    "eid": "ee0eb77",
    "timing": "Reveal",
    "condition": "弃牌堆 2 有 1+ 虫",
    "effect": "Ignore Guard",
-   "text": "<gy-b>展示， 1+ <i-sb>飞虫</i-sb> 在 弃牌堆 2：</gy-b>无视韧性。"
+   "text": "<gy-b>展示，弃牌堆 2 中有 1+ <i-sb>飞虫</i-sb>：</gy-b>无视韧性。"
   },
   {
    "eid": "e1bdc7c",
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete an Insect",
-   "text": "<r-b>命中：</r-b>消耗 <i-sb>1 飞虫</i-sb>。"
+   "text": "<r-b>命中：</r-b>消耗 1 个<i-sb>飞虫</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

@@ -14,7 +14,7 @@
    "timing": "",
    "condition": "",
    "effect": "If you would be eliminated, you are stunned and your life becomes 1 instead. Become In Danger",
-   "text": "若 你 将要 被 ， 你被眩晕 与 你的 生命 变为 1 作为代替. 成为 <i>在</i>。"
+   "text": "若你将被消灭，改为你被眩晕且生命变为 1。成为<i>垂危</i>状态。"
   }
  ],
  "linked": {

@@ -19,14 +19,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Retreat 1-2. Armor 2 if you are on a Zombie after this movement",
-   "text": "<g-b>开始：</g-b>后退 1-2。<b>护甲 2</b> 若 你 在 1 个 <i-sb>1 丧尸</i-sb> 之后 本 ."
+   "text": "<g-b>开始：</g-b>后退 1~2。若本次移动后你位于<i-sb>丧尸</i-sb>上，则你拥有<b>护甲 2</b>。"
   },
   {
    "eid": "e43f914",
    "timing": "End",
    "condition": "",
    "effect": "Place a Zombie in any space",
-   "text": "<g-b>结束：</g-b>将 <i-sb>1 丧尸</i-sb>放置到任意格。"
+   "text": "<g-b>结束：</g-b>将 1 个<i-sb>丧尸</i-sb>放入任意格。"
   }
  ],
  "source": "Official Card (Scan)"

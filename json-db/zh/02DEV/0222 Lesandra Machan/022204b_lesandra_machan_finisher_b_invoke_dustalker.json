@@ -20,7 +20,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Spend as much life as possible for +1 Power each",
-   "text": "<g-b>开始：</g-b> 支付 作为 生命 作为 为 <i-sb>+1 威力</i-sb> 每."
+   "text": "<g-b>开始：</g-b>支付尽可能多的生命，每支付 1 点获得<i-sb>+1 威力</i-sb>。"
   },
   {
    "eid": "ebb5997",

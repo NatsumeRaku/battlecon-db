@@ -27,14 +27,14 @@
    "timing": "Start",
    "condition": "",
    "effect": "Regain any number of Insects for Pull 1 and Chip 1 each",
-   "text": "<g-b>开始：</g-b> 回收 任意数量的 <i-sb>飞虫</i-sb> 为 拉动 1 与 <i-sb>削命 1</i-sb> 每."
+   "text": "<g-b>开始：</g-b>回收任意数量的<i-sb>飞虫</i-sb>；每回收 1 个，拉动 1 且削命 1。"
   },
   {
    "eid": "ee56151",
    "timing": "Hit",
    "condition": "",
    "effect": "+1 Power per depleted Insect",
-   "text": "<r-b>命中：</r-b> <i-sb>+1 威力</i-sb>就<i-sb>1 飞虫</i-sb>。"
+   "text": "<r-b>命中：</r-b>每有 1 个被消耗的<i-sb>飞虫</i-sb>，<i-sb>+1 威力</i-sb>。"
   }
  ],
  "linked": {

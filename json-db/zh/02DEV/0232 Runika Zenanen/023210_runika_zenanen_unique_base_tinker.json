@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Activate an Artifact. The Opponent cannot choose that Artifact to deactivate",
-   "text": "<bl-b>前置：</bl-b> 激活 1 个 神器. 对手不能 选择 该 神器 停用."
+   "text": "<bl-b>前置：</bl-b>激活 1 个<i-sb>神器</i-sb>。对手不能选择停用该<i-sb>神器</i-sb>。"
   }
  ],
  "source": "Official Card (Scan)"

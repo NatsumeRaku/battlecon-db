@@ -20,14 +20,14 @@
    "timing": "",
    "condition": "",
    "effect": "Stun Immunity, Ignore Guard",
-   "text": "<b>眩晕免疫，无视韧性</b>。"
+   "text": "<b>眩晕免疫</b>，无视韧性。"
   },
   {
    "eid": "e46bc7d",
    "timing": "After",
    "condition": "",
    "effect": "Your life becomes 1. Deactivate all Stims. For the rest of the duel, you have +0~2 Range",
-   "text": "<bl-b>后置：</bl-b> 你的 生命 变为 1. 停用 所有 <i-sb>刺激剂</i-sb>. 本场对决剩余时间内， 你拥有 <i-sb>+0~2 距离</i-sb>。"
+   "text": "<bl-b>后置：</bl-b>你的生命变为 1。停用所有<i-sb>刺激剂</i-sb>。本场对决剩余时间内，你拥有<i-sb>+0~2 距离</i-sb>。"
   }
  ],
  "linked": {

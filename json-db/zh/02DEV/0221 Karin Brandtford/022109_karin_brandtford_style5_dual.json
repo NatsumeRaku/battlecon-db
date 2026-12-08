@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Place Jager in an unoccupied space. If the Opponent was on Jager before this move, Push or Pull the Opponent to Jager's space",
-   "text": "<bl-b>前置：</bl-b>将<i-sb>雅格</i-sb> 在未被占据的一格. 若 对手 在 <i-sb>雅格</i-sb> 之前 本 ， 推动 或 拉动 对手 <i-sb>雅格</i-sb>所在格。"
+   "text": "<bl-b>前置：</bl-b>将<i-sb>雅格</i-sb>放入一个未被占据的格。若本次移动前对手位于<i-sb>雅格</i-sb>上，则推动或拉动对手至<i-sb>雅格</i-sb>所在格。"
   }
  ],
  "source": "Official Card (Scan)"

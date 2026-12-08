@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Armor 1 per discard pile containing depleted Insects",
-   "text": "<gy-b>展示：</gy-b> <b>护甲 1</b> 每 弃牌堆 消耗 <i-sb>飞虫</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>每个含有被消耗<i-sb>飞虫</i-sb>的弃牌堆，你拥有<b>护甲 1</b>。"
   },
   {
    "eid": "e5c9f9c",

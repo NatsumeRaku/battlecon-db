@@ -19,14 +19,14 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "+0~2 Range",
-   "text": "<gy-b>展示， 1+ 生效 使魔：</gy-b> <i-sb>+0~2 距离</i-sb>。"
+   "text": "<gy-b>展示，1+ 已激活<i>使魔</i>：</gy-b><i-sb>+0~2 距离</i-sb>。"
   },
   {
    "eid": "e7a0f3e",
    "timing": "Damage",
    "condition": "",
    "effect": "Deactivate a Familiar to Push 1-2",
-   "text": "<r-b>伤害：</r-b> 停用 1 个 <i>使魔</i> 推动 1-2."
+   "text": "<r-b>伤害：</r-b>停用 1 个<i>使魔</i>，推动 1~2。"
   }
  ],
  "source": "Official Card (Scan)"
