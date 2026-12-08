@@ -75,9 +75,16 @@ table.kv td:first-child{color:var(--dim);width:110px;font-family:Consolas,monosp
 .eff .tm.t-sb{font-style:italic;font-weight:600;color:#c9d4e3}
 .eff .tx{margin-top:3px;white-space:pre-wrap}
 mark{background:rgba(255,204,64,.26);color:inherit;border-radius:2px;padding:0 1px;box-shadow:inset 0 -1px 0 rgba(255,204,64,.6)}
-.t-gy{color:#3a3a3a;font-weight:700}.t-p{color:#4a2a6b;font-weight:700}
-.t-bl{color:#004a80;font-weight:700}.t-r{color:#801212;font-weight:700}
-.t-o{color:#a36311;font-weight:700}.t-g{color:#024e15;font-weight:700}
+/* 普通（非 PSD）卡是深色底 → 用浅色时点；PSD 卡是白纸 → 用深色时点 */
+.t-gy{color:#c9c9c9;font-weight:700}.t-p{color:#c9a6f0;font-weight:700}
+.t-bl{color:#79c2ff;font-weight:700}.t-r{color:#ff8b8b;font-weight:700}
+.t-o{color:#ffcf7a;font-weight:700}.t-g{color:#8ede9b;font-weight:700}
+.style-card-wrap .sc-effect .t-gy,.ua-card-wrap .t-gy{color:#3a3a3a}
+.style-card-wrap .sc-effect .t-p,.ua-card-wrap .t-p{color:#4a2a6b}
+.style-card-wrap .sc-effect .t-bl,.ua-card-wrap .t-bl{color:#004a80}
+.style-card-wrap .sc-effect .t-r,.ua-card-wrap .t-r{color:#801212}
+.style-card-wrap .sc-effect .t-o,.ua-card-wrap .t-o{color:#a36311}
+.style-card-wrap .sc-effect .t-g,.ua-card-wrap .t-g{color:#024e15}
 .t-sb{font-style:italic;font-weight:700}.t-bi{font-weight:700;font-style:italic}
 .t-b{font-weight:800;-webkit-text-stroke:0}
 .t-i{font-style:italic}.t-sbw{font-weight:600}.t-s{text-decoration:line-through;opacity:.7}
