@@ -1899,7 +1899,7 @@ function psdStackHtml(r, terms, zh, kind){
     /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
     const k=549/161, wl=Math.round(482-110*k), wt=Math.round(1309-113*k);
-    const wmImg='<img class="'+(wm==='crest-star8'?'sc-ly sc-wm-w':'sc-ly')+'" src="assets/style2/'+wm+'.png?v=5" alt="" style="left:'+wl+'px;top:'+wt+'px;width:1504px;height:2106px;transform-origin:0 0;transform:scale('+k.toFixed(4)+');opacity:.45">';   /* 水印在文本框之下 */
+    const wmImg='<img class="'+(wm==='crest-star8'?'sc-ly sc-wm-w':'sc-ly')+'" src="assets/style2/'+wm+'.png?v=5" alt="" style="left:'+wl+'px;top:'+wt+'px;width:1504px;height:2106px;transform-origin:0 0;transform:scale('+k.toFixed(4)+');opacity:.45'+(isWhiteStar?';filter:brightness(1.9) saturate(.3)':'')+'">';   /* 水印在文本框之下 */
     h+=base?('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4;transform:scaleX(-1)">'+wmImg+'</div>'):('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImg+'</div>');
   }else{
     h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6'+(base?';transform:scaleX(-1)':'')+'">';
