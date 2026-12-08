@@ -56,13 +56,14 @@
 启发式：
 - `effects[].text` 缺时点前缀，但 `timing` 有值（或相反）
 - 一条 text 里出现 2 个以上「时点：」标签
-- `stats` 异常：range > 8、power > 10、priority > 9、guard > 10、负值不该出现
-- 空标签 `<i-sb></i-sb>`、嵌套 `<b>`、未闭合标签
+- `stats` 异常：range > 8、power > 12、priority > 9、guard > 10
+- 空标签 `<i-sb></i-sb>`、嵌套 `<b>`/`<i>`、未闭合标签
 - 文本含 `[待核]`、英文残留、重复 effect/eid
 - `linked` 单边、`category`/`timing` 枚举外值
 - 卡图与 JSON 的卡类/数值明显不符
 
 产出：`_plans/card-audit-suspects.csv` + 逐张目视结论；能确认的修，不能确认的留 `uncertain`。
+2026-12-09 首轮：39 行（multi-timing 17 / power>12 14 / priority>9 10 / guard>10 2 / range>8 2 / nested-i 2）；已清理 31 文件同形嵌套 `<i>`（台账行 612），020680 因 0206 锁定未动。
 
 ## 5. 阶段 4：`ttscard/_back` 按立绘分类
 

@@ -14,7 +14,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "[Opponent] Limited Ante: Deactivate a Wish (flip it face-down) to perform its Granted effect",
-   "text": "<p-b>[Opponent] Limited Ante:</p-b> Deactivate a <i-sb>Wish</i-sb> <i>(<i>flip it face-down</i>)</i> to perform its <i-sb>Granted</i-sb> effect."
+   "text": "<p-b>[Opponent] Limited Ante:</p-b> Deactivate a <i-sb>Wish</i-sb> <i>(flip it face-down)</i> to perform its <i-sb>Granted</i-sb> effect."
   },
   {
    "eid": "e1661cd",

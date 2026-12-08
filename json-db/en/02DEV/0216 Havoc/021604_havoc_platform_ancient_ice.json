@@ -16,7 +16,7 @@
    "timing": "After",
    "condition": "",
    "effect": "You may return this attack (Platform and Foundation pair) to your hand.",
-   "text": "<bl-b>After:</bl-b> You may return this attack <i>(<i>Platform</i> and <i>Foundation</i> pair)</i> to your hand.",
+   "text": "<bl-b>After:</bl-b> You may return this attack <i>(Platform and Foundation pair)</i> to your hand.",
    "eid": "e6d4fe5"
   }
  ],

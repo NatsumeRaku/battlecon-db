@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent discards a Base",
-   "text": "<r-b>命中：</r-b>对手弃置 1 张<i-sb>招式</i-sb>。<i>（<i>弃置的<i-sb>招式</i-sb>在其循环时随当前攻击组合一同循环。</i>）</i>"
+   "text": "<r-b>命中：</r-b>对手弃置 1 张<i-sb>招式</i-sb>。<i>（弃置的<i-sb>招式</i-sb>在其循环时随当前攻击组合一同循环。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

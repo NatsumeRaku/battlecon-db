@@ -25,7 +25,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Deplete all Insects. Place half the Insects depleted this way (round up) in your Discard 1",
-   "text": "<r-b>Hit:</r-b> Deplete all <i-sb>Insects</i-sb>. Place half the <i-sb>Insects</i-sb> depleted this way <i>(<i>round up</i>)</i> in your Discard 1."
+   "text": "<r-b>Hit:</r-b> Deplete all <i-sb>Insects</i-sb>. Place half the <i-sb>Insects</i-sb> depleted this way <i>(round up)</i> in your Discard 1."
   }
  ],
  "linked": {

@@ -17,7 +17,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent returns their Style to their hand (Its stats and text no longer apply. Any bonuses and penalties gained prior to this still apply)",
-   "text": "<r-b>Hit:</r-b> The Opponent returns their Style to their hand <i>(<i>Its stats and text no longer apply. Any bonuses and penalties gained prior to this still apply</i>)</i>."
+   "text": "<r-b>Hit:</r-b> The Opponent returns their Style to their hand <i>(Its stats and text no longer apply. Any bonuses and penalties gained prior to this still apply)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

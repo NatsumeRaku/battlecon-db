@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "Your active Facade's Transform and Stabilize are both applied to this attack",
-   "text": "Your active <i-sb>Facade</i-sb>'s <i-sb>Transform</i-sb> and <i-sb>Stabilize</i-sb> are both applied to this attack <i>(<i>instead of just one as usual</i>)</i>."
+   "text": "Your active <i-sb>Facade</i-sb>'s <i-sb>Transform</i-sb> and <i-sb>Stabilize</i-sb> are both applied to this attack <i>(instead of just one as usual)</i>."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -19,7 +19,7 @@
    "timing": "Whenever",
    "condition": "你受到伤害",
    "effect": "+1 Power per damage taken (max 5)",
-   "text": "<p-b>每当</p-b>你受到伤害，每受到 1 伤害就<i-sb>+1 威力</i-sb><i>（<i>上限 5</i>）</i>。",
+   "text": "<p-b>每当</p-b>你受到伤害，每受到 1 伤害就<i-sb>+1 威力</i-sb><i>（上限 5）</i>。",
    "background": "Gray Bar"
   },
   {

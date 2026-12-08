@@ -12,7 +12,7 @@
    "timing": "",
    "condition": "",
    "effect": "Look at Dajiin's attack pair (do not perform Reveal triggers yet). You may put it into his Discard Pile 1. If you did, Dajiin sets a new attack pair",
-   "text": "<i-sb>Granted:</i-sb> Look at Dajiin's attack pair <i>(<i>do not perform Reveal triggers yet</i>)</i>. You may put it into his Discard Pile 1. If you did, Dajiin sets a new attack pair."
+   "text": "<i-sb>Granted:</i-sb> Look at Dajiin's attack pair <i>(do not perform Reveal triggers yet)</i>. You may put it into his Discard Pile 1. If you did, Dajiin sets a new attack pair."
   }
  ],
  "source": "Official Card (TTS Mod)"

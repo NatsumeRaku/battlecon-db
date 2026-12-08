@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "The Opponent returns their Style to their hand (Its stats and text no longer apply. Any bonuses and penalties gained prior to this still apply)",
-   "text": "<r-b>命中：</r-b>对手将其风格返回手牌<i>（<i>其数值与文本不再生效。在此之前获得的加值与减值仍然生效</i>）</i>。"
+   "text": "<r-b>命中：</r-b>对手将其风格返回手牌<i>（其数值与文本不再生效。在此之前获得的加值与减值仍然生效）</i>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

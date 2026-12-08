@@ -17,7 +17,7 @@
    "timing": "",
    "condition": "",
    "effect": "(This attack's Range is 1~6 and cannot be modified by any other effect or your Style.)",
-   "text": "<i>(<i>This attack's Range is <i-sb>1~6</i-sb> and cannot be modified by any other effect or your Style.</i>)</i>"
+   "text": "<i>(This attack's Range is <i-sb>1~6</i-sb> and cannot be modified by any other effect or your Style.)</i>"
   },
   {
    "eid": "e7d830a",
