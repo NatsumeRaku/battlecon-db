@@ -24,7 +24,7 @@ checkout(fetch-depth 20) → validate --strict → check_terms(报告) → check
 
 ## 3. DSH（DeepSeek Harness）环境
 
-- 工作区根：`D:\Arkham Horror PSD\BattleConDB`；会话 `lead` 为 root，另有 `data`、`frontend` 两个协作会话（可能已不存在，建议接手后只保留一个写者）。
+- 工作区根：`D:\BattleConProject\BattleConDB`；会话 `lead` 为 root，另有 `data`、`frontend` 两个协作会话（可能已不存在，建议接手后只保留一个写者）。
 - 协作文件（早期手写 markdown，后期用插件工具）：`_plans/inbox-*.md`、`notes-*.md`。
 - 插件：`dsh-commit`（提交工具）、`dsh-session-note`（inbox/notes 工具）、`qqmail`、`browser-mcp`、`session-peek`、`workbuddy-bridge`。
 - 提交工具用法：`commit(kind="data"|"web"|"chore", summary, files, ledger?)`：自动冷静期、`validate --strict`、用语审计、台账行号、只暂存指定文件、HTTP/1.1 重试推送。

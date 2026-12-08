@@ -6,11 +6,11 @@
 
 | 用途 | 路径 |
 |---|---|
-| 工作区根 | `D:\Arkham Horror PSD\BattleConDB` |
-| 仓库 | `D:\Arkham Horror PSD\BattleConDB\battlecon-diy-zh`（仓库名 `battlecon-db`） |
-| 工作区脚本/计划 | `D:\Arkham Horror PSD\BattleConDB\_plans\`（**不在仓库里**，本地交接需单独拷） |
-| 素材与抓取 | `D:\Arkham Horror PSD\BattleConDB\_refs\`（fandom/知乎/赤鸮/art/ocr-*） |
-| TTS 切图 | `D:\Arkham Horror PSD\BattleConDB\tts_card\`、`tts_source\`（体积大，按需保留） |
+| 工作区根 | `D:\BattleConProject\BattleConDB` |
+| 仓库 | `D:\BattleConProject\BattleConDB\battlecon-diy-zh`（仓库名 `battlecon-db`） |
+| 工作区脚本/计划 | `D:\BattleConProject\BattleConDB\_plans\`（**不在仓库里**，本地交接需单独拷） |
+| 素材与抓取 | `D:\BattleConProject\BattleConDB\_refs\`（fandom/知乎/赤鸮/art/ocr-*） |
+| TTS 切图 | `D:\BattleConProject\BattleConDB\tts_card\`、`tts_source\`（体积大，按需保留） |
 | DSH 插件工作区 | `_plugins\{qqmail,browser-mcp,session-peek,session-note,commit-tool,workbuddy-bridge}` |
 | CodeBuddy CLI | `_tools\codebuddy`、`_tools\cb.cmd` |
 
