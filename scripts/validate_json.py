@@ -16,6 +16,7 @@
   R6 文件名包含 id
   R7 富文本标签是否闭合 / 是否含图形字符
   R8 非卡配件 effects 必须是字符串数组
+  R10 en/zh effects 对齐（条数 + eid 序列）
 """
 import glob
 import io
@@ -179,11 +180,11 @@ def main():
             ze = [x for x in ze if isinstance(x, dict)]
             ee = [x for x in ee if isinstance(x, dict)]
             if len(ze) != len(ee):
-                issues['R8 en/zh effects 对齐'].append('%s 条数 en=%d zh=%d' % (rel, len(ee), len(ze)))
+                issues['R10 en/zh effects 对齐'].append('%s 条数 en=%d zh=%d' % (rel, len(ee), len(ze)))
                 continue
             for i, (a, b) in enumerate(zip(ee, ze)):
                 if a.get('eid') != b.get('eid'):
-                    issues['R8 en/zh effects 对齐'].append(
+                    issues['R10 en/zh effects 对齐'].append(
                         '%s effects[%d] eid en=%s zh=%s' % (rel, i, a.get('eid'), b.get('eid')))
 
     total = sum(len(v) for v in issues.values())
