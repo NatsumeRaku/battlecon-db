@@ -449,9 +449,11 @@ main.collapsed #listwrap{display:none!important;}
 .ua-eff{display:block;margin:0 0 1.7cqw}
 .ua-eff.ua-orange{background:rgba(214,168,88,.24);padding:.6cqw 1.6cqw;border-radius:.9cqw}
 .ua-eff.ua-gray{background:rgba(150,160,175,.22);padding:.6cqw 1.6cqw;border-radius:.9cqw}
-.ua-foot{position:absolute;left:0;right:0;bottom:0;height:4.55%;z-index:21;background:transparent;color:#f3efe6;
-  font-family:'BC SimHei',sans-serif;font-weight:700;font-size:2.7cqw;padding:0 7.8%;display:flex;
-  justify-content:space-between;align-items:center;gap:1cqw}
+.ua-foot{position:absolute;left:146px;right:158px;top:1961px;height:40px;z-index:23;background:transparent;color:#fff;
+  display:flex;align-items:center;justify-content:space-between;font-size:35.03px;font-family:'Microsoft YaHei','SimHei',serif;
+  text-shadow:0 0 4px rgba(45,45,45,.9);padding:0}
+.ua-footbar{position:absolute;left:0;right:0;top:1948px;height:56px;background:#111;z-index:22}
+.ua-barbar{position:absolute;left:0;right:0;top:1926px;height:7px;background:#111;z-index:22}
 .ua-main{padding-bottom:5.4%}
 .ua-foot .ua-fl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ua-card-wrap.lang-en .ua-foot{text-transform:uppercase;letter-spacing:.04em}
@@ -1829,7 +1831,7 @@ function scCrest(crest){
 }
 function fitScCards(){
   document.querySelectorAll('.card-stage').forEach(st=>{
-    const c=st.querySelector('.sc-card'); if(!c) return;
+    const c=st.querySelector('.sc-card')||st.querySelector('.ua-card'); if(!c) return;
     c.style.zoom=(st.clientWidth/1504).toFixed(4);
   });
 }
@@ -2127,7 +2129,7 @@ function uaCardHtml(r, terms, zh){
   const nm=zh?(j.name_zh||j.name||''):(j.name||'');
   const sum=zh?(j.mechanic_summary_zh||j.flavor||''):(j.mechanic_summary||'');
   let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-ua ua-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
-    +'<div class="card ua-card">';
+    +'<div class="card-stage" style="width:100%;overflow:hidden"><div class="card ua-card" style="width:1504px;height:2106px;max-width:none;aspect-ratio:auto">';
   h+='<div class="ua-main">';
   h+='<div class="ua-title"'+(zh?' data-edit-key="name_zh"':'')+'>'+rt(nm,terms)+'</div>';
   if(sum) h+='<div class="ua-sum">'+rt(sum,terms)+'</div>';
@@ -2142,9 +2144,12 @@ function uaCardHtml(r, terms, zh){
   h+='</div></div>';
   /* UA 与终结技同样用全框压在最上层；页脚字压在框上、落进框自带黑栏 */
   h+='<img class="sc-ly ua-frame" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">';
+  /* 页脚：与终结技同位置（y=1961，35.03px）；下面压一条与卡面等宽的黑色底，上方再一条 7px 同色条，间隔 15px */
+  h+='<div class="ua-barbar"></div>';
+  h+='<div class="ua-footbar"></div>';
   h+='<div class="ua-foot"><span class="ua-fl">'+esc(fighter)+(sub?'（'+esc(sub)+'）':'')+'</span>'
     +'<span class="ua-fr">'+esc(series?('·'+series):'')+'</span></div>';
-  return h+'</div></div>';
+  return h+'</div></div></div>';
 }
 /* ===== 立绘卡（斗士卡，4 位 id）=====
    全卡框 + 立绘填满内边 + 原位覆盖新横幅（只放斗士全名与称号，各一行）。
