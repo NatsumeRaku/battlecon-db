@@ -1993,8 +1993,8 @@ function psdStackHtml(r, terms, zh, kind){
   /* 角标：直接用图标库原图（1024），只缩放到 PSD 角标框，不加任何滤镜 */
   if(cf){
     const box='left:110px;top:113px;width:161px;height:162px;z-index:21';
-    h+='<img class="sc-ly" src="assets/style2/'+cf+'.png?v=6" alt="" style="'+box+(base?';transform:scaleX(-1)':'')+'">';
-    if(kind==='fin') h+='<img class="sc-ly" src="assets/style2/'+cf+'.png?v=6" alt="" style="left:1233px;top:113px;width:161px;height:162px;z-index:21">';
+    h+='<img class="sc-ly sc-crest" src="assets/style2/'+cf+'.png?v=6" alt="" style="'+box+(base?';transform:scaleX(-1)':'')+'">';
+    if(kind==='fin') h+='<img class="sc-ly sc-crest" src="assets/style2/'+cf+'.png?v=6" alt="" style="left:1233px;top:113px;width:161px;height:162px;z-index:21">';
   }
   return h+'</div>';
 }
