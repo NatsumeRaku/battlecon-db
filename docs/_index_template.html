@@ -1887,9 +1887,12 @@ function psdStackHtml(r, terms, zh, kind){
       h+=T(pair[0], base?118:1010, pair[1]-85, base?430:360, 166.83, base?'left':'right', 0, 'sc-vv');
     });
     /* 角标：直接用 PSD 导出图（自带黑框与白字），终结技 α/β，风格 1，招式 2 */
-    {
-      const bd = kind==='fin' ? (/b$/.test(String(j.id||''))?'badge-beta':'badge-alpha') : (base?'badge-2':'badge-1');
+    /* 角标：α/β=终结技正反；1/2 是「初始弃牌堆」标记，需数据给出后才印（规则书 p27/p29） */
+    if(kind==='fin'){
+      const bd = /b$/.test(String(j.id||'')) ? 'badge-beta' : 'badge-alpha';
       h+=L('assets/style2/'+bd+'.png?v=1', 9);
+    } else if(j.discard_pile===1 || j.discard_pile===2){
+      h+=L('assets/style2/badge-'+j.discard_pile+'.png?v=1', 9);
     }
     /* 页脚：左=斗士名，右=·系列（PSD y=1972，35.03px） */
     const fp=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
