@@ -12,6 +12,13 @@
  "flavor": "「强身、益智、润魂。不过主要还是强身。」",
  "effects": [
   {
+   "eid": "eb90cfa",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "<gy-b>Reveal:</gy-b> +2 Power",
+   "text": "<gy-b>展示：</gy-b><i-sb>+2 威力</i-sb>"
+  },
+  {
    "eid": "e231be4",
    "timing": "Start",
    "condition": "",

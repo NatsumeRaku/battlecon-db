@@ -30,19 +30,12 @@
    "text": "<gy-b>展示：</gy-b>对位于面朝上的<i-sb>环境</i-sb>所在格的斗士执行该<i-sb>环境</i-sb>的效果。撤回所有面朝上的<i-sb>环境</i-sb>。将所有面朝下的<i-sb>环境</i-sb>翻到面朝上。"
   },
   {
-   "eid": "ea79ba8",
+   "eid": "e62ac49",
    "timing": "Before",
    "condition": "",
    "effect": "Place an Environment in a space without another Environment",
    "text": "<bl-b>前置，可选：</bl-b>将 1<i-sb>环境</i-sb>面朝下放置在一个不包含其他<i-sb>环境</i-sb>的格中。",
    "optional": true
-  },
-  {
-   "eid": "ed5c854",
-   "timing": "",
-   "condition": "",
-   "effect": "The opponent cannot look at Environments in your supply or face-down Environments on the battlefield",
-   "text": "对手不能查看在你的供应区中的<i-sb>环境</i-sb>或在战场上面朝下的<i-sb>环境</i-sb>。"
   }
  ],
  "mechanic_summary_zh": "潘卓罗斯拥有 4 个不同的环境标记物，将它们面朝下放置。它们会在展示步骤中翻到面朝上，然后在下一个展示步骤中执行。",
