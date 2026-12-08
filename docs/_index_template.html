@@ -1916,9 +1916,11 @@ function psdStackHtml(r, terms, zh, kind){
     /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
     const wmCls='sc-ly';
     const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.25">';
-    h+=base?('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4;transform:scaleX(-1)">'+wmImg+'</div>'):('<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImg+'</div>');
+    const wmUse=(base && wm==='tb-moon')?'tb-moon-r':wm;
+    const wmImgOut=wmImg.replace('assets/style2/'+wm+'.png','assets/style2/'+wmUse+'.png');
+    h+='<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImgOut+'</div>';
   }else{
-    h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:4;opacity:1'+(base?';transform:scaleX(-1)':'')+'">';
+    h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:4;opacity:1">';
   }
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
   const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
@@ -1994,7 +1996,8 @@ function psdStackHtml(r, terms, zh, kind){
     /* 整画布素材(1504×2106)直接铺满；方形素材(06/07 八角星)按 PSD 角标框摆放 */
     const square=/star8/.test(cf) && !/crest-star8$/.test(cf);
     const box=square?('left:110px;top:113px;width:161px;height:162px;'):'left:0;top:0;width:100%;height:100%;';
-    h+='<img class="sc-ly sc-crest" src="assets/style2/'+cf+'.png?v=9" alt="" style="'+box+'z-index:21'+(base?';transform:scaleX(-1)':'')+'">';
+    const cfUse=(base && !square && /moon/.test(cf))?'crest-moon-r':cf;
+    h+='<img class="sc-ly sc-crest" src="assets/style2/'+cfUse+'.png?v=10" alt="" style="'+box+'z-index:21">';
     if(kind==='fin') h+='<img class="sc-ly sc-crest" src="assets/style2/'+cf+'.png?v=9" alt="" style="left:'+(square?'1233px':'0')+';top:'+(square?'113px':'0')+';'+(square?'width:161px;height:162px;':'width:100%;height:100%;')+'z-index:21;transform:scaleX(-1)">';
   }
   return h+'</div>';
