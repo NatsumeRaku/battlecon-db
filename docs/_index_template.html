@@ -451,7 +451,9 @@ main.collapsed #listwrap{display:none!important;}
 .ua-eff.ua-orange,.ua-eff.ua-gray{background-repeat:no-repeat;background-position:center;background-size:100% 100%}
 .ua-eff.ua-gray{background-image:url('assets/style2/panel-var.png?v=2')}
 .ua-eff.ua-orange{background-color:#f0d9bd;-webkit-mask-image:url('assets/style2/panel-var.png?v=2');-webkit-mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-image:url('assets/style2/panel-var.png?v=2');mask-size:100% 100%;mask-repeat:no-repeat}
-.ua-eff.ua-orange>span,.ua-eff.ua-orange{color:#3a2c1a}
+.ua-eff{color:#171512}
+.ua-eff.ua-orange .ua-tl{color:#b5651d}
+.ua-eff.ua-gray .ua-tl{color:#6a5acd}
 .ua-foot{position:absolute;left:146px;right:158px;top:1961px;height:40px;z-index:23;background:transparent;color:#fff;
   display:flex;align-items:center;justify-content:space-between;font-size:35.03px;font-family:'Microsoft YaHei','SimHei',serif;
   text-shadow:0 0 4px rgba(45,45,45,.9);padding:0}
@@ -2142,7 +2144,10 @@ function uaCardHtml(r, terms, zh){
     const text=(typeof o==='string')?o:((o&&(o.text||o.effect))||'');
     if(!text) return;
     const bar=(o&&o.background==='Orange Bar')?' ua-orange':((o&&o.background==='Gray Bar')?' ua-gray':'');
-    h+='<div class="ua-eff'+bar+'"'+(zh?' data-edit-key="effects.'+i+'.text"':'')+'>'+rt(text,terms)+'</div>';
+    let html=rt(text,terms);
+    /* 只给行首时点词（“限定投注：”等）上色，其余按正文色 —— 遵循富文本，不整行染色 */
+    html=html.replace(/^([^：:<]{1,8}[：:])/, '<span class="ua-tl">$1</span>');
+    h+='<div class="ua-eff'+bar+'"'+(zh?' data-edit-key="effects.'+i+'.text"':'')+'>'+html+'</div>';
   });
   h+='</div></div>';
   /* UA 与终结技同样用全框压在最上层；页脚字压在框上、落进框自带黑栏 */
