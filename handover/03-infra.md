@@ -51,6 +51,7 @@ checkout(fetch-depth 20) → validate --strict → check_terms(报告) → check
 | `check_verified_lock.py` | 已核验斗士锁 |
 | `zh_text_audit.py` / `zh_text_fix.py` / `zh_condition_zh.py` | 中文层审计与修复 |
 | `to_webp.py` | 立绘转 WebP（固定 q92） |
+| `export_app.py` | 生成 APP 只读数据包 `docs/app-export.json`（CI 构建，不入库） |
 | `note.py` | id 备注 |
 
 所有脚本都用 `REPO = dirname(dirname(__file__))` 定位仓库，**不要写死 `battlecon-diy-zh`**（CI 目录名是 `battlecon-db`）。
