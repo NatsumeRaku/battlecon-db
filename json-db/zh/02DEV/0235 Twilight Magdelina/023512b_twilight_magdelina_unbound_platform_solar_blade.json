@@ -29,7 +29,7 @@
   },
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "可选",
    "effect": "Magdelina Advances or Retreats 1-2.",
    "text": "<r-b>命中，可选：</r-b><i-sb>玛格莉娜</i-sb>前进或后退 1-2。",
    "eid": "e4ba06f"

@@ -17,7 +17,7 @@
  "effects": [
   {
    "timing": "Hit",
-   "condition": "Optional",
+   "condition": "可选",
    "effect": "Push or Pull 1-2.",
    "text": "<r-b>命中，可选：</r-b>推动或拉动 1-2。",
    "eid": "e4c54dd"

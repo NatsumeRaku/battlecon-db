@@ -6,7 +6,7 @@
 - **交接验收**：`validate_json.py --strict` 3358 档 0 违规；线上 `build sha` `507ee6e` 与最新内容提交一致；工作区仅剩 `_work/`、`nohup.out`、6 张 style2 PNG（已清理，见 `08-verify.md`）。
 - **修核验锁误报**（P12）：`check_verified_lock.py` 把 `git cat-file -e` 的空 stdout 当成「base 文件不存在」，导致 12-08 的 CI（run `48098620570`）误报 0206/0229/0234；已改为 `show()` 并补「整份文件被删除」检测。另记 P13：锁检查只看 `HEAD~1`，补提交可绕过。
 - **修 010405 A3**（台账行 603）：zh 树两条 `effects[].effect` 原为中文，回填 en 的 `Regain 2 life` / `Trash 1 Force from the Opponent`；`zh_text_audit` A3 2→0。
-- **发现 0235 A1**：12 处 `condition` 仍是英文；因已核验锁定，列入 `05-todo.md` A4，待用户授权。
+- **修 0235 A1**（台账行 604，`[核验授权:0235]`）：12 处 `condition` 原为英文，按同条 `text` 逐条改中文（Optional→可选、Each→每名、this attack hit→本攻击命中…），`text` 未动；A1 12→0。
 - **整理**：根目录 44 个预览 HTML + 33 张截图归档到 `_retired/2026-12-09-scratch/`；根目录旧模板、`_plans/handover` 草稿同步归档；`_work/`、`nohup.out` 加入 `.gitignore`。
 - 编写交接文档（本目录）；此前 12-08 修好 CI 硬编码路径、改名 `battlecon-db`、补齐 101 张立绘的几何统一。
 

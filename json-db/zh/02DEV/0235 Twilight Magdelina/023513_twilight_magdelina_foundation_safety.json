@@ -20,7 +20,7 @@
   },
   {
    "timing": "Hit",
-   "condition": "Each",
+   "condition": "每名",
    "effect": "Armor 1.",
    "text": "<r-b>命中，每名：</r-b><b>护甲 1</b>",
    "eid": "e1681f9"

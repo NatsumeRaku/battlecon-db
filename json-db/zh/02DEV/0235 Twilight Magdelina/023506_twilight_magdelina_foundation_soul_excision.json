@@ -14,7 +14,7 @@
  "effects": [
   {
    "timing": "Hit",
-   "condition": "Each",
+   "condition": "每名",
    "effect": "The Opponent loses 1 Force. Magdelina gains 1 Force.",
    "text": "<r-b>命中，每名：</r-b>对手失去 1 <i-sb>能量</i-sb>。<i-sb>玛格莉娜</i-sb>获得 1 <i-sb>能量</i-sb>。",
    "eid": "ee1a10d"

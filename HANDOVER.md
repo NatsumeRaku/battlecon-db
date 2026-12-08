@@ -20,6 +20,8 @@ BattleCON（桌游）的**中英双语卡牌数据库 + 查询站**。数据在 
 
 规模（2026-12-09）：`en` 1626 个 JSON、`zh` 1560 个、`zh-diy` 172 个（均含斗士/塔盒/立像）；站点 3034 条 id、101 位斗士；立绘 105 张（101 位斗士 + 4 张 DIY），均为 650×950 WebP。
 
+> App 接入建议（`short_name` / `name_aliases` / `deck.finishers` / `*_key` 等）见仓库根 `APP接入建议-2026-12-09.md`；文中 0206 的「name=Cairngort」是旧值，实际已在行 600 改为 `Rexan`（`full_name` 保留 `Cairngort Rexan`）。
+
 ## 2. 五分钟跑起来
 
 ```bash
@@ -44,7 +46,7 @@ python -m http.server 8790 --directory docs  # 只预览旧构建产物
 - 提交用 `commit` 工具（DSH 插件 `dsh-commit`）：自动跑校验/用语审计/台账行号，只暂存指定文件，push 带 HTTP/1.1 重试。
 - push 必须走本机代理（直连 GitHub 会 502 / schannel 握手失败）：
   `git -c http.proxy=http://127.0.0.1:7897 -c http.version=HTTP/1.1 push origin main`
-- 台账 `战链json-db标准化修改表-2026-11-23.md`：每次改库追加一行，**行号 = 当前最大 + 1，不复用**（当前到行 603）。
+- 台账 `战链json-db标准化修改表-2026-11-23.md`：每次改库追加一行，**行号 = 当前最大 + 1，不复用**（当前到行 604）。
 - CI（`.github/workflows/pages.yml`）在 push 到 main 时：schema 严格校验 → 用语审计（报告）→ 风味审计（报告）→ 锁检查 → `_build_index.py` → 发布 Pages。
 
 ## 5. 交接时必须知道的三件事
@@ -57,6 +59,5 @@ python -m http.server 8790 --directory docs  # 只预览旧构建产物
 
 - `0216 Havoc` / `0236 Udstad` 两位 Boss 的 **44 张卡在 zh 树里还不存在**（只有 fighter + 立像），需要实卡照片转录，**不要用翻译填**。
 - `0211` 缺盒面照片 → tuckbox 的引文/简介仍是旧译。
-- **`0235` 有 12 处英文 `condition`（A1）**：属已核验锁定文本，需用户明确授权 `[核验授权:0235]` 后才能按实卡改；清单见 `handover/05-todo.md` A4。
 - 立绘：101 张已入库，但 `artpos.json` 与新图不匹配；browse 卡框是否裁掉英文名条，前端仍未落地。
 - DIY 其余三系列（22ST2/23SF6/24WWA/25STD）尚无立绘。

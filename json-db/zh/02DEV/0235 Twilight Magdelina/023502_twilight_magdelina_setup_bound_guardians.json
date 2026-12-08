@@ -17,7 +17,7 @@
   },
   {
    "timing": "Ante",
-   "condition": "Limited",
+   "condition": "限定投注",
    "effect": "Trash 2 Force to remove a Spirit from the board and activate its Spirit Platform. You may immediately set a Foundation on that Spirit Platform.",
    "text": "<o-b>限定投注：</o-b>移除 2 <i-sb>能量</i-sb>来将一名<i-sb>英灵</i-sb>移出战场并激活它的<i-sb>英灵架势</i-sb>。你可以立即将一张<i-sb>套路</i-sb>设置到该<i-sb>英灵架势</i-sb>上。",
    "eid": "e49b6f9"

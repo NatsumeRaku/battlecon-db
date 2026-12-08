@@ -21,7 +21,7 @@
   },
   {
    "timing": "Before",
-   "condition": "Unbroken, Optional",
+   "condition": "未被击破，可选",
    "effect": "Retreat 1.",
    "text": "<bl-b>前置，未被击破，可选：</bl-b>后退 1。",
    "eid": "ec85f66"

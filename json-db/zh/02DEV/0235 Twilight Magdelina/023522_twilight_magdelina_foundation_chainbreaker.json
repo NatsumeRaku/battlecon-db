@@ -13,7 +13,7 @@
  "effects": [
   {
    "timing": "Break",
-   "condition": "this Foundation is on a Spirit Platform",
+   "condition": "本套路附属于一张英灵架势上",
    "effect": "Flip this attack’s Platform to its Unbound side. Place that Spirit’s marker at Range 0~1 from Magdelina. Then, perform its attack immediately.",
    "text": "<r-b>击破，本套路附属于一张<i-sb>英灵架势</i-sb>上：</r-b>将本攻击的<i-sb>架势</i-sb>翻至<i-sb>解放面</i-sb>。将对应英灵的标记物放置到<i-sb>玛格莉娜</i-sb>的距离 0~1 处。然后，立即执行它的攻击。",
    "eid": "e27c86d"
