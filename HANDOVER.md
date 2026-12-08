@@ -59,6 +59,5 @@ python -m http.server 8790 --directory docs  # 只预览旧构建产物
 ## 6. 当前未完成（详见 `handover/05-todo.md`）
 
 - `0216 Havoc` / `0236 Udstad` 两位 Boss 的 **44 张卡在 zh 树里还不存在**（只有 fighter + 立像），需要实卡照片转录，**不要用翻译填**。
-- `0211` 缺盒面照片 → tuckbox 的引文/简介仍是旧译。
 - 立绘：101 张已入库，但 `artpos.json` 与新图不匹配；browse 卡框是否裁掉英文名条，前端仍未落地。
 - DIY 其余三系列（22ST2/23SF6/24WWA/25STD）尚无立绘。
