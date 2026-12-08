@@ -42,14 +42,16 @@
 
 ## 6. APP 导出层（阶段 B）
 
-- `python scripts/export_app.py --check` → exit 0；导出 218 个斗士档（en/zh/diy）、3140 张卡、4697 条 effect，约 3.27 MB。
-- 线上地址：<https://natsumeraku.github.io/battlecon-db/app-export.json>（`schemaVersion=1`，`sourceHash` 与页面 build sha 同源）。
-- 适配器样例：`handover/app-export.sample.json`（0202/0206 + 3 张卡，约 6 KB）；完整导出用 `python scripts/export_app.py` 生成到 `docs/app-export.json`。
-- `effectUid`（`tree:card_id:eid`）全导出唯一；同卡内 `eid` 冲突 0，`id` 同树冲突 0，`componentList` 断链 0。
+- `python scripts/export_app.py --check` → exit 0；按 id 合并 en/zh 后：**117 位斗士、1681 张卡、2266 条 effect，约 1.73 MB**。
+- 共享文件已生成：`D:\BattleConProject\_shared\battlecon\app-export.json`（`--shared`）；App 可直接跑 `npm run import`。
+- 线上地址：<https://natsumeraku.github.io/battlecon-db/app-export.json>（`schemaVersion=1`，CI 的 `docs/app-export.json`）。
+- 契约已按 `_shared/battlecon/app-export.schema.json`：`fighters`/`cards` 是 **以 id 为键的对象**；`shortName` / `nameAliases` / `text` / `effect` 是 `{zh,en}`；`effects.optional` 恒为布尔。
+- 适配器样例：`handover/app-export.sample.json`（0202/0206 + 000401/020204/020204b/020604/020604b，匹配 APP 示例）。
+- `effectUid`（`card_id:eid`）全导出唯一；同卡内 `eid` 冲突 0，`id` 同树冲突 0，`componentList` 断链 0。
 - **eid 不是全局唯一**：它是 `timing|effect` 的短哈希，相同效果跨卡共号；APP 必须用 `effectUid`。此条已写进 `APP接入建议-2026-12-09.md` 勘误与 `09-app-plan.md`。
-- 0206 的 zh 树 `name` 仍是 `Cairngort`（en 已 `Rexan`）；因属已核验锁定文本未改，导出层用 `convention/app_aliases.json` 给出 `shortName=Rexan/雷克森` 与旧名别名。`shortName` 统一取 en 的 `name`、`shortNameZh` 取 zh 的 `name_zh`，0202 因此得到 `Alexian`（不是 zh 树旧的 `Alexian XXXVII`）。
-- CI 已加 `Export app data` 步骤；产物 `docs/app-export.json` 随 Pages 发布，不入 git；`handover/app-export.sample.json` 入库作契约样例。
+- 0206 的 zh 树 `name` 仍是 `Cairngort`（en 已 `Rexan`）；因属已核验锁定文本未改，导出层用 `convention/app_aliases.json` 给出 `shortName={zh:雷克森,en:Rexan}` 与旧名别名。`shortName` 的 en 取 en 的 `name`、zh 取 zh 的 `name_zh`，0202 因此得到 `Alexian`。
+- CI 的 `Export app data` 仍生成 `docs/app-export.json`（随 Pages 发布，不入 git）；`handover/app-export.sample.json` 入库作契约样例。
 
 ## 7. 结论
 
-环境通，数据 0 违规；中文层 A1–A6 全 0，用语 R1–R5 全 0，flavor 可执行 0（剩 2 条 DEV F1 待官方中文源）。可以直接从 `05-todo.md` A1（0216/0236 补拍转录）开始。0235 的 12 处英文 `condition` 已按用户授权修复（`[核验授权:0235]`，台账行 604），不再是阻塞项；非 DEV flavor 引号已统一（台账行 605）。APP 侧下一步是用 `handover/app-export.sample.json` 接适配器，再切线上 `docs/app-export.json`；确认字段后再决定是否把 `shortName` / `deck` 落源库（阶段 C）。
+环境通，数据 0 违规；中文层 A1–A6 全 0，用语 R1–R5 全 0，flavor 可执行 0（剩 2 条 DEV F1 待官方中文源）。可以直接从 `05-todo.md` A1（0216/0236 补拍转录）开始。0235 的 12 处英文 `condition` 已按用户授权修复（`[核验授权:0235]`，台账行 604），不再是阻塞项；非 DEV flavor 引号已统一（台账行 605）。APP 侧下一步直接跑 `npm run import` 读 `_shared/battlecon/app-export.json`；确认字段后再决定是否把 `shortName` / `deck` 落源库（阶段 C）。

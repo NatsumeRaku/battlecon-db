@@ -17,19 +17,19 @@
 ## 2. 阶段 B（已完成，2026-12-09）：只读 APP 导出层
 
 **目标**：APP 不再从 3358 个 JSON 里猜字段，改读一个稳定、带版本号的导出文件。
-**状态**：`scripts/export_app.py` 已入库，CI 已加 `Export app data` 步骤；线上 <https://natsumeraku.github.io/battlecon-db/app-export.json> 可读（218 斗士档 / 3140 卡 / 4697 effect，约 3.24 MB）。
+**状态**：`scripts/export_app.py` 已按共享契约重写；本地生成到 `_shared/battlecon/app-export.json`，CI 仍生成 `docs/app-export.json`。当前合并后：117 位斗士、1681 张卡、2266 条 effect，约 1.7 MB。
 
-- 新增 `scripts/export_app.py`，读 `json-db/{en,zh,zh-diy}`，生成 `docs/app-export.json`（CI 构建后随 Pages 发布，本地不入库）；`--sample` 生成 `handover/app-export.sample.json`（0202/0206 + 3 张卡，给 APP 做适配器）。
-- 导出契约（**camelCase**，以导出文件为准）：
-  - 顶层：`schemaVersion`、`generatedAt`、`sourceHash`、`counts`、`eidNote`。
-  - `fighters[]`：`id`、`name` / `nameZh`、`fullName` / `fullNameZh`、`shortName` / `shortNameZh`、`nameAliases`、`title` / `titleZh`、`level` / `levelZh`、`archetype`、`specialMechanic` / `specialMechanicZh`、`uniqueAbility` / `uniqueAbilityZh`、`verified`、`images`（`figure`）、`componentList`、`deck`。
-  - `shortName` / `shortNameZh` 分别取 **en 的 `name`** 与 **zh 的 `name_zh`**（避免 zh 树旧 `name` 漂移；0202/0206 已按此得到 `Alexian` / `Rexan`）。
-  - `deck`：`bases`（公共基础招式 + Unique Base）、`commonBases`、`styles`、`finishers`、`forceStyles`、`components`、`tuckbox`、`other`、`recommendedInitialDiscards`（null，不猜）+ 说明。
-  - `cards[]`：每条带 `tree`（en/zh/zh-diy）、`id`、`name` / `nameZh`、`category` / `categoryKey`、`crest` / `crestKey`、`stats`、`images`、`keywords`、`effects[]`。
-  - `effects[]`：`effectUid`（`tree:card_id:eid`，APP 唯一键）、`eid`、`timing` / `timingKey`、`condition`、`optional`（恒为布尔）、`optionalExplicit`、`effect`、`text`、`background`。
-- **eid 语义**：`eid` 是 `timing|effect` 的短哈希，**跨卡可重复**（相同效果共号）；唯一键用 `effectUid`，不要假设 eid 全局唯一。
-- **不猜的字段**：`recommendedInitialDiscards` 为 `null`；`keywords` 为空数组；`images` 只给已有立绘，卡图路径由 APP 侧资源决定。
-- 验收：JSON 可解析；`id` 同树唯一、同卡内 `eid` 冲突 0；`componentList` 断链报告为 0；导出大小 < 15 MB；APP 能按 `schemaVersion` 读取。
+- 新增 `scripts/export_app.py`，读 `json-db/{en,zh,zh-diy}`，按 id 合并 en/zh 后输出；`--sample` 生成 `handover/app-export.sample.json`，`--shared` 写到 `D:\BattleConProject\_shared\battlecon\app-export.json`。
+- 导出契约（**camelCase + id 对象 + 本地化对象**，以 `_shared/battlecon/app-export.schema.json` 为准）：
+  - 顶层：`schemaVersion`、`generatedAt`、`source`、`sourceHash`、`counts`、`eidNote`。
+  - `fighters`：**对象**，键是 4 位 id；每项有 `id`、`shortName`（`{zh,en}`）、`nameAliases`（`[{zh,en}]`）、`deck`、`name`（`{zh,en}`）、`fullName`、`verified`、`images`、`componentList`。
+  - `shortName` 的 `en` 取 en 的 `name`（0202=Alexian、0206=Rexan），`zh` 取 zh 的 `name_zh`；`app_aliases.json` 可覆盖并补旧名。
+  - `deck`：`bases`（公共基础招式 + Unique Base）、`commonBases`、`styles`、`finishers`、`forceStyles`、`components`、`tuckbox`、`other`；`recommendedInitialDiscards` 不写，App 回退。
+  - `cards`：**对象**，键是 6 位 id；每项有 `id`、`name`（`{zh,en}`）、`category` / `categoryKey`、`crest` / `crestKey`、`stats`、`images`、`keywords`、`effects`。
+  - `effects`：`effectUid`（`card_id:eid`）、`eid`、`timing` / `timingKey`、`condition` / `conditionKey`、`optional`（恒为布尔）、`optionalExplicit`、`text`（`{zh,en}`）、`effect`（`{zh,en}`）、`background`。
+- **eid 语义**：`eid` 是 `timing|effect` 的短哈希，**跨卡可重复**；唯一键用 `effectUid`，不要假设 eid 全局唯一。
+- **不猜的字段**：`recommendedInitialDiscards` 不写；`keywords` 为空数组；`images` 只给已有立绘，卡图路径由 APP 侧资源决定；`optional=false` 且 `optionalExplicit=false` 表示源数据没标记，不代表卡面一定非可选。
+- 验收：JSON 可解析；`id` 同树唯一、同卡内 `eid` 冲突 0；`fighters`/`cards` 为对象；`shortName`/`aliases`/`text`/`effect` 为 `{zh,en}`；APP 能按 `schemaVersion` 读取。
 - 回滚：删除脚本与 workflow 一步即可，源 JSON 零改动。
 
 ## 3. 阶段 C（按需）：源码里的 Fighter 元数据

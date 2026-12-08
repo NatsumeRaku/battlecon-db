@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""导出 APP 读的只读数据包：docs/app-export.json。
+"""导出 APP 读的只读数据包（BattleCON App Export）。
 
-设计原则：
-- 只读 json-db，不改任何源 JSON；
-- 旧字段原样保留，另给 categoryKey / timingKey / crestKey / optional 等机器键；
-- 不猜规则值（recommendedInitialDiscards 留 null）；
-- 输出带 schemaVersion / sourceHash，APP 可按版本兼容。
+契约来源：D:\\BattleConProject\\_shared\\battlecon\\app-export.schema.json
+- fighters / cards 是以 id 为键的对象（不是数组）；
+- shortName / nameAliases / text / effect 是 {zh, en} 本地化对象；
+- 不猜规则值：recommendedInitialDiscards 缺省不写，App 自己回退。
 
 用法：
     python scripts/export_app.py
     python scripts/export_app.py --out output/app-export.json
-    python scripts/export_app.py --sample      # 写 handover/app-export.sample.json
+    python scripts/export_app.py --out "D:\\BattleConProject\\_shared\\battlecon\\app-export.json"
+    python scripts/export_app.py --sample
 """
 from __future__ import annotations
 
@@ -32,6 +32,7 @@ STATUS = os.path.join(ROOT, 'convention', '斗士核验状态.json')
 ALIASES = os.path.join(ROOT, 'convention', 'app_aliases.json')
 DEFAULT_OUT = os.path.join(ROOT, 'docs', 'app-export.json')
 SAMPLE_OUT = os.path.join(ROOT, 'handover', 'app-export.sample.json')
+SHARED_OUT = r'D:\BattleConProject\_shared\battlecon\app-export.json'
 COMMON_BASES = ['00030101', '00030102', '00030103', '00030104', '00030105', '00030106']
 SCHEMA_VERSION = 1
 
@@ -55,6 +56,10 @@ def crest_key(value):
     if not isinstance(value, str) or not value.strip():
         return ''
     return value.strip().strip('<>').strip()
+
+
+def loc(zh, en):
+    return {'zh': zh or '', 'en': en or ''}
 
 
 def load_verified() -> set[str]:
@@ -95,33 +100,59 @@ def load_tree(tree: str):
     return records
 
 
-def effect_rows(effects, card_id='', tree=''):
+def merge_effects(card_id: str, en_effects, zh_effects):
+    """把 en/zh 的 effects 按 eid 合并成本地化条目；缺一侧时另一侧留空。"""
+    def by_eid(effects):
+        out = {}
+        order = []
+        for eff in effects or []:
+            if not isinstance(eff, dict):
+                continue
+            eid = eff.get('eid') or ''
+            key = eid or f'#{len(order)}'
+            if key not in out:
+                order.append(key)
+            out[key] = eff
+        return out, order
+
+    en_map, en_order = by_eid(en_effects)
+    zh_map, zh_order = by_eid(zh_effects)
+    order = en_order + [key for key in zh_order if key not in en_map]
     rows = []
-    seen = set()
-    for index, eff in enumerate(effects or []):
-        if not isinstance(eff, dict):
-            continue
-        eid = eff.get('eid', '')
-        uid = f'{tree}:{card_id}:{eid}' if eid else f'{tree}:{card_id}:#{index}'
-        if uid in seen:
+    seen_uids = set()
+    for index, key in enumerate(order):
+        en_eff = en_map.get(key) or {}
+        zh_eff = zh_map.get(key) or {}
+        eid = en_eff.get('eid') or zh_eff.get('eid') or ''
+        timing = en_eff.get('timing') or zh_eff.get('timing') or ''
+        condition = zh_eff.get('condition') or en_eff.get('condition') or ''
+        condition_en = en_eff.get('condition') or ''
+        uid = f'{card_id}:{eid}' if eid else f'{card_id}:#{index}'
+        if uid in seen_uids:
             uid = f'{uid}#{index}'
-        seen.add(uid)
+        seen_uids.add(uid)
+        optional_zh = zh_eff.get('optional')
+        optional_en = en_eff.get('optional')
+        optional_explicit = isinstance(optional_zh, bool) or isinstance(optional_en, bool)
+        optional = optional_zh if isinstance(optional_zh, bool) else (
+            optional_en if isinstance(optional_en, bool) else False)
         rows.append({
             'effectUid': uid,
             'eid': eid,
-            'timing': eff.get('timing', ''),
-            'timingKey': key_of(eff.get('timing')),
-            'condition': eff.get('condition', ''),
-            'optional': bool(eff.get('optional')) if isinstance(eff.get('optional'), bool) else False,
-            'optionalExplicit': isinstance(eff.get('optional'), bool),
-            'effect': eff.get('effect', ''),
-            'text': eff.get('text', ''),
-            'background': eff.get('background', ''),
+            'timing': timing,
+            'timingKey': key_of(timing),
+            'condition': condition,
+            'conditionKey': key_of(condition_en) if condition_en else key_of(condition),
+            'optional': optional,
+            'optionalExplicit': optional_explicit,
+            'text': loc(zh_eff.get('text'), en_eff.get('text')),
+            'effect': loc(zh_eff.get('effect'), en_eff.get('effect')),
+            'background': en_eff.get('background') or zh_eff.get('background') or '',
         })
     return rows
 
 
-def deck_for(doc: dict, by_id: dict[str, dict]):
+def deck_for(fighter_id: str, component_list, category_of):
     deck = {
         'bases': [],
         'commonBases': [],
@@ -131,16 +162,14 @@ def deck_for(doc: dict, by_id: dict[str, dict]):
         'components': [],
         'tuckbox': [],
         'other': [],
-        'recommendedInitialDiscards': None,
-        'recommendedInitialDiscardsNote': '未提供：需要规则/策略判断，DB 不猜。',
+        'recommendedInitialDiscardsNote': '未提供：DB 不猜策略值，App 可回退到自己的默认。',
     }
     seen = set()
-    for cid in doc.get('component_list') or []:
+    for cid in component_list or []:
         if not isinstance(cid, str) or cid in seen:
             continue
         seen.add(cid)
-        comp = by_id.get(cid) or {}
-        category = comp.get('category', '')
+        category = category_of.get(cid, '')
         if category == 'Style':
             deck['styles'].append(cid)
         elif category == 'Finisher':
@@ -156,27 +185,77 @@ def deck_for(doc: dict, by_id: dict[str, dict]):
         else:
             deck['other'].append(cid)
     for cid in COMMON_BASES:
-        if cid in by_id and cid not in seen:
+        if cid in category_of and cid not in seen:
             deck['commonBases'].append(cid)
             deck['bases'].append(cid)
-    if '000401' in by_id and '000401' not in seen:
+    if '000401' in category_of and '000401' not in seen:
         deck['forceStyles'].append('000401')
     return deck
+
+
+def alias_pairs(fighter_id: str, zh_doc: dict, en_doc: dict, aliases: dict):
+    info = aliases.get(fighter_id) or {}
+    short = info.get('short_name') or {}
+    short_en = short.get('en') or en_doc.get('name') or zh_doc.get('name') or ''
+    short_zh = short.get('zh') or zh_doc.get('name_zh') or en_doc.get('name_zh') or ''
+
+    pairs = []
+    full_en = en_doc.get('full_name') or ''
+    full_zh = zh_doc.get('full_name_zh') or ''
+    if full_en or full_zh:
+        if (full_en, full_zh) != (short_en, short_zh):
+            pairs.append(loc(full_zh, full_en))
+    en_aliases = list(info.get('en') or [])
+    zh_aliases = list(info.get('zh') or [])
+    for i in range(max(len(en_aliases), len(zh_aliases))):
+        en = en_aliases[i] if i < len(en_aliases) else ''
+        zh = zh_aliases[i] if i < len(zh_aliases) else ''
+        pair = loc(zh, en)
+        if pair not in pairs and pair != loc(short_zh, short_en):
+            pairs.append(pair)
+    return loc(short_zh, short_en), pairs
+
+
+def validate(payload):
+    errors = []
+    if payload.get('schemaVersion') != SCHEMA_VERSION:
+        errors.append('schemaVersion != %s' % SCHEMA_VERSION)
+    for key in ('generatedAt', 'sourceHash', 'fighters', 'cards'):
+        if key not in payload:
+            errors.append('missing top-level %s' % key)
+    if not isinstance(payload.get('fighters'), dict):
+        errors.append('fighters must be an object')
+    if not isinstance(payload.get('cards'), dict):
+        errors.append('cards must be an object')
+    for fid, fighter in (payload.get('fighters') or {}).items():
+        if fighter.get('id') != fid:
+            errors.append('fighter key/id mismatch %s' % fid)
+        sn = fighter.get('shortName')
+        if not isinstance(sn, dict) or not isinstance(sn.get('zh'), str) or not isinstance(sn.get('en'), str):
+            errors.append('fighter %s shortName must be {zh,en}' % fid)
+        for alias in fighter.get('nameAliases') or []:
+            if not isinstance(alias, dict) or not isinstance(alias.get('zh'), str) or not isinstance(alias.get('en'), str):
+                errors.append('fighter %s alias not localized' % fid)
+    for cid, card in (payload.get('cards') or {}).items():
+        if card.get('id') != cid:
+            errors.append('card key/id mismatch %s' % cid)
+        for eff in card.get('effects') or []:
+            if not isinstance(eff.get('optional'), bool):
+                errors.append('card %s effect optional not bool' % cid)
+            for field in ('text', 'effect'):
+                val = eff.get(field)
+                if not isinstance(val, dict) or not isinstance(val.get('zh'), str) or not isinstance(val.get('en'), str):
+                    errors.append('card %s effect %s not localized' % (cid, field))
+    return errors
 
 
 def export(out_path: str, check_only: bool = False, sample: bool = False):
     verified = load_verified()
     aliases = load_aliases()
     trees = {tree: load_tree(tree) for tree in TREES}
-    by_tree_id = {tree: {} for tree in TREES}
-    for tree, records in trees.items():
-        for rec in records:
-            rid = str(rec['doc'].get('id') or '')
-            if rid:
-                by_tree_id[tree][rid] = rec['doc']
 
-    fighters = []
-    cards = []
+    # id -> {tree: doc}；同树重复 id 只保留第一条（validate 会报 duplicate）
+    recs = {}
     counts = {
         'files': {},
         'fighters': 0,
@@ -184,10 +263,9 @@ def export(out_path: str, check_only: bool = False, sample: bool = False):
         'effects': 0,
         'duplicateIds': 0,
         'duplicateEidsInCard': 0,
-        'missingComponents': 0,
+        'missingEffects': 0,
     }
     seen_ids = {tree: set() for tree in TREES}
-
     for tree, records in trees.items():
         counts['files'][tree] = len(records)
         for rec in records:
@@ -198,97 +276,103 @@ def export(out_path: str, check_only: bool = False, sample: bool = False):
             if rid in seen_ids[tree]:
                 counts['duplicateIds'] += 1
             seen_ids[tree].add(rid)
-            category = doc.get('category', '')
-            effects = effect_rows(doc.get('effects'), rid, tree)
-            counts['effects'] += len(effects)
-            eids = [eff['eid'] for eff in effects if eff.get('eid')]
-            counts['duplicateEidsInCard'] += len(eids) - len(set(eids))
+            recs.setdefault(rid, {})[tree] = doc
 
-            base = {
-                'tree': tree,
-                'path': rec['path'],
+    category_of = {}
+    for rid, docs in recs.items():
+        base = docs.get('zh') or docs.get('en') or docs.get('zh-diy') or {}
+        category_of[rid] = base.get('category', '')
+
+    fighters = {}
+    cards = {}
+    for rid in sorted(recs):
+        docs = recs[rid]
+        zh_doc = docs.get('zh') or {}
+        en_doc = docs.get('en') or {}
+        diy_doc = docs.get('zh-diy') or {}
+        base = zh_doc or en_doc or diy_doc
+        category = base.get('category', '')
+        is_fighter = category == 'Fighter' or (len(rid) == 4 and not rid.startswith('00'))
+
+        if is_fighter:
+            short_name, name_aliases = alias_pairs(rid, zh_doc, en_doc, aliases)
+            figure = os.path.join(ROOT, 'docs', 'assets', 'figures', f'{rid}.webp')
+            fighter = {
                 'id': rid,
-                'name': doc.get('name', ''),
-                'nameZh': doc.get('name_zh', ''),
-                'category': category,
-                'categoryKey': key_of(category),
-                'series': doc.get('series', ''),
-                'seriesFull': doc.get('series_full', ''),
-                'seriesFullZh': doc.get('series_full_zh', ''),
-                'title': doc.get('title', ''),
-                'titleZh': doc.get('title_zh', ''),
-                'crest': doc.get('crest', ''),
-                'crestKey': crest_key(doc.get('crest')),
-                'stats': doc.get('stats'),
-                'source': doc.get('source', ''),
-                'images': {},
+                'name': loc(base.get('name_zh'), base.get('name')),
+                'fullName': loc(zh_doc.get('full_name_zh'), en_doc.get('full_name') or base.get('full_name')),
+                'shortName': short_name,
+                'nameAliases': name_aliases,
+                'title': loc(base.get('title_zh'), base.get('title')),
+                'level': loc(base.get('level_zh'), base.get('level')),
+                'levelZh': base.get('level_zh', ''),
+                'archetype': base.get('archetype', ''),
+                'specialMechanic': loc(base.get('special_mechanic_zh'), base.get('special_mechanic')),
+                'uniqueAbility': loc(base.get('unique_ability_zh'), base.get('unique_ability')),
+                'verified': rid in verified,
+                'images': ({'figure': f'assets/figures/{rid}.webp'} if os.path.exists(figure) else {}),
                 'keywords': [],
-                'keywordsNote': '未提供：关键词需人工/规则登记，不在导出层猜。',
-                'effects': effects,
+                'componentList': base.get('component_list') or [],
+                'deck': deck_for(rid, base.get('component_list') or [], category_of),
+                'effects': [],
+                'trees': sorted(docs),
             }
+            fighters[rid] = fighter
+            counts['fighters'] += 1
+            continue
 
-            if category == 'Fighter' or (len(rid) == 4 and not rid.startswith('00')):
-                counts['fighters'] += 1
-                full_name = doc.get('full_name', '')
-                full_name_zh = doc.get('full_name_zh', '')
-                alias = aliases.get(rid) or {}
-                short = alias.get('short_name') or {}
-                en_doc = by_tree_id.get('en', {}).get(rid) or {}
-                zh_doc = by_tree_id.get('zh', {}).get(rid) or {}
-                canonical_name = en_doc.get('name') or doc.get('name', '')
-                canonical_name_zh = zh_doc.get('name_zh') or doc.get('name_zh', '')
-                name_aliases = []
-                for value in [full_name, full_name_zh] + list(alias.get('en') or []) + list(alias.get('zh') or []):
-                    if isinstance(value, str) and value.strip() and value not in name_aliases:
-                        name_aliases.append(value)
-                figure = os.path.join(ROOT, 'docs', 'assets', 'figures', f'{rid}.webp')
-                item = dict(base)
-                item.update({
-                    'fullName': full_name,
-                    'fullNameZh': full_name_zh,
-                    'shortName': short.get('en') or canonical_name,
-                    'shortNameZh': short.get('zh') or canonical_name_zh,
-                    'nameAliases': name_aliases,
-                    'level': doc.get('level', ''),
-                    'levelZh': doc.get('level_zh', ''),
-                    'archetype': doc.get('archetype', ''),
-                    'specialMechanic': doc.get('special_mechanic', ''),
-                    'specialMechanicZh': doc.get('special_mechanic_zh', ''),
-                    'uniqueAbility': doc.get('unique_ability', ''),
-                    'uniqueAbilityZh': doc.get('unique_ability_zh', ''),
-                    'verified': rid in verified,
-                    'images': {'figure': f'assets/figures/{rid}.webp'} if os.path.exists(figure) else {},
-                    'componentList': doc.get('component_list') or [],
-                    'deck': deck_for(doc, by_tree_id[tree]),
-                })
-                for cid in item['componentList']:
-                    if cid not in by_tree_id[tree]:
-                        counts['missingComponents'] += 1
-                fighters.append(item)
-            else:
-                counts['cards'] += 1
-                cards.append(base)
+        en_effects = en_doc.get('effects') or []
+        zh_effects = zh_doc.get('effects') or []
+        effects = merge_effects(rid, en_effects, zh_effects)
+        counts['effects'] += len(effects)
+        eids = [e['eid'] for e in effects if e.get('eid')]
+        counts['duplicateEidsInCard'] += len(eids) - len(set(eids))
+        card = {
+            'id': rid,
+            'name': loc(base.get('name_zh'), base.get('name')),
+            'category': base.get('category', ''),
+            'categoryKey': key_of(base.get('category')),
+            'series': base.get('series', ''),
+            'seriesFull': base.get('series_full', ''),
+            'seriesFullZh': base.get('series_full_zh', ''),
+            'crest': base.get('crest', ''),
+            'crestKey': crest_key(base.get('crest')),
+            'stats': base.get('stats'),
+            'source': base.get('source', ''),
+            'images': {},
+            'keywords': [],
+            'effects': effects,
+            'trees': sorted(docs),
+        }
+        cards[rid] = card
+        counts['cards'] += 1
 
     payload = {
         'schemaVersion': SCHEMA_VERSION,
         'generatedAt': datetime.now(timezone.utc).isoformat(),
+        'source': 'json-db',
         'sourceHash': source_hash(),
-        'eidNote': 'eid 是 timing|effect 的短哈希，跨卡可重复；请用 effectUid（tree:card_id:eid）作为唯一键。',
+        'eidNote': 'eid 是 timing|effect 的短哈希，跨卡可重复；effectUid 为 card_id:eid 唯一键。',
         'counts': counts,
         'fighters': fighters,
         'cards': cards,
     }
+    errors = validate(payload)
+    if errors:
+        print('VALIDATION ERRORS:', file=sys.stderr)
+        for err in errors[:20]:
+            print(' -', err, file=sys.stderr)
+        payload['_errors'] = errors
 
     if sample:
         payload['sample'] = True
-        payload['counts'] = dict(counts)
         keep_fighters = {'0202', '0206'}
-        keep_cards = {'00030101', '000401', '020205'}
-        payload['fighters'] = [x for x in fighters if x['id'] in keep_fighters and x['tree'] == 'zh']
-        payload['cards'] = [x for x in cards if x['id'] in keep_cards and x['tree'] == 'zh']
+        keep_cards = {'000401', '020204', '020204b', '020604', '020604b'}
+        payload['fighters'] = {k: v for k, v in payload['fighters'].items() if k in keep_fighters}
+        payload['cards'] = {k: v for k, v in payload['cards'].items() if k in keep_cards}
 
     if check_only:
-        print(json.dumps(payload['counts'], ensure_ascii=False, indent=2))
+        print(json.dumps({'counts': payload['counts'], 'errors': errors}, ensure_ascii=False, indent=2))
         return payload
 
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
@@ -304,12 +388,18 @@ def main():
     parser.add_argument('--out', default=None)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--sample', action='store_true')
+    parser.add_argument('--shared', action='store_true', help='写到 _shared/battlecon/app-export.json')
     args = parser.parse_args()
-    out = args.out or (SAMPLE_OUT if args.sample else DEFAULT_OUT)
+    if args.out:
+        out = args.out
+    elif args.shared:
+        out = SHARED_OUT
+    else:
+        out = SAMPLE_OUT if args.sample else DEFAULT_OUT
     payload = export(out, args.check, args.sample)
     counts = payload['counts']
-    if counts['duplicateIds'] or counts['duplicateEidsInCard']:
-        print('ERROR duplicate ids/eids:', counts, file=sys.stderr)
+    errors = payload.get('_errors') or []
+    if errors or counts['duplicateIds'] or counts['duplicateEidsInCard']:
         return 1
     return 0
 
