@@ -361,6 +361,9 @@ main.collapsed #listwrap{display:none!important;}
 .sc-psdtxt.sc-vv{font-family:'BC Charlemagne',serif;font-weight:700}
 .sc-psdtxt.sc-ft{color:#fff;font-family:'Microsoft YaHei','SimHei','BC SourceSerifCN',sans-serif;font-weight:600;-webkit-text-stroke:.7px #2e2e2e;text-shadow:0 0 4px rgba(45,45,45,.95),0 0 4px rgba(45,45,45,.85)}
 .sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;line-height:1.05;background:#111;border-radius:6px}
+.sc-crest{filter:drop-shadow(4px 4px 5px rgba(0,0,0,.45))}
+.sc-crest.sc-crest-w{filter:brightness(1.9) saturate(.3) drop-shadow(4px 4px 5px rgba(0,0,0,.45))}
+.sc-wm-w{filter:saturate(0) brightness(.75);opacity:.42}
 .sc-flavor{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-style:italic;font-weight:500;font-size:74px;line-height:1.3;color:#2b2b2b;text-align:center;white-space:normal}
 .sc-effbox{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-weight:550;font-size:100.1px;line-height:1.34;color:#141414;text-align:center}
 .sc-effbox .t-r{color:#801212 !important}.sc-effbox .t-g{color:#024e15 !important}
@@ -1858,11 +1861,13 @@ function psdStackHtml(r, terms, zh, kind){
   const base = (kind==='base');
   const frame = base ? 'frame-right.png' : 'frame-full.png';
   const stripes = base ? 'base-stripes.png' : 'yellow-stripes.png';
-  const shape=(String(j.crest||'').match(/-([a-z0-9-]+)>/)||[])[1]||'';
+  const crestRaw=String(j.crest||'');
+  const shape=(crestRaw.match(/-([a-z0-9-]+)>/)||[])[1]||'';
+  const isWhiteStar=/white-star8/i.test(crestRaw), isGrayStar=/gray-star8/i.test(crestRaw);
   const WM_MAP={diamond:'tb-red',pentagon:'tb-orange',circle:'tb-blue',hexagon:'tb-yellow',
     'star8':'crest-star8','white-star8':'crest-white-star8','gray-star8':'crest-gray-star8',
     'star4':'crest-star4','star5':'crest-star5','moon':'crest-moon','tri-down':'crest-tri-down'};
-  const wm=WM_MAP[shape]||'tb-red';
+  const wm=(isWhiteStar||isGrayStar)?'crest-star8':(WM_MAP[shape]||'tb-red');
   let h='<div class="card sc-card" style="background:#0b0d12">';
   const L=(src,z,op)=>'<img class="sc-ly" src="'+src+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:'+z+(op?';opacity:'+op:'')+'">';
   if(window.__FIGS__ && window.__FIGS__.indexOf(fid)>=0){
@@ -1876,7 +1881,8 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/panel2.png?v=1', 3);
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
   h+=L('assets/style2/'+(base?'stat-l-val':'stat-r-valbg')+'.png?v=2', 5);
-  h+=L('assets/style2/'+wm+'.png?v=2', 6);
+  const wmCls=('sc-ly'+(wm==='crest-white-star8'||wm==='crest-gray-star8'?' sc-wm-w':''));
+  h+='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:6">';
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
   const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
   /* 眩晕免疫图标：卡面效果里出现「眩晕免疫」时叠上，招式卡用镜像 */
@@ -1942,10 +1948,11 @@ function psdStackHtml(r, terms, zh, kind){
   const CREST_IMG={diamond:'crest-red',pentagon:'crest-orange',circle:'crest-blue',hexagon:'crest-yellow',
     'star8':'crest-star8','white-star8':'crest-white-star8','gray-star8':'crest-gray-star8',
     'star4':'crest-star4','star5':'crest-star5','moon':'crest-moon','tri-down':'crest-tri-down'};
-  const cf=CREST_IMG[shape]||CREST_IMG[String(j.crest||'').replace(/^<|>$/g,'')];
+  const cf=(isWhiteStar||isGrayStar)?'crest-star8':CREST_IMG[shape];
   h+=L('assets/style2/'+frame+'?v=1', 20);
-  if(cf) h+=L('assets/style2/'+cf+'.png?v=1', 21);
-  if(cf && kind==='fin') h+='<img class="sc-ly" src="assets/style2/'+cf+'.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21;transform:scaleX(-1)">';
+  const crestCls='sc-ly sc-crest'+((isWhiteStar||isGrayStar)?' sc-crest-w':'');
+  if(cf) h+='<img class="'+crestCls+'" src="assets/style2/'+cf+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21">';
+  if(cf && kind==='fin') h+='<img class="'+crestCls+'" src="assets/style2/'+cf+'.png?v=2" alt="" style="left:0;top:0;width:100%;height:100%;z-index:21;transform:scaleX(-1)">';
   return h+'</div>';
 }
 function styleCardHtml(r, terms, zh, kind){
