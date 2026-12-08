@@ -25,8 +25,8 @@
    "eid": "e3a1d7f",
    "timing": "End",
    "condition": "",
-   "effect": "Return any Tactics set this beat to your hand",
-   "text": "<g-b>End:</g-b> Return any Tactics set this beat to your hand."
+   "effect": "Return any anted Tactics to your hand",
+   "text": "<g-b>End:</g-b> Return any anted Tactics to your hand."
   },
   {
    "eid": "ec1c529",

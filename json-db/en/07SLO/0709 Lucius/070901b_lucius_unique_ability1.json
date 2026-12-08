@@ -32,8 +32,8 @@
    "eid": "e203dd9",
    "timing": "End",
    "condition": "your attack hit",
-   "effect": "Activate a Shackle that was not deactivated during your ante this beat",
-   "text": "<g-b>End, your attack hit:</g-b> Activate a Shackle that was not deactivated during your ante this beat."
+   "effect": "Activate a Shackle that was not anted this beat",
+   "text": "<g-b>End, your attack hit:</g-b> Activate a Shackle that was not anted this beat."
   }
  ],
  "source": "Official Card (TTS Mod)"

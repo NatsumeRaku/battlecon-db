@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Both Unique Bases begin in your hand. The Geas Pile is empty",
-   "text": "<b>初始设置：</b>两个专属招式起手置于你手中。<i-sb>缚约区</i-sb>为空。"
+   "text": "<b>初始设置：</b>两个独有招式起手置于你手中。<i-sb>缚约区</i-sb>为空。"
   },
   {
    "eid": "ee63c43",

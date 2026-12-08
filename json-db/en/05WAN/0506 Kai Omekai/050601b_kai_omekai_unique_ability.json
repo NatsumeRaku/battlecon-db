@@ -18,15 +18,15 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Select a Function secretly, then the opponent must guess its name. If the opponent is correct, Kai is Perplexed. Otherwise, activate the Function",
-   "text": "<o-b>Ante:</o-b> Select a Function secretly, then the opponent must guess its name. If the opponent is correct, Kai is Perplexed. Otherwise, activate the Function.",
+   "text": "<o-b>Ante:</o-b> Select a <i-sb>Function</i-sb> secretly, then the opponent must guess its name. If the opponent is correct, Kai is <i-sb>Perplexed</i-sb>. Otherwise, activate the <i-sb>Function</i-sb>.",
    "background": "Orange Bar"
   },
   {
    "eid": "e1680bc",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "The moment you become Perplexed, gain -1 Priority to yourself for each active Function, then deactivate all Functions. You may not use your unique ability's Ante",
-   "text": "<b>Perplexed:</b> The moment you become Perplexed, gain <i-sb>-1 Priority</i-sb> to yourself for each active Function, then deactivate all Functions. You may not use your unique ability's Ante."
+   "effect": "Perplexed: -1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat",
+   "text": "<i-sb>Perplexed</i-sb>: <i-sb>-1 Priority</i-sb> for each active <i-sb>Function</i-sb>, then deactivate all <i-sb>Functions</i-sb>. You may not ante more <i-sb>Functions</i-sb> this beat."
   },
   {
    "eid": "e36e310",

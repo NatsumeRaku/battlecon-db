@@ -1112,12 +1112,12 @@
   "070401b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0704 Dolores Malephaise/070401b_dolores_malephaise_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[eeef18f].text/effect（旧版/错文）；en/zh 选项重复；zh efed2e5 漏 `·`",
-   "notes": "卡面 End 段只有两条 bullet：`• Regain 1 Force.` / `• Spend 3 Force to regain your Wings.`；en `eeef18f` 却写 `· Regain 1 Force. · Trash 3 Force. If you do, regain your Wings.`——第二句规则与卡面不同（Spend→Trash、少了“支付 3 能量”），且 `· Regain 1 Forc",
-   "fixed": false
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 End 段只有两条 bullet：`• Regain 1 Force.` / `• Spend 3 Force to regain your Wings.`；en `eeef18f` 却写 `· Regain 1 Force. · Trash 3 Force. If you",
+   "fixed": true
   },
   "070501b": {
    "date": "2026-12-09",
@@ -1162,22 +1162,22 @@
   "070901b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0709 Lucius/070901b_lucius_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en e203dd9.text/effect（`anted`）；en/zh `Shackle(s)`/`Bind` 缺 `<i-sb>`",
-   "notes": "卡面 `End, your attack hit: Activate a Shackle that was not anted this beat.`；en 写成 `that was not deactivated during your ante this beat`，把 `anted` 改写成“本次投注中被停用”，语义偏移；zh「本回合未投注的灵铐」与卡面一致。另卡面 `Shackle(s)`、`Bind` 均斜半粗，en/zh 裸",
-   "fixed": false
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 `End, your attack hit: Activate a Shackle that was not anted this beat.`；en 写成 `that was not deactivated during your ante this beat`，把 `a",
+   "fixed": true
   },
   "071001b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0710 Merjoram Alexian/071001b_merjoram_alexian_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en e3a1d7f.text/effect（`anted`）；en/zh `Tactics` 缺 `<i-sb>`",
-   "notes": "卡面 `End: Return any anted Tactics to your hand.`；en 写成 `Return any Tactics set this beat to your hand.`，把 `anted` 改写成 `set this beat`；zh「已投注的战术牌」与卡面一致，且 zh `effect` 字段本身写的就是 `Return any anted Tactics to your hand`，可证 en ",
-   "fixed": false
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 `End: Return any anted Tactics to your hand.`；en 写成 `Return any Tactics set this beat to your hand.`，把 `anted` 改写成 `set this beat`；zh「已投注",
+   "fixed": true
   },
   "071101b": {
    "date": "2026-12-09",
@@ -1217,6 +1217,126 @@
    "zhStatus": "ok",
    "fields": "en/zh `Weapon(s)` 缺 `<i-sb>`",
    "notes": "卡面 `Setup: Select one Weapon and activate it. The rest are inactive.`、`When you are stunned, trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat).` 中 Weapon(s) 均斜半粗；en/zh 裸词（同斗士 07140",
+   "fixed": false
+  },
+  "050301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0503 Dajiin Nidala/050301b_dajiin_nidala_unique_ability.png",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0].text（漏 `<i-sb>`）；en mechanic_summary（批外）",
+   "notes": "卡面 `Setup: All Wishes are Active. Dajiin is Empowered.`；`Wishes`、`Empowered` 为斜半粗，`Active` 为纯斜体（可不标）。DB 全裸词；同角色 050311/050311b 已写 `<i-sb>Wishes</i-sb>`、`<i-sb>Empowered</i-sb>`（zh 愿望/强化）。卡名、category、stats、时点、标点均符。",
+   "fixed": false
+  },
+  "050401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0504 Feylana Chorgitz/050401b_feylana_chorgitz_unique_ability.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "zh effects[0].text（术语）；en/zh effects[1] timing/condition（低优先）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面五段与 en 逐字一致：`Setup: Both Unique Bases begin in your hand.`（`Unique Bases` 正体，不套标签）、`Limited Ante: Put a Base...`、`Conviction: ...contains ",
+   "fixed": true
+  },
+  "050501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0505 John Strong Stevenson/050501b_john_strong_stevenson_unique_ability.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[1].text / effect（动词）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 `Limited Ante: Use a Stoneskin to give yourself or the Opponent Armor 2 and \"When this fighter...`；en 写 `Spend a Stoneskin`，zh 已写「使用 …」与卡",
+   "fixed": true
+  },
+  "050601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0506 Kai Omekai/050601b_kai_omekai_unique_ability.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[2].text（整段旧版）；effects[0..3]（Function/Perplexed 漏 `<i-sb>`）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 Perplexed 段为 `-1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat.`；DB 是旧版 `Th",
+   "fixed": true
+  },
+  "050701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0507 Kora Sev Traxae/050701b_kora_sev_traxae_unique_ability.png",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[1].text（橙粗前缀）；zh effects[1]/[2]（供给区）",
+   "notes": "卡面 `[Opponent] Limited Ante:` 为橙色粗体（放大取色为橙），DB 无标签；`Style` 卡面正体，不套标签（已放大复核）。该段卡面为橙底，effects[1] 无 `background`。zh「补给区」两处与对照表行212「供给区」冲突。timing 记 `Ongoing`，与同型 050311 的 `Ante (Limited)` 不同，属口径待裁。",
+   "fixed": false
+  },
+  "050801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0508 Rin/050801b_rin_unique_ability2.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: All Frost is depleted.`、`Damage: Regain 2 Frost.`、`End, did not hit the Opponent: Deplete 1 Frost.` 与 en 逐字一致；`<r-b>`/`<g-b>`、`2 Frost`/`1 Frost` 标签符；zh 镜像（DEV 官方中文，不重译）。",
+   "fixed": false
+  },
+  "050901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0509 Ser Vekyl Vordos/050901b_ser_vekyl_vordos_unique_ability.png",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "zh effects[0].text（术语）",
+   "notes": "卡面三段与 en 逐字一致，`1 Wisp` 计数物标签、`Chip 1` 粗体、`<o-b>`/`<g-b>` 均符。zh 仅「置于你的补给区」用「补给区」，对照表行212 为「供给区」。",
+   "fixed": false
+  },
+  "051001b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0510 Wendy Thrystle/051001b_wendy_thrystle_unique_ability.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0].text（区域名）；effects[1]/[2]（Target 漏 `<i-sb>`）；zh 区域术语",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 `Place Target C in your Depletion Area. It can be placed only by the effect of your Finisher.`；DB 写 `in your supply`（zh 供应区）。Depletion Ar",
+   "fixed": true
+  },
+  "060101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/06DEX/0601 Borneo/060101_borneo_unique_ability_oddly_familiar.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）；batch image 字段",
+   "notes": "batch `image` 为空，实际图存在（360×504），已据此核验。卡面 `Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.` 与 en 逐字一致；`Unique Bases`/`Standard Bases` 卡面正体，不套标签。zh 镜像，术语「独有招式/普通招式」正确。mechanic_summary 与卡面 descr",
+   "fixed": false
+  },
+  "060201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/06DEX/0602 Juto/060201_juto_unique_ability_strangely_familiar.png",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）；batch image 字段",
+   "notes": "batch `image` 为空，实际图存在（360×504），已据此核验。卡面 `Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.` 与 en 逐字一致；`Unique Bases`/`Standard Bases` 正体。zh 镜像。mechanic_summary 的 `War of Indines` 与卡面 descripti",
+   "fixed": false
+  },
+  "070101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0701 Anath Adrasteia/070101b_anath_adrasteia_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0..2].text（Aspects 漏 `<i-sb>`）",
+   "notes": "卡面 Setup/Recycle/Ongoing 三段文字与 en 逐字一致（`Recycle:` 黑粗，符 2026-12-08 口径）；但 `Aspects`/`Aspect` 卡面为斜半粗，DB 全部裸词，zh「面相」同。卡名、category、stats、时点、标点符。",
+   "fixed": false
+  },
+  "070201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/07SLO/0702 Andrus Dochartaigh/070201b_andrus_dochartaigh_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[2].text（引句 `Hit:` 漏红粗）",
+   "notes": "卡面两条 bullet 的 `Rimehazard:`/`Demonclaw:` 为粗体正体（按 2026-12-02「配件名一律 `<i-sb>`」口径保留现状）；`+0~1 Range`/`+2 Power`/`+1 Priority` 标签符。引句 `Hit:` 卡面为红色粗体（放大截图明显红），DB 两处均裸词，zh 同。其余 Setup/Ante/Recycle 逐字符。",
    "fixed": false
   }
  }

@@ -25,8 +25,8 @@
    "eid": "eeef18f",
    "timing": "End",
    "condition": "Wings Depleted, Choose One",
-   "effect": "End, Wings Depleted, Choose One: · Regain 1 Force. · Trash 3 Force. If you do, regain your Wings",
-   "text": "<g-b>End, Wings Depleted, Choose One:</g-b> · Regain 1 Force. · Trash 3 Force. If you do, regain your <i-sb>Wings</i-sb>."
+   "effect": "End, Wings Depleted, Choose One",
+   "text": "<g-b>End, Wings Depleted, Choose One:</g-b>"
   },
   {
    "eid": "e65aae1",
@@ -40,7 +40,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Spend 3 Force to regain your Wings",
-   "text": "Spend 3 Force to regain your <i-sb>Wings</i-sb>."
+   "text": "· Spend 3 Force to regain your <i-sb>Wings</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -10,8 +10,8 @@
    "eid": "ee4577c",
    "timing": "Setup",
    "condition": "",
-   "effect": "Place Target A on the center of the arena. Place Target B on the far edge of the arena (behind the Opponent). Place Target C in your supply. It can be placed only by the effect of your Finisher",
-   "text": "<b>Setup:</b> Place <i-sb>Target A</i-sb> on the center of the arena. Place <i-sb>Target B</i-sb> on the far edge of the arena <i>(behind the Opponent)</i>. Place <i-sb>Target C</i-sb> in your supply. It can be placed only by the effect of your Finisher."
+   "effect": "Place Target A on the center of the arena. Place Target B on the far edge of the arena (behind the Opponent). Place Target C in your Depletion Area. It can be placed only by the effect of your Finisher",
+   "text": "<b>Setup:</b> Place <i-sb>Target A</i-sb> on the center of the arena. Place <i-sb>Target B</i-sb> on the far edge of the arena <i>(behind the Opponent)</i>. Place <i-sb>Target C</i-sb> in your Depletion Area. It can be placed only by the effect of your Finisher."
   },
   {
    "eid": "e42436f",

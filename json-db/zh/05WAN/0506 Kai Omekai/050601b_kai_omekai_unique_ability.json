@@ -20,15 +20,15 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Select a Function secretly, then the opponent must guess its name. If the opponent is correct, Kai is Perplexed. Otherwise, activate the Function",
-   "text": "<o-b>投注：</o-b>秘密选择 1 张功能牌，然后对手必须猜测其名称。若对手猜中，凯陷入困惑。否则，激活该功能牌。",
+   "text": "<o-b>投注：</o-b>秘密选择 1 张<i-sb>功能牌</i-sb>，然后对手必须猜测其名称。若对手猜中，凯陷入<i-sb>困惑</i-sb>。否则，激活该<i-sb>功能牌</i-sb>。",
    "background": "Orange Bar"
   },
   {
    "eid": "e1680bc",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "The moment you become Perplexed, gain -1 Priority to yourself for each active Function, then deactivate all Functions. You may not use your unique ability's Ante",
-   "text": "<b>困惑：</b>当你陷入困惑时，每有 1 张激活的功能牌，你获得 <i-sb>-1 速度</i-sb>，然后停用所有功能牌。你不能使用专属能力的投注。"
+   "effect": "Perplexed: -1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat",
+   "text": "<i-sb>困惑</i-sb>：每有 1 张激活的<i-sb>功能牌</i-sb>，你获得 <i-sb>-1 速度</i-sb>，然后停用所有<i-sb>功能牌</i-sb>。本回合你不能投注更多<i-sb>功能牌</i-sb>。"
   },
   {
    "eid": "e36e310",
