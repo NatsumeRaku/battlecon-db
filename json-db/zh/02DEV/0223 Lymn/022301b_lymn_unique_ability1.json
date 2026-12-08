@@ -6,14 +6,14 @@
  "series": "DEV",
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
- "mechanic_summary": "Lymn has a value called Disparity, which is represented as △. As Disparity changes, Lymn's attacks take on new properties.",
+ "mechanic_summary": "Lymn has a value called Disparity, which is represented as Δ. As Disparity changes, Lymn's attacks take on new properties.",
  "effects": [
   {
    "eid": "e85f371",
    "timing": "When",
    "condition": "先手玩家已确定",
-   "effect": "Your △ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero)",
-   "text": "<p-b>当</p-b>先手玩家被确定时，你的 △ 变为你的速度与对手速度之差<i>（差值不为零时恒为正）</i>。",
+   "effect": "Your Δ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero)",
+   "text": "<p-b>当</p-b>先手玩家被确定时，你的 Δ 变为你的速度与对手速度之差<i>（差值不为零时恒为正）</i>。",
    "background": "Gray Bar"
   },
   {

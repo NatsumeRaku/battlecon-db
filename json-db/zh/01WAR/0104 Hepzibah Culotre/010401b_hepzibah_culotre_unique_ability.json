@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "5 inactive Pacts",
-   "text": "<b>初始设置：</b>你拥有 5 个未激活的契约。"
+   "text": "<b>初始设置：</b>你拥有 5 个未激活的<i-sb>契约</i-sb>。"
   },
   {
    "eid": "e6e48c6",
@@ -28,7 +28,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Deactivate all Pacts",
-   "text": "<b>循环：</b>停用所有契约。"
+   "text": "<b>循环：</b>停用所有<i-sb>契约</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

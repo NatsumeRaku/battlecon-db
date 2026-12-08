@@ -17,8 +17,8 @@
    "eid": "e659047",
    "timing": "Ante (Limited)",
    "condition": "",
-   "effect": "Use Insight (Reveal: Cause a Clash. +2 Power if you could not)",
-   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Insight</i-sb> <i>(<gy-b>Reveal:</gy-b> Cause a Clash. <i-sb>+2 Power</i-sb> if you could not)</i>.",
+   "effect": "Use Insight (Cause a Clash. +2 Power if you could not)",
+   "text": "<o-b>Limited Ante:</o-b> Use <i-sb>Insight</i-sb> <i>(Cause a Clash. <i-sb>+2 Power</i-sb> if you could not)</i>.",
    "background": "Orange Bar"
   },
   {

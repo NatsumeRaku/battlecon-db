@@ -27,7 +27,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place 1-2 Gel into different spaces between you and the Opponent for +0~1 Range each",
-   "text": "<o-b>限定投注：</o-b>在你与对手之间的不同格放置 1-<i-sb>2 凝胶</i-sb>，每放置 1 个就<i-sb>+0~1 距离</i-sb>。",
+   "text": "<o-b>限定投注：</o-b>在你与对手之间的不同格放置 <i-sb>1-2 凝胶</i-sb>，每放置 1 个就<i-sb>+0~1 距离</i-sb>。",
    "background": "Orange Bar"
   },
   {

@@ -44,8 +44,9 @@
   2. `effects[].text` 文字、bold、标签
   3. `stats`（UA 一般无 stats；有则核对）
   4. `name` / `name_zh` / `title` 与卡图
-- 登记：`en核验状态.json` 加 `checked`，`kind=UA`（或 notes 标 UA）；有疑点写 `enNeedsFix`。
-- 批量：按系列/斗士分 6–8 张一小组；每批 commit 一次（不改卡面语义时只记台账）。
+- 登记：`en核验状态.json` 的 `ua` 段（按 id 索引）；有疑点写 `verdict=needs-fix`。
+- 批量：每批 12 张，报告写 `_plans/ua-audit/batch-NN-report.md`。
+- 2026-12-09 进度：batch 01–04 已完成，48/97 登记（ok 28 / needs-fix 12 / uncertain 2 / locked 6）；11 张已修（台账行 608）。
 - zh 同步：非 DEV 按 en 镜像；DEV 只照实卡；锁定斗士先报告。
 
 ## 4. 阶段 3：疑点卡（启发式 + 目视）

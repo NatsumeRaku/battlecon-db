@@ -4,14 +4,14 @@
  "category": "Unique Ability",
  "series": "DEV",
  "series_full": "Devastation of Indines",
- "mechanic_summary": "Lymn has a value called Disparity, which is represented as △. As Disparity changes, Lymn's attacks take on new properties.",
+ "mechanic_summary": "Lymn has a value called Disparity, which is represented as Δ. As Disparity changes, Lymn's attacks take on new properties.",
  "effects": [
   {
    "eid": "e85f371",
    "timing": "When",
    "condition": "Active Player is determined",
-   "effect": "Your △ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero)",
-   "text": "<p-b>When</p-b> Active Player is determined, your △ becomes the difference between your Priority and the Opponent's Priority <i>(Disparity is always positive if it is not zero)</i>.",
+   "effect": "Your Δ becomes the difference between your Priority and the Opponent's Priority (Disparity is always positive if it is not zero)",
+   "text": "<p-b>When</p-b> Active Player is determined, your Δ becomes the difference between your Priority and the Opponent's Priority <i>(Disparity is always positive if it is not zero)</i>.",
    "background": "Gray Bar"
   },
   {

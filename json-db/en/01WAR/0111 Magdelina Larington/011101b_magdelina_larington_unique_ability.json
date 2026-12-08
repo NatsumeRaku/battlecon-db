@@ -17,8 +17,8 @@
    "eid": "e11b54d",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Level Up: Level Up by activating g the next Level in sequence (o → 1 > 2 →3 > 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one",
-   "text": "Level Up: Level Up by activating g the next Level in sequence <i>(o → 1 > 2 →3 > 4 → 5)</i>. Only one Level can be active at a time. Deactivate any older Level when activating a new one."
+   "effect": "Level Up: Level Up by activating the next Level in sequence (0 → 1 → 2 →3 → 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one",
+   "text": "Level Up: Level Up by activating the next Level in sequence <i>(0 → 1 → 2 →3 → 4 → 5)</i>. Only one Level can be active at a time. Deactivate any older Level when activating a new one."
   },
   {
    "eid": "e6ab770",

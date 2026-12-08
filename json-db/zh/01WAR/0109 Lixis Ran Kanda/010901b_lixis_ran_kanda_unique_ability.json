@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Virus is inactive",
-   "text": "<b>初始设置：</b>病毒处于未激活状态。"
+   "text": "<b>初始设置：</b><i-sb>病毒</i-sb>处于未激活状态。"
   },
   {
    "eid": "eb8223d",

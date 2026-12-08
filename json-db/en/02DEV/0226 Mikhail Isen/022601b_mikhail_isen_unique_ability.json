@@ -25,8 +25,8 @@
    "eid": "e728324",
    "timing": "Reveal",
    "condition": "no Seal anted",
-   "effect": "If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)",
-   "text": "<gy-b>Reveal, no Seal Used:</gy-b> If you revealed a Style other than 'Switch, your Style is negated <i>(stat modifiers are considered +0 and effects do not trigger)</i>."
+   "effect": "If you revealed a Style other than 'Switch', your Style is negated (stat modifiers are considered +0 and effects do not trigger)",
+   "text": "<gy-b>Reveal, no Seal Used:</gy-b> If you revealed a Style other than 'Switch', your Style is negated <i>(stat modifiers are considered +0 and effects do not trigger)</i>."
   },
   {
    "eid": "e2f6b14",

@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "5 inactive Pacts",
-   "text": "<b>Setup:</b> You have 5 inactive Pacts."
+   "text": "<b>Setup:</b> You have 5 inactive <i-sb>Pacts</i-sb>."
   },
   {
    "eid": "e6e48c6",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend 1 life to activate a Pact",
-   "text": "<o-b>Ante:</o-b> Spend 1 life to activate a Pact.",
+   "text": "<o-b>Ante:</o-b> Spend 1 life to activate a <i-sb>Pact</i-sb>.",
    "background": "Orange Bar"
   },
   {
@@ -26,7 +26,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Deactivate all Pacts",
-   "text": "<b>Recycle:</b> Deactivate all Pacts."
+   "text": "<b>Recycle:</b> Deactivate all <i-sb>Pacts</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

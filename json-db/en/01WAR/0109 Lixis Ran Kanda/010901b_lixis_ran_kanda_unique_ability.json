@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Virus is inactive",
-   "text": "<b>Setup:</b> Virus is inactive."
+   "text": "<b>Setup:</b> <i-sb>Virus</i-sb> is inactive."
   },
   {
    "eid": "eb8223d",

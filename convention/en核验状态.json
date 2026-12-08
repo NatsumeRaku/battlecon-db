@@ -377,5 +377,487 @@
    "zhStatus": "ok",
    "notes": "Armor 1 常规；You cannot be Pushed or Pulled. 加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
   }
+ },
+ "ua": {
+  "010101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0101 Cadenza/010101b_cadenza_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / timing / bold / 标点 / 数值 / zh 镜像",
+   "notes": "卡面 `Setup:` 黑粗、`Limited Ante:` 橙粗、`Whenever` 紫粗；`3 Shields`、`+99 Guard`、`(to gain Stun Immunity)` 与 JSON 逐字一致，括注内 `Stun Immunity` 降级 `<i-sb>` 符合规范；zh 三个前缀与标签齐全。",
+   "fixed": false
+  },
+  "010201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0102 Cherri Seneca/010201b_cherri_seneca_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[1].text（多出时点前缀）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面为 `Limited Ante: Use Insight (Cause a Clash. +2 Power if you could not).`，**没有** `Reveal:`；en 多出 `<gy-b>Reveal:</gy-b>`（疑从洞察指示物卡面 `REVEAL: CLASH, +2 POWER IF ",
+   "fixed": true
+  },
+  "010301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0103 Demitras Denigrande/010301b_demitras_denigrande_unique_ability.jpg",
+   "verdict": "uncertain",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "effects[3] 时点色（Reveal）",
+   "notes": "文本逐字对齐（Setup / Limited Ante / When / Reveal / Hit 五段齐全）。但卡面 `Reveal:` 与 `Setup:` 同为纯黑（取色 (0,0,0)），JSON 用 `<gy-b>Reveal:</gy-b>`；同现象见 0115（全库 UA 均按 gy-b 写）。zh 多项「渐强 就」多一个空格。",
+   "fixed": false
+  },
+  "010401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0104 Hepzibah Culotre/010401b_hepzibah_culotre_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "bold/italic 标签（en 与 zh 不一致）",
+   "notes": "2026-12-09 已按卡图修复并复核。三行文本、`Setup` 黑粗、`Ante:` 橙粗、`Recycle:` 黑粗全部正确；卡面 `Pacts` / `Pact` 为斜体，en 全裸；zh 只在投注条给 `<i-sb>契约</i-sb>`，其余两处裸 → en/zh 及 zh 内部均不统一。",
+   "fixed": true
+  },
+  "010501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0105 Hikaru Sorayama/010501b_hikaru_sorayama_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "effects[2] 列表格式",
+   "notes": "四条效果数值/文字全对。卡面为 `•` 分行、行末无句号；JSON 压平成 `·` 并把 Power/Range 后加句号、土/风前缺 `·`（全库同类压平写法见 0113/0116）；`Armor 3` 卡面为斜体、JSON `<b>`（按全库护甲关键词规范保留）。zh 与 en 完全同构。",
+   "fixed": false
+  },
+  "010601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0106 Kallistar Flarechild/010601b_kallistar_flarechild_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "全部",
+   "notes": "卡面仅 `Setup: You are Human.`；en/zh 各一条，时点、黑粗、句号一致。",
+   "fixed": false
+  },
+  "010701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0107 Kehrolyn Ross/010701b_kehrolyn_ross_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "全部",
+   "notes": "两段（Setup / Recycle）逐字对齐；`Recycle:` 黑粗、括注 `<i>` 闭合、`Morph`/`Stable` 斜半粗均正确；zh 镜像。",
+   "fixed": false
+  },
+  "010801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0108 Khadath Ahemusei/010801b_khadath_ahemusei_unique_ability_gate_trap.jpg",
+   "verdict": "uncertain",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "effects[2]、[3] 时点色（Reveal）",
+   "notes": "四段文本、`Gate` 斜半粗、`Whenever` 紫粗、条件与 +3/+1 Priority 全对。两条 `Reveal, …:` 卡面为黑粗（字芯取色 ≈(21,21,21)），JSON 用 `<gy-b>`；zh 同样用 `<gy-b>`。",
+   "fixed": false
+  },
+  "010901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0109 Lixis Ran Kanda/010901b_lixis_ran_kanda_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[0].text（组件名缺标签）",
+   "notes": "2026-12-09 已按卡图修复并复核。文本、`Hit:` 红粗、括注斜体与句号全对；但卡面 `Virus` 为斜体，en 写成裸词 `Virus is inactive.`。同角色 010904 已写 `<i-sb>Virus</i-sb>`，属同库不统一。zh 亦为裸「病毒」。",
+   "fixed": true
+  },
+  "011001b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0110 Luc von Gott/011001b_luc_von_gott_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[2].text（重复条款 + 措辞不符）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 `Reveal, 1–2 Time anted: +1 Priority.` 只有一句；en e5700d3 在后面又塞入 `\\",
+   "fixed": true
+  },
+  "011101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0111 Magdelina Larington/011101b_magdelina_larington_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[1].text（错字 + 符号损坏）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 `Level Up: Level Up by activating the next Level in sequence (0 → 1 → 2 →3 → 4 → 5). Only one Level can be active at a time. Deactivate any older Level when ",
+   "fixed": true
+  },
+  "011201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0112 Regicide Heketch/011201b_regicide_heketch_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "全部",
+   "notes": "三段逐字对齐；`End, Range 3+:` 绿粗、`Limited Ante` 橙粗、括注与 `(+3 Priority. …)` 句号位置正确。zh 的 `你拥有<i-sb>影步</i-sb>`、`回收<i-sb>影步</i-sb>` 少空格，属中文排版差异。",
+   "fixed": false
+  },
+  "011301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0113 Rukyuk Amberdeen/011301b_rukyuk_amberdeen_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[1].text（e21750b：Ammo 漏斜半粗、Longshot 标签切分、Impact 的 Hit 漏红粗）；en effects[2].text（ece9d14：`Used`≠卡面 `anted`）",
+   "notes": "卡面 `Limited Ante: Use an Ammo.`（`Ammo` 斜半粗）、`Longshot: -1~+1 Range`（整段斜半粗，`~` 前后无空格）、`Impact: Hit: Push 2.`（`Hit:` 红粗）、`Before, Ammo not anted:`。en 写成裸词 `Ammo`、`-1~ <i-sb>+1 Range</i-sb>`、`Impact: Hit:`、`Ammo not Used`；z",
+   "fixed": false
+  },
+  "011401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0114 Sagas Seities/011401b_sagas_seities_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / timing / bold / 标点 / 数值 / zh 镜像",
+   "notes": "卡面三段逐字一致：`Setup: You have Mirror.`、`Limited Ante: Use Mirror (...)`、`End, ... Base:`；`Limited Ante:` 橙粗、`End,...:` 绿粗、`Mirror` 斜半粗（含括注内）均正确；zh `镜`/`结束`/`限定投注` 镜像。",
+   "fixed": false
+  },
+  "011501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0115 Seth Cremmul/011501b_seth_cremmul_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[1].text（eaf5437：`Foresight:` 漏黑粗、句末 `Foresight/预知` 漏斜半粗）；effects[2].text（前缀两色，口径待裁）",
+   "notes": "卡面 `Foresight:` 为黑粗罗马体，句末 `you have Foresight.` 为斜半粗；en/zh 均裸词。卡面 `Reveal,` 为深灰粗、`Foresight:` 为黑斜粗（取色 ~(53,52,50) vs (0,0,0)），现整段套 `<gy-b>`；与 batch-01 的 0103/0108 属同一「UA Reveal 色」口径问题。",
+   "fixed": false
+  },
+  "011601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0116 Tatsumi Nuoc Juto/011601b_tatsumi_nuoc_juto_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / timing / bold / 数值 / zh 镜像",
+   "notes": "四段全对：`+0~1 Range`、`+1 Power`、`Armor 3`、`+4 Guard`、`+1 Priority`；`When` 紫粗、`Juto/朱托` 斜半粗、多人括注 `<i>` 闭合；zh 镜像。`·` 分组与卡面 4 个 bullet 不完全对应，属全库压平写法（同 0113），不判错。",
+   "fixed": false
+  },
+  "011701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0117 Vanaah Kalmor/011701b_vanaah_kalmor_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / timing / bold / 数值 / zh 镜像",
+   "notes": "`Setup: You have Divinity.`、`Limited Ante: Use Divinity (+2 Power, +2 Priority).`、`Recycle: ...` 三段逐字一致；`Recycle:` 黑粗（符合 2026-12-08 口径）、`Divinity/神性` 斜半粗、`+2/+2` 数值正确；zh 镜像。",
+   "fixed": false
+  },
+  "011801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0118 Zaamassal Kett/011801b_zaamassal_kett_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0].text（e0a9b73）、[1].text（e3c0b68）：`Tranquil/平静` 漏斜半粗",
+   "notes": "卡面 `You are Tranquil (other Paradigms remain inactive).` 与 `become Tranquil.` 中 `Tranquil` 均为斜半粗；en/zh 裸词。同段 `Gate/门径` 已入 `<i-sb>`，说明是漏标而非有意留白；`Paradigms` 在 `<i>` 括注内，可不另标。",
+   "fixed": false
+  },
+  "020101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0201 Adjenna Callista/020101b_adjenna_callista_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / timing / bold / 数值 / zh 镜像",
+   "notes": "`Setup: All Petrify is depleted.`、`Ante: Spend 6 Petrify to eliminate the Opponent.`、`Recycle, Range 1, you are not stunned: Regain a Petrify.` 与 en 逐字一致；`Ante:` 橙粗、`Recycle...` 黑粗、`6 Petrify/Petrify` 斜半粗；zh `6 晶化`/`1 晶化",
+   "fixed": false
+  },
+  "020201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0202 Alexian XXXVII/020201b_alexian_xxxvii_unique_ability.jpg",
+   "verdict": "locked",
+   "locked": true,
+   "zhStatus": "locked",
+   "fields": "en effects[1].text（[Opponent] Ante 漏橙粗）；zh 已标",
+   "notes": "**locked，仅报告。** 卡面 `[Opponent] Ante:` 为橙色粗体；en 写作纯文本 `[Opponent] Ante:`，zh 已有 `<o-b>【对手】投注：</o-b>`。其余 Setup（`1 Chivalry`/消耗其余）、`Hit: Regain a Chivalry.`、数值 +1/+1 均符。",
+   "fixed": false
+  },
+  "020301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0203 Arec Russel Zane/020301b_arec_russel_zane_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0].text（`Influences/影响` 漏斜半粗）；effects[1].text（`Influence`×2、`Styles`、`Bases` 漏斜半粗；`Start/Before/After/Hit/Damage` 5 个时点词漏粗）",
+   "notes": "卡面 `You have all Influences.`、`Use an Influence.`、`It affects Styles and Bases ...`、`The used Influence ...` 中关键名词均为斜半粗；`Start` 绿粗、`Before/After` 蓝粗、`Hit/Damage` 红粗（取色确认），en/zh 全部裸词。`Fear/Hesitation/Mercy/Determination` ",
+   "fixed": false
+  },
+  "020401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0204 Aria/020401b_aria_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0].text（e818ae5：`Droid/Droids`、`无人机` 漏斜半粗）；zh effects[2].condition（`磁控机甲`≠`磁控管`）；en/zh effects[3].condition（缺 `Turret/防卫塔` 条件）；effects[2].text（Reveal 色，口径待裁）",
+   "notes": "卡面 `Place a Droid Marker`（仅 `Droid` 斜半粗，`Marker` 正体）、`The remaining Droids are ...`（`Droids` 斜半粗）；en/zh 均裸词。zh effect[2].condition 写「对手在磁控机甲上或与其相邻」，正文与 020497 组件名均为「磁控管」。effect[3] 卡面 `Hit, Opponent on or adjacent to Turr",
+   "fixed": false
+  },
+  "020501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0205 Byron Krane/020501b_byron_krane_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / timing / bold / 数值 / zh 镜像",
+   "notes": "`Setup: You have a Mask for every 4 life ...`、`When you take damage, deplete a Mask.`、`Start: Your life becomes 3 times ... minimum of 1.` 与 en 逐字一致；`When` 紫粗、`Start:` 绿粗、`Mask/Masks` 斜半粗、4/3/1 数值正确；zh `假面`/`当`/`开始` 镜像。",
+   "fixed": false
+  },
+  "020601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0206 Cairngort Rexan/020601b_cairngort_rexan_unique_ability.jpg",
+   "verdict": "locked",
+   "locked": true,
+   "zhStatus": "locked",
+   "fields": "en/zh effects[1].text（`[Opponent] Ante:` / `【对手】投注：` 漏橙粗）",
+   "notes": "**locked，仅报告。** 卡面 `[Opponent] Ante:` 橙色粗体；en 纯文本，zh 也未套 `<o-b>`（与同批 0202 的 zh 不同）。其余 Setup（Curses 全消耗）、`When ... Chip 2`、`Recycle ...` 三段及数值全符；`Chip 2` 已 `<b>`。",
+   "fixed": false
+  },
+  "020701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0207 Cesar Grist/020701b_cesar_grist_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[3]（ed8b17f）；effects[0]",
+   "notes": "卡名/类别/时点/数值均符。卡面「1 Threat」「2 Threat」是两条独立项目（第 1 条行末无句点、第 2 条有），en 合并为一条，渲染成「…+2 Guard 2 Threat:…」；另卡面「Unkillable」为斜半粗，en/zh 未入 `<i-sb>`。",
+   "fixed": false
+  },
+  "020801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0208 Clinhyde Eight/020801b_clinhyde_eight_unique_ability5.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[0..2]；zh effects[1]",
+   "notes": "文本/数值/时点全符。卡面 `Stims`/`Stim`/`Rush`/`Sustain` 均斜半粗，en 全为纯文本（同角色 020804b 的 `Stims` 已入 `<i-sb>`）；zh「刺激剂」亦未标，且 `Rush` 作「充能」，与同角色 020811–020813 的「急涌」不一致。",
+   "fixed": false
+  },
+  "020901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0209 Clive Melmont/020901b_clive_melmont_unique_ability.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[0..2]；zh effects[0..2]",
+   "notes": "文本/时点/数值全符。卡面 `Modules`/`Module` 斜半粗，en 纯文本；zh「模块」纯文本（DEV，记录）。",
+   "fixed": false
+  },
+  "021101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0211 Eligor Larington/021101b_eligor_larington_unique_ability.jpg",
+   "verdict": "locked",
+   "locked": true,
+   "zhStatus": "locked",
+   "fields": "en effects[0..2]；zh effects[1]",
+   "notes": "卡名/Setup/Ante/Whenever、数值（2、+2、5）全符。仅 zh Ante「使用 <i-sb>1 报仇</i-sb>」比 en「Use a Vengeance」多「1」；其余镜像。",
+   "fixed": false
+  },
+  "021201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021201b_endrbyt_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[0]",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 Setup 从「Select 6 Styles…」开始，**没有**「You do not have Switch.」；en 多出该句，zh 与卡面一致。其余数值/时点符。",
+   "fixed": true
+  },
+  "021301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0213 Gar/021301b_gar_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "—",
+   "notes": "卡名/Setup/Whenever/数值符；`Unique Bases`/`Standard Bases`/`Path` 卡面为**纯斜体**（非斜半粗），未入 `<i-sb>` 正确；zh 镜像。",
+   "fixed": false
+  },
+  "021401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0214 Gaspar Geddon/021401b_gaspar_geddon_unique_ability1.jpg",
+   "verdict": "locked",
+   "locked": true,
+   "zhStatus": "locked",
+   "fields": "en effects[1]、[0]、[2]、[3]；zh effects[0]、[3]",
+   "notes": "卡面 Ante 为「Ante:」（非「Limited Ante」），en 的 timing `Ante (Limited)` 与文本 `Limited Ante:` 均不符，zh 文本作「投注：」与卡面一致；卡面 Reveal 前缀黑粗，en 用 `<gy-b>`；`Duplicated` 卡面斜半粗，en 未入 `<i-sb>`（zh 已标）；en Recycle 多「Clone becomes a marker instead of",
+   "fixed": false
+  },
+  "021501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0215 Gerard Matranga/021501b_gerard_matranga_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[0]、[1]；zh effects[0]、[1]",
+   "notes": "Gold 数值/时点符。卡面 `Mercenaries`/`Mercenary's`/`Gold Cost` 斜半粗，en 仅标 Gold，未标佣兵词；同角色 zh 021509 已标 `<i-sb>佣兵</i-sb>`，本卡 zh 纯文本。",
+   "fixed": false
+  },
+  "021701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0217 Iaxus the Shattered/021701b_iaxus_the_shattered_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[1]；effects[0]、[2]、[3]",
+   "notes": "正文/数值/End 绿粗符。卡面 Reveal 前缀为**黑粗**（采样 RGB≈1,0,0），en 用 `<gy-b>`，与同批 0214 Reveal 黑粗一致；`Plane`/`Planes`/`Rift` 卡面斜半粗，en/zh 均未入 `<i-sb>`。",
+   "fixed": false
+  },
+  "021801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0218 Joal Kalmor/021801b_joal_kalmor_unique_ability3.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[1]；effects[0]；zh effects[1]",
+   "notes": "正文/数值符。卡面定义行「Stockpile:」为斜半粗，en/zh 均为纯文本（en 连冒号一起无标签）；正文其余 Stockpile 出现处同样未标。",
+   "fixed": false
+  },
+  "021901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0219 Kaija Septie Salix/021901b_kaija_septie_salix_unique_ability1.jpg",
+   "verdict": "needs-fix",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "zh effects[2]",
+   "notes": "en 全符（含 `<b>Chip 1</b>`）；zh 循环行「削命 1」未加粗，与 en 及规范（削命词带数字整体入 `<b>`）不符；其余镜像。",
+   "fixed": false
+  },
+  "022001b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0220 Kaitlyn van Sorrel/022001b_kaitlyn_van_sorrel_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "—",
+   "notes": "卡名/Setup/Wormhole 定义/Whenever/After 全符；`After, Optional` 蓝粗且 `optional:true`；zh 镜像（含 `<b>护甲 1</b>`）。",
+   "fixed": false
+  },
+  "022101b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0221 Karin Brandtford/022101b_karin_brandtford_unique_ability_hunting_pack.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: Place Jager in the center of the arena.`、`End, Optional, you are not stunned: Shift Jager 1–2.` 与 en 逐字一致；zh 的 `<b>初始设置：</b>`、`<g-b>结束，可选，你未被眩晕：</g-b>` 镜像正确。卡面范围印 en dash，DB 统一写半角 `1-2`（与全库数值写法一致），不判错。",
+   "fixed": false
+  },
+  "022201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0222 Lesandra Machan/022201b_lesandra_machan_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[1].text / effect（Blood 规则表述）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面：`Blood: Your Blood is equal to the damage you dealt during this beat (it resets to 0 after Recycle).`；en 写成 `Blood: Each point of damage you deal provides +1",
+   "fixed": true
+  },
+  "022301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0223 Lymn/022301b_lymn_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en/zh effects[0]（Δ 符号）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面印希腊大写 Delta `Δ`（`your Δ becomes…`）；en/zh 均写 `△`（U+25B3 空心三角）。同角色其他卡（022305/022307/022308/022309）用 `Δ`（U+0394），本卡与它们不一致。其余文字、`<p-b>When</p-b>`、限定投注橙粗、`+1/-1 Pr",
+   "fixed": true
+  },
+  "022401b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0224 Malandrax Mecchi/022401b_malandrax_mecchi_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[2].text / effect（措辞 + 缺时点标签）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面：`Whenever the opponent fulfills the Trigger condition on a set Trap Card, reveal it and perform its Spring effect, then pick it up.`；en 写成 `When the Opponent",
+   "fixed": true
+  },
+  "022501b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0225 Marmelee Greyheart/022501b_marmelee_greyheart_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: You have 2 Concentration. Deplete all remaining Concentration.`、`When you are stunned, deplete 3 Concentration (or as much as possible, if you have less than 3).`、`Recycle: Regain a Concentration.` 与 en 逐字一致；`",
+   "fixed": false
+  },
+  "022601b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0226 Mikhail Isen/022601b_mikhail_isen_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[2].text / effect（引号）；zh 术语（待裁）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面：`…other than ‘Switch’, your Style is negated…`；en 为 `other than 'Switch, your Style is negated`，**缺右引号**，effect 字段同缺。其余 `Reveal, no Seal anted:` 灰粗、`End, dam",
+   "fixed": true
+  },
+  "022701b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0227 Neuromille Kei/022701b_neuromille_kei_unique_ability1.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "en effects[0]（多句）；en/zh effects[2]（标签切分）",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 Setup 只有一句 `Setup: All Gel is in your supply.`；en 多出第二句 `Placed Gel must come from your supply.`（zh 无此句），属增文。另卡面 `1–2 Gel` 整体为斜半粗，en/zh 写成 `1-<i-sb>2 Gel</i-",
+   "fixed": true
+  },
+  "022801b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0228 Oriana Vellopholetta/022801b_oriana_vellopholetta_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: Place 6 Magic in your supply, and the remaining 4 in depletion.`、`Limited Ante: Spend any amount of Magic and/or Force. Your Chaos is the amount spent.`、`Hit: Regain 2 Magic.` 三条逐字一致；Setup 黑粗、Limited Ante 橙粗、H",
+   "fixed": false
+  },
+  "022901b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0229 Ottavia Six/022901b_ottavia_six_unique_ability.jpg",
+   "verdict": "locked",
+   "locked": true,
+   "zhStatus": "locked",
+   "fields": "en effects[0]（Ante 措辞）；en/zh effects[2]（多 bold）",
+   "notes": "**locked，仅报告。** 卡面 Ante：`…Then you pass (if the Opponent passes, this ends the ante).`；en 写成 `If the Opponent's next ante is a pass, the Ante phase/step ends.`（少了「你过牌」，语义不同）；zh「然后你过牌（若对手也过牌，则投注结束）」与卡面一致。另卡面 `The opponent",
+   "fixed": false
+  },
+  "023001b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0230 Pendros Schalla/023001b_pendros_schalla_unique_ability.jpg",
+   "verdict": "locked",
+   "locked": true,
+   "zhStatus": "locked",
+   "fields": "en effects[0]（intro 重复）；effects[3]（增词）；en/zh 标签不一致",
+   "notes": "**locked，仅报告。** 卡面 Before：`Place an Environment in a space without another Environment.`；en 多 `face-down`，zh 多「1」且多「面朝下」。卡面斜体 intro 已被 mechanic_summary 完整收录，却又作为空时点 effect[0] 用不同措辞重述（distinct→different，`which he places f",
+   "fixed": false
+  },
+  "023201b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0232 Runika Zenanen/023201b_runika_zenanen_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: All Artifacts are active.`、`When you are hit, the opponent chooses an Artifact. Deactivate that Artifact.` 与 en 逐字一致；`<p-b>When</p-b>` 只包 When 本身，符合 2026-12-04 规范；zh 镜像。",
+   "fixed": false
+  },
+  "023301b": {
+   "date": "2026-12-09",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0233 Shekhtur Lenmorre/023301b_shekhtur_lenmorre_unique_ability.jpg",
+   "verdict": "ok",
+   "locked": false,
+   "zhStatus": "ok",
+   "fields": "name / category / stats / effects（en+zh）",
+   "notes": "卡面 `Setup: You have 3 Malice. Deplete all remaining Malice.`、`Ante: Use a Malice for +1 Priority.`、`Damage: Regain one Malice per damage dealt.` 三条逐字一致；`<o-b>Ante:</o-b>`、`<r-b>Damage:</r-b>` 正确；zh 的 Priority→速度 为官方译名。",
+   "fixed": false
+  }
  }
 }

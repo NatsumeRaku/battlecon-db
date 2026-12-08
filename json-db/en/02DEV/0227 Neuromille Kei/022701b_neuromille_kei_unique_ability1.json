@@ -10,8 +10,8 @@
    "eid": "e61dae4",
    "timing": "Setup",
    "condition": "",
-   "effect": "All Gel is in your supply. Placed Gel must come from your supply",
-   "text": "<b>Setup:</b> All <i-sb>Gel</i-sb> is in your supply. Placed <i-sb>Gel</i-sb> must come from your supply."
+   "effect": "All Gel is in your supply",
+   "text": "<b>Setup:</b> All <i-sb>Gel</i-sb> is in your supply."
   },
   {
    "eid": "e17a867",
@@ -25,7 +25,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place 1-2 Gel into different spaces between you and the Opponent for +0~1 Range each",
-   "text": "<o-b>Limited Ante:</o-b> Place 1-<i-sb>2 Gel</i-sb> into different spaces between you and the Opponent for <i-sb>+0~1 Range</i-sb> each.",
+   "text": "<o-b>Limited Ante:</o-b> Place <i-sb>1-2 Gel</i-sb> into different spaces between you and the Opponent for <i-sb>+0~1 Range</i-sb> each.",
    "background": "Orange Bar"
   },
   {
