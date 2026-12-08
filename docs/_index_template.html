@@ -1933,7 +1933,7 @@ function psdStackHtml(r, terms, zh, kind){
   /* 文字：严格按 PSD 的 bbox / 字号（1504×2106 设计像素） */
   const nm=zh?(j.ua_name||j.name_zh||j.name||''):(j.ua_name||j.name||'');
   const stt0=j.stats||{};
-  const T=(html,x,y,w,size,align,ls,cls)=>'<div class="sc-psdtxt '+(cls||'')+'" style="left:'+x+'px;top:'+(y+size*0.1)+'px;width:'+w+'px;font-size:'+size+'px;'
+  const T=(html,x,y,w,size,align,ls,cls)=>'<div class="sc-psdtxt '+(cls||'')+'" style="left:'+x+'px;top:'+(y+size*0.15)+'px;width:'+w+'px;font-size:'+size+'px;'
     +'text-align:'+(align||'right')+';letter-spacing:'+(ls||0)+'">'+html+'</div>';
   if(kind!=='status'){
     if(kind==='fin') h+=T(esc(nm), 160, 120, 1184, 135.13, 'center', '.09em', 'sc-tt');
