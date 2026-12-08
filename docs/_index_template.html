@@ -182,6 +182,8 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 .card-foot .fr{flex:none;text-align:right;letter-spacing:.05em;font-weight:600}
 .card-stage{width:330px;max-width:94%;margin:0 auto;aspect-ratio:1504/2106;display:flex;align-items:center;justify-content:center}
 .card-stage>.card-wrap{width:100%}
+/* PSD 模板卡：本体固定 1504×2106 原生像素，只用 zoom 整体显示缩放；内部尺寸/坐标全部等于 PSD */
+.card.sc-card{width:1504px!important;height:2106px!important;max-width:none!important;aspect-ratio:auto!important;min-height:0!important;flex:none}
 .card-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;width:330px;max-width:94%;margin:0 auto;
   position:sticky;bottom:0;z-index:30;padding:8px 0 10px;
   background:linear-gradient(to top,var(--bg) 74%,rgba(0,0,0,0))}
@@ -364,7 +366,7 @@ main.collapsed #listwrap{display:none!important;}
   background:none;white-space:nowrap;overflow:visible;letter-spacing:.1em;
   text-shadow:0 0 2px rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.85),0 0 10px rgba(255,255,255,.7);
   font-size:5.546cqw;line-height:.85}
-.sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:right;
+.sc-val{font-family:'BC Charlemagne',sans-serif;font-weight:700;color:#0b0b0b;text-align:right;display:flex;align-items:center;justify-content:flex-end;overflow:visible;
   /* 破局（initiative）小三角：实卡是数字右上角的小记号，约为数字一半大 */
   
   /* PSD 数值层实测 166.83px = 11.092cqw */
@@ -1808,7 +1810,13 @@ function scCrest(crest){
   const k=SC_CREST[t]?t:t.replace(/^(red|white|gray|grey|black|blue|green|purple|yellow|orange|pink|brown)-/,'');
   return SC_CREST[k]||{i:'diamond.png',c:'#6b7280',wm:'wm-diamond.png'};
 }
-const scx=x=>(x/1504*100).toFixed(3)+'%';
+function fitScCards(){
+  document.querySelectorAll('.card-stage').forEach(st=>{
+    const c=st.querySelector('.sc-card'); if(!c) return;
+    c.style.zoom=(st.clientWidth/1504).toFixed(4);
+  });
+}
+const scx=x=>(x/1504*100).toFixed(3)+'%';   /* 坐标仍用 %，卡片本体已是 1504×2106 原生尺寸 */
 const scy=y=>(y/2106*100).toFixed(3)+'%';
 function scImg(src,x,y,w,h,z,op,cls){
   return '<img class="sc-ly'+(cls?' '+cls:'')+'" src="assets/style/'+src+'" alt="" style="left:'+scx(x)+';top:'+scy(y)
@@ -1936,9 +1944,13 @@ function styleCardHtml(r, terms, zh, kind){
     const la=base?(zh?'center':'left'):'';
     if(zh && !stt){
       /* 中文标签直接用 PSD 文字层导出的图，像素级一致（这些字不会随数据变） */
-      const lw2=s[12]-s[10], lx2=base?fx(s[10],lw2):s[10];
-      h+='<img class="sc-ly sc-labimg" src="assets/style/lab-'+k+'.png" style="left:'+scx(lx2)+';top:'+scy(s[11]-(stt?40:0))
-        +';width:'+scx(lw2)+';height:'+scy(s[13]-s[11])+';z-index:6;object-fit:contain">';
+      /* 四个标签统一尺寸（以「距离」层为准），各自按自身 bbox 中心对齐 */
+      const r0=SC_STATS[0];
+      const uw=r0[12]-r0[10], uh=r0[13]-r0[11];
+      const cx0=(s[10]+s[12])/2, cy0=(s[11]+s[13])/2;
+      const lw2=uw, lx2=base?fx(cx0-uw/2,uw):(cx0-uw/2);
+      h+='<img class="sc-ly sc-labimg" src="assets/style/lab-'+k+'.png" style="left:'+scx(lx2)+';top:'+scy(cy0-uh/2)
+        +';width:'+scx(uw)+';height:'+scy(uh)+';z-index:6;object-fit:contain">';
     }else{
       h+='<div class="sc-txt sc-lab" style="left:'+scx(lx)+';top:'+scy(s[11])+';width:'+scx(lw)
         +';height:'+scy(s[13]-s[11])+(la?';text-align:'+la:'')+'">'+esc(zh?s[1]:(SC_LAB_EN[k]||k.toUpperCase()))+'</div>';
@@ -1949,8 +1961,9 @@ function styleCardHtml(r, terms, zh, kind){
       h+='<div class="sc-ly sc-labhaze" style="left:'+scx(base?fx(gx,gw):gx)+';top:'+scy(s[3])+';width:'+scx(gw)+';height:'+scy(s[5]-s[3])+';z-index:5'+fl+'"></div>';
     }
     const vw=s[16]-s[14], vx=base?fx(s[14],vw):s[14];
-    h+='<div class="sc-txt sc-val" style="left:'+scx(vx)+';top:'+scy(s[15])+';width:'+scx(vw)
-      +';height:'+scy(s[17]-s[15])+';text-align:'+(base?'left':'right')+'">'
+    const vh=s[17]-s[15], vcy=(s[15]+s[17])/2;
+    h+='<div class="sc-txt sc-val" style="left:'+scx(vx)+';top:'+scy(vcy-vh/2)+';width:'+scx(vw)
+      +';height:'+scy(vh)+';text-align:'+(base?'left':'right')+'">'
       +rt(String(st[k]),terms).replace(/▲/g,'<span class="sc-sym">▲</span>')+'</div>';
   }
   h+='<div class="sc-txt sc-effect" style="left:'+scx(96)+';top:'+scy(1367)+';width:'+scx(1312)+';height:'+scy(553)+'">';
@@ -2476,6 +2489,8 @@ function fitStyleText(root) {
       }
     });
     // 长数值（+1▲ / N/A / shield）按容器自动缩字号，避免裁切
+    /* PSD 模板卡：本体 1504×2106 原生像素，只按舞台宽度整体缩放（zoom），内部不再做任何换算 */
+    
     card.querySelectorAll('.sc-val').forEach(v => {
       v.style.fontSize = '';
       /* 纯数字/带符号的短数值不自动缩，严格按 PSD 字号；只有 N/A、护盾等长串才缩 */
@@ -2508,6 +2523,7 @@ function detail(r) {
   push('source', j.source); push('flavor', j.flavor);
   const peers = (byId[j.id] || []).filter(x => x !== r);
   $('#detail').innerHTML = '<div class="card-stage">'+cardHtml(r)+'</div>'
+  requestAnimationFrame(fitScCards);
     + '<div class="card-nav"><button id="prevCard"' + (sel <= 0 ? ' disabled' : '') + '>&#8249; 上一张</button>'
       + '<span class="cpos">' + (sel + 1) + ' / ' + hits.length + '</span>'
       + '<button id="nextCard"' + (sel >= hits.length - 1 || sel < 0 ? ' disabled' : '') + '>下一张 &#8250;</button></div>'
