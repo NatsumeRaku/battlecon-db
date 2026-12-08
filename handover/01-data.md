@@ -49,7 +49,7 @@ BOSS 套牌（2026-12 定名，`convention/` 与 schema 已收录 category）：
 | `scripts/zh_text_audit.py` | 中文层审计（A1 condition 未译、A3 effect 含中文、A5 标签不平衡…） | 改中文后自查 |
 | `scripts/note.py` | 给 id 加人工备注（`convention/id_note.json`） | 需要时 |
 
-历史数字：全库 3358 档、0 违规；中文层审计 A1–A6 已清零（2026-12-08）。
+历史数字：全库 3358 档、0 违规；中文层审计 **A3 已清零（2026-12-09 修 010405），A1 仍有 0235 的 12 处英文 condition**（已核验锁定，需授权后才能改）。
 
 ## 4. 汉化口径（最容易做错的地方）
 
@@ -80,5 +80,7 @@ BOSS 套牌（2026-12 定名，`convention/` 与 schema 已收录 category）：
 ## 7. 已知数据缺口
 
 - `0216`/`0236` 两张 Boss 的 44 张卡**在 zh 树里没有文件**（en 有），需要实卡照片后照卡面补，**不要翻译**。
+- `0235` 的 12 处 `effects[].condition` 仍是英文（`Optional` / `Each` / `this attack hit` 等），`text` 已是中文；因 0235 已核验锁定，需用户授权后按实卡改（见 `05-todo.md` A4）。
+- `022601b` 的「展示的架势」触发 `check_terms.py` R1（`架势` 的允许动词表里没有「展示」），疑似误报；确认后把「展示」登记进 `convention/官方搭配表.json` 即可。
 - DIY 树（`zh-diy`）已汉化完成，但没有 `en` 对照树。
 - 7 张 Style/UB/Finisher 的 `effects` 为空是正常的（卡面本身无效果，如 021801、021022）。

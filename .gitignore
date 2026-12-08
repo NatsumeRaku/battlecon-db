@@ -14,3 +14,5 @@ docs/*
 !docs/assets/
 !docs/assets/**
 !docs/suggestions.json
+_work/
+nohup.out

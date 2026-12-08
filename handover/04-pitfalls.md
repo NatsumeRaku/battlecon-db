@@ -56,3 +56,14 @@
 ## P11 站点「还是旧的」
 - **不一定是构建失败**，先看三处：① Actions run 是否 success；② 页面里 `build sha` 是否最新；③ 浏览器缓存（`?v=2` / 下拉刷新）。
 - 曾因 `final-webp` 缓存未重建，导致本地图已修但线上图未变——**修图后要确认 `figures/*.webp` 的 sha 变了**。
+
+## P12 核验锁把未锁字段误判为改动（`cat-file -e` 返回值当输出用）
+- **现象**：2026-12-08 23:51 的 CI（run `48098620570`，commit `dd456a28`）在「Enforce verified-fighter lock」失败，报 0206/0229/0234 的 `name, name_zh` 被改；实际提交只改了 `intro_zh` / `quote_on_box_zh`。
+- **根因**：`scripts/check_verified_lock.py` 用 `if git('cat-file','-e',...)` 判断 base 文件是否存在，但 `git()` 只返回 stdout；`cat-file -e` 成功时 stdout 为空 → 永远走 `old = None`，于是把新文件里的所有锁字段都当成「新增」。反过来，整份删除已核验斗士文件时 `old`/`new` 都为 `None`，**不会报**。
+- **修法（2026-12-09）**：直接 `old = show(args.base, path)`（不存在时 `show` 返回 None）；新增「base 有、工作区没有 → `file deleted`」判定。用临时 worktree 删除 0211 的 tuckbox 验证：修复前 exit 0，修复后 exit 1 并报 `file deleted`。
+- **防再犯**：锁检查失败先看真实 diff，不要用一个无关的小提交把它顶绿（见 P13）。
+
+## P13 锁检查只看 HEAD~1，补提交可绕过
+- **风险**：`check_verified_lock.py --base HEAD~1` 只比较最近一次提交。若数据提交改了锁定文本但没有授权、CI 失败，随后再推一个无关的网页/文档提交，新 run 只比较最后一次提交 → 通过并部署，把上一次的改动一起放行。2026-12-08 的 `dd456a28` 失败、`507ee6ed` 成功就是这种形态（那次实际未改锁定字段，属误报）。
+- **修法/待办**：workflow 改用 `--base ${{ github.event.before }}`（或 push 的 before SHA），覆盖整段推送；本地多提交核查时用 `--base <远端旧 SHA>`。
+- **防再犯**：CI 红了修因，不要用「补一个无关提交」顶绿。

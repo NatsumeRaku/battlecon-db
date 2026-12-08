@@ -107,7 +107,7 @@ def main() -> int:
         fid = fighter_of(path)
         if not fid or fid not in verified:
             continue
-        old = show(args.base, path) if git('cat-file', '-e', f'{args.base}:{path}') else None
+        old = show(args.base, path)  # 文件在 base 不存在时返回 None（新增文件）
         new_path = os.path.join(ROOT, path)
         new = None
         if os.path.exists(new_path):
@@ -116,6 +116,9 @@ def main() -> int:
                     new = json.load(fh)
             except Exception:
                 new = None
+        if old is not None and new is None:
+            touched.setdefault(fid, []).append(f'{path} :: file deleted')
+            continue
         diffs = text_paths(old, new)
         if diffs:
             touched.setdefault(fid, []).extend(f'{path} :: {", ".join(diffs[:4])}' for _ in [0])
