@@ -2,7 +2,7 @@
 
 > 交接时间：2026-12-09　|　代码仓库：`battlecon-db`（本地目录名仍是 `battlecon-diy-zh`）
 > 线上：<https://natsumeraku.github.io/battlecon-db/>
-> 详细分册见 `handover/`（已入库）：`01-data.md`（数据）、`02-web.md`（网页）、`03-infra.md`（基建）、`04-pitfalls.md`（踩坑）、`05-todo.md`（未完成）。
+> 详细分册见 `handover/`（已入库）：`01-data.md`（数据）、`02-web.md`（网页）、`03-infra.md`（基建）、`04-pitfalls.md`（踩坑）、`05-todo.md`（未完成）、`06-history.md`（大事记）、`07-env.md`（本机环境）。
 
 ---
 
