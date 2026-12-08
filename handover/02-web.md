@@ -7,8 +7,14 @@
 | `docs/_index_template.html` | `docs/browse.html` | 卡库查询：单卡详情、编辑器、建议、其他译法、emoji 模式 |
 | `docs/_home_template.html` | `docs/index.html` | 总览：斗士网格（按系列/难度分组）、公共牌池、核验徽章 |
 | `docs/_fighter_template.html` | `docs/fighter.html` | 斗士页：①斗士信息（读 tuckbox）②终结技 ③风格 ④招式 ⑤非卡配件与立像 |
+| `docs/_boss_template.html` | `docs/boss.html` | Boss 页（架势/套路/设置三类卡） |
 
-其余静态资源：`docs/assets/`（图标、字体、立绘、符号 CSS/JS）、`docs/fonts/`。
+其余静态资源：`docs/assets/`（图标、字体、立绘、`nsrc.js`、符号/面板图）、`docs/fonts/`。
+
+另有两个**独立页面**（不是从模板生成，直接入库）：
+
+- `docs/review.html`：修正审核台（读 `docs/suggestions.json`，`PASS_HASH` 是口令校验的 sha256；可直接改 `status`：pending/accepted/rejected）。
+- `docs/suggestions.json`：建议数据，结构 `{version, updatedAt, suggestions:[{sid, target:{tree,card,field}, author:{kind,label}, submittedAt, status, old, new}]}`；`target.field` 用 `effects.<index>.text` 或 `name_zh` 这类路径。
 
 **生成物（`browse.html`/`index.html`/`fighter.html`/`battlecon.db`）不入库**，由 CI 生成；`docs/*` 在 `.gitignore` 里，模板白名单例外。
 
@@ -16,7 +22,7 @@
 
 `_build_index.py` 在 `</body>` 前注入：
 
-- `window.__SUG__`：建议（来自 `convention/suggestions.json`）
+- `window.__SUG__`：建议（来自 `docs/suggestions.json`，构建时注入）
 - `window.__NSRC__`：译名溯源（`译名来源.json` 的 `byKey` + `alts`，用于名字后的小圆点与「其他译法」）
 - `window.__VERIFIED__`：已核验斗士（`斗士核验状态.json` 的 zh 块）
 - 构建 sha，用于线上核对版本
