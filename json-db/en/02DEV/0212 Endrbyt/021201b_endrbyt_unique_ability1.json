@@ -10,8 +10,8 @@
    "eid": "e1ecfa5",
    "timing": "Setup",
    "condition": "",
-   "effect": "Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy",
-   "text": "<b>Setup:</b> Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have <i-sb>3 Energy</i-sb>. Deplete all remaining <i-sb>Energy</i-sb>."
+   "effect": "You do not have Switch. Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy",
+   "text": "<b>Setup:</b> You do not have Switch. Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have <i-sb>3 Energy</i-sb>. Deplete all remaining <i-sb>Energy</i-sb>."
   }
  ],
  "source": "Pending Verification"

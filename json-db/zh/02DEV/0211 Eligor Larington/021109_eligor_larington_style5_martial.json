@@ -30,7 +30,7 @@
    "eid": "e9d1072",
    "timing": "Before",
    "duration": "beat",
-   "condition": "5 Vengeance",
+   "condition": "持有 <i-sb>5+ 报仇</i-sb>",
    "conditionData": {
     "type": "heldAtLeast",
     "token": "vengeance",

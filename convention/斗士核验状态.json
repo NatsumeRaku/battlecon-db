@@ -75,7 +75,7 @@
   "0211": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（10 张卡面；不含 Noncard Component）",
-   "notes": "用户实拍已核验；TTS 复核未发现文本差异；021109 的 condition 字段缺「+」/「Held」（text 正确），因已锁定未改，待授权。"
+   "notes": "用户实拍已核验；TTS 复核未发现文本差异；021109 的 condition 字段缺「+」/「Held」（text 正确），已于 2026-12-10 经授权改为 5+ Vengeance Held（zh 持有 5+ 报仇）。"
   },
   "0229": {
    "date": "2026-12-10",
@@ -125,7 +125,7 @@
   "0212": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（27 张卡面；不含 Noncard Component）",
-   "notes": "021220 zh 按 errata 由「支付」改「弃置」；UA 卡面缺 errata 的「You do not have Switch.」，当前未补，待裁定；Dispersal 已按 errata 功能文案；021206/021209b 的 OCR 数字漏读已目视复核。021206 的 priority「*」为官方扫描脚注标记（TTS alpha 未印），保留。"
+   "notes": "021220 zh 按 errata 由「支付」改「弃置」；UA 卡面缺 errata 的「You do not have Switch.」，当前未补，待裁定；Dispersal 已按 errata 功能文案；021206/021209b 的 OCR 数字漏读已目视复核。021206 的 priority「*」为官方扫描脚注标记（TTS alpha 未印），保留；021201b 已按 errata 补「You do not have Switch.」/「你没有变招。（Switch=变招）」。"
   }
  },
  "version": 2,

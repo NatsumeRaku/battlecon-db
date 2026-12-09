@@ -12,8 +12,8 @@
    "eid": "e1ecfa5",
    "timing": "Setup",
    "condition": "",
-   "effect": "Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy",
-   "text": "<b>初始设置：</b>选择 6 张风格与 7 张招式组成你的手牌。移除其余所有风格与招式。激活 1 种模式与 1 张终结技。移除其余所有模式／终结技卡。你拥有<i-sb>3 能量</i-sb>。消耗其余所有<i-sb>能量</i-sb>。"
+   "effect": "You do not have Switch. Select 6 Styles and 7 Bases to form your hand. Trash all other Styles and Bases. Activate one Mode and one Finisher. Trash all other Mode/Finisher cards. You have 3 Energy. Deplete all remaining Energy",
+   "text": "<b>初始设置：</b>你没有变招。选择 6 张风格与 7 张招式组成你的手牌。移除其余所有风格与招式。激活 1 种模式与 1 张终结技。移除其余所有模式／终结技卡。你拥有<i-sb>3 能量</i-sb>。消耗其余所有<i-sb>能量</i-sb>。"
   }
  ],
  "source": "Pending Verification"

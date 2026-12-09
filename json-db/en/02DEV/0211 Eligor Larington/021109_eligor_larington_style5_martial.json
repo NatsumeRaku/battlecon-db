@@ -28,7 +28,7 @@
    "eid": "e9d1072",
    "timing": "Before",
    "duration": "beat",
-   "condition": "5 Vengeance",
+   "condition": "5+ Vengeance Held",
    "conditionData": {
     "type": "heldAtLeast",
     "token": "vengeance",

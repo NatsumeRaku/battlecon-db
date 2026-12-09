@@ -440,7 +440,8 @@
    "bold": false,
    "enNeedsFix": false,
    "zhStatus": "locked",
-   "notes": "卡面/文本为「Before, 5+ Vengeance Held」；DB effects[1].condition 仍为「5 Vengeance」（text 正确）。因 0211 已锁定，未改，待授权。"
+   "notes": "卡面/文本为 Before, 5+ Vengeance Held；2026-12-10 经授权将 effects[1].condition 由「5 Vengeance」改为「5+ Vengeance Held」，zh condition 同步为「持有 <i-sb>5+ 报仇</i-sb>」（取自实卡文本）。",
+   "verdict": "fixed"
   },
   "010301b": {
    "date": "2026-12-10",
@@ -1105,13 +1106,13 @@
    "fixed": false
   },
   "021201b": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021201b_endrbyt_unique_ability1.jpg",
-   "verdict": "ok",
+   "verdict": "fixed",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[0]",
-   "notes": "2026-12-09 已按卡图修复并复核。卡面 Setup 从「Select 6 Styles…」开始，**没有**「You do not have Switch.」；en 多出该句，zh 与卡面一致。其余数值/时点符。",
+   "notes": "2026-12-09 已按卡图修复并复核。卡面 Setup 从「Select 6 Styles…」开始，**没有**「You do not have Switch.」；en 多出该句，zh 与卡面一致。其余数值/时点符。2026-12-10 按 errata v4 补「You do not have Switch.」；zh 按汉化对照表作「你没有变招。」（Switch=变招）。",
    "fixed": true
   },
   "021301b": {
