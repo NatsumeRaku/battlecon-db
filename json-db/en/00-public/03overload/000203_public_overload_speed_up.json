@@ -1,0 +1,17 @@
+{
+ "id": "000203",
+ "name": "Speed Up!",
+ "category": "Ante Card",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Limited Ante: Trash 2 Force for +2 Priority",
+   "text": "<o-b>Limited Ante:</o-b> Trash 2 <i-sb>Force</i-sb> for <i-sb>+2 Priority</i-sb>.",
+   "eid": "06dbd52",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

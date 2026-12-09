@@ -1,0 +1,18 @@
+{
+ "id": "000201",
+ "name": "Power Up!",
+ "name_zh": "威力提升！",
+ "category": "Ante Card",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Limited Ante: Trash 2 Force for +1 Power",
+   "text": "<o-b>限定投注：</o-b>移除 2 <i-sb>能量</i-sb>，获得<i-sb>+1 威力</i-sb>。",
+   "eid": "d8f887d",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

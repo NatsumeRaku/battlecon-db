@@ -1,0 +1,17 @@
+{
+ "id": "000102",
+ "name": "Reactive Player",
+ "name_zh": "后手玩家",
+ "category": "Active_Reactive Cards",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You act second during all Phases.",
+   "text": "你在所有阶段中第二个行动。",
+   "eid": "feacdcf"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

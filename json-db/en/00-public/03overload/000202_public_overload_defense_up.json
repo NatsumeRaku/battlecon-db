@@ -1,0 +1,17 @@
+{
+ "id": "000202",
+ "name": "Defense Up!",
+ "category": "Ante Card",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Limited Ante: Trash 2 Force for +2 Guard",
+   "text": "<o-b>Limited Ante:</o-b> Trash 2 <i-sb>Force</i-sb> for <i-sb>+2 Guard</i-sb>.",
+   "eid": "d836f69",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

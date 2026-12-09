@@ -1,0 +1,16 @@
+{
+ "id": "000102",
+ "name": "Reactive Player",
+ "category": "Active_Reactive Cards",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You act second during all Phases.",
+   "text": "You act second during all Phases.",
+   "eid": "feacdcf"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

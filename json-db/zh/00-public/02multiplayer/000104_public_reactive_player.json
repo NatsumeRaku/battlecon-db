@@ -1,0 +1,17 @@
+{
+ "id": "000104",
+ "name": "Reactive Player",
+ "name_zh": "后手玩家",
+ "category": "Active_Reactive Cards",
+ "fighter": "多人模式",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You act fourth during all Phases.",
+   "text": "你在所有阶段中第四个行动。",
+   "eid": "76a929c"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

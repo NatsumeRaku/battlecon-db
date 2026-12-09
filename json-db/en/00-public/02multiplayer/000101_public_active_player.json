@@ -1,0 +1,16 @@
+{
+ "id": "000101",
+ "name": "Active Player",
+ "category": "Active_Reactive Cards",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You act first during all Phases.",
+   "text": "You act first during all Phases.",
+   "eid": "091ef9c"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

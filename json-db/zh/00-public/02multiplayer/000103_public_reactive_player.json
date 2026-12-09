@@ -1,0 +1,17 @@
+{
+ "id": "000103",
+ "name": "Reactive Player",
+ "name_zh": "后手玩家",
+ "category": "Active_Reactive Cards",
+ "fighter": "多人模式",
+ "effects": [
+  {
+   "timing": "",
+   "condition": "",
+   "effect": "You act third during all Phases.",
+   "text": "你在所有阶段中第三个行动。",
+   "eid": "cc7fbec"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}

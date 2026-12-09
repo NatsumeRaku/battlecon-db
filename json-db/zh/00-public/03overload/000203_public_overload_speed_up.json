@@ -1,0 +1,18 @@
+{
+ "id": "000203",
+ "name": "Speed Up!",
+ "name_zh": "速度提升！",
+ "category": "Ante Card",
+ "fighter": "通用",
+ "effects": [
+  {
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Limited Ante: Trash 2 Force for +2 Priority",
+   "text": "<o-b>限定投注：</o-b>移除 2 <i-sb>能量</i-sb>，获得<i-sb>+2 速度</i-sb>。",
+   "eid": "06dbd52",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "Official Card (TTS Mod)"
+}
