@@ -313,6 +313,8 @@ main.collapsed #listwrap{display:none!important;}
 .ncc-sug{display:flex;justify-content:center;gap:6px;margin-top:8px;}
 .ncc-tag{position:absolute;left:50%;transform:translateX(-50%);bottom:-18px;font-size:11px;color:var(--dim);white-space:nowrap;}
 .card-wrap{position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
+/* UA 与风格/招式/立绘卡同宽：去掉 card-wrap 的 94% 收窄 */
+.card-wrap.ua-card-wrap{max-width:100%}
 .card-wrap .card{width:100%;max-width:100%;margin:0;}
 .card-outid{font-family:Consolas,monospace;font-size:12px;color:#fff;font-weight:600;letter-spacing:.06em;text-align:left;padding:0 4px 5px;}
 .card-crest.crest-mirror{transform:scaleX(-1);margin-left:10px;flex:none;}
@@ -449,12 +451,30 @@ main.collapsed #listwrap{display:none!important;}
 .ua-card-wrap .card.ua-card{border:16px solid #0b0d12;border-radius:26px;box-sizing:border-box;display:flex;flex-direction:column;height:100%;box-sizing:border-box;
   padding:5.6% 7.8% 0;color:#171512;border:16px solid #0b0d12;border-radius:26px;
   background:radial-gradient(circle at 22% 12%,#fffefa 0%,#f7f2e6 58%,#efe8d8 100%)}
+/* 顶部立绘：与风格卡同源，露在标题上方、并从纸面下透出一点 */
+.ua-art{position:absolute;left:0;top:0;width:100%;height:72%;object-fit:cover;object-position:50% 0;z-index:0;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 46%,transparent 96%);mask-image:linear-gradient(180deg,#000 0%,#000 46%,transparent 96%)}
 .ua-title{font-family:'BC STLiti','LiSu','隶书',serif;font-weight:400;font-size:6.8cqw;line-height:1.22;
-  color:#0f0d0b;letter-spacing:.01em;margin-bottom:2.2cqw}
-.ua-sum{font-family:'BC Times','Times New Roman','BC SourceSerifCN','Songti SC',serif;font-style:italic;font-size:4.4cqw;line-height:1.45;
-  color:#3d372f;margin-bottom:2.8cqw}
-.ua-main{flex:1;display:flex;flex-direction:column;justify-content:flex-start;min-height:0;padding-top:6.2%}
-.ua-effs{font-family:'BC SourceSerifCN','Songti SC',serif;font-size:4.7cqw;line-height:1.52;color:#171512}
+  color:#0f0d0b;letter-spacing:.01em;position:relative;z-index:3;background:#f7f2e6;
+  margin:0 -9.45%;padding:3.2cqw 9.45% 1.3cqw}
+/* 卡面标题上下的黑线：上细下粗，横向拉到纸面内边 */
+.ua-title::before,.ua-title::after{content:'';position:absolute;left:0;right:0;background:#171512}
+.ua-title::before{top:26px;height:4px}
+.ua-title::after{bottom:0;height:12px}
+.ua-body{flex:1;display:flex;flex-direction:column;min-height:0;position:relative;z-index:2;
+  margin:0 -9.45%;padding:2.4cqw 9.45% 0;
+  background:linear-gradient(180deg,rgba(247,242,230,.93) 0%,rgba(247,242,230,.965) 12%,rgba(247,242,230,.98) 100%)}
+.ua-sum{font-family:'BC Times','Times New Roman','BC SourceSerifCN','Songti SC',serif;font-style:italic;font-size:calc(5cqw * var(--ua-k,1));line-height:1.28;
+  color:#171512;text-align:justify;text-align-last:left;text-indent:1.15em;margin:0}
+.ua-card-wrap.lang-zh .ua-sum{font-family:'KaiTi','STKaiti','Kaiti SC','Kaiti TC','楷体',serif;font-style:normal;font-weight:400;
+  text-align:left;text-indent:0;line-height:1.75;letter-spacing:.01em}
+.ua-card-wrap.lang-zh .ua-sum[lang="en"]{font-family:'BC Times','Times New Roman',serif;font-style:italic;font-weight:400;
+  text-align:justify;text-indent:1.15em;line-height:1.28;letter-spacing:0}
+/* 概述与效果之间的细分隔线：卡面为通栏、约 1px（1504 原生 ≈5px）中灰线 */
+.ua-rule{border-top:5px solid #8a8a8a;margin:1.4cqw -1.3% 2.9cqw}
+.ua-card-wrap.lang-zh .ua-rule{border-top:4px dashed #8a8a8a}
+.ua-main{flex:1;display:flex;flex-direction:column;justify-content:flex-start;min-height:0;position:relative;z-index:2;padding-top:0}
+.ua-effs{font-family:'BC SourceSerifCN','Songti SC',serif;font-size:calc(4.7cqw * var(--ua-k,1));line-height:1.52;color:#171512}
 .ua-eff{display:block;margin:0 0 1.7cqw}
 .ua-eff{position:relative;z-index:0;padding:14px 117px;margin-left:-117px;margin-right:-117px}
 .ua-eff.ua-orange,.ua-eff.ua-gray{background-repeat:no-repeat;background-position:center;background-size:100% 100%}
@@ -2179,11 +2199,14 @@ function uaCardHtml(r, terms, zh){
   const series=zh?seriesShort(j):(j.series||'');
   const nm=zh?(j.name_zh||j.name||''):(j.name||'');
   const sum=zh?(j.mechanic_summary_zh||j.mechanic_summary||j.flavor||''):(j.mechanic_summary||'');
+  const sumEn=sum && !/[\u4e00-\u9fff]/.test(sum);
   let h='<div class="card-wrap '+(zh?'lang-zh':'lang-en')+' cat-ua ua-card-wrap" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="card-stage" style="width:362px;max-width:100%;overflow:hidden"><div class="card ua-card" style="width:1504px;height:2106px;max-width:none;aspect-ratio:auto">';
+  h+=(window.__FIGS__&&window.__FIGS__.indexOf(fid)>=0)?('<img class="ua-art" src="assets/figures/'+esc(fid)+'.webp" alt="">'):'';
   h+='<div class="ua-main">';
   h+='<div class="ua-title"'+(zh?' data-edit-key="ua_name"':'')+'>'+rt(nm,terms)+'</div>';
-  if(sum) h+='<div class="ua-sum">'+rt(sum,terms)+'</div>';
+  h+='<div class="ua-body">';
+  if(sum) h+='<div class="ua-sum"'+(sumEn?' lang="en"':'')+'>'+rt(sum,terms)+'</div><div class="ua-rule"></div>';
   h+='<div class="ua-effs">';
   const e=Array.isArray(j.effects)?j.effects:[];
   e.forEach((o,i)=>{
@@ -2195,7 +2218,7 @@ function uaCardHtml(r, terms, zh){
     html=html.replace(/^([^：:<]{1,8}[：:])/, '<span class="ua-tl">$1</span>');
     h+='<div class="ua-eff'+bar+'"'+(zh?' data-edit-key="effects.'+i+'.text"':'')+'>'+html+'</div>';
   });
-  h+='</div></div>';
+  h+='</div></div></div>';
   /* UA 与终结技同样用全框压在最上层；页脚字压在框上、落进框自带黑栏 */
   h+='<img class="sc-ly ua-frame" src="assets/style/full-frame.png" alt="" style="left:0;top:0;width:100%;height:100%;z-index:20">';
   /* 页脚：与终结技同位置（y=1961，35.03px）；下面压一条与卡面等宽的黑色底，上方再一条 7px 同色条，间隔 15px */
@@ -2634,6 +2657,26 @@ function fitCardText(root) {
   }
 }
 
+/* UA：概述/效果过长时整体缩字，保证不压到页脚黑栏 */
+function fitUaText(root) {
+  if (!root) return;
+  root.querySelectorAll('.ua-card-wrap').forEach(card => {
+    const sum = card.querySelector('.ua-sum');
+    const effs = card.querySelector('.ua-effs');
+    const bar = card.querySelector('.ua-barbar');
+    if (!effs || !bar) return;
+    const fits = () => effs.getBoundingClientRect().bottom <= bar.getBoundingClientRect().top - 6;
+    if (fits()) return;
+    let k = 1;
+    for (let i = 0; i < 18 && k > 0.72; i++) {
+      k -= 0.03;
+      if (sum) sum.style.setProperty('--ua-k', k.toFixed(2));
+      effs.style.setProperty('--ua-k', k.toFixed(2));
+      if (fits()) break;
+    }
+  });
+}
+
 /* Style 新卡面：效果文本按 --sc-k 整体缩放，防止溢出文字框 */
 /* 非卡配件：效果文字超过形状可用高度时整体缩字号（形状尺寸不变） */
 function fitNccText(root){
@@ -2734,6 +2777,7 @@ function detail(r) {
   fitFighterNameEn($('#detail'));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); });
   fitCardText($('#detail'));
+  fitUaText($('#detail'));
   fitStyleText($('#detail'));
   /* 斗士页入口：任意卡（含 6 位卡）都能回到其 4 位斗士的总览页；公共/无归属隐藏 */
   (function(){
@@ -2928,12 +2972,12 @@ if (EMO && TPL) { EMO = false; persistModes(); }   // 旧缓存可能两个都�
 syncTplTog(); syncEmoTog(); setTheme(THEME, false);
 renderCartChip();
 
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitStyleText($('#detail')); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail')); });
 let _fitTimer = 0;
 window.addEventListener('resize', () => {
   clearTimeout(_fitTimer);
   _fitTimer = setTimeout(() => {
-    fitCardText($('#detail')); fitStyleText($('#detail'));
+    fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail'));
     const b = $('#edBar'); if (b && !b.hidden) applyBarPos(b);
   }, 120);
 });
