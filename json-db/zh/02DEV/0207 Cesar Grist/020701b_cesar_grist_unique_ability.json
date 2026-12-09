@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "1 Threat. Deplete all remaining Threat. You are Unkillable",
-   "text": "<b>初始设置：</b>你拥有<i-sb>1 威胁</i-sb>。消耗其余所有<i-sb>威胁</i-sb>。你不可被击杀。"
+   "text": "<b>初始设置：</b>你拥有<i-sb>1 威胁</i-sb>。消耗其余所有<i-sb>威胁</i-sb>。你<i-sb>不可被击杀</i-sb>。"
   },
   {
    "eid": "e795b97",
@@ -34,7 +34,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "1 Threat: +1 Power, +2 Guard 2 Threat: +2 Power, +4 Guard",
-   "text": "<i-sb>1 威胁</i-sb>：<i-sb>+1 威力</i-sb>，<i-sb>+2 韧性</i-sb>。<i-sb>2 威胁</i-sb>：<i-sb>+2 威力</i-sb>，<i-sb>+4 韧性</i-sb>。"
+   "text": "<i-sb>1 威胁</i-sb>：<i-sb>+1 威力</i-sb>，<i-sb>+2 韧性</i-sb><br><i-sb>2 威胁</i-sb>：<i-sb>+2 威力</i-sb>，<i-sb>+4 韧性</i-sb>。"
   },
   {
    "eid": "eb70f86",

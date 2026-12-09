@@ -622,12 +622,12 @@
   "020701b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0207 Cesar Grist/020701b_cesar_grist_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[3]（ed8b17f）；effects[0]",
-   "notes": "卡名/类别/时点/数值均符。卡面「1 Threat」「2 Threat」是两条独立项目（第 1 条行末无句点、第 2 条有），en 合并为一条，渲染成「…+2 Guard 2 Threat:…」；另卡面「Unkillable」为斜半粗，en/zh 未入 `<i-sb>`。",
-   "fixed": false
+   "notes": "2026-12-09 按卡图补 Unkillable/不可被击杀；1 Threat / 2 Threat 拆成两行。卡名/类别/时点/数值均符。卡面「1 Threat」「2 Threat」是两条独立项目（第 1 条行末无句点、第 2 条有），en 合并为一条，渲染成「…+2 Guard 2 Threat:…」；另卡面「Unkillable」为斜半粗，en",
+   "fixed": true
   },
   "020801b": {
    "date": "2026-12-09",

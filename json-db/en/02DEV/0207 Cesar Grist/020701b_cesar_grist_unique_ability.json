@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "1 Threat. Deplete all remaining Threat. You are Unkillable",
-   "text": "<b>Setup:</b> You have <i-sb>1 Threat</i-sb>. Deplete all remaining <i-sb>Threat</i-sb>. You are Unkillable."
+   "text": "<b>Setup:</b> You have <i-sb>1 Threat</i-sb>. Deplete all remaining <i-sb>Threat</i-sb>. You are <i-sb>Unkillable</i-sb>."
   },
   {
    "eid": "e795b97",
@@ -32,7 +32,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "1 Threat: +1 Power, +2 Guard 2 Threat: +2 Power, +4 Guard",
-   "text": "<i-sb>1 Threat</i-sb>: <i-sb>+1 Power</i-sb>, <i-sb>+2 Guard</i-sb> <i-sb>2 Threat</i-sb>: <i-sb>+2 Power</i-sb>, <i-sb>+4 Guard</i-sb>."
+   "text": "<i-sb>1 Threat</i-sb>: <i-sb>+1 Power</i-sb>, <i-sb>+2 Guard</i-sb><br><i-sb>2 Threat</i-sb>: <i-sb>+2 Power</i-sb>, <i-sb>+4 Guard</i-sb>."
   },
   {
    "eid": "eb70f86",
