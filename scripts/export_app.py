@@ -57,6 +57,19 @@ DEFAULT_OUT = os.path.join(ROOT, 'docs', 'app-export.json')
 SAMPLE_OUT = os.path.join(ROOT, 'handover', 'app-export.sample.json')
 SHARED_OUT = r'D:\BattleConProject\_shared\battlecon\app-export.json'
 COMMON_BASES = ['00030101', '00030102', '00030103', '00030104', '00030105', '00030106']
+BASE_COLOR_ORDER = ['red', 'orange', 'yellow', 'green', 'blue', 'purple']
+# Gar's six non-Path Unique Bases are the only coloured Unique Bases.
+GAR_UNIQUE_BASE_COLORS = {
+    '021311': 'red',
+    '021312': 'orange',
+    '021313': 'yellow',
+    '021314': 'green',
+    '021315': 'blue',
+    '021316': 'purple',
+}
+FIGHTER_RULE_OVERRIDES = {
+    '0213': {'baseNameAsColor': True, 'pathBaseId': '021310'},
+}
 # 规则书/UA 明确的套牌例外（DB 不猜，按卡面声明）：
 # - 0213 Gar：UA 写明没有 Standard Bases，export 不再补共享 Base。
 # - 0214 Gaspar：UA 写明套件不含 Dodge Base（00030103），其余共享 Base 仍补。
@@ -91,6 +104,22 @@ def crest_key(value):
     if not isinstance(value, str) or not value.strip():
         return ''
     return value.strip().strip('<>').strip()
+
+
+def base_color_of(rid: str, category: str):
+    """Base / Unique Base colour. Unique Bases are null unless Gar's coloured six."""
+    if category == 'Base':
+        # All shared base sets are six cards in red→purple order (0003xx01..06).
+        try:
+            index = int(rid[-2:]) - 1
+        except ValueError:
+            return None
+        if 0 <= index < len(BASE_COLOR_ORDER):
+            return BASE_COLOR_ORDER[index]
+        return None
+    if category == 'Unique Base':
+        return GAR_UNIQUE_BASE_COLORS.get(rid, None)
+    return None
 
 
 def loc(zh, en):
@@ -379,6 +408,16 @@ def validate(payload):
     for cid, card in (payload.get('cards') or {}).items():
         if card.get('id') != cid:
             errors.append('card key/id mismatch %s' % cid)
+        category = card.get('category')
+        if category in ('Base', 'Unique Base'):
+            if 'baseColor' not in card:
+                errors.append('card %s missing baseColor' % cid)
+            elif card.get('baseColor') not in (None, 'gray', *BASE_COLOR_ORDER):
+                errors.append('card %s baseColor=%r' % (cid, card.get('baseColor')))
+            if category == 'Base' and card.get('baseColor') not in BASE_COLOR_ORDER:
+                errors.append('card %s Base baseColor must be one of six' % cid)
+            if category == 'Unique Base' and card.get('crest') == '<gray-moon>' and card.get('baseColor') is not None:
+                errors.append('card %s gray-moon Unique Base must be null' % cid)
         for eff in card.get('effects') or []:
             if not isinstance(eff.get('optional'), bool):
                 errors.append('card %s effect optional not bool' % cid)
@@ -458,6 +497,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
                 'tokenPools': token_pools.get(rid, []),
                 'effects': [],
                 'trees': sorted(docs),
+                **FIGHTER_RULE_OVERRIDES.get(rid, {}),
             }
             fighters[rid] = fighter
             counts['fighters'] += 1
@@ -492,6 +532,8 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
             'effects': effects,
             'trees': sorted(docs),
         }
+        if category in ('Base', 'Unique Base'):
+            card['baseColor'] = base_color_of(rid, category)
         cards[rid] = card
         counts['cards'] += 1
 
