@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Reveal: Trash Force equal to your life to replace your Attack Pair with your Finisher, remove this card from play, and pick up your Base.",
-   "text": "<gy-b>展示：</gy-b>支付等于你生命的<i-sb>原力</i-sb>来将你的攻击组合替换为你的<i-sb>终结技</i-sb>，将本卡移出游戏，并拿起你的<i-sb>招式</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>弃置等于你生命的<i-sb>原力</i-sb>来将你的攻击组合替换为你的<i-sb>终结技</i-sb>，将本卡移出游戏，并拿起你的<i-sb>招式</i-sb>。"
   },
   {
    "eid": "effb617",

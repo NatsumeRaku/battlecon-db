@@ -12,13 +12,6 @@
    "condition": "",
    "effect": "You are Human. Trash all Phoenix styles (Styles with red border)",
    "text": "<b>Setup:</b> You are Human. Trash all Phoenix styles <i>(Styles with red border)</i>."
-  },
-  {
-   "eid": "eaa68c4",
-   "timing": "Recycle",
-   "condition": "10 or less life",
-   "effect": "Your life becomes 10. Become Phoenix",
-   "text": "<b>Recycle, 10 or less life:</b> Your life becomes 10. Become Phoenix."
   }
  ],
  "source": "Official Card (TTS Mod)"

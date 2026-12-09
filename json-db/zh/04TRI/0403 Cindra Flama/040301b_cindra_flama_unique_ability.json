@@ -15,13 +15,6 @@
    "condition": "",
    "effect": "Are Human",
    "text": "<b>初始设置：</b>你是人形。移除所有凤凰风格<i>（红边风格）</i>。"
-  },
-  {
-   "eid": "eaa68c4",
-   "timing": "Recycle",
-   "condition": "生命 10 或更低",
-   "effect": "Your life becomes 10. Become Phoenix",
-   "text": "<b>循环，生命 10 或更少：</b>你的生命变为 10。变身为凤凰。"
   }
  ],
  "source": "Official Card (TTS Mod)"

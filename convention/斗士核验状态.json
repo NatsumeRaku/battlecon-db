@@ -41,10 +41,96 @@
    "notes": "英灵架势/解放架势按同一张卡的正反面重编号（509b/510b/511b/512b）；023517 无反面；架势带 guard、解放面无 guard"
   }
  },
- "en": {},
+ "en": {
+  "0202": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
+   "notes": "用户实拍已核验；本次 TTS 切片复核未发现文本差异。"
+  },
+  "0206": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（10 张卡面；不含 Noncard Component）",
+   "notes": "用户实拍已核验；TTS 复核未发现文本差异（020607/020608/020610 的 OCR 数字漏读已目视复核）。"
+  },
+  "0225": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
+   "notes": "TTS 切片复核未发现文本差异（022507/022510 的 OCR 数字漏读已目视复核）。"
+  },
+  "0105": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
+   "notes": "TTS 切片复核未发现文本差异。"
+  },
+  "0233": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（11 张卡面；不含 Noncard Component）",
+   "notes": "TTS 切片复核未发现文本差异；023310 Brand 已按卡面/勘误修正。"
+  },
+  "0103": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
+   "notes": "010304b 资产原误名 angelbrando，已改 accelerando；010307 等 OCR 漏读数字，目视复核与 DB 一致。"
+  },
+  "0211": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（10 张卡面；不含 Noncard Component）",
+   "notes": "用户实拍已核验；TTS 复核未发现文本差异；021109 的 condition 字段缺「+」/「Held」（text 正确），因已锁定未改，待授权。"
+  },
+  "0229": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（10 张卡面；不含 Noncard Component）",
+   "notes": "用户实拍已核验；TTS 复核未发现文本差异。"
+  },
+  "0213": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（15 张卡面；不含 Noncard Component）",
+   "notes": "7 Unique Bases 无 effects 文本；名称/角标与 DB 一致。"
+  },
+  "0602": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（15 张卡面；不含 Noncard Component）",
+   "notes": "060201b UA 图补 b 后缀；060211 资产/JSON 原误名 chaos，已改 scythe；其余一致。"
+  },
+  "0601": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（17 张卡面；不含 Noncard Component）",
+   "notes": "060101b UA 图补 b 后缀；其余一致。"
+  },
+  "0214": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（11 张卡面；不含 Noncard Component）",
+   "notes": "用户实拍已核验；TTS 复核未发现文本差异；Replicated 等已按 errata 文案。"
+  },
+  "0504": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（10 张卡面；不含 Noncard Component）",
+   "notes": "TTS 切片复核未发现文本差异（050401b 的 OCR 数字漏读已目视复核）。"
+  },
+  "0218": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（18 张卡面；不含 Noncard Component）",
+   "notes": "TTS 切片复核未发现文本差异。"
+  },
+  "0403": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（17 张卡面；不含 Noncard Component）",
+   "notes": "040301b 按 errata 删除 TTS 独有 Recycle（Human Form 040317 保留）；040305b 已按卡图改为 Blazing Pyre；其余一致。"
+  },
+  "0506": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（14 张卡面；不含 Noncard Component）",
+   "notes": "TTS 切片复核未发现文本差异（050604b 的 OCR 数字漏读已目视复核）。"
+  },
+  "0212": {
+   "date": "2026-12-10",
+   "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（27 张卡面；不含 Noncard Component）",
+   "notes": "021220 zh 按 errata 由「支付」改「弃置」；UA 卡面缺 errata 的「You do not have Switch.」，当前未补，待裁定；Dispersal 已按 errata 功能文案；021206/021209b 的 OCR 数字漏读已目视复核。"
+  }
+ },
  "version": 2,
  "note": "zh = 用户拍照核验；en = 维护者对照 TTS 切片核对（非用户核验，不加锁）。",
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-10",
  "scope": "card-face text: name / name_zh / flavor / flavor_zh / effects[].text / effects[].effect / effects[].condition",
  "lockPolicy": "锁定只覆盖用户拍照核验的斗士（记录在 zh 下）的卡面文本：name/name_zh/flavor/flavor_zh/effects[].text|effect|condition。en 下的条目是对照 TTS 切图的内部核对记录，不解锁也不加锁。元数据（level/archetype/series/intro/kit_content/component_list/source/id/stats）始终可维护。"
 }

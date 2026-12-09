@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "note": "TTS 卡图目视核验台账（en 树）。id=6 位卡 id；bold=卡面限制句是否整句加粗；enNeedsFix=当前 en 文本与卡图不一致；zhStatus=中文同步状态（ok/needs-bold/locked/missing-file）。",
  "cards": {
   "010206": {
@@ -376,6 +376,66 @@
    "enNeedsFix": false,
    "zhStatus": "ok",
    "notes": "Armor 1 常规；You cannot be Pushed or Pulled. 加粗；en/zh 缺 <b>。 2026-12-09 已补 bold。"
+  },
+  "010304b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0103 Demitras Denigrande/010304b_demitras_denigrande_finisher_b_accelerando.jpg",
+   "checked": [
+    "name",
+    "effects[].text"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "卡图为 ACCELERANDO，DB name/effects 一致；TTS 切片原文件名误作 angelbrando，已重命名为 accelerando。"
+  },
+  "060211": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/06DEX/0602 Juto/060211_juto_unique_base_scythe.png",
+   "checked": [
+    "name",
+    "effects[].text"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "卡图为 SCYTHE，DB name/effects 一致；TTS 切片与 JSON 原误名 chaos，已改为 scythe。"
+  },
+  "021220": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021220_endrbyt_style_switch_endrbyt's.jpg",
+   "checked": [
+    "name",
+    "effects[].text"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "卡面为 pre-errata（Spend / attack）；en 已按 errata v4 作 Trash / Attack Pair；zh 原作「支付」，2026-12-10 改为「弃置」。"
+  },
+  "040305b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0403 Cindra Flama/040305b_cindra_flama_finisher_b_blazing_pyre.jpg",
+   "checked": [
+    "name",
+    "effects[].text"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "2026-12-10 复验：卡图 BLAZING PYRE（2~3/4/5▲/0，After: Regain 4 life），DB 已同步。"
+  },
+  "021109": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0211 Eligor Larington/021109_eligor_larington_style5_martial.jpg",
+   "checked": [
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "卡面/文本为「Before, 5+ Vengeance Held」；DB effects[1].condition 仍为「5 Vengeance」（text 正确）。因 0211 已锁定，未改，待授权。"
   }
  },
  "ua": {
@@ -1000,14 +1060,14 @@
    "fixed": true
   },
   "040301b": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "image": "tts_card/cards/sliced_by_code/04TRI/0403 Cindra Flama/040301b_cindra_flama_unique_ability.jpg",
-   "verdict": "uncertain",
+   "verdict": "fixed",
    "locked": false,
    "zhStatus": "ok",
-   "fields": "zh `effects[0].text`；en `effects[1]`（结构待裁定）",
-   "notes": "2026-12-09 已修 zh Setup；Recycle 与 errata 冲突，待裁定。卡图 Setup 只有 `You are Human.`；en 已按官方勘误补第二句 `Trash all Phoenix styles (Styles with red border).`（正确），zh 仍只有「你是人形。」。**另**：",
-   "fixed": false
+   "fields": "en/zh effects[1] (Recycle)",
+   "notes": "按 errata v4「TTS Cindra's unique ability should not have its recycle ability」，删除 UA 独有 Recycle；Human Form 040317 保留完整 Recycle。卡图为 TTS 旧版，仍印有该条，以 errata 为准。",
+   "fixed": true
   },
   "040401b": {
    "date": "2026-12-09",
@@ -1300,23 +1360,23 @@
    "fixed": true
   },
   "060101b": {
-   "date": "2026-12-09",
-   "image": "tts_card/cards/sliced_by_code/06DEX/0601 Borneo/060101_borneo_unique_ability_oddly_familiar.png",
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/06DEX/0601 Borneo/060101b_borneo_unique_ability_oddly_familiar.png",
    "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "name / category / stats / effects（en+zh）；batch image 字段",
-   "notes": "batch `image` 为空，实际图存在（360×504），已据此核验。卡面 `Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.` 与 en 逐字一致；`Unique Bases`/`Standard Bases` 卡面正体，不套标签。zh 镜像，术语「独有招式/普通招式」正确。mechanic_summary 与卡面 descr",
+   "notes": "batch `image` 为空，实际图存在（360×504），已据此核验。卡面 `Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.` 与 en 逐字一致；`Unique Bases`/`Standard Bases` 卡面正体，不套标签。zh 镜像，术语「独有招式/普通招式」正确。mechanic_summary 与卡面 descr 2026-12-10：资产文件名补 b 后缀（060101_borneo_unique_ability_oddly_familiar.png → 060101b_borneo_unique_ability_oddly_familiar.png），与 DB id 对齐。",
    "fixed": false
   },
   "060201b": {
-   "date": "2026-12-09",
-   "image": "tts_card/cards/sliced_by_code/06DEX/0602 Juto/060201_juto_unique_ability_strangely_familiar.png",
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/06DEX/0602 Juto/060201b_juto_unique_ability_strangely_familiar.png",
    "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "name / category / stats / effects（en+zh）；batch image 字段",
-   "notes": "batch `image` 为空，实际图存在（360×504），已据此核验。卡面 `Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.` 与 en 逐字一致；`Unique Bases`/`Standard Bases` 正体。zh 镜像。mechanic_summary 的 `War of Indines` 与卡面 descripti",
+   "notes": "batch `image` 为空，实际图存在（360×504），已据此核验。卡面 `Setup: Add your 7 Unique Bases to your hand. You do not have Standard Bases.` 与 en 逐字一致；`Unique Bases`/`Standard Bases` 正体。zh 镜像。mechanic_summary 的 `War of Indines` 与卡面 descripti 2026-12-10：资产文件名补 b 后缀（060201_juto_unique_ability_strangely_familiar.png → 060201b_juto_unique_ability_strangely_familiar.png），与 DB id 对齐。",
    "fixed": false
   },
   "070101b": {
