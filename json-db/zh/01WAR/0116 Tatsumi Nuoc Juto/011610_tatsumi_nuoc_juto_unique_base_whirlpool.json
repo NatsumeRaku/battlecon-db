@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "Push or Pull 1 towards Juto",
-   "text": "<g-b>开始：</g-b>朝<i-sb>朱托</i-sb>推动或拉动 1。"
+   "text": "<g-b>开始：</g-b>朝<i-sb>树斗</i-sb>推动或拉动 1。"
   },
   {
    "eid": "eb70190",
@@ -34,7 +34,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Shift Juto 1-2",
-   "text": "<bl-b>后置，可选：</bl-b>转移<i-sb>朱托</i-sb> 1-2。",
+   "text": "<bl-b>后置，可选：</bl-b>转移<i-sb>树斗</i-sb> 1-2。",
    "optional": true
   }
  ],

@@ -17,16 +17,16 @@
   {
    "eid": "ef4b980",
    "timing": "Whenever",
-   "condition": "你被命中，且对手位于朱托身后",
+   "condition": "你被命中，且对手位于树斗身后",
    "effect": "The Opponent has -2 Power",
-   "text": "当你被命中时，若对手位于<i-sb>朱托</i-sb>后方，对手拥有 <i-sb>-2 威力</i-sb>。"
+   "text": "当你被命中时，若对手位于<i-sb>树斗</i-sb>后方，对手拥有 <i-sb>-2 威力</i-sb>。"
   },
   {
    "eid": "e306c24",
    "timing": "End",
    "condition": "",
    "effect": "Shift Juto 1-6 towards you",
-   "text": "<g-b>结束，可选：</g-b>朝你方向转移<i-sb>朱托</i-sb> 1-6。",
+   "text": "<g-b>结束，可选：</g-b>朝你方向转移<i-sb>树斗</i-sb> 1-6。",
    "optional": true
   }
  ],

@@ -536,7 +536,7 @@
    "locked": false,
    "zhStatus": "ok",
    "fields": "name / category / timing / bold / 数值 / zh 镜像",
-   "notes": "四段全对：`+0~1 Range`、`+1 Power`、`Armor 3`、`+4 Guard`、`+1 Priority`；`When` 紫粗、`Juto/朱托` 斜半粗、多人括注 `<i>` 闭合；zh 镜像。`·` 分组与卡面 4 个 bullet 不完全对应，属全库压平写法（同 0113），不判错。",
+   "notes": "四段全对：`+0~1 Range`、`+1 Power`、`Armor 3`、`+4 Guard`、`+1 Priority`；`When` 紫粗、`Juto/树斗` 斜半粗、多人括注 `<i>` 闭合；zh 镜像。`·` 分组与卡面 4 个 bullet 不完全对应，属全库压平写法（同 0113），不判错。",
    "fixed": false
   },
   "011701b": {

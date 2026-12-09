@@ -35,7 +35,7 @@
 | `0113` | Rukyuk Amberdeen | 鲁奇优客·安布尔迪恩 | RUKYUK |
 | `0114` | Sagas Seities | 萨加斯·塞提斯 | SAGAS |
 | `0115` | Seth Cremmul | 塞斯·克雷穆尔 | SETH |
-| `0116` | Tatsumi Nuoc Juto | 塔丝蜜·诺克与朱托 | TATSUMI |
+| `0116` | Tatsumi Nuoc Juto | 塔丝蜜·诺克与树斗 | TATSUMI |
 | `0117` | Vanaah Kalmor | 瓦娜·卡尔莫 | VANAAH |
 | `0118` | Zaamassal Kett | 扎马萨尔·凯特 | ZAAMASSAL |
 

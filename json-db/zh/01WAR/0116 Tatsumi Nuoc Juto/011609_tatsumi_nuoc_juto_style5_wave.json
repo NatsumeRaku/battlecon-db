@@ -27,7 +27,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Shift Juto 1-6 towards the edge of the arena behind the Opponent",
-   "text": "<bl-b>后置，可选：</bl-b>将<i-sb>朱托</i-sb>朝对手后方竞技场边缘转移 1-6。",
+   "text": "<bl-b>后置，可选：</bl-b>将<i-sb>树斗</i-sb>朝对手后方竞技场边缘转移 1-6。",
    "optional": true
   }
  ],
