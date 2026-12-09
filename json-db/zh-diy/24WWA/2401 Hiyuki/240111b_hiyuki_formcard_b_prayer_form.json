@@ -1,7 +1,7 @@
 {
  "id": "240111b",
  "name": "Prayer Form",
- "name_zh": "<i-sb>预求</i-sb>身",
+ "name_zh": "预求身",
  "category": "Form",
  "series": "WWA",
  "series_full": "Wuthering Waves",
@@ -18,7 +18,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "你的攻击+1 威力。",
-   "text": "你的攻击<i-sb>+1 威力</i-sb>。"
+   "text": "你的攻击获得 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "linked": {

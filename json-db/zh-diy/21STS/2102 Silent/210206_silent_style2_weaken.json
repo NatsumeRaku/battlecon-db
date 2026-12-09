@@ -19,12 +19,12 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, the Opponent's attacks deal 2 less damage to you.",
-   "text": "<r-b>命中：</r-b>下回合，对手攻击对你造成的伤害 -2。"
+   "text": "<r-b>命中：</r-b>下回合，对手的攻击对你造成的伤害 -2。"
   },
   {
    "eid": "e91f41d",
    "timing": "Hit",
-   "condition": "3+ 中毒",
+   "condition": "3+ 毒素",
    "effect": "The Opponent has -1 Priority.",
    "text": "<r-b>命中，3+ 毒素：</r-b>对手拥有 <i-sb>-1 速度</i-sb>。"
   }

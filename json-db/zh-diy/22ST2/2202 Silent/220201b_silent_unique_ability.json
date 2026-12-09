@@ -20,14 +20,14 @@
    "timing": "End",
    "condition": "",
    "effect": "The Opponent takes Chip X, X = your Poison; then consume 1 Poison.",
-   "text": "<g-b>结束：</g-b>对手受到 <b>削命 X</b>，X 是你的<i-sb>毒素</i-sb>数；然后消耗 <i-sb>1 毒素</i-sb>。"
+   "text": "<g-b>结束：</g-b>对手受到 <b>削命 X</b>，X 为你的<i-sb>毒素</i-sb>数；然后消耗 <i-sb>1 毒素</i-sb>。"
   },
   {
    "eid": "e0f5298",
    "timing": "Ante",
    "condition": "",
    "effect": "Consume 2 Poison: next beat, attacks against you deal 2 less damage.",
-   "text": "<o-b>投注：</o-b>消耗 <i-sb>2 毒素</i-sb>：下回合，对手攻击对你造成的伤害 -2。",
+   "text": "<o-b>投注：</o-b>消耗 <i-sb>2 毒素</i-sb>：下回合，对手的攻击对你造成的伤害 -2。",
    "background": "Orange Bar"
   }
  ],

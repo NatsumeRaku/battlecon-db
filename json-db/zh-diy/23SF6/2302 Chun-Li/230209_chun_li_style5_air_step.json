@@ -26,7 +26,7 @@
    "timing": "After",
    "condition": "",
    "effect": "后退 0-1。",
-   "text": "后退 0-1。"
+   "text": "<bl-b>后置：</bl-b>后退 0-1。"
   }
  ],
  "source": "DIY"

@@ -18,6 +18,7 @@
  "unique_ability": "Cylinder",
  "unique_ability_zh": "弹巢",
  "mechanic_summary": "The Hermit has a 6-slot Cylinder (slots 1-6, placed openly) and up to 2 live bullets. The bullet marker starts in slot 1 (public) and advances 1 slot at End, looping 6 to 1. When his attack resolves, if the marker's slot holds a bullet, +3 Power and remove that bullet (fired); an empty slot gives no modifier. Load: a card effect places 1 bullet into a slot of your choice (max 2 in the Cylinder; cannot load when full).",
+ "mechanic_summary_zh": "隐士拥有 6 格<i-sb>弹巢</i-sb>与至多 <i-sb>2 弹</i-sb>。弹头标记初始位于 1 号格，结束阶段前进 1 格，从 6 号格前进时回到 1 号格。他的攻击结算时，若弹头所在格有弹，<i-sb>+3 威力</i-sb>并移除该弹；装弹可将 <i-sb>1 弹</i-sb>放入空格。",
  "component_list": [
   "250101b",
   "250104",

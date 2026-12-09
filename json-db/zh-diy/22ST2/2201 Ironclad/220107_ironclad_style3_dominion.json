@@ -19,7 +19,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "+1 Power for each Vulnerable.",
-   "text": "每 1 <i-sb>易伤</i-sb> 就 <i-sb>+1 威力</i-sb>。"
+   "text": "每有 <i-sb>1 易伤</i-sb>，就 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

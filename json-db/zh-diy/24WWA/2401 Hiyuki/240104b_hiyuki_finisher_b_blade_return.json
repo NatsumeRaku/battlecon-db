@@ -1,7 +1,7 @@
 {
  "id": "240104b",
  "name": "Blade Return",
- "name_zh": "<i-sb>归刃</i-sb>",
+ "name_zh": "归刃",
  "category": "Finisher",
  "series": "WWA",
  "series_full": "Wuthering Waves",
@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "威力+X。X 为<i-sb>归刃</i-sb>区数量的 2 倍（至多 6）；支付全部<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。",
-   "text": "威力+X。X 为<i-sb>归刃</i-sb>区数量的 2 倍（至多 6）；支付全部<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。"
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为你的<i-sb>归刃</i-sb>数的 2 倍（至多 6）；支付你所有的<i-sb>归刃</i-sb>，退出<i-sb>预求</i-sb>身。"
   }
  ],
  "linked": {

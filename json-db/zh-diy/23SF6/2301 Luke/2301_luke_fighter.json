@@ -14,10 +14,11 @@
  "level_zh": "中级",
  "fighting_styles": "Slugger",
  "special_mechanic": "Charge",
- "special_mechanic_zh": "蓄拳",
+ "special_mechanic_zh": "蓄力",
  "unique_ability": "Charged Fist",
  "unique_ability_zh": "蓄拳",
  "mechanic_summary": "Luke has up to 3 Charge counters and starts with 0. At Reveal, he can gain 1 Charge: his attacks have -2 Priority this beat. At End, he Regains 1 Charge. He can Limited Ante to spend 1 Charge for +2 Power. With 2+ Charge, Sand Blast gains +1 Range.",
+ "mechanic_summary_zh": "卢克拥有至多 <i-sb>3 蓄力</i-sb>，初始为 0。展示时，他可蓄力：获得 <i-sb>1 蓄力</i-sb>，本回合攻击 <i-sb>-2 速度</i-sb>。结束回收 <i-sb>1 蓄力</i-sb>；限定投注支付 <i-sb>1 蓄力</i-sb>令本次攻击获得 <i-sb>+2 威力</i-sb>。拥有 <i-sb>2+ 蓄力</i-sb>时，喷砂的距离 <i-sb>+1</i-sb>。",
  "component_list": [
   "230101b",
   "230104",

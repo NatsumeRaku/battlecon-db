@@ -26,7 +26,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "This beat, the Opponent cannot use Limited Ante.",
-   "text": "<gy-b>展示：</gy-b>本回合，对手不能进行<i-sb>限定投注</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>本回合，对手不能使用<i-sb>限定投注</i-sb>。"
   }
  ],
  "linked": {

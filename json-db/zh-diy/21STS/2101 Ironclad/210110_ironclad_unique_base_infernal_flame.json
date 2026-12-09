@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "<gy-b>展示：</gy-b>你可以将至多 2 张风格牌置于<i-sb>烧毁区</i-sb>，每张就 <i-sb>+2 威力</i-sb> 并获得 <i-sb>1 个余烬指示物</i-sb>。",
-   "text": "<gy-b>展示：</gy-b>你可以将至多 2 张风格牌置于<i-sb>烧毁区</i-sb>，每张就 <i-sb>+2 威力</i-sb> 并获得 <i-sb>1 个余烬指示物</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>你可以将至多 2 张风格牌置于<i-sb>烧毁区</i-sb>，每张就 <i-sb>+2 威力</i-sb>并获得 <i-sb>1 余烬</i-sb>。"
   }
  ],
  "source": "DIY"

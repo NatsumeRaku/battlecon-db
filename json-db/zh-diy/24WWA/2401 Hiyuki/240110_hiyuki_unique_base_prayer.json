@@ -1,7 +1,7 @@
 {
  "id": "240110",
  "name": "Prayer",
- "name_zh": "<i-sb>预求</i-sb>",
+ "name_zh": "预求",
  "category": "Unique Base",
  "series": "WWA",
  "series_full": "Wuthering Waves",
@@ -18,7 +18,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "切换形态。",
-   "text": "切换形态。"
+   "text": "<gy-b>展示：</gy-b>变为<i-sb>常世身</i-sb>或<i-sb>预求身</i-sb>。"
   }
  ],
  "source": "DIY"

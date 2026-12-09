@@ -18,6 +18,7 @@
  "unique_ability": "Sovereign Blade",
  "unique_ability_zh": "君主之刃",
  "mechanic_summary": "Regent has up to 3 Sword Rank and up to 5 Stars. He starts at rank 1 with 0 Stars. Rank 1 gives his attacks +1 Power; rank 2 adds +0~1 Range and Armor 1 the first time he takes damage each beat; rank 3 adds +2 Power, +0 Priority and the same Armor. He Regains 1 Star at End. Limited Ante: spend 2 Stars to Regain 1 Sword Rank, or to restore 2 Life once at rank 3.",
+ "mechanic_summary_zh": "储君拥有至多 <i-sb>3 剑级</i-sb>与 <i-sb>5 星力</i-sb>。剑级 1 令攻击获得 <i-sb>+1 威力</i-sb>；剑级 2 额外获得 <i-sb>+0~1 距离</i-sb>，且每回合首次受伤时获得 <b>护甲 1</b>；剑级 3 再获得 <i-sb>+1 威力</i-sb>与 <i-sb>+0 速度</i-sb>。结束回收 <i-sb>1 星力</i-sb>；限定投注支付 <i-sb>2 星力</i-sb>来回收 <i-sb>1 剑级</i-sb>。",
  "component_list": [
   "220401b",
   "220404",

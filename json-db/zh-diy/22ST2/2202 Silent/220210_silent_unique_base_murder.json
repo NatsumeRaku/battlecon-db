@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "+1 Power for each card returned to your hand this beat.",
-   "text": "<gy-b>展示：</gy-b>本回合你每有 1 张牌回到手牌，就 <i-sb>+1 威力</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>本回合，你每有 1 张牌回到你的手牌，就 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

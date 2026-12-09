@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "You may discard up to 2 Styles from your hand: +3 Power for each.",
-   "text": "<gy-b>展示：</gy-b>你可以弃置至多 2 张手牌中的风格牌：每弃置 1 张就 <i-sb>+3 威力</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>你可以从你的手牌中弃置至多 2 张风格牌：每弃置 1 张就 <i-sb>+3 威力</i-sb>。"
   },
   {
    "eid": "ec8901b",

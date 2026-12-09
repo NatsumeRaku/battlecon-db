@@ -18,6 +18,7 @@
  "unique_ability": "Nirvana Stance",
  "unique_ability_zh": "无极姿态",
  "mechanic_summary": "Watcher has Nirvana Stance, a two-sided Form card with Calm and Wrath sides, starting Calm face up, and up to 3 Miracle counters, starting with 1. Calm has no effect: at Reveal, if she leaves Calm, she gains 1 Energy, and at End, while in Calm, she Regains 1 Miracle, up to 3. Wrath gives +2 Power, but she takes double damage. She can ante 3 Miracle to enter Divinity, a single-sided Form card: +5 Power, and at End she returns to Calm, gaining 1 extra Energy if she did not Hit. Her Finisher's alpha side can enter Divinity without spending Miracle.",
+ "mechanic_summary_zh": "观者拥有<i-sb>无极姿态</i-sb>形态牌，包含平静面与愤怒面；你拥有至多 <i-sb>3 奇迹</i-sb>。平静无效果；离开平静时获得 1 能量，结束且处于平静时回收 <i-sb>1 奇迹</i-sb>。愤怒时 <i-sb>+2 威力</i-sb>，但受到的伤害翻倍。投注 <i-sb>3 奇迹</i-sb>可变身神格：<i-sb>+5 威力</i-sb>，结束回到平静。",
  "component_list": [
   "210401b",
   "210404",

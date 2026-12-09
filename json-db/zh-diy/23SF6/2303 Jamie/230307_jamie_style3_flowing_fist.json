@@ -19,14 +19,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "前进 1;若因此与对手相邻,+2 威力。",
-   "text": "前进 1；若因此与对手相邻，<i-sb>+2 威力</i-sb>。"
+   "text": "<r-b>命中：</r-b>前进 1；若因此与对手相邻，本攻击获得 <i-sb>+2 威力</i-sb>。"
   },
   {
    "eid": "e70d76b",
    "timing": "Hit",
-   "condition": "你有 2+ 醉",
+   "condition": "你拥有 2+ 酒意",
    "effect": "+1 威力",
-   "text": "<i-sb>+1 威力</i-sb>"
+   "text": "<r-b>命中，你拥有 2+ 酒意：</r-b>本次攻击获得 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

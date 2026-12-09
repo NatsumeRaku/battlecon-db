@@ -17,7 +17,7 @@
   {
    "eid": "e93c13a",
    "timing": "Hit",
-   "condition": "你只有 1 支箭",
+   "condition": "你只有 1 箭矢",
    "effect": "+3 Power.",
    "text": "<r-b>命中，你只有 1 箭矢：</r-b><i-sb>+3 威力</i-sb>。"
   }

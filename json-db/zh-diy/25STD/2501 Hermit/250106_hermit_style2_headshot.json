@@ -16,10 +16,10 @@
  "effects": [
   {
    "eid": "e5832ba",
-   "timing": "",
-   "condition": "标记所在的槽有子弹",
+   "timing": "Ongoing",
+   "condition": "弹头所在格有弹",
    "effect": "If the marker's slot has a bullet: +2 Power.",
-   "text": "若弹头格有弹：<i-sb>+2 威力</i-sb>。"
+   "text": "若弹头所在格有弹，本攻击获得 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "DIY"

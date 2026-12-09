@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "推动或拉动 0-1。",
-   "text": "推动或拉动 0-1。"
+   "text": "<r-b>命中：</r-b>推动或拉动 0-1。"
   }
  ],
  "source": "DIY"

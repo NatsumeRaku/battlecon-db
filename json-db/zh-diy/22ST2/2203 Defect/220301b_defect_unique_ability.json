@@ -56,7 +56,7 @@
    "timing": "Ante",
    "condition": "",
    "effect": "Discard 1 Style from your hand: gain 1 Energy, or return the earliest Style in your discard pile to your hand 1 beat early.",
-   "text": "<o-b>投注：</o-b>弃置 1 张手牌中的风格牌：获得 1 能量，或使弃牌堆中最早的风格牌提前 1 回合回手。",
+   "text": "<o-b>投注：</o-b>从你的手牌中弃置 1 张风格牌：获得 1 能量，或使弃牌堆中最早的风格牌提前 1 回合回手。",
    "background": "Orange Bar"
   },
   {
@@ -85,7 +85,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Glass Orbs shatter at each End and when Evoked: remove them from the game; they cannot be regained.",
-   "text": "玻璃球在每次结束阶段或它被激发时碎裂：将其移出游戏，不能回收。"
+   "text": "玻璃球在每个结束阶段或被激发时碎裂：将其移出游戏，不能回收。"
   }
  ],
  "source": "DIY"

@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "对手被自动眩晕。",
-   "text": "对手被自动眩晕。"
+   "text": "<r-b>命中：</r-b>对手被自动眩晕。"
   }
  ],
  "source": "DIY"

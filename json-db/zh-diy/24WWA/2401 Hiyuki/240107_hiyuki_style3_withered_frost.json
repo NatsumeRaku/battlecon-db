@@ -17,9 +17,9 @@
   {
    "eid": "e2fe605",
    "timing": "Start",
-   "condition": "你的供应区有 3 张<i-sb>回刃</i-sb>",
+   "condition": "你拥有 3 归刃",
    "effect": "支付 3 归刃:本攻击+2 威力。",
-   "text": "支付 <i-sb>3 归刃</i-sb>：本攻击<i-sb>+2 威力</i-sb>。"
+   "text": "<g-b>开始，你拥有 <i-sb>3 归刃</i-sb>：</g-b>支付 <i-sb>3 归刃</i-sb>来令本攻击获得 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "DIY"

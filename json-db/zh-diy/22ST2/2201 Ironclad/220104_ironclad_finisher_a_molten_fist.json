@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "+2 Power for each Vulnerable; then consume all Vulnerable.",
-   "text": "<gy-b>展示：</gy-b>每 1 <i-sb>易伤</i-sb> 就 <i-sb>+2 威力</i-sb>；然后消耗你的所有<i-sb>易伤</i-sb>。"
+   "text": "<gy-b>展示：</gy-b>每有 <i-sb>1 易伤</i-sb>，就 <i-sb>+2 威力</i-sb>；然后消耗你所有的<i-sb>易伤</i-sb>。"
   }
  ],
  "linked": {

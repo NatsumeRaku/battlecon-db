@@ -19,14 +19,14 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2.",
-   "text": "前进 1-2。"
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
   },
   {
    "eid": "e0b9de2",
    "timing": "After",
    "condition": "",
    "effect": "后退 0-1。",
-   "text": "后退 0-1。"
+   "text": "<bl-b>后置：</bl-b>后退 0-1。"
   }
  ],
  "source": "DIY"

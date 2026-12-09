@@ -19,7 +19,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "流水时:+1 威力,+0速度。",
-   "text": "流水时：<i-sb>+1 威力</i-sb>，+0<initiative> 速度。"
+   "text": "处于<i-sb>流水</i-sb>时，本攻击获得 <i-sb>+1 威力</i-sb>与 <i-sb>+0 速度</i-sb>。"
   }
  ],
  "source": "DIY"

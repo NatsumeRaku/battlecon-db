@@ -17,7 +17,7 @@
   {
    "eid": "e2f8273",
    "timing": "Reveal",
-   "condition": "你的剑级为 3+",
+   "condition": "剑级 3+",
    "effect": "+3 Power and +0 Priority.",
    "text": "<gy-b>展示，剑级 3+：</gy-b><i-sb>+3 威力</i-sb>，<i-sb>+0 速度</i-sb>。"
   }

@@ -19,14 +19,14 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-3.",
-   "text": "前进 1-3。"
+   "text": "<bl-b>前置：</bl-b>前进 1-3。"
   },
   {
    "eid": "e5a75bd",
    "timing": "Hit",
    "condition": "",
    "effect": "拉动 0-1。",
-   "text": "拉动 0-1。"
+   "text": "<r-b>命中：</r-b>拉动 0-1。"
   }
  ],
  "source": "DIY"

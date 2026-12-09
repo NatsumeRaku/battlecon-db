@@ -27,14 +27,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Spend 1 Arrow; you cannot Hit with no Arrows.",
-   "text": "<r-b>命中：</r-b>支付 <i-sb>1 箭矢</i-sb>；若你没有箭矢，则不能命中。"
+   "text": "<r-b>命中：</r-b>支付 <i-sb>1 箭矢</i-sb>；若你没有<i-sb>箭矢</i-sb>，则不能命中。"
   },
   {
    "eid": "e213e7b",
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain 1 Arrow; if you Hit last beat, Regain 1 more.",
-   "text": "<gy-b>循环：</gy-b>回收 <i-sb>1 箭矢</i-sb>；若你上回合命中过，额外回收 <i-sb>1 箭矢</i-sb>。"
+   "text": "<b>循环：</b>回收 <i-sb>1 箭矢</i-sb>；若你上回合命中过，额外回收 <i-sb>1 箭矢</i-sb>。"
   },
   {
    "eid": "e4a9425",
@@ -48,7 +48,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "If Joy is face up: gain 1 Energy per Joy, then remove the Emotion card. If Sadness is face up: your attacks have -X Power, X = your Sadness.",
-   "text": "<g-b>开始：</g-b>若喜悦面朝上：你每有 <i-sb>1 喜悦</i-sb> 就获得 1 能量，然后将情绪卡移出。若悲伤面朝上：你的攻击 <i-sb>-X 威力</i-sb>，X 是你的<i-sb>悲伤</i-sb>数。"
+   "text": "<g-b>开始：</g-b>若喜悦面朝上：你每有 <i-sb>1 喜悦</i-sb>，就获得 1 能量，然后将情绪卡移除。若悲伤面朝上：你的攻击获得 <i-sb>-X 威力</i-sb>，X 为你的<i-sb>悲伤</i-sb>数。"
   },
   {
    "eid": "ec123e9",

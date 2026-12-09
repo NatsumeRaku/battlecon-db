@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "<g-b>开始：</g-b>你可以将手牌中 1 张牌置于<i-sb>烧毁区</i-sb>，获得 <i-sb>2 个余烬指示物</i-sb>。",
-   "text": "<g-b>开始：</g-b>你可以将手牌中 1 张牌置于<i-sb>烧毁区</i-sb>，获得 <i-sb>2 个余烬指示物</i-sb>。"
+   "text": "<g-b>开始：</g-b>你可以将手牌中的 1 张牌置于<i-sb>烧毁区</i-sb>，获得 <i-sb>2 余烬</i-sb>。"
   }
  ],
  "source": "DIY"

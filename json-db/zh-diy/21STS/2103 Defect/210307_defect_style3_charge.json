@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "<g-b>开始：</g-b>将<i-sb>闪电球标记</i-sb>移到任意一条带，然后 <i-sb>+1 护甲</i-sb>。",
-   "text": "<g-b>开始：</g-b>将<i-sb>闪电球标记</i-sb>移到任意一条带，然后 <i-sb>+1 护甲</i-sb>。"
+   "text": "<g-b>开始：</g-b>将<i-sb>闪电球标记</i-sb>移到任意带，然后获得 <b>护甲 1</b>。"
   }
  ],
  "source": "DIY"

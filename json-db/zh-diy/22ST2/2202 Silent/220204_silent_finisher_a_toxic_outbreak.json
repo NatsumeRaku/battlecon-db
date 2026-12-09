@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "+X Power; X = your Poison + 2.",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是你的<i-sb>毒素</i-sb>数 +2。"
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为你的<i-sb>毒素</i-sb>数 +2。"
   },
   {
    "eid": "e28dc8e",

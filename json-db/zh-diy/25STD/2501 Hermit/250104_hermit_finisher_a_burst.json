@@ -19,7 +19,7 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "For each bullet: +2 Power; fire all bullets.",
-   "text": "每有 1 弹：<i-sb>+2 威力</i-sb>；射出全部弹。"
+   "text": "<gy-b>展示：</gy-b>每有 <i-sb>1 弹</i-sb>，本攻击获得 <i-sb>+2 威力</i-sb>；然后射出你所有的弹。"
   }
  ],
  "linked": {

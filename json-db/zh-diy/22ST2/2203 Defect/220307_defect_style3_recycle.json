@@ -19,7 +19,7 @@
    "timing": "End",
    "condition": "",
    "effect": "You may discard 1 Style from your hand: gain 1 Energy.",
-   "text": "<g-b>结束：</g-b>你可以弃置 1 张手牌中的风格牌，获得 1 能量。"
+   "text": "<g-b>结束：</g-b>你可以从你的手牌中弃置 1 张风格牌来获得 1 能量。"
   }
  ],
  "source": "DIY"

@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为 3 加与对手同带的<i-sb>闪电球标记</i-sb>数的 2 倍。",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为 3 加与对手同带的<i-sb>闪电球标记</i-sb>数的 2 倍。"
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为 3 加上与对手同带的<i-sb>闪电球标记</i-sb>数的 2 倍。"
   }
  ],
  "linked": {

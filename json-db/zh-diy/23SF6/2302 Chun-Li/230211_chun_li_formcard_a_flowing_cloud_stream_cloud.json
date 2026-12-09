@@ -18,7 +18,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "你的攻击 +1 威力。",
-   "text": "你的攻击 <i-sb>+1 威力</i-sb>。"
+   "text": "你的攻击获得 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "linked": {

@@ -18,6 +18,7 @@
  "unique_ability": "Fuel Core",
  "unique_ability_zh": "燃料核心",
  "mechanic_summary": "Defect has 3 Orb Slots and a supply of 2 Lightning, 2 Frost, 2 Dark, 2 Plasma and 2 Glass Orbs; consumed Orbs cannot be regained. He starts with 1 Lightning and 1 Frost Orb. At Start he resolves each Orb: Lightning deals Chip 1, Frost gives Armor 2, Plasma gives 1 Energy, Dark adds 1 Dark counter, and Glass doubles its effect. Generate places an Orb into a slot, Evoking first when none is free; Evoke resolves twice and consumes the Orb; Trigger resolves once without consuming. He can Limited Ante to Evoke 1 Orb, or Ante to discard a Style for 1 Energy or an earlier Style return. Focus (max 3) raises every Orb effect; Dark (max 5) is cashed in when a Dark Orb is Evoked. Glass Orbs shatter at each End and when Evoked, and are removed from the game.",
+ "mechanic_summary_zh": "故障机器人拥有 3 个充能球槽与五种充能球各 2 枚。生成将球放入球槽，无空槽时先激发；激发结算两次并消耗，触发结算一次而不消耗。限定投注可激发 <i-sb>1 充能球</i-sb>；投注可弃置 1 张风格牌来获得 1 能量或提前回收风格。",
  "component_list": [
   "220301b",
   "220304",

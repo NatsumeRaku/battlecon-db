@@ -1,7 +1,7 @@
 {
  "id": "230401b",
  "name": "Red Cyclone",
- "name_zh": "赤旋风",
+ "name_zh": "红色旋风",
  "category": "Unique Ability",
  "series": "SF6",
  "series_full": "Street Fighter 6",
@@ -10,38 +10,39 @@
  "effects": [
   {
    "eid": "e62726c",
-   "timing": "Ongoing",
+   "timing": "Setup",
    "condition": "",
    "effect": "怪体:你的初始生命为 24。",
-   "text": "怪体：你的初始生命为 24。"
+   "text": "<b>初始设置：</b><i-sb>巨体</i-sb>：你的初始生命为 24。你拥有 <i-sb>0 摔技</i-sb>（至多 5）。"
   },
   {
    "eid": "efbddcc",
    "timing": "Damage",
-   "condition": "在距离 1",
+   "condition": "距离 1",
    "effect": "对手削命 1。",
-   "text": "对手<b>削命 1</b>。"
+   "text": "<r-b>伤害，距离 1：</r-b>对手受到 <b>削命 1</b>。"
   },
   {
    "eid": "eff03f4",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "后退 0-1。",
-   "text": "后退 0-1。"
+   "text": "<o-b>限定投注：</o-b>后退 0-1。",
+   "background": "Orange Bar"
   },
   {
    "eid": "e3228c3",
    "timing": "Ongoing",
    "condition": "",
    "effect": "摔技:螺旋打桩机与旋风绕颈命中后,对手被自动眩晕。",
-   "text": "摔技：螺旋打桩机与旋风绕颈命中后，对手被自动眩晕。"
+   "text": "<i-sb>摔技</i-sb>：螺旋打桩机与旋风绕颈命中后，对手被自动眩晕。"
   },
   {
    "eid": "ebddc94",
    "timing": "End",
    "condition": "你本回合眩晕过对手",
    "effect": "回收 1 摔技，至多 5，开局 0",
-   "text": "回收 1 摔技，至多 5，开局 0"
+   "text": "<g-b>结束，本回合你眩晕过对手：</g-b>回收 <i-sb>1 摔技</i-sb>（至多 5）。"
   }
  ],
  "source": "DIY"

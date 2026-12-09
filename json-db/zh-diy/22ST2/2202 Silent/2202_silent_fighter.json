@@ -18,6 +18,7 @@
  "unique_ability": "Mirage Poison",
  "unique_ability_zh": "蜃毒",
  "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is her Poison, then she consumes 1 Poison. She can Ante to consume 2 Poison, making the Opponent's attacks deal her 2 less damage next beat. Her Styles and Unique Base gain Poison, and some effects scale with it.",
+ "mechanic_summary_zh": "静默猎手拥有至多 <i-sb>6 毒素</i-sb>。结束阶段，对手受到 <b>削命 X</b>，X 为她的毒素数，然后她消耗 <i-sb>1 毒素</i-sb>。投注时，她可消耗 <i-sb>2 毒素</i-sb>，令下回合对手攻击对她造成的伤害 -2。",
  "component_list": [
   "220201b",
   "220204",

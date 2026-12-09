@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "推动或拉动 1",
-   "text": "推动或拉动 1"
+   "text": "<bl-b>前置：</bl-b>推动或拉动 1。"
   }
  ],
  "source": "DIY"

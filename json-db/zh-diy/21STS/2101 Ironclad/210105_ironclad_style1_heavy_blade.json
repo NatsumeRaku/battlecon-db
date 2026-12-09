@@ -26,7 +26,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "本牌<i-sb>烧毁</i-sb>，结算后进入<i-sb>烧毁区</i-sb>。本攻击每消耗 1 个<i-sb>余烬指示物</i-sb>，就 <i-sb>+1 威力</i-sb>。",
-   "text": "本牌<i-sb>烧毁</i-sb>，结算后进入<i-sb>烧毁区</i-sb>。本攻击每消耗 1 个<i-sb>余烬指示物</i-sb>，就 <i-sb>+1 威力</i-sb>。"
+   "text": "本牌<i-sb>烧毁</i-sb>，结算后进入<i-sb>烧毁区</i-sb>。本攻击每消耗 <i-sb>1 余烬</i-sb>，就 <i-sb>+1 威力</i-sb>。"
   }
  ],
  "source": "DIY"

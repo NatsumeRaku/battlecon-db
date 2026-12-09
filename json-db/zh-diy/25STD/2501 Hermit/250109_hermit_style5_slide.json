@@ -19,7 +19,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 1-2.",
-   "text": "前进 1-2。"
+   "text": "<bl-b>前置：</bl-b>前进 1-2。"
   }
  ],
  "source": "DIY"

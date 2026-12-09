@@ -17,7 +17,7 @@
   {
    "eid": "e1791ea",
    "timing": "End",
-   "condition": "你未命中",
+   "condition": "本回合未命中",
    "effect": "Resolve the effect of each Orb in each Orb Slot.",
    "text": "<g-b>结束，未命中：</g-b>结算每个充能球槽中充能球的效果。"
   }

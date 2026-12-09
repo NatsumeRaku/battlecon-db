@@ -13,7 +13,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have up to 3 Sword Rank and up to 5 Stars.",
-   "text": "你至多拥有 <i-sb>3 剑级</i-sb> 与 <i-sb>5 星力</i-sb>。"
+   "text": "你至多拥有 <i-sb>3 剑级</i-sb>与 <i-sb>5 星力</i-sb>。"
   },
   {
    "eid": "ee2a0a4",
@@ -27,7 +27,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Sword Rank 1: your attacks have +1 Power. Rank 2: +1 Power, +0~1 Range, and Armor 1 the first time you take damage each beat. Rank 3: +2 Power, +0~1 Range, +0 Priority, and Armor 1 the first time you take damage each beat.",
-   "text": "剑级 1：你的所有攻击 <i-sb>+1 威力</i-sb>。剑级 2：<i-sb>+1 威力</i-sb>、<i-sb>+0~1 距离</i-sb>，且每回合你首次受到伤害时获得 <b>护甲 1</b>。剑级 3：<i-sb>+2 威力</i-sb>、<i-sb>+0~1 距离</i-sb>、<i-sb>+0 速度</i-sb>，且每回合你首次受到伤害时获得 <b>护甲 1</b>。"
+   "text": "剑级 1：你的所有攻击获得 <i-sb>+1 威力</i-sb>。剑级 2：<i-sb>+1 威力</i-sb>、<i-sb>+0~1 距离</i-sb>，且每回合你首次受到伤害时，获得 <b>护甲 1</b>。剑级 3：<i-sb>+2 威力</i-sb>、<i-sb>+0~1 距离</i-sb>、<i-sb>+0 速度</i-sb>，且每回合你首次受到伤害时，获得 <b>护甲 1</b>。"
   },
   {
    "eid": "e9ba0fd",
@@ -41,7 +41,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend 2 Stars: Regain 1 Sword Rank. At rank 3, instead restore 2 Life.",
-   "text": "<o-b>限定投注：</o-b>支付 <i-sb>2 星力</i-sb>：回收 <i-sb>1 剑级</i-sb>。若你已为剑级 3，改为回复 2 生命。",
+   "text": "<o-b>限定投注：</o-b>支付 <i-sb>2 星力</i-sb>：回收 <i-sb>1 剑级</i-sb>。若你已达到剑级 3，改为回复 2 生命。",
    "background": "Orange Bar"
   }
  ],

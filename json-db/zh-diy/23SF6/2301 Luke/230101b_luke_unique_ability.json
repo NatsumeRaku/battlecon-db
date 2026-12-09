@@ -13,29 +13,30 @@
    "timing": "Setup",
    "condition": "",
    "effect": "消耗所有蓄力。",
-   "text": "消耗所有蓄力。"
+   "text": "<b>初始设置：</b>你拥有 <i-sb>0 蓄力</i-sb>（至多 3）。"
   },
   {
    "eid": "ed1b8e8",
    "timing": "Reveal",
    "condition": "",
+   "optional": true,
    "effect": "蓄力:本回合你的攻击 -2 速度。",
-   "text": "蓄力：本回合你的攻击 <i-sb>-2 速度</i-sb>。",
-   "optional": true
+   "text": "<gy-b>展示，可选：</gy-b>你获得 <i-sb>1 蓄力</i-sb>；本回合你的攻击 <i-sb>-2 速度</i-sb>。"
   },
   {
    "eid": "ed11c78",
    "timing": "End",
    "condition": "",
    "effect": "回收 1 蓄力。",
-   "text": "回收 1 蓄力。"
+   "text": "<g-b>结束：</g-b>回收 <i-sb>1 蓄力</i-sb>。"
   },
   {
    "eid": "e8c3214",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "支付 1 蓄力:+2 威力。",
-   "text": "支付 1 蓄力：<i-sb>+2 威力</i-sb>。"
+   "text": "<o-b>限定投注：</o-b>支付 <i-sb>1 蓄力</i-sb>：本次攻击获得 <i-sb>+2 威力</i-sb>。",
+   "background": "Orange Bar"
   }
  ],
  "source": "DIY"

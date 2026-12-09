@@ -18,6 +18,7 @@
  "unique_ability": "Flowing Cloud Stream",
  "unique_ability_zh": "行云流水",
  "mechanic_summary": "Chun-Li's Flowing Cloud Stream is a two-sided Form card (Cloud/Water), starting Water-side up. Cloud gives attacks +1 Power; Water gives attacks +1 Priority and Range +0~1. At Reveal, she may switch stance once per beat, gaining <i-sb>1 Flow</i-sb> (up to 6) when she does.",
+ "mechanic_summary_zh": "春丽拥有<i-sb>行云流水</i-sb>形态牌，包含行云面与流水面，初始流水面朝上。行云令攻击获得 <i-sb>+1 威力</i-sb>；流水令攻击获得 <i-sb>+1 速度</i-sb>与 <i-sb>+0~1 距离</i-sb>。展示时，她每回合可以切换 1 次形态，并获得 <i-sb>1 流转</i-sb>（至多 6）。",
  "component_list": [
   "230201b",
   "230204",

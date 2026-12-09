@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "推动或拉动 1;行云时:+2 威力。",
-   "text": "推动或拉动 1；行云时：<i-sb>+2 威力</i-sb>。"
+   "text": "<r-b>命中：</r-b>推动或拉动 1；处于<i-sb>行云</i-sb>时，本攻击获得 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "source": "DIY"

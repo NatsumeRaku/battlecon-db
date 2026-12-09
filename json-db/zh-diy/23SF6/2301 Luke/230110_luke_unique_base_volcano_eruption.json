@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "推动或拉动 1-2。",
-   "text": "推动或拉动 1-2。"
+   "text": "<r-b>命中：</r-b>推动或拉动 1-2。"
   }
  ],
  "source": "DIY"

@@ -13,15 +13,15 @@
    "timing": "Setup",
    "condition": "",
    "effect": "行云流水面朝上。",
-   "text": "行云流水面朝上。"
+   "text": "<b>初始设置：</b>将<i-sb>行云流水</i-sb>的<i-sb>流水</i-sb>面朝上。"
   },
   {
    "eid": "ea6388c",
    "timing": "Reveal",
    "condition": "",
+   "optional": true,
    "effect": "切换形态，每回合至多 1 次；切换时获得 <i-sb>1 流转</i-sb>（至多 6）。",
-   "text": "切换形态，每回合至多 1 次；切换时获得 <i-sb>1 流转</i-sb>（至多 6）。",
-   "optional": true
+   "text": "<gy-b>展示，可选：</gy-b>变为<i-sb>行云</i-sb>或<i-sb>流水</i-sb>（每回合至多 1 次）；当你如此做时，获得 <i-sb>1 流转</i-sb>（至多 6）。"
   }
  ],
  "source": "DIY"

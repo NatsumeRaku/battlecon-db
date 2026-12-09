@@ -18,9 +18,9 @@
    "eid": "e3781d2",
    "timing": "Hit",
    "condition": "",
+   "optional": true,
    "effect": "Discard 1 Style from your hand: +2 Power and Regain 1 Vulnerable.",
-   "text": "<r-b>命中，可选：</r-b>弃置 1 张手牌中的风格牌：<i-sb>+2 威力</i-sb>，并回收 <i-sb>1 易伤</i-sb>。",
-   "optional": true
+   "text": "<r-b>命中，可选：</r-b>从你的手牌中弃置 1 张风格牌：<i-sb>+2 威力</i-sb>，并回收 <i-sb>1 易伤</i-sb>。"
   }
  ],
  "source": "DIY"

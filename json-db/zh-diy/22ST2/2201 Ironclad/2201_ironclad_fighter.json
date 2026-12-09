@@ -13,11 +13,12 @@
  "level": "Advanced",
  "level_zh": "高级",
  "fighting_styles": "Slugger",
- "special_mechanic": "Vaku's Pact",
+ "special_mechanic": "Vakuu's Pact",
  "special_mechanic_zh": "瓦库之契",
  "unique_ability": "Vakuu's Pact",
  "unique_ability_zh": "瓦库之契",
  "mechanic_summary": "Ironclad has up to 2 Vulnerable and up to 3 Ember, starting with none. His Limited Ante spends 2 Energy to Regain 1 Vulnerable. At Hit he may consume any number of Vulnerable: for each one, +X Power, where X is half his attack's printed Power, rounded down. At Recycle, if he discarded a Style due to an effect this beat, he Regains 1 Ember (max 3). Ember is cashed in by his Finisher's beta side.",
+ "mechanic_summary_zh": "铁甲战士拥有至多 <i-sb>2 易伤</i-sb>与 <i-sb>3 余烬</i-sb>。限定投注支付 2 能量来回收 <i-sb>1 易伤</i-sb>；命中时可消耗任意数量的易伤，每消耗 <i-sb>1 易伤</i-sb>就 <i-sb>+X 威力</i-sb>，X 为本次攻击印刷威力的一半（向下取整）。循环时，若他本回合弃置过风格牌，回收 <i-sb>1 余烬</i-sb>。",
  "component_list": [
   "220101b",
   "220104",

@@ -34,14 +34,14 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Once each beat, the first time you take attack damage, change it to Ostin's Life -1.",
-   "text": "替伤：每回合你首次受到攻击伤害时，改为奥斯提的生命 -1。"
+   "text": "替伤：每回合你首次受到攻击伤害时，该伤害改为奥斯提的生命 -1。"
   },
   {
    "eid": "e3044da",
    "timing": "Ongoing",
    "condition": "",
    "effect": "奥斯提生命为 0 时休眠：将其贴在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提：回复 4 生命，置于你所在的格。",
-   "text": "奥斯提生命为 0 时休眠：将其贴在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提：回复 4 生命，置于你所在的格。"
+   "text": "奥斯提生命为 0 时休眠：将其放置在你弃牌堆中最早的风格牌上；该牌回到你的手牌时，重置奥斯提：回复 4 生命，置于你所在的格。"
   },
   {
    "eid": "e4be2c0",

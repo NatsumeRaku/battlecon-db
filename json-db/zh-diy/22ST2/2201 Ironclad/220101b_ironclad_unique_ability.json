@@ -13,37 +13,37 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "You have up to 2 Vulnerable and up to 3 Ember.",
-   "text": "你至多拥有 <i-sb>2 易伤</i-sb> 与 <i-sb>3 余烬</i-sb>。"
+   "text": "你至多拥有 <i-sb>2 易伤</i-sb>与 <i-sb>3 余烬</i-sb>。"
   },
   {
    "eid": "e366669",
    "timing": "Setup",
    "condition": "",
    "effect": "Start with 0 Vulnerable and 0 Ember.",
-   "text": "<b>初始设置：</b>你拥有 0 <i-sb>易伤</i-sb> 与 0 <i-sb>余烬</i-sb>。"
+   "text": "<b>初始设置：</b>你拥有 <i-sb>0 易伤</i-sb>与 <i-sb>0 余烬</i-sb>。"
   },
   {
    "eid": "e45e889",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend 2 Energy: Regain 1 Vulnerable.",
-   "text": "<o-b>限定投注：</o-b>支付 2 能量，回收 <i-sb>1 易伤</i-sb>。",
+   "text": "<o-b>限定投注：</o-b>支付 2 能量来回收 <i-sb>1 易伤</i-sb>。",
    "background": "Orange Bar"
   },
   {
    "eid": "eb69c0f",
    "timing": "Hit",
    "condition": "",
+   "optional": true,
    "effect": "<r-b>命中，可选：</r-b>消耗任意数量<i-sb>易伤</i-sb>：每消耗 1 易伤就 <i-sb>+X 威力</i-sb>，X 是你本次攻击印刷威力的一半（向下取整）。",
-   "text": "<r-b>命中，可选：</r-b>消耗任意数量<i-sb>易伤</i-sb>：每消耗 1 易伤就 <i-sb>+X 威力</i-sb>，X 是你本次攻击印刷威力的一半（向下取整）。",
-   "optional": true
+   "text": "<r-b>命中，可选：</r-b>消耗任意数量的<i-sb>易伤</i-sb>：每消耗 <i-sb>1 易伤</i-sb>，就 <i-sb>+X 威力</i-sb>，X 为你本次攻击印刷威力的一半（向下取整）。"
   },
   {
    "eid": "e7cd9c8",
    "timing": "Recycle",
    "condition": "你本回合弃置过风格牌",
    "effect": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。",
-   "text": "<gy-b>循环，本回合你弃置过风格牌：</gy-b>回收 <i-sb>1 余烬</i-sb>（至多 3）。"
+   "text": "<b>循环，本回合你弃置过风格牌：</b>回收 <i-sb>1 余烬</i-sb>（至多 3）。"
   }
  ],
  "source": "DIY"

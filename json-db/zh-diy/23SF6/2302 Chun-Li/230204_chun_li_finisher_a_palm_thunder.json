@@ -19,7 +19,7 @@
    "timing": "Start",
    "condition": "",
    "effect": "威力+X，X 为你的<i-sb>流转</i-sb>数加 2，至多 8",
-   "text": "威力+X，X 为你的<i-sb>流转</i-sb>数加 2，至多 8"
+   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为你的<i-sb>流转</i-sb>数 +2（至多 8）。"
   }
  ],
  "linked": {

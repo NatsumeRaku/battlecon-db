@@ -19,7 +19,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "流水时:本攻击距离再 +0~1。",
-   "text": "流水时：本攻击距离再 +0~1。"
+   "text": "处于<i-sb>流水</i-sb>时，本攻击获得 <i-sb>+0~1 距离</i-sb>。"
   }
  ],
  "source": "DIY"

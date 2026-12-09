@@ -18,7 +18,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "你的攻击 +1 速度,+0~1 距离。",
-   "text": "你的攻击 <i-sb>+1 速度</i-sb>，<i-sb>+0~1 距离</i-sb>。"
+   "text": "你的攻击获得 <i-sb>+1 速度</i-sb>与 <i-sb>+0~1 距离</i-sb>。"
   }
  ],
  "linked": {

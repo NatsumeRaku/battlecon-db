@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "眩晕对手。",
-   "text": "眩晕对手。"
+   "text": "<r-b>命中：</r-b>眩晕对手。"
   }
  ],
  "linked": {

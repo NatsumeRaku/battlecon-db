@@ -1,7 +1,7 @@
 {
  "id": "240101b",
  "name": "Blade Return",
- "name_zh": "<i-sb>归刃</i-sb>",
+ "name_zh": "归刃",
  "category": "Unique Ability",
  "series": "WWA",
  "series_full": "Wuthering Waves",
@@ -13,21 +13,21 @@
    "timing": "Setup",
    "condition": "",
    "effect": "消耗所有归刃;常世身面朝上。",
-   "text": "消耗所有<i-sb>归刃</i-sb>；<i-sb>常世身</i-sb>面朝上。"
+   "text": "<b>初始设置：</b>你拥有 <i-sb>0 归刃</i-sb>（至多 3）。将<i-sb>常世身</i-sb>面朝上。"
   },
   {
    "eid": "edf1f6e",
    "timing": "Hit",
    "condition": "",
    "effect": "获得 1 归刃。",
-   "text": "获得 <i-sb>1 归刃</i-sb>。"
+   "text": "<r-b>命中：</r-b>获得 <i-sb>1 归刃</i-sb>。"
   },
   {
    "eid": "ea702a4",
    "timing": "Hit",
-   "condition": "你的供应区有 3 张<i-sb>回刃</i-sb>（每回合一次）",
+   "condition": "你拥有 3 归刃（每回合限 1 次）",
    "effect": "支付 3 归刃:将霜冻状态牌放到对手面前。",
-   "text": "支付 <i-sb>3 归刃</i-sb>：将霜冻状态牌放到对手面前。"
+   "text": "<r-b>命中，你拥有 <i-sb>3 归刃</i-sb>（每回合限 1 次）：</r-b>支付 <i-sb>3 归刃</i-sb>来将<i-sb>霜冻</i-sb>状态牌放到对手面前。"
   }
  ],
  "source": "DIY"

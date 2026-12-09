@@ -19,7 +19,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "<r-b>命中：</r-b>将 2 个<i-sb>中毒指示物</i-sb>施加于对手。",
-   "text": "<r-b>命中：</r-b>将 2 个<i-sb>中毒指示物</i-sb>施加于对手。"
+   "text": "<r-b>命中：</r-b>将 <i-sb>2 毒素</i-sb>施加于对手。"
   }
  ],
  "source": "DIY"

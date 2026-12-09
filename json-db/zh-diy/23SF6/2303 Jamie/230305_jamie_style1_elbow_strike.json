@@ -17,9 +17,9 @@
   {
    "eid": "e44e8e9",
    "timing": "Hit",
-   "condition": "你有 3+ 醉",
+   "condition": "你拥有 3+ 酒意",
    "effect": "眩晕对手。",
-   "text": "眩晕对手。"
+   "text": "<r-b>命中，你拥有 3+ 酒意：</r-b>眩晕对手。"
   }
  ],
  "source": "DIY"

@@ -26,7 +26,7 @@
    "timing": "End",
    "condition": "你本回合未命中",
    "effect": "Return this Style to your hand.",
-   "text": "<g-b>结束，本回合未命中：</g-b>将本风格收回你的手牌。"
+   "text": "<g-b>结束，本回合未命中：</g-b>将本风格返回你的手牌。"
   }
  ],
  "source": "DIY"

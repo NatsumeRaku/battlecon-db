@@ -18,6 +18,7 @@
  "unique_ability": "Echo Quiver",
  "unique_ability_zh": "余音箭袋",
  "mechanic_summary": "Fool has up to 3 Arrows, starting with 3. At Hit he must spend 1 Arrow, and cannot Hit without one. At Recycle he Regains 1 Arrow, plus 1 more if he Hit last beat. His Emotion card is two-sided: off the board = none, face up = 1, sideways = 2, max 2, Joy and Sadness mutually exclusive. At Start, Joy gives 1 Energy per Joy and is then removed; Sadness reduces his attacks' Power by 1 per Sadness. At End he retreats 0-1.",
+ "mechanic_summary_zh": "愚者拥有至多 <i-sb>3 箭矢</i-sb>。命中时必须支付 <i-sb>1 箭矢</i-sb>；循环时回收 <i-sb>1 箭矢</i-sb>，若上回合命中过则额外回收 <i-sb>1 箭矢</i-sb>。情绪卡双面，包含喜悦面与悲伤面；开始阶段结算其效果；结束阶段后退 0-1。",
  "component_list": [
   "220601b",
   "220604",

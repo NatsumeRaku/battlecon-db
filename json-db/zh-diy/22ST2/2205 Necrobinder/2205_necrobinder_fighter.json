@@ -18,6 +18,7 @@
  "unique_ability": "Nether Pact",
  "unique_ability_zh": "殁境契约",
  "mechanic_summary": "Necrobinder has up to 6 Doom; at End, if her Doom is at least the Opponent's current Life, the Opponent is eliminated. Ostin is a follower marker with up to 4 Life, starting at 4 in her space. Once each beat, the first attack damage she takes is changed to Ostin's Life -1. At 0 Life Ostin goes dormant on the earliest Style in her discard pile and resets when that card returns to hand. At End, Ostin moves 1 space toward the Opponent.",
+ "mechanic_summary_zh": "亡灵契约师拥有至多 <i-sb>6 厄运</i-sb>。结束阶段，若她的厄运不小于对手当前生命，对手被消灭。<i-sb>奥斯提</i-sb>是生命至多 4 的随从标记，每回合首次替她承受攻击伤害；生命为 0 时休眠，结束阶段朝对手转移 1 格。",
  "component_list": [
   "220501b",
   "220504",

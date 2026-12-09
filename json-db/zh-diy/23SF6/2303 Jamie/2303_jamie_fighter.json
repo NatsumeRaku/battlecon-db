@@ -18,6 +18,7 @@
  "unique_ability": "Drunk",
  "unique_ability_zh": "醉意",
  "mechanic_summary": "Jamie has up to 4 Drunk counters and starts with 0. He can Limited Ante to remove 1 Energy and Regain 1 Drunk (drinking in public). At Hit, he may optionally Regain 1 Drunk. At Hit with 0 Drunk, -1 Power; at Hit with 3+ Drunk, +1 Power.",
+ "mechanic_summary_zh": "杰米拥有至多 <i-sb>4 酒意</i-sb>，初始为 0。限定投注支付 1 能量来回收 <i-sb>1 酒意</i-sb>；命中时可回收 <i-sb>1 酒意</i-sb>。命中时，0 酒意则 <i-sb>-1 威力</i-sb>，3+ 酒意则 <i-sb>+1 威力</i-sb>。",
  "component_list": [
   "230301b",
   "230304",

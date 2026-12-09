@@ -14,10 +14,11 @@
  "level_zh": "高级",
  "fighting_styles": "Mage",
  "special_mechanic": "Blade Return",
- "special_mechanic_zh": "<i-sb>归刃</i-sb>",
+ "special_mechanic_zh": "归刃",
  "unique_ability": "Blade Return",
- "unique_ability_zh": "<i-sb>归刃</i-sb>",
+ "unique_ability_zh": "归刃",
  "mechanic_summary": "Hiyuki has 3 <i-sb>Blade Return</i-sb>, starting with 0 and up to 3: consume all to start, Regain 1 on Hit, and spend <i-sb>3 Blade Return</i-sb> to trigger Frostbite or gain +2 Power. Her Finisher beta spends all <i-sb>Blade Return</i-sb> for a burst. <i-sb>Eternal Form</i-sb>/<i-sb>Prayer Form</i-sb> is a two-sided Form card; <i-sb>Prayer Form</i-sb> gives +1 Power. Her Unique Base <i-sb>Prayer</i-sb> switches stance.",
+ "mechanic_summary_zh": "绯雪拥有至多 <i-sb>3 归刃</i-sb>，初始为 0。命中获得 <i-sb>1 归刃</i-sb>；拥有 <i-sb>3 归刃</i-sb>时，可支付 <i-sb>3 归刃</i-sb>将<i-sb>霜冻</i-sb>状态牌放到对手面前。形态在<i-sb>常世身</i-sb>与<i-sb>预求身</i-sb>间切换；预求身令攻击获得 <i-sb>+1 威力</i-sb>。",
  "component_list": [
   "240101b",
   "240104",

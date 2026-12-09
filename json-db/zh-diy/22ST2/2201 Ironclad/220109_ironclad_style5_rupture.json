@@ -26,7 +26,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "This beat, +1 Power for each damage you take.",
-   "text": "本回合，你每受到 1 点伤害就 <i-sb>+1 威力</i-sb>。"
+   "text": "本回合，你每受到 1 伤害，就 <i-sb>+1 威力</i-sb>。"
   },
   {
    "eid": "e83e1f8",

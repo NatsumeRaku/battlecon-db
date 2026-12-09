@@ -18,7 +18,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "<i-sb>无极姿态</i-sb>翻面朝下并禁用。",
-   "text": "<i-sb>无极姿态</i-sb>翻面朝下并禁用。"
+   "text": "<i-sb>无极姿态</i-sb>翻面朝下并停用。"
   },
   {
    "eid": "e0edcea",
@@ -37,7 +37,7 @@
   {
    "eid": "eeed962",
    "timing": "End",
-   "condition": "你未命中",
+   "condition": "未命中",
    "effect": "Gain 1 Energy.",
    "text": "<g-b>结束，未命中：</g-b>获得 1 能量。"
   }

@@ -19,14 +19,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "对手下回合 -1 速度。",
-   "text": "对手下回合 <i-sb>-1 速度</i-sb>。"
+   "text": "<r-b>命中：</r-b>下回合，对手拥有 <i-sb>-1 速度</i-sb>。"
   },
   {
    "eid": "e4c5d6a",
    "timing": "Ongoing",
    "condition": "",
    "effect": "2+蓄力:距离再 +1。",
-   "text": "2+蓄力：距离再 +1。"
+   "text": "你拥有 <i-sb>2+ 蓄力</i-sb>时，本攻击获得 <i-sb>+1 距离</i-sb>。"
   }
  ],
  "source": "DIY"
