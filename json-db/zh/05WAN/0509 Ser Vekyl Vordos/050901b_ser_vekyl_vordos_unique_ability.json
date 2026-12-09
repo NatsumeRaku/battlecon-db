@@ -14,7 +14,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Wisp on the center of the arena. The remaining Wisps are in your supply",
-   "text": "<b>初始设置：</b>将 1 个<i-sb>魂奴</i-sb>放在场地中央。其余<i-sb>魂奴</i-sb>置于你的补给区。"
+   "text": "<b>初始设置：</b>将 1 个<i-sb>魂奴</i-sb>放在场地中央。其余<i-sb>魂奴</i-sb>置于你的供给区。"
   },
   {
    "eid": "e745238",

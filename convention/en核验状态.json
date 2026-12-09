@@ -1282,12 +1282,12 @@
   "050901b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/05WAN/0509 Ser Vekyl Vordos/050901b_ser_vekyl_vordos_unique_ability.png",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "zh effects[0].text（术语）",
-   "notes": "卡面三段与 en 逐字一致，`1 Wisp` 计数物标签、`Chip 1` 粗体、`<o-b>`/`<g-b>` 均符。zh 仅「置于你的补给区」用「补给区」，对照表行212 为「供给区」。",
-   "fixed": false
+   "notes": "2026-12-09 按对照表把 zh Setup 的补给区改为供给区。卡面三段与 en 逐字一致，`1 Wisp` 计数物标签、`Chip 1` 粗体、`<o-b>`/`<g-b>` 均符。zh 仅「置于你的补给区」用「补给区」，对照表行212 为「供给区」。",
+   "fixed": true
   },
   "051001b": {
    "date": "2026-12-09",
