@@ -552,12 +552,12 @@
   "011801b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/01WAR/0118 Zaamassal Kett/011801b_zaamassal_kett_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[0].text（e0a9b73）、[1].text（e3c0b68）：`Tranquil/平静` 漏斜半粗",
-   "notes": "卡面 `You are Tranquil (other Paradigms remain inactive).` 与 `become Tranquil.` 中 `Tranquil` 均为斜半粗；en/zh 裸词。同段 `Gate/门径` 已入 `<i-sb>`，说明是漏标而非有意留白；`Paradigms` 在 `<i>` 括注内，可不另标。",
-   "fixed": false
+   "notes": "2026-12-09 按卡图给 Tranquil/平静补斜半粗。卡面 `You are Tranquil (other Paradigms remain inactive).` 与 `become Tranquil.` 中 `Tranquil` 均为斜半粗；en/zh 裸词。同段 `Gate/门径` 已",
+   "fixed": true
   },
   "020101b": {
    "date": "2026-12-09",
