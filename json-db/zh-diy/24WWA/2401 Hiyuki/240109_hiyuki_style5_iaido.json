@@ -8,8 +8,8 @@
  "series_full_zh": "鸣潮",
  "crest": "<yellow-hexagon>",
  "stats": {
-  "range": "",
-  "power": "",
+  "range": "+0",
+  "power": "+0",
   "priority": "-1",
   "guard": "+0"
  },

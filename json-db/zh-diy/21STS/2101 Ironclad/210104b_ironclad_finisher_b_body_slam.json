@@ -25,8 +25,8 @@
    "eid": "e4121a4",
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为你当前护甲值的 2 倍，最低为 2。",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为你当前护甲值的 2 倍（最低为 2）。"
+   "effect": "+2X Power; X = your current Armor (minimum 2).",
+   "text": "<g-b>开始：</g-b><i-sb>+2X 威力</i-sb>，X 为你当前护甲值（最低为 2）。"
   }
  ],
  "linked": {

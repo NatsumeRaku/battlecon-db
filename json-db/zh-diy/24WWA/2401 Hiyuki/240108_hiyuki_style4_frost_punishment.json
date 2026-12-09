@@ -9,7 +9,7 @@
  "crest": "<orange-pentagon>",
  "stats": {
   "range": "+0~1",
-  "power": "",
+  "power": "+0",
   "priority": "+2",
   "guard": "+0"
  },
