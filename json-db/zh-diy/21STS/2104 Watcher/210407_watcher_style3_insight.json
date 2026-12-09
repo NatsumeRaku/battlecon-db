@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e66f75f",
+   "eid": "210407_e1",
    "timing": "Reveal",
-   "condition": "处于平静",
-   "effect": "Gain 1 Energy.",
-   "text": "<gy-b>展示，处于平静：</gy-b>获得 1 能量。"
+   "condition": "你处于平静",
+   "effect": "展示，你处于平静：获得 1 能量。",
+   "text": "<gy-b>展示，你处于平静：</gy-b>获得 1 能量。"
   }
  ],
  "source": "DIY"

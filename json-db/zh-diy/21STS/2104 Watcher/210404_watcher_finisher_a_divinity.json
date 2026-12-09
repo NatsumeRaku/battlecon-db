@@ -15,16 +15,26 @@
  },
  "effects": [
   {
-   "eid": "e04d165",
+   "eid": "210404_e1",
    "timing": "Reveal",
    "condition": "",
-   "effect": "<gy-b>展示：</gy-b>变为<i-sb>神格</i-sb>（不支付奇迹）。",
-   "text": "<gy-b>展示：</gy-b>变为<i-sb>神格</i-sb>（不支付奇迹）。"
+   "effect": "展示：进入神格（本回合停用姿态）。",
+   "text": "<gy-b>展示：</gy-b>进入<i-sb>神格</i-sb>（本回合停用<i-sb>姿态</i-sb>）。"
+  },
+  {
+   "eid": "210404_e2",
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "持续：+5 威力。",
+   "text": "<b>持续：</b>+5 威力。"
+  },
+  {
+   "eid": "210404_e3",
+   "timing": "End",
+   "condition": "",
+   "effect": "结束：返回平静。",
+   "text": "<g-b>结束：</g-b>返回<i-sb>平静</i-sb>。"
   }
  ],
- "linked": {
-  "side": "face",
-  "id": "210404b"
- },
  "source": "DIY"
 }

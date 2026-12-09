@@ -15,11 +15,12 @@
  },
  "effects": [
   {
-   "eid": "e5ce0c1",
+   "eid": "210110_e1",
    "timing": "Reveal",
    "condition": "",
-   "effect": "<gy-b>展示：</gy-b>你可以将至多 2 张风格牌置于<i-sb>烧毁区</i-sb>，每张就 <i-sb>+2 威力</i-sb> 并获得 <i-sb>1 个余烬指示物</i-sb>。",
-   "text": "<gy-b>展示：</gy-b>你可以将至多 2 张风格牌置于<i-sb>烧毁区</i-sb>，每张就 <i-sb>+2 威力</i-sb>并获得 <i-sb>1 余烬</i-sb>。"
+   "effect": "展示，可选：将至多 2 张手牌中的风格放入烧毁区；每张使本攻击 +2 威力，并回收 1 余烬。",
+   "text": "<gy-b>展示，可选：</gy-b>将至多 2 张手牌中的风格放入<i-sb>烧毁区</i-sb>；每张使本攻击 +2 威力，并回收 1 <i-sb>余烬</i-sb>。",
+   "optional": true
   }
  ],
  "source": "DIY"

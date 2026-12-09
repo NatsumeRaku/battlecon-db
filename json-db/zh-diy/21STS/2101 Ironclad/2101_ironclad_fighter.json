@@ -17,18 +17,18 @@
  "special_mechanic_zh": "余烬",
  "unique_ability": "Burning Blood",
  "unique_ability_zh": "燃血之躯",
- "mechanic_summary": "Ironclad has up to 5 Ember counters and starts with 0. Cards with Burn go to the public Burn Pile instead of the loop; each card that enters the Burn Pile Regains 1 Ember. At Reveal, the Burn Pile gives +1 Power per card (max +3); at Ante, he may spend 2 Ember for +2 Power.",
- "mechanic_summary_zh": "铁甲战士拥有至多 <i-sb>5 余烬</i-sb>，初始为 0。带<i-sb>烧毁</i-sb>的牌结算后进入公开的<i-sb>烧毁区</i-sb>，不进入循环；每有 1 张牌进入烧毁区，他回收 <i-sb>1 余烬</i-sb>。展示时，烧毁区每有 1 张牌就 <i-sb>+1 威力</i-sb>（至多 +3）；投注时，他可消耗 <i-sb>2 余烬</i-sb>令本次攻击获得 <i-sb>+2 威力</i-sb>。",
+ "mechanic_summary": "铁甲战士用公开的烧毁区与余烬换取力量：带烧毁的牌进入烧毁区，回收余烬；展示时按烧毁区牌数加威力，投注时可花余烬强化。",
+ "mechanic_summary_zh": "铁甲战士用公开的烧毁区与余烬换取力量：带烧毁的牌进入烧毁区，回收余烬；展示时按烧毁区牌数加威力，投注时可花余烬强化。",
  "component_list": [
   "210101b",
-  "210104",
-  "210104b",
+  "210110",
   "210105",
   "210106",
   "210107",
   "210108",
   "210109",
-  "210110"
+  "210104",
+  "210104b"
  ],
  "source": "DIY"
 }

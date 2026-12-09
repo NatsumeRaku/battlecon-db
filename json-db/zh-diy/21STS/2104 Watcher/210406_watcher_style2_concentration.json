@@ -15,25 +15,25 @@
  },
  "effects": [
   {
-   "eid": "e35bc1b",
+   "eid": "210406_e1",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Become Calm.",
-   "text": "<gy-b>展示：</gy-b>变为<i-sb>平静</i-sb>。"
+   "effect": "展示：切换为平静。",
+   "text": "<gy-b>展示：</gy-b>切换为<i-sb>平静</i-sb>。"
   },
   {
-   "eid": "eb7d3d6",
+   "eid": "210406_e2",
    "timing": "Start",
    "condition": "",
-   "effect": "Retreat 1-2.",
+   "effect": "开始：后退 1-2。",
    "text": "<g-b>开始：</g-b>后退 1-2。"
   },
   {
-   "eid": "ea58350",
+   "eid": "210406_e3",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "Armor 1",
-   "text": "<b>护甲 1</b>"
+   "effect": "持续：护甲 1。",
+   "text": "<b>持续：</b>护甲 1。"
   }
  ],
  "source": "DIY"

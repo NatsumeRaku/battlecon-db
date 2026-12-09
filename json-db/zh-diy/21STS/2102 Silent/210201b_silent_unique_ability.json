@@ -6,28 +6,34 @@
  "series": "STS",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "mechanic_summary": "Silent applies Poison (public, max 5) to the opponent. Poison ticks at the opponent's End phase; if the opponent Hits you this beat, it ticks early.",
  "effects": [
   {
-   "eid": "efca155",
+   "eid": "210201b_e1",
    "timing": "Setup",
    "condition": "",
-   "effect": "<b>初始设置：</b>你拥有 5 个<i-sb>中毒指示物</i-sb>，放在你的供应区。",
-   "text": "<b>初始设置：</b>你拥有 <i-sb>5 毒素</i-sb>，放置在你的供应区。"
+   "effect": "初始设置：你拥有 5 毒素（供应区）。",
+   "text": "<b>初始设置：</b>你拥有 5 <i-sb>毒素</i-sb>（供应区）。"
   },
   {
-   "eid": "edc2499",
+   "eid": "210201b_e2",
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>将 1 个<i-sb>中毒指示物</i-sb>施加于对手。",
-   "text": "<r-b>命中：</r-b>将 <i-sb>1 毒素</i-sb>施加于对手。"
+   "effect": "命中：对对手施加 1 毒素。",
+   "text": "<r-b>命中：</r-b>对对手施加 1 <i-sb>毒素</i-sb>。"
   },
   {
-   "eid": "eacddf4",
+   "eid": "210201b_e3",
+   "timing": "End",
+   "condition": "",
+   "effect": "结束：对手每有 1 毒素，受到 1 伤害，无视护甲。",
+   "text": "<g-b>结束：</g-b>对手每有 1 <i-sb>毒素</i-sb>，受到 1 伤害，无视护甲。"
+  },
+  {
+   "eid": "210201b_e4",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "对手的<i-sb>结束阶段</i-sb>：每个施加于对手的<i-sb>中毒指示物</i-sb>对其造成 <i-sb>1 伤害</i-sb>，无视护甲。若对手本回合命中你，该结算在命中后立即触发一次。",
-   "text": "毒发：对手的结束阶段，每个施加于对手的<i-sb>毒素</i-sb>对其造成 <i-sb>1 伤害</i-sb>，无视护甲。若对手本回合命中你，毒发在命中后立即触发一次。"
+   "effect": "持续：对手命中你时，在本次攻击结束时触发一次毒发（每回合至多 1 次）。",
+   "text": "<b>持续：</b>对手命中你时，在本次攻击结束时触发一次<i-sb>毒发</i-sb>（每回合至多 1 次）。"
   }
  ],
  "source": "DIY"

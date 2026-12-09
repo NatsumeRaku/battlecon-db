@@ -15,23 +15,19 @@
  },
  "effects": [
   {
-   "eid": "e78e832",
-   "timing": "End",
-   "condition": "",
-   "effect": "Gain 2 Energy.",
-   "text": "<g-b>结束：</g-b>获得 2 能量。"
-  },
-  {
-   "eid": "ee3bb31",
+   "eid": "210304b_e1",
    "timing": "Reveal",
    "condition": "",
-   "effect": "This beat, the Opponent cannot use Limited Ante.",
-   "text": "<gy-b>展示：</gy-b>本回合，对手不能使用<i-sb>限定投注</i-sb>。"
+   "effect": "展示：本回合对手不能使用限定投注。",
+   "text": "<gy-b>展示：</gy-b>本回合对手不能使用限定投注。"
+  },
+  {
+   "eid": "210304b_e2",
+   "timing": "End",
+   "condition": "",
+   "effect": "结束：获得 2 能量。",
+   "text": "<g-b>结束：</g-b>获得 2 能量。"
   }
  ],
- "linked": {
-  "side": "back",
-  "id": "210304"
- },
  "source": "DIY"
 }

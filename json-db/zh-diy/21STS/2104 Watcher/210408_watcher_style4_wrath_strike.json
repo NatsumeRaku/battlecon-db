@@ -15,17 +15,17 @@
  },
  "effects": [
   {
-   "eid": "e0d7b6e",
+   "eid": "210408_e1",
    "timing": "Ongoing",
-   "condition": "你处于愤怒",
-   "effect": "处于<i-sb>愤怒</i-sb>时，<i-sb>+1 威力</i-sb>。",
-   "text": "处于<i-sb>愤怒</i-sb>时，本攻击获得 <i-sb>+1 威力</i-sb>。"
+   "condition": "",
+   "effect": "持续：若你处于愤怒，本攻击 +1 威力。",
+   "text": "<b>持续：</b>若你处于<i-sb>愤怒</i-sb>，本攻击 +1 威力。"
   },
   {
-   "eid": "ebd1cb4",
+   "eid": "210408_e2",
    "timing": "Hit",
    "condition": "",
-   "effect": "Advance 1-2.",
+   "effect": "命中：前进 1-2。",
    "text": "<r-b>命中：</r-b>前进 1-2。"
   }
  ],

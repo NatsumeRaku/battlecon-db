@@ -6,35 +6,42 @@
  "series": "STS",
  "series_full": "Slay the Spire",
  "series_full_zh": "杀戮尖塔",
- "mechanic_summary": "Defect places Orbs in distance bands (Near 1-2 / Mid 3-4 / Far 5+). Orb positions are public and contest the opponent's movement.",
  "effects": [
   {
-   "eid": "e37ec58",
+   "eid": "210301b_e1",
    "timing": "Setup",
    "condition": "",
-   "effect": "<b>初始设置：</b>将 1 个<i-sb>闪电球标记</i-sb>放在<i-sb>近带</i-sb>，位置公开。",
-   "text": "<b>初始设置：</b>将 <i-sb>1 闪电球标记</i-sb>放在<i-sb>近带</i-sb>，位置公开。"
+   "effect": "初始设置：在一个空格放置 1 个闪电球。",
+   "text": "<b>初始设置：</b>在一个空格放置 1 个<i-sb>闪电球</i-sb>。"
   },
   {
-   "eid": "e89c344",
+   "eid": "210301b_e2",
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b>你可以将<i-sb>闪电球标记</i-sb>移到相邻的带。",
-   "text": "<g-b>开始：</g-b>你可以将<i-sb>闪电球标记</i-sb>移到相邻的带。"
+   "effect": "开始，可选：将充能球移动 1 格。",
+   "text": "<g-b>开始，可选：</g-b>将<i-sb>充能球</i-sb>移动 1 格。",
+   "optional": true
   },
   {
-   "eid": "eb02a17",
+   "eid": "210301b_e3",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "当对手在<i-sb>闪电球标记</i-sb>所在的带结束移动时，该标记对其造成 <i-sb>1 伤害</i-sb>。",
-   "text": "每当对手在<i-sb>闪电球标记</i-sb>所在的带结束移动时，该标记对其造成 <i-sb>1 伤害</i-sb>。"
+   "effect": "持续：放置时，将充能球放到空格；引爆时，移除充能球并结算其引爆效果。每回合至多触发 1 次、引爆 1 次。",
+   "text": "<b>持续：</b>放置时，将<i-sb>充能球</i-sb>放到空格；引爆时，移除<i-sb>充能球</i-sb>并结算其引爆效果。每回合至多触发 1 次、引爆 1 次。"
   },
   {
-   "eid": "e2f6396",
-   "timing": "Hit",
+   "eid": "210301b_e4",
+   "timing": "End",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+1 威力</i-sb>。",
-   "text": "<r-b>命中：</r-b>若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+1 威力</i-sb>。"
+   "effect": "结束：若对手与充能球同格或相邻，触发其持续效果。",
+   "text": "<g-b>结束：</g-b>若对手与<i-sb>充能球</i-sb>同格或相邻，触发其持续效果。"
+  },
+  {
+   "eid": "210301b_e5",
+   "timing": "Ongoing",
+   "condition": "",
+   "effect": "持续：闪电球：同格或相邻对手受到 1 伤害；引爆：+2 威力。冰霜球：获得 1 护甲；引爆：推或拉 1。暗影球：对手 -1 速度；引爆：获得 1 能量。",
+   "text": "<b>持续：</b><i-sb>闪电球</i-sb>：同格或相邻对手受到 1 伤害；引爆：+2 威力。<i-sb>冰霜球</i-sb>：获得 1 护甲；引爆：推或拉 1。<i-sb>暗影球</i-sb>：对手 -1 速度；引爆：获得 1 能量。"
   }
  ],
  "source": "DIY"

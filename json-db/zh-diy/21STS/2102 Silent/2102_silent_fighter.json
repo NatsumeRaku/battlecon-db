@@ -17,18 +17,18 @@
  "special_mechanic_zh": "致命毒素",
  "unique_ability": "Deadly Poison",
  "unique_ability_zh": "致命毒素",
- "mechanic_summary": "Silent has up to 6 Poison counters. At End, the Opponent takes Chip X, where X is the number of Poison counters she has, then remove 1 Poison. Her Styles and Unique Base can give her Poison, and some effects scale with the amount of Poison she has.",
- "mechanic_summary_zh": "静默猎手拥有至多 <i-sb>6 毒素</i-sb>。对手的结束阶段，其受到等同于自身毒素数的伤害，然后移除 <i-sb>1 毒素</i-sb>；若对手本回合命中她，该结算在命中后立即触发一次。她的风格与专属招式可施加毒素，部分效果按毒素数缩放。",
+ "mechanic_summary": "寂静猎手用毒素延迟爆发：命中施加毒素，结束阶段按毒素数造成无视护甲的伤害；被对手命中时可提前触发一次毒发。",
+ "mechanic_summary_zh": "寂静猎手用毒素延迟爆发：命中施加毒素，结束阶段按毒素数造成无视护甲的伤害；被对手命中时可提前触发一次毒发。",
  "component_list": [
   "210201b",
-  "210204",
-  "210204b",
+  "210210",
   "210205",
   "210206",
   "210207",
   "210208",
   "210209",
-  "210210",
+  "210204",
+  "210204b",
   "210298"
  ],
  "source": "DIY"

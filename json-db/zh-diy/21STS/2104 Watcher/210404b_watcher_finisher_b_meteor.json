@@ -15,16 +15,12 @@
  },
  "effects": [
   {
-   "eid": "e5e638e",
+   "eid": "210404b_e1",
    "timing": "Hit",
    "condition": "",
-   "effect": "Next beat, the Opponent cannot Retreat.",
+   "effect": "命中：下回合，对手不能后退。",
    "text": "<r-b>命中：</r-b>下回合，对手不能后退。"
   }
  ],
- "linked": {
-  "side": "back",
-  "id": "210404"
- },
  "source": "DIY"
 }

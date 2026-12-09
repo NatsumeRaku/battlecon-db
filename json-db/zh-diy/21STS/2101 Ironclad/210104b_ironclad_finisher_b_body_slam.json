@@ -8,30 +8,26 @@
  "series_full_zh": "杀戮尖塔",
  "crest": "<gray-star8>",
  "stats": {
-  "range": 1,
+  "range": "1",
   "power": "2X",
   "priority": 5,
   "guard": 3
  },
  "effects": [
   {
-   "eid": "ebefaad",
+   "eid": "210104b_e1",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "<b>护甲 4</b>",
-   "text": "<b>护甲 4</b>"
+   "effect": "持续：护甲 4。",
+   "text": "<b>持续：</b>护甲 4。"
   },
   {
-   "eid": "e4121a4",
+   "eid": "210104b_e2",
    "timing": "Start",
    "condition": "",
-   "effect": "+2X Power; X = your current Armor (minimum 2).",
-   "text": "<g-b>开始：</g-b><i-sb>+2X 威力</i-sb>，X 为你当前护甲值（最低为 2）。"
+   "effect": "开始：+2X 威力，X 为你当前护甲（最低 2）。",
+   "text": "<g-b>开始：</g-b>+2X 威力，X 为你当前护甲（最低 2）。"
   }
  ],
- "linked": {
-  "side": "back",
-  "id": "210104"
- },
  "source": "DIY"
 }

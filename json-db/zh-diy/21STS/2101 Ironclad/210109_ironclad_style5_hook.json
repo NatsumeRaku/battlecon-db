@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ec27523",
+   "eid": "210109_e1",
    "timing": "Hit",
    "condition": "",
-   "effect": "Next beat, the Opponent has -2 Power and -1 Priority.",
-   "text": "<r-b>命中：</r-b>下回合，对手拥有 <i-sb>-2 威力</i-sb>与 <i-sb>-1 速度</i-sb>。"
+   "effect": "命中：下回合，对手 -2 威力、-1 速度。",
+   "text": "<r-b>命中：</r-b>下回合，对手 -2 威力、-1 速度。"
   }
  ],
  "source": "DIY"

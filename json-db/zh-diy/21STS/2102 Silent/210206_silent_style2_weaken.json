@@ -15,18 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e312791",
+   "eid": "210206_e1",
    "timing": "Hit",
    "condition": "",
-   "effect": "Next beat, the Opponent's attacks deal 2 less damage to you.",
-   "text": "<r-b>命中：</r-b>下回合，对手的攻击对你造成的伤害 -2。"
-  },
-  {
-   "eid": "e91f41d",
-   "timing": "Hit",
-   "condition": "3+ 毒素",
-   "effect": "The Opponent has -1 Priority.",
-   "text": "<r-b>命中，3+ 毒素：</r-b>对手拥有 <i-sb>-1 速度</i-sb>。"
+   "effect": "命中：下回合，对手对你造成的伤害 -2；若对手有 3+ 毒素，对手 -1 速度。",
+   "text": "<r-b>命中：</r-b>下回合，对手对你造成的伤害 -2；若对手有 3+ <i-sb>毒素</i-sb>，对手 -1 速度。"
   }
  ],
  "source": "DIY"

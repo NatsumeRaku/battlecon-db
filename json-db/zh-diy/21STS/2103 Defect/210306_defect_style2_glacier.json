@@ -15,17 +15,17 @@
  },
  "effects": [
   {
-   "eid": "e141619",
+   "eid": "210306_e1",
    "timing": "Reveal",
    "condition": "",
-   "effect": "Generate 1 Frost Orb.",
-   "text": "<gy-b>展示：</gy-b>生成 <i-sb>1 冰霜球</i-sb>。"
+   "effect": "展示：放置 1 个冰霜球。",
+   "text": "<gy-b>展示：</gy-b>放置 1 个<i-sb>冰霜球</i-sb>。"
   },
   {
-   "eid": "ee5f433",
+   "eid": "210306_e2",
    "timing": "Before",
    "condition": "",
-   "effect": "Retreat 1-2.",
+   "effect": "前置：后退 1-2。",
    "text": "<bl-b>前置：</bl-b>后退 1-2。"
   }
  ],

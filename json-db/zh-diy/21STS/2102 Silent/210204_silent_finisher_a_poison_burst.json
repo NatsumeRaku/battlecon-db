@@ -15,23 +15,19 @@
  },
  "effects": [
   {
-   "eid": "e00faa3",
+   "eid": "210204_e1",
    "timing": "Start",
    "condition": "",
-   "effect": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 是施加于对手的<i-sb>中毒指示物</i-sb>数的两倍。",
-   "text": "<g-b>开始：</g-b><i-sb>+X 威力</i-sb>，X 为施加于对手的<i-sb>毒素</i-sb>数的 2 倍。"
+   "effect": "开始：+X 威力，X 为对手毒素数的 2 倍。",
+   "text": "<g-b>开始：</g-b>+X 威力，X 为对手<i-sb>毒素</i-sb>数的 2 倍。"
   },
   {
-   "eid": "e027999",
+   "eid": "210204_e2",
    "timing": "Hit",
    "condition": "",
-   "effect": "<r-b>命中：</r-b>移除施加于对手的所有<i-sb>中毒指示物</i-sb>。本牌不能被反击。",
-   "text": "<r-b>命中：</r-b>移除施加于对手的所有<i-sb>毒素</i-sb>。本牌不能被反击。"
+   "effect": "命中：移除对手所有毒素。本攻击不能被反击。",
+   "text": "<r-b>命中：</r-b>移除对手所有<i-sb>毒素</i-sb>。本攻击不能被反击。"
   }
  ],
- "linked": {
-  "side": "face",
-  "id": "210204b"
- },
  "source": "DIY"
 }

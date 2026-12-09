@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "ebfad87",
+   "eid": "210305_e1",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+2 威力</i-sb>；否则 <i-sb>+0</i-sb>。",
-   "text": "若对手与<i-sb>闪电球标记</i-sb>同带，<i-sb>+2 威力</i-sb>；否则 <i-sb>+0</i-sb>。"
+   "effect": "持续：若对手与充能球同格或相邻，本攻击 +2 威力。",
+   "text": "<b>持续：</b>若对手与<i-sb>充能球</i-sb>同格或相邻，本攻击 +2 威力。"
   }
  ],
  "source": "DIY"

@@ -15,11 +15,11 @@
  },
  "effects": [
   {
-   "eid": "e1791ea",
+   "eid": "210309_e1",
    "timing": "End",
-   "condition": "本回合未命中",
-   "effect": "Resolve the effect of each Orb in each Orb Slot.",
-   "text": "<g-b>结束，未命中：</g-b>结算每个充能球槽中充能球的效果。"
+   "condition": "本攻击未命中",
+   "effect": "结束，本攻击未命中：再次触发充能球的持续效果。",
+   "text": "<g-b>结束，本攻击未命中：</g-b>再次触发<i-sb>充能球</i-sb>的持续效果。"
   }
  ],
  "source": "DIY"

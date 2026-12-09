@@ -10,35 +10,24 @@
  "stats": {
   "range": "1~3",
   "power": 3,
-  "priority": "7<initiative>",
+  "priority": 7,
   "guard": 0
  },
  "effects": [
   {
-   "eid": "ed8bb17",
+   "eid": "210204b_e1",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "This beat, prevent the Opponent's attacks from Hitting you, and prevent all incoming damage.",
-   "text": "本回合，防止对手的攻击命中你，并防止所有即将对你造成的伤害。"
+   "effect": "持续：本回合防止对手的攻击命中你，并防止即将对你造成的伤害。",
+   "text": "<b>持续：</b>本回合防止对手的攻击命中你，并防止即将对你造成的伤害。"
   },
   {
-   "eid": "e63552a",
+   "eid": "210204b_e2",
    "timing": "End",
    "condition": "",
-   "effect": "Next beat, you have -2 Priority.",
-   "text": "<g-b>结束：</g-b>下回合，你拥有 <i-sb>-2 速度</i-sb>。"
-  },
-  {
-   "eid": "eeed962",
-   "timing": "End",
-   "condition": "",
-   "effect": "Gain 1 Energy.",
-   "text": "<g-b>结束：</g-b>获得 1 能量。"
+   "effect": "结束：下回合你 -2 速度；获得 1 能量。",
+   "text": "<g-b>结束：</g-b>下回合你 -2 速度；获得 1 能量。"
   }
  ],
- "linked": {
-  "side": "back",
-  "id": "210204"
- },
  "source": "DIY"
 }
