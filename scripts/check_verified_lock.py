@@ -82,7 +82,8 @@ def text_paths(old: dict | None, new: dict | None) -> list[str]:
 
 
 def fighter_of(path: str) -> str | None:
-    if not path.startswith('json-db/') or not path.endswith('.json'):
+    # 核验锁只覆盖 zh 中文卡面文本；en 文本由维护者按 TTS 图自行核对，用户 2026-12-09 确认不锁。
+    if not path.startswith('json-db/zh/') or not path.endswith('.json'):
         return None
     match = re.match(r'^(\d{4})', os.path.basename(path))
     return match.group(1) if match else None
