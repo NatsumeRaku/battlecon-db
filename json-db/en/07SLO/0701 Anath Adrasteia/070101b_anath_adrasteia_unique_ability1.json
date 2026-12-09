@@ -23,6 +23,7 @@
   {
    "eid": "ef887f8",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive",
    "text": "While an <i-sb>Aspect</i-sb> is in your Discard Piles, it is inactive and cannot be activated. <i-sb>Aspects</i-sb> put into your supply are inactive."

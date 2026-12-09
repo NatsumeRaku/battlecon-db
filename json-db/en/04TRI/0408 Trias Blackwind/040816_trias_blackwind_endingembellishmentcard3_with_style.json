@@ -10,6 +10,7 @@
   {
    "eid": "edfbbc7",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled",
    "text": "<b>You cannot be Pushed or Pulled.</b>"

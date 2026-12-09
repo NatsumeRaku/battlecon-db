@@ -15,6 +15,7 @@
   {
    "eid": "ef267cd",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "The Opponent cannot enter spaces adjacent to you",
    "text": "<b>The Opponent cannot enter spaces adjacent to you.</b>"

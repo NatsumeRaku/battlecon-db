@@ -24,6 +24,7 @@
   {
    "eid": "e72b438",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play",
    "text": "<i-sb>Desperation</i-sb>: You have <i-sb>Desperation</i-sb> if you have 3 or fewer <i-sb>Deities</i-sb>, whether active or inactive, in play."

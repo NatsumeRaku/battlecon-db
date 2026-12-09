@@ -19,6 +19,7 @@
   {
    "eid": "e852187",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, Chip 2",
    "text": "若沃德劳控制的移动效果将对手移至场地边缘，<b>削命 2</b>。"
@@ -26,6 +27,7 @@
   {
    "eid": "e324717",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If Wardlaw would apply a movement effect to the Opponent while they are. already on an edge of the arena, he may instead Chip 2",
    "text": "若沃德劳要对已位于场地边缘的对手应用移动效果，他可改为<b>削命 2</b>。"

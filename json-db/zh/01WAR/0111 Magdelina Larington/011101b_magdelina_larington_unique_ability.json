@@ -19,6 +19,7 @@
   {
    "eid": "e11b54d",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Level Up: Level Up by activating g the next Level in sequence (o → 1 > 2 →3 > 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one",
    "text": "升级：按顺序激活下一个等级来升级<i>（0 → 1 → 2 → 3 → 4 → 5）</i>。同一时间只能有 1 个等级处于激活状态。激活新等级时停用任何较旧的等级。"

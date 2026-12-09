@@ -17,6 +17,7 @@
   {
    "eid": "eccb8b4",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Avoid attacks from Opponents on the opposite side of the Gate",
    "text": "<b>回避<i-sb>门径</i-sb>另一侧对手的攻击。</b>"

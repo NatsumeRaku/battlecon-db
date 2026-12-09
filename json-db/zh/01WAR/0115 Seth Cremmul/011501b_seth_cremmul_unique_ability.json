@@ -20,6 +20,7 @@
   {
    "eid": "eaf5437",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight",
    "text": "<b>预知：</b>当对手的招式是你以投注指定的那个时，你拥有<i-sb>预知</i-sb>。"

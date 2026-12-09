@@ -16,6 +16,7 @@
   {
    "eid": "e11b54d",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Level Up: Level Up by activating the next Level in sequence (0 → 1 → 2 →3 → 4 → 5). Only one Level can be active at a time. Deactivate any older Level when activating a new one",
    "text": "Level Up: Level Up by activating the next Level in sequence <i>(0 → 1 → 2 →3 → 4 → 5)</i>. Only one Level can be active at a time. Deactivate any older Level when activating a new one."

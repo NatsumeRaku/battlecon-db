@@ -16,6 +16,7 @@
   {
    "eid": "e852187",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, Chip 2",
    "text": "If a movement effect Wardlaw controls moves the Opponent to an edge of the arena, <b>Chip 2</b>."
@@ -23,6 +24,7 @@
   {
    "eid": "e324717",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If Wardlaw would apply a movement effect to the Opponent while they are already on an edge of the arena, he may instead Chip 2",
    "text": "If Wardlaw would apply a movement effect to the Opponent while they are already on an edge of the arena, he may instead <b>Chip 2</b>."

@@ -17,6 +17,7 @@
   {
    "eid": "e0830d6",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Cannot take more than X damage, where X is 3 plus your current Level",
    "text": "你不能受到超过 X 点伤害，X 为 3 加上你当前的等级。"

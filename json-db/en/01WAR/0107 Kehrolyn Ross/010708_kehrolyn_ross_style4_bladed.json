@@ -15,6 +15,7 @@
   {
    "eid": "eaac32f",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Morph: Blades",
    "text": "<i-sb>Morph</i-sb>: <i-sb>Blades</i-sb>."

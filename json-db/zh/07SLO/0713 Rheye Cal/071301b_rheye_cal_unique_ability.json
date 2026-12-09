@@ -27,6 +27,7 @@
   {
    "eid": "e54ee69",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If an Opponent enters a Talisman's space, turn it face-up, perform its effect, then trash it",
    "text": "若对手进入 1 个 <i-sb>护符</i-sb>所在格，将其翻面朝上，执行其效果，然后移除它。"
@@ -34,6 +35,7 @@
   {
    "eid": "e536547",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Opponents cannot look at Talismans in your supply or face-down Talismans on the board",
    "text": "<b>对手不能查看你供给区中的 <i-sb>护符</i-sb>或场上正面朝下的 <i-sb>护符</i-sb>。</b>"

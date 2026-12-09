@@ -16,6 +16,7 @@
   {
    "eid": "eaf30a9",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "(Each space can contain only one Zombie.)",
    "text": "<i>(Each space can contain only one <i-sb>Zombie</i-sb>.)</i>"

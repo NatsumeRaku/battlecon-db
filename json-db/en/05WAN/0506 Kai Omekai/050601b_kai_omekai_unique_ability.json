@@ -24,6 +24,7 @@
   {
    "eid": "e1680bc",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Perplexed: -1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat",
    "text": "<i-sb>Perplexed</i-sb>: <i-sb>-1 Priority</i-sb> for each active <i-sb>Function</i-sb>, then deactivate all <i-sb>Functions</i-sb>. You may not ante more <i-sb>Functions</i-sb> this beat."

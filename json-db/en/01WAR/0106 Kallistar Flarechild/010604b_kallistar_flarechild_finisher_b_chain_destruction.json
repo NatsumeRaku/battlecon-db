@@ -16,6 +16,7 @@
   {
    "eid": "ecc8bed",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "Ignore Armor."

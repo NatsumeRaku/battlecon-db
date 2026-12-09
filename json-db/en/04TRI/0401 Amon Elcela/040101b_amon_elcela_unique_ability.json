@@ -16,6 +16,7 @@
   {
    "eid": "e24aac4",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one",
    "text": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one."

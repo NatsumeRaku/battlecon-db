@@ -15,6 +15,7 @@
   {
    "eid": "eccb8b4",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Avoid attacks from Opponents on the opposite side of the Gate",
    "text": "<b>Avoid attacks from Opponents on the opposite side of the <i-sb>Gate</i-sb>.</b>"

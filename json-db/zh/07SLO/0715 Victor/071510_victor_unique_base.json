@@ -17,6 +17,7 @@
   {
    "eid": "e1ef6eb",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>。"

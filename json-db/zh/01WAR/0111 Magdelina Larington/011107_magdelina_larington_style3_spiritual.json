@@ -17,6 +17,7 @@
   {
    "eid": "e649185",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If this attack did not hit, you cannot gain Trance or Level Up",
    "text": "若此攻击未命中，你不能获得<i-sb>凝神</i-sb>或升级。"

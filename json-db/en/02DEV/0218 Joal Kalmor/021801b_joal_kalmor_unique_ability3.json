@@ -16,6 +16,7 @@
   {
    "eid": "ec0d233",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles",
    "text": "<i-sb>Stockpile</i-sb>: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The <i-sb>Stockpile</i-sb> can be checked by any player at any time. Cards in the <i-sb>Stockpile</i-sb> are not in Joal's Hand nor Discard Piles."

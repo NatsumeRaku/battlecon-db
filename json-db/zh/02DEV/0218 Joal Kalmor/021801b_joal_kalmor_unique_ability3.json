@@ -18,6 +18,7 @@
   {
    "eid": "ec0d233",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles",
    "text": "<i-sb>储备区</i-sb>：这是一个独立区域，存放乔尔在游戏中可获取的招式。任何玩家可在任意时刻查看<i-sb>储备区</i-sb>。<i-sb>储备区</i-sb>中的卡既不在乔尔的手牌中，也不在弃牌堆中。"

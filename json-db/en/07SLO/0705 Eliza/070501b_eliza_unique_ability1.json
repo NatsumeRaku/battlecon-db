@@ -16,6 +16,7 @@
   {
    "eid": "e593b53",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Cannot activate a Genre that was deactivated this beat",
    "text": "<b>You cannot activate a <i-sb>Genre</i-sb> that was deactivated this beat.</b>"
@@ -23,6 +24,7 @@
   {
    "eid": "e97f0af",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Your attacks have the triggers on your active Genres",
    "text": "Your attacks have the triggers on your active <i-sb>Genres</i-sb>."

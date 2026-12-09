@@ -17,6 +17,7 @@
   {
    "eid": "e8b2d48",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<b>无视韧性</b>，<b>无视护甲</b>。"

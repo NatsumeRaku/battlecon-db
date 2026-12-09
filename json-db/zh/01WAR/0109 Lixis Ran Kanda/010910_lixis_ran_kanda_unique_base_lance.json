@@ -17,6 +17,7 @@
   {
    "eid": "ef267cd",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "The Opponent cannot enter spaces adjacent to you",
    "text": "<b>对手不能进入与你相邻的格。</b>"

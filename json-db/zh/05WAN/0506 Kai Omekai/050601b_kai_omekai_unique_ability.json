@@ -27,6 +27,7 @@
   {
    "eid": "e1680bc",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Perplexed: -1 Priority for each active Function, then deactivate all Functions. You may not ante more Functions this beat",
    "text": "<i-sb>困惑</i-sb>：每有 1 张激活的<i-sb>功能牌</i-sb>，你获得 <i-sb>-1 速度</i-sb>，然后停用所有<i-sb>功能牌</i-sb>。本回合你不能投注更多<i-sb>功能牌</i-sb>。"

@@ -24,6 +24,7 @@
   {
    "eid": "e19f29c",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Conviction: You have Conviction if the opponent's attack contains copy of a card in your Geas Pile",
    "text": "<i-sb>Conviction</i-sb>: You have <i-sb>Conviction</i-sb> if the opponent's attack contains copy of a card in your <i-sb>Geas Pile</i-sb>."

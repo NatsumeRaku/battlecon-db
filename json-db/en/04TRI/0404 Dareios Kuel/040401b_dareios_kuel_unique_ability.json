@@ -24,6 +24,7 @@
   {
    "eid": "ed65e38",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles",
    "text": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles."

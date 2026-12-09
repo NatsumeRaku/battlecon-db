@@ -19,6 +19,7 @@
   {
    "eid": "e593b53",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Cannot activate a Genre that was deactivated this beat",
    "text": "<b>你不能激活本回合已停用的<i-sb>流派</i-sb>。</b>"
@@ -26,6 +27,7 @@
   {
    "eid": "e97f0af",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Your attacks have the triggers on your active Genres",
    "text": "你的攻击拥有你已激活<i-sb>流派</i-sb>上的触发。"

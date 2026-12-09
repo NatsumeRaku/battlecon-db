@@ -26,6 +26,7 @@
   {
    "eid": "ed4eac3",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "While a Suggestion is in your discard piles, it is inactive and cannot be activated. Suggestions put into your supply are inactive",
    "text": "<b>当<i-sb>建议</i-sb>位于你的弃牌堆中时，它处于未激活状态且无法被激活。放入供给区的<i-sb>建议</i-sb>处于未激活状态。</b>"

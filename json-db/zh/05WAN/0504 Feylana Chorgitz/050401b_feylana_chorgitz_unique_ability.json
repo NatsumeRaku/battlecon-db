@@ -27,6 +27,7 @@
   {
    "eid": "e19f29c",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Conviction: You have Conviction if the opponent's attack contains copy of a card in your Geas Pile",
    "text": "<i-sb>信念</i-sb>：若对手的攻击中包含你<i-sb>缚约区</i-sb>中某张牌的副本，你拥有<i-sb>信念</i-sb>。"

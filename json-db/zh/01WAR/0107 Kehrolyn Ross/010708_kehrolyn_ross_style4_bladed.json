@@ -17,6 +17,7 @@
   {
    "eid": "eaac32f",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Morph: Blades",
    "text": "<i-sb>变身</i-sb>：<i-sb>利刃</i-sb>。"

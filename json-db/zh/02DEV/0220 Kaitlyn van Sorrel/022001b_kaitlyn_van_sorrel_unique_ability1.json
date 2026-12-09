@@ -18,6 +18,7 @@
   {
    "eid": "e0ba2a9",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Wormhole: You and the Opponent have -1 Range per Wormhole between them and you. You may ignore any amount of this penalty when checking your range",
    "text": "<i-sb>虫洞</i-sb>：你与对手之间每有 1 个<i-sb>虫洞</i-sb>，双方距离就<i-sb>-1 距离</i-sb>。检查距离时你可以忽略任意数量的此惩罚。"

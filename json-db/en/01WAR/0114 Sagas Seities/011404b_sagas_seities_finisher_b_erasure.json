@@ -16,6 +16,7 @@
   {
    "eid": "e8b2d48",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "Ignore Guard, Ignore Armor."

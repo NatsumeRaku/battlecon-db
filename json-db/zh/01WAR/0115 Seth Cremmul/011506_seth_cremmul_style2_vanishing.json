@@ -17,6 +17,7 @@
   {
    "eid": "e2e0efd",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Avoid attacks at Range 4+",
    "text": "<b>回避距离 4+ 的攻击。</b>"

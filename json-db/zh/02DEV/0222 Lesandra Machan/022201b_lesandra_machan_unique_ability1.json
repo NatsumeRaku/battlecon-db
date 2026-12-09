@@ -18,6 +18,7 @@
   {
    "eid": "e50c72d",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Blood: Your Blood is equal to the damage you dealt during this beat (it re sets to 0 after Recycle)",
    "text": "鲜血：你的鲜血等于你本回合造成的伤害<i>（在循环后重置为 0）</i>。"

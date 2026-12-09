@@ -26,6 +26,7 @@
   {
    "eid": "ef887f8",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive",
    "text": "当<i-sb>面相</i-sb>位于你的弃牌堆中时，它处于未激活状态且无法被激活。放入供给区的<i-sb>面相</i-sb>处于未激活状态。"

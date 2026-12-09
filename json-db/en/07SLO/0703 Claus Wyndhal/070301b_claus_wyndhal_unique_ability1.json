@@ -16,6 +16,7 @@
   {
    "eid": "ea60cdf",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If you would Advance past the Opponent, instead you may end your movement adjacent to them (without Advancing past). Push 1 per point of movement you had remaining. Then, Chip 1 per space the Opponent moved due to the Push",
    "text": "If you would Advance past the Opponent, instead you may end your movement adjacent to them <i>(without Advancing past)</i>. Push 1 per point of movement you had remaining. Then, <b>Chip 1</b> per space the Opponent moved due to the Push."

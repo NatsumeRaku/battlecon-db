@@ -25,6 +25,7 @@
   {
    "eid": "e4ad720",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "0 Threat: No benefits",
    "text": "<i-sb>0 威胁</i-sb>：无增益。"
@@ -32,6 +33,7 @@
   {
    "eid": "ed8b17f",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "1 Threat: +1 Power, +2 Guard 2 Threat: +2 Power, +4 Guard",
    "text": "<i-sb>1 威胁</i-sb>：<i-sb>+1 威力</i-sb>，<i-sb>+2 韧性</i-sb><br><i-sb>2 威胁</i-sb>：<i-sb>+2 威力</i-sb>，<i-sb>+4 韧性</i-sb>。"
@@ -39,6 +41,7 @@
   {
    "eid": "eb70f86",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "3 Threat: +3 Power, Stun Immunity",
    "text": "<i-sb>3 威胁</i-sb>：<i-sb>+3 威力</i-sb>，<b>眩晕免疫</b>。"
@@ -46,6 +49,7 @@
   {
    "eid": "e3f3723",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "4+ Threat: You cannot avoid attacks. Become stunned",
    "text": "<i-sb>4+ 威胁</i-sb>：你不能回避攻击。你被眩晕。"

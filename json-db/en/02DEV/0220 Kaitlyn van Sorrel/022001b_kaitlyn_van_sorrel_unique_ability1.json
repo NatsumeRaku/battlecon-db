@@ -16,6 +16,7 @@
   {
    "eid": "e0ba2a9",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Wormhole: You and the Opponent have -1 Range per Wormhole between them and you. You may ignore any amount of this penalty when checking your range",
    "text": "<i-sb>Wormhole</i-sb>: You and the Opponent have <i-sb>-1 Range</i-sb> per <i-sb>Wormhole</i-sb> between them and you. You may ignore any amount of this penalty when checking your range."

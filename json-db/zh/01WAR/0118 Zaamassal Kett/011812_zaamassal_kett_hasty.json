@@ -14,6 +14,7 @@
   {
    "eid": "e01bb96",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "(You have a tiebreaker.)",
    "text": "<i>（你拥有一次破局。）</i>"

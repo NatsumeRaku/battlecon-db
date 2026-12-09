@@ -15,6 +15,7 @@
   {
    "eid": "e0830d6",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Cannot take more than X damage, where X is 3 plus your current Level",
    "text": "You cannot take more than X damage, where X is 3 plus your current Level."

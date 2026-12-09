@@ -16,6 +16,7 @@
   {
    "eid": "eb276fe",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Dravil's Ice triggers activate if he is closer to the Ice Marker than any Opponent. Dravil's Steam triggers activate if he is closer to the Steam Marker than any Opponent. (If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)",
    "text": "Dravil's <i-sb>Ice</i-sb> triggers activate if he is closer to the <i-sb>Ice</i-sb> Marker than any Opponent. Dravil's <i-sb>Steam</i-sb> triggers activate if he is closer to the <i-sb>Steam</i-sb> Marker than any Opponent. <i>(If there are Opponents on both sides of Dravil, he activates both kinds of triggers.)</i>"

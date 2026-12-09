@@ -19,6 +19,7 @@
   {
    "eid": "e8b0aa5",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If you deplete a Fury or Control, also flip it over to its opposite side. (Converting Fury to Control or vice versa.)",
    "text": "若你消耗 1 <i-sb>狂怒</i-sb>或控制，也将其翻面至相反一侧。<i>（将<i-sb>狂怒</i-sb>转为控制，或反之。）</i>"

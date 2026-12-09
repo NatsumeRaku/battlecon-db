@@ -15,6 +15,7 @@
   {
    "eid": "e218dd3",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Stun Immunity, Ignore Armor, the Gate cannot be placed or shifted. X is on or adjacent to the Gate",
    "text": "<b>Stun Immunity</b>, <b>Ignore Armor</b>, the <i-sb>Gate</i-sb> cannot be placed or shifted. X is on or adjacent to the <i-sb>Gate</i-sb>."

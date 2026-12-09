@@ -27,6 +27,7 @@
   {
    "eid": "ed65e38",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Drinks: Drinks remain active and apply to attacks even while in the Discard Piles",
    "text": "饮品牌：饮品牌保持激活并适用于攻击，即使位于弃牌堆中。"

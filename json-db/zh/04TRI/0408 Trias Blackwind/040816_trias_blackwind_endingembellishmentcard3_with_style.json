@@ -12,6 +12,7 @@
   {
    "eid": "edfbbc7",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "You cannot be Pushed or Pulled",
    "text": "<b>你不能被推动或拉动。</b>"

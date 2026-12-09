@@ -34,6 +34,7 @@
   {
    "eid": "ec1c529",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Opponents cannot look at Tactics in your hand or face-down Tactics",
    "text": "<b>对手不能查看你手牌中的<i-sb>战术牌</i-sb>或面朝下的<i-sb>战术牌</i-sb>。</b>"

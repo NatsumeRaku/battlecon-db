@@ -17,6 +17,7 @@
   {
    "eid": "e360d3d",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Stun Immunity. X is on the Gate",
    "text": "<b>眩晕免疫</b>，X 位于<i-sb>门径</i-sb>上。"

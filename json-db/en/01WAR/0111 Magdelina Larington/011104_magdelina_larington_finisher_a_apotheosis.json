@@ -15,6 +15,7 @@
   {
    "eid": "e7af2d5",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "<b>Ignore Guard</b>."

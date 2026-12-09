@@ -17,6 +17,7 @@
   {
    "eid": "e25cead",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Check Range from Juto. (This attack cannot hit if Juto is not in the arena.)",
    "text": "从<i-sb>树斗</i-sb>处计算距离。<i>（若<i-sb>树斗</i-sb>不在竞技场上，此攻击不能命中。）</i>"

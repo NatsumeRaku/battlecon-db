@@ -17,6 +17,7 @@
   {
    "eid": "e46ffd3",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Armor 2. You cannot be Pushed or Pulled. Triggers on your Base are Optional",
    "text": "<b>护甲 2</b>。你不能被推动或拉动。你的<b>招式</b>上的触发为可选。"

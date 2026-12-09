@@ -24,6 +24,7 @@
   {
    "eid": "e84f90d",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "The Opponent cannot Advance past you",
    "text": "<b>对手不能前进越过你。</b>"

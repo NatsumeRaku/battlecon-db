@@ -15,6 +15,7 @@
   {
    "eid": "ea8788e",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "This attack does not hit Opponents Adjacent to Juto",
    "text": "This attack does not hit Opponents Adjacent to <i-sb>Juto</i-sb>."

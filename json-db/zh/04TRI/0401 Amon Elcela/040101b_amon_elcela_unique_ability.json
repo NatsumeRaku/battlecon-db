@@ -19,6 +19,7 @@
   {
    "eid": "e24aac4",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Only one Danger Level can be active at a time. Deactivate any older Danger Level when activating a new one",
    "text": "同一时间只能激活 1 个危险等级。激活新的危险等级时，停用任意较旧的危险等级。"

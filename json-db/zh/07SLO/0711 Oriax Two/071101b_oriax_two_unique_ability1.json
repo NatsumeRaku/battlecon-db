@@ -27,6 +27,7 @@
   {
    "eid": "e72b438",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play",
    "text": "<i-sb>绝境</i-sb>：若你在场上的<i-sb>神祇</i-sb>（无论已激活或未激活）为 3 个或更少，你就处于<i-sb>绝境</i-sb>。"

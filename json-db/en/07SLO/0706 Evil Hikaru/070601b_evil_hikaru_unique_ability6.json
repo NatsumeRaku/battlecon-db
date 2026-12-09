@@ -24,6 +24,7 @@
   {
    "eid": "e2565a3",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: -2 Guard (treat negative Guard as 0). Evil Wind: -1 Priority. Evil Fire: -1 Power",
    "text": "<b>Evil Water</b>: Gain \"<g-b>Start:</g-b> Advance 1.\" · <b>Evil Earth</b>: <i-sb>-2 Guard</i-sb> <i>(treat negative Guard as 0)</i>. · <b>Evil Wind</b>: <i-sb>-1 Priority</i-sb>. · <b>Evil Fire</b>: <i-sb>-1 Power</i-sb>."

@@ -27,6 +27,7 @@
   {
    "eid": "e89ad96",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Projection X: Place the Projection on a space at Range X (in either direction)",
    "text": "<i-sb>投影</i-sb> X：将<i-sb>投影</i-sb>放置在距离 X 的一格<i>（任一方向）</i>。"

@@ -15,6 +15,7 @@
   {
    "eid": "e9f2121",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Preventing damage with Armor does not cause Juto to be withdrawn",
    "text": "Preventing damage with Armor does not cause <i-sb>Juto</i-sb> to be withdrawn."

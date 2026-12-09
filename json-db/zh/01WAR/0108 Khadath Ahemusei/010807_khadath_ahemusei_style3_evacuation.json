@@ -17,6 +17,7 @@
   {
    "eid": "e2034a3",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Avoid attacks from Opponents on the Gate",
    "text": "<b>回避<i-sb>门径</i-sb>上对手的攻击。</b>"

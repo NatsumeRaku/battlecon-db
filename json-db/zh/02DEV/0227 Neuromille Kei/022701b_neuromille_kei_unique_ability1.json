@@ -18,6 +18,7 @@
   {
    "eid": "e17a867",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Gel: Unlike other Markers, multiple Gel may occupy the same space",
    "text": "<i-sb>凝胶</i-sb>：与其它标记不同，多个<i-sb>凝胶</i-sb>可占据同一格。"

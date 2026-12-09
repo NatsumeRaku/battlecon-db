@@ -23,6 +23,7 @@
   {
    "eid": "e4ad720",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "0 Threat: No benefits",
    "text": "<i-sb>0 Threat</i-sb>: No benefits."
@@ -30,6 +31,7 @@
   {
    "eid": "ed8b17f",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "1 Threat: +1 Power, +2 Guard 2 Threat: +2 Power, +4 Guard",
    "text": "<i-sb>1 Threat</i-sb>: <i-sb>+1 Power</i-sb>, <i-sb>+2 Guard</i-sb><br><i-sb>2 Threat</i-sb>: <i-sb>+2 Power</i-sb>, <i-sb>+4 Guard</i-sb>."
@@ -37,6 +39,7 @@
   {
    "eid": "eb70f86",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "3 Threat: +3 Power, Stun Immunity",
    "text": "<i-sb>3 Threat</i-sb>: <i-sb>+3 Power</i-sb>, <b>Stun Immunity</b>."
@@ -44,6 +47,7 @@
   {
    "eid": "e3f3723",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "4+ Threat: You cannot avoid attacks. Become stunned",
    "text": "<i-sb>4+ Threat</i-sb>: You cannot avoid attacks. Become stunned."

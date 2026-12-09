@@ -16,6 +16,7 @@
   {
    "eid": "e17a867",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Gel: Unlike other Markers, multiple Gel may occupy the same space",
    "text": "<i-sb>Gel</i-sb>: Unlike other Markers, multiple <i-sb>Gel</i-sb> may occupy the same space."

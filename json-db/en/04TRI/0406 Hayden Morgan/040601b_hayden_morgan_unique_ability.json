@@ -16,6 +16,7 @@
   {
    "eid": "e8b0aa5",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "If you deplete a Fury or Control, also flip it over to its opposite side. (Converting Fury to Control or vice versa.)",
    "text": "If you deplete a <i-sb>Fury</i-sb> or Control, also flip it over to its opposite side. <i>(Converting <i-sb>Fury</i-sb> to Control or vice versa.)</i>"

@@ -34,6 +34,7 @@
   {
    "eid": "e65aae1",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Regain 1 Force",
    "text": "· 回收 1 能量。"
@@ -41,6 +42,7 @@
   {
    "eid": "efed2e5",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Spend 3 Force to regain your Wings",
    "text": "· 支付 3 能量，回收你的 <i-sb>双翼</i-sb>。"

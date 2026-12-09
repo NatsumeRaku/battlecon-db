@@ -16,6 +16,7 @@
   {
    "eid": "e360d3d",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Stun Immunity, X is on the Gate",
    "text": "<b>Stun Immunity</b>, X is on the <i-sb>Gate</i-sb>."

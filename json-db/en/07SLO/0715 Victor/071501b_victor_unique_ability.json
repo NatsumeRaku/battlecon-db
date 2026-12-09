@@ -23,6 +23,7 @@
   {
    "eid": "ed4eac3",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "While a Suggestion is in your discard piles, it is inactive and cannot be activated. Suggestions put into your supply are inactive",
    "text": "<b>While a <i-sb>Suggestion</i-sb> is in your discard piles, it is inactive and cannot be activated. <i-sb>Suggestions</i-sb> put into your supply are inactive.</b>"

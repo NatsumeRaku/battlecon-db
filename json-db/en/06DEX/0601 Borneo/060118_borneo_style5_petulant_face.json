@@ -15,6 +15,7 @@
   {
    "eid": "ed89872",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<b>You cannot be Pushed or Pulled.</b>"

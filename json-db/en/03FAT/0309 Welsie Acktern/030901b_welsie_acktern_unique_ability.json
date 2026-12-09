@@ -31,6 +31,7 @@
   {
    "eid": "e7605f5",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Recursion cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your Decisions, Recursions on that pair follow the cards",
    "text": "<i-sb>Recursion</i-sb>: <i-sb>Recursion</i-sb> cycles with your Discard Piles. When they cycle out of the Discard, deplete them. When you swap an Attack Pair with your <i-sb>Decisions</i-sb>, <i-sb>Recursions</i-sb> on that pair follow the cards."

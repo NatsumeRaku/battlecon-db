@@ -17,6 +17,7 @@
   {
    "eid": "eaf5437",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight",
    "text": "<b>Foresight:</b> While the Opponent's Base is the one you named with your ante, you have <i-sb>Foresight</i-sb>."

@@ -27,6 +27,7 @@
   {
    "eid": "e2565a3",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: -2 Guard (treat negative Guard as 0). Evil Wind: -1 Priority. Evil Fire: -1 Power",
    "text": "<b>邪恶水</b>：获得「<g-b>开始：</g-b>前进 1。」 · <b>邪恶土</b>：<i-sb>-2 韧性</i-sb><i>（将负韧性视为 0）</i>。 · <b>邪恶风</b>：<i-sb>-1 速度</i-sb>。 · <b>邪恶火</b>：<i-sb>-1 威力</i-sb>。"

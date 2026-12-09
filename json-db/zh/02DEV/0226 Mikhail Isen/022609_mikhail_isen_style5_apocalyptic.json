@@ -17,6 +17,7 @@
   {
    "eid": "e1ef6eb",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>，<b>护甲 2</b>。"
@@ -24,6 +25,7 @@
   {
    "eid": "ed66792",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>眩晕免疫</b>，<b>护甲 2</b>。"
@@ -31,6 +33,7 @@
   {
    "eid": "eff8fdf",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "You cannot regain Seals",
    "text": "<b>你不能回收<i-sb>封印</i-sb>。</b>"

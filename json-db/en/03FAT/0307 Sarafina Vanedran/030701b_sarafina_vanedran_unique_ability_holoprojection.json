@@ -24,6 +24,7 @@
   {
    "eid": "e89ad96",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Projection X: Place the Projection on a space at Range X (in either direction)",
    "text": "<i-sb>Projection</i-sb> X: Place the <i-sb>Projection</i-sb> on a space at Range X <i>(in either direction)</i>."
