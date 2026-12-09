@@ -17,6 +17,8 @@
 @font-face{font-family:'BC Times';src:url('fonts/times-bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:'BC Times';src:url('fonts/times-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:'BC Times';src:url('fonts/times-bold-italic.woff2') format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'Arno Pro';src:url('fonts/arnopro-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Arno Pro';src:url('fonts/arnopro-bolditalic.woff2') format('woff2');font-weight:700;font-style:italic;font-display:swap}
 @font-face{font-family:'BC Pangmen';src:url('fonts/pangmen.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'BC SourceSerifCN';src:url('fonts/source-serif-cn.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 /* Heavy 真字重：<b>/<i-sb> 不再用描边伪粗 */
@@ -464,17 +466,24 @@ main.collapsed #listwrap{display:none!important;}
 .ua-body{flex:1;display:flex;flex-direction:column;min-height:0;position:relative;z-index:2;
   margin:0 -9.45%;padding:2.4cqw 9.45% 0;
   background:linear-gradient(180deg,rgba(247,242,230,.93) 0%,rgba(247,242,230,.965) 12%,rgba(247,242,230,.98) 100%)}
-.ua-sum{font-family:'BC Times','Times New Roman','BC SourceSerifCN','Songti SC',serif;font-style:italic;font-size:calc(5cqw * var(--ua-k,1));line-height:1.28;
+.ua-sum{font-family:'Arno Pro','BC Times','Times New Roman','BC SourceSerifCN','Songti SC',serif;font-style:italic;font-size:calc(5cqw * var(--ua-k,1));line-height:1.28;
   color:#171512;text-align:justify;text-align-last:left;text-indent:1.15em;margin:0}
 .ua-card-wrap.lang-zh .ua-sum{font-family:'KaiTi','STKaiti','Kaiti SC','Kaiti TC','楷体',serif;font-style:normal;font-weight:400;
   text-align:left;text-indent:0;line-height:1.75;letter-spacing:.01em}
-.ua-card-wrap.lang-zh .ua-sum[lang="en"]{font-family:'BC Times','Times New Roman',serif;font-style:italic;font-weight:400;
+.ua-card-wrap.lang-zh .ua-sum[lang="en"]{font-family:'Arno Pro','BC Times','Times New Roman',serif;font-style:italic;font-weight:400;
   text-align:justify;text-indent:1.15em;line-height:1.28;letter-spacing:0}
 /* 概述与效果之间的细分隔线：卡面为通栏、约 1px（1504 原生 ≈5px）中灰线 */
 .ua-rule{border-top:5px solid #8a8a8a;margin:1.4cqw -1.3% 2.9cqw}
 .ua-card-wrap.lang-zh .ua-rule{border-top:4px dashed #8a8a8a}
 .ua-main{flex:1;display:flex;flex-direction:column;justify-content:flex-start;min-height:0;position:relative;z-index:2;padding-top:0}
 .ua-effs{font-family:'BC SourceSerifCN','Songti SC',serif;font-size:calc(4.7cqw * var(--ua-k,1));line-height:1.52;color:#171512}
+.ua-card-wrap.lang-en .ua-effs{font-family:'BC Times','Times New Roman',serif}
+.ua-card-wrap.lang-en .ua-effs .t-sb,
+.ua-card-wrap.lang-en .ua-effs .t-bi,
+.ua-card-wrap.lang-en .ua-effs .t-i{font-family:'BC Times','Times New Roman',serif}
+.ua-card-wrap.lang-en .ua-effs .t-sb{font-weight:700;font-style:italic}
+.ua-card-wrap.lang-en .ua-effs .t-bi{font-weight:700;font-style:italic}
+.ua-card-wrap.lang-en .ua-effs .t-i{font-style:italic}
 .ua-eff{display:block;margin:0 0 1.7cqw}
 .ua-eff{position:relative;z-index:0;padding:14px 117px;margin-left:-117px;margin-right:-117px}
 .ua-eff.ua-orange,.ua-eff.ua-gray{background-repeat:no-repeat;background-position:center;background-size:100% 100%}
