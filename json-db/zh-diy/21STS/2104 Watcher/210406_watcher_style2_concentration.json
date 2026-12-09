@@ -32,8 +32,8 @@
    "eid": "210406_e3",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "持续：护甲 1。",
-   "text": "<b>持续：</b>护甲 1。"
+   "effect": "护甲 1。",
+   "text": "护甲 1。"
   }
  ],
  "source": "DIY"

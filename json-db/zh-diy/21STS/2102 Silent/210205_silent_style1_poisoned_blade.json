@@ -18,8 +18,8 @@
    "eid": "210205_e1",
    "timing": "Hit",
    "condition": "",
-   "effect": "命中：施加 2 毒素。",
-   "text": "<r-b>命中：</r-b>施加 2 <i-sb>毒素</i-sb>。"
+   "effect": "命中：施加 2 个毒素。",
+   "text": "<r-b>命中：</r-b>施加 2 个<i-sb>毒素</i-sb>。"
   }
  ],
  "source": "DIY"

@@ -18,8 +18,8 @@
    "eid": "210106_e1",
    "timing": "Hit",
    "condition": "",
-   "effect": "命中：获得 2 护甲。烧毁。",
-   "text": "<r-b>命中：</r-b>获得 2 护甲。<i-sb>烧毁</i-sb>。"
+   "effect": "命中：获得 护甲 2。烧毁。",
+   "text": "<r-b>命中：</r-b>获得 护甲 2。<i-sb>烧毁</i-sb>。"
   }
  ],
  "source": "DIY"

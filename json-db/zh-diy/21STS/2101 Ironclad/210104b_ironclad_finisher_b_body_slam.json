@@ -18,15 +18,15 @@
    "eid": "210104b_e1",
    "timing": "Ongoing",
    "condition": "",
-   "effect": "持续：护甲 4。",
-   "text": "<b>持续：</b>护甲 4。"
+   "effect": "护甲 4。",
+   "text": "护甲 4。"
   },
   {
    "eid": "210104b_e2",
    "timing": "Start",
    "condition": "",
-   "effect": "开始：+2X 威力，X 为你当前护甲（最低 2）。",
-   "text": "<g-b>开始：</g-b>+2X 威力，X 为你当前护甲（最低 2）。"
+   "effect": "开始：+2X 威力，X 为你当前护甲值（最低为 2）。",
+   "text": "<g-b>开始：</g-b>+2X 威力，X 为你当前护甲值（最低为 2）。"
   }
  ],
  "source": "DIY"
