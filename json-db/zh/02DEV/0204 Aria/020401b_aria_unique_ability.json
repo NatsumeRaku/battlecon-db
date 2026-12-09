@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Droid Marker in your space. The remaining Droids are in your supply",
-   "text": "<b>初始设置：</b>在你的所在格放置 1 个无人机标记。其余无人机在你的供应区。"
+   "text": "<b>初始设置：</b>在你的所在格放置 1 个<i-sb>无人机</i-sb>标记。其余<i-sb>无人机</i-sb>在你的供应区。"
   },
   {
    "eid": "e133324",
@@ -26,7 +26,7 @@
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
-   "condition": "对手在磁控机甲上或与其相邻",
+   "condition": "对手在磁控管上或与其相邻",
    "effect": "+1 Priority",
    "text": "<gy-b>展示，对手位于<i-sb>磁控管</i-sb>所在格或相邻格：</gy-b><i-sb>+1 速度</i-sb>。"
   },

@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Place a Droid Marker in your space. The remaining Droids are in your supply",
-   "text": "<b>Setup:</b> Place a Droid Marker in your space. The remaining Droids are in your supply."
+   "text": "<b>Setup:</b> Place a <i-sb>Droid</i-sb> Marker in your space. The remaining <i-sb>Droids</i-sb> are in your supply."
   },
   {
    "eid": "e133324",

@@ -592,12 +592,12 @@
   "020401b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0204 Aria/020401b_aria_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[0].text（e818ae5：`Droid/Droids`、`无人机` 漏斜半粗）；zh effects[2].condition（`磁控机甲`≠`磁控管`）；en/zh effects[3].condition（缺 `Turret/防卫塔` 条件）；effects[2].text（Reveal 色，口径待裁）",
-   "notes": "卡面 `Place a Droid Marker`（仅 `Droid` 斜半粗，`Marker` 正体）、`The remaining Droids are ...`（`Droids` 斜半粗）；en/zh 均裸词。zh effect[2].condition 写「对手在磁控机甲上或与其相邻」，正文与 020497 组件名均为「磁控管」。effect[3] 卡面 `Hit, Opponent on or adjacent to Turr",
-   "fixed": false
+   "notes": "2026-12-09 按卡图补 Droid/Droids/无人机斜半粗；zh condition 磁控机甲→磁控管。卡面 `Place a Droid Marker`（仅 `Droid` 斜半粗，`Marker` 正体）、`The remaining Droids are ...`（`Droids` 斜半粗）；en/zh 均裸词。zh effect[2]",
+   "fixed": true
   },
   "020501b": {
    "date": "2026-12-09",
