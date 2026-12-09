@@ -502,12 +502,12 @@
   "011301b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/01WAR/0113 Rukyuk Amberdeen/011301b_rukyuk_amberdeen_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[1].text（e21750b：Ammo 漏斜半粗、Longshot 标签切分、Impact 的 Hit 漏红粗）；en effects[2].text（ece9d14：`Used`≠卡面 `anted`）",
-   "notes": "卡面 `Limited Ante: Use an Ammo.`（`Ammo` 斜半粗）、`Longshot: -1~+1 Range`（整段斜半粗，`~` 前后无空格）、`Impact: Hit: Push 2.`（`Hit:` 红粗）、`Before, Ammo not anted:`。en 写成裸词 `Ammo`、`-1~ <i-sb>+1 Range</i-sb>`、`Impact: Hit:`、`Ammo not Used`；z",
-   "fixed": false
+   "notes": "2026-12-09 按 TTS 卡图补 Ammo/Longshot/Hit/Before 标签，en 的 Ammo not Used 改为 anted。卡面 `Limited Ante: Use an Ammo.`（`Ammo` 斜半粗）、`Longshot: -1~+1 Range`（整段斜半粗，`~` 前后无空格）、`Impact: Hit: Push 2.`（`Hit:` 红粗）、`",
+   "fixed": true
   },
   "011401b": {
    "date": "2026-12-09",

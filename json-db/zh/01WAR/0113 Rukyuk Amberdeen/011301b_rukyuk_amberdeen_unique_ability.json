@@ -21,7 +21,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use an Ammo. · Explosive: +2 Power · Longshot: -1~ +1 Range · AP: Ignore Armor· Swift: +2 Priority · Flash: Ignore Guard· Impact: Hit: Push 2",
-   "text": "<o-b>限定投注：</o-b>使用 1 弹药。· 爆破：<i-sb>+2 威力</i-sb> · 远射：-1~ <i-sb>+1 距离</i-sb> · 穿甲：<b>无视护甲</b>· 迅捷：<i-sb>+2 速度</i-sb> · 闪光：<b>无视韧性</b>· 冲击：命中：推动 2。",
+   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>弹药</i-sb>。· <i-sb>爆破：+2 威力</i-sb> · <i-sb>远射：-1~+1 距离</i-sb> · <i-sb>穿甲</i-sb>：<b>无视护甲</b> · <i-sb>迅捷：+2 速度</i-sb> · <i-sb>闪光</i-sb>：<b>无视韧性</b> · <i-sb>冲击：</i-sb><r-b>命中：</r-b>推动 2。",
    "background": "Orange Bar"
   },
   {
@@ -29,7 +29,7 @@
    "timing": "Before",
    "condition": "未投注弹药",
    "effect": "This attack does not hit",
-   "text": "<bl-b>前置，未投注弹药：</bl-b>此攻击不命中。"
+   "text": "<bl-b>前置，未投注<i-sb>弹药</i-sb>：</bl-b>此攻击不命中。"
   }
  ],
  "source": "Official Card (TTS Mod)"

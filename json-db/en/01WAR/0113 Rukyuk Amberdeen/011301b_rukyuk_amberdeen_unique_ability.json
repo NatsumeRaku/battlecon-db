@@ -18,7 +18,7 @@
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use an Ammo. · Explosive: +2 Power · Longshot: -1~ +1 Range · AP: Ignore Armor· Swift: +2 Priority · Flash: Ignore Guard· Impact: Hit: Push 2",
-   "text": "<o-b>Limited Ante:</o-b> Use an Ammo. · Explosive: <i-sb>+2 Power</i-sb> · Longshot: -1~ <i-sb>+1 Range</i-sb> · AP: <b>Ignore Armor</b>· Swift: <i-sb>+2 Priority</i-sb> · Flash: <b>Ignore Guard</b>· Impact: Hit: Push 2.",
+   "text": "<o-b>Limited Ante:</o-b> Use an <i-sb>Ammo</i-sb>. · <i-sb>Explosive: +2 Power</i-sb> · <i-sb>Longshot: -1~+1 Range</i-sb> · <i-sb>AP</i-sb>: <b>Ignore Armor</b> · <i-sb>Swift: +2 Priority</i-sb> · <i-sb>Flash</i-sb>: <b>Ignore Guard</b> · <i-sb>Impact:</i-sb> <r-b>Hit:</r-b> Push 2.",
    "background": "Orange Bar"
   },
   {
@@ -26,7 +26,7 @@
    "timing": "Before",
    "condition": "Ammo not anted",
    "effect": "This attack does not hit",
-   "text": "<bl-b>Before, Ammo not Used:</bl-b> This attack does not hit."
+   "text": "<bl-b>Before, <i-sb>Ammo</i-sb> not anted:</bl-b> This attack does not hit."
   }
  ],
  "source": "Official Card (TTS Mod)"
