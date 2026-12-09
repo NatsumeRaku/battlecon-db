@@ -7,7 +7,7 @@
  "stats": {
   "range": "+0",
   "power": "-1",
-  "priority": "+0",
+  "priority": "+0<initiative>",
   "guard": "+0"
  },
  "effects": [

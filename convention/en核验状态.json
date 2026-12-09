@@ -15,15 +15,18 @@
    "notes": "After, priority ≤3: Avoid the Opponent's attacks. 条件句正文常规字重；当前 en/zh 正确。"
   },
   "010307": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "image": "tts_card/cards/sliced_by_code/01WAR/0103 Demitras Denigrande/010307_demitras_denigrande_style3_darkside.jpg",
    "checked": [
-    "effects[].text"
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
    ],
-   "bold": true,
+   "bold": false,
    "enNeedsFix": false,
    "zhStatus": "ok",
-   "notes": "Avoid attacks at Range 4+. 整句加粗；en/zh 均缺 <b>。 2026-12-09 已补 bold。"
+   "notes": "四值 +0/-2/+1/+0；Avoid attacks at Range 4+、Hit: Retreat 1–5、Hit, no Crescendo held 三段一致（OCR 未识别 1–5 连字符）。"
   },
   "010807": {
    "date": "2026-12-09",
@@ -406,12 +409,14 @@
    "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021220_endrbyt_style_switch_endrbyt's.jpg",
    "checked": [
     "name",
-    "effects[].text"
+    "stats",
+    "effects[].text",
+    "effects[].condition"
    ],
    "bold": false,
    "enNeedsFix": false,
    "zhStatus": "ok",
-   "notes": "卡面为 pre-errata（Spend / attack）；en 已按 errata v4 作 Trash / Attack Pair；zh 原作「支付」，2026-12-10 改为「弃置」。"
+   "notes": "卡面为 pre-errata（Spend … replace your attack）；DB 按 errata v4 作 Trash … Attack Pair，zh 已改「弃置」。"
   },
   "040305b": {
    "date": "2026-12-10",
@@ -436,6 +441,386 @@
    "enNeedsFix": false,
    "zhStatus": "locked",
    "notes": "卡面/文本为「Before, 5+ Vengeance Held」；DB effects[1].condition 仍为「5 Vengeance」（text 正确）。因 0211 已锁定，未改，待授权。"
+  },
+  "010301b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0103 Demitras Denigrande/010301b_demitras_denigrande_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "卡面五段（Setup / Limited Ante / When / Reveal / Hit）与 DB 一致；OCR 的 extra 4 为 Crescendo 计数噪声。"
+  },
+  "010501b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0105 Hikaru Sorayama/010501b_hikaru_sorayama_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "四元素四条数值与文字全对；卡面四行项目符号，JSON 压平成「·」，仅格式差异。"
+  },
+  "020201b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0202 Alexian XXXVII/020201b_alexian_xxxvii_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "Setup / [Opponent] Ante / Hit 与卡面一致；[Opponent] Ante 为橙色粗体，zh 已有 <o-b>。"
+  },
+  "020601b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0206 Cairngort Rexan/020601b_cairngort_rexan_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "Setup / When / Recycle 三段一致，含 (due to having all Curses already) 括注。"
+  },
+  "020607": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0206 Cairngort Rexan/020607_cairngort_rexan_style3_unyielding.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "四值 +0~1/+0/+0/+0；Reveal 3 Curses held、Before 1+ Curses anted（+0~5 Range / +2 Power）一致。"
+  },
+  "020608": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0206 Cairngort Rexan/020608_cairngort_rexan_style4_devastating.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "四值 +0/+2/-1/+0；Start: Close 6、End, 5+ damage taken: Regain a Curse 一致。"
+  },
+  "020610": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0206 Cairngort Rexan/020610_cairngort_rexan_unique_base_malediction.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "四值 1~6/2/4/0；Hit 与「This beat…take 3 damage instead」拆条存储，语义一致；End: Pull 0-1 per held Curse 一致。"
+  },
+  "021101b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0211 Eligor Larington/021101b_eligor_larington_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "Setup / Ante / Whenever 三段一致；5 Vengeance → Stun Immunity 一致。"
+  },
+  "021206": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021206_endrbyt_finisher_a_vanish.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "四值 2~3/6/0▲/0；Start: Spend 5 Energy to avoid attacks 一致。DB priority 的「*」为官方扫描脚注标记，TTS alpha 版未印，按规范保留。"
+  },
+  "021209b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021209b_endrbyt_modefinishercard5_lockdown_mode.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Ante / Damage 两段一致（Spend 5 Energy、+2 Power、Stun Immunity、Regain 1 Energy per damage dealt）。"
+  },
+  "021301b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0213 Gar/021301b_gar_unique_ability1.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Setup 与 Whenever 两段逐字一致（含 Path unique base 例外）。"
+  },
+  "021304b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0213 Gar/021304b_gar_finisher_b_six_paths'.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "四值 1~2/2/7▲/0；After: Retreat as far as possible 与 End: Pick up all cards in your Discard Piles 一致。"
+  },
+  "021401b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0214 Gaspar Geddon/021401b_gaspar_geddon_unique_ability1.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "按 errata v4：Ante 作 Limited Ante、Recycle 补「Clone becomes a marker」、Reveal 补「not considered a marker」；卡面为旧版，差异属勘误预期。"
+  },
+  "021404": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0214 Gaspar Geddon/021404_gaspar_geddon_finisher_a_inception.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "四值 1/5/8▲/0；Reveal, Duplicated active 与 Hit: Push or Pull 1–2 一致。"
+  },
+  "021408": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0214 Gaspar Geddon/021408_gaspar_geddon_style4_replicated.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "四值 +0/-1/-1/+0；After 段按 errata 作「performs the Attack of Duplicated's Attack Pair」，卡面为旧措辞。"
+  },
+  "021411": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0214 Gaspar Geddon/021411_gaspar_geddon_unique_base2_warp.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "四值 N/A/N/A/5/0；en 原写「Start: Duplicated (inactive):」，已按卡面改为「Start, Duplicated inactive:」并把条件写入 condition；zh 锁定未改。",
+   "verdict": "fixed"
+  },
+  "021412": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0214 Gaspar Geddon/021412_gaspar_geddon_clonecard1_duplicated.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "四值 +0/-1/+0▲/+0；priority 原为 +0，按卡面与 errata「+0^ Priority」改为 +0<initiative>（en+zh；stats 不在核验锁内）。",
+   "verdict": "fixed"
+  },
+  "021804b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0218 Joal Kalmor/021804b_joal_kalmor_finisher_b_neutralizer.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "四值 1/12/2▲/0；Reveal, Range 1: The Opponent cannot Advance or Retreat 一致。"
+  },
+  "022501b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0225 Marmelee Greyheart/022501b_marmelee_greyheart_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Setup / When / Recycle 三段逐字一致（deplete 3 Concentration, or as much as possible）。"
+  },
+  "022507": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0225 Marmelee Greyheart/022507_marmelee_greyheart_style3_petrifying.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "四值 +0/+1/-1/+0；Start 3 Concentration、Hit 2 Concentration 两条一致（OCR 漏读 2）。"
+  },
+  "022510": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0225 Marmelee Greyheart/022510_marmelee_greyheart_unique_base_meditation.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "四值 1/3/3/1；Start 1–5 Concentration for Armor 1 each、End: Regain a Concentration 一致（OCR 漏读 5）。"
+  },
+  "022901b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0229 Ottavia Six/022901b_ottavia_six_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "notes": "Ante 段按 errata 作「If the Opponent's next ante is a pass, the Ante phase/step ends.」；zh 为实卡旧措辞「然后你放弃」，锁定未改。"
+  },
+  "023301b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0233 Shekhtur Lenmorre/023301b_shekhtur_lenmorre_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Setup / Ante / Damage 三段一致；Ante 采用勘误的「for +1 Priority」提醒文本。"
+  },
+  "040301b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/04TRI/0403 Cindra Flama/040301b_cindra_flama_unique_ability.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "TTS 卡面旧版仍印 Recycle；DB 已按 errata v4 删除 UA 的 Recycle（Human Form 040317 保留），差异属勘误预期。"
+  },
+  "050401b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0504 Feylana Chorgitz/050401b_feylana_chorgitz_unique_ability.png",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Setup / Limited Ante / Conviction / Reveal / End 五段一致（+1 Power 的 1 为 OCR 漏读）。"
+  },
+  "050601b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0506 Kai Omekai/050601b_kai_omekai_unique_ability.png",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "Setup / Ante / Perplexed / End 四段一致。"
+  },
+  "050604b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0506 Kai Omekai/050604b_kai_omekai_finisher_b_final_sacrifice.png",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "notes": "四值 1~3/0/0▲/盾；Stun Immunity、Reveal 5 Functions Active +15 Power、Before Perplexed +3 Power per Function 一致（OCR 漏读 5）。"
   }
  },
  "ua": {

@@ -100,7 +100,7 @@
   "0214": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（11 张卡面；不含 Noncard Component）",
-   "notes": "用户实拍已核验；TTS 复核未发现文本差异；Replicated 等已按 errata 文案。"
+   "notes": "用户实拍已核验；TTS 复核未发现文本差异；Replicated 等已按 errata 文案。021411 en 文本按卡面改为「Start, Duplicated inactive:」并把条件写入 condition；021412 priority 按卡面与 errata 补 <initiative>（en+zh）。"
   },
   "0504": {
    "date": "2026-12-10",
@@ -125,7 +125,7 @@
   "0212": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（27 张卡面；不含 Noncard Component）",
-   "notes": "021220 zh 按 errata 由「支付」改「弃置」；UA 卡面缺 errata 的「You do not have Switch.」，当前未补，待裁定；Dispersal 已按 errata 功能文案；021206/021209b 的 OCR 数字漏读已目视复核。"
+   "notes": "021220 zh 按 errata 由「支付」改「弃置」；UA 卡面缺 errata 的「You do not have Switch.」，当前未补，待裁定；Dispersal 已按 errata 功能文案；021206/021209b 的 OCR 数字漏读已目视复核。021206 的 priority「*」为官方扫描脚注标记（TTS alpha 未印），保留。"
   }
  },
  "version": 2,
