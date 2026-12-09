@@ -337,7 +337,6 @@ main.collapsed #listwrap{display:none!important;}
   padding:0;overflow:hidden;container-type:inline-size;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .style-card-wrap .card::before{display:none}
 .sc-ly{position:absolute;display:block;pointer-events:none;max-width:none;max-height:none}
-.sc-wm-w{filter:brightness(.72) saturate(.15) drop-shadow(6px 8px 5px rgba(0,0,0,.35))}
 /* 文本框三层左右各多铺 4%，避免右侧露底（牌框右侧是敞口） */
 .sc-tb-top,.sc-tb-mid,.sc-tb-bottom{width:108%!important;left:-4%!important}
    /* 白色角标的水印跟着提亮 */
@@ -1928,10 +1927,6 @@ function psdStackHtml(r, terms, zh, kind){
   const crestRaw=String(j.crest||'');
   const shape=(crestRaw.match(/-([a-z0-9-]+)>/)||[])[1]||'';
   const isWhiteStar=/white-star8/i.test(crestRaw), isGrayStar=/gray-star8/i.test(crestRaw);
-  const WM_MAP={diamond:'tb-red',pentagon:'tb-orange',circle:'tb-blue',hexagon:'tb-yellow',
-    'star8':'crest-star8','white-star8':'crest-white-star8','gray-star8':'crest-gray-star8',
-    'star4':'crest-star4','star5':'crest-star5','moon':'tb-moon','tri-down':'crest-tri-down'};
-  const wm=isWhiteStar?'crest-white-star8':(isGrayStar?'crest-gray-star8':(WM_MAP[shape]||'tb-red'));
   let h='<div class="card sc-card" style="background:#0b0d12">';
   const L=(src,z,op)=>'<img class="sc-ly" src="'+src+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:'+z+(op?';opacity:'+op:'')+'">';
   if(window.__FIGS__ && window.__FIGS__.indexOf(fid)>=0){
@@ -1950,19 +1945,10 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/panel2.png?v=1', 3);
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
   h+=L('assets/style2/'+(base?'stat-l-val':'stat-r-valbg')+'.png?v=2', 5);
-  const wmCls='sc-ly';
-  if(/star8/.test(wm) && !/crest-star8\.png/.test(wm)){
-    /* 直接用角标素材，靠 CSS 摆到水印区，不改色、不重绘 */
-    /* 角标素材整张复用：按角标 bbox(110,113,161,162) 放大到水印区(482,1309,549,553)，左上角对齐 */
-    const wmCls='sc-ly';
-    const wmImg='<img class="'+wmCls+'" src="assets/style2/'+wm+'.png?v=7" alt="" style="left:482px;top:1309px;width:549px;height:553px;z-index:4;opacity:.15">';
-    const wmUse=(base && wm==='tb-moon')?'wm-moon-R':wm;
-    const wmImgOut=wmImg.replace('assets/style2/'+wm+'.png','assets/style2/'+wmUse+'.png');
-    h+='<div class="sc-ly" style="left:0;top:0;width:100%;height:100%;z-index:4">'+wmImgOut+'</div>';
-  }else{
-    const wmUse2=(base && wm==='tb-moon')?'wm-moon-R':wm;
-    h+='<img class="'+wmCls+'" src="assets/style2/'+wmUse2+'.png?v=11" alt="" style="left:0;top:0;width:100%;height:100%;z-index:4;opacity:'+(base?'.15':'.6')+'">';
-  }
+  /* 水印：复用角标图案（assets/icons），统一 .15 透明度 */
+  const wmIcon=scCrest(j.crest).i;
+  h+='<img class="sc-ly" src="assets/icons/'+wmIcon+'" alt="" style="left:'+scx(base?(1504-476-556):476)+';top:'+scy(1308)
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:4;opacity:.15'+(isWhiteStar?';filter:brightness(.65) saturate(.2)':'')+'">';
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
   const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
   /* 眩晕免疫图标：卡面效果里出现「眩晕免疫」时叠上，招式卡用镜像 */
@@ -2037,7 +2023,7 @@ function psdStackHtml(r, terms, zh, kind){
     /* 整画布素材(1504×2106)直接铺满；方形素材(06/07 八角星)按 PSD 角标框摆放 */
     const square=/star8/.test(cf) && !/crest-star8$/.test(cf);
     const box=square?('left:110px;top:113px;width:161px;height:162px;'):'left:0;top:0;width:100%;height:100%;';
-    const cfUse=(base && !square && /moon/.test(cf))?'crest-moon-R':cf;
+    const cfUse=(base && !square && /moon/.test(cf))?'crest-moon-r':cf;
     h+='<img class="sc-ly sc-crest" src="assets/style2/'+cfUse+'.png?v=10" alt="" style="'+box+'z-index:21">';
     if(kind==='fin') h+='<img class="sc-ly sc-crest" src="assets/style2/'+cf+'.png?v=9" alt="" style="left:'+(square?'1233px':'0')+';top:'+(square?'113px':'0')+';'+(square?'width:161px;height:162px;':'width:100%;height:100%;')+'z-index:21;transform:scaleX(-1)">';
   }
@@ -2093,19 +2079,10 @@ function styleCardHtml(r, terms, zh, kind){
     h+='<div class="sc-ly sc-panelwash" style="left:-43px;top:'+scy(1207)+';width:'+scx(1607)+';height:'+scy(761)+';z-index:2"></div>';
     h+='<img class="sc-ly sc-pbg" src="assets/style2/panel-bg.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:2;clip-path:inset(57.3% 0 0 0)">';
   }
-  /* 水印：PSD 导出的「文字框背景」= 纹章色板（橙/红/蓝/黄），命中就用它，其余回落到 icons */
-  const wmShape=(String(j.crest||'').match(/-([a-z0-9-]+)>/)||[])[1]||'';
-  const wmColor={'diamond':'tb-red','pentagon':'tb-orange','circle':'tb-blue','hexagon':'tb-yellow'}[wmShape]||null;
-  const wmSrc=wmColor?('assets/style2/'+wmColor+'.png?v=1'):((cr.wm&&/^wm-/.test(cr.wm))?'assets/style/'+cr.wm:'assets/icons/'+cr.wm);
-  if(wmColor){
-    h+='<img class="sc-ly" src="'+wmSrc+'" alt="" style="left:0;top:0;width:100%;height:100%;z-index:2;opacity:.25">';
-  } else {
-  /* 白色角标（white-star8 / star4）的水印要跟着提亮，否则在浅色文本面板上是一坨灰 */
+  /* 水印：复用角标图案，统一 .15 透明度 */
   const wmWhite=/white-star8|star4/.test(String(j.crest||''));
-  /* 水印只镜像位置、不镜像图形：月亮等不对称角标必须与角标同向 */
-  h+='<img class="sc-ly'+(wmWhite?' sc-wm-w':'')+'" src="'+wmSrc+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:2;opacity:'+(wmWhite?'.28':'.25')+'">';
-  }
+  h+='<img class="sc-ly" src="assets/icons/'+cr.i+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:2;opacity:.15'+(wmWhite?';filter:brightness(.65) saturate(.2)':'')+'">';
   h+=im('title-shadow.png',-1,238,1511,151,3);
   h+=im('title-top.png',-43,123,1607,19,4);
   h+=im('title-mid.png',-43,146,1607,96,4);
@@ -2742,6 +2719,31 @@ function fitStyleText(root) {
   });
 }
 
+/* PSD 招式/终结技正文框：超高时整体缩字号（阈值 0.6），并在文本框内上下居中 */
+function fitScEffBox(root){
+  if(!root) return;
+  root.querySelectorAll('.sc-effbox').forEach(box=>{
+    const card=box.closest('.sc-card');
+    if(!card) return;
+    if(!box.dataset.baseTop) box.dataset.baseTop=String(parseFloat(box.style.top)||1367);
+    const baseTop=parseFloat(box.dataset.baseTop)||1367;
+    const bottom=1936;
+    box.style.fontSize='';
+    const fits=()=>box.offsetHeight <= bottom-baseTop;
+    if(!fits()){
+      const base=parseFloat(getComputedStyle(box).fontSize)||80;
+      let k=1;
+      for(let i=0;i<24 && k>0.6;i++){
+        k=Math.max(0.6,k-0.04);
+        box.style.fontSize=(base*k).toFixed(2)+'px';
+        if(fits()) break;
+      }
+    }
+    const h=box.offsetHeight;
+    box.style.top=(baseTop + Math.max(0,(bottom-baseTop-h)/2)).toFixed(0)+'px';
+  });
+}
+
 function detail(r) {
   try{ window.__curId = String((r&&r.j&&r.j.id)||''); }catch(e){}
   const j = r.j;
@@ -2784,10 +2786,11 @@ function detail(r) {
   decorateNsrc($('#detail'), r);
   applyWrap($('#detail'), r.t !== 'en');
   fitFighterNameEn($('#detail'));
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail')); });
   fitCardText($('#detail'));
   fitUaText($('#detail'));
   fitStyleText($('#detail'));
+  fitScEffBox($('#detail'));
   /* 斗士页入口：任意卡（含 6 位卡）都能回到其 4 位斗士的总览页；公共/无归属隐藏 */
   (function(){
     const lf=$('#lnk-fighter'); if(!lf) return;
@@ -2981,12 +2984,12 @@ if (EMO && TPL) { EMO = false; persistModes(); }   // 旧缓存可能两个都�
 syncTplTog(); syncEmoTog(); setTheme(THEME, false);
 renderCartChip();
 
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail')); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail')); });
 let _fitTimer = 0;
 window.addEventListener('resize', () => {
   clearTimeout(_fitTimer);
   _fitTimer = setTimeout(() => {
-    fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail'));
+    fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail'));
     const b = $('#edBar'); if (b && !b.hidden) applyBarPos(b);
   }, 120);
 });
