@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Zaamassal has 5 Paradigm Cards. His active Paradigm gives him bonuses, but he loses it if he is stunned.",
+ "mechanic_summary_zh": "扎马萨尔拥有 5 张范式牌。其激活的范式会给予增益，但若被眩晕就会失去它。",
  "effects": [
   {
    "eid": "e0a9b73",

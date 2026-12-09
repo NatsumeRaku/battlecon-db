@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Khadath has a Gate Marker. Opponents moving onto the marker stop their movement and grant Khadath an advantage when on or adjacent to it. Position your Gate well to hinder Opponents.",
+ "mechanic_summary_zh": "卡达斯拥有 1 个门径标记物。移动到该标记物上的对手会停止移动；当卡达斯位于其上或与之相邻时，他能获得优势。妥善放置门径以阻碍对手。",
  "effects": [
   {
    "eid": "e9f7ff8",

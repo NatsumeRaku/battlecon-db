@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Victor has 5 Suggestion Cards, each of which has a condition. If the Opponent breaks the condition on the card, it becomes a Transgression instead and gives Victor permanent bonuses for the rest of the duel.",
+ "mechanic_summary_zh": "维克托拥有 5 张建议牌，每张都带有一个条件。若对手违反牌上的条件，它就会变为越界牌，并在决斗余下时间给予维克托永久增益。",
  "effects": [
   {
    "eid": "e234034",

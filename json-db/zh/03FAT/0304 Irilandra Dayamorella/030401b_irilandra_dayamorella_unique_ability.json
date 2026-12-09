@@ -7,6 +7,7 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "mechanic_summary": "Iri has 3 distinct Facades, which have various bonuses she can apply to her attacks while they're active. By changing Facades, she gains a Transform power. By remaining in one Facade, she can use an alternative Stabilize power.",
+ "mechanic_summary_zh": "伊莉兰德拉拥有 3 种不同的表相，激活时可为其攻击提供各种增益。通过更换表相，她获得转化能力；通过停留在同一表相，她可以使用另一种稳定能力。",
  "effects": [
   {
    "eid": "ee2d44d",

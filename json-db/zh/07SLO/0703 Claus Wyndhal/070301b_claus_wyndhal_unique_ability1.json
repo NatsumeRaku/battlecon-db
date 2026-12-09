@@ -6,7 +6,8 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "mechanic_summary": "Claus moves quickly y around the arena, pushed along by his elemental companion Wyndhal. When Claus would move past his opponent, he can slam into them instead, pushing them back and causing damage.",
+ "mechanic_summary": "Claus moves quickly around the arena, pushed along by his elemental companion Wyndhal. When Claus would move past his opponent, he can slam into them instead, pushing them back and causing damage.",
+ "mechanic_summary_zh": "克劳斯在元素伙伴温德哈尔的推动下快速穿过竞技场。当克劳斯将越过对手时，他可以改为撞上对手，将其击退并造成伤害。",
  "effects": [
   {
    "eid": "e7fd3a3",

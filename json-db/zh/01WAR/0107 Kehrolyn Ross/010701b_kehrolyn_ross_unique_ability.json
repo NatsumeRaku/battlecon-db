@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Kehrolyn's Styles have Morph triggers which apply to her next attack, making her attacks much more powerful than other fighters.",
+ "mechanic_summary_zh": "凯洛琳的风格拥有变身触发，会应用于其下一次攻击，使攻击比其他斗士强大得多。",
  "effects": [
   {
    "eid": "e1b9e77",

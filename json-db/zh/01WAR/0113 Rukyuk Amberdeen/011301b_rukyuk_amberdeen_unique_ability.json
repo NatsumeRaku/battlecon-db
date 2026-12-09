@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Rukyuk has 6 Ammo Tokens that give him different benefits on his attacks. He must use Ammo to hit with his attacks, so he must be careful when he uses which Ammo.",
+ "mechanic_summary_zh": "路基客拥有 6 个弹药，为他的攻击提供不同增益。他必须使用弹药才能命中，因此必须谨慎决定何时使用哪种弹药。",
  "effects": [
   {
    "eid": "ea78d33",

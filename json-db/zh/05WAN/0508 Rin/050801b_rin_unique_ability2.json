@@ -6,7 +6,8 @@
  "series": "WAN",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "mechanic_summary": "Rin has 5 Frost Counters. Rin's attacks build up p Frost, and future attacks are enhanced based on the amount of Frost she holds. If Rin fails to hit an opponent, she starts to lose Frost.",
+ "mechanic_summary": "Rin has 5 Frost Counters. Rin's attacks build up Frost, and future attacks are enhanced based on the amount of Frost she holds. If Rin fails to hit an opponent, she starts to lose Frost.",
+ "mechanic_summary_zh": "凛拥有 5 个冻霜。凛的攻击会积累冻霜，之后的攻击会根据她持有的冻霜数量得到强化。若凛未能命中对手，她就会开始失去冻霜。",
  "effects": [
   {
    "eid": "e7b5545",

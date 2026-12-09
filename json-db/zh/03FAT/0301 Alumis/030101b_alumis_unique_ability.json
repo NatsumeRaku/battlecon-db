@@ -7,6 +7,7 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "mechanic_summary": "Alumis has a Shadow Marker. This marker tracks her opponent's movements, always one step behind them. Alumis can play off of its position to manipulate foes and increase her own power.",
+ "mechanic_summary_zh": "阿露米丝拥有 1 个暗影标记物。该标记物追踪对手的移动，始终落后其一步。阿露米丝可以利用它的位置来操控敌人并提升自身力量。",
  "effects": [
   {
    "eid": "ece1f7c",

@@ -7,6 +7,7 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "mechanic_summary": "Baenvier has 3 Spellbreakers, which cause both players to return their Styles to their hands. With only fundamental tactics fighters must match wits and strength directly, never relying too much on their special tricks.",
+ "mechanic_summary_zh": "贝恩维尔拥有 3 个破咒者，会使双方将风格返回手牌。只凭基础招式，斗士必须直接比拼智谋与力量，绝不能过度依赖自己的特殊技巧。",
  "effects": [
   {
    "eid": "e552456",

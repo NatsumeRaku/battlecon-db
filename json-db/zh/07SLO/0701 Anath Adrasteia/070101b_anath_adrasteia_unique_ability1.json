@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Anath has 4 Forms, called Aspects. Each one gives her a powerful boon with specific drawbacks.",
+ "mechanic_summary_zh": "阿娜思拥有 4 种形态，称为面相。每一种都在给予她强大恩惠的同时带有特定的代价。",
  "effects": [
   {
    "eid": "e29d1a5",

@@ -6,7 +6,8 @@
  "series": "WAN",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "mechanic_summary": "Anya switches between Flying and Grounded forms. While Flying, she is more diffcult to hit at range and more mobile, but also becomes more vulnerable to any kind of incoming damage.",
+ "mechanic_summary": "Anya switches between Flying and Grounded forms. While Flying, she is more difficult to hit at range and more mobile, but also becomes more vulnerable to any kind of incoming damage.",
+ "mechanic_summary_zh": "安雅在飞行与地面形态之间切换。飞行时，她在远程更难被命中且更机动，但也更容易受到任何来源的伤害。",
  "effects": [
   {
    "eid": "eab3b7c",

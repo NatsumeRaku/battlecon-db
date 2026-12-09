@@ -7,6 +7,7 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "mechanic_summary": "Thessala builds up Trackers on four different Traits and may clear one of them for a benefit proportional to the amount of buildup.",
+ "mechanic_summary_zh": "赛萨拉在 4 种不同特性上积累追踪器，并可以清空其中一种，以获得与积累量成正比的增益。",
  "effects": [
   {
    "eid": "e3f1779",

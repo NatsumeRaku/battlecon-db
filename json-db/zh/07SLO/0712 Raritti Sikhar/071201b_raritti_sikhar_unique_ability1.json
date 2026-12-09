@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Raritti's Fate Cards introduce a random element to gameplay. Use her styles to mitigate the unpredictable nature of the random Fate Deck!",
+ "mechanic_summary_zh": "拉丽蒂的命运牌为游戏引入随机元素。利用她的风格来缓解随机命运牌库的不可预测性！",
  "effects": [
   {
    "eid": "e179b9a",

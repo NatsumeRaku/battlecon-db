@@ -7,6 +7,7 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "mechanic_summary": "Wendy has 3 distinct Target Markers. She moves these around the arena to damage opponents and control their positioning.",
+ "mechanic_summary_zh": "温蒂拥有 3 个不同的目标标记物。她在竞技场中移动它们来伤害对手并控制其位置。",
  "effects": [
   {
    "eid": "ee4577c",

@@ -6,7 +6,8 @@
  "series": "FAT",
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
- "mechanic_summary": "Xenitia has 5 Draw cards. These cards represent how much of her life she is risking to empower her abilities",
+ "mechanic_summary": "Xenitia has 5 Draw cards. These cards represent how much of her life she is risking to empower her abilities.",
+ "mechanic_summary_zh": "泽妮提娅拥有 5 张血注牌。这些牌代表她为强化能力而冒的生命风险。",
  "effects": [
   {
    "eid": "eea6c5c",

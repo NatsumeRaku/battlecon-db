@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Amon has 4 Danger Level Forms that upgrade as he takes damage each beat. Each gives him increasing benefits.",
+ "mechanic_summary_zh": "阿蒙拥有 4 个危险等级形态，会随着他每回合受到伤害而升级。每个形态都给予他递增的增益。",
  "effects": [
   {
    "eid": "eb5a8ff",

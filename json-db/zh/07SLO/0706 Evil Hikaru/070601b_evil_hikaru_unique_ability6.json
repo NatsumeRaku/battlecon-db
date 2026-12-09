@@ -6,7 +6,8 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "mechanic_summary": "Evil Hikaru's Evil Elements provide penalty effects to the Opponent when anted. He gets stronger without these tokens, SO he should balance using them and regaining them.",
+ "mechanic_summary": "Evil Hikaru's Evil Elements provide penalty effects to the Opponent when anted. He gets stronger without these tokens, so he should balance using them and regaining them.",
+ "mechanic_summary_zh": "邪恶的光拥有邪恶元素。这些元素在被投注时会对对手产生弱化效果。没有这些标记物时他会更强，因此他应在使用与回收之间保持平衡。",
  "effects": [
   {
    "eid": "e3c7319",

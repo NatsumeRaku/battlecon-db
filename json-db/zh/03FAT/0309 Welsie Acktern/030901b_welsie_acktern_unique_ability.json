@@ -7,6 +7,7 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "mechanic_summary": "Welsie can use Recursion Counters to repeat attacks used on previous beats as long as those attacks were successful.",
+ "mechanic_summary_zh": "薇尔西可以使用递归来重复之前回合中使用过的攻击，只要那些攻击成功命中。",
  "effects": [
   {
    "eid": "ea32c7a",

@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Dareios has 5 Drink Cards that give him both a bonus and a penalty. They remain active until they leave his Discard Piles and then are gone for good, so careful use of his intoxicants is key.",
+ "mechanic_summary_zh": "达里奥斯拥有 5 张饮品牌，每张都同时给予增益与弱化。它们会保持激活，直到离开他的弃牌堆，之后就永久消失，因此谨慎使用他的酒类至关重要。",
  "effects": [
   {
    "eid": "e507382",

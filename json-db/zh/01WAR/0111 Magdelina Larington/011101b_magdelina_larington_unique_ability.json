@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Magdelina gains Trance Counters over time. She can spend Trance to Level Up, growing permanently more powerful.",
+ "mechanic_summary_zh": "玛格莉娜会随时间获得凝神。她可以支付凝神来升级，永久变得更强。",
  "effects": [
   {
    "eid": "e199c95",

@@ -7,6 +7,7 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "mechanic_summary": "Eustace has 3 Frostflow Tokens, which grant him increased power and defense. These resources are limited, however, and must be used carefully in order to gain the upper hand.",
+ "mechanic_summary_zh": "尤斯塔斯拥有 3 个霜流，能为其提供更强的威力与防御。但这些资源有限，必须谨慎使用才能占据上风。",
  "effects": [
   {
    "eid": "e527755",

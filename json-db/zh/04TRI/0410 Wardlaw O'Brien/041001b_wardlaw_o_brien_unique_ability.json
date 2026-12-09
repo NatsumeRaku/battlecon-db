@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Wardlaw gains various bonuses from the edge of the Arena, flinging opponents around and using the wall to enhance his Priority.",
+ "mechanic_summary_zh": "沃德劳从竞技场边缘获得各种增益，把对手甩来甩去，并利用墙壁提升自己的速度。",
  "effects": [
   {
    "eid": "ea8616d",

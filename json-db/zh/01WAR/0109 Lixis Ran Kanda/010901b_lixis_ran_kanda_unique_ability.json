@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Lixis can discard Bases from the Opponent's hand when she hits them, limiting their options on future beats.",
+ "mechanic_summary_zh": "莉克希斯命中对手时，可以弃置对手手牌中的招式，限制其在后续回合的选择。",
  "effects": [
   {
    "eid": "e29cf57",

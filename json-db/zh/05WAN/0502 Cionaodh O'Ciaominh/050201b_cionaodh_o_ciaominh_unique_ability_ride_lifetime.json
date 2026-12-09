@@ -7,6 +7,7 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "mechanic_summary": "Cionaodh has a Motorcycle Marker, which moves around continuously. As the Motorcycle moves, he can hitch a ride with it for extra mobility.",
+ "mechanic_summary_zh": "齐奥瑙拥有 1 个摩托标记物，会不断移动。随着摩托移动，他可以搭车获得额外机动性。",
  "effects": [
   {
    "eid": "ea39464",

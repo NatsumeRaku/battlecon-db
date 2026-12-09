@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Kimbhe has a Staff Marker that gives Power to whoever stands on it. Her Styles and Unique Base let her control the Marker, leveraging it to enhance her attacks.",
+ "mechanic_summary_zh": "金碧拥有 1 个法杖标记物，站在其上的斗士都会获得威力。她的风格与独有招式让她能控制该标记物，借其强化攻击。",
  "effects": [
   {
    "eid": "eb0dacd",

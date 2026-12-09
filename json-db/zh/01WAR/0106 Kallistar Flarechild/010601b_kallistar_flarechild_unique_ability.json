@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Kallistar switches between Human and Elemental Form. In Human form she is more defensive and in Elemental form she is faster and more offensive, but loses life.",
+ "mechanic_summary_zh": "凯莉斯妲在人形与元素形态之间切换。人形下更偏防御，元素形态下更快、更具攻势，但会失去生命。",
  "effects": [
   {
    "eid": "e44a3aa",

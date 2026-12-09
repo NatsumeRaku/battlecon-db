@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Rheye has 8 Talisman Markers which she sets face-down in order to place traps for her opponent. When the opponent moves onto one of her Talismans, it is flipped over and its effect takes place immediately.",
+ "mechanic_summary_zh": "瑞伊拥有 8 个护符标记物，她将它们面朝下放置，为对手设下陷阱。当对手移动到她的某个护符上时，它会被翻面并立即生效。",
  "effects": [
   {
    "eid": "efb67ad",

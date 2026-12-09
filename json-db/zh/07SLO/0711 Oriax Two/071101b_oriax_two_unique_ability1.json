@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Oriax has 6 distinct Deity Cards. These provide him with varied benefits, but are trashed after use. His final 3 Deities provide more powerful effects.",
+ "mechanic_summary_zh": "奥瑞亚克斯拥有 6 张不同的神祇牌。它们提供各种增益，但使用后会被移除。他最后 3 位神祇提供更强大的效果。",
  "effects": [
   {
    "eid": "ea33488",

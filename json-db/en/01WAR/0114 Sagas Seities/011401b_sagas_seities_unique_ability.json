@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponents' bonuses and penalties. He fights by copying and negating the opponent's attacks.",
+ "mechanic_summary": "Sagas has 1 Mirror Token he can use to copy an opponent's bonuses and penalties. He fights by copying and negating the opponent's attacks.",
  "effects": [
   {
    "eid": "eda2dac",

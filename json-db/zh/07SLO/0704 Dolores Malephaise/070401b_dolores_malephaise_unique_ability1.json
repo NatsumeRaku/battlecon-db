@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Dolores uses her Wings of Malephaise to manipulate priority and positioning. Disrupt your foes' plans and appear where they least expect it!",
+ "mechanic_summary_zh": "多洛蕾丝使用她的双翼来操控速度与位置。打乱敌人的计划，出现在他们最意想不到的地方！",
  "effects": [
   {
    "eid": "eb87ff4",

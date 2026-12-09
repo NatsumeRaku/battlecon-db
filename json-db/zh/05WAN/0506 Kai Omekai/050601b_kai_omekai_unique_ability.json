@@ -7,6 +7,7 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "mechanic_summary": "Kai has 5 distinct Functions, which provide him with various bonuses. By outwitting his opponent, Kai can activate multiple functions to customize his attacks.",
+ "mechanic_summary_zh": "凯拥有 5 种不同的功能，为他提供各种增益。通过智胜对手，凯可以激活多个功能来定制自己的攻击。",
  "effects": [
   {
    "eid": "e8b7a23",

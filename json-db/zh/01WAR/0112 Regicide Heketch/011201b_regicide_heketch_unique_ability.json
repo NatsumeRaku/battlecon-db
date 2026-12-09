@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Heketch has a Shadowstep Token. He can ante this to teleport near the opponent and gain a Priority bonus. Use this at the right time to catch the Opponent off guard.",
+ "mechanic_summary_zh": "赫凯奇拥有 1 个影步。投注它可以瞬移到对手附近并获得速度加值。在恰当时机使用，以打对手一个措手不及。",
  "effects": [
   {
    "eid": "e318d75",

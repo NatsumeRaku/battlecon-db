@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Eliza has 4 distinct Genre Cards. These have various triggers on them. Each time Eliza activates one of these triggers, she deactivates the Genre, and must reactivate it again before she can make use of its effects.",
+ "mechanic_summary_zh": "伊丽莎拥有 4 张不同的流派牌。这些牌上带有各种触发。每当伊丽莎激活其中一个触发，她就会停用该流派，必须再次激活它才能使用其效果。",
  "effects": [
   {
    "eid": "e207835",

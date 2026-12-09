@@ -6,7 +6,8 @@
  "series": "SLO",
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
- "mechanic_summary": "inactive. When he hits an opponent, he can activate these shackles to gain increased power.",
+ "mechanic_summary": "Lucius has 3 Shackle Cards, which begin inactive. When he hits an opponent, he can activate these shackles to gain increased power.",
+ "mechanic_summary_zh": "卢修斯拥有 3 张灵铐牌，初始处于未激活状态。当他命中对手时，可以激活这些灵铐来获得更强的威力。",
  "effects": [
   {
    "eid": "ef17ada",

@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Cherri has an Insight Token. She can ante this to force a Clash, allowing her to set up for attacks the Opponent wasn't expecting to play.",
+ "mechanic_summary_zh": "雪莉拥有 1 个洞察。投注它可以强制进行一次激斗，从而为打出对手意想不到的攻击创造条件。",
  "effects": [
   {
    "eid": "e8592f4",

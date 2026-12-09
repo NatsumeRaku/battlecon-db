@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Luc builds up Time Counters over the course of the duel. He can spend these to activate his Temporal Battery's power. The more Time he uses, the better the effects become.",
+ "mechanic_summary_zh": "卢克在决斗过程中积累时间。他可以支付时间来激活时序蓄能的力量。使用的时间越多，效果越好。",
  "effects": [
   {
    "eid": "eede8db",

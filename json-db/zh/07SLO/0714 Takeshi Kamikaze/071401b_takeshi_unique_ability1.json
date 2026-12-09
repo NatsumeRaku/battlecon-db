@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Takeshi has 8 distinct Weapon Cards. Each of these provides different benefits to his attack, on top of his Styles and Bases.",
+ "mechanic_summary_zh": "武拥有 8 张不同的武器牌。每张都在他的风格与招式之外，为他的攻击提供不同增益。",
  "effects": [
   {
    "eid": "e7b3cc0",

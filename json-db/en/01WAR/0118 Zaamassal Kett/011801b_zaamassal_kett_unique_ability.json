@@ -4,7 +4,7 @@
  "category": "Unique Ability",
  "series": "WAR",
  "series_full": "War of Indines",
- "mechanic_summary": "Zaamassal has 6 Paradigm Cards. His active Paradigm gives him bonuses, but he loses it if he is stunned.",
+ "mechanic_summary": "Zaamassal has 5 Paradigm Cards. His active Paradigm gives him bonuses, but he loses it if he is stunned.",
  "effects": [
   {
    "eid": "e0a9b73",

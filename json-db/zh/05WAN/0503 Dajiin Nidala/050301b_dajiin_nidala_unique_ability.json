@@ -6,7 +6,8 @@
  "series": "WAN",
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
- "mechanic_summary": "Dajiin has 6 distinct Wish Cards. Opponents may use these Wishes to gain powerful effects. S. Until the opponent makes 3 wishes, Dajin is Empowered with bonus Power and Priority.",
+ "mechanic_summary": "Dajiin has 6 distinct Wish Cards. Opponents may use these Wishes to gain powerful effects. Until the opponent makes 3 wishes, Dajiin is Empowered with bonus Power and Priority.",
+ "mechanic_summary_zh": "达金拥有 6 张不同的愿望牌。对手可以使用这些愿望来获得强大效果。在对手许下 3 个愿望之前，达金处于强化状态，获得威力与速度加值。",
  "effects": [
   {
    "eid": "efaaa95",

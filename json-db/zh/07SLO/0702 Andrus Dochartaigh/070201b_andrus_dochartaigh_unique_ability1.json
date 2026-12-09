@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Andrus has 2 distinct Blade Tokens. Each of these provides different effects, and he may use them separately or together. After use, they cycle with his attack pair.",
+ "mechanic_summary_zh": "安德鲁斯拥有 2 个不同的刀刃。每个都提供不同效果，他可以分别或同时使用。使用后，它们会随他的攻击组合一同循环。",
  "effects": [
   {
    "eid": "eae5899",

@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Lucida has 4 double-sided Rend/Consume Tokens. When she hits the opponent, she gains a Rend Token, which automatically applies its effects next beat. The Rend Token then becomes an Ingest Token, which can be used on a future turn to empower Lucida.",
+ "mechanic_summary_zh": "露西达拥有 4 个双面撕裂/吞噬指示物。当她命中对手时，获得 1 个撕裂指示物，其效果会在下一回合自动生效。该撕裂指示物随后变为吞噬指示物，可在之后的回合用于强化露西达。",
  "effects": [
   {
    "eid": "ec92ce6",

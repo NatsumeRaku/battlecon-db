@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Hayden has 7 double sided Fury/Control Counters which she can use to enhance her attacks. Most of her cards give abilities by spending a group of Counters, flipping them over to their opposite side.",
+ "mechanic_summary_zh": "海登拥有 7 个双面狂怒/控制指示物，可用于强化她的攻击。她的大多数卡牌都通过支付一组指示物、将其翻至另一面来提供能力。",
  "effects": [
   {
    "eid": "ee7b744",

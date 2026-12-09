@@ -6,7 +6,8 @@
  "series": "WAR",
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
- "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending g on her and Juto's positioning.",
+ "mechanic_summary": "Tatsumi has a Juto marker. She gains benefits depending on her and Juto's positioning.",
+ "mechanic_summary_zh": "塔丝蜜拥有 1 个朱托标记物。她会根据自己与朱托的位置获得增益。",
  "effects": [
   {
    "eid": "e627e99",

@@ -7,6 +7,7 @@
  "series_full": "Solo / Standalone",
  "series_full_zh": "独立",
  "mechanic_summary": "Merjoram has 2 distinct Tactics Cards, and she may use one secretly each beat. These cards provide her with benefits if she can predict the opponent's Power.",
+ "mechanic_summary_zh": "梅乔拉姆拥有 2 张不同的战术牌，她可以每回合秘密使用 1 张。若她能预判对手的威力，这些牌就会给予她增益。",
  "effects": [
   {
    "eid": "e9225dc",

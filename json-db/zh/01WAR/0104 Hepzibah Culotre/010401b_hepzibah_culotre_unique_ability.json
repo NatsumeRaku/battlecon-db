@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Hepzibah has 5 Pact Cards. She can spend life each turn to gain their benefits. While they are powerful, she must be careful to keep an eye on her life as missing attacks can be costly.",
+ "mechanic_summary_zh": "赫普兹巴拥有 5 张契约牌。每回合可以支付生命来获得它们的增益。它们虽然强大，但必须小心留意自己的生命，因为攻击落空可能代价高昂。",
  "effects": [
   {
    "eid": "eafbc6d",

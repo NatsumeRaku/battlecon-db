@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Trias has 6 Embellishment Cards, 3 Beginnings and 3 Endings. He can use these to enhance his attacks' powers and names. The longer his attack however, the slower he will be!",
+ "mechanic_summary_zh": "特里亚斯拥有 6 张饰彩牌，3 张起始与 3 张终结。他可以用它们强化攻击的威力与名称。然而攻击拖得越长，他就会越慢！",
  "effects": [
   {
    "eid": "e37b5e0",

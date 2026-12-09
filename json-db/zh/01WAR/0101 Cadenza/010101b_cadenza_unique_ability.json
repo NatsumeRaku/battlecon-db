@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Cadenza has 3 Shield Tokens he can use to gain 99 Guard or Stun Immunity. Use these along with his already great defenses to strike back at the Opponent with overwhelming force.",
+ "mechanic_summary_zh": "华彩乐段拥有 3 个护盾，可用于获得 99 韧性或眩晕免疫。将这些护盾与她本已出色的防御结合，以压倒性的力量反击对手。",
  "effects": [
   {
    "eid": "ed9f709",

@@ -7,6 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Seth can guess the Opponent's Bases and gains bonuses if he guesses correctly.",
+ "mechanic_summary_zh": "赛思可以猜测对手的招式，若猜中则获得增益。",
  "effects": [
   {
    "eid": "ef03106",

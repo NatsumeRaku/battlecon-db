@@ -7,6 +7,7 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "mechanic_summary": "Feylana has a Geas Pile that can hold any number of Bases. By locking up her own Bases in this pile, she gains increased power.",
+ "mechanic_summary_zh": "菲拉娜拥有 1 个缚约区，可存放任意数量的招式。通过将自己的招式锁入该区，她获得更强的威力。",
  "effects": [
   {
    "eid": "e9538c1",

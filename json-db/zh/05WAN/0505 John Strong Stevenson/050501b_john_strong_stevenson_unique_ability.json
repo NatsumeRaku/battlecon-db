@@ -7,6 +7,7 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "mechanic_summary": "John has Stoneskin Tokens, which he uses to grant Armor and prevent movement. He uses these Tokens creatively to restrict opponents' movement and to protect himself from their attacks.",
+ "mechanic_summary_zh": "约翰拥有石肤，可用于提供护甲并阻止移动。他巧妙地使用这些标记物来限制对手的移动，并保护自己免受攻击。",
  "effects": [
   {
    "eid": "e2ace1b",

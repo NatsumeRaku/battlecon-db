@@ -7,6 +7,7 @@
  "series_full": "Fate of Indines",
  "series_full_zh": "因甸斯的命运",
  "mechanic_summary": "Larimore has 5 Firepower. He accumulates these by recharging during the Ante phase, and spends them later for powerful effects.",
+ "mechanic_summary_zh": "拉里莫尔拥有 5 点火力。他在投注阶段通过充能积累火力，之后再支付它们来产生强大效果。",
  "effects": [
   {
    "eid": "e46a12b",

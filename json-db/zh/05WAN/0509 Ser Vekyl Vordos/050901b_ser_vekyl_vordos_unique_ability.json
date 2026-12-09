@@ -7,6 +7,7 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "mechanic_summary": "Vekyl has 3 Wisps, which begin the duel in his supply. He places these each beat, and they chase down opponents to inflict damage.",
+ "mechanic_summary_zh": "维凯尔拥有 3 个魂奴，在决斗开始时位于他的补给区。他每回合放置它们，它们会追击对手以造成伤害。",
  "effects": [
   {
    "eid": "eb10dde",

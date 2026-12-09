@@ -7,6 +7,7 @@
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "mechanic_summary": "Burgundy attacks from Paint Markers he scatters across the arena, building up Range as the duel goes on. As the arena gets covered, he can spend his Paint to set up Power bonuses or manipulate positioning.",
+ "mechanic_summary_zh": "勃艮第十二世从散布在竞技场上的颜料标记物发起攻击，随着决斗进行积累距离。竞技场被覆盖得越多，他就能支付颜料来设置威力加值或操控位置。",
  "effects": [
   {
    "eid": "eb0c922",

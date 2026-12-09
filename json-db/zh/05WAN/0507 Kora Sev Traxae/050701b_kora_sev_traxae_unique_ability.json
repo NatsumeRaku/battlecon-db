@@ -7,6 +7,7 @@
  "series_full": "Wanderers of Indines",
  "series_full_zh": "因甸斯的浪客",
  "mechanic_summary": "Kora has 3 Thorn Counters. When she hits an opponent, she gains a Thorn which deals damage over time. The opponent can remove her thorns, but at a cost to their hand.",
+ "mechanic_summary_zh": "科拉拥有 3 个毒刺。当她命中对手时，获得 1 个毒刺，造成持续伤害。对手可以移除她的毒刺，但要以手牌为代价。",
  "effects": [
   {
    "eid": "e808393",
