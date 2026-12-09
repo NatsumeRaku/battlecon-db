@@ -19,14 +19,14 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight",
-   "text": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight."
+   "text": "<b>Foresight:</b> While the Opponent's Base is the one you named with your ante, you have <i-sb>Foresight</i-sb>."
   },
   {
    "eid": "e7f9b9c",
    "timing": "Reveal",
    "condition": "Foresight",
    "effect": "+2 Power and +2 Priority. Lose these bonuses if the Opponent's attack is replaced with a Finisher",
-   "text": "<gy-b>Reveal, Foresight:</gy-b> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>. Lose these bonuses if the Opponent's attack is replaced with a Finisher."
+   "text": "<gy-b>Reveal,</gy-b> <i-sb>Foresight:</i-sb> <i-sb>+2 Power</i-sb> and <i-sb>+2 Priority</i-sb>. Lose these bonuses if the Opponent's attack is replaced with a Finisher."
   }
  ],
  "source": "Official Card (TTS Mod)"

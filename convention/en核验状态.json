@@ -522,12 +522,12 @@
   "011501b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/01WAR/0115 Seth Cremmul/011501b_seth_cremmul_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[1].text（eaf5437：`Foresight:` 漏黑粗、句末 `Foresight/预知` 漏斜半粗）；effects[2].text（前缀两色，口径待裁）",
-   "notes": "卡面 `Foresight:` 为黑粗罗马体，句末 `you have Foresight.` 为斜半粗；en/zh 均裸词。卡面 `Reveal,` 为深灰粗、`Foresight:` 为黑斜粗（取色 ~(53,52,50) vs (0,0,0)），现整段套 `<gy-b>`；与 batch-01 的 0103/0108 属同一「UA Reveal 色」口径问题。",
-   "fixed": false
+   "notes": "2026-12-09 按 TTS 卡图拆 Foresight/Reveal 色与斜体标签。卡面 `Foresight:` 为黑粗罗马体，句末 `you have Foresight.` 为斜半粗；en/zh 均裸词。卡面 `Reveal,` 为深灰粗、`Foresight:` 为黑斜粗（取色 ~(53,52,50) vs (0,",
+   "fixed": true
   },
   "011601b": {
    "date": "2026-12-09",

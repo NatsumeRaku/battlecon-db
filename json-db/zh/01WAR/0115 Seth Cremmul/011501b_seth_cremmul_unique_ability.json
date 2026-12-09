@@ -22,14 +22,14 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Foresight: While the Opponent's Base is the one you named with your ante, you have Foresight",
-   "text": "预知：当对手的招式是你以投注指定的那个时，你拥有预知。"
+   "text": "<b>预知：</b>当对手的招式是你以投注指定的那个时，你拥有<i-sb>预知</i-sb>。"
   },
   {
    "eid": "e7f9b9c",
    "timing": "Reveal",
    "condition": "预知",
    "effect": "+2 Power and +2 Priority. Lose these bonuses if the Opponent's attack is replaced with a Finisher",
-   "text": "<gy-b>展示，预知：</gy-b> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。若对手的攻击被替换为终结技，则失去这些强化。"
+   "text": "<gy-b>展示，</gy-b><i-sb>预知：</i-sb> <i-sb>+2 威力</i-sb> 与 <i-sb>+2 速度</i-sb>。若对手的攻击被替换为终结技，则失去这些强化。"
   }
  ],
  "source": "Official Card (TTS Mod)"
