@@ -2733,9 +2733,9 @@ function fitScEffBox(root){
     const card=box.closest('.sc-card');
     if(!card) return;
     const hasFlavor=!!card.querySelector('.sc-flavor');
-    /* 无风味：整块白色文本框 1207–1948；有风味：从 1367 起，避免压到风味 */
+    /* 无风味：白框可视区 1207–1840（底部留阴影/页脚）；有风味：从 1367 起 */
     const areaTop=hasFlavor?1367:1207;
-    const areaBottom=1948;
+    const areaBottom=1840;
     box.style.fontSize='';
     const fits=()=>box.offsetHeight <= areaBottom-areaTop;
     if(!fits()){
