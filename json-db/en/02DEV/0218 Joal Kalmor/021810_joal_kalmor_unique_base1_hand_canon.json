@@ -23,8 +23,8 @@
    "eid": "e90cb40",
    "timing": "End",
    "condition": "Range 4+:",
-   "effect": "Advance 1-2",
-   "text": "<g-b>End:</g-b> Advance 1-2."
+   "effect": "End, Range 4+: Advance 1-2",
+   "text": "<g-b>End, Range 4+:</g-b> Advance 1-2."
   }
  ],
  "source": "Official Card (TTS Mod)"

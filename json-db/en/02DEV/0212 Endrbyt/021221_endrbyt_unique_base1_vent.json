@@ -23,8 +23,8 @@
    "eid": "ee65b27",
    "timing": "After",
    "condition": "",
-   "effect": "Retreat 1",
-   "text": "<bl-b>After:</bl-b> Optional: Retreat 1.",
+   "effect": "After, Optional: Retreat 1",
+   "text": "<bl-b>After, Optional:</bl-b> Retreat 1.",
    "optional": true
   },
   {

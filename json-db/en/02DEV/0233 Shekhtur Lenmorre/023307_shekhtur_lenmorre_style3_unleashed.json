@@ -26,7 +26,7 @@
    "duration": "nextBeat",
    "condition": "",
    "effect": "Regain 2 Malice. +1 Power next beat",
-   "text": "<o-b>End:</o-b> Regain 2 <i-sb>Malice</i-sb>. +1 <i-sb>Power</i-sb> next beat."
+   "text": "<g-b>End:</g-b> Regain 2 <i-sb>Malice</i-sb>. +1 <i-sb>Power</i-sb> next beat."
   }
  ],
  "source": "Official Card (TTS Mod)"

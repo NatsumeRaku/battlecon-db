@@ -25,8 +25,8 @@
    "eid": "ee65b27",
    "timing": "After",
    "condition": "",
-   "effect": "Retreat 1",
-   "text": "<bl-b>后置：</bl-b>后退 1。",
+   "effect": "After, Optional: Retreat 1",
+   "text": "<bl-b>后置，可选：</bl-b>撤退 1。",
    "optional": true
   },
   {

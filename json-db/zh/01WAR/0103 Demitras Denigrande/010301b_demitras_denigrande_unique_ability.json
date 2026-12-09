@@ -7,7 +7,7 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Demitras has 4 Crescendo Tokens. He has more Priority while he holds them, but can also ante them for Power. Choose between speed and offense at the right moment to gain the upper hand.",
- "mechanic_summary_zh": "德米特拉斯拥有 4 个渐强。持有它们时其速度更高，但也可以投注它们来获得威力。在恰当时机在速度与攻势之间做出选择，以占据上风。",
+ "mechanic_summary_zh": "德米特拉斯拥有 <b>4 个渐强</b>。持有它们时其速度更高，但也可以投注它们来获得威力。在恰当时机在速度与攻势之间做出选择，以占据上风。",
  "effects": [
   {
    "eid": "e86ca19",

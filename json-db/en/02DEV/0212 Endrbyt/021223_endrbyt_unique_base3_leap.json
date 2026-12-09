@@ -16,8 +16,8 @@
    "eid": "e4de0a2",
    "timing": "",
    "condition": "",
-   "effect": "Ignore your Style's printed Range",
-   "text": "Ignore your Style's printed Range."
+   "effect": "(Ignore your Style's printed Range.)",
+   "text": "<i>(Ignore your Style's printed Range.)</i>"
   },
   {
    "eid": "e73f239",

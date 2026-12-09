@@ -18,8 +18,8 @@
    "timing": "Reveal",
    "duration": "beat",
    "condition": "",
-   "effect": "Negate bonuses from Elements",
-   "text": "Negate bonuses from Elements."
+   "effect": "Reveal: Negate bonuses from Elements.",
+   "text": "<gy-b>Reveal:</gy-b> Negate bonuses from <i-sb>Elements</i-sb>."
   },
   {
    "eid": "e290898",
@@ -27,16 +27,16 @@
    "duration": "instant",
    "condition": "",
    "optional": true,
-   "effect": "Advance 1",
-   "text": "Advance 1."
+   "effect": "Before, Optional: Advance 1.",
+   "text": "<bl-b>Before, Optional:</bl-b> Advance 1."
   },
   {
    "eid": "e426117",
    "timing": "Hit",
    "duration": "beat",
    "condition": "",
-   "effect": "Regain all Elements. +2 Power per Element regained",
-   "text": "Regain all Elements. <i-sb>+2 Power</i-sb> per Element regained."
+   "effect": "Hit: Regain all Elements. +2 Power per Element regained.",
+   "text": "<r-b>Hit:</r-b> Regain all <i-sb>Elements</i-sb>. <i-sb>+2 Power</i-sb> per Element regained."
   }
  ],
  "linked": {

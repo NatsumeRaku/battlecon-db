@@ -28,8 +28,8 @@
    "timing": "Ongoing",
    "duration": "while",
    "condition": "",
-   "effect": "Fire: +3 Power. Earth: Armor 3 · Water: -1~+1 Range. Wind: +2 Priority",
-   "text": "· Fire: <i-sb>+3 Power</i-sb>. Earth: <b>Armor 3</b> · Water: <i-sb>-1~+1 Range</i-sb>. Wind: <i-sb>+2 Priority</i-sb>"
+   "effect": "Fire: +3 Power. Earth: Armor 3. Water: -1~+1 Range. Wind: +2 Priority",
+   "text": "· Fire: <i-sb>+3 Power</i-sb>. · Earth: <b>Armor 3</b>. · Water: <i-sb>-1~+1 Range</i-sb>. · Wind: <i-sb>+2 Priority</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

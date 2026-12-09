@@ -31,8 +31,8 @@
    "timing": "Ongoing",
    "duration": "while",
    "condition": "",
-   "effect": "Fire: +3 Power. Earth: Armor 3 · Water: -1~+1 Range. Wind: +2 Priority",
-   "text": "· 火：<i-sb>+3 威力</i-sb>。土：<b>护甲 3</b> · 水：<i-sb>-1~+1 距离</i-sb>。风：<i-sb>+2 速度</i-sb>"
+   "effect": "Fire: +3 Power. Earth: Armor 3. Water: -1~+1 Range. Wind: +2 Priority",
+   "text": "· 火：<i-sb>+3 威力</i-sb>。· 土：<b>护甲 3</b>。· 水：<i-sb>-1~+1 距离</i-sb>。· 风：<i-sb>+2 速度</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

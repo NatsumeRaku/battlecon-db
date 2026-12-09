@@ -16,8 +16,8 @@
    "eid": "e855bf9",
    "timing": "Start",
    "condition": "Conviction:",
-   "effect": "Become Active Player",
-   "text": "<g-b>Start:</g-b> Become Active Player."
+   "effect": "Start, Conviction: Become Active Player",
+   "text": "<g-b>Start, Conviction:</g-b> Become Active Player."
   }
  ],
  "source": "Official Card (TTS Mod)"

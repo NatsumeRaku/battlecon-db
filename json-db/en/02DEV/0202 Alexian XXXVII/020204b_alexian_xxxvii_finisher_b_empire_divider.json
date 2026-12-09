@@ -34,8 +34,8 @@
    "timing": "Reveal",
    "duration": "beat",
    "condition": "",
-   "effect": "Negate Power and Priority bonuses from Chivalry",
-   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
+   "effect": "Reveal: Negate Power and Priority bonuses from your unique ability's Ante effect.",
+   "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from your unique ability's <i-sb>Ante</i-sb> effect."
   },
   {
    "eid": "e715ee4",

@@ -37,7 +37,7 @@
    "condition": "",
    "optional": true,
    "effect": "Spend a Concentration to Advance or Retreat 1",
-   "text": "<o-b>End, Optional:</o-b> Spend a <i-sb>Concentration</i-sb> to Advance or Retreat 1."
+   "text": "<g-b>End, Optional:</g-b> Spend a <i-sb>Concentration</i-sb> to Advance or Retreat 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -45,7 +45,7 @@
   "0202": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
-   "notes": "用户实拍已核验；本次 TTS 切片复核未发现文本差异。"
+   "notes": "用户实拍已核验；本次 TTS 切片复核未发现文本差异；020204b Reveal 按 errata 改「Ante effect」措辞（en），020210 补 Hit, Optional。"
   },
   "0206": {
    "date": "2026-12-10",
@@ -55,22 +55,22 @@
   "0225": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
-   "notes": "TTS 切片复核未发现文本差异（022507/022510 的 OCR 数字漏读已目视复核）。"
+   "notes": "TTS 切片复核未发现文本差异（022507/022510 的 OCR 数字漏读已目视复核）；022506/022510 的 End 由橙改绿。"
   },
   "0105": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
-   "notes": "TTS 切片复核未发现文本差异。"
+   "notes": "TTS 切片复核未发现文本差异；010501b 四元素改四条项目符号，010504b 补 Reveal/Before,Optional/Hit 标签与元素术语。"
   },
   "0233": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（11 张卡面；不含 Noncard Component）",
-   "notes": "TTS 切片复核未发现文本差异；023310 Brand 已按卡面/勘误修正。"
+   "notes": "TTS 切片复核未发现文本差异；023310 Brand 已按卡面/勘误修正；023305/023307/023309 的 End 由橙改绿。"
   },
   "0103": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（9 张卡面；不含 Noncard Component）",
-   "notes": "010304b 资产原误名 angelbrando，已改 accelerando；010307 等 OCR 漏读数字，目视复核与 DB 一致。"
+   "notes": "010304b 资产原误名 angelbrando，已改 accelerando；010307 等 OCR 漏读数字，目视复核与 DB 一致；010301b UA summary 的 4 Crescendo 加粗。"
   },
   "0211": {
    "date": "2026-12-10",
@@ -105,12 +105,12 @@
   "0504": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（10 张卡面；不含 Noncard Component）",
-   "notes": "TTS 切片复核未发现文本差异（050401b 的 OCR 数字漏读已目视复核）。"
+   "notes": "TTS 切片复核未发现文本差异（050401b 的 OCR 数字漏读已目视复核）；050410 补 Start, Conviction。"
   },
   "0218": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（18 张卡面；不含 Noncard Component）",
-   "notes": "TTS 切片复核未发现文本差异。"
+   "notes": "TTS 切片复核未发现文本差异；021810 补 End, Range 4+，021814 补 Before, Optional。"
   },
   "0403": {
    "date": "2026-12-10",
@@ -125,7 +125,7 @@
   "0212": {
    "date": "2026-12-10",
    "basis": "TTS 切片逐卡 OCR 比对 + 异常项目视复核（27 张卡面；不含 Noncard Component）",
-   "notes": "021220 zh 按 errata 由「支付」改「弃置」；UA 卡面缺 errata 的「You do not have Switch.」，当前未补，待裁定；Dispersal 已按 errata 功能文案；021206/021209b 的 OCR 数字漏读已目视复核。021206 的 priority「*」为官方扫描脚注标记（TTS alpha 未印），保留；021201b 已按 errata 补「You do not have Switch.」/「你没有变招。（Switch=变招）」。"
+   "notes": "021220 zh 按 errata 由「支付」改「弃置」；UA 卡面缺 errata 的「You do not have Switch.」，当前未补，待裁定；Dispersal 已按 errata 功能文案；021206/021209b 的 OCR 数字漏读已目视复核。021206 的 priority「*」为官方扫描脚注标记（TTS alpha 未印），保留；021201b 已按 errata 补「You do not have Switch.」/「你没有变招。（Switch=变招）」；021221 补 After, Optional（zh 可选），021223 补括号斜体提醒。"
   }
  },
  "version": 2,

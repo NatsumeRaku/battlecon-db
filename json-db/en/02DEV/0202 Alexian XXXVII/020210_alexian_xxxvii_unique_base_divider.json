@@ -34,8 +34,8 @@
    "duration": "instant",
    "condition": "",
    "optional": true,
-   "effect": "Push 1-3",
-   "text": "<r-b>Hit:</r-b> Push 1-3."
+   "effect": "Hit, Optional: Push 1-3",
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-3."
   },
   {
    "eid": "e2c25c1",

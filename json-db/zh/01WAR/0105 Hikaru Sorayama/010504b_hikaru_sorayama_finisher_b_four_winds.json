@@ -20,8 +20,8 @@
    "timing": "Reveal",
    "duration": "beat",
    "condition": "",
-   "effect": "Negate bonuses from Elements",
-   "text": "取消元素带来的强化。"
+   "effect": "Reveal: Negate bonuses from Elements.",
+   "text": "<gy-b>展示：</gy-b>取消<i-sb>元素</i-sb>带来的增强。"
   },
   {
    "eid": "e290898",
@@ -29,16 +29,16 @@
    "duration": "instant",
    "condition": "",
    "optional": true,
-   "effect": "Advance 1",
-   "text": "前进 1。"
+   "effect": "Before, Optional: Advance 1.",
+   "text": "<bl-b>前置，可选：</bl-b>前进 1。"
   },
   {
    "eid": "e426117",
    "timing": "Hit",
    "duration": "beat",
    "condition": "",
-   "effect": "Regain all Elements. +2 Power per Element regained",
-   "text": "回收所有元素。每回收 1 元素就 <i-sb>+2 威力</i-sb>。"
+   "effect": "Hit: Regain all Elements. +2 Power per Element regained.",
+   "text": "<r-b>命中：</r-b>回收所有<i-sb>元素</i-sb>。每回收 1 <i-sb>元素</i-sb>就 <i-sb>+2 威力</i-sb>。"
   }
  ],
  "linked": {

@@ -455,21 +455,20 @@
    "bold": false,
    "enNeedsFix": false,
    "zhStatus": "ok",
-   "notes": "卡面五段（Setup / Limited Ante / When / Reveal / Hit）与 DB 一致；OCR 的 extra 4 为 Crescendo 计数噪声。"
+   "notes": "2026-12-10 对照图将 mechanic_summary 的「4 Crescendo」加粗（en+zh）；卡面其余文本一致。"
   },
   "010501b": {
    "date": "2026-12-10",
    "image": "tts_card/cards/sliced_by_code/01WAR/0105 Hikaru Sorayama/010501b_hikaru_sorayama_unique_ability.jpg",
    "checked": [
     "name",
-    "stats",
-    "effects[].text",
-    "effects[].condition"
+    "effects[].text"
    ],
    "bold": false,
    "enNeedsFix": false,
    "zhStatus": "ok",
-   "notes": "四元素四条数值与文字全对；卡面四行项目符号，JSON 压平成「·」，仅格式差异。"
+   "notes": "2026-12-10 四元素改为四条项目符号（原只有两个「・」）；en+zh 同步。",
+   "verdict": "fixed"
   },
   "020201b": {
    "date": "2026-12-10",
@@ -737,7 +736,8 @@
    "bold": false,
    "enNeedsFix": false,
    "zhStatus": "ok",
-   "notes": "四值 1/3/3/1；Start 1–5 Concentration for Armor 1 each、End: Regain a Concentration 一致（OCR 漏读 5）。"
+   "notes": "2026-12-10 卡面 End 为绿色，DB en 误用 <o-b>；已改 <g-b>。",
+   "verdict": "fixed"
   },
   "022901b": {
    "date": "2026-12-10",
@@ -822,6 +822,186 @@
    "enNeedsFix": false,
    "zhStatus": "ok",
    "notes": "四值 1~3/0/0▲/盾；Stun Immunity、Reveal 5 Functions Active +15 Power、Before Perplexed +3 Power per Function 一致（OCR 漏读 5）。"
+  },
+  "010504b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/01WAR/0105 Hikaru Sorayama/010504b_hikaru_sorayama_finisher_b_four_winds.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 逐字比对：原文缺「Reveal:」「Before, Optional:」「Hit:」三个标签且元素未加术语标记；已按卡面补齐（en+zh）。"
+  },
+  "020204b": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0202 Alexian XXXVII/020204b_alexian_xxxvii_finisher_b_empire_divider.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "verdict": "fixed",
+   "notes": "2026-12-10 按 errata 将 Reveal 改为「Negate Power and Priority bonuses from your unique ability's Ante effect」（en；zh 为实卡旧措辞，锁定未改）。"
+  },
+  "020210": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0202 Alexian XXXVII/020210_alexian_xxxvii_unique_base_divider.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "locked",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面为「Hit, Optional:」，DB en 文本缺「Optional」；已补。"
+  },
+  "021221": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021221_endrbyt_unique_base1_vent.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面为「After, Optional:」；en 原为「After: Optional:」、zh 缺「可选」；已改为标签内「After, Optional:」。"
+  },
+  "021223": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0212 Endrbyt/021223_endrbyt_unique_base3_leap.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面提醒文字为括号斜体，DB en 缺括号；已补为 <i>(Ignore your Style's printed Range.)</i>。"
+  },
+  "021810": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0218 Joal Kalmor/021810_joal_kalmor_unique_base1_hand_canon.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面为「End, Range 4+:」，DB en 标签丢了条件；已补（condition 保留）。"
+  },
+  "021814": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0218 Joal Kalmor/021814_joal_kalmor_unique_base5_binding_knife.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面为「Before, Optional:」，DB en/zh 标签缺「Optional/可选」；已补。"
+  },
+  "022506": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0225 Marmelee Greyheart/022506_marmelee_greyheart_style2_sorceress.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面 End 为绿色，DB en/zh 误用 <o-b>（橙）；已改 <g-b>。"
+  },
+  "023305": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0233 Shekhtur Lenmorre/023305_shekhtur_lenmorre_style1_reaver.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面 End 为绿色，DB en 误用 <o-b>；已改 <g-b>。"
+  },
+  "023307": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0233 Shekhtur Lenmorre/023307_shekhtur_lenmorre_style3_unleashed.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面 End 为绿色，DB en 误用 <o-b>；已改 <g-b>。"
+  },
+  "023309": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/02DEV/0233 Shekhtur Lenmorre/023309_shekhtur_lenmorre_style5_jugular.jpg",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面 End 为绿色，DB en 误用 <o-b>；已改 <g-b>。"
+  },
+  "050410": {
+   "date": "2026-12-10",
+   "image": "tts_card/cards/sliced_by_code/05WAN/0504 Feylana Chorgitz/050410_feylana_chorgitz_unique_base_objection.png",
+   "checked": [
+    "name",
+    "stats",
+    "effects[].text",
+    "effects[].condition"
+   ],
+   "bold": false,
+   "enNeedsFix": false,
+   "zhStatus": "ok",
+   "verdict": "fixed",
+   "notes": "2026-12-10 卡面为「Start, Conviction:」，DB en/zh 标签丢了条件；已补。"
   }
  },
  "ua": {
