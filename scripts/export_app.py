@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import glob
+import hashlib
 import io
 import json
 import os
@@ -96,6 +97,72 @@ def source_hash() -> str:
         return out.stdout.strip() if out.returncode == 0 else ''
     except Exception:
         return ''
+
+
+DOCS = os.path.join(ROOT, 'docs')
+STYLE_DIR = os.path.join(DOCS, 'assets', 'style2')
+FONT_DIR = os.path.join(DOCS, 'fonts')
+FIG_DIR = os.path.join(DOCS, 'assets', 'figures')
+ARTPOS = os.path.join(FIG_DIR, 'artpos.json')
+ART_EXT = ('.webp',)
+
+
+def list_files(folder: str, exts=None):
+    out = []
+    for name in sorted(os.listdir(folder)):
+        path = os.path.join(folder, name)
+        if not os.path.isfile(path):
+            continue
+        if exts and not name.lower().endswith(exts):
+            continue
+        out.append(path)
+    return out
+
+
+def asset_hash(paths):
+    h = hashlib.sha1()
+    for path in sorted(paths):
+        rel = os.path.relpath(path, ROOT).replace('\\', '/')
+        h.update(rel.encode('utf-8'))
+        h.update(b'\0')
+        with open(path, 'rb') as fh:
+            for chunk in iter(lambda: fh.read(1024 * 1024), b''):
+                h.update(chunk)
+        h.update(b'\0')
+    return h.hexdigest()
+
+
+def card_kit(fighter_ids, diy_fighter_ids=()) -> dict:
+    """App 卡面资源清单：版本、目录契约、覆盖情况。"""
+    style = list_files(STYLE_DIR)
+    fonts = list_files(FONT_DIR)
+    figures = list_files(FIG_DIR, ART_EXT)
+    paths = style + fonts + figures + [ARTPOS]
+    digest = asset_hash(paths)
+    fig_ids = sorted(os.path.splitext(os.path.basename(p))[0] for p in figures)
+    artpos = load_json(ARTPOS) if os.path.exists(ARTPOS) else {}
+    missing = sorted(set(fighter_ids) - set(fig_ids))
+    artpos_missing = sorted(set(fig_ids) - set(artpos))
+    diy_figures = sorted(set(fig_ids) & set(diy_fighter_ids))
+    return {
+        'version': digest[:12],
+        'generatedAt': datetime.now(timezone.utc).isoformat(),
+        'styleRoot': 'docs/assets/style2',
+        'fontRoot': 'docs/fonts',
+        'figureRoot': 'docs/assets/figures',
+        'artpos': 'docs/assets/figures/artpos.json',
+        'sourceHash': source_hash(),
+        'assetHash': digest,
+        'styleFiles': [os.path.basename(p) for p in style],
+        'fontFiles': [os.path.basename(p) for p in fonts],
+        'figures': fig_ids,
+        'figureCount': len(fig_ids),
+        'artposCount': len(artpos),
+        'missingFigures': missing,
+        'artposMissing': artpos_missing,
+        'diyFigures': diy_figures,
+        'diyArtNotAdapted': True,
+    }
 
 
 def load_tree(tree: str):
@@ -342,6 +409,10 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
         card = {
             'id': rid,
             'name': loc(base.get('name_zh'), base.get('name')),
+            'flavor': loc(
+                zh_doc.get('flavor_zh') or zh_doc.get('flavor') or diy_doc.get('flavor_zh') or diy_doc.get('flavor') or en_doc.get('flavor'),
+                en_doc.get('flavor') or base.get('flavor'),
+            ),
             'category': base.get('category', ''),
             'categoryKey': key_of(base.get('category')),
             'series': base.get('series', ''),
@@ -359,6 +430,10 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
         cards[rid] = card
         counts['cards'] += 1
 
+    diy_fighters = {
+        rid for rid, docs in recs.items()
+        if 'zh-diy' in docs and 'en' not in docs and 'zh' not in docs
+    }
     payload = {
         'schemaVersion': SCHEMA_VERSION,
         'generatedAt': datetime.now(timezone.utc).isoformat(),
@@ -366,6 +441,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
         'sourceHash': source_hash(),
         'assetRoot': WORKSPACE.replace('\\', '/'),
         'eidNote': 'eid 是 timing|effect 的短哈希，跨卡可重复；effectUid 为 card_id:eid 唯一键。',
+        'cardKit': card_kit(list(fighters), diy_fighters),
         'counts': counts,
         'fighters': fighters,
         'cards': cards,
@@ -389,6 +465,10 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
     if check_only:
         print(json.dumps({'counts': payload['counts'], 'errors': errors}, ensure_ascii=False, indent=2))
         return payload
+
+    # 卡面资源清单（单独的小文件，App 同步前先比 version/assetHash）
+    with io.open(os.path.join(DOCS, 'card-kit.json'), 'w', encoding='utf-8', newline='\n') as fh:
+        json.dump(payload['cardKit'], fh, ensure_ascii=False, indent=1)
 
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with io.open(out_path, 'w', encoding='utf-8', newline='\n') as fh:

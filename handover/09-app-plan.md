@@ -30,6 +30,12 @@
   - `effects`：`effectUid`（`card_id:eid`）、`eid`、`timing` / `timingKey`、`condition` / `conditionKey`、`optional`（恒为布尔）、`optionalExplicit`、`text`（`{zh,en}`）、`effect`（`{zh,en}`）、`background`。
 - **eid 语义**：`eid` 是 `timing|effect` 的短哈希，**跨卡可重复**；唯一键用 `effectUid`，不要假设 eid 全局唯一。
 - **不猜的字段**：`recommendedInitialDiscards` 不写；`keywords` 为空数组；`images` 只给已有立绘，卡图路径由 APP 侧资源决定；`optional=false` 且 `optionalExplicit=false` 表示源数据没标记，不代表卡面一定非可选。
+- 2026-12-09 App 反馈落地（1 manifest / 2 立绘+artpos / 3 flavor）：
+  - 顶层新增 `cardKit`，并生成 `docs/card-kit.json`；字段 `version`（`assetHash` 前 12 位）、`assetHash`（style2 + fonts + figures + artpos 内容 SHA1）、`styleRoot` / `fontRoot` / `figureRoot` / `artpos`、`styleFiles` / `fontFiles` / `figures`、`missingFigures`、`artposMissing`、`diyFigures`、`diyArtNotAdapted`。
+  - `cards[].flavor = {zh,en}`：zh 取 `flavor_zh` 或 `flavor`，en 取 `flavor`；`app-export.schema.json` 同步。
+  - artpos：101 张官方立绘有裁切参数（补 0237 / 0501–0508 / 0702 的 SIFT 拟合；0501–0508 的 TTS 卡是 750px PNG，按每卡宽度换算）；2101–2104 为 DIY 近景图，`artposMissing` + `diyArtNotAdapted` 标注，不参与 PSD 卡面。
+  - 2201–2206 / 2301–2304 / 2401 / 2501 共 12 个 DIY 斗士无源立绘，`missingFigures` 显式列出，App 用占位图；按用户 2026-12-09 裁定，DIY 卡图不做。
+  - 验收：`npm run validate:export` OK；`npm run import` 仍只接 0202/0206。
 - 验收：JSON 可解析；`id` 同树唯一、同卡内 `eid` 冲突 0；`fighters`/`cards` 为对象；`shortName`/`aliases`/`text`/`effect` 为 `{zh,en}`；APP 能按 `schemaVersion` 读取。
 - 回滚：删除脚本与 workflow 一步即可，源 JSON 零改动。
 
