@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Influences",
-   "text": "<b>Setup:</b> You have all Influences."
+   "text": "<b>Setup:</b> You have all <i-sb>Influences</i-sb>."
   },
   {
    "eid": "ef96f21",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · Fear: Prevent Start triggers. Hesitation: Prevent Before and After triggers. Mercy: Prevent Hit and Damage triggers. · Determination: Stun Immunity",
-   "text": "<o-b>Limited Ante:</o-b> Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · <i-sb>Fear</i-sb>: Prevent Start triggers. <i-sb>Hesitation</i-sb>: Prevent Before and After triggers. <i-sb>Mercy</i-sb>: Prevent Hit and Damage triggers. · <i-sb>Determination</i-sb>: <b>Stun Immunity</b>",
+   "text": "<o-b>Limited Ante:</o-b> Use an <i-sb>Influence</i-sb>. It affects <i-sb>Styles and Bases</i-sb> for both you and the Opponent. The used <i-sb>Influence</i-sb> cannot be regained this beat. · <i-sb>Fear</i-sb>: Prevent <g-b>Start</g-b> triggers. <i-sb>Hesitation</i-sb>: Prevent <bl-b>Before</bl-b> and <bl-b>After</bl-b> triggers. <i-sb>Mercy</i-sb>: Prevent <r-b>Hit</r-b> and <r-b>Damage</r-b> triggers. · <i-sb>Determination</i-sb>: <b>Stun Immunity</b>",
    "background": "Orange Bar"
   }
  ],

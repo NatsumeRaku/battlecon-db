@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Influences",
-   "text": "<b>初始设置：</b>你拥有所有影响。"
+   "text": "<b>初始设置：</b>你拥有所有<i-sb>影响</i-sb>。"
   },
   {
    "eid": "ef96f21",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use an Influence. It affects Styles and Bases for both you and the Opponent. The used Influence cannot be regained this beat. · Fear: Prevent Start triggers. Hesitation: Prevent Before and After triggers. Mercy: Prevent Hit and Damage triggers. · Determination: Stun Immunity",
-   "text": "<o-b>限定投注：</o-b>使用 1 影响。它同时影响你与对手的风格和招式。使用过的影响本回合不能回收。· <i-sb>恐惧</i-sb>：防止开始触发。<i-sb>犹豫</i-sb>：防止前置与后置触发。<i-sb>仁慈</i-sb>：防止命中与伤害触发。· <i-sb>决心</i-sb>：<b>眩晕免疫</b>",
+   "text": "<o-b>限定投注：</o-b>使用 1 <i-sb>影响</i-sb>。它同时影响你与对手的<i-sb>风格和招式</i-sb>。使用过的<i-sb>影响</i-sb>本回合不能回收。· <i-sb>恐惧</i-sb>：防止<g-b>开始</g-b>触发。<i-sb>犹豫</i-sb>：防止<bl-b>前置</bl-b>与<bl-b>后置</bl-b>触发。<i-sb>仁慈</i-sb>：防止<r-b>命中</r-b>与<r-b>伤害</r-b>触发。· <i-sb>决心</i-sb>：<b>眩晕免疫</b>",
    "background": "Orange Bar"
   }
  ],

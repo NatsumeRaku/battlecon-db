@@ -582,12 +582,12 @@
   "020301b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0203 Arec Russel Zane/020301b_arec_russel_zane_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[0].text（`Influences/影响` 漏斜半粗）；effects[1].text（`Influence`×2、`Styles`、`Bases` 漏斜半粗；`Start/Before/After/Hit/Damage` 5 个时点词漏粗）",
-   "notes": "卡面 `You have all Influences.`、`Use an Influence.`、`It affects Styles and Bases ...`、`The used Influence ...` 中关键名词均为斜半粗；`Start` 绿粗、`Before/After` 蓝粗、`Hit/Damage` 红粗（取色确认），en/zh 全部裸词。`Fear/Hesitation/Mercy/Determination` ",
-   "fixed": false
+   "notes": "2026-12-09 按卡图补 Influence/Styles and Bases 斜半粗与 Start/Before/After/Hit/Damage 色标。卡面 `You have all Influences.`、`Use an Influence.`、`It affects Styles and Bases ...`、`The used Influence ...` 中关键名词均为斜半粗；",
+   "fixed": true
   },
   "020401b": {
    "date": "2026-12-09",
