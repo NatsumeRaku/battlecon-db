@@ -302,6 +302,18 @@ function blk(title, extra, body, wide){
   return '<section class="blk'+(wide?' wide':'')+'"><h2>'+esc(title)+(extra?'<span class="cnt">'+esc(extra)+'</span>':'')
     +'<span class="rule"></span></h2>'+body+'</section>';
 }
+function joinIntro(arr, zh){
+  if(!Array.isArray(arr)) return String(arr==null?'':arr);
+  if(zh) return arr.join('');
+  var out='';
+  arr.forEach(function(x){
+    x=String(x==null?'':x).trim();
+    if(!x) return;
+    if(out) out += (/[\-–—]$/.test(out) && /^[a-z]/.test(x)) ? '' : ' ';
+    out += x;
+  });
+  return out;
+}
 function render(){
   var root=$('#fm');
   if(!REC){ root.innerHTML='<div class="empty">无该斗士数据</div>'; return; }
@@ -328,7 +340,7 @@ function render(){
   var level=ZH?(tb.level_zh||f.level_zh||tb.level||f.level||''):(tb.level||f.level||'');
   var arch=tb.archetype||f.fighting_styles||'';
   var introV=ZH?(tb.intro_zh&&tb.intro_zh.length?tb.intro_zh:(tb.intro||[])):(tb.intro||tb.intro_zh||[]);
-  var intro=Array.isArray(introV)?introV.join(''):String(introV||'');
+  var intro=joinIntro(introV, ZH);
   var quote=ZH?(tb.quote_on_box_zh||tb.quote_on_box||''):(tb.quote_on_box||tb.quote_on_box_zh||'');
   var kit=tb.kit_content||[];
   var meta=[];
