@@ -11,7 +11,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Wishes are Active. Dajiin is Empowered",
-   "text": "<b>Setup:</b> All Wishes are Active. Dajiin is Empowered."
+   "text": "<b>Setup:</b> All <i-sb>Wishes</i-sb> are Active. Dajiin is <i-sb>Empowered</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

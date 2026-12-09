@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Tactics in your hand",
-   "text": "<b>Setup:</b> You have all Tactics in your hand."
+   "text": "<b>Setup:</b> You have all <i-sb>Tactics</i-sb> in your hand."
   },
   {
    "eid": "e5774df",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Set one of your Tactics face-down with your attack pair. When revealing your attack, reveal your Tactics and perform its effects",
-   "text": "<o-b>Limited Ante:</o-b> Set one of your Tactics face-down with your attack pair. When revealing your attack, reveal your Tactics and perform its effects.",
+   "text": "<o-b>Limited Ante:</o-b> Set one of your <i-sb>Tactics</i-sb> face-down with your attack pair. When revealing your attack, reveal your <i-sb>Tactics</i-sb> and perform its effects.",
    "background": "Orange Bar"
   },
   {
@@ -26,14 +26,14 @@
    "timing": "End",
    "condition": "",
    "effect": "Return any anted Tactics to your hand",
-   "text": "<g-b>End:</g-b> Return any anted Tactics to your hand."
+   "text": "<g-b>End:</g-b> Return any anted <i-sb>Tactics</i-sb> to your hand."
   },
   {
    "eid": "ec1c529",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Tactics in your hand or face-down Tactics",
-   "text": "<b>Opponents cannot look at Tactics in your hand or face-down Tactics.</b>"
+   "text": "<b>Opponents cannot look at <i-sb>Tactics</i-sb> in your hand or face-down <i-sb>Tactics</i-sb>.</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

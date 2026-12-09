@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Shackles are inactive",
-   "text": "<b>初始设置：</b>所有灵铐处于未激活状态。"
+   "text": "<b>初始设置：</b>所有<i-sb>灵铐</i-sb>处于未激活状态。"
   },
   {
    "eid": "ead0f57",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Deactivate an active Shackle to gain its Bind effect",
-   "text": "<o-b>限定投注：</o-b>停用 1 个已激活灵铐，获得其束缚效果。",
+   "text": "<o-b>限定投注：</o-b>停用 1 个已激活<i-sb>灵铐</i-sb>，获得其<i-sb>束缚</i-sb>效果。",
    "background": "Orange Bar"
   },
   {
@@ -28,14 +28,14 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Gain the bonuses on any active Shackles",
-   "text": "<gy-b>展示：</gy-b>获得任何已激活灵铐上的加成。"
+   "text": "<gy-b>展示：</gy-b>获得任何已激活<i-sb>灵铐</i-sb>上的加成。"
   },
   {
    "eid": "e203dd9",
    "timing": "End",
    "condition": "你的攻击命中",
    "effect": "Activate a Shackle that was not anted this beat",
-   "text": "<g-b>结束，你的攻击命中：</g-b>激活 1 个本回合未投注的灵铐。"
+   "text": "<g-b>结束，你的攻击命中：</g-b>激活 1 个本回合未投注的<i-sb>灵铐</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

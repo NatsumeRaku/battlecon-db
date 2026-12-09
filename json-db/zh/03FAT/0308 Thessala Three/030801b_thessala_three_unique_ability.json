@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Put a Tracker on 2 different Traits (1 each Trait). Deplete the rest",
-   "text": "<b>初始设置：</b>将<i-sb>追踪器</i-sb>放在 2 个不同的特性上<i>（每个特性 1 个）</i>。将其余的耗尽。"
+   "text": "<b>初始设置：</b>将<i-sb>追踪器</i-sb>放在 2 个不同的<i-sb>特性</i-sb>上<i>（每个<i-sb>特性</i-sb> 1 个）</i>。将其余的耗尽。"
   },
   {
    "eid": "e41be65",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Deplete all Trackers on a Trait. Gain a bonus from that trait based on the number of Trackers depleted this way (bonuses are not cumulative)",
-   "text": "<o-b>限定投注：</o-b>耗尽某一特性上的所有<i-sb>追踪器</i-sb>。根据以此方式耗尽的<i-sb>追踪器</i-sb>数量，获得该特性的加成<i>（加成不累加）</i>。",
+   "text": "<o-b>限定投注：</o-b>耗尽某一<i-sb>特性</i-sb>上的所有<i-sb>追踪器</i-sb>。根据以此方式耗尽的<i-sb>追踪器</i-sb>数量，获得该<i-sb>特性</i-sb>的加成<i>（加成不累加）</i>。",
    "background": "Orange Bar"
   },
   {
@@ -28,7 +28,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Choose 2 different Traits. Regain 2 Trackers, placing one on each of them",
-   "text": "<g-b>结束：</g-b>选择 2 个不同的特性。回收 <i-sb>2 追踪器</i-sb>，每个特性各放 1 个。"
+   "text": "<g-b>结束：</g-b>选择 2 个不同的<i-sb>特性</i-sb>。回收 <i-sb>2 追踪器</i-sb>，每个<i-sb>特性</i-sb>各放 1 个。"
   }
  ],
  "source": "Pending Verification"

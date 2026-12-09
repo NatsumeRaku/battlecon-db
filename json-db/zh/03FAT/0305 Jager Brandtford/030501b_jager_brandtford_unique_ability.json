@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Add all Signature Moves to your hand. Your Signature Moves are hidden",
-   "text": "<b>初始设置：</b>将所有招牌招式加入你的手牌。你的招牌招式处于隐藏状态。"
+   "text": "<b>初始设置：</b>将所有<i-sb>招牌招式</i-sb>加入你的手牌。你的<i-sb>招牌招式</i-sb>处于隐藏状态。"
   },
   {
    "eid": "e421e29",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place a Signature Move from your hand face-down next to your attack pair. Reveal it and execute its attack this beat instead of your attack pair",
-   "text": "<o-b>限定投注：</o-b>将你手牌中的 1 张招牌招式面朝下放置在你的攻击组合旁。展示它，并在本回合执行其攻击以代替你的攻击组合。",
+   "text": "<o-b>限定投注：</o-b>将你手牌中的 1 张<i-sb>招牌招式</i-sb>面朝下放置在你的攻击组合旁。展示它，并在本回合执行其攻击以代替你的攻击组合。",
    "background": "Orange Bar"
   },
   {
@@ -28,7 +28,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally",
-   "text": "<b>循环：</b>若你打出过招牌招式，将其移除，并如同正常打出一般面朝上循环你的攻击组合。"
+   "text": "<b>循环：</b>若你打出过<i-sb>招牌招式</i-sb>，将其移除，并如同正常打出一般面朝上循环你的攻击组合。"
   }
  ],
  "source": "Pending Verification"

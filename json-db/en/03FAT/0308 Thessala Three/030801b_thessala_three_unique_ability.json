@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Put a Tracker on 2 different Traits (1 each Trait). Deplete the rest",
-   "text": "<b>Setup:</b> Put a <i-sb>Tracker</i-sb> on 2 different Traits <i>(1 each Trait)</i>. Deplete the rest."
+   "text": "<b>Setup:</b> Put a <i-sb>Tracker</i-sb> on 2 different <i-sb>Traits</i-sb> <i>(1 each <i-sb>Trait</i-sb>)</i>. Deplete the rest."
   },
   {
    "eid": "e41be65",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Deplete all Trackers on a Trait. Gain a bonus from that trait based on the number of Trackers depleted this way (bonuses are not cumulative)",
-   "text": "<o-b>Limited Ante:</o-b> Deplete all <i-sb>Trackers</i-sb> on a Trait. Gain a bonus from that trait based on the number of <i-sb>Trackers</i-sb> depleted this way <i>(bonuses are not cumulative)</i>.",
+   "text": "<o-b>Limited Ante:</o-b> Deplete all <i-sb>Trackers</i-sb> on a <i-sb>Trait</i-sb>. Gain a bonus from that trait based on the number of <i-sb>Trackers</i-sb> depleted this way <i>(bonuses are not cumulative)</i>.",
    "background": "Orange Bar"
   },
   {
@@ -26,7 +26,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Choose 2 different Traits. Regain 2 Trackers, placing one on each of them",
-   "text": "<g-b>End:</g-b> Choose 2 different Traits. Regain <i-sb>2 Trackers</i-sb>, placing one on each of them."
+   "text": "<g-b>End:</g-b> Choose 2 different <i-sb>Traits</i-sb>. Regain <i-sb>2 Trackers</i-sb>, placing one on each of them."
   }
  ],
  "source": "Pending Verification"

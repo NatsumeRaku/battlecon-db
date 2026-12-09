@@ -13,7 +13,7 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Wishes are Active. Dajiin is Empowered",
-   "text": "<b>初始设置：</b>所有愿望均为激活。达金处于强化状态。"
+   "text": "<b>初始设置：</b>所有<i-sb>愿望</i-sb>均为激活。达金处于<i-sb>强化</i-sb>状态。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Tactics in your hand",
-   "text": "<b>初始设置：</b>你手牌中拥有所有战术牌。"
+   "text": "<b>初始设置：</b>你手牌中拥有所有<i-sb>战术牌</i-sb>。"
   },
   {
    "eid": "e5774df",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Set one of your Tactics face-down with your attack pair. When revealing your attack, reveal your Tactics and perform its effects",
-   "text": "<o-b>限定投注：</o-b>将你的 1 张战术牌面朝下与攻击组合一同放置。展示攻击时，展示你的战术牌并执行其效果。",
+   "text": "<o-b>限定投注：</o-b>将你的 1 张<i-sb>战术牌</i-sb>面朝下与攻击组合一同放置。展示攻击时，展示你的<i-sb>战术牌</i-sb>并执行其效果。",
    "background": "Orange Bar"
   },
   {
@@ -28,14 +28,14 @@
    "timing": "End",
    "condition": "",
    "effect": "Return any anted Tactics to your hand",
-   "text": "<g-b>结束：</g-b>将任何已投注的战术牌返回你的手牌。"
+   "text": "<g-b>结束：</g-b>将任何已投注的<i-sb>战术牌</i-sb>返回你的手牌。"
   },
   {
    "eid": "ec1c529",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Opponents cannot look at Tactics in your hand or face-down Tactics",
-   "text": "<b>对手不能查看你手牌中的战术牌或面朝下的战术牌。</b>"
+   "text": "<b>对手不能查看你手牌中的<i-sb>战术牌</i-sb>或面朝下的<i-sb>战术牌</i-sb>。</b>"
   }
  ],
  "source": "Official Card (TTS Mod)"

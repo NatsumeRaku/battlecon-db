@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Select one Weapon and activate it. The rest are inactive",
-   "text": "<b>Setup:</b> Select one Weapon and activate it. The rest are inactive."
+   "text": "<b>Setup:</b> Select one <i-sb>Weapon</i-sb> and activate it. The rest are inactive."
   },
   {
    "eid": "e602c5d",
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat)",
-   "text": "<p-b>When</p-b> you are stunned, trash all active Weapons. Then, activate a Weapon <i>(you can only be stunned once per beat)</i>.",
+   "text": "<p-b>When</p-b> you are stunned, trash all active <i-sb>Weapons</i-sb>. Then, activate a <i-sb>Weapon</i-sb> <i>(you can only be stunned once per beat)</i>.",
    "background": "Gray Bar"
   }
  ],

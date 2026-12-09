@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Add all Signature Moves to your hand. Your Signature Moves are hidden",
-   "text": "<b>Setup:</b> Add all Signature Moves to your hand. Your Signature Moves are hidden."
+   "text": "<b>Setup:</b> Add all <i-sb>Signature Moves</i-sb> to your hand. Your <i-sb>Signature Moves</i-sb> are hidden."
   },
   {
    "eid": "e421e29",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Place a Signature Move from your hand face-down next to your attack pair. Reveal it and execute its attack this beat instead of your attack pair",
-   "text": "<o-b>Limited Ante:</o-b> Place a Signature Move from your hand face-down next to your attack pair. Reveal it and execute its attack this beat instead of your attack pair.",
+   "text": "<o-b>Limited Ante:</o-b> Place a <i-sb>Signature Move</i-sb> from your hand face-down next to your attack pair. Reveal it and execute its attack this beat instead of your attack pair.",
    "background": "Orange Bar"
   },
   {
@@ -26,7 +26,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally",
-   "text": "<b>Recycle:</b> If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally."
+   "text": "<b>Recycle:</b> If you played a <i-sb>Signature Move</i-sb>, trash it and cycle your attack pair face-up as though you'd played it normally."
   }
  ],
  "source": "Pending Verification"

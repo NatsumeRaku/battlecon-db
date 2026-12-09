@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Shackles are inactive",
-   "text": "<b>Setup:</b> All Shackles are inactive."
+   "text": "<b>Setup:</b> All <i-sb>Shackles</i-sb> are inactive."
   },
   {
    "eid": "ead0f57",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Deactivate an active Shackle to gain its Bind effect",
-   "text": "<o-b>Limited Ante:</o-b> Deactivate an active Shackle to gain its Bind effect.",
+   "text": "<o-b>Limited Ante:</o-b> Deactivate an active <i-sb>Shackle</i-sb> to gain its <i-sb>Bind</i-sb> effect.",
    "background": "Orange Bar"
   },
   {
@@ -26,14 +26,14 @@
    "timing": "Reveal",
    "condition": "",
    "effect": "Gain the bonuses on any active Shackles",
-   "text": "<gy-b>Reveal:</gy-b> Gain the bonuses on any active Shackles."
+   "text": "<gy-b>Reveal:</gy-b> Gain the bonuses on any active <i-sb>Shackles</i-sb>."
   },
   {
    "eid": "e203dd9",
    "timing": "End",
    "condition": "your attack hit",
    "effect": "Activate a Shackle that was not anted this beat",
-   "text": "<g-b>End, your attack hit:</g-b> Activate a Shackle that was not anted this beat."
+   "text": "<g-b>End, your attack hit:</g-b> Activate a <i-sb>Shackle</i-sb> that was not anted this beat."
   }
  ],
  "source": "Official Card (TTS Mod)"

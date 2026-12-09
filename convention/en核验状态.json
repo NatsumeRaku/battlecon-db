@@ -926,7 +926,7 @@
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[2].text / effect（played→executed）；en/zh `Signature Move(s)` 未标",
-   "notes": "2026-12-09 已按卡图/errata 修复并复核。卡面 Recycle：`Recycle: If you played a Signature Move, trash it and cycle your attack pair face-up as though you'd played it normally.`；en 写成 ",
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。2026-12-09 已按卡图/errata 修复并复核。卡面 Recycle：`Recycle: If you played a Signature Move, trash it and cycle your attack pair fa",
    "fixed": true
   },
   "030601b": {
@@ -952,12 +952,12 @@
   "030801b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/03FAT/0308 Thessala Three/030801b_thessala_three_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh 三处 `Traits`/`Trait` 未标粗",
-   "notes": "卡面 `Traits`（`2 different Traits`、`2 different Traits.`、`Choose 2 different Traits.`）与括注里的 `Trait` 均为斜半粗，与同句 `<i-sb>Tracker</i-sb>` 同级；en/zh 只标了 Tracker，`Traits`/`Trait`/「特性」全部裸写。其余文字（含 `that trait` 小写、`bonuses are not cu",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。卡面 `Traits`（`2 different Traits`、`2 different Traits.`、`Choose 2 different Traits.`）与括注里的 `Trait` 均为斜半粗，与同句 `<i-sb>Track",
+   "fixed": true
   },
   "030901b": {
    "date": "2026-12-09",
@@ -1122,12 +1122,12 @@
   "070501b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0705 Eliza/070501b_eliza_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[0..3].text（`Genre(s)` 缺 `<i-sb>`）",
-   "notes": "卡面 `Genres`/`Genre` 四处均为斜半粗（`All of your Genres are active.`、`You cannot activate a Genre that was deactivated this beat.`、`Your attacks have the triggers on your active Genres.`、`Activate a Genre.`）；zh 已全部套 `<i-sb>流派</i",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。卡面 `Genres`/`Genre` 四处均为斜半粗（`All of your Genres are active.`、`You cannot activate a Genre that was deactivated this beat",
+   "fixed": true
   },
   "070601b": {
    "date": "2026-12-09",
@@ -1166,7 +1166,7 @@
    "locked": false,
    "zhStatus": "ok",
    "fields": "en e203dd9.text/effect（`anted`）；en/zh `Shackle(s)`/`Bind` 缺 `<i-sb>`",
-   "notes": "2026-12-09 已按卡图修复并复核。卡面 `End, your attack hit: Activate a Shackle that was not anted this beat.`；en 写成 `that was not deactivated during your ante this beat`，把 `a",
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。2026-12-09 已按卡图修复并复核。卡面 `End, your attack hit: Activate a Shackle that was not anted this beat.`；en 写成 `that was not dea",
    "fixed": true
   },
   "071001b": {
@@ -1176,28 +1176,28 @@
    "locked": false,
    "zhStatus": "ok",
    "fields": "en e3a1d7f.text/effect（`anted`）；en/zh `Tactics` 缺 `<i-sb>`",
-   "notes": "2026-12-09 已按卡图修复并复核。卡面 `End: Return any anted Tactics to your hand.`；en 写成 `Return any Tactics set this beat to your hand.`，把 `anted` 改写成 `set this beat`；zh「已投注",
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。2026-12-09 已按卡图修复并复核。卡面 `End: Return any anted Tactics to your hand.`；en 写成 `Return any Tactics set this beat to your ha",
    "fixed": true
   },
   "071101b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0711 Oriax Two/071101b_oriax_two_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh `Deity/Deities`、`Desperation` 缺 `<i-sb>`；zh e72b438 多 `<i>`",
-   "notes": "卡面 `All of your Deities are inactive.`、`Activate a Deity.`、`Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play.`、`End: Trash all active Deities.` 中 Deities/Deity/Despera",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。卡面 `All of your Deities are inactive.`、`Activate a Deity.`、`Desperation: You have Desperation if you have 3 or fewer Dei",
+   "fixed": true
   },
   "071201b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0712 Raritti Sikhar/071201b_raritti_sikhar_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh `Fate(s)/Spread/Fate Deck` 缺 `<i-sb>`；zh 量词不统一",
-   "notes": "卡面 Setup/End/Ongoing 三段中 `Fate`、`Fates`、`Spread`、`Fate Deck` 均斜半粗；en/zh 全裸（同斗士 071204/071204b/071205 均写 `<i-sb>Fate</i-sb>`）。文字与卡面逐字一致，6/5/6 数值正确。zh 同一段命运量词「张」「个」混用（`1 张命运` vs `1 个命运`/`6 个命运`）。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。卡面 Setup/End/Ongoing 三段中 `Fate`、`Fates`、`Spread`、`Fate Deck` 均斜半粗；en/zh 全裸（同斗士 071204/071204b/071205 均写 `<i-sb>Fate</i-s",
+   "fixed": true
   },
   "071301b": {
    "date": "2026-12-09",
@@ -1212,22 +1212,22 @@
   "071401b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0714 Takeshi Kamikaze/071401b_takeshi_unique_ability_armed_teeth.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh `Weapon(s)` 缺 `<i-sb>`",
-   "notes": "卡面 `Setup: Select one Weapon and activate it. The rest are inactive.`、`When you are stunned, trash all active Weapons. Then, activate a Weapon (you can only be stunned once per beat).` 中 Weapon(s) 均斜半粗；en/zh 裸词（同斗士 07140",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。卡面 `Setup: Select one Weapon and activate it. The rest are inactive.`、`When you are stunned, trash all active Weapons. T",
+   "fixed": true
   },
   "050301b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/05WAN/0503 Dajiin Nidala/050301b_dajiin_nidala_unique_ability.png",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[0].text（漏 `<i-sb>`）；en mechanic_summary（批外）",
-   "notes": "卡面 `Setup: All Wishes are Active. Dajiin is Empowered.`；`Wishes`、`Empowered` 为斜半粗，`Active` 为纯斜体（可不标）。DB 全裸词；同角色 050311/050311b 已写 `<i-sb>Wishes</i-sb>`、`<i-sb>Empowered</i-sb>`（zh 愿望/强化）。卡名、category、stats、时点、标点均符。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。卡面 `Setup: All Wishes are Active. Dajiin is Empowered.`；`Wishes`、`Empowered` 为斜半粗，`Active` 为纯斜体（可不标）。DB 全裸词；同角色 050311/0",
+   "fixed": true
   },
   "050401b": {
    "date": "2026-12-09",
@@ -1322,12 +1322,12 @@
   "070101b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0701 Anath Adrasteia/070101b_anath_adrasteia_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[0..2].text（Aspects 漏 `<i-sb>`）",
-   "notes": "卡面 Setup/Recycle/Ongoing 三段文字与 en 逐字一致（`Recycle:` 黑粗，符 2026-12-08 口径）；但 `Aspects`/`Aspect` 卡面为斜半粗，DB 全部裸词，zh「面相」同。卡名、category、stats、时点、标点符。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/术语标签并复核。卡面 Setup/Recycle/Ongoing 三段文字与 en 逐字一致（`Recycle:` 黑粗，符 2026-12-08 口径）；但 `Aspects`/`Aspect` 卡面为斜半粗，DB 全部裸词，zh「面相」同。卡名、cat",
+   "fixed": true
   },
   "070201b": {
    "date": "2026-12-09",

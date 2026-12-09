@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All of your Deities are inactive",
-   "text": "<b>Setup:</b> All of your Deities are inactive."
+   "text": "<b>Setup:</b> All of your <i-sb>Deities</i-sb> are inactive."
   },
   {
    "eid": "e315bdc",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Deity",
-   "text": "<o-b>Limited Ante:</o-b> Activate a Deity.",
+   "text": "<o-b>Limited Ante:</o-b> Activate a <i-sb>Deity</i-sb>.",
    "background": "Orange Bar"
   },
   {
@@ -26,14 +26,14 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play",
-   "text": "Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play."
+   "text": "<i-sb>Desperation</i-sb>: You have <i-sb>Desperation</i-sb> if you have 3 or fewer <i-sb>Deities</i-sb>, whether active or inactive, in play."
   },
   {
    "eid": "e162111",
    "timing": "End",
    "condition": "",
    "effect": "Trash all active Deities",
-   "text": "<g-b>End:</g-b> Trash all active Deities."
+   "text": "<g-b>End:</g-b> Trash all active <i-sb>Deities</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

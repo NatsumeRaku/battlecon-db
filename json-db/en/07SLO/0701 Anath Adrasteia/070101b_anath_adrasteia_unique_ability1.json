@@ -11,21 +11,21 @@
    "timing": "Setup",
    "condition": "",
    "effect": "Activate one of your Aspects. The rest are inactive",
-   "text": "<b>Setup:</b> Activate one of your Aspects. The rest are inactive."
+   "text": "<b>Setup:</b> Activate one of your <i-sb>Aspects</i-sb>. The rest are inactive."
   },
   {
    "eid": "ec27369",
    "timing": "Recycle",
    "condition": "",
    "effect": "Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect",
-   "text": "<b>Recycle:</b> Put any Aspects in your Discard Pile 2 into your supply. Put any Aspects in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active Aspects into Discard Pile 1, then activate an Aspect. Otherwise, you may put any active Aspects into Discard Pile 1, then activate an Aspect."
+   "text": "<b>Recycle:</b> Put any <i-sb>Aspects</i-sb> in your Discard Pile 2 into your supply. Put any <i-sb>Aspects</i-sb> in Discard Pile 1 into Discard Pile 2. If you are stunned, put any active <i-sb>Aspects</i-sb> into Discard Pile 1, then activate an <i-sb>Aspect</i-sb>. Otherwise, you may put any active <i-sb>Aspects</i-sb> into Discard Pile 1, then activate an <i-sb>Aspect</i-sb>."
   },
   {
    "eid": "ef887f8",
    "timing": "Ongoing",
    "condition": "",
    "effect": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive",
-   "text": "While an Aspect is in your Discard Piles, it is inactive and cannot be activated. Aspects put into your supply are inactive."
+   "text": "While an <i-sb>Aspect</i-sb> is in your Discard Piles, it is inactive and cannot be activated. <i-sb>Aspects</i-sb> put into your supply are inactive."
   }
  ],
  "source": "Official Card (TTS Mod)"

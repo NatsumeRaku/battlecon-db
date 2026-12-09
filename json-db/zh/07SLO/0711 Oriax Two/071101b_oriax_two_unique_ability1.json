@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All of your Deities are inactive",
-   "text": "<b>初始设置：</b>你的所有神祇处于未激活状态。"
+   "text": "<b>初始设置：</b>你的所有<i-sb>神祇</i-sb>处于未激活状态。"
   },
   {
    "eid": "e315bdc",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Deity",
-   "text": "<o-b>限定投注：</o-b>激活 1 个神祇。",
+   "text": "<o-b>限定投注：</o-b>激活 1 个<i-sb>神祇</i-sb>。",
    "background": "Orange Bar"
   },
   {
@@ -28,14 +28,14 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Desperation: You have Desperation if you have 3 or fewer Deities, whether active or inactive, in play",
-   "text": "绝境：若你在场上的神祇<i>（无论已激活或未激活）</i>为 3 个或更少，你就处于绝境。"
+   "text": "<i-sb>绝境</i-sb>：若你在场上的<i-sb>神祇</i-sb>（无论已激活或未激活）为 3 个或更少，你就处于<i-sb>绝境</i-sb>。"
   },
   {
    "eid": "e162111",
    "timing": "End",
    "condition": "",
    "effect": "Trash all active Deities",
-   "text": "<g-b>结束：</g-b>移除所有已激活神祇。"
+   "text": "<g-b>结束：</g-b>移除所有已激活<i-sb>神祇</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

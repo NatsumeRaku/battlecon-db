@@ -11,28 +11,28 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All of your Genres are active",
-   "text": "<b>Setup:</b> All of your Genres are active."
+   "text": "<b>Setup:</b> All of your <i-sb>Genres</i-sb> are active."
   },
   {
    "eid": "e593b53",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Cannot activate a Genre that was deactivated this beat",
-   "text": "<b>You cannot activate a Genre that was deactivated this beat.</b>"
+   "text": "<b>You cannot activate a <i-sb>Genre</i-sb> that was deactivated this beat.</b>"
   },
   {
    "eid": "e97f0af",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Your attacks have the triggers on your active Genres",
-   "text": "Your attacks have the triggers on your active Genres."
+   "text": "Your attacks have the triggers on your active <i-sb>Genres</i-sb>."
   },
   {
    "eid": "ed5279e",
    "timing": "End",
    "condition": "you were not hit",
    "effect": "Activate a Genre",
-   "text": "<g-b>End, you were not hit:</g-b> Activate a Genre."
+   "text": "<g-b>End, you were not hit:</g-b> Activate a <i-sb>Genre</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"
