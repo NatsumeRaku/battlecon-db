@@ -311,6 +311,13 @@ function publicCard(j, zh, color) {
 }
 function publicHtml(rows, zh) {
   let total = 0, sections = '';
+  /* 公共变招：排在所有招式之前，类别为能量风格（Force Style） */
+  const sw = rows.map(function (r) { return r.j; }).filter(function (j) { return String(j.id || '') === '000401'; })[0];
+  if (sw) {
+    total += 1;
+    sections += '<div class="group"><h3>' + esc(zh ? (CAT_ZH['Force Style'] || '能量风格') : 'Force Style') + ' <span class="g-n">1</span></h3><div class="pub-grid">'
+      + publicCard(sw, zh, 'purple') + '</div></div>';
+  }
   PUB_GROUPS.forEach(function (g) {
     const cards = rows.filter(function (r) { return String(r.j.id || '').indexOf(g[0]) === 0; })
       .map(function (r) { return r.j; })

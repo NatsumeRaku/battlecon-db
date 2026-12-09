@@ -31,6 +31,26 @@ WORKSPACE = os.path.dirname(ROOT)
 DB = os.path.join(ROOT, 'json-db')
 TTS = os.path.join(WORKSPACE, 'tts_card', 'cards', 'sliced_by_code')
 TREES = ('en', 'zh', 'zh-diy')
+PUBLIC_DIR = os.path.join(TTS, '00PUBLIC')
+PUBLIC_IMAGES = {
+    '000101': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_01_face.jpg'),
+    '000102': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_02_face.jpg'),
+    '000103': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_03_face.jpg'),
+    '000104': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_04_face.jpg'),
+    '000201': os.path.join(PUBLIC_DIR, '0002 Overload', 'Card_deck31_05_face.jpg'),
+    '000202': os.path.join(PUBLIC_DIR, '0002 Overload', 'Card_deck31_06_face.jpg'),
+    '000203': os.path.join(PUBLIC_DIR, '0002 Overload', 'Card_deck31_07_face.jpg'),
+    '000401': os.path.join(PUBLIC_DIR, '0004 Styles', 'Sw__deck29_face_01.jpg'),
+}
+PUBLIC_BACKS = {
+    '000101': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_01_back.jpg'),
+    '000102': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_02_back.jpg'),
+    '000103': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_03_back.jpg'),
+    '000104': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_04_back.jpg'),
+    '000201': os.path.join(PUBLIC_DIR, '0002 Overload', 'Card_deck31_05_back.jpg'),
+    '000202': os.path.join(PUBLIC_DIR, '0002 Overload', 'Card_deck31_06_back.jpg'),
+    '000203': os.path.join(PUBLIC_DIR, '0002 Overload', 'Card_deck31_07_back.jpg'),
+}
 STATUS = os.path.join(ROOT, 'convention', '斗士核验状态.json')
 ALIASES = os.path.join(ROOT, 'convention', 'app_aliases.json')
 DEFAULT_OUT = os.path.join(ROOT, 'docs', 'app-export.json')
@@ -67,10 +87,20 @@ def loc(zh, en):
 
 def find_card_image(rid: str) -> str:
     """返回相对工作区根（assetRoot）的 TTS 卡图路径。"""
+    public = PUBLIC_IMAGES.get(rid)
+    if public and os.path.exists(public):
+        return os.path.relpath(public, WORKSPACE).replace('\\', '/')
     for ext in ('jpg', 'png', 'webp'):
         hits = glob.glob(os.path.join(TTS, '**', f'{rid}_*.{ext}'), recursive=True)
         if hits:
             return os.path.relpath(sorted(hits)[0], WORKSPACE).replace('\\', '/')
+    return ''
+
+
+def find_card_back(rid: str) -> str:
+    public = PUBLIC_BACKS.get(rid)
+    if public and os.path.exists(public):
+        return os.path.relpath(public, WORKSPACE).replace('\\', '/')
     return ''
 
 
@@ -406,6 +436,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
         eids = [e['eid'] for e in effects if e.get('eid')]
         counts['duplicateEidsInCard'] += len(eids) - len(set(eids))
         art = find_card_image(rid)
+        back = find_card_back(rid)
         card = {
             'id': rid,
             'name': loc(base.get('name_zh'), base.get('name')),
@@ -422,7 +453,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
             'crestKey': crest_key(base.get('crest')),
             'stats': base.get('stats'),
             'source': base.get('source', ''),
-            'images': ({'art': art, 'thumb': art} if art else {}),
+            'images': ({'art': art, 'thumb': art, **({'back': back} if back else {})} if art else {}),
             'keywords': [],
             'effects': effects,
             'trees': sorted(docs),

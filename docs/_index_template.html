@@ -190,6 +190,9 @@ pre{background:var(--input);border:1px solid var(--line);border-radius:6px;paddi
 .card-foot .fl{min-width:0;overflow:hidden;text-overflow:ellipsis}
 .card-foot .fr{flex:none;text-align:right;letter-spacing:.05em;font-weight:600}
 .card-stage{width:330px;max-width:94%;margin:0 auto;aspect-ratio:1504/2106;display:flex;align-items:center;justify-content:center}
+/* 公共牌直接用 TTS 卡图（0001 回合顺序 / 0002 Overload / 0004 Switch） */
+.public-card-wrap .card-stage{width:330px;max-width:94%;height:auto;aspect-ratio:auto}
+.public-card-img{display:block;width:100%;height:auto;max-width:100%;max-height:none;border-radius:14px;box-shadow:0 8px 26px rgba(0,0,0,.55)}
 .card-stage>.card-wrap{width:100%}
 .ua-card-wrap{width:100%;max-width:351px;margin:0 auto}
 .ua-card-wrap .card-stage{width:362px!important;max-width:100%!important}
@@ -716,6 +719,31 @@ body.hide-alt .nsrc-alt{display:none}
 const RECORDS = __DATA__.filter(function(r){ return !/(?:00|99)$/.test(String((r.j && r.j.id) || '')); });
 const byId = {};
 for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).push(r); }
+/* 斗士页入口带 ?f=<4位斗士id>：上一张/下一张按斗士页的卡组顺序走，不跨到别的斗士 */
+const FCTX = new URLSearchParams(location.search).get('f') || '';
+function fighterSeq(tree){
+  const t = tree || 'zh';
+  const rows = RECORDS.filter(r => r.t === t);
+  const by = {};
+  rows.forEach(r => { by[String(r.j.id || '')] = r; });
+  const fr = by[FCTX];
+  if (!fr || fr.j.category !== 'Fighter') return null;
+  const B = { Finisher: [], Style: [], Base: [], UA: [], SE: [], Stand: [], NC: [], other: [] };
+  (fr.j.component_list || []).forEach(cid => {
+    const r = by[String(cid)]; if (!r) return;
+    const c = r.j.category || '';
+    if (c === 'Finisher') B.Finisher.push(r);
+    else if (c === 'Style') B.Style.push(r);
+    else if (c === 'Unique Base' || c === 'Base') B.Base.push(r);
+    else if (c === 'Unique Ability') B.UA.push(r);
+    else if (c === 'Status Effect') B.SE.push(r);
+    else if (c === 'Noncard Component') (r.j.kind === 'Standup' ? B.Stand : B.NC).push(r);
+    else if (c !== 'Tuckbox' && c !== 'Fighter') B.other.push(r);
+  });
+  /* 公共变招放在风格块末尾；Endrbyt(0212) 不用 Force，首领没有风格块，均排除 */
+  if (FCTX !== '0212' && B.Style.length && by['000401'] && !B.Style.some(x => String(x.j.id) === '000401')) B.Style.push(by['000401']);
+  return B.Finisher.concat(B.Style, B.Base, B.UA, B.SE, B.Stand, B.NC, B.other);
+}
 const $ = s => document.querySelector(s);
 const ARTV='?v=2026-12-08e';   /* 立绘线稿重新生成后改这里，破缓存 */
 /* ===== 编辑模式：仅 zh 中文层，补丁经 GitHub Issue 提交 ===== */
@@ -1751,7 +1779,10 @@ function search() {
   const tr = $('#tree').value, se = $('#series').value, ca = $('#cat').value, lv = $('#lv').value;
   /* 切换语言/树时尽量停留在同一张卡（同 id），而不是回到第一张 */
   const prevId = window.__curId || ((sel >= 0 && hits[sel]) ? String(hits[sel].j.id) : null);
-  hits = RECORDS.filter(r => {
+  /* 从斗士页进入且没有额外筛选时：命中列表＝该斗士卡组，顺序与斗士页一致 */
+  const useCtx = FCTX && !terms.length && !se && !ca && !lv;
+  const seq = useCtx ? fighterSeq(tr) : null;
+  hits = (seq && seq.length) ? seq.slice() : RECORDS.filter(r => {
     if (tr && r.t !== tr) return false;
     if (se && r.j.series !== se) return false;
     if (ca && r.j.category !== ca) return false;
@@ -1760,7 +1791,7 @@ function search() {
     for (const t of terms) if (!k.includes(t)) return false;
     return true;
   });
-  hits.sort((a, b) => String(a.j.id).localeCompare(String(b.j.id)) || a.t.localeCompare(b.t));
+  if (!(seq && seq.length)) hits.sort((a, b) => String(a.j.id).localeCompare(String(b.j.id)) || a.t.localeCompare(b.t));
   if (prevId) {
     const k = hits.findIndex(r => String(r.j.id) === prevId);
     if (k >= 0) sel = k;
@@ -2457,7 +2488,15 @@ function nccCardHtml(r, terms, zh){
     +'<div class="ncc-sug"'+(zh&&j.name_zh?' data-edit-key="name_zh"':'')+'></div>'
     +'<div class="ncc-tag">'+esc(lab)+'</div></div>';
 }
+const PUBLIC_TTS_IDS=new Set(['000101','000102','000103','000104','000201','000202','000203','000401']);
+function publicTtsHtml(r){
+  const id=String((r&&r.j&&r.j.id)||'');
+  if(!PUBLIC_TTS_IDS.has(id)) return '';
+  return '<div class="card-wrap public-card-wrap"><div class="card-stage"><img class="public-card-img" src="assets/public/'+id+'.webp" alt=""></div></div>';
+}
 function cardHtml(r){
+  const pub=publicTtsHtml(r);
+  if(pub) return pub;
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
   if(TPL){
     /* 立绘卡只在 PSD 模板模式下使用；普通模式仍走旧卡面（2026-12-08 用户要求回滚） */
@@ -2862,8 +2901,10 @@ function detail(r) {
   (function(){
     const lf=$('#lnk-fighter'); if(!lf) return;
     const cid=String((j&&j.id)||'');
-    const fid=cid.slice(0,4);
-    const hasFighter=fid && /^\d{4}$/.test(fid) && !/^0003/.test(fid);
+    /* 公共变招（000401）从哪位斗士进来，就回到那位斗士页；其余按 id 前 4 位 */
+    let fid=cid.slice(0,4);
+    if(cid==='000401' && FCTX) fid=FCTX;
+    const hasFighter=fid && /^\d{4}$/.test(fid) && RECORDS.some(x=>String(x.j.id)===fid && x.j.category==='Fighter');
     if(hasFighter){
       const ft=(r&&r.t)||$('#tree').value||'zh';
       lf.href='fighter.html?tree='+encodeURIComponent(ft)+'&id='+encodeURIComponent(fid);
@@ -2883,6 +2924,7 @@ function detail(r) {
 function hist() {
   const p = new URLSearchParams();
   for (const k of ['q', 'tree', 'series', 'cat', 'lv']) { const v = $('#' + k).value; if (v) p.set(k, v); }
+  if (FCTX) p.set('f', FCTX);
   if (sel >= 0 && hits[sel] && hits[sel].j.id) p.set('id', hits[sel].j.id);
   try { history.replaceState(null, '', p.toString() ? '?' + p.toString() : location.pathname); } catch (e) {}
 }

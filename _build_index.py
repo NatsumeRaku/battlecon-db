@@ -403,6 +403,13 @@ def fighter_pack(recs):
                 cj = by_id.get(str(cid))
                 if cj and cj.get('category') != 'Tuckbox':
                     cards.append(slim(cj, CB_KEYS))
+            # 公共变招（000401 Switch）：所有斗士的风格块末尾共用同一张卡，
+            # 只有 Endrbyt(0212) 不使用 Force 机制；首领页没有风格块，也不挂。
+            has_style = any(c.get('category') == 'Style' for c in cards)
+            if fid != '0212' and has_style:
+                sj = by_id.get('000401')
+                if sj and not any(c.get('id') == '000401' for c in cards):
+                    cards.append(slim(sj, CB_KEYS))
             arr.append({
                 'id': fid,
                 'f': slim(f, FB_KEYS),
