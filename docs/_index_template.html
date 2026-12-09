@@ -369,7 +369,11 @@ main.collapsed #listwrap{display:none!important;}
 .sc-fm-chipv{justify-content:center}.sc-fm-chipv b{font-size:4.6cqw}
 .sc-psdtxt{position:absolute;z-index:12;color:#0b0b0b;line-height:1;white-space:nowrap;pointer-events:none}
 .sc-psdtxt.sc-vv .sc-init{font-size:.42em;vertical-align:super;line-height:0;margin-left:.02em}
-.sc-psdtxt.sc-tt{font-family:'BC Pangmen','BC YouShe',serif;font-weight:400}
+.sc-psdtxt.sc-tt{font-family:'BC Pangmen','BC YouShe',serif;font-weight:400;white-space:nowrap}
+.sc-psdtxt.sc-tt.sc-tt-en{font-family:'BC Angry',sans-serif;font-weight:400}
+.sc-lab-en{position:absolute;z-index:7;font-family:'BC Angry',sans-serif;font-weight:400;color:#0b0b0b;
+  font-size:5cqw;line-height:1;letter-spacing:.01em;white-space:nowrap;overflow:visible;
+  text-shadow:0 0 2px rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.85),0 0 10px rgba(255,255,255,.7)}
 .sc-psdtxt.sc-vv{font-family:'BC Charlemagne',serif;font-weight:700}
 .sc-psdtxt.sc-ft{color:#fff;font-family:'BC SimHei','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif;font-weight:600;text-shadow:0 0 5px rgba(20,20,20,.95),0 0 3px rgba(20,20,20,.9)}
 .sc-psdtxt.sc-bd{color:#fff;font-family:'BC Charlemagne',serif;font-weight:700;line-height:1.05;background:#111;border-radius:6px}
@@ -1940,9 +1944,11 @@ const SC_STATS=[
 const SC_LAB_EN={range:'RANGE',power:'POWER',priority:'PRIORITY',guard:'GUARD'};
 
 /* ===== 纯 PSD 图层叠加：只用 模板拆解 里的 PNG + 卡图，不写字、不加框 ===== */
+const BOSS_PSD_IDS=new Set(['0210','0216','0235','0236']);
 function psdStackHtml(r, terms, zh, kind){
   kind = kind || 'style';
   const j=r.j||{}, fid=String(j.id||'').slice(0,4);
+  const isBoss=BOSS_PSD_IDS.has(fid);
   const base = (kind==='base');
   const frame = base ? 'frame-right.png' : (kind==='style' ? 'frame-left.png' : 'frame-full.png');
   const stripes = base ? 'base-stripes.png' : 'yellow-stripes.png';
@@ -1968,10 +1974,29 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
   h+=L('assets/style2/'+(base?'stat-l-val':'stat-r-valbg')+'.png?v=2', 5);
   /* 水印：复用角标图案的方形版本，统一 .15 透明度；月牙图案本身开口朝左，不再镜像 */
-  const wmFlip='';
-  h+='<img class="sc-ly" src="'+wmFile(j.crest)+'" alt="" style="left:'+scx(base?(1504-476-556):476)+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:4;opacity:.15'+wmFlip+'">';
-  h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
+  if(!isBoss){
+    const wmFlip='';
+    h+='<img class="sc-ly" src="'+wmFile(j.crest)+'" alt="" style="left:'+scx(base?(1504-476-556):476)+';top:'+scy(1308)
+      +';width:'+scx(556)+';height:'+scy(555)+';z-index:4;opacity:.15'+wmFlip+'">';
+  }
+  if(zh){
+    h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
+  }else{
+    /* 英文页：不再用中文 stats 文字层，改用 BC Angry 英文标签 */
+    const LABBOX={
+      range:{y:278,left:135,right:1352},
+      power:{y:507,left:141,right:1347},
+      priority:{y:736,left:132,right:1351},
+      guard:{y:968,left:134,right:1359}
+    };
+    const stLab=j.stats||{};
+    for(const k of ['range','power','priority','guard']){
+      if(!(k in stLab)) continue;
+      const b=LABBOX[k], lw=base?430:360, lx=base?b.left:(b.right-360);
+      h+='<div class="sc-txt sc-lab-en" style="left:'+scx(lx)+';top:'+scy(b.y-20)+';width:'+scx(lw)
+        +';height:'+scy(80)+';text-align:'+(base?'left':'right')+'">'+SC_LAB_EN[k]+'</div>';
+    }
+  }
   const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
   /* 眩晕免疫图标：卡面效果里出现「眩晕免疫」时叠上，招式卡用镜像 */
   const effAll=((r.j&&r.j.effects)||[]).map(e=>String((e&&(e.text||e.effect))||'')).join(' ');
@@ -1986,8 +2011,10 @@ function psdStackHtml(r, terms, zh, kind){
   const T=(html,x,y,w,size,align,ls,cls)=>'<div class="sc-psdtxt '+(cls||'')+'" style="left:'+x+'px;top:'+(y+size*0.15)+'px;width:'+w+'px;font-size:'+size+'px;'
     +'text-align:'+(align||'right')+';letter-spacing:'+(ls||0)+'">'+html+'</div>';
   if(kind!=='status'){
-    if(kind==='fin') h+=T(esc(nm), 160, 120, 1184, 135.13, 'center', '.09em', 'sc-tt');
-    else h+=T(esc(nm), base?120:640, 120, base?620:724, 135.13, base?'left':'right', '.09em', 'sc-tt');
+    const tcls='sc-tt'+(zh?'':' sc-tt-en');
+    const tsize=zh?135.13:110, tsp=zh?'.09em':'.02em';
+    if(kind==='fin') h+=T(esc(nm), zh?160:272, 120, zh?1184:960, tsize, 'center', tsp, tcls);
+    else h+=T(esc(nm), base?120:640, 120, base?620:724, tsize, base?'left':'right', tsp, tcls);
     const rv=k=>{const v=stt0[k]; if(v===undefined||v===null||v==='') return null;
       let t=rt(String(v),terms);
       /* 破局三角：做成上标小三角，贴着数值上沿 */
@@ -2038,7 +2065,7 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/'+frame+'?v=1', 20);
   const psdCrest=['crest-red','crest-orange','crest-blue','crest-yellow'].includes(cf);
   /* 角标：直接用图标库原图（1024），只缩放到 PSD 角标框，不加任何滤镜 */
-  if(cf){
+  if(cf && !isBoss){
     /* 整画布素材(1504×2106)直接铺满；方形素材(06/07 八角星)按 PSD 角标框摆放 */
     const square=/star8/.test(cf) && !/crest-star8$/.test(cf);
     const box=square?('left:110px;top:113px;width:161px;height:162px;'):'left:0;top:0;width:100%;height:100%;';
@@ -2051,6 +2078,7 @@ function psdStackHtml(r, terms, zh, kind){
 function styleCardHtml(r, terms, zh, kind){
   kind = kind || 'style';
   const j=r.j||{}, cr=scCrest(j.crest), fid=String(j.id||'').slice(0,4);
+  const isBoss=BOSS_PSD_IDS.has(fid);
   const fg=(byId[fid]||[]).find(x=>x.t===(zh?'zh':'en'));
   const fj=(fg&&fg.j)||null;
   const fighter=fj?String((zh?(fj.full_name_zh||fj.name_zh):(fj.name||fj.full_name))||''):(zh?(lo('category',j.category||'')||j.category||''):(j.category||''));
@@ -2099,9 +2127,11 @@ function styleCardHtml(r, terms, zh, kind){
     h+='<img class="sc-ly sc-pbg" src="assets/style2/panel-bg.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:2;clip-path:inset(57.3% 0 0 0)">';
   }
   /* 水印：复用角标图案的方形版本，统一 .15 透明度；月牙图案本身开口朝左，不再镜像 */
-  const wmFlip='';
-  h+='<img class="sc-ly" src="'+wmFile(j.crest)+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:2;opacity:.15'+wmFlip+'">';
+  if(!isBoss){
+    const wmFlip='';
+    h+='<img class="sc-ly" src="'+wmFile(j.crest)+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
+      +';width:'+scx(556)+';height:'+scy(555)+';z-index:2;opacity:.15'+wmFlip+'">';
+  }
   h+=im('title-shadow.png',-1,238,1511,151,3);
   h+=im('title-top.png',-43,123,1607,19,4);
   h+=im('title-mid.png',-43,146,1607,96,4);
@@ -2764,6 +2794,21 @@ function fitScEffBox(root){
   });
 }
 
+/* 英文 PSD 标题：AngryBlue 字宽较大，放不下时整体缩字 */
+function fitPsdTitleEn(root){
+  if(!root) return;
+  root.querySelectorAll('.sc-tt-en').forEach(t=>{
+    if(!t.dataset.base) t.dataset.base=String(parseFloat(t.style.fontSize)||110);
+    const base=parseFloat(t.dataset.base)||110;
+    t.style.fontSize=base+'px';
+    let k=1;
+    for(let i=0;i<18 && t.scrollWidth>t.clientWidth+2 && k>0.6;i++){
+      k-=0.04;
+      t.style.fontSize=(base*k).toFixed(1)+'px';
+    }
+  });
+}
+
 function detail(r) {
   try{ window.__curId = String((r&&r.j&&r.j.id)||''); }catch(e){}
   const j = r.j;
@@ -2806,11 +2851,13 @@ function detail(r) {
   decorateNsrc($('#detail'), r);
   applyWrap($('#detail'), r.t !== 'en');
   fitFighterNameEn($('#detail'));
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail')); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitFighterNameEn($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail'));
+  fitPsdTitleEn($('#detail')); });
   fitCardText($('#detail'));
   fitUaText($('#detail'));
   fitStyleText($('#detail'));
   fitScEffBox($('#detail'));
+  fitPsdTitleEn($('#detail'));
   /* 斗士页入口：任意卡（含 6 位卡）都能回到其 4 位斗士的总览页；公共/无归属隐藏 */
   (function(){
     const lf=$('#lnk-fighter'); if(!lf) return;
@@ -3004,12 +3051,14 @@ if (EMO && TPL) { EMO = false; persistModes(); }   // 旧缓存可能两个都�
 syncTplTog(); syncEmoTog(); setTheme(THEME, false);
 renderCartChip();
 
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail')); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail'));
+  fitPsdTitleEn($('#detail')); });
 let _fitTimer = 0;
 window.addEventListener('resize', () => {
   clearTimeout(_fitTimer);
   _fitTimer = setTimeout(() => {
     fitCardText($('#detail')); fitUaText($('#detail')); fitStyleText($('#detail')); fitScEffBox($('#detail'));
+  fitPsdTitleEn($('#detail'));
     const b = $('#edBar'); if (b && !b.hidden) applyBarPos(b);
   }, 120);
 });
