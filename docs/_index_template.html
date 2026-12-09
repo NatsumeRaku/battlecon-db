@@ -1900,6 +1900,16 @@ function crestAsset(crest, base){
   if(base && k==='moon') a='crest-moon-r';
   return a;
 }
+/* 水印：复用角标图案的方形版本（384px WebP），与角标同色；不直接拿整画布成品图 */
+function wmFile(crest){
+  const t=String(crest||'').trim().replace(/^<|>$/g,'');
+  if(/white-star8/.test(t)) return 'assets/style2/wm-white-star8.webp';
+  if(/gray-star8/.test(t)) return 'assets/style2/wm-gray-star8.webp';
+  const k=t.replace(/^(red|white|gray|grey|black|blue|green|purple|yellow|orange|pink|brown)-/,'');
+  const M={diamond:'diamond',pentagon:'pentagon',hexagon:'hexagon',circle:'circle',
+    'tri-down':'tri-down',moon:'moon',star8:'star8',star4:'star4',star5:'star5',star:'star5'};
+  return 'assets/style2/wm-'+(M[k]||'diamond')+'.webp';
+}
 function fitScCards(){
   document.querySelectorAll('.card-stage').forEach(st=>{
     const c=st.querySelector('.sc-card')||st.querySelector('.ua-card'); if(!c) return;
@@ -1957,9 +1967,10 @@ function psdStackHtml(r, terms, zh, kind){
   h+=L('assets/style2/panel2.png?v=1', 3);
   h+=L('assets/style2/'+(base?'stat-l-textbg':'stat-r-textbg')+'.png?v=2', 4);
   h+=L('assets/style2/'+(base?'stat-l-val':'stat-r-valbg')+'.png?v=2', 5);
-  /* 水印：直接复用角标成品图（同一 URL，浏览器缓存），统一 .15 透明度 */
-  h+='<img class="sc-ly" src="assets/style2/'+crestAsset(j.crest,base)+'.png?v=10" alt="" style="left:'+scx(base?(1504-476-556):476)+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:4;opacity:.15">';
+  /* 水印：复用角标图案的方形版本，统一 .15 透明度；月牙 base 与角标同向 */
+  const wmFlip=(base && /moon/i.test(String(j.crest||'')))?';transform:scaleX(-1)':'';
+  h+='<img class="sc-ly" src="'+wmFile(j.crest)+'" alt="" style="left:'+scx(base?(1504-476-556):476)+';top:'+scy(1308)
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:4;opacity:.15'+wmFlip+'">';
   h+=L('assets/style2/'+(base?'stat-l-text':'stat-r-text')+'.png?v=2', 7);
   const REF=true;   /* true=只看 PSD 参考图层，关闭自绘文字 */
   /* 眩晕免疫图标：卡面效果里出现「眩晕免疫」时叠上，招式卡用镜像 */
@@ -2087,9 +2098,10 @@ function styleCardHtml(r, terms, zh, kind){
     h+='<div class="sc-ly sc-panelwash" style="left:-43px;top:'+scy(1207)+';width:'+scx(1607)+';height:'+scy(761)+';z-index:2"></div>';
     h+='<img class="sc-ly sc-pbg" src="assets/style2/panel-bg.png?v=1" alt="" style="left:0;top:0;width:100%;height:100%;z-index:2;clip-path:inset(57.3% 0 0 0)">';
   }
-  /* 水印：直接复用角标成品图，统一 .15 透明度 */
-  h+='<img class="sc-ly" src="assets/style2/'+crestAsset(j.crest,base)+'.png?v=10" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
-    +';width:'+scx(556)+';height:'+scy(555)+';z-index:2;opacity:.15">';
+  /* 水印：复用角标图案的方形版本，统一 .15 透明度；月牙 base 与角标同向 */
+  const wmFlip=(base && /moon/i.test(String(j.crest||'')))?';transform:scaleX(-1)':'';
+  h+='<img class="sc-ly" src="'+wmFile(j.crest)+'" alt="" style="left:'+scx(fx(476,556))+';top:'+scy(1308)
+    +';width:'+scx(556)+';height:'+scy(555)+';z-index:2;opacity:.15'+wmFlip+'">';
   h+=im('title-shadow.png',-1,238,1511,151,3);
   h+=im('title-top.png',-43,123,1607,19,4);
   h+=im('title-mid.png',-43,146,1607,96,4);
