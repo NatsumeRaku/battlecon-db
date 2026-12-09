@@ -17,6 +17,7 @@
   {
    "eid": "e36afa6",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "无视韧性。"
@@ -24,6 +25,7 @@
   {
    "eid": "e616039",
    "timing": "Damage",
+   "duration": "duel",
    "condition": "",
    "effect": "For the rest of the duel, Ignore Guard and Ignore Armor",
    "text": "<r-b>伤害：</r-b>本场对决剩余时间内，无视韧性与无视护甲。"

@@ -17,6 +17,7 @@
   {
    "eid": "ed71265",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>护甲 1</b>"
@@ -24,6 +25,7 @@
   {
    "eid": "e5991c5",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 1 per held Curse",
    "text": "<gy-b>展示：</gy-b>每持有 1 个<i-sb>诅咒</i-sb>就获得 <b>护甲 1</b>。"
@@ -31,6 +33,7 @@
   {
    "eid": "e4af15c",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "+1 Power per held Curse",
    "text": "<r-b>命中：</r-b>每拥有 <i-sb>1 诅咒</i-sb>就 <i-sb>+1 威力</i-sb>。"

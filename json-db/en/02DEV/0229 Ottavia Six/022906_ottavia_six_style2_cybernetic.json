@@ -15,6 +15,7 @@
   {
    "eid": "e572aec",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 2",
    "text": "<r-b>Hit:</r-b> <b>Armor 2</b>."
@@ -22,10 +23,11 @@
   {
    "eid": "e7ce5d0",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Push or Pull 1–2",
-   "text": "<r-b>Damage, Optional:</r-b> Push or Pull 1–2.",
-   "optional": true
+   "text": "<r-b>Damage, Optional:</r-b> Push or Pull 1–2."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -15,6 +15,7 @@
   {
    "eid": "e9f8e08",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Retreat 1–2",
    "text": "<bl-b>After:</bl-b> Retreat 1–2."
@@ -22,6 +23,7 @@
   {
    "eid": "ea641eb",
    "timing": "End",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "Regain 2 Malice. +1 Power next beat",
    "text": "<o-b>End:</o-b> Regain 2 <i-sb>Malice</i-sb>. +1 <i-sb>Power</i-sb> next beat."

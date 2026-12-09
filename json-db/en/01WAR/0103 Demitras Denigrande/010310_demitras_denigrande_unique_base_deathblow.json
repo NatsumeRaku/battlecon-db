@@ -15,14 +15,20 @@
   {
    "eid": "e103e2a",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "Range 1",
+   "conditionData": {
+    "type": "rangeEquals",
+    "value": 1
+   },
+   "optional": true,
    "effect": "Spend any amount of Crescendo for +2 Power each",
-   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Crescendo</i-sb> for <i-sb>+2 Power</i-sb> each.",
-   "optional": true
+   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Crescendo</i-sb> for <i-sb>+2 Power</i-sb> each."
   },
   {
    "eid": "e4b533a",
    "timing": "After",
+   "duration": "instant",
    "condition": "this attack hit",
    "effect": "Regain a Crescendo",
    "text": "<bl-b>After, this attack hit:</bl-b> Regain a <i-sb>Crescendo</i-sb>."

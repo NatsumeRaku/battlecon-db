@@ -17,6 +17,7 @@
   {
    "eid": "e27dfba",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Ignore Armor",
    "text": "<b>无视护甲</b>"
@@ -24,6 +25,7 @@
   {
    "eid": "e53d2ca",
    "timing": "",
+   "duration": "while",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<b>你不能被推动或拉动。</b>"
@@ -31,10 +33,11 @@
   {
    "eid": "e264c77",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Advance 1",
-   "text": "<g-b>开始，可选：</g-b>前进 1。",
-   "optional": true
+   "text": "<g-b>开始，可选：</g-b>前进 1。"
   }
  ],
  "source": "Official Card (Scan)"

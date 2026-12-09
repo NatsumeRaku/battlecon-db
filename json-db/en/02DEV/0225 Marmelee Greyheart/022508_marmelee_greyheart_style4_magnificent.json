@@ -15,18 +15,20 @@
   {
    "eid": "e1475ca",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend 1-5 Concentration for +1 Power each",
-   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for +1 <i-sb>Power</i-sb> each.",
-   "optional": true
+   "text": "<r-b>Hit, Optional:</r-b> Spend 1-5 <i-sb>Concentration</i-sb> for +1 <i-sb>Power</i-sb> each."
   },
   {
    "eid": "e57c7dd",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Spend 2 Concentration to Teleport to any space",
-   "text": "<bl-b>After, Optional:</bl-b> Spend 2 <i-sb>Concentration</i-sb> to Teleport to any space.",
-   "optional": true
+   "text": "<bl-b>After, Optional:</bl-b> Spend 2 <i-sb>Concentration</i-sb> to Teleport to any space."
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -17,6 +17,7 @@
   {
    "eid": "e9f8e08",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Retreat 1–2",
    "text": "<bl-b>后置：</bl-b>后退 1–2。"
@@ -24,6 +25,7 @@
   {
    "eid": "ea641eb",
    "timing": "End",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "Regain 2 Malice. +1 Power next beat",
    "text": "<g-b>结束：</g-b>回收 <i-sb>2 恶意</i-sb>；下回合 <i-sb>+1 威力</i-sb>。"

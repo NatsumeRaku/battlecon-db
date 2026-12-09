@@ -15,28 +15,46 @@
   {
    "eid": "e22ba7d",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "hit the opponent last beat:",
+   "conditionData": {
+    "type": "hitOpponentLastBeat"
+   },
    "effect": "+1 Power",
    "text": "Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>."
   },
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "hit the opponent last beat:",
+   "conditionData": {
+    "type": "hitOpponentLastBeat"
+   },
    "effect": "+1 Priority",
    "text": "Reveal, hit the opponent last beat: +1 <i-sb>Power</i-sb> and +1 <i-sb>Priority</i-sb>."
   },
   {
    "eid": "e642cb3",
    "timing": "Start",
+   "duration": "beat",
    "condition": "Priority 7+:",
+   "conditionData": {
+    "type": "priorityAtLeast",
+    "value": 7
+   },
    "effect": "Ignore Armor",
    "text": "<g-b>Start, Priority 7+:</g-b> Ignore Armor."
   },
   {
    "eid": "e7b1552",
    "timing": "Before",
+   "duration": "beat",
    "condition": "Range 3+:",
+   "conditionData": {
+    "type": "rangeAtLeast",
+    "value": 3
+   },
    "effect": "This attack does not hit the opponent",
    "text": "<bl-b>Before, Range 3+:</bl-b> This attack does not hit the opponent."
   }

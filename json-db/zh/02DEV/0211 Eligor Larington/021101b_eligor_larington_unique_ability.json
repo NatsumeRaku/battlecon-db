@@ -11,6 +11,7 @@
   {
    "eid": "e6f8435",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "2 Vengeance. Deplete all remaining Vengeance",
    "text": "<b>初始设置：</b>你拥有 <i-sb>2 报仇</i-sb>。消耗其余所有<i-sb>报仇</i-sb>。"
@@ -18,6 +19,7 @@
   {
    "eid": "e095f3c",
    "timing": "Ante",
+   "duration": "beat",
    "condition": "",
    "effect": "Use a Vengeance for +2 Guard. If you have used 5 Vengeance this beat, Stun Immunity",
    "text": "<o-b>投注：</o-b>使用 <i-sb>1 报仇</i-sb> 来 <i-sb>+2 韧性</i-sb>。若你在本回合中已经使用了 <i-sb>5 报仇</i-sb>，则<b>眩晕免疫</b>。",
@@ -26,6 +28,7 @@
   {
    "eid": "e5f9c5b",
    "timing": "Whenever",
+   "duration": "instant",
    "condition": "你受到伤害",
    "effect": "Regain 1 Vengeance per damage taken",
    "text": "<p-b>每当</p-b>你受到伤害时，每受到 1 伤害就回收 <i-sb>1 报仇</i-sb>。",

@@ -17,15 +17,27 @@
   {
    "eid": "e17e522",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "持有 3 诅咒：",
+   "conditionData": {
+    "type": "heldAtLeast",
+    "token": "curse",
+    "amount": 3
+   },
    "effect": "Avoid attacks",
    "text": "<gy-b>展示，持有 3 个诅咒：</gy-b>回避攻击。"
   },
   {
    "eid": "e4db460",
    "timing": "Before",
+   "duration": "beat",
    "condition": "1+ 诅咒已投注：",
-   "effect": "+0~5 Range",
+   "conditionData": {
+    "type": "antedAtLeast",
+    "token": "curse",
+    "amount": 1
+   },
+   "effect": "+0~5 Range and +2 Power",
    "text": "<bl-b>前置，已投注<i-sb>1+ 诅咒</i-sb>：</bl-b><i-sb>+0~5 距离</i-sb>与<i-sb>+2 威力</i-sb>。"
   }
  ],

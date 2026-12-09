@@ -11,6 +11,7 @@
   {
    "eid": "ee8a8d4",
    "timing": "Ante",
+   "duration": "beat",
    "condition": "",
    "effect": "Choose a number as your Target Lock (replacing any previous selection). Then you pass (if the Opponent passes, this ends the ante)",
    "text": "<o-b>投注：</o-b>选择一个数字作为你的锁定目标<i>（替换此前的任何选择）</i>。然后你过牌<i>（若对手也过牌，则投注结束）</i>。",
@@ -19,6 +20,7 @@
   {
    "eid": "efec05f",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Locked On: While the Opponent's printed Priority matches your Target Lock, you are Locked On",
    "text": "锁定：当对手的印刷速度等于你的锁定目标时，你处于锁定状态。"
@@ -26,13 +28,18 @@
   {
    "eid": "e849123",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "锁定",
+   "conditionData": {
+    "type": "lockedOn"
+   },
    "effect": "+10<initiative> Priority. The opponent cannot avoid attacks",
    "text": "<gy-b>展示，锁定：</gy-b>+10<initiative> 速度。<b>对手不能回避攻击。</b>"
   },
   {
    "eid": "eba5478",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)",
    "text": "<i>（若发生一次或多次激斗，奥塔维亚可尝试在随后每次展示步骤中锁定对手所展示的每个速度。）</i>"

@@ -15,10 +15,11 @@
   {
    "eid": "e510393",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Spend any amount of Vengeance for Pull 1 each",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Vengeance</i-sb> for Pull 1 each.",
-   "optional": true
+   "text": "<bl-b>Before, Optional:</bl-b> Spend any amount of <i-sb>Vengeance</i-sb> for Pull 1 each."
   }
  ],
  "source": "Official Card (TTS Mod)"

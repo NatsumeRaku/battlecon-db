@@ -17,13 +17,18 @@
   {
    "eid": "e929d57",
    "timing": "Start",
+   "duration": "beat",
    "condition": "<i-sb>锁定</i-sb>",
+   "conditionData": {
+    "type": "lockedOn"
+   },
    "effect": "The opponent cannot Advance or Retreat",
    "text": "<g-b>开始，<i-sb>锁定目标</i-sb>：</g-b>对手不能移动。"
   },
   {
    "eid": "e9f8e08",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Retreat 1–2",
    "text": "<bl-b>后置：</bl-b>后退 1–2。"

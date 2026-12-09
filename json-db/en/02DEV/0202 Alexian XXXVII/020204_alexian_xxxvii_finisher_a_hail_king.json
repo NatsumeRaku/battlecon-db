@@ -16,6 +16,7 @@
   {
    "eid": "ef33149",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 6",
    "text": "<b>Armor 6</b>"
@@ -23,6 +24,7 @@
   {
    "eid": "e8bad4a",
    "timing": "Before",
+   "duration": "beat",
    "condition": "",
    "effect": "Advance 1-5. +1 Power per space moved. +1 Power per damage prevented by your Armor",
    "text": "<bl-b>Before:</bl-b> Advance 1-5. <i-sb>+1 Power</i-sb> per space moved. <i-sb>+1 Power</i-sb> per damage prevented by your Armor."

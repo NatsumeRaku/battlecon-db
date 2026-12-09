@@ -15,6 +15,7 @@
   {
    "eid": "e767752",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Negate bonuses from Elements and return the Elements used this beat to your supply",
    "text": "<gy-b>Reveal:</gy-b> Negate bonuses from <i-sb>Elements</i-sb> and return the <i-sb>Elements</i-sb> used this beat to your supply."
@@ -22,6 +23,7 @@
   {
    "eid": "e4ad125",
    "timing": "End",
+   "duration": "beat",
    "condition": "",
    "effect": "Regain an Element",
    "text": "<g-b>End:</g-b> Regain an <i-sb>Element</i-sb>."

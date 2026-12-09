@@ -15,18 +15,20 @@
   {
    "eid": "e3511b7",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend 3 Concentration for Stun Immunity",
-   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> for <b>Stun Immunity</b>.",
-   "optional": true
+   "text": "<g-b>Start, Optional:</g-b> Spend 3 <i-sb>Concentration</i-sb> for <b>Stun Immunity</b>."
   },
   {
    "eid": "e290e25",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Push 1-2",
-   "text": "<r-b>Hit, Optional:</r-b> Push 1-2.",
-   "optional": true
+   "text": "<r-b>Hit, Optional:</r-b> Push 1-2."
   }
  ],
  "source": "Official Card (TTS Mod)"

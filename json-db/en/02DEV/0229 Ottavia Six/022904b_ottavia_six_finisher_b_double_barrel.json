@@ -16,6 +16,7 @@
   {
    "eid": "e67911e",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Push as far as possible",
    "text": "<r-b>Hit:</r-b> Push as far as possible."
@@ -23,6 +24,7 @@
   {
    "eid": "edf9862",
    "timing": "After",
+   "duration": "duel",
    "condition": "",
    "effect": "For the rest of the duel, you may specify two consecutive numbers for your Target Lock",
    "text": "<bl-b>After:</bl-b> For the rest of the duel, you may specify two consecutive numbers for your <i-sb>Target Lock</i-sb>."

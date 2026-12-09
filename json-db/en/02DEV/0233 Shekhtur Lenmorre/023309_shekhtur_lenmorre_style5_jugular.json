@@ -15,6 +15,7 @@
   {
    "eid": "e603a93",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Push or Pull 1",
    "text": "<r-b>Hit:</r-b> Push or Pull 1."
@@ -22,6 +23,7 @@
   {
    "eid": "ede636a",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Malice",
    "text": "<o-b>End:</o-b> Regain a <i-sb>Malice</i-sb>."

@@ -17,6 +17,7 @@
   {
    "eid": "e1d539c",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "Regain an Element",
    "text": "<r-b>命中：</r-b>回收 <i-sb>1 元素</i-sb>。"

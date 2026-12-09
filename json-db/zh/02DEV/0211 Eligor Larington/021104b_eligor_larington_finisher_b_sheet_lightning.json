@@ -18,6 +18,7 @@
   {
    "eid": "e4169e3",
    "timing": "Hit",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "Close 6. The Opponent cannot move next beat",
    "text": "<r-b>命中：</r-b>逼近 6。<b>对手在下个回合中无法移动。</b>"

@@ -15,6 +15,7 @@
   {
    "eid": "e2e0efd",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Avoid attacks at Range 4+",
    "text": "<b>Avoid attacks at Range 4+.</b>"
@@ -22,6 +23,7 @@
   {
    "eid": "ef94771",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Retreat 1-5",
    "text": "<r-b>Hit:</r-b> Retreat 1-5."
@@ -29,7 +31,13 @@
   {
    "eid": "e4e82e1",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "no Crescendo held",
+   "conditionData": {
+    "type": "heldAtMost",
+    "token": "crescendo",
+    "amount": 0
+   },
    "effect": "Regain a Crescendo",
    "text": "<r-b>Hit, no Crescendo held:</r-b> Regain a <i-sb>Crescendo</i-sb>."
   }

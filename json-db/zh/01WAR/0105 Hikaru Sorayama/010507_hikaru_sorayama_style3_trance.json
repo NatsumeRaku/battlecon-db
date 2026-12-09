@@ -17,6 +17,7 @@
   {
    "eid": "e767752",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Negate bonuses from Elements and return the anted Elements to your supply",
    "text": "<gy-b>展示：</gy-b>取消<i-sb>元素</i-sb>带来的强化，并将已投注的<i-sb>元素</i-sb>返还至你的供给区。"
@@ -24,6 +25,7 @@
   {
    "eid": "e4ad125",
    "timing": "End",
+   "duration": "beat",
    "condition": "",
    "effect": "Regain an Element",
    "text": "<g-b>结束：</g-b>回收 <i-sb>1 元素</i-sb>。"

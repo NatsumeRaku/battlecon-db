@@ -15,13 +15,19 @@
   {
    "eid": "e673d74",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "Range 1",
+   "conditionData": {
+    "type": "rangeEquals",
+    "value": 1
+   },
    "effect": "The Opponent cannot Retreat",
    "text": "<gy-b>Reveal, Range 1:</gy-b> The Opponent cannot Retreat."
   },
   {
    "eid": "e78fce8",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Negate Power and Priority bonuses from your unique ability's Ante effect",
    "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from your unique ability's <i-sb>Ante</i-sb> effect."

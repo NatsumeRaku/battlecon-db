@@ -10,6 +10,7 @@
   {
    "eid": "e08b33b",
    "timing": "",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "The Opponent cannot move next beat.",
    "text": "<i>(The Opponent cannot move next beat.)</i>"

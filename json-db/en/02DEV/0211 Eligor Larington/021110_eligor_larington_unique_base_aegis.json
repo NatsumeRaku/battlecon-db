@@ -15,6 +15,7 @@
   {
    "eid": "eea2830",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
    "effect": "+X Power. X is the printed Power of the Opponent's Style and Base. (It does not copy a Finisher's Power.)",
    "text": "<g-b>Start:</g-b> +X Power. X is the printed Power of the Opponent's Style and Base. <i>(It does not copy a Finisher's Power.)</i>"
@@ -22,6 +23,7 @@
   {
    "eid": "e52c3b0",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 1 per Vengeance anted",
    "text": "<g-b>Start:</g-b> <b>Armor 1</b> per <i-sb>Vengeance</i-sb> anted."

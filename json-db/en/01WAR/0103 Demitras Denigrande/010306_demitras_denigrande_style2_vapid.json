@@ -15,13 +15,18 @@
   {
    "eid": "ecdb5e8",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "the Opponent is not stunned",
+   "conditionData": {
+    "type": "opponentNotStunned"
+   },
    "effect": "Chip 2",
    "text": "<r-b>Damage, the Opponent is not stunned:</r-b> <b>Chip 2</b>."
   },
   {
    "eid": "e603a93",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Push or Pull 1",
    "text": "<r-b>Hit:</r-b> Push or Pull 1."

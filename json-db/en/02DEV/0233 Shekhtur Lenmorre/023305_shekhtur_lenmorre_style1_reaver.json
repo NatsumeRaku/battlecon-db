@@ -15,6 +15,7 @@
   {
    "eid": "e02aa78",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
    "effect": "Push 1 per damage dealt, as far as possible",
    "text": "<r-b>Damage:</r-b> Push 1 per damage dealt, as far as possible."
@@ -22,6 +23,7 @@
   {
    "eid": "e7a3a48",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
    "effect": "Advance 1–2",
    "text": "<o-b>End:</o-b> Advance 1–2."

@@ -15,7 +15,12 @@
   {
    "eid": "efb6a09",
    "timing": "When",
+   "duration": "instant",
    "condition": "you are hit",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "Regain 2 Vengeance",
    "text": "<p-b>When</p-b> you are hit, regain <i-sb>2 Vengeance</i-sb>.",
    "background": "Gray Bar"
@@ -23,6 +28,7 @@
   {
    "eid": "e26b207",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 2",
    "text": "<b>Armor 2</b>"
@@ -30,7 +36,12 @@
   {
    "eid": "ea8dd61",
    "timing": "Before",
+   "duration": "instant",
    "condition": "you were hit",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "Close 6",
    "text": "<bl-b>Before, you were hit:</bl-b> Close 6."
   }

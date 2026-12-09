@@ -17,13 +17,18 @@
   {
    "eid": "ecdb5e8",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "对手未被眩晕",
+   "conditionData": {
+    "type": "opponentNotStunned"
+   },
    "effect": "Chip 2",
    "text": "<r-b>伤害，对手未被眩晕：</r-b> <b>削命 2</b>。"
   },
   {
    "eid": "e603a93",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Push or Pull 1",
    "text": "<r-b>命中：</r-b>推动或拉动 1。"

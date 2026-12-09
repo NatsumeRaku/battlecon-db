@@ -9,6 +9,7 @@
   {
    "eid": "e40cdae",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "3 Malice. Deplete all remaining Malice",
    "text": "<b>Setup:</b> You have <i-sb>3 Malice</i-sb>. Deplete all remaining <i-sb>Malice</i-sb>."
@@ -16,6 +17,7 @@
   {
    "eid": "e5366de",
    "timing": "Ante",
+   "duration": "beat",
    "condition": "",
    "effect": "Use a Malice for +1 Priority",
    "text": "<o-b>Ante:</o-b> Use a <i-sb>Malice</i-sb> for <i-sb>+1 Priority</i-sb>.",
@@ -24,6 +26,7 @@
   {
    "eid": "e08b738",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain one Malice per damage dealt",
    "text": "<r-b>Damage:</r-b> Regain one <i-sb>Malice</i-sb> per damage dealt."

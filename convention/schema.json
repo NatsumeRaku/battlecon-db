@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T23:15:00+08:00",
+ "updatedAt": "2026-12-09T00:00:00+08:00",
  "trees": [
   "en",
   "zh",
@@ -210,6 +210,13 @@
    "Transform",
    "Stabilize",
    "Exceed"
+  ],
+  "duration": [
+   "instant",
+   "beat",
+   "nextBeat",
+   "duel",
+   "while"
   ]
  },
  "effects": {
@@ -224,7 +231,10 @@
    "optional",
    "effect",
    "text",
-   "background"
+   "background",
+   "duration",
+   "conditionKey",
+   "conditionData"
   ],
   "requiredKeys": [
    "timing",

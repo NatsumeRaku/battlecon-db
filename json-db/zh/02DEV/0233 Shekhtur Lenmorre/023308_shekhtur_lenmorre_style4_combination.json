@@ -17,28 +17,46 @@
   {
    "eid": "e22ba7d",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "上个回合命中过对手：",
+   "conditionData": {
+    "type": "hitOpponentLastBeat"
+   },
    "effect": "+1 Power",
    "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
    "eid": "e5d0c20",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "上个回合命中过对手：",
+   "conditionData": {
+    "type": "hitOpponentLastBeat"
+   },
    "effect": "+1 Priority",
    "text": "展示，上回合命中对手：<i-sb>+1 威力</i-sb>与<i-sb>+1 速度</i-sb>。"
   },
   {
    "eid": "e642cb3",
    "timing": "Start",
+   "duration": "beat",
    "condition": "速度 7+：",
+   "conditionData": {
+    "type": "priorityAtLeast",
+    "value": 7
+   },
    "effect": "Ignore Armor",
    "text": "<g-b>开始，速度 7+：</g-b>无视护甲。"
   },
   {
    "eid": "e7b1552",
    "timing": "Before",
+   "duration": "beat",
    "condition": "距离 3+：",
+   "conditionData": {
+    "type": "rangeAtLeast",
+    "value": 3
+   },
    "effect": "This attack does not hit the opponent",
    "text": "<bl-b>前置，距离 3+：</bl-b>本次攻击不命中对手。"
   }

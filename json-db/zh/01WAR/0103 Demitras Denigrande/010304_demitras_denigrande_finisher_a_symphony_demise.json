@@ -17,6 +17,7 @@
   {
    "eid": "e61dd83",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Teleport to any space",
    "text": "<g-b>开始：</g-b>瞬移至任意一格。"
@@ -24,6 +25,7 @@
   {
    "eid": "edd2913",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain 3 Crescendo",
    "text": "<r-b>命中：</r-b>回收 <i-sb>3 渐强</i-sb>。"
@@ -31,6 +33,7 @@
   {
    "eid": "e605132",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Teleport to any space",
    "text": "<bl-b>后置：</bl-b>瞬移至任意一格。"

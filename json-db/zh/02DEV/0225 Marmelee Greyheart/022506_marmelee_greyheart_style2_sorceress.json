@@ -17,26 +17,29 @@
   {
    "eid": "e535386",
    "timing": "Before",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend a Concentration for +0~2 Range",
-   "text": "<bl-b>前置，可选：</bl-b>支付 <i-sb>1 专注</i-sb>，<i-sb>+0~2 距离</i-sb>。",
-   "optional": true
+   "text": "<bl-b>前置，可选：</bl-b>支付 <i-sb>1 专注</i-sb>，<i-sb>+0~2 距离</i-sb>。"
   },
   {
    "eid": "e868e3c",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend a Concentration for Ignore Armor",
-   "text": "<r-b>命中，可选：</r-b>支付 1 个<i-sb>专注</i-sb>，无视护甲。",
-   "optional": true
+   "text": "<r-b>命中，可选：</r-b>支付 1 个<i-sb>专注</i-sb>，无视护甲。"
   },
   {
    "eid": "e31a2c4",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Spend a Concentration to Advance or Retreat 1",
-   "text": "<o-b>结束，可选：</o-b>支付 1 个<i-sb>专注</i-sb>，前进或后退 1。",
-   "optional": true
+   "text": "<o-b>结束，可选：</o-b>支付 1 个<i-sb>专注</i-sb>，前进或后退 1。"
   }
  ],
  "source": "Official Card (Scan)"

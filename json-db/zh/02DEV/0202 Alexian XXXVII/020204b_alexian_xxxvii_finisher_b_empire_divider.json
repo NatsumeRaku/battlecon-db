@@ -18,6 +18,7 @@
   {
    "eid": "e7da44b",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 4",
    "text": "<b>护甲 4</b>，<b>眩晕免疫</b>"
@@ -25,6 +26,7 @@
   {
    "eid": "e1f7ad7",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>护甲 4</b>，<b>眩晕免疫</b>"
@@ -32,6 +34,7 @@
   {
    "eid": "ed8f98a",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Negate Power and Priority bonuses from Chivalry",
    "text": "<gy-b>展示：</gy-b>取消来自<i-sb>骑士精神</i-sb>的威力与速度强化。"
@@ -39,6 +42,7 @@
   {
    "eid": "e715ee4",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain all Chivalry",
    "text": "<r-b>命中：</r-b>回收所有<i-sb>骑士精神</i-sb>。"

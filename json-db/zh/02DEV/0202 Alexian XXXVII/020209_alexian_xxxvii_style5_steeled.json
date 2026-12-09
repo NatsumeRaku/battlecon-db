@@ -17,7 +17,12 @@
   {
    "eid": "ec61a0a",
    "timing": "When",
+   "duration": "beat",
    "condition": "你被命中",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "Gain Armor 1 for each space between you and the Opponent",
    "text": "<p-b>当</p-b>你被命中时，你与对手之间每有 1 格就获得 <b>护甲 1</b>。",
    "background": "Gray Bar"
@@ -25,6 +30,7 @@
   {
    "eid": "e09e6eb",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
    "effect": "Close 2",
    "text": "<bl-b>前置：</bl-b>逼近 2。"

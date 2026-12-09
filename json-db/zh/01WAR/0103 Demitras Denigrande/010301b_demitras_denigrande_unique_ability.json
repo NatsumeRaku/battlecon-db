@@ -12,6 +12,7 @@
   {
    "eid": "e86ca19",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "2 Crescendo. Deplete the rest",
    "text": "<b>初始设置：</b>你拥有 <i-sb>2 渐强</i-sb>。消耗其余。"
@@ -19,6 +20,7 @@
   {
    "eid": "e3c72e7",
    "timing": "Ante (Limited)",
+   "duration": "beat",
    "condition": "",
    "effect": "Use a Crescendo",
    "text": "<o-b>限定投注：</o-b>使用 <i-sb>1 渐强</i-sb>。",
@@ -27,7 +29,12 @@
   {
    "eid": "ed95473",
    "timing": "When",
+   "duration": "instant",
    "condition": "你被命中",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "Deplete a Crescendo",
    "text": "<p-b>当</p-b>你被命中时，消耗 <i-sb>1 渐强</i-sb>。",
    "background": "Gray Bar"
@@ -35,6 +42,7 @@
   {
    "eid": "e291eca",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "+1 Priority per held Crescendo",
    "text": "<gy-b>展示：</gy-b>每持有 <i-sb>1 渐强</i-sb> 就 <i-sb>+1 速度</i-sb>。"
@@ -42,6 +50,7 @@
   {
    "eid": "e4e82e1",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Crescendo",
    "text": "<r-b>命中：</r-b>回收 <i-sb>1 渐强</i-sb>。"

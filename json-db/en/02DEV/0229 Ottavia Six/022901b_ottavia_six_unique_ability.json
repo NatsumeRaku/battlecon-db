@@ -9,6 +9,7 @@
   {
    "eid": "ee8a8d4",
    "timing": "Ante",
+   "duration": "beat",
    "condition": "",
    "effect": "Choose a number as your Target Lock (replacing any previous selection). If the Opponent's next ante is a pass, the Ante phase/step ends",
    "text": "<o-b>Ante:</o-b> Choose a number as your Target Lock <i>(replacing any previous selection)</i>. If the Opponent's next ante is a pass, the Ante phase/step ends.",
@@ -17,6 +18,7 @@
   {
    "eid": "efec05f",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Locked On: While the Opponent's printed Priority matches your Target Lock, you are Locked On",
    "text": "Locked On: While the Opponent's printed Priority matches your Target Lock, you are Locked On."
@@ -24,13 +26,18 @@
   {
    "eid": "e849123",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "Locked On",
+   "conditionData": {
+    "type": "lockedOn"
+   },
    "effect": "+10<initiative> Priority. The opponent cannot avoid attacks",
    "text": "<gy-b>Reveal, Locked On:</gy-b> +10<initiative> Priority. <b>The opponent cannot avoid attacks.</b>"
   },
   {
    "eid": "eba5478",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)",
    "text": "<i>(If one or more Clashes occur, Ottavia can attempt to Lock On to each Priority revealed by the Opponent during each successive Reveal Step)</i>."

@@ -57,6 +57,18 @@ DEFAULT_OUT = os.path.join(ROOT, 'docs', 'app-export.json')
 SAMPLE_OUT = os.path.join(ROOT, 'handover', 'app-export.sample.json')
 SHARED_OUT = r'D:\BattleConProject\_shared\battlecon\app-export.json'
 COMMON_BASES = ['00030101', '00030102', '00030103', '00030104', '00030105', '00030106']
+# 规则书/UA 明确的套牌例外（DB 不猜，按卡面声明）：
+# - 0213 Gar：UA 写明没有 Standard Bases，export 不再补共享 Base。
+# - 0214 Gaspar：UA 写明套件不含 Dodge Base（00030103），其余共享 Base 仍补。
+# - 0212 Endrbyt / 0506 Kai：有自己的 Switch（021220 / 050612），
+#   归入 forceStyles，且不再补共享 000401。
+NO_COMMON_BASES = {'0213'}
+OMIT_COMMON_BASES = {'0214': {'00030103'}}
+OWN_FORCE_STYLES = {
+    '0212': {'021220'},
+    '0506': {'050612'},
+}
+TOKEN_POOLS = os.path.join(ROOT, 'convention', 'token_pools.json')
 SCHEMA_VERSION = 1
 
 
@@ -118,6 +130,13 @@ def load_aliases() -> dict:
         return {}
     data = load_json(ALIASES)
     return data.get('aliases') or {}
+
+
+def load_token_pools() -> dict:
+    if not os.path.exists(TOKEN_POOLS):
+        return {}
+    data = load_json(TOKEN_POOLS)
+    return data.get('pools') or {}
 
 
 def source_hash() -> str:
@@ -235,6 +254,9 @@ def merge_effects(card_id: str, en_effects, zh_effects):
         timing = en_eff.get('timing') or zh_eff.get('timing') or ''
         condition = zh_eff.get('condition') or en_eff.get('condition') or ''
         condition_en = en_eff.get('condition') or ''
+        condition_key = en_eff.get('conditionKey') or key_of(
+            re.sub(r'<[^>]+>', '', condition_en) if condition_en else condition
+        )
         uid = f'{card_id}:{eid}' if eid else f'{card_id}:#{index}'
         if uid in seen_uids:
             uid = f'{uid}#{index}'
@@ -249,8 +271,10 @@ def merge_effects(card_id: str, en_effects, zh_effects):
             'eid': eid,
             'timing': timing,
             'timingKey': key_of(timing),
+            'duration': en_eff.get('duration') or zh_eff.get('duration') or '',
             'condition': condition,
-            'conditionKey': key_of(condition_en) if condition_en else key_of(condition),
+            'conditionKey': condition_key,
+            'conditionData': en_eff.get('conditionData') if en_eff.get('conditionData') is not None else zh_eff.get('conditionData'),
             'optional': optional,
             'optionalExplicit': optional_explicit,
             'text': loc(zh_eff.get('text'), en_eff.get('text')),
@@ -273,10 +297,14 @@ def deck_for(fighter_id: str, component_list, category_of):
         'recommendedInitialDiscardsNote': '未提供：DB 不猜策略值，App 可回退到自己的默认。',
     }
     seen = set()
+    own_force = OWN_FORCE_STYLES.get(fighter_id, set())
     for cid in component_list or []:
         if not isinstance(cid, str) or cid in seen:
             continue
         seen.add(cid)
+        if cid in own_force:
+            deck['forceStyles'].append(cid)
+            continue
         category = category_of.get(cid, '')
         if category == 'Style':
             deck['styles'].append(cid)
@@ -292,11 +320,15 @@ def deck_for(fighter_id: str, component_list, category_of):
             deck['bases'].append(cid)
         else:
             deck['other'].append(cid)
-    for cid in COMMON_BASES:
-        if cid in category_of and cid not in seen:
-            deck['commonBases'].append(cid)
-            deck['bases'].append(cid)
-    if '000401' in category_of and '000401' not in seen:
+    if fighter_id not in NO_COMMON_BASES:
+        omit = OMIT_COMMON_BASES.get(fighter_id, set())
+        for cid in COMMON_BASES:
+            if cid in omit:
+                continue
+            if cid in category_of and cid not in seen:
+                deck['commonBases'].append(cid)
+                deck['bases'].append(cid)
+    if not deck['forceStyles'] and '000401' in category_of and '000401' not in seen:
         deck['forceStyles'].append('000401')
     return deck
 
@@ -360,6 +392,7 @@ def validate(payload):
 def export(out_path: str, check_only: bool = False, sample: bool = False, pilot: bool = False):
     verified = load_verified()
     aliases = load_aliases()
+    token_pools = load_token_pools()
     trees = {tree: load_tree(tree) for tree in TREES}
 
     # id -> {tree: doc}；同树重复 id 只保留第一条（validate 会报 duplicate）
@@ -422,6 +455,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
                 'keywords': [],
                 'componentList': base.get('component_list') or [],
                 'deck': deck_for(rid, base.get('component_list') or [], category_of),
+                'tokenPools': token_pools.get(rid, []),
                 'effects': [],
                 'trees': sorted(docs),
             }

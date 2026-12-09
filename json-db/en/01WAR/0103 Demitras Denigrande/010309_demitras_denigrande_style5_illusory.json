@@ -15,6 +15,7 @@
   {
    "eid": "eff0b1a",
    "timing": "Before",
+   "duration": "beat",
    "condition": "",
    "effect": "+0-1 Range per held Crescendo (max 2)",
    "text": "<bl-b>Before:</bl-b> <i-sb>+0-1 Range</i-sb> per held <i-sb>Crescendo</i-sb> <i>(max 2)</i>."
@@ -22,6 +23,7 @@
   {
    "eid": "e61c666",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Advance or Retreat 1",
    "text": "<bl-b>After:</bl-b> Advance or Retreat 1."

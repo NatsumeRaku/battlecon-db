@@ -17,14 +17,20 @@
   {
    "eid": "e103e2a",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "距离 1",
+   "conditionData": {
+    "type": "rangeEquals",
+    "value": 1
+   },
+   "optional": true,
    "effect": "Spend any amount of Crescendo for +2 Power each",
-   "text": "<r-b>命中：</r-b>支付任意数量的 <i-sb>渐强</i-sb>，每支付 1 <i-sb>渐强</i-sb>就 <i-sb>+2 威力</i-sb>。",
-   "optional": true
+   "text": "<r-b>命中：</r-b>支付任意数量的 <i-sb>渐强</i-sb>，每支付 1 <i-sb>渐强</i-sb>就 <i-sb>+2 威力</i-sb>。"
   },
   {
    "eid": "e4b533a",
    "timing": "After",
+   "duration": "instant",
    "condition": "本攻击命中",
    "effect": "Regain a Crescendo",
    "text": "<bl-b>后置，此攻击命中：</bl-b>回收 <i-sb>1 渐强</i-sb>。"

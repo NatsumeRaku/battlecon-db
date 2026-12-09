@@ -17,17 +17,23 @@
   {
    "eid": "e90676a",
    "timing": "When",
+   "duration": "beat",
    "condition": "你被对手在距离 1 命中",
+   "conditionData": {
+    "type": "hitRangeEquals",
+    "value": 1
+   },
    "effect": "Armor 2",
    "text": "<p-b>当</p-b>你被对手在距离 1 命中：<b>护甲 2</b>。"
   },
   {
    "eid": "e329cc4",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Pull 1",
-   "text": "<bl-b>前置，可选：</bl-b>拉动 1。",
-   "optional": true
+   "text": "<bl-b>前置，可选：</bl-b>拉动 1。"
   }
  ],
  "source": "Official Card (Scan)"

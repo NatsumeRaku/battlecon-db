@@ -17,6 +17,7 @@
   {
    "eid": "e36afa6",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "无视韧性。"
@@ -24,6 +25,7 @@
   {
    "eid": "ee8b029",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
    "effect": "Trash the Opponent's Overload Tiles",
    "text": "<r-b>伤害：</r-b>移除对手的<i-sb>超载</i-sb>板块。"

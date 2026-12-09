@@ -15,6 +15,7 @@
   {
    "eid": "ea4b27b",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Use all Elements",
    "text": "<gy-b>Reveal:</gy-b> Use all <i-sb>Elements</i-sb>."

@@ -18,6 +18,7 @@
   {
    "eid": "e67911e",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Push as far as possible",
    "text": "<r-b>命中：</r-b>尽可能推动。"
@@ -25,6 +26,7 @@
   {
    "eid": "edf9862",
    "timing": "After",
+   "duration": "duel",
    "condition": "",
    "effect": "For the rest of the duel, you may specify two consecutive numbers for your Target Lock",
    "text": "<bl-b>后置：</bl-b>在本次对决的剩余时间内，你可以指定两个连续的数字作为你的<i-sb>瞄准目标</i-sb>。"

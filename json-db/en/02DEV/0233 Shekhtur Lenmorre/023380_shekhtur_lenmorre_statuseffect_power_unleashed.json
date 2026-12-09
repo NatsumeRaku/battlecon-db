@@ -12,6 +12,7 @@
   {
    "eid": "e4a2f46",
    "timing": "",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "+1 Power next beat.",
    "text": "<i>(+1 Power next beat.)</i>"

@@ -15,14 +15,16 @@
   {
    "eid": "e07aa0b",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend 1-5 Concentration for Armor 1 each",
-   "text": "<g-b>Start, Optional:</g-b> Spend 1-5 <i-sb>Concentration</i-sb> for <b>Armor 1</b> each.",
-   "optional": true
+   "text": "<g-b>Start, Optional:</g-b> Spend 1-5 <i-sb>Concentration</i-sb> for <b>Armor 1</b> each."
   },
   {
    "eid": "e7c89a3",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Concentration",
    "text": "<o-b>End:</o-b> Regain a <i-sb>Concentration</i-sb>."

@@ -15,7 +15,12 @@
   {
    "eid": "ec61a0a",
    "timing": "When",
+   "duration": "beat",
    "condition": "you are hit",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "Gain Armor 1 for each space between you and the Opponent",
    "text": "<p-b>When</p-b> you are hit, gain <b>Armor 1</b> for each space between you and the Opponent.",
    "background": "Gray Bar"
@@ -23,6 +28,7 @@
   {
    "eid": "e09e6eb",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
    "effect": "Close 2",
    "text": "<bl-b>Before:</bl-b> Close 2."

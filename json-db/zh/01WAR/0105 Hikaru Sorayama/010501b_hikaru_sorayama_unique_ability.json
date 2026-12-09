@@ -12,6 +12,7 @@
   {
    "eid": "ec64507",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "4 Elements",
    "text": "<b>初始设置：</b>你拥有 4 个元素。"
@@ -19,6 +20,7 @@
   {
    "eid": "ee6dd6e",
    "timing": "Ante (Limited)",
+   "duration": "beat",
    "condition": "",
    "effect": "Use an Element. The used Element cannot be regained this beat",
    "text": "<o-b>限定投注：</o-b>使用 1 元素。所使用的元素在本次回合中不能被回收。",
@@ -27,6 +29,7 @@
   {
    "eid": "eced93a",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Fire: +3 Power. Earth: Armor 3 · Water: -1~+1 Range. Wind: +2 Priority",
    "text": "· 火：<i-sb>+3 威力</i-sb>。土：<b>护甲 3</b> · 水：<i-sb>-1~+1 距离</i-sb>。风：<i-sb>+2 速度</i-sb>"

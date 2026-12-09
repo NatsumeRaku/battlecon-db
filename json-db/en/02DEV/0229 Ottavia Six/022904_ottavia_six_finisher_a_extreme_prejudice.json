@@ -16,7 +16,11 @@
   {
    "eid": "e38c9e9",
    "timing": "Before",
+   "duration": "beat",
    "condition": "Locked On",
+   "conditionData": {
+    "type": "lockedOn"
+   },
    "effect": "Your Range becomes 1~6*",
    "text": "<bl-b>Before, <i-sb>Locked On</i-sb>:</bl-b> Your Range becomes 1~6*."
   }

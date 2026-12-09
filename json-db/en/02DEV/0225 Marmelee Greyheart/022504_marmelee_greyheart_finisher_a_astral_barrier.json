@@ -16,6 +16,7 @@
   {
    "eid": "ed5314a",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 2, Ignore Guard",
    "text": "<b>Armor 2</b>, <b>Ignore Guard</b>."
@@ -23,6 +24,7 @@
   {
    "eid": "e926616",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain all Concentration",
    "text": "<bl-b>After:</bl-b> Regain all <i-sb>Concentration</i-sb>."

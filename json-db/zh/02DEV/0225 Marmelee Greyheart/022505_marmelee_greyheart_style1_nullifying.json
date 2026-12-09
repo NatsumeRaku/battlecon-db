@@ -17,6 +17,7 @@
   {
    "eid": "ede92b9",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Retreat 1",
    "text": "<g-b>开始：</g-b>后退 1。"
@@ -24,10 +25,11 @@
   {
    "eid": "ecd94f9",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend 1-5 Concentration for Armor 1 each",
-   "text": "<r-b>命中，可选：</r-b> 支付 1-5 <i-sb>专注</i-sb>来<b>护甲 1</b> 每.",
-   "optional": true
+   "text": "<r-b>命中，可选：</r-b> 支付 1-5 <i-sb>专注</i-sb>来<b>护甲 1</b> 每."
   }
  ],
  "source": "Official Card (Scan)"

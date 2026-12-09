@@ -1,0 +1,29 @@
+{
+ "note": "Fighter initial token pools (held/depleted). Migrated from App src/content/token-pools.ts on 2026-12-09; counts are setup-state metadata, not parsed card text.",
+ "pools": {
+  "0202": [
+   {"token": "chivalry", "held": 1, "depleted": 2}
+  ],
+  "0206": [
+   {"token": "curse", "held": 0, "depleted": 3}
+  ],
+  "0225": [
+   {"token": "concentration", "held": 2, "depleted": 3}
+  ],
+  "0105": [
+   {"token": "fire", "held": 1, "depleted": 0},
+   {"token": "earth", "held": 1, "depleted": 0},
+   {"token": "water", "held": 1, "depleted": 0},
+   {"token": "wind", "held": 1, "depleted": 0}
+  ],
+  "0233": [
+   {"token": "malice", "held": 3, "depleted": 2}
+  ],
+  "0103": [
+   {"token": "crescendo", "held": 2, "depleted": 2}
+  ],
+  "0211": [
+   {"token": "vengeance", "held": 2, "depleted": 3}
+  ]
+ }
+}

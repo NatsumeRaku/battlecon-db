@@ -15,10 +15,11 @@
   {
    "eid": "eae9b9f",
    "timing": "Before",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Close 3. -2 Power if you moved 2 or more spaces this way",
-   "text": "<bl-b>Before, Optional:</bl-b> Close 3. -2 <i-sb>Power</i-sb> if you moved 2 or more spaces this way.",
-   "optional": true
+   "text": "<bl-b>Before, Optional:</bl-b> Close 3. -2 <i-sb>Power</i-sb> if you moved 2 or more spaces this way."
   }
  ],
  "source": "Official Card (TTS Mod)"

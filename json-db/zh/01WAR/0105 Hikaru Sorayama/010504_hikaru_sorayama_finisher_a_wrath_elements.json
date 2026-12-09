@@ -17,6 +17,7 @@
   {
    "eid": "ea4b27b",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Use all Elements",
    "text": "<gy-b>展示：</gy-b>使用所有<i-sb>元素</i-sb>。"

@@ -15,6 +15,7 @@
   {
    "eid": "ebd3dce",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Curse",
    "text": "<r-b>Hit:</r-b> Regain a <i-sb>Curse</i-sb>."
@@ -22,6 +23,7 @@
   {
    "eid": "ebc9eb4",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "This beat, whenever you would take more than 3 damage, take 3 damage instead",
    "text": "This beat, whenever you would take more than 3 damage, take 3 damage instead."
@@ -29,6 +31,7 @@
   {
    "eid": "e5e5632",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
    "effect": "Pull 0-1 per held Curse",
    "text": "<g-b>End:</g-b> Pull 0-1 per held <i-sb>Curse</i-sb>."

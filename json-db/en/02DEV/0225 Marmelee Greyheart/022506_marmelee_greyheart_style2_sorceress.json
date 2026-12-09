@@ -15,26 +15,29 @@
   {
    "eid": "e535386",
    "timing": "Before",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend a Concentration for +0~2 Range",
-   "text": "<bl-b>Before, Optional:</bl-b> Spend a <i-sb>Concentration</i-sb> for <i-sb>+0~2 Range</i-sb>.",
-   "optional": true
+   "text": "<bl-b>Before, Optional:</bl-b> Spend a <i-sb>Concentration</i-sb> for <i-sb>+0~2 Range</i-sb>."
   },
   {
    "eid": "e868e3c",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend a Concentration for Ignore Armor",
-   "text": "<r-b>Hit, Optional:</r-b> Spend a <i-sb>Concentration</i-sb> for Ignore Armor.",
-   "optional": true
+   "text": "<r-b>Hit, Optional:</r-b> Spend a <i-sb>Concentration</i-sb> for Ignore Armor."
   },
   {
    "eid": "e31a2c4",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Spend a Concentration to Advance or Retreat 1",
-   "text": "<o-b>End, Optional:</o-b> Spend a <i-sb>Concentration</i-sb> to Advance or Retreat 1.",
-   "optional": true
+   "text": "<o-b>End, Optional:</o-b> Spend a <i-sb>Concentration</i-sb> to Advance or Retreat 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

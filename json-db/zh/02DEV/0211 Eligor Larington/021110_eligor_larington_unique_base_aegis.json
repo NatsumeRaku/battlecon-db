@@ -17,6 +17,7 @@
   {
    "eid": "eea2830",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
    "effect": "+X Power. X is the printed Power of the Opponent's Style and Base. (It does not copy a Finisher's Power.)",
    "text": "<g-b>开始：</g-b>+X 威力。X 是对手的风格与招式的印刷威力。"
@@ -24,6 +25,7 @@
   {
    "eid": "e52c3b0",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 1 per Vengeance anted",
    "text": "<g-b>开始：</g-b>每投注了 <i-sb>1 报仇</i-sb> 就获得 <b>护甲 1</b>。"

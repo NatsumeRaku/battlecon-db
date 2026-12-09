@@ -9,6 +9,7 @@
   {
    "eid": "e570d46",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "All Curses are depleted",
    "text": "<b>Setup:</b> All <i-sb>Curses</i-sb> are depleted."
@@ -16,6 +17,7 @@
   {
    "eid": "e3a447d",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "[Opponent] Ante: Use a Curse to give Rexan +1 Priority and Armor 1",
    "text": "[Opponent] Ante: Use a <i-sb>Curse</i-sb> to give Rexan <i-sb>+1 Priority</i-sb> and <b>Armor 1</b>."
@@ -23,7 +25,12 @@
   {
    "eid": "e2855c5",
    "timing": "When",
+   "duration": "instant",
    "condition": "you are hit",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "If no Curses were anted, regain a Curse. If you could not (due to having all Curses already), Chip 2",
    "text": "<p-b>When</p-b> you are hit, if no <i-sb>Curses</i-sb> were anted, regain a <i-sb>Curse</i-sb>. If you could not <i>(due to having all <i-sb>Curses</i-sb> already)</i>, <b>Chip 2</b>.",
    "background": "Gray Bar"
@@ -31,6 +38,7 @@
   {
    "eid": "e7a7039",
    "timing": "Recycle",
+   "duration": "instant",
    "condition": "you were not hit and you did not hit any Opponent",
    "effect": "Regain all anted Curses",
    "text": "<b>Recycle, you were not hit and you did not hit any Opponent:</b> Regain all anted <i-sb>Curses</i-sb>."

@@ -12,6 +12,7 @@
   {
    "eid": "e3d6249",
    "timing": "",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "You may specify two consecutive numbers for your Target Lock.",
    "text": "<i>（你可以指定两个连续的数字作为你的<i-sb>锁定目标</i-sb>。）</i>"

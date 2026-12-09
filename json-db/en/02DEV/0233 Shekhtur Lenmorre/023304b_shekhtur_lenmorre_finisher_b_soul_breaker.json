@@ -15,6 +15,7 @@
   {
    "eid": "e36afa6",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "Ignore Guard."
@@ -22,6 +23,7 @@
   {
    "eid": "ee8b029",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
    "effect": "Trash the Opponent's Overload Tiles",
    "text": "<r-b>Damage:</r-b> Trash the Opponent's Overload Tiles."

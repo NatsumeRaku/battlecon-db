@@ -9,6 +9,7 @@
   {
    "eid": "ec64507",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "4 Elements",
    "text": "<b>Setup:</b> You have 4 Elements."
@@ -16,6 +17,7 @@
   {
    "eid": "ee6dd6e",
    "timing": "Ante (Limited)",
+   "duration": "beat",
    "condition": "",
    "effect": "Use an Element. The used Element cannot be regained this beat",
    "text": "<o-b>Limited Ante:</o-b> Use an Element. The used Element cannot be regained this beat.",
@@ -24,6 +26,7 @@
   {
    "eid": "eced93a",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Fire: +3 Power. Earth: Armor 3 · Water: -1~+1 Range. Wind: +2 Priority",
    "text": "· Fire: <i-sb>+3 Power</i-sb>. Earth: <b>Armor 3</b> · Water: <i-sb>-1~+1 Range</i-sb>. Wind: <i-sb>+2 Priority</i-sb>"

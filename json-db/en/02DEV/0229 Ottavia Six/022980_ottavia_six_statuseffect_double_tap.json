@@ -10,6 +10,7 @@
   {
    "eid": "e3d6249",
    "timing": "",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "You may specify two consecutive numbers for your Target Lock.",
    "text": "<i>(You may specify two consecutive numbers for your Target Lock.)</i>"

@@ -18,6 +18,7 @@
   {
    "eid": "e1f7ad7",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>眩晕免疫</b>"
@@ -25,10 +26,11 @@
   {
    "eid": "e5061e9",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend all Concentration for +2 Power each",
-   "text": "<g-b>开始，可选：</g-b>支付所有<i-sb>专注</i-sb>来<i-sb>+2 威力</i-sb> 每.",
-   "optional": true
+   "text": "<g-b>开始，可选：</g-b>支付所有<i-sb>专注</i-sb>来<i-sb>+2 威力</i-sb> 每."
   }
  ],
  "linked": {

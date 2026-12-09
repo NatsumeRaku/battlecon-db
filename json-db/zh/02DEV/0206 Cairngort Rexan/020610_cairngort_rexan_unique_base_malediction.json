@@ -17,6 +17,7 @@
   {
    "eid": "ebd3dce",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Curse",
    "text": "<r-b>命中：</r-b>回收 1 <i-sb>诅咒</i-sb>。"
@@ -24,6 +25,7 @@
   {
    "eid": "ebc9eb4",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "This beat, whenever you would take more than 3 damage, take 3 damage instead.",
    "text": "本回合，每当你将要受到多于 3 点伤害时，改为受到 3 点伤害。"
@@ -31,6 +33,7 @@
   {
    "eid": "e5e5632",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
    "effect": "Pull 0-1 per held Curse",
    "text": "<g-b>结束：</g-b>每拥有 <i-sb>1 诅咒</i-sb>就拉动 0-1。"

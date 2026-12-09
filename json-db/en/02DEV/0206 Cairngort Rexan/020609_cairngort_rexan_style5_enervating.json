@@ -15,6 +15,7 @@
   {
    "eid": "ed71265",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 1",
    "text": "<b>Armor 1</b>."
@@ -22,6 +23,7 @@
   {
    "eid": "e5991c5",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 1 per held Curse",
    "text": "<gy-b>Reveal:</gy-b> <b>Armor 1</b> per held <i-sb>Curse</i-sb>."
@@ -29,6 +31,7 @@
   {
    "eid": "e4af15c",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "+1 Power per held Curse",
    "text": "<r-b>Hit:</r-b> <i-sb>+1 Power</i-sb> per held <i-sb>Curse</i-sb>."

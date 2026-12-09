@@ -18,6 +18,7 @@
   {
    "eid": "ee9c1f7",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Inflict 3 damage per held Curse",
    "text": "<g-b>开始：</g-b>每持有 1 个<i-sb>诅咒</i-sb>就造成 3 伤害。"
@@ -25,7 +26,13 @@
   {
    "eid": "e0c4b3a",
    "timing": "End",
+   "duration": "instant",
    "condition": "持有 3 诅咒：",
+   "conditionData": {
+    "type": "heldAtLeast",
+    "token": "curse",
+    "amount": 3
+   },
    "effect": "Eliminate the Opponent",
    "text": "<g-b>结束，持有 3 个诅咒：</g-b>消灭对手。"
   }

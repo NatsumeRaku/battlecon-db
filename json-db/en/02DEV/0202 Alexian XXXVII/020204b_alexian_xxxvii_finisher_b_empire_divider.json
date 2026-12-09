@@ -16,6 +16,7 @@
   {
    "eid": "e7da44b",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 4",
    "text": "<b>Armor 4</b>, <b>Stun Immunity</b>"
@@ -23,6 +24,7 @@
   {
    "eid": "e1f7ad7",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Armor 4</b>, <b>Stun Immunity</b>"
@@ -30,6 +32,7 @@
   {
    "eid": "ed8f98a",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Negate Power and Priority bonuses from Chivalry",
    "text": "<gy-b>Reveal:</gy-b> Negate Power and Priority bonuses from <i-sb>Chivalry</i-sb>."
@@ -37,6 +40,7 @@
   {
    "eid": "e715ee4",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain all Chivalry",
    "text": "<r-b>Hit:</r-b> Regain all <i-sb>Chivalry</i-sb>."

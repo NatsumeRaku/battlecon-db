@@ -17,6 +17,7 @@
   {
    "eid": "e4dd9c7",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Close 6",
    "text": "<g-b>开始：</g-b>逼近 6。"
@@ -24,6 +25,7 @@
   {
    "eid": "ec6b5fd",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Advance 1-6, as far as possible",
    "text": "<r-b>命中：</r-b>尽可能远地前进 1-6。"

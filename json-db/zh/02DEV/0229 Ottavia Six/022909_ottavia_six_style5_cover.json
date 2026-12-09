@@ -17,6 +17,7 @@
   {
    "eid": "e8fdf83",
    "timing": "After",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 2",
    "text": "<bl-b>后置：</bl-b><b>护甲 2</b>"

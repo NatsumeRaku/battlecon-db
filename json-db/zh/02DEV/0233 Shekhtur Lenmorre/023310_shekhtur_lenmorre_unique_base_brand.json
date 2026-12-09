@@ -17,14 +17,16 @@
   {
    "eid": "e42c724",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Ignore Guard",
-   "text": "<g-b>开始：</g-b>可选：无视韧性。",
-   "optional": true
+   "text": "<g-b>开始：</g-b>可选：无视韧性。"
   },
   {
    "eid": "ea358ff",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "The Opponent: Spend 2 or 4 Malice. For every 2 Malice spent, regain 1 life and Chip 1",
    "text": "<bl-b>后置：</bl-b>对手：支付 2 或<i-sb>4 恶意</i-sb>。每支付<i-sb>2 恶意</i-sb>，回收 1 点生命并削命 1。"

@@ -10,6 +10,7 @@
   {
    "eid": "ef3ea0f",
    "timing": "",
+   "duration": "nextBeat",
    "condition": "",
    "effect": "Ignore Guard, Ignore Armor",
    "text": "<i>(Ignore Guard, Ignore Armor)</i>"

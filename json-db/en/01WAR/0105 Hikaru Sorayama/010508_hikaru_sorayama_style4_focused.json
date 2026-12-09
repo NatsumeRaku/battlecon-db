@@ -15,6 +15,7 @@
   {
    "eid": "e1d539c",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "Regain an Element",
    "text": "<r-b>Hit:</r-b> Regain an <i-sb>Element</i-sb>."

@@ -16,6 +16,7 @@
   {
    "eid": "efeaa08",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
    "effect": "Advance 1-6, as far as possible",
    "text": "<r-b>Before:</r-b> Advance 1-6, as far as possible."
@@ -23,6 +24,7 @@
   {
    "eid": "e103e2a",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "Spend any amount of Crescendo for +2 Power each",
    "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Crescendo</i-sb> for <i-sb>+2 Power</i-sb> each."

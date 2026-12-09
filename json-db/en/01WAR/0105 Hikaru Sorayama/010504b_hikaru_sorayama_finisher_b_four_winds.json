@@ -16,6 +16,7 @@
   {
    "eid": "e547012",
    "timing": "Reveal",
+   "duration": "beat",
    "condition": "",
    "effect": "Negate bonuses from Elements",
    "text": "Negate bonuses from Elements."
@@ -23,14 +24,16 @@
   {
    "eid": "e290898",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Advance 1",
-   "text": "Advance 1.",
-   "optional": true
+   "text": "Advance 1."
   },
   {
    "eid": "e426117",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "Regain all Elements. +2 Power per Element regained",
    "text": "Regain all Elements. <i-sb>+2 Power</i-sb> per Element regained."

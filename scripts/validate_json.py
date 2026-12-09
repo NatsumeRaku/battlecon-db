@@ -119,6 +119,9 @@ def validate_file(path, doc, tree, schema, issues):
             bg = eff.get('background')
             if bg is not None and bg not in schema['enums']['background']:
                 issues['R2 枚举非法'].append('%s effects[%d].background=%r' % (path, i, bg))
+            dur = eff.get('duration')
+            if dur is not None and dur not in schema['enums']['duration']:
+                issues['R2 枚举非法'].append('%s effects[%d].duration=%r' % (path, i, dur))
             if timing in schema['effects']['conditionedTimings'] and not eff.get('condition'):
                 issues['R3 effects 结构'].append('%s effects[%d] %s 缺 condition' % (path, i, timing))
             text = eff.get('text') or ''

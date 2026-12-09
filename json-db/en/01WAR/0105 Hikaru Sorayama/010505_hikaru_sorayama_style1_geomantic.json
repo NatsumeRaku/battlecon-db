@@ -15,10 +15,11 @@
   {
    "eid": "ec79ec8",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Use an Element. (Deplete the token, gain its innate effects.)",
-   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Element</i-sb>. <i>(Deplete the token, gain its innate effects.)</i>",
-   "optional": true
+   "text": "<g-b>Start, Optional:</g-b> Use an <i-sb>Element</i-sb>. <i>(Deplete the token, gain its innate effects.)</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -11,6 +11,7 @@
   {
    "eid": "ef0731c",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "2 Concentration. Deplete all remaining Concentration",
    "text": "<b>初始设置：</b>你拥有<i-sb>2 专注</i-sb>。消耗其余所有<i-sb>专注</i-sb>。"
@@ -18,6 +19,7 @@
   {
    "eid": "ea78bc6",
    "timing": "When",
+   "duration": "instant",
    "condition": "你被眩晕",
    "effect": "Deplete 3 Concentration (or as much as possible, if you have less than 3)",
    "text": "<p-b>当</p-b>你被眩晕时，消耗<i-sb>3 专注</i-sb><i>（若少于 3，则尽可能多地消耗）</i>。",
@@ -26,6 +28,7 @@
   {
    "eid": "e8e9fac",
    "timing": "Recycle",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Concentration",
    "text": "<b>循环：</b>回收 1 个<i-sb>专注</i-sb>。"

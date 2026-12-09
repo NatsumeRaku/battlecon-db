@@ -15,6 +15,7 @@
   {
    "eid": "e4dd9c7",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Close 6",
    "text": "<g-b>Start:</g-b> Close 6."
@@ -22,6 +23,7 @@
   {
    "eid": "ec6b5fd",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Advance 1-6, as far as possible",
    "text": "<r-b>Hit:</r-b> Advance 1-6, as far as possible."

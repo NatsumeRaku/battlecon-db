@@ -16,6 +16,7 @@
   {
    "eid": "ee9c1f7",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Inflict 3 damage per held Curse",
    "text": "<g-b>Start:</g-b> Inflict 3 damage per held <i-sb>Curse</i-sb>."
@@ -23,7 +24,13 @@
   {
    "eid": "e0c4b3a",
    "timing": "End",
+   "duration": "instant",
    "condition": "3 held Curses:",
+   "conditionData": {
+    "type": "heldAtLeast",
+    "token": "curse",
+    "amount": 3
+   },
    "effect": "Eliminate the Opponent",
    "text": "<g-b>End, 3 held Curses:</g-b> Eliminate the Opponent."
   }

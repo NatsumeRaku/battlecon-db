@@ -15,17 +15,23 @@
   {
    "eid": "e90676a",
    "timing": "When",
+   "duration": "beat",
    "condition": "When you are hit by the Opponent at Range 1:",
+   "conditionData": {
+    "type": "hitRangeEquals",
+    "value": 1
+   },
    "effect": "Armor 2",
    "text": "<p-b>When</p-b> you are hit by the Opponent at Range 1: <b>Armor 2</b>."
   },
   {
    "eid": "e329cc4",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Pull 1",
-   "text": "<bl-b>Before, Optional:</bl-b> Pull 1.",
-   "optional": true
+   "text": "<bl-b>Before, Optional:</bl-b> Pull 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

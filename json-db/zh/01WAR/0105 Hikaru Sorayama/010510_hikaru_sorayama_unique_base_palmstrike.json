@@ -17,6 +17,7 @@
   {
    "eid": "e264c77",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Advance 1",
    "text": "<g-b>开始：</g-b>前进 1。"
@@ -24,6 +25,7 @@
   {
    "eid": "ecfe459",
    "timing": "Damage",
+   "duration": "beat",
    "condition": "",
    "effect": "Regain an Element",
    "text": "<r-b>伤害：</r-b>回收 <i-sb>1 元素</i-sb>。"

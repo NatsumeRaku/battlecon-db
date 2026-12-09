@@ -9,6 +9,7 @@
   {
    "eid": "ef0731c",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "2 Concentration. Deplete all remaining Concentration",
    "text": "<b>Setup:</b> You have <i-sb>2 Concentration</i-sb>. Deplete all remaining <i-sb>Concentration</i-sb>."
@@ -16,6 +17,7 @@
   {
    "eid": "ea78bc6",
    "timing": "When",
+   "duration": "instant",
    "condition": "you are stunned",
    "effect": "Deplete 3 Concentration (or as much as possible, if you have less than 3)",
    "text": "<p-b>When</p-b> you are stunned, deplete <i-sb>3 Concentration</i-sb> <i>(or as much as possible, if you have less than 3)</i>.",
@@ -24,6 +26,7 @@
   {
    "eid": "e8e9fac",
    "timing": "Recycle",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Concentration",
    "text": "<b>Recycle:</b> Regain a <i-sb>Concentration</i-sb>."

@@ -17,6 +17,7 @@
   {
    "eid": "e2e0efd",
    "timing": "Ongoing",
+   "duration": "while",
    "condition": "",
    "effect": "Avoid attacks at Range 4+",
    "text": "<b>回避距离 4+ 的攻击。</b>"
@@ -24,6 +25,7 @@
   {
    "eid": "ef94771",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Retreat 1-5",
    "text": "<r-b>命中：</r-b>后退 1-5。"
@@ -31,7 +33,13 @@
   {
    "eid": "e4e82e1",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "未持有渐强",
+   "conditionData": {
+    "type": "heldAtMost",
+    "token": "crescendo",
+    "amount": 0
+   },
    "effect": "Regain a Crescendo",
    "text": "<r-b>命中，未持有<i-sb>渐强</i-sb>：</r-b>回收 <i-sb>1 渐强</i-sb>。"
   }

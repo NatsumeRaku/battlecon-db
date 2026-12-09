@@ -17,18 +17,20 @@
   {
    "eid": "e3511b7",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend 3 Concentration for Stun Immunity",
-   "text": "<g-b>开始，可选：</g-b>支付<i-sb>3 专注</i-sb>以获得<b>眩晕免疫</b>。",
-   "optional": true
+   "text": "<g-b>开始，可选：</g-b>支付<i-sb>3 专注</i-sb>以获得<b>眩晕免疫</b>。"
   },
   {
    "eid": "e290e25",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Push 1-2",
-   "text": "<r-b>命中，可选：</r-b>推动 1-2。",
-   "optional": true
+   "text": "<r-b>命中，可选：</r-b>推动 1-2。"
   }
  ],
  "source": "Official Card (Scan)"

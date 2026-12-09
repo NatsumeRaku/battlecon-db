@@ -15,6 +15,7 @@
   {
    "eid": "e69971d",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Opponent stunned: Chip 2",
    "text": "<bl-b>After:</bl-b> Opponent stunned: Chip 2."

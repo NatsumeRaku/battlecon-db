@@ -17,6 +17,7 @@
   {
    "eid": "e1ea7c9",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
    "effect": "The Opponent has +2 Power",
    "text": "<g-b>开始：</g-b>对手拥有 <i-sb>+2 威力</i-sb>。"
@@ -24,10 +25,11 @@
   {
    "eid": "ef60a6e",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Advance 1-2",
-   "text": "<r-b>伤害，可选：</r-b>前进 1-2。",
-   "optional": true
+   "text": "<r-b>伤害，可选：</r-b>前进 1-2。"
   }
  ],
  "source": "Official Card (TTS Mod)"

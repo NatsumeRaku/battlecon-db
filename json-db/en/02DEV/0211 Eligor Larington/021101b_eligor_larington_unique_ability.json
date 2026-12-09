@@ -9,6 +9,7 @@
   {
    "eid": "e6f8435",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "2 Vengeance. Deplete all remaining Vengeance",
    "text": "<b>Setup:</b> You have <i-sb>2 Vengeance</i-sb>. Deplete all remaining <i-sb>Vengeance</i-sb>."
@@ -16,6 +17,7 @@
   {
    "eid": "e095f3c",
    "timing": "Ante",
+   "duration": "beat",
    "condition": "",
    "effect": "Use a Vengeance for +2 Guard. If you have used 5 Vengeance this beat, Stun Immunity",
    "text": "<o-b>Ante:</o-b> Use a <i-sb>Vengeance</i-sb> for <i-sb>+2 Guard</i-sb>. If you have used <i-sb>5 Vengeance</i-sb> this beat, <b>Stun Immunity</b>.",
@@ -24,6 +26,7 @@
   {
    "eid": "e5f9c5b",
    "timing": "Whenever",
+   "duration": "instant",
    "condition": "you take damage",
    "effect": "Regain 1 Vengeance per damage taken",
    "text": "<p-b>Whenever</p-b> you take damage, regain <i-sb>1 Vengeance</i-sb> per damage taken.",

@@ -17,14 +17,25 @@
   {
    "eid": "e43da91",
    "timing": "Before",
+   "duration": "beat",
    "condition": "你被命中",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "+2 Power",
    "text": "<bl-b>前置，你被命中：</bl-b> <i-sb>+2 威力</i-sb>。"
   },
   {
    "eid": "e9d1072",
    "timing": "Before",
+   "duration": "beat",
    "condition": "5 Vengeance",
+   "conditionData": {
+    "type": "heldAtLeast",
+    "token": "vengeance",
+    "amount": 5
+   },
    "effect": "Before, 5+ Vengeance Held: +2 Power",
    "text": "<bl-b>前置，持有 <i-sb>5+ 报仇</i-sb>：</bl-b><i-sb>+2 威力</i-sb>。"
   }

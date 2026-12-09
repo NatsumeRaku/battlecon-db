@@ -11,6 +11,7 @@
   {
    "eid": "e40cdae",
    "timing": "Setup",
+   "duration": "duel",
    "condition": "",
    "effect": "3 Malice. Deplete all remaining Malice",
    "text": "<b>初始设置：</b>你拥有<i-sb>3 恶意</i-sb>。消耗其余所有<i-sb>恶意</i-sb>。"
@@ -18,6 +19,7 @@
   {
    "eid": "e5366de",
    "timing": "Ante",
+   "duration": "beat",
    "condition": "",
    "effect": "Use a Malice for +1 Priority",
    "text": "<o-b>投注：</o-b>使用 1 个<i-sb>恶意</i-sb>以获得<i-sb>+1 速度</i-sb>。",
@@ -26,6 +28,7 @@
   {
    "eid": "e08b738",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain one Malice per damage dealt",
    "text": "<r-b>伤害：</r-b>每造成 1 伤害就回收 1 个<i-sb>恶意</i-sb>。"

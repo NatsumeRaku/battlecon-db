@@ -18,6 +18,7 @@
   {
    "eid": "ed5314a",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 2, Ignore Guard",
    "text": "<b>护甲 2</b>，<b>无视韧性</b>。"
@@ -25,6 +26,7 @@
   {
    "eid": "e926616",
    "timing": "After",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain all Concentration",
    "text": "<bl-b>后置：</bl-b>回收所有<i-sb>专注</i-sb>。"

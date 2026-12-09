@@ -17,6 +17,7 @@
   {
    "eid": "e572aec",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
    "effect": "Armor 2",
    "text": "<r-b>命中：</r-b><b>护甲 2</b>"
@@ -24,10 +25,11 @@
   {
    "eid": "e7ce5d0",
    "timing": "Damage",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Push or Pull 1–2",
-   "text": "<r-b>伤害，可选：</r-b>推动或拉动 1–2。",
-   "optional": true
+   "text": "<r-b>伤害，可选：</r-b>推动或拉动 1–2。"
   }
  ],
  "source": "Official Card (Scan)"

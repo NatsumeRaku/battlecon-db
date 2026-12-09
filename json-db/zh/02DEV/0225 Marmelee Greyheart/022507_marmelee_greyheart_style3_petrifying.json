@@ -17,18 +17,20 @@
   {
    "eid": "e182bfd",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
+   "optional": true,
    "effect": "Spend 3 Concentration to become Active Player",
-   "text": "<g-b>开始，可选：</g-b>支付 <i-sb>3 专注</i-sb>，变为先手玩家。",
-   "optional": true
+   "text": "<g-b>开始，可选：</g-b>支付 <i-sb>3 专注</i-sb>，变为先手玩家。"
   },
   {
    "eid": "ed2e51c",
    "timing": "Hit",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend 2 Concentration for Ignore Guard",
-   "text": "<r-b>命中，可选：</r-b>支付<i-sb>2 专注</i-sb>以获得无视韧性。",
-   "optional": true
+   "text": "<r-b>命中，可选：</r-b>支付<i-sb>2 专注</i-sb>以获得无视韧性。"
   }
  ],
  "source": "Official Card (Scan)"

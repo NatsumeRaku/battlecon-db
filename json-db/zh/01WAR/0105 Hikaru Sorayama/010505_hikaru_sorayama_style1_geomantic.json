@@ -17,10 +17,11 @@
   {
    "eid": "ec79ec8",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Use an Element. (Deplete the token, gain its innate effects.)",
-   "text": "<g-b>开始，可选：</g-b>使用 <i-sb>1 元素</i-sb>。<i>（消耗该指示物，获得其固有效果。）</i>",
-   "optional": true
+   "text": "<g-b>开始，可选：</g-b>使用 <i-sb>1 元素</i-sb>。<i>（消耗该指示物，获得其固有效果。）</i>"
   }
  ],
  "source": "Official Card (TTS Mod)"

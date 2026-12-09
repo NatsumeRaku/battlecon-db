@@ -15,6 +15,7 @@
   {
    "eid": "e36afa6",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Ignore Guard",
    "text": "Ignore Guard."
@@ -22,6 +23,7 @@
   {
    "eid": "e616039",
    "timing": "Damage",
+   "duration": "duel",
    "condition": "",
    "effect": "For the rest of the duel, Ignore Guard and Ignore Armor",
    "text": "<r-b>Damage:</r-b> For the rest of the duel, Ignore Guard and Ignore Armor."

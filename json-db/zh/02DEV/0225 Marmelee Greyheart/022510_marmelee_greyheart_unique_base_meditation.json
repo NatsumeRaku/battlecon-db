@@ -17,14 +17,16 @@
   {
    "eid": "e07aa0b",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend 1-5 Concentration for Armor 1 each",
-   "text": "<g-b>开始，可选：</g-b> 支付 1-5 <i-sb>专注</i-sb>来<b>护甲 1</b> 每.",
-   "optional": true
+   "text": "<g-b>开始，可选：</g-b> 支付 1-5 <i-sb>专注</i-sb>来<b>护甲 1</b> 每."
   },
   {
    "eid": "e7c89a3",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Concentration",
    "text": "<g-b>结束：</g-b>回收 <i-sb>1 专注</i-sb>。"

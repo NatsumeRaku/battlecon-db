@@ -17,6 +17,7 @@
   {
    "eid": "e53d2ca",
    "timing": "",
+   "duration": "while",
    "condition": "",
    "effect": "Cannot be Pushed or Pulled",
    "text": "<b>你不能被推动或拉动。</b>"
@@ -24,6 +25,7 @@
   {
    "eid": "e290898",
    "timing": "Before",
+   "duration": "instant",
    "condition": "",
    "effect": "Advance 1",
    "text": "<bl-b>前置：</bl-b>前进 1。"
@@ -31,6 +33,7 @@
   {
    "eid": "ef38768",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain 2 Vengeance",
    "text": "<r-b>命中：</r-b>回收 <i-sb>2 报仇</i-sb>。"

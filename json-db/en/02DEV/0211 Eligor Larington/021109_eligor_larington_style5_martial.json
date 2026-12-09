@@ -15,14 +15,25 @@
   {
    "eid": "e43da91",
    "timing": "Before",
+   "duration": "beat",
    "condition": "you were hit",
+   "conditionData": {
+    "type": "wasHit",
+    "value": true
+   },
    "effect": "+2 Power",
    "text": "<bl-b>Before, you were hit:</bl-b> <i-sb>+2 Power</i-sb>."
   },
   {
    "eid": "e9d1072",
    "timing": "Before",
+   "duration": "beat",
    "condition": "5 Vengeance",
+   "conditionData": {
+    "type": "heldAtLeast",
+    "token": "vengeance",
+    "amount": 5
+   },
    "effect": "Before, 5+ Vengeance Held: +2 Power",
    "text": "<bl-b>Before, 5+ <i-sb>Vengeance</i-sb> Held:</bl-b> <i-sb>+2 Power</i-sb>."
   }

@@ -16,6 +16,7 @@
   {
    "eid": "e1f7ad7",
    "timing": "",
+   "duration": "beat",
    "condition": "",
    "effect": "Stun Immunity",
    "text": "<b>Stun Immunity</b>."
@@ -23,10 +24,11 @@
   {
    "eid": "e5061e9",
    "timing": "Start",
+   "duration": "beat",
    "condition": "",
+   "optional": true,
    "effect": "Spend all Concentration for +2 Power each",
-   "text": "<g-b>Start, Optional:</g-b> Spend all <i-sb>Concentration</i-sb> for <i-sb>+2 Power</i-sb> each.",
-   "optional": true
+   "text": "<g-b>Start, Optional:</g-b> Spend all <i-sb>Concentration</i-sb> for <i-sb>+2 Power</i-sb> each."
   }
  ],
  "linked": {

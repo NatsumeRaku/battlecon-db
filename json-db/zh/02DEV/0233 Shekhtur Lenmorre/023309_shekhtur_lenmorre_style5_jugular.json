@@ -17,6 +17,7 @@
   {
    "eid": "e603a93",
    "timing": "Hit",
+   "duration": "instant",
    "condition": "",
    "effect": "Push or Pull 1",
    "text": "<r-b>命中：</r-b>推动或拉动 1。"
@@ -24,6 +25,7 @@
   {
    "eid": "ede636a",
    "timing": "End",
+   "duration": "instant",
    "condition": "",
    "effect": "Regain a Malice",
    "text": "<g-b>结束：</g-b>回收 <i-sb>1 恶意</i-sb>。"

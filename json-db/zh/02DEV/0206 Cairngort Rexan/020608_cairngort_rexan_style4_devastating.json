@@ -17,6 +17,7 @@
   {
    "eid": "e4dd9c7",
    "timing": "Start",
+   "duration": "instant",
    "condition": "",
    "effect": "Close 6",
    "text": "<g-b>开始：</g-b>逼近 6。"
@@ -24,6 +25,7 @@
   {
    "eid": "ee7c48c",
    "timing": "End",
+   "duration": "instant",
    "condition": "受到 5+ 伤害：",
    "effect": "Regain a Curse",
    "text": "<g-b>结束，受到 5+伤害：</g-b>回收 <i-sb>1 诅咒</i-sb>。"

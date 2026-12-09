@@ -16,6 +16,7 @@
   {
    "eid": "e95e280",
    "timing": "Hit",
+   "duration": "duel",
    "condition": "",
    "effect": "For the rest of the duel, the Opponent's Styles have +0 Range, +0 Power, +0 Priority, and +0 Guard instead of their printed values",
    "text": "<r-b>Hit:</r-b> For the rest of the duel, the Opponent's Styles have <i-sb>+0 Range</i-sb>, <i-sb>+0 Power</i-sb>, <i-sb>+0 Priority</i-sb>, and <i-sb>+0 Guard</i-sb> instead of their printed values."
