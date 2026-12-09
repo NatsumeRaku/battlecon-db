@@ -1132,12 +1132,12 @@
   "070601b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0706 Evil Hikaru/070601b_evil_hikaru_unique_ability6.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[0][1]（`Evil Element(s)` 缺 `<i-sb>`）；effects[2] bullet 丢分隔；元素名字重存疑",
-   "notes": "卡面 `Evil Elements`/`Evil Element` 斜半粗，en/zh 全裸（同斗士 070604/070606/070609 均写 `<i-sb>Evil Element</i-sb>`）。四条 `•` bullet 在 DB 里仅用空格连写、无 `·` 分隔（同系列 070201b 用 `·`）。卡面 `Evil Water/Earth/Wind/Fire` 为黑粗直立而非斜体，DB 用 `<i-sb>`（斜半粗），",
-   "fixed": false
+   "notes": "2026-12-09 按卡图补 Evil Elements/Evil Element 斜半粗；Evil Water/Earth/Wind/Fire 与 zh 邪恶X 改粗体直立；Start/开始 绿粗；四条用 · 分隔。卡面 `Evil Elements`/`Evil Element` 斜半粗，en/zh 全裸（同斗士 070604/070606/070609 均写 `<i-sb>Evil Element</i-sb>`）。四条 `•` bullet 在 ",
+   "fixed": true
   },
   "070701b": {
    "date": "2026-12-09",
@@ -1332,12 +1332,12 @@
   "070201b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/07SLO/0702 Andrus Dochartaigh/070201b_andrus_dochartaigh_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[2].text（引句 `Hit:` 漏红粗）",
-   "notes": "卡面两条 bullet 的 `Rimehazard:`/`Demonclaw:` 为粗体正体（按 2026-12-02「配件名一律 `<i-sb>`」口径保留现状）；`+0~1 Range`/`+2 Power`/`+1 Priority` 标签符。引句 `Hit:` 卡面为红色粗体（放大截图明显红），DB 两处均裸词，zh 同。其余 Setup/Ante/Recycle 逐字符。",
-   "fixed": false
+   "notes": "2026-12-09 按卡图把两处引句 Hit:/命中：补红粗；配件名 Rimehazard/Demonclaw 按既定口径保留 <i-sb>。卡面两条 bullet 的 `Rimehazard:`/`Demonclaw:` 为粗体正体（按 2026-12-02「配件名一律 `<i-sb>`」口径保留现状）；`+0~1 Range`/`+2 Power`/`+1 Priority`",
+   "fixed": true
   },
   "071501b": {
    "date": "2026-12-09",

@@ -14,14 +14,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Evil Elements",
-   "text": "<b>初始设置：</b>你拥有所有邪恶元素。"
+   "text": "<b>初始设置：</b>你拥有所有<i-sb>邪恶元素</i-sb>。"
   },
   {
    "eid": "eaa0123",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Spend an Evil Element to apply its effects to the Opponent. You cannot regain that Evil Element this beat",
-   "text": "<o-b>限定投注：</o-b>支付 1 个邪恶元素，将其效果施加于对手。本回合你不能回收该邪恶元素。",
+   "text": "<o-b>限定投注：</o-b>支付 1 个<i-sb>邪恶元素</i-sb>，将其效果施加于对手。本回合你不能回收该<i-sb>邪恶元素</i-sb>。",
    "background": "Orange Bar"
   },
   {
@@ -29,7 +29,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Evil Water: Gain \"Start: Advance 1.\" Evil Earth: -2 Guard (treat negative Guard as 0). Evil Wind: -1 Priority. Evil Fire: -1 Power",
-   "text": "<i-sb>邪恶水</i-sb>：获得「开始：前进 1。」<i-sb>邪恶土</i-sb>：<i-sb>-2 韧性</i-sb><i>（将负韧性视为 0）</i>。<i-sb>邪恶风</i-sb>：<i-sb>-1 速度</i-sb>。<i-sb>邪恶火</i-sb>：<i-sb>-1 威力</i-sb>。"
+   "text": "<b>邪恶水</b>：获得「<g-b>开始：</g-b>前进 1。」 · <b>邪恶土</b>：<i-sb>-2 韧性</i-sb><i>（将负韧性视为 0）</i>。 · <b>邪恶风</b>：<i-sb>-1 速度</i-sb>。 · <b>邪恶火</b>：<i-sb>-1 威力</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"
