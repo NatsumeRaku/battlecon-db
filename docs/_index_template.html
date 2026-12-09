@@ -1760,6 +1760,7 @@ const tz = v => {
 const tmCls = t => { const c = tzc(t); return 'tm' + (c ? ' ' + c : ''); };
 // 时点段落底色：当/每当=灰底紫字，投注=橙底橙字（convention/时点词表.md）
 const BGC = {'Gray Bar': 'bg-gray', 'Orange Bar': 'bg-orange'};
+const FORM_MODE_ZH = {Transform:'转变', Stabilize:'稳定', Exceed:'超越'};
 
 const seriesSet = [...new Set(RECORDS.map(r => r.j.series).filter(Boolean))].sort();
 const catSet = [...new Set(RECORDS.map(r => r.j.category).filter(Boolean))].sort();
@@ -1856,7 +1857,8 @@ function effBlock(j, terms, opt) {
   };
   if (Array.isArray(e)) e.forEach((o, i) => mk(o, prefix + '.' + i + (typeof o === 'string' ? '' : '.text')));
   else if (e && typeof e === 'object') for (const k in e) {
-    out.push('<div class="' + tmCls(k) + '">' + emoTz(tz(k)) + '</div>');
+    const mkLab = (opt && opt.mark && FORM_MODE_ZH[k]) ? FORM_MODE_ZH[k] : tz(k);
+    out.push('<div class="' + tmCls(k) + '">' + emoTz(mkLab) + '</div>');
     const v = e[k];
     Array.isArray(v) ? v.forEach((o, i) => mk(o, prefix + '.' + k + '.' + i + (typeof o === 'string' ? '' : '.text')))
       : mk(v, prefix + '.' + k + (typeof v === 'string' ? '' : '.text'));
@@ -2503,18 +2505,13 @@ function cardHtml(r){
     const fig=fighterCardHtml(r, zh);
     if(fig) return fig;
     const kk=tplKindOf(j.category);
-    /* 用户指示：模板卡只做 PSD 图层叠加，不写字、不加自绘框 */
-    if(kk && kk!=='ua' && kk!=='noncard') return psdStackHtml(r, terms, zh, kk==='form'?'style':kk);
+    const fs0=(j.stats||{});
+    const threeForm = j.category==='Form' && !!(fs0.Transform||fs0.Stabilize||fs0.Exceed);
+    /* 三行形态卡（Transform/Stabilize/Exceed）原版模板特殊，暂不制作：走下面的普通卡面 */
+    if(kk && kk!=='ua' && kk!=='noncard' && !threeForm) return psdStackHtml(r, terms, zh, kk==='form'?'style':kk);
     if(kk==='ua') return uaCardHtml(r, terms, zh);
     if(kk==='noncard'){ const nc=noncardTplHtml(r, terms, zh); if(nc) return nc; }
-    if(kk==='form'){
-      /* 形态卡有两种数据形状：三行式（Transform/Stabilize/Exceed）走 form 模板；
-         升级形态（Level Form）只有扁平 stats，按风格卡渲染 */
-      const fs=(j.stats||{});
-      if(fs.Transform||fs.Stabilize||fs.Exceed) return formCardHtml(r, terms, zh);
-      return styleCardHtml(r, terms, zh, 'style');
-    }
-    if(kk) return styleCardHtml(r, terms, zh, kk);
+    if(kk && !threeForm) return styleCardHtml(r, terms, zh, kk);
   }
   if(j.category==='Noncard Component' && !/standup/i.test(String(r.p||''))) return nccCardHtml(r, terms, zh);
   const ed=EDIT&&zh;
@@ -2534,21 +2531,35 @@ function cardHtml(r){
   if(cc) crestHtml='<span class="card-crest" style="color:'+crestColor+'">'+cc.i+'</span>';
   if(isFIN&&cc) crestMirrorHtml='<span class="card-crest crest-mirror" style="color:'+crestColor+'">'+cc.i+'</span>';
   const st=(j.stats&&typeof j.stats==='object')?j.stats:{}; const used=Object.create(null);
+  const formMode = C==='Form' ? ['Transform','Stabilize','Exceed'].filter(function(k){ return st[k]&&typeof st[k]==='object'; }) : [];
   let statHtml='';
   for(const o of STAT_ORD){ const k=o[0]; if(k in st){ used[k]=1;
     const lab=Array.isArray(o[1])?(zh?o[1][1]:o[1][0]):o[1];
     const labTxt=(emo&&zh)?(EMO_STAT[k]||lab):lab;
     statHtml+='<div class="st '+o[2]+'"><span class="lab">'+esc(labTxt)+'</span><span class="val">'+rt(String(st[k]),terms)+'</span></div>'; } }
   const cyc=['sc-blue','sc-red','sc-gold','sc-green']; let ci=0;
-  for(const k in st){ if(used[k])continue; const cls=cyc[ci%4]; ci++;
+  for(const k in st){ if(used[k])continue; const v=st[k]; if(v&&typeof v==='object')continue; const cls=cyc[ci%4]; ci++;
     const lab=String(k).replace(/_/g,' ').toUpperCase();
-    statHtml+='<div class="st '+cls+'"><span class="lab">'+esc(lab)+'</span><span class="val">'+rt(String(st[k]),terms)+'</span></div>'; }
+    statHtml+='<div class="st '+cls+'"><span class="lab">'+esc(lab)+'</span><span class="val">'+rt(String(v),terms)+'</span></div>'; }
   const isSU=/standup/i.test(String(r.p||''));
   let box;
   if(isSU){ box='<div class="su-label">'+(zh?'\u7acb\u50cf':'Stand Up')+'</div>'; }
   else if(isFB){ box=(compListHtml(r,terms)||'<div class="flavor">\u2014</div>')
     +'<div class="fighter-center"><div class="fc-name"'+(zh&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+'</div>'
     +(title?'<div class="fc-title"'+(zh?(j.title_zh?' data-edit-key="title_zh"':(j.title?' data-edit-key="title"':'')):'')+'>'+rt(title,terms)+'</div>':'')+'</div>'; }
+  else if(formMode.length){
+    /* 三行形态卡：普通卡面里按「转变/稳定/超越」分段显示数值与效果 */
+    const modeFx=(j.effects&&typeof j.effects==='object'&&!Array.isArray(j.effects))?j.effects:{};
+    box=formMode.map(function(k){
+      const s4=st[k]||{};
+      const line=['range','power','priority','guard'].filter(function(kk){return kk in s4;})
+        .map(function(kk){return (zh?({range:'距',power:'威',priority:'速',guard:'韧'}[kk]||kk):kk.toUpperCase())+' '+String(s4[kk]);}).join(' · ');
+      const ef=Array.isArray(modeFx[k])?modeFx[k]:[];
+      return '<div class="eff"><div class="tm">'+esc(zh?(FORM_MODE_ZH[k]||k):k)+'</div>'
+        +(line?'<div class="tx">'+esc(line)+'</div>':'')
+        +effBlock({effects:ef},terms,{mark:zh,prefix:'effects.'+k,emo:emo})+'</div>';
+    }).join('');
+  }
   else { box=effBlock(j,terms,{mark:zh,prefix:'effects',emo:emo}); if(!box) box=j.flavor?('<div class="flavor"'+(zh?' data-edit-key="flavor"':'')+'>'+rt(j.flavor,terms)+'</div>'):'<div class="flavor">\u2014</div>'; }
   const nameSpan='<span class="card-name"'+(zh&&j.name_zh?' data-edit-key="name_zh"':'')+'>'+rt(name,terms)+(enName?'<span class="en">'+esc(enName)+'</span>':'')+'</span>';
   let idrow;
@@ -2848,6 +2859,24 @@ function fitPsdTitleEn(root){
   });
 }
 
+function statsTableHtml(j, zh, terms){
+  const st=j.stats||{};
+  const modes=(j.category==='Form')?['Transform','Stabilize','Exceed'].filter(function(k){return st[k]&&typeof st[k]==='object';}):[];
+  if(modes.length){
+    const lab=zh?{range:'距离',power:'威力',priority:'速度',guard:'韧性'}:{range:'RANGE',power:'POWER',priority:'PRIORITY',guard:'GUARD'};
+    return '<table class="kv">'+modes.map(function(k){
+      const s4=st[k]||{};
+      const txt=['range','power','priority','guard'].filter(function(kk){return kk in s4;})
+        .map(function(kk){return lab[kk]+' '+rt(String(s4[kk]),terms);}).join('　');
+      return '<tr><td>'+esc(zh?(FORM_MODE_ZH[k]||k):k)+'</td><td>'+txt+'</td></tr>';
+    }).join('')+'</table>';
+  }
+  return '<table class="kv">'+Object.entries(st).map(function(pair){
+    const v=pair[1];
+    return '<tr><td>'+esc(pair[0])+'</td><td>'+rt(typeof v==='object'?JSON.stringify(v):String(v),terms)+'</td></tr>';
+  }).join('')+'</table>';
+}
+
 function detail(r) {
   try{ window.__curId = String((r&&r.j&&r.j.id)||''); }catch(e){}
   const j = r.j;
@@ -2878,7 +2907,7 @@ function detail(r) {
         return '<span class="pill">' + esc(txt) + '</span>';
       }).join('') + '</div>'
     + (kv.length ? '<table class="kv">' + kv.map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
-    + (j.stats && Object.keys(j.stats).length ? '<table class="kv">' + Object.entries(j.stats).map(([k, v]) => '<tr><td>' + esc(k) + '</td><td>' + rt(v, terms) + '</td></tr>').join('') + '</table>' : '')
+    + (j.stats && Object.keys(j.stats).length ? statsTableHtml(j, r.t !== 'en', terms) : '')
     + effBlock(j, terms, {mark: r.t === 'zh', prefix: 'effects', emo: EMO && r.t === 'zh' && !EDIT})
     + peers.map(p => '<div class="cmp"><b>' + esc(p.t) + '</b> ' + esc(p.j.name_zh || p.j.name || '') + ' <span style="opacity:.6">' + esc(p.p) + '</span>'
         + (p.j.flavor ? '<div style="margin-top:4px">' + rt(p.j.flavor, terms) + '</div>' : '')
