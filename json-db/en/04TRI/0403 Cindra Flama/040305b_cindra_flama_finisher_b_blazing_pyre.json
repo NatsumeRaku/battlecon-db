@@ -1,23 +1,24 @@
 {
  "id": "040305b",
- "name": "STORM REKINDLED",
+ "name": "BLAZING PYRE",
  "category": "Finisher",
  "series": "TRI",
  "series_full": "Trials of Indines",
  "crest": "<gray-star8>",
  "stats": {
-  "range": "N/A",
-  "power": "N/A",
-  "priority": "+2",
-  "guard": "N/A"
+  "range": "2~3",
+  "power": 4,
+  "priority": "5<initiative>",
+  "guard": 0
  },
  "effects": [
   {
    "eid": "ecf7d85",
-   "timing": "",
+   "timing": "After",
+   "duration": "instant",
    "condition": "",
-   "effect": "+2 Priority and Armor 2 next beat",
-   "text": "<i-sb>+2 Priority</i-sb> and <b>Armor 2</b> next beat."
+   "effect": "Regain 4 life",
+   "text": "<bl-b>After:</bl-b> Regain 4 life."
   }
  ],
  "linked": {

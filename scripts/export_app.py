@@ -107,7 +107,11 @@ def crest_key(value):
 
 
 def base_color_of(rid: str, category: str):
-    """Base / Unique Base colour. Unique Bases are null unless Gar's coloured six."""
+    """Base / Unique Base colour.
+
+    Unique Bases are gray by default. Gar's six non-Path bases are coloured;
+    her Path (021310) stays null because her UA explicitly exempts it.
+    """
     if category == 'Base':
         # All shared base sets are six cards in red→purple order (0003xx01..06).
         try:
@@ -118,7 +122,12 @@ def base_color_of(rid: str, category: str):
             return BASE_COLOR_ORDER[index]
         return None
     if category == 'Unique Base':
-        return GAR_UNIQUE_BASE_COLORS.get(rid, None)
+        if rid in GAR_UNIQUE_BASE_COLORS:
+            return GAR_UNIQUE_BASE_COLORS[rid]
+        if rid == '021310':
+            # Path is exempt from Gar's "compare colour instead" UA.
+            return None
+        return 'gray'
     return None
 
 
@@ -416,8 +425,16 @@ def validate(payload):
                 errors.append('card %s baseColor=%r' % (cid, card.get('baseColor')))
             if category == 'Base' and card.get('baseColor') not in BASE_COLOR_ORDER:
                 errors.append('card %s Base baseColor must be one of six' % cid)
-            if category == 'Unique Base' and card.get('crest') == '<gray-moon>' and card.get('baseColor') is not None:
-                errors.append('card %s gray-moon Unique Base must be null' % cid)
+            if category == 'Unique Base':
+                expected = GAR_UNIQUE_BASE_COLORS.get(cid)
+                if cid == '021310':
+                    if card.get('baseColor') is not None:
+                        errors.append('card %s Path Unique Base must be null' % cid)
+                elif expected is not None:
+                    if card.get('baseColor') != expected:
+                        errors.append('card %s Gar Unique Base baseColor must be %s' % (cid, expected))
+                elif card.get('baseColor') != 'gray':
+                    errors.append('card %s gray-moon Unique Base must be gray' % cid)
         for eff in card.get('effects') or []:
             if not isinstance(eff.get('optional'), bool):
                 errors.append('card %s effect optional not bool' % cid)

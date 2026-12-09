@@ -1,25 +1,26 @@
 {
  "id": "040305b",
- "name": "STORM REKINDLED",
- "name_zh": "风暴重燃",
+ "name": "BLAZING PYRE",
+ "name_zh": "炽焰火葬",
  "category": "Finisher",
  "series": "TRI",
  "series_full": "Trials of Indines",
  "series_full_zh": "因甸斯的试炼",
  "crest": "<gray-star8>",
  "stats": {
-  "range": "N/A",
-  "power": "N/A",
-  "priority": "+2",
-  "guard": "N/A"
+  "range": "2~3",
+  "power": 4,
+  "priority": "5<initiative>",
+  "guard": 0
  },
  "effects": [
   {
    "eid": "ecf7d85",
-   "timing": "",
+   "timing": "After",
+   "duration": "instant",
    "condition": "",
-   "effect": "+2 Priority and Armor 2 next beat",
-   "text": "下回合<i-sb>+2 速度</i-sb>与<b>护甲 2</b>。"
+   "effect": "Regain 4 life",
+   "text": "<bl-b>后置：</bl-b>回复 4 点生命。"
   }
  ],
  "linked": {
