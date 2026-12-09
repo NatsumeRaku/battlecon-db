@@ -44,7 +44,8 @@
 ## 6. APP 导出层（阶段 B）
 
 - `python scripts/export_app.py --check` → exit 0；全量按 id 合并 en/zh 后：**117 位斗士、1681 张卡、2266 条 effect，约 1.73 MB**（写入 `docs/app-export.json`）。
-- 共享文件已生成：`D:\BattleConProject\_shared\battlecon\app-export.json`，当前是 **0202/0206 试点：2 斗士 + 5 卡**；App `npm run import` 实测 **Merged 7 entries，0 warnings**。
+- 共享文件 `D:\BattleConProject\_shared\battlecon\app-export.json` 已切 **全量**：117 斗士、1681 卡；App `npm run import` 实测 merged 33 条、5 条 base-effect 警告（全量扩展中）。
+- 卡图路径：顶层 `assetRoot` + `cards[].images.art/thumb`（相对 `assetRoot` 的 `tts_card/cards/sliced_by_code/...`）；无图卡为空对象。
 - 线上地址：<https://natsumeraku.github.io/battlecon-db/app-export.json>（`schemaVersion=1`，CI 的 `docs/app-export.json` 为全量）。
 - 契约已按 `_shared/battlecon/app-export.schema.json`：`fighters`/`cards` 是 **以 id 为键的对象**；`shortName` / `nameAliases` / `text` / `effect` 是 `{zh,en}`；`effects.optional` 恒为布尔。
 - 适配器样例：`handover/app-export.sample.json`（与共享试点相同：0202/0206 + 000401/020204/020204b/020604/020604b）。

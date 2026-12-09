@@ -26,7 +26,9 @@ import sys
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WORKSPACE = os.path.dirname(ROOT)
 DB = os.path.join(ROOT, 'json-db')
+TTS = os.path.join(WORKSPACE, 'tts_card', 'cards', 'sliced_by_code')
 TREES = ('en', 'zh', 'zh-diy')
 STATUS = os.path.join(ROOT, 'convention', '斗士核验状态.json')
 ALIASES = os.path.join(ROOT, 'convention', 'app_aliases.json')
@@ -60,6 +62,15 @@ def crest_key(value):
 
 def loc(zh, en):
     return {'zh': zh or '', 'en': en or ''}
+
+
+def find_card_image(rid: str) -> str:
+    """返回相对工作区根（assetRoot）的 TTS 卡图路径。"""
+    for ext in ('jpg', 'png', 'webp'):
+        hits = glob.glob(os.path.join(TTS, '**', f'{rid}_*.{ext}'), recursive=True)
+        if hits:
+            return os.path.relpath(sorted(hits)[0], WORKSPACE).replace('\\', '/')
+    return ''
 
 
 def load_verified() -> set[str]:
@@ -327,6 +338,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
         counts['effects'] += len(effects)
         eids = [e['eid'] for e in effects if e.get('eid')]
         counts['duplicateEidsInCard'] += len(eids) - len(set(eids))
+        art = find_card_image(rid)
         card = {
             'id': rid,
             'name': loc(base.get('name_zh'), base.get('name')),
@@ -339,7 +351,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
             'crestKey': crest_key(base.get('crest')),
             'stats': base.get('stats'),
             'source': base.get('source', ''),
-            'images': {},
+            'images': ({'art': art, 'thumb': art} if art else {}),
             'keywords': [],
             'effects': effects,
             'trees': sorted(docs),
@@ -352,6 +364,7 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
         'generatedAt': datetime.now(timezone.utc).isoformat(),
         'source': 'json-db',
         'sourceHash': source_hash(),
+        'assetRoot': WORKSPACE.replace('\\', '/'),
         'eidNote': 'eid 是 timing|effect 的短哈希，跨卡可重复；effectUid 为 card_id:eid 唯一键。',
         'counts': counts,
         'fighters': fighters,
@@ -390,9 +403,9 @@ def main():
     parser.add_argument('--out', default=None)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--sample', action='store_true')
-    parser.add_argument('--shared', action='store_true', help='写到 _shared/battlecon/app-export.json（默认只写 0202/0206 试点）')
+    parser.add_argument('--shared', action='store_true', help='写到 _shared/battlecon/app-export.json（默认全量）')
     parser.add_argument('--pilot', action='store_true', help='只导出 0202/0206 试点')
-    parser.add_argument('--full', action='store_true', help='--shared 时写全量，而不是试点')
+    parser.add_argument('--full', action='store_true', help='兼容旧参数；--shared 现在默认全量')
     args = parser.parse_args()
     if args.out:
         out = args.out
@@ -400,7 +413,7 @@ def main():
         out = SHARED_OUT
     else:
         out = SAMPLE_OUT if args.sample else DEFAULT_OUT
-    pilot = args.pilot or (args.shared and not args.full)
+    pilot = args.pilot or args.sample
     payload = export(out, args.check, args.sample, pilot)
     counts = payload['counts']
     errors = payload.get('_errors') or []
