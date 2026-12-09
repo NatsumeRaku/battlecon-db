@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Stims are inactive",
-   "text": "<b>Setup:</b> All Stims are inactive."
+   "text": "<b>Setup:</b> All <i-sb>Stims</i-sb> are inactive."
   },
   {
    "eid": "e91dead",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Stim. Perform the Rush trigger on that Stim",
-   "text": "<o-b>Limited Ante:</o-b> Activate a Stim. Perform the Rush trigger on that Stim.",
+   "text": "<o-b>Limited Ante:</o-b> Activate a <i-sb>Stim</i-sb>. Perform the <i-sb>Rush</i-sb> trigger on that <i-sb>Stim</i-sb>.",
    "background": "Orange Bar"
   },
   {
@@ -26,7 +26,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Perform the Sustain trigger on each active Stim",
-   "text": "<g-b>End:</g-b> Perform the Sustain trigger on each active Stim."
+   "text": "<g-b>End:</g-b> Perform the <i-sb>Sustain</i-sb> trigger on each active <i-sb>Stim</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

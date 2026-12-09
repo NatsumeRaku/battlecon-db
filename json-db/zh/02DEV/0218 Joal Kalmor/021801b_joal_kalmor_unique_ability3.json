@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All of your Unique Bases. Select 7 Bases to form your initial hand. The remaining Bases are put into your Stockpile",
-   "text": "<b>初始设置：</b>你拥有所有独有招式。选择 7 张招式组成初始手牌。其余招式放入你的储备区。"
+   "text": "<b>初始设置：</b>你拥有所有独有招式。选择 7 张招式组成初始手牌。其余招式放入你的<i-sb>储备区</i-sb>。"
   },
   {
    "eid": "ec0d233",
    "timing": "Ongoing",
    "condition": "",
    "effect": "Stockpile: This is a separate zone which contains Bases that Joal may gain access to throughout the game. The Stockpile can be checked by any player at any time. Cards in the Stockpile are not in Joal's Hand nor Discard Piles",
-   "text": "储备区：这是一个独立区域，存放乔尔在游戏中可获取的招式。任何玩家可在任意时刻查看储备区。储备区中的卡既不在乔尔的手牌中，也不在弃牌堆中。"
+   "text": "<i-sb>储备区</i-sb>：这是一个独立区域，存放乔尔在游戏中可获取的招式。任何玩家可在任意时刻查看<i-sb>储备区</i-sb>。<i-sb>储备区</i-sb>中的卡既不在乔尔的手牌中，也不在弃牌堆中。"
   }
  ],
  "source": "Official Card (Scan)"

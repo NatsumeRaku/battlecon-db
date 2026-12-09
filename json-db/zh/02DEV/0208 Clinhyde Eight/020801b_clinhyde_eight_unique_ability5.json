@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Stims are inactive",
-   "text": "<b>初始设置：</b>所有刺激剂处于失效状态。"
+   "text": "<b>初始设置：</b>所有<i-sb>刺激剂</i-sb>处于失效状态。"
   },
   {
    "eid": "e91dead",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Stim. Perform the Rush trigger on that Stim",
-   "text": "<o-b>限定投注：</o-b>激活 1 种刺激剂。执行该刺激剂的充能触发。",
+   "text": "<o-b>限定投注：</o-b>激活 1 种<i-sb>刺激剂</i-sb>。执行该<i-sb>刺激剂</i-sb>的<i-sb>充能</i-sb>触发。",
    "background": "Orange Bar"
   },
   {
@@ -28,7 +28,7 @@
    "timing": "End",
    "condition": "",
    "effect": "Perform the Sustain trigger on each active Stim",
-   "text": "<g-b>结束：</g-b>对每种生效的刺激剂执行其维持触发。"
+   "text": "<g-b>结束：</g-b>对每种生效的<i-sb>刺激剂</i-sb>执行其<i-sb>维持</i-sb>触发。"
   }
  ],
  "source": "Official Card (Scan)"

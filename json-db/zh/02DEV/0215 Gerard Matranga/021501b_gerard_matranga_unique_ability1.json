@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "3 Gold. Deplete all remaining Gold. All Mercenaries are inactive",
-   "text": "<b>初始设置：</b>你拥有<i-sb>3 金币</i-sb>。消耗其余所有<i-sb>金币</i-sb>。所有佣兵处于失效状态。"
+   "text": "<b>初始设置：</b>你拥有<i-sb>3 金币</i-sb>。消耗其余所有<i-sb>金币</i-sb>。所有<i-sb>佣兵</i-sb>处于失效状态。"
   },
   {
    "eid": "e9229f7",
    "timing": "Ante",
    "condition": "",
    "effect": "Spend Gold equal to a Mercenary's Gold Cost to activate it",
-   "text": "<o-b>投注：</o-b>支付等于某佣兵<i-sb>金币</i-sb>费用的<i-sb>金币</i-sb>来激活它。",
+   "text": "<o-b>投注：</o-b>支付等于某<i-sb>佣兵</i-sb><i-sb>金币费用</i-sb>的<i-sb>金币</i-sb>来激活它。",
    "background": "Orange Bar"
   },
   {

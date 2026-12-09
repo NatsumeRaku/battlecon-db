@@ -11,14 +11,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Modules are inactive",
-   "text": "<b>Setup:</b> All Modules are inactive."
+   "text": "<b>Setup:</b> All <i-sb>Modules</i-sb> are inactive."
   },
   {
    "eid": "e1221a6",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Module",
-   "text": "<o-b>Limited Ante:</o-b> Activate a Module.",
+   "text": "<o-b>Limited Ante:</o-b> Activate a <i-sb>Module</i-sb>.",
    "background": "Orange Bar"
   },
   {
@@ -26,7 +26,7 @@
    "timing": "When",
    "condition": "you are stunned",
    "effect": "Trash all active Modules",
-   "text": "<p-b>When</p-b> you are stunned, trash all active Modules.",
+   "text": "<p-b>When</p-b> you are stunned, trash all active <i-sb>Modules</i-sb>.",
    "background": "Gray Bar"
   }
  ],

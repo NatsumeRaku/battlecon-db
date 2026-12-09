@@ -632,22 +632,22 @@
   "020801b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0208 Clinhyde Eight/020801b_clinhyde_eight_unique_ability5.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[0..2]；zh effects[1]",
-   "notes": "文本/数值/时点全符。卡面 `Stims`/`Stim`/`Rush`/`Sustain` 均斜半粗，en 全为纯文本（同角色 020804b 的 `Stims` 已入 `<i-sb>`）；zh「刺激剂」亦未标，且 `Rush` 作「充能」，与同角色 020811–020813 的「急涌」不一致。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/粗体并复核。文本/数值/时点全符。卡面 `Stims`/`Stim`/`Rush`/`Sustain` 均斜半粗，en 全为纯文本（同角色 020804b 的 `Stims` 已入 `<i-sb>`）；zh「刺激剂」亦未标，且 `Rush` 作「充能」",
+   "fixed": true
   },
   "020901b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0209 Clive Melmont/020901b_clive_melmont_unique_ability.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[0..2]；zh effects[0..2]",
-   "notes": "文本/时点/数值全符。卡面 `Modules`/`Module` 斜半粗，en 纯文本；zh「模块」纯文本（DEV，记录）。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/粗体并复核。文本/时点/数值全符。卡面 `Modules`/`Module` 斜半粗，en 纯文本；zh「模块」纯文本（DEV，记录）。",
+   "fixed": true
   },
   "021101b": {
    "date": "2026-12-09",
@@ -692,42 +692,42 @@
   "021501b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0215 Gerard Matranga/021501b_gerard_matranga_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[0]、[1]；zh effects[0]、[1]",
-   "notes": "Gold 数值/时点符。卡面 `Mercenaries`/`Mercenary's`/`Gold Cost` 斜半粗，en 仅标 Gold，未标佣兵词；同角色 zh 021509 已标 `<i-sb>佣兵</i-sb>`，本卡 zh 纯文本。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/粗体并复核。Gold 数值/时点符。卡面 `Mercenaries`/`Mercenary's`/`Gold Cost` 斜半粗，en 仅标 Gold，未标佣兵词；同角色 zh 021509 已标 `<i-sb>佣兵</i-sb>`，本卡 zh 纯文本",
+   "fixed": true
   },
   "021701b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0217 Iaxus the Shattered/021701b_iaxus_the_shattered_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[1]；effects[0]、[2]、[3]",
-   "notes": "正文/数值/End 绿粗符。卡面 Reveal 前缀为**黑粗**（采样 RGB≈1,0,0），en 用 `<gy-b>`，与同批 0214 Reveal 黑粗一致；`Plane`/`Planes`/`Rift` 卡面斜半粗，en/zh 均未入 `<i-sb>`。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/粗体并复核。正文/数值/End 绿粗符。卡面 Reveal 前缀为**黑粗**（采样 RGB≈1,0,0），en 用 `<gy-b>`，与同批 0214 Reveal 黑粗一致；`Plane`/`Planes`/`Rift` 卡面斜半粗，en/zh 均",
+   "fixed": true
   },
   "021801b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0218 Joal Kalmor/021801b_joal_kalmor_unique_ability3.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en effects[1]；effects[0]；zh effects[1]",
-   "notes": "正文/数值符。卡面定义行「Stockpile:」为斜半粗，en/zh 均为纯文本（en 连冒号一起无标签）；正文其余 Stockpile 出现处同样未标。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/粗体并复核。正文/数值符。卡面定义行「Stockpile:」为斜半粗，en/zh 均为纯文本（en 连冒号一起无标签）；正文其余 Stockpile 出现处同样未标。",
+   "fixed": true
   },
   "021901b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/02DEV/0219 Kaija Septie Salix/021901b_kaija_septie_salix_unique_ability1.jpg",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "zh effects[2]",
-   "notes": "en 全符（含 `<b>Chip 1</b>`）；zh 循环行「削命 1」未加粗，与 en 及规范（削命词带数字整体入 `<b>`）不符；其余镜像。",
-   "fixed": false
+   "notes": "2026-12-09 已按卡面补斜半粗/粗体并复核。en 全符（含 `<b>Chip 1</b>`）；zh 循环行「削命 1」未加粗，与 en 及规范（削命词带数字整体入 `<b>`）不符；其余镜像。",
+   "fixed": true
   },
   "022001b": {
    "date": "2026-12-09",

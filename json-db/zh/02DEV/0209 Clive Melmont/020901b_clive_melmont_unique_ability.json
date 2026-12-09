@@ -13,14 +13,14 @@
    "timing": "Setup",
    "condition": "",
    "effect": "All Modules are inactive",
-   "text": "<b>初始设置：</b>所有模块处于失效状态。"
+   "text": "<b>初始设置：</b>所有<i-sb>模块</i-sb>处于失效状态。"
   },
   {
    "eid": "e1221a6",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Activate a Module",
-   "text": "<o-b>限定投注：</o-b>激活 1 个模块。",
+   "text": "<o-b>限定投注：</o-b>激活 1 个<i-sb>模块</i-sb>。",
    "background": "Orange Bar"
   },
   {
@@ -28,7 +28,7 @@
    "timing": "When",
    "condition": "你被眩晕",
    "effect": "Trash all active Modules",
-   "text": "<p-b>当</p-b>你被眩晕时，移除所有生效的模块。",
+   "text": "<p-b>当</p-b>你被眩晕时，移除所有生效的<i-sb>模块</i-sb>。",
    "background": "Gray Bar"
   }
  ],
