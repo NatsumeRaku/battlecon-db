@@ -95,7 +95,7 @@ FB_KEYS = ('id', 'name', 'name_zh', 'full_name', 'full_name_zh', 'title', 'title
            'fighting_styles', 'special_mechanic', 'special_mechanic_zh',
            'unique_ability', 'unique_ability_zh')
 CB_KEYS = ('id', 'category', 'category_zh', 'name', 'name_zh', 'crest', 'kind', 'shape', 'stats',
-           'level', 'level_zh')
+           'level', 'level_zh', 'effects', 'flavor', 'flavor_zh')
 
 
 def slim(j, keys):

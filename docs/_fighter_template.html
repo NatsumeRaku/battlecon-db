@@ -52,9 +52,30 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 .zh .sub.standup-label{font-family:'BC SourceSerifCN','Songti SC',serif;letter-spacing:.04em}
 .sub:first-of-type{margin-top:0}
 .items{display:flex;flex-wrap:wrap;gap:8px}
-.item{flex:1 1 236px;max-width:100%;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;color:inherit;text-decoration:none}
+.item{flex:1 1 236px;max-width:100%;display:flex;flex-direction:row;align-items:flex-start;gap:10px;border:1px solid var(--line);border-radius:8px;background:#12161d;padding:8px 10px;color:inherit;text-decoration:none}
 .item:hover{border-color:var(--acc);background:#19212d}
+.item .imain{display:flex;flex-direction:column;gap:6px;flex:1 1 100%;min-width:0}
 .item .tr{display:flex;align-items:center;gap:7px;min-width:0}
+.item.has-ct{flex:1 1 100%}
+.item.has-ct .imain{flex:1 1 44%}
+.item .ct{display:none;flex:1 1 56%;min-width:0;border:0;background:transparent;padding:0 2px;
+  font-size:0.8125rem;line-height:1.65;color:#c9d4e3;
+  overflow-wrap:anywhere;word-break:break-word}
+.item.has-ct .ct{display:block}
+.item .ct .t-gy{color:#9aa4b2;font-weight:700}
+.item .ct .t-p{color:#b07bff;font-weight:700}
+.item .ct .t-bl{color:#54aef5;font-weight:700}
+.item .ct .t-r{color:#e8483c;font-weight:700}
+.item .ct .t-o{color:#ff9d4d;font-weight:700}
+.item .ct .t-g{color:#3bbd57;font-weight:700}
+.item .ct .t-b{font-weight:700}
+.item .ct .t-i{font-style:italic}
+.item .ct .t-sb{font-weight:600;font-style:italic}
+.item .ct .t-sbw{font-weight:600;font-style:italic}
+.item .ct .t-bi{font-weight:700;font-style:italic}
+.item .ct .t-s{text-decoration:line-through}
+.item .ct .t-song{font-family:'BC SourceSerifCN','Songti SC',serif}
+.item .ct .t-graybg{background:rgba(255,255,255,.08);padding:0 2px;border-radius:2px}
 .item .cr{font-size:1.1875rem;line-height:1;flex:none;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .item .cr.mir{transform:scaleX(-1);margin-left:auto}
 .item .nm{font-size:1.0625rem;font-weight:700;line-height:1.28;word-break:break-word;min-width:0}
@@ -118,6 +139,7 @@ main{max-width:1500px;margin:0 auto;padding:16px 16px 52px}
 [data-theme="light"] .blk{background:#fff}
 [data-theme="light"] .item{background:#fff}
 [data-theme="light"] .item:hover{background:#f2f6fc}
+[data-theme="light"] .item .ct{color:#475467}
 [data-theme="light"] .blk>h2 .cnt,[data-theme="light"] .sub{color:#667085}
 [data-theme="light"] .tbt,[data-theme="light"] .intro{color:#475467}
 [data-theme="light"] .empty{color:#98a2b3}
@@ -205,6 +227,43 @@ function statsHtml(st){
   }
   return h;
 }
+/* 卡面文本：与卡库页同一套富文本标签；只保留本页需要的粗体/斜体/时点色 */
+const RT={'gy-b':'t-gy','p-b':'t-p','bl-b':'t-bl','r-b':'t-r','o-b':'t-o','g-b':'t-g',
+  'b':'t-b','i':'t-i','sb':'t-sbw','i-sb':'t-sb','b-i':'t-bi','s':'t-s',
+  'simsun':'t-song','song':'t-song','gray-bg':'t-graybg'};
+function richText(s){
+  s=String(s==null?'':s);
+  var out='',open=[],re=/<(\/?)([a-z0-9-]+)>/g,i=0,m;
+  while((m=re.exec(s))){
+    out+=esc(s.slice(i,m.index));
+    var close=m[1]==='/',n=m[2];
+    if(RT[n]){
+      if(close){out+='</span>';var p=open.lastIndexOf(n);if(p>=0)open.splice(p,1);}
+      else{out+='<span class="'+RT[n]+'">';open.push(n);}
+    }else if(n==='br') out+='<br>';
+    else if(SYM[n]) out+='<span class="sym">'+SYM[n]+'</span>';
+    else out+=esc(m[0]);
+    i=re.lastIndex;
+  }
+  out+=esc(s.slice(i));
+  for(var k=open.length-1;k>=0;k--) out+='</span>';
+  return out;
+}
+function cardText(j){
+  var arr=j.effects, seen={}, out=[];
+  if(typeof arr==='string') arr=[{text:arr,effect:arr}];
+  if(!Array.isArray(arr)) arr=[];
+  for(var i=0;i<arr.length;i++){
+    var e=arr[i]||{}, t=String((e.text||e.effect)||'').trim();
+    if(t&&!seen[t]){seen[t]=1;out.push(t);}
+  }
+  if(!out.length){
+    var f=ZH?(j.flavor_zh||j.flavor):(j.flavor||j.flavor_zh);
+    if(f&&typeof f==='object') f=f.zh||f.en||'';
+    if(f) out.push(String(f));
+  }
+  return out.length?richText(out.join('<br>')):'';
+}
 function ncChip(j){
   var shape=String(j.shape||'').toLowerCase();
   var cls=shape==='round'?'round':(shape==='pentagon'?'pentagon':'square');
@@ -225,9 +284,13 @@ function item(j){
   var en=nm2(j);
   var sv=statsHtml(j.stats);
   var tag=catLabel(cat)+(j.kind&&cat==='Noncard Component'?' · '+j.kind:'');
-  return '<a class="item c-'+cat.replace(/\s+/g,'-')+'" data-nid="'+esc(j.id)+'" href="'+go(j.id)+'" title="'+esc('在卡库中打开 '+nm(j))+'">'
+  var ct=cardText(j);
+  return '<a class="item c-'+cat.replace(/\s+/g,'-')+(ct?' has-ct':'')+'" data-nid="'+esc(j.id)+'" href="'+go(j.id)+'" title="'+esc('在卡库中打开 '+nm(j))+'">'
+    +'<span class="imain">'
     +'<span class="tr">'+cr+'<span class="nm">'+esc(nm(j))+(en?'<span class="en">'+esc(en)+'</span>':'')+'</span>'+mir+'</span>'
     +'<span class="bd">'+(sv||'')+'<span class="tag">'+esc(tag)+'</span></span>'
+    +'</span>'
+    +(ct?'<span class="ct">'+ct+'</span>':'')
     +'</a>';
 }
 function items(arr){
