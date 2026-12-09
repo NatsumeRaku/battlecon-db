@@ -1,0 +1,21 @@
+{
+ "id": "060100",
+ "name": "Borneo",
+ "category": "Tuckbox",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
+ "fighter": "Borneo",
+ "title": "TEAM MASCOT",
+ "level": "Novice",
+ "archetype": "Brawler",
+ "intro": [
+  "Borneo has a unique set of Bases he uses in-",
+  "stead of the normal Bases. He may be pathetically",
+  "weak overall, but his sheer number of options and",
+  "determination should be more than enough to at",
+  "least let you think about possibly winning!"
+ ],
+ "quote_on_box": "\"Bwak!\"",
+ "kit_content": [],
+ "source": "Official Card (Scan)"
+}

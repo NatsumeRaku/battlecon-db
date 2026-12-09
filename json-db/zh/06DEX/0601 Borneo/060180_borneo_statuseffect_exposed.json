@@ -1,0 +1,24 @@
+{
+ "id": "060180",
+ "name": "Exposed",
+ "name_zh": "暴露",
+ "category": "Status Effect",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
+ "series_full_zh": "因甸斯的毁灭扩展",
+ "origin_crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "eid": "9b3fe2f",
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, the Opponent is Vulnerable",
+   "text": "<i>（下回合，对手处于易伤状态。）</i>"
+  }
+ ],
+ "source": "Official Card (Scan)",
+ "produced_by": "060105",
+ "target": "opponent",
+ "duration": "next_beat"
+}

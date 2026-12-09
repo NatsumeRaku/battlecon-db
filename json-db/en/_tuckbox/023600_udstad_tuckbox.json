@@ -1,0 +1,23 @@
+{
+ "id": "023600",
+ "name": "Udstad",
+ "category": "Tuckbox",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "fighter": "Udstad",
+ "title": "DRAGONSLAYER",
+ "archetype": "Defensive Slugger",
+ "intro": [
+  "Udstad's Unique Ability simply removes the",
+  "ability to use the Dodge Base from the game. This",
+  "forces opponents to fight him head-on. With his",
+  "suite of powerful defensive tools, he can take a lot",
+  "of hits then pay them back with interest.",
+  "Use your highly defensive attacks to surprise",
+  "your opponents and make them regret attacking",
+  "you in the first place!"
+ ],
+ "quote_on_box": "\"Why do the bad guys get all the fun of being final bosses?\"",
+ "kit_content": [],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "060180",
+ "name": "Exposed",
+ "category": "Status Effect",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
+ "origin_crest": "<gray-moon>",
+ "stats": {},
+ "effects": [
+  {
+   "eid": "9b3fe2f",
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, the Opponent is Vulnerable",
+   "text": "<i>(Next beat, the Opponent is Vulnerable.)</i>"
+  }
+ ],
+ "source": "Official Card (Scan)",
+ "produced_by": "060105",
+ "target": "opponent",
+ "duration": "next_beat"
+}

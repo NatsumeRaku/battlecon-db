@@ -1,0 +1,25 @@
+{
+ "id": "021600",
+ "name": "Havoc",
+ "category": "Tuckbox",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "fighter": "Havoc",
+ "title": "THE PRIMORDIAL ELEMENTAL",
+ "archetype": "Tactical Tinkerer",
+ "intro": [
+  "Rather than setting Foundations onto a series",
+  "of Platforms, Havoc instead sets his Platforms",
+  "face-down, making him less predictable than oth-",
+  "er bosses. When he needs to attack, he attaches a",
+  "Foundation from his hand to it by spending Force.",
+  "This gives him a lot of ways to choose attacks and",
+  "dictate the pace of the fight, if he has Force to",
+  "spend.",
+  "Manage your Force wisely and pick the right",
+  "attacks to counter your opponents' intentions!"
+ ],
+ "quote_on_box": "\"Devastation...\"",
+ "kit_content": [],
+ "source": "Official Card (Scan)"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "021000",
+ "name": "Dragon Burman",
+ "category": "Tuckbox",
+ "series": "DEV",
+ "series_full": "Devastation of Indines",
+ "fighter": "Dragon Burman",
+ "title": "HE WHO TESTS HEROES",
+ "archetype": "Heavy Mage",
+ "intro": [
+  "Burman is a massive, unmovable dragon that",
+  "slowly closes in on his opponents and limits their",
+  "space to move. The only way he can be stopped",
+  "is by breaking his unique Pressure Foundation,",
+  "which is quite difficult thanks to Burman's many",
+  "break triggers that punish opponents for focusing",
+  "on the wrong attack.",
+  "Use strategy, wit and cunning to protect your",
+  "Pressure Foundation and test those heroes!"
+ ],
+ "quote_on_box": "\"I must test your strength to see if you're worthy to fight the Dragon Queen.\"",
+ "kit_content": [],
+ "source": "Official Card (Scan)"
+}

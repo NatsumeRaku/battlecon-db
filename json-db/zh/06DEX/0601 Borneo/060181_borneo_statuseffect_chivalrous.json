@@ -1,0 +1,27 @@
+{
+ "id": "060181",
+ "name": "Chivalrous",
+ "name_zh": "侠义",
+ "category": "Status Effect",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
+ "series_full_zh": "因甸斯的毁灭扩展",
+ "origin_crest": "<gray-moon>",
+ "stats": {
+  "power": "+1",
+  "priority": "+1"
+ },
+ "effects": [
+  {
+   "eid": "3501b21",
+   "timing": "",
+   "condition": "",
+   "effect": "Next beat, the Opponent has +1 Power and +1 Priority",
+   "text": "<i>（下回合，对手获得 <i-sb>+1 威力</i-sb> 和 <i-sb>+1 速度</i-sb>。）</i>"
+  }
+ ],
+ "source": "Official Card (Scan)",
+ "produced_by": "060107",
+ "target": "opponent",
+ "duration": "next_beat"
+}

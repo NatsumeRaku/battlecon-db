@@ -1,0 +1,21 @@
+{
+ "id": "060200",
+ "name": "Juto",
+ "category": "Tuckbox",
+ "series": "DEX",
+ "series_full": "Devastation Expansion",
+ "fighter": "Juto",
+ "title": "TEAM MASCOT",
+ "level": "Novice",
+ "archetype": "Brawler",
+ "intro": [
+  "Juto has a unique set of Bases he uses instead",
+  "of the normal Bases. He may not have the stats to",
+  "go toe-to-toe with other fighters, but he has many",
+  "more options than they do! Use your Bases to be as",
+  "unpredictable as possible and you might win!"
+ ],
+ "quote_on_box": "\"Grut!\"",
+ "kit_content": [],
+ "source": "Official Card (Scan)"
+}
