@@ -7,6 +7,7 @@
  "series_full": "Devastation of Indines",
  "series_full_zh": "因甸斯的毁灭",
  "mechanic_summary": "Pendros has 4 distinct Environment Markers which he places face-down. These are turned face-up during the Reveal Step, and then carried out during the next Reveal step.",
+ "mechanic_summary_zh": "潘卓罗斯拥有 4 个不同的环境标记物，将它们面朝下放置。它们会在展示步骤中翻到面朝上，然后在下一个展示步骤中执行。",
  "effects": [
   {
    "timing": "",
@@ -38,6 +39,5 @@
    "optional": true
   }
  ],
- "mechanic_summary_zh": "潘卓罗斯拥有 4 个不同的环境标记物，将它们面朝下放置。它们会在展示步骤中翻到面朝上，然后在下一个展示步骤中执行。",
  "source": "Official Card (Scan)"
 }
