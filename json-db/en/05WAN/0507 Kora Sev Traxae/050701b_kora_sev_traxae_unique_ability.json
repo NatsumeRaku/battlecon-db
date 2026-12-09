@@ -15,10 +15,11 @@
   },
   {
    "eid": "e3f3ac8",
-   "timing": "Ongoing",
+   "timing": "Ante (Limited)",
    "condition": "",
    "effect": "[Opponent] Limited Ante: Deplete all Thorns in Kora's supply. Discard a Style (it goes to your discard pile alongside your attack pair during Recycle)",
-   "text": "[Opponent] Limited Ante: Deplete all <i-sb>Thorns</i-sb> in Kora's supply. Discard a Style <i>(it goes to your discard pile alongside your attack pair during Recycle)</i>."
+   "text": "<o-b>[Opponent] Limited Ante:</o-b> Deplete all <i-sb>Thorns</i-sb> in Kora's supply. Discard a Style <i>(it goes to your discard pile alongside your attack pair during Recycle)</i>.",
+   "background": "Orange Bar"
   },
   {
    "eid": "e97a8f1",

@@ -1262,12 +1262,12 @@
   "050701b": {
    "date": "2026-12-09",
    "image": "tts_card/cards/sliced_by_code/05WAN/0507 Kora Sev Traxae/050701b_kora_sev_traxae_unique_ability.png",
-   "verdict": "needs-fix",
+   "verdict": "ok",
    "locked": false,
    "zhStatus": "ok",
    "fields": "en/zh effects[1].text（橙粗前缀）；zh effects[1]/[2]（供给区）",
-   "notes": "卡面 `[Opponent] Limited Ante:` 为橙色粗体（放大取色为橙），DB 无标签；`Style` 卡面正体，不套标签（已放大复核）。该段卡面为橙底，effects[1] 无 `background`。zh「补给区」两处与对照表行212「供给区」冲突。timing 记 `Ongoing`，与同型 050311 的 `Ante (Limited)` 不同，属口径待裁。",
-   "fixed": false
+   "notes": "2026-12-09 按卡图补 [Opponent]/[对手] 橙粗、Orange Bar，timing 统一 Ante (Limited)，zh 补给区→供给区。卡面 `[Opponent] Limited Ante:` 为橙色粗体（放大取色为橙），DB 无标签；`Style` 卡面正体，不套标签（已放大复核）。该段卡面为橙底，effects[1] 无 `background`。zh「补给区」两处与",
+   "fixed": true
   },
   "050801b": {
    "date": "2026-12-09",

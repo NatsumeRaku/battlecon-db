@@ -18,17 +18,18 @@
   },
   {
    "eid": "e3f3ac8",
-   "timing": "Ongoing",
+   "timing": "Ante (Limited)",
    "condition": "",
    "effect": "[Opponent] Limited Ante: Deplete all Thorns in Kora's supply. Discard a Style (it goes to your discard pile alongside your attack pair during Recycle)",
-   "text": "[对手] 限定投注：消耗科拉补给区中的所有<i-sb>毒刺</i-sb>。弃置 1 张风格<i>（循环时它与你的攻击组合一起进入你的弃牌堆）</i>。"
+   "text": "<o-b>[对手] 限定投注：</o-b>消耗科拉供给区中的所有<i-sb>毒刺</i-sb>。弃置 1 张风格<i>（循环时它与你的攻击组合一起进入你的弃牌堆）</i>。",
+   "background": "Orange Bar"
   },
   {
    "eid": "e97a8f1",
    "timing": "Start",
    "condition": "",
    "effect": "Chip 1 per Thorn in your supply",
-   "text": "<g-b>开始：</g-b>你的补给区中每有 1 个<i-sb>毒刺</i-sb>就<b>削命 1</b>。"
+   "text": "<g-b>开始：</g-b>你的供给区中每有 1 个<i-sb>毒刺</i-sb>就<b>削命 1</b>。"
   },
   {
    "eid": "ee370df",
