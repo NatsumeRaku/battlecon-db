@@ -2026,10 +2026,11 @@ function psdStackHtml(r, terms, zh, kind){
       guard:{y:968,left:134,right:1359}
     };
     const stLab=j.stats||{};
+    const labDrop=3.5*15.04*0.6;   /* 标签下移 60% 字高（3.5cqw，卡宽 1504） */
     for(const k of ['range','power','priority','guard']){
       if(!(k in stLab)) continue;
       const b=LABBOX[k], lw=base?430:360, lx=base?b.left:(b.right-360);
-      h+='<div class="sc-txt sc-lab-en" style="left:'+scx(lx)+';top:'+scy(b.y-20)+';width:'+scx(lw)
+      h+='<div class="sc-txt sc-lab-en" style="left:'+scx(lx)+';top:'+scy(b.y-20+labDrop)+';width:'+scx(lw)
         +';height:'+scy(80)+';text-align:'+(base?'left':'right')+'">'+SC_LAB_EN[k]+'</div>';
     }
   }
