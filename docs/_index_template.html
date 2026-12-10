@@ -2091,7 +2091,11 @@ function psdStackHtml(r, terms, zh, kind){
       const effs=(r.j&&r.j.effects)||[];
       if(effs.length){
         const seen=new Set();
-        const lines=effs.map(e=>({t:rt((e&&(e.text||e.effect))||'',terms), bg:String((e&&e.background)||'').toLowerCase()}))
+        const lines=effs.map(e=>{
+          const b=String((e&&e.background)||'').toLowerCase();
+          return {t:rt((e&&(e.text||e.effect))||'',terms),
+                  bg:(b.indexOf('gray')===0?'gray':(b.indexOf('orange')===0?'orange':''))};
+        })
                        .filter(o=>{const k=o.t.replace(/<[^>]+>/g,''); if(!k||seen.has(k)) return false; seen.add(k); return true;});
         const flv=zh?String(r.j&&(r.j.flavor_zh||r.j.flavor)||''):String(r.j&&r.j.flavor||'');
         if(flv){
