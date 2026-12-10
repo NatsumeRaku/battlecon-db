@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "对手前进越过你",
    "effect": "Chip 2",
-   "text": "<p-b>当</p-b>对手前进越过你时，<b>削命 2</b>。"
+   "text": "<p-b>当</p-b>对手前进越过你时，<b>削命 2</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "ed6b2cd",

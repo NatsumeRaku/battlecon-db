@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "the Opponent enters Jager's space",
    "effect": "Chip 2, Armor 1, and stop the Opponent's movement",
-   "text": "When the Opponent enters <i-sb>Jager</i-sb>'s space, <b>Chip 2</b>, <b>Armor 1</b>, and stop the Opponent's movement."
+   "text": "When the Opponent enters <i-sb>Jager</i-sb>'s space, <b>Chip 2</b>, <b>Armor 1</b>, and stop the Opponent's movement.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

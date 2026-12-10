@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "对手进入与你相邻的格",
    "effect": "Chip 2",
-   "text": "每当对手进入与你相邻的格时，<b>削命 2</b>。"
+   "text": "每当对手进入与你相邻的格时，<b>削命 2</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "ee00b5e",

@@ -27,7 +27,8 @@
    "timing": "When",
    "condition": "你被命中",
    "effect": "Regain a Petrify",
-   "text": "<p-b>当</p-b>你受到伤害时， 你被命中时， 回收 1 个 <i><i-sb>晶化</i-sb></i>。"
+   "text": "<p-b>当</p-b>你受到伤害时， 你被命中时， 回收 1 个 <i><i-sb>晶化</i-sb></i>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "eb3108f",

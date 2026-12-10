@@ -17,7 +17,8 @@
    "timing": "When",
    "condition": "you are hit, if the Opponent is within your Range",
    "effect": "Stun Immunity and Armor 2",
-   "text": "<b>Stun Immunity</b> and <b>Armor 2</b>."
+   "text": "<b>Stun Immunity</b> and <b>Armor 2</b>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

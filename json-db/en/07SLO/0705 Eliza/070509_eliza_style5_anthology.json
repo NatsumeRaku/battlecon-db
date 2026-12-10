@@ -17,7 +17,8 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "The Opponent chooses and deactivates a Genre",
-   "text": "<p-b>When</p-b> you are hit, the Opponent chooses and deactivates a <i-sb>Genre</i-sb>."
+   "text": "<p-b>When</p-b> you are hit, the Opponent chooses and deactivates a <i-sb>Genre</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e1f7ad7",

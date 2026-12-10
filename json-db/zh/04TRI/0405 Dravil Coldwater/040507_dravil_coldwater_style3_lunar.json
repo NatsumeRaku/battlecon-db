@@ -19,14 +19,16 @@
    "timing": "Whenever",
    "condition": "你前进越过对手",
    "effect": "+1 Power",
-   "text": "<p-b>每当</p-b>你前进越过对手，<i-sb>+1 威力</i-sb>与<b>护甲 1</b>。"
+   "text": "<p-b>每当</p-b>你前进越过对手，<i-sb>+1 威力</i-sb>与<b>护甲 1</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "eb2467b",
    "timing": "Whenever",
    "condition": "你前进越过对手",
    "effect": "Armor 1",
-   "text": "<p-b>每当</p-b>你前进越过对手，<i-sb>+1 威力</i-sb>与<b>护甲 1</b>。"
+   "text": "<p-b>每当</p-b>你前进越过对手，<i-sb>+1 威力</i-sb>与<b>护甲 1</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e83f711",

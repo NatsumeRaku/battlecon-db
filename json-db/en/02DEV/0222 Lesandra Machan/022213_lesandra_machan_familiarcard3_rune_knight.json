@@ -12,7 +12,8 @@
    "timing": "Whenever",
    "condition": "you are hit",
    "effect": "Gain 2 Blood",
-   "text": "When you are hit, gain 2 Blood."
+   "text": "When you are hit, gain 2 Blood.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e045b59",

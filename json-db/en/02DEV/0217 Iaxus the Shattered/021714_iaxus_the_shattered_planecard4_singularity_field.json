@@ -11,14 +11,16 @@
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "+0~1 Range",
-   "text": "<i-sb>+0~1 Range</i-sb>."
+   "text": "<i-sb>+0~1 Range</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e3c0168",
    "timing": "When",
    "condition": "Rift, 5+ Growth",
    "effect": "Your Range becomes 1~6*. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "Your Range becomes 1~6*. Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+   "text": "Your Range becomes 1~6*. Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

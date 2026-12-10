@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "你被命中",
    "effect": "+3 Power",
-   "text": "<p-b>当</p-b>你被命中时，<i-sb>+3 威力</i-sb>。"
+   "text": "<p-b>当</p-b>你被命中时，<i-sb>+3 威力</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e1f7ad7",

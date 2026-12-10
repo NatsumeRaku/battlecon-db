@@ -17,7 +17,8 @@
    "timing": "When",
    "condition": "You are hit",
    "effect": "Armor 1 for each space behind the Opponent",
-   "text": "<p-b>When</p-b> you are hit, <b>Armor 1</b> for each space behind the Opponent."
+   "text": "<p-b>When</p-b> you are hit, <b>Armor 1</b> for each space behind the Opponent.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

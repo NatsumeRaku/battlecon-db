@@ -24,7 +24,8 @@
    "timing": "When",
    "condition": "you take damage",
    "effect": "Regain 1 Energy per damage taken",
-   "text": "<p-b>When</p-b> you take damage, regain <i-sb>1 Energy</i-sb> per damage taken."
+   "text": "<p-b>When</p-b> you take damage, regain <i-sb>1 Energy</i-sb> per damage taken.",
+   "background": "Gray Bar"
   }
  ],
  "linked": {

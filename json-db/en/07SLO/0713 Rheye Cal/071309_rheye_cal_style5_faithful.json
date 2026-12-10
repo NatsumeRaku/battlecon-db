@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "a Talisman is trashed",
    "effect": "Armor 1. You cannot Advance or Retreat. You cannot be Pushed or Pulled",
-   "text": "<p-b>Whenever</p-b> a <i-sb>Talisman</i-sb> is trashed, <b>Armor 1</b>. You cannot Advance or Retreat. You cannot be Pushed or Pulled."
+   "text": "<p-b>Whenever</p-b> a <i-sb>Talisman</i-sb> is trashed, <b>Armor 1</b>. You cannot Advance or Retreat. You cannot be Pushed or Pulled.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

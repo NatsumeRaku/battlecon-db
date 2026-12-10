@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "克隆命中对手时",
    "effect": "Push or Pull 1–2",
-   "text": "<p-b>当</p-b><i-sb>克隆</i-sb>命中对手时，推动或拉动 1-2。"
+   "text": "<p-b>当</p-b><i-sb>克隆</i-sb>命中对手时，推动或拉动 1-2。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e603a93",

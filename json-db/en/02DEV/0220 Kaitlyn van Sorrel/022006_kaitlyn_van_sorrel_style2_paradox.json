@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "the Opponent would Advance or Retreat",
    "effect": "They do the other instead",
-   "text": "<p-b>Whenever</p-b> the Opponent would Advance or Retreat, they do the other instead."
+   "text": "<p-b>Whenever</p-b> the Opponent would Advance or Retreat, they do the other instead.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e1ff729",

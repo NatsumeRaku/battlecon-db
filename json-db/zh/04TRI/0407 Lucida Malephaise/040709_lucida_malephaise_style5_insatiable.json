@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "你在距离 1 被命中",
    "effect": "Stun Immunity",
-   "text": "<p-b>当</p-b>你在距离 1 被命中时，<b>眩晕免疫</b>。"
+   "text": "<p-b>当</p-b>你在距离 1 被命中时，<b>眩晕免疫</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "efa7b44",

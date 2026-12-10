@@ -18,7 +18,8 @@
    "timing": "Whenever",
    "condition": "the Opponent would perform a trigger",
    "effect": "Prevent that trigger and regain a Time",
-   "text": "Each time the Opponent would perform a trigger, prevent that trigger and regain a <i-sb>Time</i-sb>."
+   "text": "Each time the Opponent would perform a trigger, prevent that trigger and regain a <i-sb>Time</i-sb>.",
+   "background": "Gray Bar"
   }
  ],
  "linked": {

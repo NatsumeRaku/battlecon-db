@@ -17,7 +17,8 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Stun Immunity if you have not moved this beat",
-   "text": "<p-b>When</p-b> you are hit, <b>Stun Immunity</b> if you have not moved this beat."
+   "text": "<p-b>When</p-b> you are hit, <b>Stun Immunity</b> if you have not moved this beat.",
+   "background": "Gray Bar"
   },
   {
    "eid": "ea2f7d9",

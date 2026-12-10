@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "the Opponent enters a Paint's space",
    "effect": "+2 Power",
-   "text": "<p-b>Whenever</p-b> the Opponent enters a <i-sb>Paint</i-sb>'s space, <i-sb>+2 Power</i-sb>."
+   "text": "<p-b>Whenever</p-b> the Opponent enters a <i-sb>Paint</i-sb>'s space, <i-sb>+2 Power</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e6f4616",

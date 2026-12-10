@@ -14,7 +14,8 @@
    "timing": "When",
    "condition": "已激活",
    "effect": "Trash all Drinks in your Discard Piles. Pick up all cards in Discard Pile 1",
-   "text": "<p-b>当</p-b>激活时，移除你弃牌堆中的所有<i-sb>饮品牌</i-sb>。拿起弃牌堆 1 中的所有牌。"
+   "text": "<p-b>当</p-b>激活时，移除你弃牌堆中的所有<i-sb>饮品牌</i-sb>。拿起弃牌堆 1 中的所有牌。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e9eede8",

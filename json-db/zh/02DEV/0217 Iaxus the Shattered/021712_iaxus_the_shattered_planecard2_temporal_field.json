@@ -13,14 +13,16 @@
    "timing": "When",
    "condition": "裂隙，1~4 增长",
    "effect": "Pick up a Base from your Discard Piles",
-   "text": "从你的弃牌堆拾取一张招式。"
+   "text": "从你的弃牌堆拾取一张招式。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e222200",
    "timing": "When",
    "condition": "裂隙，5+ 增长",
    "effect": "The Opponent discards a Base of your choice. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "对手弃置 1 张由你选择的招式。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。"
+   "text": "对手弃置 1 张由你选择的招式。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"

@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "你被命中",
    "effect": "If the Opponent is at Range 2, Armor 3",
-   "text": "<p-b>当</p-b>你被命中时，若对手距离 2，获得 <b>护甲 3</b>。"
+   "text": "<p-b>当</p-b>你被命中时，若对手距离 2，获得 <b>护甲 3</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "eb23c4f",

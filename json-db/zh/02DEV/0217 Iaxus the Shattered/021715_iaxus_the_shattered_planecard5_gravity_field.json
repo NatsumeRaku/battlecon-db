@@ -13,14 +13,16 @@
    "timing": "When",
    "condition": "裂隙，1~4 增长",
    "effect": "Push or Pull 1",
-   "text": "推动或拉动 1。"
+   "text": "推动或拉动 1。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e2cbe76",
    "timing": "When",
    "condition": "裂隙，5+ 增长",
    "effect": "Teleport to any space. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "瞬移至任意格。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。"
+   "text": "瞬移至任意格。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"

@@ -20,7 +20,8 @@
    "timing": "When",
    "condition": "你弃置一张暗示",
    "effect": "Avoid all attacks",
-   "text": "<p-b>当</p-b>你移除 1 张 <i-sb>建议</i-sb>时，回避所有攻击。"
+   "text": "<p-b>当</p-b>你移除 1 张 <i-sb>建议</i-sb>时，回避所有攻击。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e112404",

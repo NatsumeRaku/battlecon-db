@@ -13,14 +13,16 @@
    "timing": "When",
    "condition": "裂隙，1~4 增长",
    "effect": "+0~1 Range",
-   "text": "<i-sb>+0~1 距离</i-sb>。"
+   "text": "<i-sb>+0~1 距离</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e3c0168",
    "timing": "When",
    "condition": "裂隙，5+ 增长",
    "effect": "Your Range becomes 1~6*. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "你的距离变为 1~6*。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。"
+   "text": "你的距离变为 1~6*。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"

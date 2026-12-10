@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "the Opponent Advances (regardless of how many spaces moved)",
    "effect": "Chip 1",
-   "text": "<p-b>Whenever</p-b> the Opponent Advances <i>(regardless of how many spaces moved)</i>, <i-sb>Chip 1</i-sb>."
+   "text": "<p-b>Whenever</p-b> the Opponent Advances <i>(regardless of how many spaces moved)</i>, <i-sb>Chip 1</i-sb>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "you are hit, if Jager is between Karin and the Opponent",
    "effect": "Armor 2 if Jager is between Karin and the Opponent",
-   "text": "When you are hit, <b>Armor 2</b> if <i-sb>Jager</i-sb> is between Karin and the Opponent."
+   "text": "When you are hit, <b>Armor 2</b> if <i-sb>Jager</i-sb> is between Karin and the Opponent.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e06f13f",

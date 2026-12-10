@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "你受到伤害",
    "effect": "+1 Power per damage taken",
-   "text": "每当受到伤害，每受到 1 点伤害就 <i-sb>+1 威力</i-sb>。"
+   "text": "每当受到伤害，每受到 1 点伤害就 <i-sb>+1 威力</i-sb>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"

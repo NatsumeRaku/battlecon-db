@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "一个护符被弃置",
    "effect": "Armor 1. You cannot Advance or Retreat. You cannot be Pushed or Pulled",
-   "text": "<p-b>每当</p-b> 1 个 <i-sb>护符</i-sb>被移除时，获得 <b>护甲 1</b>。你不能前进或后退。你不能被推动或拉动。"
+   "text": "<p-b>每当</p-b> 1 个 <i-sb>护符</i-sb>被移除时，获得 <b>护甲 1</b>。你不能前进或后退。你不能被推动或拉动。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

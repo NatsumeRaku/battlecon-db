@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "你被命中时",
    "effect": "Withdraw Zombies adjacent to the Opponent for Armor 1 each",
-   "text": "撤回与对手相邻的<i-sb>僵尸</i-sb>，每撤回 1 个获得<b>护甲 1</b>。"
+   "text": "撤回与对手相邻的<i-sb>僵尸</i-sb>，每撤回 1 个获得<b>护甲 1</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "effd048",

@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "当你被命中，且雅格位于卡琳与对手之间时",
    "effect": "Armor 2 if Jager is between Karin and the Opponent",
-   "text": "<b>护甲 2</b>。"
+   "text": "<b>护甲 2</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e06f13f",

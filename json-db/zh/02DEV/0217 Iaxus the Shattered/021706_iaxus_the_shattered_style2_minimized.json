@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "当你被命中，且对手位于你的距离内时",
    "effect": "Stun Immunity and Armor 2",
-   "text": "<b>眩晕免疫</b>与<b>护甲 2</b>。"
+   "text": "<b>眩晕免疫</b>与<b>护甲 2</b>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"

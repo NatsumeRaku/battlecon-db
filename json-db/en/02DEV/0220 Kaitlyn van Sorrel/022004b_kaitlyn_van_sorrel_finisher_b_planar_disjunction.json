@@ -18,14 +18,16 @@
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Chip 5",
-   "text": "<p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>."
+   "text": "<p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e353baa",
    "timing": "Whenever",
    "condition": "a Wormhole is withdrawn",
    "effect": "Armor 3",
-   "text": "<p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>."
+   "text": "<p-b>Whenever</p-b> a <i-sb>Wormhole</i-sb> is withdrawn, <b>Chip 5</b> and <b>Armor 3</b>.",
+   "background": "Gray Bar"
   }
  ],
  "linked": {

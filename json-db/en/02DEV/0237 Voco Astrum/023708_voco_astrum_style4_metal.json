@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "you leave a space that does not contain a Zombie",
    "effect": "Place a Zombie in that space",
-   "text": "<p-b>Whenever</p-b> you leave a space that does not contain a <i-sb>Zombie</i-sb>, place a <i-sb>Zombie</i-sb> in that space."
+   "text": "<p-b>Whenever</p-b> you leave a space that does not contain a <i-sb>Zombie</i-sb>, place a <i-sb>Zombie</i-sb> in that space.",
+   "background": "Gray Bar"
   },
   {
    "eid": "ebd3164",

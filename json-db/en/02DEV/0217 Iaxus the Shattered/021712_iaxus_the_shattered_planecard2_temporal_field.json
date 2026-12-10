@@ -11,14 +11,16 @@
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "Pick up a Base from your Discard Piles",
-   "text": "Pick up a Base from your Discard Piles."
+   "text": "Pick up a Base from your Discard Piles.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e222200",
    "timing": "When",
    "condition": "Rift, 5+ Growth",
    "effect": "The Opponent discards a Base of your choice. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "The Opponent discards a Base of your choice. Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+   "text": "The Opponent discards a Base of your choice. Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

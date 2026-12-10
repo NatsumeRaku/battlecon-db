@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "you inflict Chip",
    "effect": "+1 Power this Beat and next Beat",
-   "text": "<p-b>Whenever</p-b> you inflict Chip, <i-sb>+1 Power</i-sb> this Beat and next Beat."
+   "text": "<p-b>Whenever</p-b> you inflict Chip, <i-sb>+1 Power</i-sb> this Beat and next Beat.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e875812",

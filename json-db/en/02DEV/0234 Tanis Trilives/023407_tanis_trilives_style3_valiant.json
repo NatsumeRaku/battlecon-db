@@ -17,7 +17,8 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "+2 Guard and Armor 2 if Loki is between you and the Opponent",
-   "text": "<p-b>When</p-b> you are hit, <i-sb>+2 Guard</i-sb> and <b>Armor 2</b> if <i-sb>Loki</i-sb> is between you and the Opponent."
+   "text": "<p-b>When</p-b> you are hit, <i-sb>+2 Guard</i-sb> and <b>Armor 2</b> if <i-sb>Loki</i-sb> is between you and the Opponent.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e9e2e54",

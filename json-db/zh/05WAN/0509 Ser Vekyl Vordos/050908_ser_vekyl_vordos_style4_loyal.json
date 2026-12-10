@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "你造成削命",
    "effect": "+1 Power this Beat and next Beat",
-   "text": "<p-b>每当</p-b>你造成削命，本回合和下回合<i-sb>+1 威力</i-sb>。"
+   "text": "<p-b>每当</p-b>你造成削命，本回合和下回合<i-sb>+1 威力</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e875812",

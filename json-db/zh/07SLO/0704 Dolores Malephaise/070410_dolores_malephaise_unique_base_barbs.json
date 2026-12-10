@@ -19,14 +19,16 @@
    "timing": "When",
    "condition": "对手被推动或拉动",
    "effect": "+2 Power",
-   "text": "<p-b>当</p-b>对手被推动或拉动时，<i-sb>+2 威力</i-sb>。"
+   "text": "<p-b>当</p-b>对手被推动或拉动时，<i-sb>+2 威力</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e2328f8",
    "timing": "When",
    "condition": "对手前进或后退",
    "effect": "Chip 1 (regardless of how many spaces moved)",
-   "text": "<p-b>当</p-b>对手前进或后退时，<i-sb>削命 1</i-sb><i>（无论移动多少格）</i>。"
+   "text": "<p-b>当</p-b>对手前进或后退时，<i-sb>削命 1</i-sb><i>（无论移动多少格）</i>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

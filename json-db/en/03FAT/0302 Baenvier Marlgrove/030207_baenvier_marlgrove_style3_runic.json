@@ -17,14 +17,16 @@
    "timing": "When",
    "condition": "you are hit, if the Opponent's Power is greater than their printed Power",
    "effect": "+2 Power",
-   "text": "<p-b>When</p-b> you are hit, if the Opponent's Power is greater than their printed Power, <i-sb>+2 Power</i-sb> and <b>Armor 2</b>."
+   "text": "<p-b>When</p-b> you are hit, if the Opponent's Power is greater than their printed Power, <i-sb>+2 Power</i-sb> and <b>Armor 2</b>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e69e15d",
    "timing": "When",
    "condition": "you are hit, if the Opponent's Power is greater than their printed Power",
    "effect": "Armor 2",
-   "text": "<p-b>When</p-b> you are hit, if the Opponent's Power is greater than their printed Power, <i-sb>+2 Power</i-sb> and <b>Armor 2</b>."
+   "text": "<p-b>When</p-b> you are hit, if the Opponent's Power is greater than their printed Power, <i-sb>+2 Power</i-sb> and <b>Armor 2</b>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

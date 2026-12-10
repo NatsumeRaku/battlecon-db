@@ -11,14 +11,16 @@
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "Push or Pull 1",
-   "text": "Push or Pull 1."
+   "text": "Push or Pull 1.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e2cbe76",
    "timing": "When",
    "condition": "Rift, 5+ Growth",
    "effect": "Teleport to any space. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "Teleport to any space. Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+   "text": "Teleport to any space. Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

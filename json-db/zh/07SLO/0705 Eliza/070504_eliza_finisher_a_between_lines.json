@@ -20,7 +20,8 @@
    "timing": "Whenever",
    "condition": "你停用一种流派",
    "effect": "+1 Power",
-   "text": "<p-b>每当</p-b>你停用 1 个 <i-sb>流派</i-sb>时，<i-sb>+1 威力</i-sb>。"
+   "text": "<p-b>每当</p-b>你停用 1 个 <i-sb>流派</i-sb>时，<i-sb>+1 威力</i-sb>。",
+   "background": "Gray Bar"
   }
  ],
  "linked": {

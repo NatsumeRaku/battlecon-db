@@ -13,14 +13,16 @@
    "timing": "When",
    "condition": "裂隙，1~4 增长",
    "effect": "+1 Power. The Opponent has +1 Power",
-   "text": "<i-sb>+1 威力</i-sb>。对手拥有 <i-sb>+1 威力</i-sb>。"
+   "text": "<i-sb>+1 威力</i-sb>。对手拥有 <i-sb>+1 威力</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e9c96ce",
    "timing": "When",
    "condition": "裂隙，5+ 增长",
    "effect": "+2 Power. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "<i-sb>+2 威力。</i-sb>耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。"
+   "text": "<i-sb>+2 威力。</i-sb>耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"

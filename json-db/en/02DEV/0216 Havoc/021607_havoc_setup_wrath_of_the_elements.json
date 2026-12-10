@@ -33,7 +33,8 @@
    "condition": "a Platform comes up in turn in priority order",
    "effect": "When a Platform in turn in priority order comes up, you may trash Force equal to a Foundation’s cost to attach it from your hand to that Platform, then perform that attack (the Foundation remains attached to the Platform and cycles normally). Otherwise, gain 2 Force and return the Platform to your hand.",
    "text": "<p-b>Whenever</p-b> a <i>Platform</i> in turn in priority order comes up, you may trash <i-sb>Force</i-sb> equal to a <i>Foundation</i>’s cost to attach it from your hand to that <i>Platform</i>, then perform that attack <i>(the Foundation remains attached to the Platform and cycles normally)</i>. Otherwise, gain 2 <i-sb>Force</i-sb> and return the <i>Platform</i> to your hand.",
-   "eid": "eb61f91"
+   "eid": "eb61f91",
+   "background": "Gray Bar"
   },
   {
    "timing": "End",

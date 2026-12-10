@@ -17,7 +17,8 @@
    "timing": "When",
    "condition": "the Opponent enters the Shadow's space",
    "effect": "Chip 2 and stop the Opponent's movement",
-   "text": "<p-b>When</p-b> the Opponent enters the Shadow's space, <b>Chip 2</b> and stop the Opponent's movement."
+   "text": "<p-b>When</p-b> the Opponent enters the Shadow's space, <b>Chip 2</b> and stop the Opponent's movement.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

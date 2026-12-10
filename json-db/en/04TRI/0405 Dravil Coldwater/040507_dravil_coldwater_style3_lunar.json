@@ -17,14 +17,16 @@
    "timing": "Whenever",
    "condition": "you Advance past the Opponent",
    "effect": "+1 Power",
-   "text": "<p-b>Whenever</p-b> you Advance past the Opponent <i-sb>+1 Power</i-sb> and <b>Armor 1</b>."
+   "text": "<p-b>Whenever</p-b> you Advance past the Opponent <i-sb>+1 Power</i-sb> and <b>Armor 1</b>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "eb2467b",
    "timing": "Whenever",
    "condition": "you Advance past the Opponent",
    "effect": "Armor 1",
-   "text": "<p-b>Whenever</p-b> you Advance past the Opponent <i-sb>+1 Power</i-sb> and <b>Armor 1</b>."
+   "text": "<p-b>Whenever</p-b> you Advance past the Opponent <i-sb>+1 Power</i-sb> and <b>Armor 1</b>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e83f711",

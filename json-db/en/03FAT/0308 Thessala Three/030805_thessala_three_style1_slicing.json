@@ -17,7 +17,8 @@
    "timing": "When",
    "condition": "the Opponent Retreats",
    "effect": "+0~2 Range",
-   "text": "<p-b>When</p-b> the Opponent Retreats, <i-sb>+0~2 Range</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent Retreats, <i-sb>+0~2 Range</i-sb>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "当你离开不含僵尸的格时",
    "effect": "Place a Zombie in that space",
-   "text": "在该格放置 1 个<i-sb>僵尸</i-sb>。"
+   "text": "在该格放置 1 个<i-sb>僵尸</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "ebd3164",

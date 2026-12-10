@@ -18,7 +18,8 @@
    "timing": "Whenever",
    "condition": "you deactivate a Genre",
    "effect": "+1 Power",
-   "text": "<p-b>Whenever</p-b> you deactivate a <i-sb>Genre</i-sb>, <i-sb>+1 Power</i-sb>."
+   "text": "<p-b>Whenever</p-b> you deactivate a <i-sb>Genre</i-sb>, <i-sb>+1 Power</i-sb>.",
+   "background": "Gray Bar"
   }
  ],
  "linked": {

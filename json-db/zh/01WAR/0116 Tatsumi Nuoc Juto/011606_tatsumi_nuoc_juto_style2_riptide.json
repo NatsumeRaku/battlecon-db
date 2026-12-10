@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "你被命中，且对手位于树斗身后",
    "effect": "The Opponent has -2 Power",
-   "text": "当你被命中时，若对手位于<i-sb>树斗</i-sb>后方，对手拥有 <i-sb>-2 威力</i-sb>。"
+   "text": "当你被命中时，若对手位于<i-sb>树斗</i-sb>后方，对手拥有 <i-sb>-2 威力</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e306c24",

@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "you are hit, if the Opponent is behind Juto",
    "effect": "The Opponent has -2 Power",
-   "text": "When you are hit, if the Opponent is behind <i-sb>Juto</i-sb>, the Opponent has <i-sb>-2 Power</i-sb>."
+   "text": "When you are hit, if the Opponent is behind <i-sb>Juto</i-sb>, the Opponent has <i-sb>-2 Power</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e306c24",

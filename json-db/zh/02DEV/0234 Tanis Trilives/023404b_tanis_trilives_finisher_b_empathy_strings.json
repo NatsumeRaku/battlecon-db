@@ -20,7 +20,8 @@
    "timing": "When",
    "condition": "你被命中",
    "effect": "The attack's damage is inflicted on both you and the Opponent (instead of just you)",
-   "text": "<p-b>当</p-b>你被命中时，你与对手都受到该攻击的伤害<i>（而不只是你）</i>。"
+   "text": "<p-b>当</p-b>你被命中时，你与对手都受到该攻击的伤害<i>（而不只是你）</i>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "eec84cf",

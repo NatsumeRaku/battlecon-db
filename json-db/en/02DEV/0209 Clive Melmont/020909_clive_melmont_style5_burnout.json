@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "you are stunned",
    "effect": "For each active Module you may spend 3 Force instead of trashing that Module",
-   "text": "<o-b>When you are stunned,</o-b> for each active <i>Module</i> you may spend 3 <i-sb>Force</i-sb> instead of trashing that <i>Module</i>."
+   "text": "<o-b>When you are stunned,</o-b> for each active <i>Module</i> you may spend 3 <i-sb>Force</i-sb> instead of trashing that <i>Module</i>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e47e9bd",

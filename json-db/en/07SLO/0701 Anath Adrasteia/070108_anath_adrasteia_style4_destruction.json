@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "the Opponent enters a space adjacent to you",
    "effect": "Chip 1",
-   "text": "<p-b>Whenever</p-b> the Opponent enters a space adjacent to you, <i-sb>Chip 1</i-sb>."
+   "text": "<p-b>Whenever</p-b> the Opponent enters a space adjacent to you, <i-sb>Chip 1</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e6db617",

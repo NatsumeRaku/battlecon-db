@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "你被命中，且对手威力不高于 <draw>",
    "effect": "Are stunned",
-   "text": "<p-b>当</p-b>你被命中时，若对手的威力为 <draw> 或更低，你被眩晕。"
+   "text": "<p-b>当</p-b>你被命中时，若对手的威力为 <draw> 或更低，你被眩晕。",
+   "background": "Gray Bar"
   },
   {
    "eid": "ee08e7c",

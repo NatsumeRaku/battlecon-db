@@ -14,7 +14,8 @@
    "timing": "Whenever",
    "condition": "当你被命中时",
    "effect": "Gain 2 Blood",
-   "text": "获得 2 鲜血。"
+   "text": "获得 2 鲜血。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e045b59",

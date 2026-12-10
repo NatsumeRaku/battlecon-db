@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "当对手进入雅格所在格时",
    "effect": "Chip 2, Armor 1, and stop the Opponent's movement",
-   "text": "<b>削命 2</b>、<b>护甲 1</b>，并停止对手的移动。"
+   "text": "<b>削命 2</b>、<b>护甲 1</b>，并停止对手的移动。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"

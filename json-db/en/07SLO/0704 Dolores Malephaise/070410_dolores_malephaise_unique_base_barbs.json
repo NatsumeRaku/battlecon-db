@@ -17,14 +17,16 @@
    "timing": "When",
    "condition": "the Opponent is Pushed or Pulled",
    "effect": "+2 Power",
-   "text": "<p-b>When</p-b> the Opponent is Pushed or Pulled, <i-sb>+2 Power</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent is Pushed or Pulled, <i-sb>+2 Power</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e2328f8",
    "timing": "When",
    "condition": "the Opponent Advances or Retreats",
    "effect": "Chip 1 (regardless of how many spaces moved)",
-   "text": "<p-b>When</p-b> the Opponent Advances or Retreats, <i-sb>Chip 1</i-sb> <i>(regardless of how many spaces moved)</i>."
+   "text": "<p-b>When</p-b> the Opponent Advances or Retreats, <i-sb>Chip 1</i-sb> <i>(regardless of how many spaces moved)</i>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

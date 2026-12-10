@@ -12,7 +12,8 @@
    "timing": "Whenever",
    "condition": "you are stunned or become a Paradigm",
    "effect": "Recover all trashed Paradigms and deactivate this card",
-   "text": "When you are stunned or become a <i-sb>Paradigm</i-sb>, recover all trashed <i-sb>Paradigms</i-sb> and deactivate this card."
+   "text": "When you are stunned or become a <i-sb>Paradigm</i-sb>, recover all trashed <i-sb>Paradigms</i-sb> and deactivate this card.",
+   "background": "Gray Bar"
   },
   {
    "eid": "ec2dc14",

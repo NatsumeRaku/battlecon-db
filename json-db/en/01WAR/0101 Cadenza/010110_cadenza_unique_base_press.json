@@ -17,7 +17,8 @@
    "timing": "Whenever",
    "condition": "you take damage",
    "effect": "+1 Power per damage taken",
-   "text": "Whenever you take damage, <i-sb>+1 Power</i-sb> per damage taken."
+   "text": "Whenever you take damage, <i-sb>+1 Power</i-sb> per damage taken.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -16,7 +16,8 @@
    "timing": "When",
    "condition": "Clone is stunned",
    "effect": "Gaspar becomes stunned and suffers Chip 2",
-   "text": "<p-b>When</p-b> <i-sb>Clone</i-sb> is stunned, Gaspar becomes stunned and suffers <i-sb>Chip 2</i-sb>."
+   "text": "<p-b>When</p-b> <i-sb>Clone</i-sb> is stunned, Gaspar becomes stunned and suffers <i-sb>Chip 2</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "ea7b8c0",

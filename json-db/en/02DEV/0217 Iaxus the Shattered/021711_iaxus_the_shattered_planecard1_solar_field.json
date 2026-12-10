@@ -11,14 +11,16 @@
    "timing": "When",
    "condition": "Rift, 1~4 Growth",
    "effect": "+1 Power. The Opponent has +1 Power",
-   "text": "<i-sb>+1 Power.</i-sb> The Opponent has <i-sb>+1 Power</i-sb>."
+   "text": "<i-sb>+1 Power.</i-sb> The Opponent has <i-sb>+1 Power</i-sb>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e9c96ce",
    "timing": "When",
    "condition": "Rift, 5+ Growth",
    "effect": "+2 Power. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "<i-sb>+2 Power.</i-sb> Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>."
+   "text": "<i-sb>+2 Power.</i-sb> Deplete all <i><i-sb>Growth</i-sb></i>. Trash this <i>Plane</i>. Activate a <i>Plane</i>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

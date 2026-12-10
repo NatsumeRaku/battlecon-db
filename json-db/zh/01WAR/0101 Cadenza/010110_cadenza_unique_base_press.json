@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "你受到伤害",
    "effect": "+1 Power per damage taken",
-   "text": "每当你受到伤害时，每受到伤害就 <i-sb>+1 威力</i-sb>。"
+   "text": "每当你受到伤害时，每受到伤害就 <i-sb>+1 威力</i-sb>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

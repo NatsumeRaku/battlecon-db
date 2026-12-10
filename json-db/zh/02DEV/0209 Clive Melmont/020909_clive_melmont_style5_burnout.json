@@ -19,7 +19,8 @@
    "timing": "Whenever",
    "condition": "你被眩晕时",
    "effect": "For each active Module you may spend 3 Force instead of trashing that Module",
-   "text": "<o-b>当你被眩晕时，</o-b>每有 1 个生效的<i>模块</i>，你可以支付 3 <i-sb>能量</i-sb>以代替弃置该<i>模块</i>。"
+   "text": "<o-b>当你被眩晕时，</o-b>每有 1 个生效的<i>模块</i>，你可以支付 3 <i-sb>能量</i-sb>以代替弃置该<i>模块</i>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e47e9bd",

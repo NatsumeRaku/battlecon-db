@@ -33,7 +33,8 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "Trash a Pact (active or inactive)",
-   "text": "<p-b>When</p-b> you are hit, trash a Pact <i>(active or inactive)</i>."
+   "text": "<p-b>When</p-b> you are hit, trash a Pact <i>(active or inactive)</i>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

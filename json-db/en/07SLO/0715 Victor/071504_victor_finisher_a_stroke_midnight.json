@@ -18,7 +18,8 @@
    "timing": "When",
    "condition": "you trash a Suggestion",
    "effect": "Avoid all attacks",
-   "text": "<p-b>When</p-b> you trash a <i-sb>Suggestion</i-sb>, avoid all attacks."
+   "text": "<p-b>When</p-b> you trash a <i-sb>Suggestion</i-sb>, avoid all attacks.",
+   "background": "Gray Bar"
   },
   {
    "eid": "e112404",

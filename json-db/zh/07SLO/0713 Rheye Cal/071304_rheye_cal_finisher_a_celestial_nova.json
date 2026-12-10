@@ -20,7 +20,8 @@
    "timing": "Whenever",
    "condition": "一个护符被弃置",
    "effect": "+2 Power",
-   "text": "<p-b>每当</p-b> 1 个 <i-sb>护符</i-sb>被移除时，获得 <i-sb>+2 威力</i-sb>。"
+   "text": "<p-b>每当</p-b> 1 个 <i-sb>护符</i-sb>被移除时，获得 <i-sb>+2 威力</i-sb>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e26b207",

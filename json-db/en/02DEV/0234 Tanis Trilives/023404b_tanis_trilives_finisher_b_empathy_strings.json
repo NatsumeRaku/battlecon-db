@@ -18,7 +18,8 @@
    "timing": "When",
    "condition": "you are hit",
    "effect": "The attack's damage is inflicted on both you and the Opponent (instead of just you)",
-   "text": "<p-b>When</p-b> you are hit, the attack's damage is inflicted on both you and the Opponent <i>(instead of just you)</i>."
+   "text": "<p-b>When</p-b> you are hit, the attack's damage is inflicted on both you and the Opponent <i>(instead of just you)</i>.",
+   "background": "Gray Bar"
   },
   {
    "eid": "eec84cf",

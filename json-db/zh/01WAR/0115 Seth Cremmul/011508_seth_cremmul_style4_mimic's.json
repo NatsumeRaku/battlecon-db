@@ -19,14 +19,16 @@
    "timing": "Whenever",
    "condition": "对手将要前进",
    "effect": "Retreat the same distance first, as far as possible",
-   "text": "每当对手将前进时，先后退相同距离，尽可能远。"
+   "text": "每当对手将前进时，先后退相同距离，尽可能远。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e8e63ab",
    "timing": "Whenever",
    "condition": "对手后退",
    "effect": "Advance the same distance",
-   "text": "每当对手后退时，前进相同距离。"
+   "text": "每当对手后退时，前进相同距离。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -12,7 +12,8 @@
    "timing": "When",
    "condition": "The Opponent Retreats",
    "effect": "Trash this Suggestion",
-   "text": "<p-b>When</p-b> the Opponent Retreats, trash this <i-sb>Suggestion</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent Retreats, trash this <i-sb>Suggestion</i-sb>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"

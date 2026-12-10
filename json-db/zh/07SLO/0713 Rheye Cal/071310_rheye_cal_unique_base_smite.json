@@ -19,7 +19,8 @@
    "timing": "When",
    "condition": "对手进入护符所在格",
    "effect": "Your Range becomes 1~6*",
-   "text": "<p-b>当</p-b>对手进入 1 个 <i-sb>护符</i-sb>所在格时，你的距离变为 1~6*。"
+   "text": "<p-b>当</p-b>对手进入 1 个 <i-sb>护符</i-sb>所在格时，你的距离变为 1~6*。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e1f7ad7",

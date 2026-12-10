@@ -13,14 +13,16 @@
    "timing": "When",
    "condition": "裂隙，1~4 增长",
    "effect": "Chip 1. You suffer Chip 1",
-   "text": "<b>削命 1</b>。你受到<b>削命 1</b>。"
+   "text": "<b>削命 1</b>。你受到<b>削命 1</b>。",
+   "background": "Gray Bar"
   },
   {
    "eid": "e9b43cd",
    "timing": "When",
    "condition": "裂隙，5+ 增长",
    "effect": "Armor 2. Deplete all Growth. Trash this Plane. Activate a Plane",
-   "text": "<b>护甲 2</b>。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。"
+   "text": "<b>护甲 2</b>。耗尽所有<i><i-sb>生长</i-sb></i>。移除本<i>位面</i>。激活 1 个<i>位面</i>。",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (Scan)"
