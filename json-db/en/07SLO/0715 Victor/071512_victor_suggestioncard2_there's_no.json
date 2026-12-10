@@ -12,7 +12,8 @@
    "timing": "",
    "condition": "",
    "effect": "Trash this Suggestion",
-   "text": "<p-b>When</p-b> the Opponent Advances past you, trash this <i-sb>Suggestion</i-sb>."
+   "text": "<p-b>When</p-b> the Opponent Advances past you, trash this <i-sb>Suggestion</i-sb>.",
+   "background": "Gray Bar"
   }
  ],
  "source": "Official Card (TTS Mod)"
