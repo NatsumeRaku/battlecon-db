@@ -213,7 +213,7 @@ const FID=String((REC&&REC.f&&REC.f.id)||'');
 
 function nm(j){ return ZH?(j.name_zh||j.name||j.id||''):(j.name||j.id||''); }
 function nm2(j){ return ZH?(j.name||''):(j.name_zh||''); }
-function go(id){ return 'browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(id)+(FID?'&f='+encodeURIComponent(FID):''); }
+function go(id){ return 'browse.html?tree='+encodeURIComponent(TREE)+'&id='+encodeURIComponent(id)+(FID?'&f='+encodeURIComponent(FID):'')+'&only=1'; }
 function catLabel(c){ return ZH?(CAT_ZH[c]||c):c; }
 function statVal(v){
   return String(v==null?'':v).replace(/<([a-z0-9-]+)>/g,function(m,k){ return SYM[k]||m; });

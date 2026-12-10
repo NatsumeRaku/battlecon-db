@@ -57,6 +57,9 @@ main.collapsed{grid-template-columns:44px 1fr}
 #list{padding-top:0}
 main.collapsed #listwrap .row,main.collapsed #listwrap .empty{display:none}
 main.collapsed #list{padding-top:0}
+body.only-card #listwrap{display:none!important}
+body.only-card #ltog{display:none!important}
+body.only-card main{grid-template-columns:1fr!important}
 .row{padding:8px 12px;border-bottom:1px solid var(--row-line);cursor:pointer;display:flex;gap:8px;align-items:baseline}
 .row:hover{background:var(--row-hover)}
 .row.sel{background:var(--row-sel);box-shadow:inset 2px 0 0 var(--acc)}
@@ -728,6 +731,8 @@ const byId = {};
 for (const r of RECORDS) { const id = r.j.id || ''; (byId[id] = byId[id] || []).push(r); }
 /* 斗士页入口带 ?f=<4位斗士id>：上一张/下一张按斗士页的卡组顺序走，不跨到别的斗士 */
 const FCTX = new URLSearchParams(location.search).get('f') || '';
+const ONLY = new URLSearchParams(location.search).get('only') === '1';
+if (ONLY) document.body.classList.add('only-card');
 function fighterSeq(tree){
   const t = tree || 'zh';
   const rows = RECORDS.filter(r => r.t === t);
@@ -749,7 +754,7 @@ function fighterSeq(tree){
   });
   /* 公共变招放在风格块末尾；Endrbyt(0212) 不用 Force，首领没有风格块，均排除 */
   if (FCTX !== '0212' && B.Style.length && by['000401'] && !B.Style.some(x => String(x.j.id) === '000401')) B.Style.push(by['000401']);
-  return B.Finisher.concat(B.Style, B.Base, B.UA, B.SE, B.Stand, B.NC, B.other);
+  return B.UA.concat(B.Finisher, B.Style, B.Base, B.SE, B.Stand, B.NC, B.other);
 }
 const $ = s => document.querySelector(s);
 const ARTV='?v=2026-12-08e';   /* 立绘线稿重新生成后改这里，破缓存 */
@@ -2921,6 +2926,10 @@ function detail(r) {
         + (p.j.flavor ? '<div style="margin-top:4px">' + rt(p.j.flavor, terms) + '</div>' : '')
         + '<div style="margin-top:4px">' + effBlock(p.j, terms, {emo: EMO && p.t === 'zh' && !EDIT}) + '</div></div>').join('')
     + '<details style="margin-top:12px"><summary style="cursor:pointer;color:var(--dim);font-size:12px">原始 JSON</summary><pre>' + esc(JSON.stringify(j, null, 1)) + '</pre></details>';
+  if (ONLY) {
+    /* 从斗士页进入：只留卡面与上一张/下一张，不显示元数据列表 */
+    Array.from($('#detail').children).slice(2).forEach(function(n){ n.remove(); });
+  }
   requestAnimationFrame(fitScCards);
   markEditable($('#detail'), r);
   decorateSug($('#detail'), r);
@@ -2962,6 +2971,7 @@ function hist() {
   const p = new URLSearchParams();
   for (const k of ['q', 'tree', 'series', 'cat', 'lv']) { const v = $('#' + k).value; if (v) p.set(k, v); }
   if (FCTX) p.set('f', FCTX);
+  if (ONLY) p.set('only', '1');
   if (sel >= 0 && hits[sel] && hits[sel].j.id) p.set('id', hits[sel].j.id);
   try { history.replaceState(null, '', p.toString() ? '?' + p.toString() : location.pathname); } catch (e) {}
 }
