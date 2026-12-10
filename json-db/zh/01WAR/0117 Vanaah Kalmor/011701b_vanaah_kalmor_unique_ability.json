@@ -7,21 +7,21 @@
  "series_full": "War of Indines",
  "series_full_zh": "因甸斯的纷争",
  "mechanic_summary": "Vanaah has a Divinity Token she can use to gain extra Power and Priority. This Token returns periodically, and can be used many times throughout a duel.",
- "mechanic_summary_zh": "瓦娜拥有 1 个神性。她可以用它获得额外威力与速度。该标记物会周期性回归，在一场决斗中可多次使用。",
+ "mechanic_summary_zh": "瓦娜拥有 1 个神圣。她可以用它获得额外威力与速度。该标记物会周期性回归，在一场决斗中可多次使用。",
  "effects": [
   {
    "eid": "e73ca5f",
    "timing": "Setup",
    "condition": "",
    "effect": "Divinity",
-   "text": "<b>初始设置：</b>你拥有<i-sb>神性</i-sb>。"
+   "text": "<b>初始设置：</b>你拥有<i-sb>神圣</i-sb>。"
   },
   {
    "eid": "e83b987",
    "timing": "Ante (Limited)",
    "condition": "",
    "effect": "Use Divinity (+2 Power, +2 Priority)",
-   "text": "<o-b>限定投注：</o-b>使用<i-sb>神性</i-sb><i>（<i-sb>+2 威力</i-sb>，<i-sb>+2 速度</i-sb>）</i>。",
+   "text": "<o-b>限定投注：</o-b>使用<i-sb>神圣</i-sb><i>（<i-sb>+2 威力</i-sb>，<i-sb>+2 速度</i-sb>）</i>。",
    "background": "Orange Bar"
   },
   {
@@ -29,7 +29,7 @@
    "timing": "Recycle",
    "condition": "",
    "effect": "Regain any Divinity in Discard Pile 2. Put any Divinity in Discard Pile 1 into Discard Pile 2. Put any Divinity depleted this beat into Discard Pile 1",
-   "text": "<b>循环：</b>回收弃牌堆 2 中的任何<i-sb>神性</i-sb>。将弃牌堆 1 中的任何<i-sb>神性</i-sb>放入弃牌堆 2。将在本次回合中消耗的任何<i-sb>神性</i-sb>放入弃牌堆 1。"
+   "text": "<b>循环：</b>回收弃牌堆 2 中的任何<i-sb>神圣</i-sb>。将弃牌堆 1 中的任何<i-sb>神圣</i-sb>放入弃牌堆 2。将在本次回合中消耗的任何<i-sb>神圣</i-sb>放入弃牌堆 1。"
   }
  ],
  "source": "Official Card (TTS Mod)"

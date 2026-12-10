@@ -28,7 +28,7 @@
    "timing": "Reveal",
    "condition": "未投注封印",
    "effect": "If you revealed a Style other than 'Switch, your Style is negated (stat modifiers are considered +0 and effects do not trigger)",
-   "text": "<gy-b>展示，未使用封印：</gy-b>若你展示的架势不是「切换」，则你的架势被无效化<i>（数值修正视为 +0，效果不触发）</i>。"
+   "text": "<gy-b>展示，未使用封印：</gy-b>若你展示的架势不是「变招」，则你的架势被无效化<i>（数值修正视为 +0，效果不触发）</i>。"
   },
   {
    "eid": "e2f6b14",

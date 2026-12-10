@@ -29,7 +29,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Rimehazard: +0~1 Range and \"Hit: Armor 2.\" · Demonclaw: +2 Power and \"Hit: You have +1 Priority next beat.\"",
-   "text": "· <i-sb>霜险</i-sb>：<i-sb>+0~1 距离</i-sb> 与「命中：<b>护甲 2</b>。」· <i-sb>魔爪</i-sb>：<i-sb>+2 威力</i-sb> 与「命中：下回合你获得 <i-sb>+1 速度</i-sb>。」"
+   "text": "· <i-sb>霜灾</i-sb>：<i-sb>+0~1 距离</i-sb> 与「<r-b>命中：</r-b><b>护甲 2</b>。」· <i-sb>狱爪</i-sb>：<i-sb>+2 威力</i-sb> 与「<r-b>命中：</r-b>下回合你获得 <i-sb>+1 速度</i-sb>。」"
   },
   {
    "eid": "e748874",

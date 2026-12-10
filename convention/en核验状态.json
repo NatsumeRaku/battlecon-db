@@ -1172,7 +1172,7 @@
    "locked": false,
    "zhStatus": "ok",
    "fields": "name / category / timing / bold / 数值 / zh 镜像",
-   "notes": "`Setup: You have Divinity.`、`Limited Ante: Use Divinity (+2 Power, +2 Priority).`、`Recycle: ...` 三段逐字一致；`Recycle:` 黑粗（符合 2026-12-08 口径）、`Divinity/神性` 斜半粗、`+2/+2` 数值正确；zh 镜像。",
+   "notes": "`Setup: You have Divinity.`、`Limited Ante: Use Divinity (+2 Power, +2 Priority).`、`Recycle: ...` 三段逐字一致；`Recycle:` 黑粗（符合 2026-12-08 口径）、`Divinity/神圣` 斜半粗、`+2/+2` 数值正确；zh 镜像。",
    "fixed": false
   },
   "011801b": {
