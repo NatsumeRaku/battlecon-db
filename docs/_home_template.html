@@ -393,11 +393,12 @@ function render(lang){
       + groupHtml(zh?'首领':'Boss', bosses, byId, zh)
       + '</section>';
   });
-  /* DIY 系列（zh-diy 树）：接在官方系列之后 */
+  /* DIY 系列（zh-diy 树）：接在官方系列之后；2026-12-10 用户要求总览页隐藏 */
+  const SHOW_DIY = false;
   const diyRows = RECORDS.filter(function(r){return r.t==='zh-diy';});
   const diyFighters = diyRows.filter(function(r){return r.j.category==='Fighter';}).map(function(r){return r.j;})
     .sort(function(a,b){return String(a.id).localeCompare(String(b.id));});
-  if (diyFighters.length) {
+  if (SHOW_DIY && diyFighters.length) {
     const diyById = new Map(diyRows.map(function(r){return [r.j.id, r.j];}));
     const dmap = new Map();
     diyFighters.forEach(function(f){ const k=String(f.series||f.id.slice(0,2)); if(!dmap.has(k)) dmap.set(k,[]); dmap.get(k).push(f); });
