@@ -2026,7 +2026,7 @@ function psdStackHtml(r, terms, zh, kind){
       guard:{y:968,left:134,right:1359}
     };
     const stLab=j.stats||{};
-    const labDrop=3.5*15.04*0.6;   /* 标签下移 60% 字高（3.5cqw，卡宽 1504） */
+    const labDrop=3.5*15.04*(0.6+0.12);   /* 标签累计下移 72% 字高（60%+12%，3.5cqw，卡宽 1504） */
     for(const k of ['range','power','priority','guard']){
       if(!(k in stLab)) continue;
       const b=LABBOX[k], lw=base?430:360, lx=base?b.left:(b.right-360);
