@@ -388,6 +388,7 @@ main.collapsed #listwrap{display:none!important;}
 .sc-crest.sc-crest-w{filter:drop-shadow(9px 11px 9px rgba(0,0,0,.55))}
 .sc-flavor{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-style:italic;font-weight:500;font-size:53px;line-height:1.3;color:#2b2b2b;text-align:center;white-space:normal}
 .sc-effbox{position:absolute;z-index:8;font-family:'BC SourceSerifCN',serif;font-weight:550;font-size:80px;line-height:1.34;color:#141414;text-align:center}
+.sc-effbox.sc-eff-en{font-family:'Arno Pro','BC Times','Times New Roman',serif;font-weight:600}
 .sc-effbox .t-r{color:#801212 !important}.sc-effbox .t-g{color:#024e15 !important}
 .sc-effbox .t-bl{color:#004a80 !important}.sc-effbox .t-o{color:#a36311 !important}
 .sc-effbox .t-p{color:#4a2a6b !important}.sc-effbox .t-gy{color:#3a3a3a !important}
@@ -2084,7 +2085,7 @@ function psdStackHtml(r, terms, zh, kind){
           const q=/^[“”"'「『]/.test(flv.trim());
           h+='<div class="sc-flavor" style="left:181px;top:1246px;width:1150px">'+(q?esc(flv):'“'+esc(flv)+'”')+'</div>';
         }
-        h+='<div class="sc-effbox" style="left:181px;top:'+(flv?1424:1367)+'px;width:1150px">'
+        h+='<div class="sc-effbox'+(zh?'':' sc-eff-en')+'" style="left:181px;top:'+(flv?1424:1367)+'px;width:1150px">'
           + lines.map(o=>'<div class="sc-effline'+(o.bg==='gray'?' bg-gray':'')+(o.bg==='orange'?' bg-orange':'')+'">'+o.t+'</div>').join('')
           + '</div>';
       }
