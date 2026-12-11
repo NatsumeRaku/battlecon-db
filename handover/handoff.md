@@ -15,14 +15,20 @@
 
 ## 当前数据状态
 
-- **main HEAD（本断点提交前）**：`602f6ce5`（`Merge pull request #2 from NatsumeRaku/bco`）
+- **main HEAD（本断点提交前）**：`a65d5bd8`（`Merge remote-tracking branch 'origin/main' into bco`）
 - **本轮已提交**：
   - `97d8b818`（行647）：0702 en 嵌套「命中」标签对齐；Fool 220604/220610、Zangief UA 元数据同步。
   - `f1bb7cfc`：`export_app.py` 的 DIY effects 回退；新增 `scripts/check_zh_face.py`。
   - `602f6ce5`：PR #2 合并 `bco` → `main`（BCO 系列、术语层、站点、校验全套）。
+  - `7bf25661` / `a6f4948e`：OCR 引擎收敛为 PaddleOCR GPU；`--batch` 改为按尺寸自动。
+  - `a65d5bd8`：BCO P3 合入 `main`（1103–1107 五名斗士 + `Ø Seven` 改名 + `displayNameExceptions`）。
 - **未提交改动**：0。`json-db/zh/05WAN` 那 20 个仅含 `mode: α/β` 的半成品已还原丢弃（en 无对应字段、schema 未登记、代码未消费）。
 
   指针：`_plans/notes-data.md`、`_plans/inbox-data.md`。
+
+- **BCO 上线验收（2026-12-12）**：`build-index` on `a65d5bd8` = success；线上总览「战链线上」7 人
+  （1101 赛博·Ø·七、1102 赛博·空山光、1103 赛博·埃力格、1104 赛博·萨拉菲娜、1105 赛博·吕克、1106 赛博·玛格德莉娜、1107 赛博·瑞弗利姆）；
+  深链 `browse.html?tree=zh&id=1105` 正常出 BCO 角色卡与卡名。
 
 - **OCR 引擎收敛（2026-12-12）**：唯一引擎＝PaddleOCR 3.7 + PP-OCRv6（`mt-venv`，GPU），入口 `_plans/scripts/ocr_paddle.py`。
   - 实测：大照片 30 张 2250×3054 → 0.33 s/张、显存 2.5 GB（batch 4 已打满）；小卡 120 张 360×504 → batch 16 最优，13.5 s（batch 4 是 16.9 s）。
