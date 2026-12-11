@@ -1,0 +1,24 @@
+{
+ "id": "1105",
+ "bco_id": "CHARACTER_LUC",
+ "name": "Cyber Luc",
+ "category": "Fighter",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "full_name": "Cyber Luc",
+ "special_mechanic": "Time",
+ "unique_ability": "Temporal Battery",
+ "component_list": [
+  "110501b",
+  "110504",
+  "110504b",
+  "110505",
+  "110506",
+  "110507",
+  "110508",
+  "110509",
+  "110510"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

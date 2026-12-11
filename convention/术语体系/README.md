@@ -39,4 +39,4 @@ python scripts/check_bco_scope.py
 3. **01–07 零改动**：BCO 工作不得改写 `json-db/{en,zh}/0[1-7]*`；`check_bco_scope.py` 会按 git 基线检查。
 4. **BCO 资产只进** `docs/assets/bco/`。
 5. **旧角色 BCO 版按全新角色录入**：卡文/数值只取 BCO 自己的资料；桌面版只记 `bco/id_map.json` 的 `counterparts` 对照，不建立依赖，不互转录。
-6. **P2 试点**：`Ø Seven`（1101）、`Cyber Hikaru`（1102）、`Cyber Eligor`（1103）、`Cyber Sarafina`（1104）；逐卡来源与字段见 `bco/verify.json`。
+6. **P2 试点**：`Ø Seven`（1101）、`Cyber Hikaru`（1102）、`Cyber Eligor`（1103）、`Cyber Sarafina`（1104）、`Cyber Luc`（1105）；逐卡来源与字段见 `bco/verify.json`。

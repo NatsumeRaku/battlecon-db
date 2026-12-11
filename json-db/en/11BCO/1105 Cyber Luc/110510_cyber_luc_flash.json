@@ -1,0 +1,32 @@
+{
+ "id": "110510",
+ "name": "Flash",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "c4af2c7",
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Stun Guard",
+   "text": "<b>Ignore Stun Guard.</b>"
+  },
+  {
+   "eid": "1a49eb0",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>Start:</b> Advance 1."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

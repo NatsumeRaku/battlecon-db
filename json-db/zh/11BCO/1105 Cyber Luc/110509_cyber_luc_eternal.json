@@ -1,0 +1,35 @@
+{
+ "id": "110509",
+ "name": "Eternal",
+ "name_zh": "永恒",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "9b4a593",
+   "timing": "",
+   "condition": "",
+   "effect": "Soak 1",
+   "text": "<b>吸收 1。</b>"
+  },
+  {
+   "eid": "bf2916d",
+   "timing": "When",
+   "condition": "你被命中",
+   "effect": "Spend any amount of Time for Soak 1 each",
+   "text": "<b>当你被命中时：</b>你可以消耗任意数量的时间，每消耗 1 枚获得 <b>吸收 1</b>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

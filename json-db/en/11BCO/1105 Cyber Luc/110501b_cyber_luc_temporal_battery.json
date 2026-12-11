@@ -1,0 +1,53 @@
+{
+ "id": "110501b",
+ "name": "Temporal Battery",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "effects": [
+  {
+   "eid": "13262a4",
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Start with 2 Time Tokens (max 5)",
+   "text": "<b>Setup:</b> You start with <i-sb>2 Time Tokens</i-sb> <i>(max 5)</i>."
+  },
+  {
+   "eid": "6315040",
+   "timing": "End",
+   "condition": "",
+   "effect": "Gain 1 Time Token",
+   "text": "<b>End:</b> Gain <i-sb>1 Time Token</i-sb>."
+  },
+  {
+   "eid": "4b3616d",
+   "timing": "",
+   "condition": "",
+   "effect": "Time Tokens can be anted or spent on Styles",
+   "text": "Time Tokens can be anted for Priority or movement, and can be spent on various Style effects."
+  },
+  {
+   "eid": "c40e220",
+   "timing": "Ante",
+   "condition": "1 Time",
+   "effect": "Time Surge: +1 Priority",
+   "text": "<b>Time Surge</b> <i>(1 Time)</i>: <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "eid": "ebf2ee8",
+   "timing": "Ante",
+   "condition": "3 Time",
+   "effect": "Time Rush: Start: Advance up to 2",
+   "text": "<b>Time Rush</b> <i>(3 Time)</i>: <b>Start:</b> Advance up to 2."
+  },
+  {
+   "eid": "ea84c0c",
+   "timing": "Ante",
+   "condition": "5 Time",
+   "effect": "Time Stop: Start: Become the Active Player",
+   "text": "<b>Time Stop</b> <i>(5 Time)</i>: <b>Start:</b> Become the Active Player."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

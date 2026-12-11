@@ -1,0 +1,35 @@
+{
+ "id": "110510",
+ "name": "Flash",
+ "name_zh": "闪现",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "c4af2c7",
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Stun Guard",
+   "text": "<b>无视韧性。</b>"
+  },
+  {
+   "eid": "1a49eb0",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>开始：</b>前进 1。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

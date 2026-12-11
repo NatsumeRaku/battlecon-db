@@ -1,0 +1,32 @@
+{
+ "id": "110504",
+ "name": "Stasis Charge",
+ "name_zh": "时滞充能",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 3,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "eid": "6a9a98c",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Prevent the opponent's Triggered abilities; gain 1 Time each",
+   "text": "<b>展示：</b>对手的触发能力不生效。每以此法防止 1 个能力，获得 <i-sb>1 时间</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110504b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

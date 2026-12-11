@@ -1,0 +1,38 @@
+{
+ "id": "110504b",
+ "name": "Temporal Recursion",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "5520085",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend up to 2 Time to advance that many",
+   "text": "<b>Start:</b> Spend up to 2 Time Tokens to advance that many spaces.",
+   "optional": true
+  },
+  {
+   "eid": "452d277",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend up to 5 Time for +2 Power each",
+   "text": "<b>Hit:</b> You may spend up to 5 Time Tokens for <i-sb>+2 Power</i-sb> each.",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110504"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

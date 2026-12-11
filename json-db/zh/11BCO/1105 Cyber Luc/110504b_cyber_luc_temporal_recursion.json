@@ -1,0 +1,41 @@
+{
+ "id": "110504b",
+ "name": "Temporal Recursion",
+ "name_zh": "时间递归",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "5520085",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend up to 2 Time to advance that many",
+   "text": "<b>开始：</b>消耗至多 2 枚时间标记，每枚前进 1 格。",
+   "optional": true
+  },
+  {
+   "eid": "452d277",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend up to 5 Time for +2 Power each",
+   "text": "<b>命中：</b>你可以消耗至多 5 枚时间标记，每枚获得 <i-sb>+2 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110504"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

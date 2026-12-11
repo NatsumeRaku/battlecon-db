@@ -2,7 +2,7 @@
  "version": 1,
  "updatedAt": "2026-12-12",
  "profile": "bco",
- "status": "p2_expanded_4",
+ "status": "p2_expanded_5",
  "policy": {
   "mode": "P2 试点逐卡核验；卡文与数值只取 BCO 自己的资料",
   "noGuess": true,
@@ -54,6 +54,16 @@
     "desktop_counterpart": "0307",
     "counterpart_mode": "reference-only",
     "note": "按全新 BCO 角色录入；桌面版 Sarafina 只记录对照，不参与卡文/数值。"
+   },
+   {
+    "name": "Cyber Luc",
+    "name_zh": "赛博·吕克",
+    "repo_id": "1105",
+    "bco_id": "CHARACTER_LUC",
+    "kind": "bco_new",
+    "desktop_counterpart": "0110",
+    "counterpart_mode": "reference-only",
+    "note": "按全新 BCO 角色录入；桌面版 Luc 只记录对照，不参与卡文/数值。"
    }
   ]
  },
@@ -897,6 +907,171 @@
     "translationSource"
    ],
    "accessed": "2026-12-12"
+  },
+  {
+   "id": "110501b",
+   "name": "Temporal Battery",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168526/922EB2BF50C6526242B1CA70A153BFA2C60F1830/",
+    "https://images.steamusercontent.com/ugc/970974322821168577/FE70604002A77987AE62D3F9DD12000B2972CB8A/",
+    "https://images.steamusercontent.com/ugc/970974322821168550/5472BC60F01F3917CC750513D8249941220FEC4D/",
+    "https://images.steamusercontent.com/ugc/970974322821168567/E7BA4FF4F135F42EFBCABFC624F15D4B88510882/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110505",
+   "name": "Chrono",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168424/9A60D66B7E3543EE46508E51E2F93482A6904056/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110506",
+   "name": "Feinting",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168449/352F7027D0C3550DB1EC8CCFCA807C16D047AAE9/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110507",
+   "name": "Fusion",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168491/947C9C3A16C8AD7350C306BF59CD60A4667B25B2/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110508",
+   "name": "Memento",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168509/D26BE16D83026BBB260E4BEBF4CE867D83BAD6CD/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110509",
+   "name": "Eternal",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168437/76089F68090840C05197FFA364C7503080931302/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110510",
+   "name": "Flash",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168460/D39B3D4D05A90AF3610CFCC59D5AC9C4064BEC72/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110504",
+   "name": "Stasis Charge",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322822635941/B9BE3B9ADFF67016B32641833C54F567CCAD2694/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110504b",
+   "name": "Temporal Recursion",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/970974322821168543/7210EF01055C038D14026752BA8F47F5223CF7E9/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
   }
  ],
  "notes": [
@@ -911,6 +1086,10 @@
   "Sarafina 按 0.19 公告补 Tactical / Locus / Field / Hollow / Silver / Fulminating Vortex / Ritherwhyte Infusion；Hollow 的 Ignore Soak 来自 0.17。",
   "Eligor 按 0.16 公告把 Vengeful 的「无视推动与拉动」写成 Reveal 触发；其余数值/卡文取自在线卡图。",
   "Seven Cold 按 0.19 公告补 +0~1 距离。",
-  "本批仍只做四名角色，不批量。"
+  "本批仍只做四名角色，不批量。",
+  "2026-12-12 追加 Luc；按全新 BCO 角色录入，没有用桌面版文本。",
+  "Luc 的 Temporal Battery 按 UA 卡 + 三张 Time 参考卡录入：End 获得 1 时间；1/3/5 时间分别对应 Time Surge / Time Rush / Time Stop。",
+  "Luc 的 Setup「2 时间（上限 5）」来自旧 BCO 转录与在线指南交叉核对；卡面只印 End 与 ante 说明。",
+  "本批仍只做五名角色，不批量。"
  ]
 }

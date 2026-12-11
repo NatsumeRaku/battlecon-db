@@ -32,6 +32,13 @@
       "repo_dir": "1104 Cyber Sarafina",
       "bco_id": "CHARACTER_SARAFINA",
       "kind": "bco_new"
+    },
+    "1105": {
+      "name": "Cyber Luc",
+      "name_zh": "赛博·吕克",
+      "repo_dir": "1105 Cyber Luc",
+      "bco_id": "CHARACTER_LUC",
+      "kind": "bco_new"
     }
   },
   "counterparts": {
@@ -50,6 +57,12 @@
     "1104": {
       "desktop_id": "0307",
       "desktop_name": "Sarafina",
+      "policy": "reference-only",
+      "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
+    },
+    "1105": {
+      "desktop_id": "0110",
+      "desktop_name": "Luc",
       "policy": "reference-only",
       "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
     }

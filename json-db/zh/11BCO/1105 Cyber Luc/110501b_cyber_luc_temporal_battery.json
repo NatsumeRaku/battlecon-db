@@ -1,0 +1,56 @@
+{
+ "id": "110501b",
+ "name": "Temporal Battery",
+ "name_zh": "时序蓄能",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "effects": [
+  {
+   "eid": "13262a4",
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Start with 2 Time Tokens (max 5)",
+   "text": "<b>初始设置：</b>你以 <i-sb>2 枚时间标记</i-sb>开始<i>（上限 5）</i>。"
+  },
+  {
+   "eid": "6315040",
+   "timing": "End",
+   "condition": "",
+   "effect": "Gain 1 Time Token",
+   "text": "<b>结束：</b>获得 <i-sb>1 枚时间标记</i-sb>。"
+  },
+  {
+   "eid": "4b3616d",
+   "timing": "",
+   "condition": "",
+   "effect": "Time Tokens can be anted or spent on Styles",
+   "text": "时间标记可用于投注以获得速度或移动，也可用于支付各种风格效果。"
+  },
+  {
+   "eid": "c40e220",
+   "timing": "Ante",
+   "condition": "1 时间",
+   "effect": "Time Surge: +1 Priority",
+   "text": "<b>时间涌动</b><i>（1 时间）</i>：<i-sb>+1 速度</i-sb>。"
+  },
+  {
+   "eid": "ebf2ee8",
+   "timing": "Ante",
+   "condition": "3 时间",
+   "effect": "Time Rush: Start: Advance up to 2",
+   "text": "<b>时间突进</b><i>（3 时间）</i>：<b>开始：</b>前进至多 2。"
+  },
+  {
+   "eid": "ea84c0c",
+   "timing": "Ante",
+   "condition": "5 时间",
+   "effect": "Time Stop: Start: Become the Active Player",
+   "text": "<b>时间停止</b><i>（5 时间）</i>：<b>开始：</b>成为先手玩家。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

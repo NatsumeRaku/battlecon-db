@@ -1,0 +1,28 @@
+{
+ "id": "110505",
+ "name": "Chrono",
+ "name_zh": "编年史",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "c5e28f7",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend up to 3 Time to close that many spaces",
+   "text": "<b>开始：</b>消耗至多 3 枚时间标记，每枚逼近 1 格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

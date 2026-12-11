@@ -1,0 +1,29 @@
+{
+ "id": "110508",
+ "name": "Memento",
+ "name_zh": "纪念",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "3ff7fca",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 2 Time for a Power bonus equal to printed Power",
+   "text": "<b>命中：</b>你可以消耗 <i-sb>2 时间</i-sb>，获得等同于你印刷威力的威力加值。",
+   "optional": true
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

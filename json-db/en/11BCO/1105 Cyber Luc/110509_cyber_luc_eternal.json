@@ -1,0 +1,32 @@
+{
+ "id": "110509",
+ "name": "Eternal",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-4",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "9b4a593",
+   "timing": "",
+   "condition": "",
+   "effect": "Soak 1",
+   "text": "<b>Soak 1.</b>"
+  },
+  {
+   "eid": "bf2916d",
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Spend any amount of Time for Soak 1 each",
+   "text": "<b>When you are hit:</b> You may spend any amount of Time for <b>Soak 1</b> per Time spent."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

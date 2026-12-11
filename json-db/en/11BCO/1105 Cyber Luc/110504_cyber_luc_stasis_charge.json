@@ -1,0 +1,29 @@
+{
+ "id": "110504",
+ "name": "Stasis Charge",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 1,
+  "power": 4,
+  "priority": 3,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "eid": "6a9a98c",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Prevent the opponent's Triggered abilities; gain 1 Time each",
+   "text": "<b>Reveal:</b> The opponent's Triggered abilities do not activate. Gain <i-sb>1 Time</i-sb> per ability prevented this way."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110504b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

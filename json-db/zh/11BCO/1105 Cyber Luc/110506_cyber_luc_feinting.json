@@ -1,0 +1,35 @@
+{
+ "id": "110506",
+ "name": "Feinting",
+ "name_zh": "假动作",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+1",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "7443c35",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 1",
+   "text": "<b>开始：</b>后退 1。"
+  },
+  {
+   "eid": "05f303d",
+   "timing": "End",
+   "condition": "",
+   "effect": "Advance 1 or 2",
+   "text": "<b>结束：</b>前进 1 或 2 格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

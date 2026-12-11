@@ -1,0 +1,32 @@
+{
+ "id": "110507",
+ "name": "Fusion",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "e365639",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push the opponent 1 or 2",
+   "text": "<b>Hit:</b> Push the opponent 1 or 2 spaces."
+  },
+  {
+   "eid": "39201de",
+   "timing": "Hit",
+   "condition": "the opponent is at the edge of the board",
+   "effect": "The opponent loses 2 life",
+   "text": "<b>Hit:</b> If the opponent is at the edge of the board, they lose <i-sb>2 life</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

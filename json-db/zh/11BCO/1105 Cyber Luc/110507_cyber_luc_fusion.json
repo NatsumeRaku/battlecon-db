@@ -1,0 +1,35 @@
+{
+ "id": "110507",
+ "name": "Fusion",
+ "name_zh": "聚变",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "e365639",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Push the opponent 1 or 2",
+   "text": "<b>命中：</b>推动对手 1 或 2 格。"
+  },
+  {
+   "eid": "39201de",
+   "timing": "Hit",
+   "condition": "对手位于战场边缘",
+   "effect": "The opponent loses 2 life",
+   "text": "<b>命中：</b>若对手位于战场边缘，失去 <i-sb>2 生命</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

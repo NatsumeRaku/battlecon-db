@@ -1,0 +1,31 @@
+{
+ "id": "1105",
+ "bco_id": "CHARACTER_LUC",
+ "name": "Cyber Luc",
+ "name_zh": "赛博·吕克",
+ "category": "Fighter",
+ "category_zh": "角色",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "full_name": "Cyber Luc",
+ "full_name_zh": "赛博·吕克",
+ "special_mechanic": "Time",
+ "special_mechanic_zh": "时间",
+ "unique_ability": "Temporal Battery",
+ "unique_ability_zh": "时序蓄能",
+ "component_list": [
+  "110501b",
+  "110504",
+  "110504b",
+  "110505",
+  "110506",
+  "110507",
+  "110508",
+  "110509",
+  "110510"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

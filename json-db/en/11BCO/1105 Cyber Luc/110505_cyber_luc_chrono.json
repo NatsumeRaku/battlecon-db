@@ -1,0 +1,25 @@
+{
+ "id": "110505",
+ "name": "Chrono",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "c5e28f7",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Spend up to 3 Time to close that many spaces",
+   "text": "<b>Start:</b> Spend up to 3 Time Tokens to close that many spaces."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

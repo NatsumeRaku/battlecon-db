@@ -1,0 +1,26 @@
+{
+ "id": "110508",
+ "name": "Memento",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "3ff7fca",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 2 Time for a Power bonus equal to printed Power",
+   "text": "<b>Hit:</b> You may spend <i-sb>2 Time</i-sb> to gain a bonus to Power equal to your printed Power.",
+   "optional": true
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}
