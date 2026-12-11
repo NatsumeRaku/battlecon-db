@@ -1,0 +1,31 @@
+{
+ "id": "1103",
+ "bco_id": "CHARACTER_ELIGOR",
+ "name": "Cyber Eligor",
+ "name_zh": "赛博·埃力格",
+ "category": "Fighter",
+ "category_zh": "角色",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "full_name": "Cyber Eligor",
+ "full_name_zh": "赛博·埃力格",
+ "special_mechanic": "Vengeance",
+ "special_mechanic_zh": "复仇",
+ "unique_ability": "Sword of Vengeance",
+ "unique_ability_zh": "复仇之刃",
+ "component_list": [
+  "110301b",
+  "110304",
+  "110304b",
+  "110305",
+  "110306",
+  "110307",
+  "110308",
+  "110309",
+  "110310"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

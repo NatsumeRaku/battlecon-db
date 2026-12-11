@@ -1,0 +1,24 @@
+{
+ "id": "1104",
+ "bco_id": "CHARACTER_SARAFINA",
+ "name": "Cyber Sarafina",
+ "category": "Fighter",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "full_name": "Cyber Sarafina",
+ "special_mechanic": "Projection",
+ "unique_ability": "Projection Swap",
+ "component_list": [
+  "110401b",
+  "110404",
+  "110404b",
+  "110405",
+  "110406",
+  "110407",
+  "110408",
+  "110409",
+  "110410"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

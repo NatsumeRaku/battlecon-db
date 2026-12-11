@@ -1,0 +1,21 @@
+{
+ "id": "110301b",
+ "name": "Sword of Vengeance",
+ "name_zh": "复仇之刃",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "effects": [
+  {
+   "eid": "87d2754",
+   "timing": "",
+   "condition": "",
+   "effect": "Gain Vengeance when damaged; ante for Stun Guard or Stun Immunity",
+   "text": "每当你受到伤害，每受到 1 点伤害获得 1 枚复仇标记。复仇标记可在投注阶段使用：每枚获得 <b>眩晕防护 2</b>；若一次使用 5 枚，则获得<b>眩晕免疫</b>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

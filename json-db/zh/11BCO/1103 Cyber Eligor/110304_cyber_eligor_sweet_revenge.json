@@ -1,0 +1,39 @@
+{
+ "id": "110304",
+ "name": "Sweet Revenge",
+ "name_zh": "甜美的复仇",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": "1~2",
+  "power": 0,
+  "priority": 0,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "eid": "71f1348",
+   "timing": "",
+   "condition": "",
+   "effect": "Your life cannot drop below 1",
+   "text": "<b>你的生命不能降至 1 以下。</b>"
+  },
+  {
+   "eid": "153acd6",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain Power equal to 3 times the opponent's printed attack power",
+   "text": "<b>前置：</b>获得等同于对手印刷攻击威力 3 倍的威力加值。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110304b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

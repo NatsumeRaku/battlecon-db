@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "series": "BCO",
   "prefix": "11",
   "idPattern": "^11\\d{2,}b?$",
@@ -18,12 +18,38 @@
       "name_zh": "赛博·空山光",
       "bco_id": "CHARACTER_HIKARU",
       "kind": "bco_new"
+    },
+    "1103": {
+      "name": "Cyber Eligor",
+      "name_zh": "赛博·埃力格",
+      "repo_dir": "1103 Cyber Eligor",
+      "bco_id": "CHARACTER_ELIGOR",
+      "kind": "bco_new"
+    },
+    "1104": {
+      "name": "Cyber Sarafina",
+      "name_zh": "赛博·萨拉菲娜",
+      "repo_dir": "1104 Cyber Sarafina",
+      "bco_id": "CHARACTER_SARAFINA",
+      "kind": "bco_new"
     }
   },
   "counterparts": {
     "1102": {
       "desktop_id": "0105",
       "desktop_name": "Hikaru",
+      "policy": "reference-only",
+      "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
+    },
+    "1103": {
+      "desktop_id": "0211",
+      "desktop_name": "Eligor",
+      "policy": "reference-only",
+      "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
+    },
+    "1104": {
+      "desktop_id": "0307",
+      "desktop_name": "Sarafina",
       "policy": "reference-only",
       "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
     }

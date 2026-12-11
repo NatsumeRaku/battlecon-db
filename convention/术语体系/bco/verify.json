@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-12",
  "profile": "bco",
- "status": "p2_pilots_entered",
+ "status": "p2_expanded_4",
  "policy": {
   "mode": "P2 试点逐卡核验；卡文与数值只取 BCO 自己的资料",
   "noGuess": true,
@@ -33,7 +33,29 @@
    "desktop_counterpart": "0105",
    "counterpart_mode": "reference-only",
    "note": "按全新角色录入；桌面版 Hikaru 只记录对照，不参与卡文/数值。"
-  }
+  },
+  "expanded": [
+   {
+    "name": "Cyber Eligor",
+    "name_zh": "赛博·埃力格",
+    "repo_id": "1103",
+    "bco_id": "CHARACTER_ELIGOR",
+    "kind": "bco_new",
+    "desktop_counterpart": "0211",
+    "counterpart_mode": "reference-only",
+    "note": "按全新 BCO 角色录入；桌面版 Eligor 只记录对照，不参与卡文/数值。"
+   },
+   {
+    "name": "Cyber Sarafina",
+    "name_zh": "赛博·萨拉菲娜",
+    "repo_id": "1104",
+    "bco_id": "CHARACTER_SARAFINA",
+    "kind": "bco_new",
+    "desktop_counterpart": "0307",
+    "counterpart_mode": "reference-only",
+    "note": "按全新 BCO 角色录入；桌面版 Sarafina 只记录对照，不参与卡文/数值。"
+   }
+  ]
  },
  "sources": {
   "steam_guides": [
@@ -91,6 +113,15 @@
      "Seven Sympathetic: 距离 1/2/3",
      "Seven Reciprocate: Soak 2; Range 1~3",
      "Seven With Feeling: 4~6/3/6 with Soak 3"
+    ]
+   },
+   {
+    "url": "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601",
+    "title": "Version 0.19: Meet Irialandradayamorella!",
+    "accessed": "2026-12-12",
+    "fields": [
+     "Sarafina Tactical / Locus / Field / Hollow / Silver / Fulminating Vortex / Ritherwhyte Infusion 的 0.19 改动",
+     "Seven Cold +0~1 Range；Remote After: Advance up to 1"
     ]
    }
   ],
@@ -534,6 +565,338 @@
     "translationSource"
    ],
    "accessed": "2026-12-11"
+  },
+  {
+   "id": "110301b",
+   "name": "Sword of Vengeance",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749937436/7C152A90CE8902508C02EEBC95794F68254348E7/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110305",
+   "name": "Chained",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749937810/8902D6266DB8A405DF0824ADBF725DB95A3635EF/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110306",
+   "name": "Martial",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749939589/0940DEF832B331194289934567FD901FCB3EFCCE/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110307",
+   "name": "Retribution",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749939986/38989BAADB1509040D4DCAC132D94C9D329D429E/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110308",
+   "name": "Vengeful",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749940475/69FEBBC6E5C7DB7A1452BD8D001F2652AA14E3DE/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2450411965549220308"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110309",
+   "name": "Counter",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749939077/C6B700E04226119FADBEC2FD2F06D2801370566A/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110310",
+   "name": "Aegis",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749940948/9FF6F74E41DEF5091065D3A9526B154EE745187E/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110304",
+   "name": "Sweet Revenge",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749941468/70060486BF953C727199A3E00125793965273709/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110304b",
+   "name": "Sheet Lightning",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/964223454749941910/ABA92D3295335BD14B2CDC10FC8D26A23044C494/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110401b",
+   "name": "Projection Swap",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673828278/C44FD7F9C22AC9D85E2BBAC7B7A0DBE304D37487/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110405",
+   "name": "Silver",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673937422/0134E06A756A92506DA375D19782F1F4845FE829/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110406",
+   "name": "Hollow",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211792292276578/5D523E0F60CF0037BA39BF96E160E64592F991E4/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110407",
+   "name": "Tactical",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673936918/A772E0547240D4DA4370C7420DFAE1618A3FB9B0/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110408",
+   "name": "Locus",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673939391/16A2923FBCBBEAEE177824C7F84AB42E2090F8A1/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110409",
+   "name": "Implosion",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673939877/7C6E82EEFD305A91D2452159EA5DE1CEF2C81D56/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110410",
+   "name": "Field",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673943123/2971FD4143A636FCF3EABEE07F57E3DEB918C72A/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110404",
+   "name": "Fulminating Vortex",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673943717/DF2FA7E179AEE4DD55E8F47165EA6FAC96A5018C/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110404b",
+   "name": "Ritherwhyte Infusion",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/946211678673944456/1DD4A669CB0278F46BD6A42112A7253518C111AC/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
   }
  ],
  "notes": [
@@ -543,6 +906,11 @@
   "Seven Sympathetic 的 0.21 公告写 Advances 1,2,3，旧卡面写 Close 1 or 2；本库按卡面术语用「逼近 1、2 或 3」，并在本文件留痕。",
   "Hikaru 按 BCO 自己的套件录入（含 Advancing，桌面版为 Crossup），不写 variant_of，不采用桌面版文本。",
   "旧角色 BCO 版与桌面版是两个独立角色；id_map.json 的 counterparts 只记录人工对照，脚本不读取为依赖。",
-  "所有数值/卡文均为 P2 试点文件，未做批量。"
+  "所有数值/卡文均为 P2 试点文件，未做批量。",
+  "2026-12-12 追加 Eligor / Sarafina；两者按全新 BCO 角色录入，没有用桌面版文本。",
+  "Sarafina 按 0.19 公告补 Tactical / Locus / Field / Hollow / Silver / Fulminating Vortex / Ritherwhyte Infusion；Hollow 的 Ignore Soak 来自 0.17。",
+  "Eligor 按 0.16 公告把 Vengeful 的「无视推动与拉动」写成 Reveal 触发；其余数值/卡文取自在线卡图。",
+  "Seven Cold 按 0.19 公告补 +0~1 距离。",
+  "本批仍只做四名角色，不批量。"
  ]
 }

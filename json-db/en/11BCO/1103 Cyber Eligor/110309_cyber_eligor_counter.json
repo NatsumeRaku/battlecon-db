@@ -1,0 +1,32 @@
+{
+ "id": "110309",
+ "name": "Counter",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "b36a6f8",
+   "timing": "Start",
+   "condition": "the opponent played the same base as you",
+   "effect": "Stun the opponent",
+   "text": "<b>Start:</b> If your opponent played the same base as you, stun them."
+  },
+  {
+   "eid": "a104c26",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance up to 1 per damage taken",
+   "text": "<b>Before:</b> Advance up to 1 space per point of damage taken this beat."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

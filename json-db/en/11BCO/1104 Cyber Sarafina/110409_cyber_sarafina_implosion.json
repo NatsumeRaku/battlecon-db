@@ -1,0 +1,39 @@
+{
+ "id": "110409",
+ "name": "Implosion",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "7a58cfd",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 4",
+   "text": "<b>Projection 4.</b>"
+  },
+  {
+   "eid": "2103abe",
+   "timing": "",
+   "condition": "",
+   "effect": "Dodge attacks at range 1",
+   "text": "<b>Dodge attacks at range 1.</b>"
+  },
+  {
+   "eid": "d6f3f70",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1 or 2",
+   "text": "<b>Hit:</b> Pull 1 or 2."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "110401b",
+ "name": "Projection Swap",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "effects": [
+  {
+   "eid": "39fb2ef",
+   "timing": "",
+   "condition": "",
+   "effect": "Move to the Projection Marker's space and remove it",
+   "text": "If your Projection Marker is in an unoccupied space, move to that space and remove your marker."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

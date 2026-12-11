@@ -1,0 +1,36 @@
+{
+ "id": "110407",
+ "name": "Tactical",
+ "name_zh": "战术",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "64b5cb6",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection X on either edge of the arena",
+   "text": "<b>投影 X</b><i>（X 为战场边缘之一）</i>。若你被眩晕，不放置投影标记。"
+  },
+  {
+   "eid": "7ec9df3",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 2 Force for +1 Power",
+   "text": "<b>命中：</b>你可以消耗 <i-sb>2 能量</i-sb>，获得 <i-sb>+1 威力</i-sb>。",
+   "optional": true
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "1104",
+ "bco_id": "CHARACTER_SARAFINA",
+ "name": "Cyber Sarafina",
+ "name_zh": "赛博·萨拉菲娜",
+ "category": "Fighter",
+ "category_zh": "角色",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "full_name": "Cyber Sarafina",
+ "full_name_zh": "赛博·萨拉菲娜",
+ "special_mechanic": "Projection",
+ "special_mechanic_zh": "投影",
+ "unique_ability": "Projection Swap",
+ "unique_ability_zh": "投影交换",
+ "component_list": [
+  "110401b",
+  "110404",
+  "110404b",
+  "110405",
+  "110406",
+  "110407",
+  "110408",
+  "110409",
+  "110410"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "110307",
+ "name": "Retribution",
+ "name_zh": "报复",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "226edc2",
+   "timing": "",
+   "condition": "",
+   "effect": "Soak 2; gain Vengeance per damage soaked (max 2)",
+   "text": "<b>吸收 2。</b>每吸收 1 点伤害，获得 1 枚复仇<i>（至多 2 枚）</i>。"
+  },
+  {
+   "eid": "d2d48eb",
+   "timing": "Before",
+   "condition": "你被命中",
+   "effect": "Move directly adjacent to the opponent",
+   "text": "<b>前置：</b>若你被命中，你可以直接移动至对手相邻格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

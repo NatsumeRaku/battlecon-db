@@ -1,0 +1,35 @@
+{
+ "id": "110310",
+ "name": "Aegis",
+ "name_zh": "宙斯神盾",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "priority": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "8fe9c4f",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Gain Soak 1 per Vengeance anted",
+   "text": "<b>开始：</b>每投注 1 枚复仇，获得 <b>吸收 1</b>。"
+  },
+  {
+   "eid": "0ccb5b0",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain Power equal to the opponent's printed attack power",
+   "text": "<b>前置：</b>获得等同于对手印刷攻击威力的威力加值。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

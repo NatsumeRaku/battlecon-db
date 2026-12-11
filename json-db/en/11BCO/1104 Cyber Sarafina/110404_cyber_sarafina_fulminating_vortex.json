@@ -1,0 +1,29 @@
+{
+ "id": "110404",
+ "name": "Fulminating Vortex",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 3,
+  "power": 7,
+  "priority": 8,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "32be5a9",
+   "timing": "",
+   "condition": "",
+   "effect": "No effects",
+   "text": "<b>No effects.</b>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110404b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "110404b",
+ "name": "Ritherwhyte Infusion",
+ "name_zh": "瑞泽怀特注射",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": "1~3",
+  "power": 3,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "fc14ef1",
+   "timing": "After",
+   "condition": "",
+   "effect": "For the rest of the duel, +0~2 Range on all attacks; End: lose 1 life",
+   "text": "<b>后置：</b>此后整场决斗中，萨拉菲娜的所有攻击获得 <i-sb>+0~2 距离</i-sb>；<b>结束：</b>失去 1 生命。"
+  },
+  {
+   "eid": "11e72d4",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Gain 2 Life",
+   "text": "<b>命中：</b>获得 <i-sb>2 生命</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110404"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

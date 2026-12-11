@@ -1,0 +1,39 @@
+{
+ "id": "110308",
+ "name": "Vengeful",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "eid": "9f0e2a5",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Ignore pushes and pulls",
+   "text": "<b>Reveal:</b> You ignore pushes and pulls."
+  },
+  {
+   "eid": "a8c62ac",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>Before:</b> Advance 1."
+  },
+  {
+   "eid": "b43fd83",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Gain 2 Vengeance",
+   "text": "<b>Hit:</b> Gain <i-sb>2 Vengeance</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

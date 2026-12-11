@@ -1,0 +1,42 @@
+{
+ "id": "110408",
+ "name": "Locus",
+ "name_zh": "轨迹",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "ba468c9",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 3",
+   "text": "<b>投影 3。</b>"
+  },
+  {
+   "eid": "9d3799f",
+   "timing": "Reveal",
+   "condition": "你本回合与对手换边",
+   "effect": "+4 Priority",
+   "text": "<b>展示：</b>若你本回合与对手换边，<i-sb>+4 速度</i-sb>。"
+  },
+  {
+   "eid": "8882f56",
+   "timing": "Start",
+   "condition": "对手位于你的投影上",
+   "effect": "Gain 2 Force and Pull 1",
+   "text": "<b>开始：</b>若对手位于你的投影上，获得 <i-sb>2 能量</i-sb> 并拉动 1。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

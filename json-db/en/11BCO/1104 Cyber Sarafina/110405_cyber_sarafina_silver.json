@@ -1,0 +1,39 @@
+{
+ "id": "110405",
+ "name": "Silver",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "04bdce6",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<b>Projection 2.</b>"
+  },
+  {
+   "eid": "62c0c3e",
+   "timing": "",
+   "condition": "",
+   "effect": "Opponent's Power and Priority cannot exceed printed values",
+   "text": "This beat, the opponent's Power and Priority cannot be increased above their printed values."
+  },
+  {
+   "eid": "ee696aa",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1 or 2",
+   "text": "<b>Before:</b> Advance 1 or 2."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

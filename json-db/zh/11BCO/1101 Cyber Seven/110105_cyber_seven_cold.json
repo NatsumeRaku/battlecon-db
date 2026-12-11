@@ -9,7 +9,7 @@
  "series_full_zh": "战链线上",
  "crest": "<red-diamond>",
  "stats": {
-  "range": "+0",
+  "range": "0~1",
   "power": "+1",
   "priority": "-1",
   "guard": "+3"

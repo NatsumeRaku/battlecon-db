@@ -1,0 +1,25 @@
+{
+ "id": "110306",
+ "name": "Martial",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "c9d7e59",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain +2 Power if damaged; +2 more with 5 Vengeance",
+   "text": "<b>Before:</b> Gain <i-sb>+2 Power</i-sb> if you took damage this beat. Additionally, gain <i-sb>+2 Power</i-sb> if you have 5 Vengeance."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "110304b",
+ "name": "Sheet Lightning",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": "3~6",
+  "power": 5,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "35a6c80",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance until adjacent to the opponent",
+   "text": "<b>Hit:</b> Advance until you are adjacent to the opponent."
+  },
+  {
+   "eid": "985ecf0",
+   "timing": "End",
+   "condition": "you hit the opponent",
+   "effect": "The opponent cannot move next beat",
+   "text": "<b>End:</b> If you hit the opponent, they cannot move next beat."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110304"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

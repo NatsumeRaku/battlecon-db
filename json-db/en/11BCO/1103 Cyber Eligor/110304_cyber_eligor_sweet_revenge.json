@@ -1,0 +1,36 @@
+{
+ "id": "110304",
+ "name": "Sweet Revenge",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": "1~2",
+  "power": 0,
+  "priority": 0,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "eid": "71f1348",
+   "timing": "",
+   "condition": "",
+   "effect": "Your life cannot drop below 1",
+   "text": "<b>Your life cannot drop below 1.</b>"
+  },
+  {
+   "eid": "153acd6",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain Power equal to 3 times the opponent's printed attack power",
+   "text": "<b>Before:</b> Gain a Power bonus equal to 3 times the opponent's printed attack power."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110304b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

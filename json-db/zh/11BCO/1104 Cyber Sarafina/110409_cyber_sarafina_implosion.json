@@ -1,0 +1,42 @@
+{
+ "id": "110409",
+ "name": "Implosion",
+ "name_zh": "内爆",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "7a58cfd",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 4",
+   "text": "<b>投影 4。</b>"
+  },
+  {
+   "eid": "2103abe",
+   "timing": "",
+   "condition": "",
+   "effect": "Dodge attacks at range 1",
+   "text": "<b>回避距离 1 的攻击。</b>"
+  },
+  {
+   "eid": "d6f3f70",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Pull 1 or 2",
+   "text": "<b>命中：</b>拉动 1 或 2。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

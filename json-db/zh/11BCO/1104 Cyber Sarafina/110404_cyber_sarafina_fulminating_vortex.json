@@ -1,0 +1,32 @@
+{
+ "id": "110404",
+ "name": "Fulminating Vortex",
+ "name_zh": "终级涡流",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 3,
+  "power": 7,
+  "priority": 8,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "32be5a9",
+   "timing": "",
+   "condition": "",
+   "effect": "No effects",
+   "text": "<b>无效果。</b>"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110404b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

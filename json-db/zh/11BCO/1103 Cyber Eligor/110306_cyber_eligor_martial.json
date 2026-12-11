@@ -1,0 +1,28 @@
+{
+ "id": "110306",
+ "name": "Martial",
+ "name_zh": "武术",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "0~1",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "c9d7e59",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain +2 Power if damaged; +2 more with 5 Vengeance",
+   "text": "<b>前置：</b>若你本回合受到过伤害，获得 <i-sb>+2 威力</i-sb>。此外，若你有 5 枚复仇，再获得 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

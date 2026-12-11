@@ -1,0 +1,39 @@
+{
+ "id": "110406",
+ "name": "Hollow",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "67f5334",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<b>Projection 2.</b>"
+  },
+  {
+   "eid": "efd5620",
+   "timing": "Hit",
+   "condition": "Range 3",
+   "effect": "+2 Power and ignore Soak",
+   "text": "<b>Hit, Range 3:</b> <i-sb>+2 Power</i-sb> and ignore <b>Soak</b>."
+  },
+  {
+   "eid": "186cc6a",
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Gain 1 Force",
+   "text": "<b>Damage:</b> Gain <i-sb>1 Force</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

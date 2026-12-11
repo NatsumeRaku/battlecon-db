@@ -1,0 +1,33 @@
+{
+ "id": "110407",
+ "name": "Tactical",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "64b5cb6",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection X on either edge of the arena",
+   "text": "<b>Projection X</b> <i>(X is either edge of the arena)</i>. Do not place your Projection Marker if you are stunned."
+  },
+  {
+   "eid": "7ec9df3",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend 2 Force for +1 Power",
+   "text": "<b>Hit:</b> You may spend <i-sb>2 Force</i-sb> for <i-sb>+1 Power</i-sb>.",
+   "optional": true
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

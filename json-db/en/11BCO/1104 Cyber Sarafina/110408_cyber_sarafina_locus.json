@@ -1,0 +1,39 @@
+{
+ "id": "110408",
+ "name": "Locus",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "ba468c9",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 3",
+   "text": "<b>Projection 3.</b>"
+  },
+  {
+   "eid": "9d3799f",
+   "timing": "Reveal",
+   "condition": "you switched sides with the opponent this beat",
+   "effect": "+4 Priority",
+   "text": "<b>Reveal:</b> If you have switched sides with an opponent this beat, <i-sb>+4 Priority</i-sb>."
+  },
+  {
+   "eid": "8882f56",
+   "timing": "Start",
+   "condition": "the opponent is on your Projection",
+   "effect": "Gain 2 Force and Pull 1",
+   "text": "<b>Start:</b> If the opponent is on your Projection, gain <i-sb>2 Force</i-sb> and Pull 1."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

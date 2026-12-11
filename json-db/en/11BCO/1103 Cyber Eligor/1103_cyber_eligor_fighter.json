@@ -1,0 +1,24 @@
+{
+ "id": "1103",
+ "bco_id": "CHARACTER_ELIGOR",
+ "name": "Cyber Eligor",
+ "category": "Fighter",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "full_name": "Cyber Eligor",
+ "special_mechanic": "Vengeance",
+ "unique_ability": "Sword of Vengeance",
+ "component_list": [
+  "110301b",
+  "110304",
+  "110304b",
+  "110305",
+  "110306",
+  "110307",
+  "110308",
+  "110309",
+  "110310"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

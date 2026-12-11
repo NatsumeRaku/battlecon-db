@@ -1,0 +1,25 @@
+{
+ "id": "110305",
+ "name": "Chained",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "cf6b4d9",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Discard any number of Vengeance Tokens to pull 1 per token",
+   "text": "<b>Before:</b> Discard any number of Vengeance Tokens to pull the opponent 1 space per token discarded."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "110410",
+ "name": "Field",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "5b87f6e",
+   "timing": "",
+   "condition": "",
+   "effect": "X is spaces containing or adjacent to your Projection Marker",
+   "text": "X is spaces containing or adjacent to your Projection Marker."
+  },
+  {
+   "eid": "10c7f4f",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent cannot move; gain 2 Force",
+   "text": "<b>Hit:</b> The opponent cannot move for the rest of the beat. Gain <i-sb>2 Force</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "110301b",
+ "name": "Sword of Vengeance",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "effects": [
+  {
+   "eid": "87d2754",
+   "timing": "",
+   "condition": "",
+   "effect": "Gain Vengeance when damaged; ante for Stun Guard or Stun Immunity",
+   "text": "Whenever you take damage, gain 1 Vengeance Token per damage taken. Vengeance Tokens can be anted for Stun Guard 2 each, or Stun Immunity if 5 are anted."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

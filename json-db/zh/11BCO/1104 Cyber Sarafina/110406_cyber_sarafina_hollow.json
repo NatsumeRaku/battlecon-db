@@ -1,0 +1,42 @@
+{
+ "id": "110406",
+ "name": "Hollow",
+ "name_zh": "空洞",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "1~2",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "67f5334",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<b>投影 2。</b>"
+  },
+  {
+   "eid": "efd5620",
+   "timing": "Hit",
+   "condition": "距离 3",
+   "effect": "+2 Power and ignore Soak",
+   "text": "<b>命中，距离 3：</b><i-sb>+2 威力</i-sb> 且无视<b>吸收</b>。"
+  },
+  {
+   "eid": "186cc6a",
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Gain 1 Force",
+   "text": "<b>伤害：</b>获得 <i-sb>1 能量</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

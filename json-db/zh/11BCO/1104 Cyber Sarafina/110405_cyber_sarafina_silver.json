@@ -1,0 +1,42 @@
+{
+ "id": "110405",
+ "name": "Silver",
+ "name_zh": "银色",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "04bdce6",
+   "timing": "",
+   "condition": "",
+   "effect": "Projection 2",
+   "text": "<b>投影 2。</b>"
+  },
+  {
+   "eid": "62c0c3e",
+   "timing": "",
+   "condition": "",
+   "effect": "Opponent's Power and Priority cannot exceed printed values",
+   "text": "本回合，对手的威力与速度不能被提升至其印刷值以上。"
+  },
+  {
+   "eid": "ee696aa",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1 or 2",
+   "text": "<b>前置：</b>前进 1 或 2。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

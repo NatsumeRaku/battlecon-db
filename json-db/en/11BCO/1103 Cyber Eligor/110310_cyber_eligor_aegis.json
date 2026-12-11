@@ -1,0 +1,32 @@
+{
+ "id": "110310",
+ "name": "Aegis",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 0,
+  "priority": 0,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "8fe9c4f",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Gain Soak 1 per Vengeance anted",
+   "text": "<b>Start:</b> Gain <b>Soak 1</b> per Vengeance anted."
+  },
+  {
+   "eid": "0ccb5b0",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain Power equal to the opponent's printed attack power",
+   "text": "<b>Before:</b> Gain a power bonus equal to your opponent's printed attack power."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

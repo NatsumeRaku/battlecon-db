@@ -1,0 +1,39 @@
+{
+ "id": "110304b",
+ "name": "Sheet Lightning",
+ "name_zh": "闪电加护",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": "3~6",
+  "power": 5,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "35a6c80",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Advance until adjacent to the opponent",
+   "text": "<b>命中：</b>前进直到与对手相邻。"
+  },
+  {
+   "eid": "985ecf0",
+   "timing": "End",
+   "condition": "你命中了对手",
+   "effect": "The opponent cannot move next beat",
+   "text": "<b>结束：</b>若你命中了对手，对手下回合不能移动。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110304"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

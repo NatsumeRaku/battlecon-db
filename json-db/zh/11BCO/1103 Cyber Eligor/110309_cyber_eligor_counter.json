@@ -1,0 +1,35 @@
+{
+ "id": "110309",
+ "name": "Counter",
+ "name_zh": "反击",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "b36a6f8",
+   "timing": "Start",
+   "condition": "对手使用了与你相同的招式",
+   "effect": "Stun the opponent",
+   "text": "<b>开始：</b>若对手使用了与你相同的招式，眩晕对手。"
+  },
+  {
+   "eid": "a104c26",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance up to 1 per damage taken",
+   "text": "<b>前置：</b>本回合你每受到 1 点伤害，前进至多 1 格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

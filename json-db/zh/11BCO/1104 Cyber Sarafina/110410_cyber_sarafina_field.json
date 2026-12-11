@@ -1,0 +1,35 @@
+{
+ "id": "110410",
+ "name": "Field",
+ "name_zh": "力场",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "X",
+  "power": 4,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "5b87f6e",
+   "timing": "",
+   "condition": "",
+   "effect": "X is spaces containing or adjacent to your Projection Marker",
+   "text": "X 为包含你的投影标记或与其相邻的格。"
+  },
+  {
+   "eid": "10c7f4f",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent cannot move; gain 2 Force",
+   "text": "<b>命中：</b>本回合剩余时间内对手不能移动。获得 <i-sb>2 能量</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

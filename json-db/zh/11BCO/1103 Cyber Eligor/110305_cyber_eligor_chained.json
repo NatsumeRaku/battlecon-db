@@ -1,0 +1,28 @@
+{
+ "id": "110305",
+ "name": "Chained",
+ "name_zh": "束缚",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "cf6b4d9",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Discard any number of Vengeance Tokens to pull 1 per token",
+   "text": "<b>前置：</b>弃置任意数量的复仇标记，每弃置 1 枚，拉动对手 1 格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

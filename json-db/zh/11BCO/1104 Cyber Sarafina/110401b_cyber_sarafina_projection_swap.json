@@ -1,0 +1,21 @@
+{
+ "id": "110401b",
+ "name": "Projection Swap",
+ "name_zh": "投影交换",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "effects": [
+  {
+   "eid": "39fb2ef",
+   "timing": "",
+   "condition": "",
+   "effect": "Move to the Projection Marker's space and remove it",
+   "text": "若你的投影标记位于未被占据的格，移动至该格并移除你的标记。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "110308",
+ "name": "Vengeful",
+ "name_zh": "复仇",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "eid": "9f0e2a5",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Ignore pushes and pulls",
+   "text": "<b>展示：</b>你无视推动与拉动。"
+  },
+  {
+   "eid": "a8c62ac",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>前置：</b>前进 1。"
+  },
+  {
+   "eid": "b43fd83",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Gain 2 Vengeance",
+   "text": "<b>命中：</b>获得 <i-sb>2 枚复仇</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}
