@@ -1,0 +1,42 @@
+{
+ "id": "110106",
+ "name": "Undaunted",
+ "name_zh": "无畏",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "eid": "614294c",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1, 2, or 3",
+   "text": "<b>前置：</b>前进 1、2 或 3。"
+  },
+  {
+   "eid": "5431f11",
+   "timing": "When",
+   "condition": "你被命中",
+   "effect": "Opponents at Range 3+ have -2 Power",
+   "text": "<b>当你被命中时：</b>距离 3+ 的对手 <i-sb>-2 威力</i-sb>。<i>（命中后）</i>"
+  },
+  {
+   "eid": "84906a6",
+   "timing": "Recycle",
+   "condition": "你被命中",
+   "effect": "Upgrade this Style",
+   "text": "<b>循环：</b>若你被命中，升级此风格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

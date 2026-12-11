@@ -1,6 +1,6 @@
 # 11BCO — 战链线上（zh）
 
-当前只有 P1 骨架，未存任何卡牌 JSON。
+P2 试点已录入：`1101 Cyber Seven / 赛博·负七`（14 卡）、`1102 Cyber Hikaru / 赛博·空山光`（9 卡）。其他 BCO 角色未录入，不批量。
 
 - `series`：`BCO`
 - `series_full`：`BattleCON Online`
@@ -10,6 +10,6 @@
 - id 前缀：`11`
 - 角色名：`赛博·<中文名>`
 - 卡名（风格、招式、终结技）：不加 `赛博·` 前缀
-- 旧角色 BCO 版：`variant_of` 指回 01–07 桌面版斗士 id；卡文沿用桌面版，只允许改数值与角色名前缀。
+- 旧角色 BCO 版：按全新角色录入；卡文与数值都来自 BCO 自己的资料，不拿桌面版文本改数值，不写 `variant_of`。桌面版只在 `convention/术语体系/bco/id_map.json` 的 `counterparts` 里记对照，不建立依赖。
 
-P2 停在 P1。来源、已核字段、日期与缺失项见 `convention/术语体系/bco/verify.json`。不要添加猜测卡、占位 id 或批量导入。
+来源、已核字段、日期与说明见 `convention/术语体系/bco/verify.json`。不要添加猜测卡、占位 id 或批量导入。

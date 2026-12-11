@@ -1,0 +1,21 @@
+{
+ "id": "110101b",
+ "name": "Empath",
+ "name_zh": "共感",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "effects": [
+  {
+   "eid": "95f54f7",
+   "timing": "",
+   "condition": "",
+   "effect": "Your Styles are upgraded when you are hit",
+   "text": "当你被命中时，你的风格升级。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

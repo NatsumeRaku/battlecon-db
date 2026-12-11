@@ -1,0 +1,39 @@
+{
+ "id": "110115",
+ "name": "Absorption",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": 0,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "eid": "571b3cc",
+   "timing": "",
+   "condition": "",
+   "effect": "You cannot take more than 4 damage this beat",
+   "text": "<b>You cannot take more than 4 damage this beat.</b>"
+  },
+  {
+   "eid": "086978f",
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 2 Life",
+   "text": "<b>After:</b> Regain <i-sb>2 Life</i-sb>."
+  },
+  {
+   "eid": "f78c554",
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Gain +2 Power next beat",
+   "text": "<b>End:</b> If you were hit, gain <i-sb>+2 Power</i-sb> next beat."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "110111",
+ "name": "Friendly",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "d0bb8c6",
+   "timing": "",
+   "condition": "",
+   "effect": "The opponent cannot retreat",
+   "text": "<b>The opponent cannot retreat.</b>"
+  },
+  {
+   "eid": "a62bf5e",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>Start:</b> Advance 1."
+  },
+  {
+   "eid": "6a82f9f",
+   "timing": "After",
+   "condition": "the opponent was hit and is not stunned",
+   "effect": "Regain 2 Life",
+   "text": "<b>After:</b> If the opponent was hit and is not stunned, regain <i-sb>2 Life</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

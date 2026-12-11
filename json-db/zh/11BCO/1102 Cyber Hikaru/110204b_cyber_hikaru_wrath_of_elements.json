@@ -1,0 +1,32 @@
+{
+ "id": "110204b",
+ "name": "Wrath of Elements",
+ "name_zh": "元素之怒",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "priority": 8,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "e200009",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply all tokens",
+   "text": "<b>展示：</b>应用全部元素。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110204"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

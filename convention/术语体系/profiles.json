@@ -48,13 +48,13 @@
       },
       "requiredKeys": [
         "id",
-        "bco_id",
         "name",
         "category",
         "series",
         "source",
         "translationSource"
       ],
+      "bcoIdOn": "Fighter",
       "zhExtraRequired": [
         "name_zh",
         "translationSource"
@@ -68,15 +68,10 @@
         "forbiddenEn": "Cyber ",
         "forbiddenZh": "赛博·"
       },
-      "variantOfPrefixes": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07"
-      ],
+      "desktopCounterpart": {
+        "mode": "reference-only",
+        "note": "旧角色 BCO 版按全新角色录入；桌面版只记录对照，不提供卡文/数值，不建立依赖。"
+      },
       "assetDir": "docs/assets/bco",
       "globalTermFiles": [
         "convention/官方搭配表.json",

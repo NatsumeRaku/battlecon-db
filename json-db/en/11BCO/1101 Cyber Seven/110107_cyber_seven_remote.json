@@ -1,0 +1,39 @@
+{
+ "id": "110107",
+ "name": "Remote",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "2~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "b79bda5",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 2",
+   "text": "<b>Start:</b> Retreat 2."
+  },
+  {
+   "eid": "ba6802c",
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance up to 1",
+   "text": "<b>After:</b> Advance up to 1."
+  },
+  {
+   "eid": "a76f355",
+   "timing": "Recycle",
+   "condition": "you were hit",
+   "effect": "Upgrade this Style",
+   "text": "<b>Recycle:</b> If you were hit, upgrade this Style."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

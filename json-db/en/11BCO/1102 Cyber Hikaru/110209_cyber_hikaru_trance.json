@@ -1,0 +1,32 @@
+{
+ "id": "110209",
+ "name": "Trance",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "bdd1dbc",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Recover the token used this beat and lose its bonus",
+   "text": "<b>Reveal:</b> Recover the token used this beat and lose its bonus."
+  },
+  {
+   "eid": "40ff4d9",
+   "timing": "End",
+   "condition": "",
+   "effect": "Regain 1 token",
+   "text": "<b>End:</b> Regain 1 token."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

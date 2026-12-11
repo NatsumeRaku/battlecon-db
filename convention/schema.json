@@ -19,7 +19,6 @@
  "keyOrder": [
   "id",
   "bco_id",
-  "variant_of",
   "name",
   "name_zh",
   "category",
@@ -68,7 +67,6 @@
  "allowedKeys": [
   "id",
   "bco_id",
-  "variant_of",
   "name",
   "name_zh",
   "category",

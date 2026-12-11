@@ -1,0 +1,43 @@
+{
+ "id": "110204",
+ "name": "Four Winds",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "f7173e3",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Recover the token used this beat",
+   "text": "<b>Reveal:</b> Recover the token used this beat."
+  },
+  {
+   "eid": "3cda9ae",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance up to 2",
+   "text": "<b>Before:</b> Advance up to 2."
+  },
+  {
+   "eid": "566c5ce",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all tokens; +2 Power each",
+   "text": "<b>Hit:</b> Regain all tokens. Gain <i-sb>+2 Power</i-sb> for each token regained this way."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110204b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

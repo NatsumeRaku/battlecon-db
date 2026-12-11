@@ -1,0 +1,42 @@
+{
+ "id": "110107",
+ "name": "Remote",
+ "name_zh": "疏远",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "2~3",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "b79bda5",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Retreat 2",
+   "text": "<b>开始：</b>后退 2。"
+  },
+  {
+   "eid": "ba6802c",
+   "timing": "After",
+   "condition": "",
+   "effect": "Advance up to 1",
+   "text": "<b>后置：</b>前进至多 1。"
+  },
+  {
+   "eid": "a76f355",
+   "timing": "Recycle",
+   "condition": "你被命中",
+   "effect": "Upgrade this Style",
+   "text": "<b>循环：</b>若你被命中，升级此风格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

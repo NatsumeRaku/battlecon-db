@@ -27,18 +27,18 @@ BCO 是线上数字卡，不是实体系列；不得套用 01–07 的实卡来�
 2. 所有 BCO 角色的 `name_zh` / `full_name_zh` 统一为 **`赛博·<中文名>`**。
    - 例：`赛博·埃力格`、`赛博·负七`（`负七` 为既有考据译名，待 P2 定稿）。
 3. 角色卡以外的卡名（风格、独有招式、终结技、状态效果牌等）**不加** `Cyber ` / `赛博·` 前缀，沿用桌面版或 BCO 卡面名。
-4. 旧角色 BCO 版必须用 `variant_of` 指回其 01–07 桌面版斗士 id；原生 BCO 角色不写 `variant_of`。
-5. 旧角色 BCO 版只允许改数值与角色名前缀；卡文沿用桌面版。若在线 BCO 卡文与桌面版有文本差异，停止该试点，不自行改写。
+4. 旧角色 BCO 版按**全新角色**录入：卡文与数值都来自 BCO 自己的资料，不拿桌面版文本改数值，不写 `variant_of`。
+5. 桌面版只作为对照记录：需要时写进 `bco/id_map.json` 的 `counterparts`，仅作人工参考，脚本不据此推断卡文/数值，也不建立依赖。
 
 ## 3. 字段
 
 | 字段 | 规则 |
 |---|---|
-| `bco_id` | BCO 原生标识。必填；同一角色唯一。允许 BCO 客户端的符号 id（如 `CHARACTER_SEVEN`），但不得用 `11` 号段数字 id 冒充原生 id。 |
-| `variant_of` | 仅旧角色 BCO 版使用；值必须是已存在的 01–07 四位斗士 id（`^0[1-7]\d{2}$`）。 |
+| `bco_id` | BCO 原生标识。仅 `category = Fighter` 必填；同一角色唯一。允许 BCO 客户端的符号 id（如 `CHARACTER_SEVEN`），但不得用 `11` 号段数字 id 冒充原生 id。卡牌不要求 `bco_id`。 |
 | `translationSource` | en 树写 `BCO Official`；zh 树统一写 `BCO Project`。不得写 `Official Card` 或 `Pending Verification`。 |
 | `source` | BCO 条目只用 `BCO Official`。 |
-| `component_list` / `linked` | BCO 条目只引用 `11` 号段 id；唯一例外是 `variant_of` 指回 01–07。 |
+| `component_list` / `linked` | BCO 条目只引用 `11` 号段 id；不引用 01–07。 |
+| 桌面版对照 | 只写 `bco/id_map.json` 的 `counterparts`，不写进卡文件；不建立依赖。 |
 
 ## 4. BCO 术语表（P1 基线）
 
@@ -59,7 +59,7 @@ BCO 是线上数字卡，不是实体系列；不得套用 01–07 的实卡来�
 | Priority | 速度 | 数值 |
 | Guard | 韧性 | 数值 |
 | Range | 距离 | 数值 |
-| Soak | 吸收 | BCO 旧称 `[BCO待核]`；与 01–07 的 `护甲` 分属两层，不互相替换 |
+| Soak | 吸收 | BCO 用词；与 01–07 的 `护甲` 分属两层，不互相替换 |
 | Stun Guard | 韧性防护 `[BCO待核]` | BCO 卡面用词；不与 `Guard` 数值混同 |
 | Stun | 眩晕 | 状态 |
 | Stun Immunity | 眩晕免疫 | 状态 |
@@ -82,7 +82,7 @@ BCO 是线上数字卡，不是实体系列；不得套用 01–07 的实卡来�
 | Move | 移动 | 移动 |
 | Switch | 变招 | 卡名/机制名，不作卡类值 |
 | Projection | 投影 | Sarafina 机制；沿用现有译名 |
-| Empath | 共感 `[BCO待核]` | Seven 的 UA；P2 前不定稿 |
+| Empath | 共感 | Seven 的 UA；P2 已采用 |
 | Upgrade | 升级 | 风格升级 |
 | Trigger | 触发 | 规则词 |
 | Prevent | 防止 | 规则词 |
@@ -90,15 +90,14 @@ BCO 是线上数字卡，不是实体系列；不得套用 01–07 的实卡来�
 
 机读版本见 `bco/terms.json`；`check_terms.py --profile bco` 只读取该文件，不读本表的说明列。
 
-## 5. P2 状态
+## 5. P2 状态（2026-12-11）
 
-P2 未启动，原因记录在 `bco/verify.json`：
+P2 已按两个独立角色录入，逐卡来源与字段见 `bco/verify.json`：
 
-- **原生试点**：Seven 的在线卡图与卡文齐全，但 BCO 客户端只给符号 id `CHARACTER_SEVEN`，没有可核验的 `11` 号段原生 id；按用户规则「缺原生 id 即停在 P1」，不占位、不编号。
-- **旧角色试点**：Cadenza 的 BCO 套件与桌面版同名同文，符合「卡文沿用桌面版」；但 Battery / Press 的 BCO 数值只有仓库内旧转录，未取得可公开核对的在线 BCO 卡图或数据页，不能记为已核验。
-- 其他旧角色候选（Sarafina / Hikaru / Magdelina / Eligor）在线 BCO 卡文与桌面版存在文本差异，按规则排除。
-
-在补齐「原生数字 id」与「旧角色 BCO 数值的在线可核对来源」之前，不加任何 P2 卡文件，不批量。
+- **原生试点**：`Cyber Seven` / `赛博·负七`，仓库 id `1101`，`bco_id: CHARACTER_SEVEN`；14 张卡（UA、5 初始风格、5 升级风格、独有招式、双面终结技）。
+- **旧角色 BCO 版**：`Cyber Hikaru` / `赛博·空山光`，仓库 id `1102`，`bco_id: CHARACTER_HIKARU`；9 张卡（UA、5 风格、独有招式、双面终结技）。按**全新 BCO 角色**录入，不写 `variant_of`，不采用桌面版文本；桌面版 `0105` 只记在 `id_map.json` 的 `counterparts`。
+- 来源：Steam 在线卡图指南 + 官方公告 0.16 / 0.17 / 0.18 / 0.21；Seven 另用 Fandom 做交叉核对，不把社区维基当官方来源。
+- 未做批量：只录上述两名角色，其他 BCO 角色仍留空。
 
 ## 6. 站点与资产
 
@@ -114,6 +113,6 @@ python scripts/check_terms.py --profile bco
 python scripts/check_bco_scope.py
 ```
 
-- `validate_json.py --profile bco`：BCO 结构、字段、前缀、`variant_of`、来源/翻译来源。
+- `validate_json.py --profile bco`：BCO 结构、字段、名前缀、Fighter 的 `bco_id`、来源/翻译来源。
 - `check_terms.py --profile bco`：BCO 中文禁用词与术语一致性；默认运行不检查 BCO。
-- `check_bco_scope.py`：号段、目录、引用、`variant_of`、名前缀、全局术语与 01–07 零改动。
+- `check_bco_scope.py`：号段、目录、引用、名前缀、全局术语与 01–07 零改动；不检查 `variant_of`。

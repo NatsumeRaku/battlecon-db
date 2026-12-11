@@ -1,0 +1,28 @@
+{
+ "id": "110208",
+ "name": "Geomantic",
+ "name_zh": "风水",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "596ce02",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Apply an additional token",
+   "text": "<b>开始：</b>额外应用 1 枚元素。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

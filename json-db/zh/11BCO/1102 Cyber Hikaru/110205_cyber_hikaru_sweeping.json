@@ -1,0 +1,35 @@
+{
+ "id": "110205",
+ "name": "Sweeping",
+ "name_zh": "横扫",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "10619fd",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The opponent gains +2 Power",
+   "text": "<b>展示：</b>对手获得 <i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "eid": "460f762",
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Advance 1 or 2",
+   "text": "<b>伤害：</b>前进 1 或 2。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

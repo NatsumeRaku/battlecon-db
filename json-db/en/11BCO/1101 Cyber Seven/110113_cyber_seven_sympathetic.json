@@ -1,0 +1,32 @@
+{
+ "id": "110113",
+ "name": "Sympathetic",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "0~1",
+  "power": "+0",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "e09ce35",
+   "timing": "",
+   "condition": "",
+   "effect": "Soak 2",
+   "text": "<b>Soak 2.</b>"
+  },
+  {
+   "eid": "ce88637",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Close 1, 2, or 3",
+   "text": "<b>Start:</b> Close 1, 2, or 3."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

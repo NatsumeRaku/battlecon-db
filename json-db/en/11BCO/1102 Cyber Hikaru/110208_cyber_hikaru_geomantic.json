@@ -1,0 +1,25 @@
+{
+ "id": "110208",
+ "name": "Geomantic",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "596ce02",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Apply an additional token",
+   "text": "<b>Start:</b> Apply an additional token."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "110210",
+ "name": "Palm Strike",
+ "name_zh": "掌击",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "8cee025",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>开始：</b>前进 1。"
+  },
+  {
+   "eid": "469b923",
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain a token you did not use this beat",
+   "text": "<b>伤害：</b>回复 1 枚本回合未使用的元素。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

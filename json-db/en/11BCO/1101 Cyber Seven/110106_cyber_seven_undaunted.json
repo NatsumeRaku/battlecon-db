@@ -1,0 +1,39 @@
+{
+ "id": "110106",
+ "name": "Undaunted",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "eid": "614294c",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance 1, 2, or 3",
+   "text": "<b>Before:</b> Advance 1, 2, or 3."
+  },
+  {
+   "eid": "5431f11",
+   "timing": "When",
+   "condition": "you are hit",
+   "effect": "Opponents at Range 3+ have -2 Power",
+   "text": "<b>When you are hit:</b> Opponents at Range 3+ have <i-sb>-2 Power</i-sb>. <i>(after On Hit)</i>"
+  },
+  {
+   "eid": "84906a6",
+   "timing": "Recycle",
+   "condition": "you were hit",
+   "effect": "Upgrade this Style",
+   "text": "<b>Recycle:</b> If you were hit, upgrade this Style."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

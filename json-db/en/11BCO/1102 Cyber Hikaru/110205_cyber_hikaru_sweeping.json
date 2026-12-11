@@ -1,0 +1,32 @@
+{
+ "id": "110205",
+ "name": "Sweeping",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "+3",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "10619fd",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The opponent gains +2 Power",
+   "text": "<b>Reveal:</b> The opponent gains <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "eid": "460f762",
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Advance 1 or 2",
+   "text": "<b>Damage:</b> Advance 1 or 2."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

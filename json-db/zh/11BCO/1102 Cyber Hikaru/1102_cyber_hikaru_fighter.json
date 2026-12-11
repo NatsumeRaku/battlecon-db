@@ -1,0 +1,31 @@
+{
+ "id": "1102",
+ "bco_id": "CHARACTER_HIKARU",
+ "name": "Cyber Hikaru",
+ "name_zh": "赛博·空山光",
+ "category": "Fighter",
+ "category_zh": "角色",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "full_name": "Cyber Hikaru",
+ "full_name_zh": "赛博·空山光",
+ "special_mechanic": "Element",
+ "special_mechanic_zh": "元素",
+ "unique_ability": "Elements",
+ "unique_ability_zh": "元素",
+ "component_list": [
+  "110201b",
+  "110204",
+  "110204b",
+  "110205",
+  "110206",
+  "110207",
+  "110208",
+  "110209",
+  "110210"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

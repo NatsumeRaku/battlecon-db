@@ -6,7 +6,7 @@
 
 | 文件 | 作用 |
 |---|---|
-| `profiles.json` | 机读 profile 定义：树、号段、目录、来源、翻译来源、名前缀、`variant_of` 范围、零改动 glob。 |
+| `profiles.json` | 机读 profile 定义：树、号段、目录、来源、翻译来源、名前缀、Fighter 的 `bco_id`、零改动 glob。 |
 | `core.md` | 全库公共术语层（除 BCO）。 |
 | `bco.md` | BCO 专用术语层与 P1/P2 规则。 |
 | `bco/terms.json` | BCO 机读术语；只供 `check_terms.py --profile bco`。 |
@@ -28,7 +28,7 @@ python scripts/check_terms.py
 # BCO 专用用语
 python scripts/check_terms.py --profile bco
 
-# BCO 范围/号段/variant_of/名前缀/零改动
+# BCO 范围/号段/名前缀/零改动
 python scripts/check_bco_scope.py
 ```
 
@@ -38,4 +38,5 @@ python scripts/check_bco_scope.py
 2. **BCO 不参与全局术语表**：BCO 专有词不进 `convention/官方搭配表.json`、`convention/机制名对照表.json`。
 3. **01–07 零改动**：BCO 工作不得改写 `json-db/{en,zh}/0[1-7]*`；`check_bco_scope.py` 会按 git 基线检查。
 4. **BCO 资产只进** `docs/assets/bco/`。
-5. **P2 未启动**：原生试点缺 11 号段原生数字 id，旧角色试点缺可公开核对的 BCO 数值来源；详见 `bco/verify.json`。在补齐前不建 P2 卡文件、不猜、不批量。
+5. **旧角色 BCO 版按全新角色录入**：卡文/数值只取 BCO 自己的资料；桌面版只记 `bco/id_map.json` 的 `counterparts` 对照，不建立依赖，不互转录。
+6. **P2 试点**：`Cyber Seven`（1101）+ `Cyber Hikaru`（1102）；逐卡来源与字段见 `bco/verify.json`。

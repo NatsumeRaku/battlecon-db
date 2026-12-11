@@ -1,0 +1,29 @@
+{
+ "id": "110201b",
+ "name": "Elements",
+ "name_zh": "元素",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "effects": [
+  {
+   "eid": "8c5ea4b",
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Start with 4 Element Tokens",
+   "text": "<b>初始设置：</b>你以 4 枚元素标记开始。"
+  },
+  {
+   "eid": "ede6900",
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Spend 1 Element Token for its bonus",
+   "text": "<o-b>限定投注，每回合 1 次：</o-b>消耗 1 枚元素标记：<b>火</b> <i-sb>+3 威力</i-sb>；<b>土</b> <b>吸收 3</b>；<b>水</b> <i-sb>距离 -1~+1</i-sb>；<b>风</b> <i-sb>+2 速度</i-sb>。本回合消耗的元素本回合不能回复。",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "110204b",
+ "name": "Wrath of Elements",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": 1,
+  "power": 7,
+  "priority": 8,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "e200009",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Apply all tokens",
+   "text": "<b>Reveal:</b> Apply all tokens."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110204"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

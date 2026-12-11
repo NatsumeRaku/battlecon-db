@@ -1,0 +1,32 @@
+{
+ "id": "110210",
+ "name": "Palm Strike",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "8cee025",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>Start:</b> Advance 1."
+  },
+  {
+   "eid": "469b923",
+   "timing": "Damage",
+   "condition": "",
+   "effect": "Regain a token you did not use this beat",
+   "text": "<b>Damage:</b> Regain a token you did not use this beat."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

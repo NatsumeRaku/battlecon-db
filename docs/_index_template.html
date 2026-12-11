@@ -705,8 +705,8 @@ body.hide-alt .nsrc-alt{display:none}
 .bco-card-wrap{position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
 .bco-card{position:relative;aspect-ratio:4/5;display:flex;flex-direction:column;background:linear-gradient(160deg,#0b1220,#111c31 55%,#0b1324);color:#e5eefb;border:1px solid rgba(56,189,248,.55);border-radius:10px;box-shadow:0 8px 30px rgba(2,6,23,.35);overflow:hidden;padding:14px 14px 12px;}
 .bco-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 8%,rgba(56,189,248,.18),transparent 45%),linear-gradient(120deg,transparent 60%,rgba(56,189,248,.08));pointer-events:none}
-.bco-badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;height:24px;padding:0 8px;border:1px solid rgba(56,189,248,.65);border-radius:999px;background:rgba(56,189,248,.12);color:#7dd3fc;font:700 11px/1 var(--font-sans, Arial);letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:1}
-.bco-badge img{height:18px;display:block}
+.bco-badge{display:inline-flex;align-items:center;align-self:flex-start;height:24px;position:relative;z-index:1}
+.bco-badge img{height:24px;width:auto;display:block}
 .bco-head{display:flex;align-items:flex-start;gap:8px;margin-top:10px;position:relative;z-index:1}
 .bco-title{font-weight:800;font-size:22px;line-height:1.12;letter-spacing:.01em}
 .bco-sub{font-size:12px;color:#93c5fd;margin-top:4px;line-height:1.3}
@@ -2570,11 +2570,12 @@ function bcoCardHtml(r, terms, zh){
   const img=(window.__BCO_IMG__||{})[id];
   const art=img?'<img class="bco-art" src="assets/bco/'+encodeURIComponent(img)+'" alt="" loading="lazy">':'';
   const meta=[cat,title].filter(Boolean).join(' · ');
-  const fl=(cat==='Fighter'&&(j.component_list||[]).length)?compListHtml(r,terms):'';
-  const body=effBlock(j,terms,{mark:zh,prefix:'effects',emo:false});
+  const isFighter=cat==='Fighter';
+  const fl=(isFighter&&(j.component_list||[]).length)?compListHtml(r,terms):'';
+  const body=isFighter?'':effBlock(j,terms,{mark:zh,prefix:'effects',emo:false});
   return '<div class="card-wrap bco-card-wrap '+(zh?'lang-zh':'lang-en')+' cat-bco" lang="'+(zh?'zh-CN':'en')+'">'
     +'<div class="bco-card">'
-    +'<div class="bco-badge"><img src="assets/bco/badge.svg" alt="">BCO</div>'
+    +'<div class="bco-badge"><img src="assets/bco/badge.svg" alt="BCO"></div>'
     +'<div class="bco-head"><div>'
       +'<div class="bco-title">'+rt(nm,terms)+(en?'<div class="bco-sub">'+esc(en)+'</div>':'')+'</div>'
       +(cat==='Fighter'&&full&&full!==nm?'<div class="bco-sub">'+esc(full)+'</div>':'')
@@ -2582,8 +2583,8 @@ function bcoCardHtml(r, terms, zh){
     +'</div></div>'
     +art
     +(statHtml?'<div class="bco-stats">'+statHtml+'</div>':'')
-    +(fl?'<div class="bco-sub">'+fl+'</div>':'')
-    +'<div class="bco-effs">'+(body||('<div class="bco-empty">'+(zh?'（P1 骨架，暂无卡文）':'No card text yet (P1 skeleton)')+'</div>'))+'</div>'
+    +(fl?'<div class="bco-sub bco-fighter-list">'+fl+'</div>':'')
+    +(isFighter?'':'<div class="bco-effs">'+(body||('<div class="bco-empty">'+(zh?'暂无卡文':'No card text')+'</div>'))+'</div>')
     +'<div class="bco-foot"><span>'+esc(fighterName(r))+'</span><span>'+esc(zh?seriesShort(j):seriesLabel(j.series))+'</span></div>'
     +'</div></div>';
 }

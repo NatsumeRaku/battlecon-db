@@ -1,0 +1,39 @@
+{
+ "id": "110104",
+ "name": "With Feeling",
+ "name_zh": "感情随同",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": "4~6",
+  "power": 3,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "9e0e643",
+   "timing": "",
+   "condition": "",
+   "effect": "Soak 3",
+   "text": "<b>吸收 3。</b>"
+  },
+  {
+   "eid": "270693a",
+   "timing": "After",
+   "condition": "",
+   "effect": "Gain access to all your Upgraded Styles",
+   "text": "<b>后置：</b>此后整场决斗中，你可以使用全部升级风格。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110104b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

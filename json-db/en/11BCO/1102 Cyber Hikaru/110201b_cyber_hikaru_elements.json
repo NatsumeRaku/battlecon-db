@@ -1,0 +1,26 @@
+{
+ "id": "110201b",
+ "name": "Elements",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "effects": [
+  {
+   "eid": "8c5ea4b",
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Start with 4 Element Tokens",
+   "text": "<b>Setup:</b> You start with 4 Element Tokens."
+  },
+  {
+   "eid": "ede6900",
+   "timing": "Ante (Limited)",
+   "condition": "",
+   "effect": "Spend 1 Element Token for its bonus",
+   "text": "<o-b>Limited Ante, once per beat:</o-b> Spend 1 Element Token: <b>Fire</b> <i-sb>+3 Power</i-sb>; <b>Earth</b> <b>Soak 3</b>; <b>Water</b> <i-sb>-1~+1 Range</i-sb>; <b>Wind</b> <i-sb>+2 Priority</i-sb>. Tokens spent this beat cannot be regained this beat.",
+   "background": "Orange Bar"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -6,10 +6,11 @@
   S1 目录/系列：BCO 条目只能在 json-db/{en,zh}/11BCO/，series 必须 BCO；
      非 BCO 条目不得带 BCO series 或 11 号段 id/引用。
   S2 号段：BCO 文件 id 必须 11 开头；component_list / linked 只准引用 11 号段。
-  S3 variant_of：只能指 01–07 四位斗士 id，且该桌面版斗士必须存在。
+  说明：BCO 不再用 variant_of 建立依赖；旧角色 BCO 版按全新角色录入，
+     桌面版对照只记在 bco/id_map.json 的 counterparts，脚本不据此推断卡文/数值。
   S4 名称：BCO Fighter 的 name/full_name 必须 Cyber 开头，zh 必须 赛博· 开头；
      非 Fighter 卡名不得带 Cyber / 赛博· 前缀。
-  S5 bco_id：每个 BCO 文件必须有 bco_id，同树唯一。
+  S5 bco_id：仅 BCO Fighter 必须有 bco_id，同树唯一；卡牌不要求。
   S6 全局术语与 01–07 零改动：按 git 基线检查非 BCO JSON 与全局术语表未被改动。
 
 用法：
@@ -45,20 +46,6 @@ def is_bco_rel(rel):
 
 def is_bco_doc(doc):
     return doc.get('series') == 'BCO'
-
-
-def desktop_fighter_exists(vid):
-    vid = str(vid)
-    for tree in ('en', 'zh'):
-        for folder in glob.glob(os.path.join(DB, tree, '0[1-7]*', vid + '*')):
-            for f in glob.glob(os.path.join(folder, '*.json')):
-                try:
-                    d = load_json(f)
-                except Exception:
-                    continue
-                if str(d.get('id')) == vid and d.get('category') == 'Fighter':
-                    return True
-    return False
 
 
 def refs(doc):
@@ -98,7 +85,6 @@ def main():
     bco = (profiles.get('profiles') or {}).get('bco') or {}
     id_prefix = str(bco.get('idPrefix') or '11')
     id_pattern = re.compile(bco.get('idPattern') or r'^11(?:\d{2}|\d{4,})b?$')
-    variant_prefixes = tuple(bco.get('variantOfPrefixes') or ['01', '02', '03', '04', '05', '06', '07'])
     name_en = (bco.get('namePrefix') or {}).get('en') or 'Cyber '
     name_zh = (bco.get('namePrefix') or {}).get('zh') or '赛博·'
     card_bad_en = (bco.get('cardNamePrefix') or {}).get('forbiddenEn') or 'Cyber '
@@ -131,31 +117,23 @@ def main():
                 if not id_pattern.match(rid):
                     errors['S2 号段'].append('%s: id=%r（应为 %s 号段）' % (rel, rid, id_prefix))
                 bco_files.append((tree, rel, doc))
-                bid = str(doc.get('bco_id') or '')
-                if not bid:
-                    errors['S5 bco_id'].append('%s: 缺 bco_id' % rel)
-                elif bid in seen_bco_id[tree]:
-                    errors['S5 bco_id'].append('%s: bco_id=%r 与 %s 重复' % (
-                        rel, bid, seen_bco_id[tree][bid]))
-                else:
-                    seen_bco_id[tree][bid] = rel
+                cat = doc.get('category')
+                if cat == 'Fighter':
+                    bid = str(doc.get('bco_id') or '')
+                    if not bid:
+                        errors['S5 bco_id'].append('%s: Fighter 缺 bco_id' % rel)
+                    elif bid in seen_bco_id[tree]:
+                        errors['S5 bco_id'].append('%s: bco_id=%r 与 %s 重复' % (
+                            rel, bid, seen_bco_id[tree][bid]))
+                    else:
+                        seen_bco_id[tree][bid] = rel
 
-                # S3 + S2 引用
-                vo = doc.get('variant_of')
-                if vo not in (None, ''):
-                    vo = str(vo)
-                    if not re.match(r'^0[1-7]\d{2}$', vo) or not vo.startswith(variant_prefixes):
-                        errors['S3 variant_of'].append('%s: variant_of=%r（应指向 01–07 四位斗士 id）' % (rel, vo))
-                    elif not desktop_fighter_exists(vo):
-                        errors['S3 variant_of'].append('%s: variant_of=%r 在 01–07 中不存在' % (rel, vo))
+                # S2 引用：BCO 只准引用 11 号段
                 for key, ref in refs(doc):
-                    if key == 'variant_of':
-                        continue
                     if not id_pattern.match(str(ref)):
                         errors['S2 号段引用'].append('%s: %s=%r（BCO 只准引用 11 号段）' % (rel, key, ref))
 
                 # S4 名称
-                cat = doc.get('category')
                 if cat == 'Fighter':
                     if not str(doc.get('name') or '').startswith(name_en):
                         errors['S4 名前缀'].append('%s: name 应以 %r 开头' % (rel, name_en))
@@ -181,8 +159,6 @@ def main():
                 for key, ref in refs(doc):
                     if id_pattern.match(str(ref)):
                         errors['S2 号段引用'].append('%s: 非 BCO 条目 %s=%r 引用了 11 号段' % (rel, key, ref))
-                if str(doc.get('variant_of') or ''):
-                    errors['S3 variant_of'].append('%s: 非 BCO 条目不得写 variant_of' % rel)
 
     # S6 零改动
     try:
@@ -214,7 +190,7 @@ def main():
             print('     … 另有 %d 条' % (len(rows) - 12))
         print()
     if total == 0:
-        print('OK：BCO 仅限 11BCO；11 号段引用、variant_of、名前缀、全局术语与 01–07 均无违规。')
+        print('OK：BCO 仅限 11BCO；11 号段引用、名前缀、全局术语与 01–07 均无违规；桌面版对照不建立依赖。')
     return 1 if total else 0
 
 

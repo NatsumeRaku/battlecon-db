@@ -19,8 +19,8 @@
   R7 富文本标签是否闭合 / 是否含图形字符
   R8 非卡配件 effects 必须是字符串数组
   R10 en/zh effects 对齐（条数 + eid 序列）
-  R11 BCO profile：series / id 号段 / source / translationSource / bco_id /
-      variant_of / Cyber·赛博 名前缀 / 卡名不加前缀 / bco_id 同树唯一
+  R11 BCO profile：series / id 号段 / source / translationSource /
+      Fighter 的 bco_id / Cyber·赛博 名前缀 / 卡名不加前缀 / bco_id 同树唯一
 """
 import glob
 import io
@@ -63,21 +63,6 @@ def is_bco_path(path, doc):
 
 def profile_for(path, doc):
     return 'bco' if is_bco_path(path, doc) else 'core'
-
-
-def desktop_fighter_exists(vid):
-    """检查 01–07 桌面版是否存在该四位斗士 id。"""
-    vid = str(vid)
-    for tree in ('en', 'zh'):
-        for folder in glob.glob(os.path.join(DB, tree, '0[1-7]*', vid + '*')):
-            for f in glob.glob(os.path.join(folder, '*.json')):
-                try:
-                    d = json.load(io.open(f, encoding='utf-8'))
-                except Exception:
-                    continue
-                if str(d.get('id')) == vid and d.get('category') == 'Fighter':
-                    return True
-    return False
 
 
 def check_tags(text):
@@ -209,16 +194,8 @@ def validate_file(path, doc, tree, schema, profiles, issues):
             issues['R11 BCO 字段'].append(
                 '%s: translationSource=%r（%s 应为 %s）' % (
                     path, doc.get('translationSource'), tree, expect_ts))
-        if not doc.get('bco_id'):
-            issues['R11 BCO 字段'].append('%s: 缺 bco_id' % path)
-        vo = doc.get('variant_of')
-        if vo not in (None, ''):
-            vo = str(vo)
-            prefixes = p.get('variantOfPrefixes') or []
-            if not re.match(r'^0[1-7]\d{2}$', vo) or (prefixes and vo[:2] not in prefixes):
-                issues['R11 BCO 字段'].append('%s: variant_of=%r（应指向 01–07 四位斗士 id）' % (path, vo))
-            elif not desktop_fighter_exists(vo):
-                issues['R11 BCO 字段'].append('%s: variant_of=%r 在 01–07 中不存在' % (path, vo))
+        if cat == 'Fighter' and not doc.get('bco_id'):
+            issues['R11 BCO 字段'].append('%s: Fighter 缺 bco_id' % path)
         if cat == 'Fighter':
             np = p.get('namePrefix') or {}
             en_pre = str(np.get('en') or '')
@@ -269,7 +246,7 @@ def main():
                 issues['R11 BCO 目录'].append('%s: BCO 条目必须在 11BCO 目录' % path)
             files += 1
             validate_file(path, doc, tree, schema, profiles, issues)
-            if prof == 'bco':
+            if prof == 'bco' and doc.get('category') == 'Fighter':
                 bid = str(doc.get('bco_id') or '')
                 if bid:
                     if bid in seen_bco[tree]:
