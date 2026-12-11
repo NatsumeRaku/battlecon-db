@@ -26,7 +26,7 @@
    "timing": "Ongoing",
    "condition": "",
    "effect": "Rimehazard: +0~1 Range and \"Hit: Armor 2.\" · Demonclaw: +2 Power and \"Hit: You have +1 Priority next beat.\"",
-   "text": "· <i-sb>Rimehazard</i-sb>: <i-sb>+0~1 Range</i-sb> and \"Hit: <b>Armor 2</b>.\" · <i-sb>Demonclaw</i-sb>: <i-sb>+2 Power</i-sb> and \"Hit: You have <i-sb>+1 Priority</i-sb> next beat.\""
+   "text": "· <i-sb>Rimehazard</i-sb>: <i-sb>+0~1 Range</i-sb> and \"Hit: <b>Armor 2</b>.\" · <i-sb>Demonclaw</i-sb>: <i-sb>+2 Power</i-sb> and \"<r-b>Hit:</r-b> You have <i-sb>+1 Priority</i-sb> next beat.\""
   },
   {
    "eid": "e748874",

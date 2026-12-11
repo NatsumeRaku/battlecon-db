@@ -529,8 +529,8 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
             counts['fighters'] += 1
             continue
 
-        en_effects = en_doc.get('effects') or []
-        zh_effects = zh_doc.get('effects') or []
+        en_effects = en_doc.get('effects') or diy_doc.get('effects') or []
+        zh_effects = zh_doc.get('effects') or diy_doc.get('effects') or []
         effects = merge_effects(rid, en_effects, zh_effects)
         counts['effects'] += len(effects)
         eids = [e['eid'] for e in effects if e.get('eid')]
