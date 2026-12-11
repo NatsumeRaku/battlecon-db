@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "series": "BCO",
+  "prefix": "11",
+  "idPattern": "^11\\d{2,}b?$",
+  "description": "BCO 原生角色/卡牌 id 到仓库 11 号段 id 的已核验映射。没有核验来源时不写、不占位。",
+  "characters": {},
+  "blocked": [
+    {
+      "name": "Seven",
+      "role": "native",
+      "bco_symbolic_id": "CHARACTER_SEVEN",
+      "repo_id": null,
+      "status": "blocked",
+      "reason": "BCO 客户端/SteamDB 只提供 CHARACTER_SEVEN 符号 id；未取得可核验的 11 号段原生数字 id，按用户规则停在 P1。",
+      "source": "https://steamdb.info/app/792570/",
+      "checkedAt": "2026-12-11"
+    }
+  ],
+  "notes": [
+    "旧角色 BCO 版的仓库 id 必须落在 11 号段，并用 variant_of 指回 01–07 桌面版斗士 id。",
+    "本表只登记已核验映射；P2 未启动，因此 characters 为空。",
+    "不得用 1101、1102 等顺序号猜测原生 id。"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "profile": "bco",
+  "status": "blocked_at_p1",
+  "policy": {
+    "mode": "P2 试点前逐卡核验；缺完整卡文/数值/原生 id 立即停在 P1",
+    "noGuess": true,
+    "noPlaceholder": true,
+    "noBulk": true,
+    "oldVariantRule": "旧角色 BCO 版只改数值与角色名前缀，卡文沿用桌面版；出现文本差异即排除",
+    "requiredSourceFields": [
+      "url",
+      "title",
+      "accessed",
+      "fields"
+    ]
+  },
+  "p2": {
+    "native": null,
+    "legacy_variant": null,
+    "reason": "原生试点缺 11 号段原生数字 id；旧角色试点缺可公开核对的 BCO 数值来源。按用户规则停在 P1。"
+  },
+  "candidates": [
+    {
+      "role": "native",
+      "name": "Seven",
+      "name_en": "Seven",
+      "bco_symbolic_id": "CHARACTER_SEVEN",
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1494766076",
+          "title": "Steam Community :: Guide :: How to Seven ~ Much Ado About ∅",
+          "accessed": "2026-12-11",
+          "fields": [
+            "UA Empath",
+            "Unique Base Absorption",
+            "初始风格 Cold / Undaunted / Remote / Reserved / Detached",
+            "升级风格 Heated / Friendly / Excited / Sympathetic / Terrified",
+            "终结技 Reciprocate / With Feeling",
+            "各卡数值与卡文（卡图逐张目视）"
+          ]
+        },
+        {
+          "url": "https://indines.fandom.com/wiki/%C3%98_Seven",
+          "title": "Ø Seven | World of Indines Wiki",
+          "accessed": "2026-12-11",
+          "fields": [
+            "角色背景",
+            "UA / styles / finishers 文本对照",
+            "Recycle 时点说明"
+          ]
+        },
+        {
+          "url": "https://steamdb.info/app/792570/",
+          "title": "BattleCON: Online · SteamDB",
+          "accessed": "2026-12-11",
+          "fields": [
+            "BCO 客户端符号 id: CHARACTER_SEVEN"
+          ]
+        }
+      ],
+      "missing": [
+        "可核验的 11 号段原生数字 id（BCO 只给 CHARACTER_SEVEN 符号 id）"
+      ],
+      "result": "blocked",
+      "note": "卡文与数值可由在线卡图逐张核对；但用户规则要求缺原生 id 即停在 P1，故不建任何 P2 卡文件。"
+    },
+    {
+      "role": "legacy_variant",
+      "name": "Cadenza",
+      "desktop_id": "0101",
+      "bco_symbolic_id": "CHARACTER_CADENZA",
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1484606471",
+          "title": "Steam Community :: Guide :: Character Overviews-Full Roster",
+          "accessed": "2026-12-11",
+          "fields": [
+            "BCO Cadenza 套件：Clockwork / Hydraulic / Mechanical / Battery / Grapnel / Press",
+            "BCO 风格与桌面版同名同套",
+            "Press 的 Stun Guard 描述"
+          ]
+        },
+        {
+          "url": "https://indines.fandom.com/wiki/Cadenza",
+          "title": "Cadenza | World of Indines Wiki",
+          "accessed": "2026-12-11",
+          "fields": [
+            "桌面版套件文本对照"
+          ]
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1686797559",
+          "title": "Steam Community :: Guide :: Idiot's Joke Guide to Cadenza",
+          "accessed": "2026-12-11",
+          "fields": [
+            "Press: Stun Guard 6（正文明确）",
+            "Battery: 下回合速度提升（未给具体数值）"
+          ]
+        }
+      ],
+      "missing": [
+        "Battery 的 BCO 数值（在线来源只写“massive priority boost”，未给 +3；桌面版为 +4，不能直接套用）",
+        "可公开核对的 BCO 卡图或数据页，用于逐卡确认 Press / Battery 与其他数值"
+      ],
+      "result": "blocked",
+      "note": "仓库内旧 BCO 转录记 Battery +3、Press 韧性 6，但旧转录不是在线可核对来源；按“不猜”停在 P1。"
+    },
+    {
+      "role": "legacy_variant_rejected",
+      "name": "Sarafina",
+      "desktop_id": "0307",
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1535095313",
+          "title": "Steam Community :: Guide :: Sarafina \"the Mixup Meister\" Vanedran",
+          "accessed": "2026-12-11",
+          "fields": [
+            "BCO Sarafina 卡图与卡文"
+          ]
+        }
+      ],
+      "missing": [],
+      "result": "rejected",
+      "note": "BCO 卡文与桌面版差异明显（如 Tactical / Silver / Locus / Implosion 的 Projection 结构不同），不符合“旧版只改数值、卡文沿用桌面版”。"
+    },
+    {
+      "role": "legacy_variant_rejected",
+      "name": "Hikaru",
+      "desktop_id": "0105",
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1511187509",
+          "title": "Steam Community :: Guide :: 【龟速更新】基础介绍+全角色翻译",
+          "accessed": "2026-12-11",
+          "fields": [
+            "BCO Hikaru 卡图与卡文"
+          ]
+        }
+      ],
+      "missing": [],
+      "result": "rejected",
+      "note": "BCO 套件含 Advancing，桌面版为 Crossup；卡文/套件不一致。"
+    },
+    {
+      "role": "legacy_variant_rejected",
+      "name": "Magdelina",
+      "desktop_id": "0111",
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1507566365",
+          "title": "Steam Community :: Guide :: How to Maggie",
+          "accessed": "2026-12-11",
+          "fields": [
+            "BCO Sanctimonious / Excelsius 等改动说明"
+          ]
+        }
+      ],
+      "missing": [],
+      "result": "rejected",
+      "note": "BCO 对 Sanctimonious / Excelsius 等卡有文本与数值改动，不满足“只改数值”。"
+    },
+    {
+      "role": "legacy_variant_rejected",
+      "name": "Eligor",
+      "desktop_id": "0211",
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1511187509",
+          "title": "Steam Community :: Guide :: 【龟速更新】基础介绍+全角色翻译",
+          "accessed": "2026-12-11",
+          "fields": [
+            "BCO Eligor 卡图与卡文"
+          ]
+        }
+      ],
+      "missing": [],
+      "result": "rejected",
+      "note": "BCO Eligor 套件与桌面版不同（BCO 为 束缚/武术/反击/报复/复仇 + 宙斯神盾 + 甜美的复仇/闪电加护），卡文不能沿用桌面版。"
+    }
+  ],
+  "cards": [],
+  "notes": [
+    "本文件只记录核验来源、已核字段、缺失项与日期；不写猜测数值，不写占位卡。",
+    "P2 未启动；json-db/{en,zh}/11BCO/ 只保留 P1 说明文件。",
+    "待取得可核验的原生数字 id 与旧角色 BCO 数值在线来源后，再按本文件候选逐卡录入。"
+  ]
+}

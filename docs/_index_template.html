@@ -700,6 +700,28 @@ body.hide-alt .nsrc-alt{display:none}
 .sc-fig .fc-title{color:#14120f;font-size:5.4cqw;line-height:1;letter-spacing:.084em;white-space:nowrap;max-width:92%;margin-top:0}
 .sc-fig.lang-zh .fc-name{font-size:7.4cqw;letter-spacing:.06em}
 .sc-fig.lang-zh .fc-title{font-size:5.2cqw;letter-spacing:.10em}
+
+/* ===== BCO：无 PSD 模板时的纯文本卡面 / BCO 徽标 ===== */
+.bco-card-wrap{position:relative;width:330px;max-width:94%;margin:2px auto 12px;}
+.bco-card{position:relative;aspect-ratio:4/5;display:flex;flex-direction:column;background:linear-gradient(160deg,#0b1220,#111c31 55%,#0b1324);color:#e5eefb;border:1px solid rgba(56,189,248,.55);border-radius:10px;box-shadow:0 8px 30px rgba(2,6,23,.35);overflow:hidden;padding:14px 14px 12px;}
+.bco-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 8%,rgba(56,189,248,.18),transparent 45%),linear-gradient(120deg,transparent 60%,rgba(56,189,248,.08));pointer-events:none}
+.bco-badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;height:24px;padding:0 8px;border:1px solid rgba(56,189,248,.65);border-radius:999px;background:rgba(56,189,248,.12);color:#7dd3fc;font:700 11px/1 var(--font-sans, Arial);letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:1}
+.bco-badge img{height:18px;display:block}
+.bco-head{display:flex;align-items:flex-start;gap:8px;margin-top:10px;position:relative;z-index:1}
+.bco-title{font-weight:800;font-size:22px;line-height:1.12;letter-spacing:.01em}
+.bco-sub{font-size:12px;color:#93c5fd;margin-top:4px;line-height:1.3}
+.bco-art{width:100%;border-radius:8px;margin:10px 0 0;display:block;border:1px solid rgba(148,163,184,.25);background:#0b1220;object-fit:cover;max-height:38%}
+.bco-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px;position:relative;z-index:1}
+.bco-stat{border:1px solid rgba(148,163,184,.28);border-radius:7px;padding:5px 4px;text-align:center;background:rgba(15,23,42,.55)}
+.bco-stat b{display:block;font-size:10px;color:#93c5fd;letter-spacing:.06em;font-weight:700}
+.bco-stat span{display:block;font-size:15px;font-weight:800;margin-top:2px}
+.bco-effs{margin-top:10px;font-size:12.5px;line-height:1.45;overflow:auto;position:relative;z-index:1;flex:1}
+.bco-effs .eff{margin:0 0 6px}
+.bco-effs .tm{font-weight:800;color:#7dd3fc}
+.bco-effs .bg-gray{background:rgba(148,163,184,.12);border-left:2px solid #94a3b8;padding-left:6px}
+.bco-effs .bg-orange{background:rgba(251,146,60,.12);border-left:2px solid #fb923c;padding-left:6px}
+.bco-foot{display:flex;justify-content:space-between;gap:8px;border-top:1px solid rgba(148,163,184,.28);padding-top:7px;margin-top:8px;font-size:11px;color:#94a3b8;position:relative;z-index:1}
+.bco-empty{font-size:12px;color:#94a3b8}
 </style>
 </head>
 <body>
@@ -1780,6 +1802,8 @@ const tmCls = t => { const c = tzc(t); return 'tm' + (c ? ' ' + c : ''); };
 const BGC = {'Gray Bar': 'bg-gray', 'Orange Bar': 'bg-orange'};
 const FORM_MODE_ZH = {Transform:'转变', Stabilize:'稳定', Exceed:'超越'};
 
+const SERIES_LABEL = {'BCO': '战链线上'};
+const seriesLabel = s => SERIES_LABEL[String(s || '').toUpperCase()] || s;
 const seriesSet = [...new Set(RECORDS.map(r => r.j.series).filter(Boolean))].sort();
 const catSet = [...new Set(RECORDS.map(r => r.j.category).filter(Boolean))].sort();
 const lvSet = [...new Set(RECORDS.map(r => r.j.level).filter(Boolean))].sort();
@@ -1787,7 +1811,7 @@ const lvSet = [...new Set(RECORDS.map(r => r.j.level).filter(Boolean))].sort();
 // 这里只把 zh 页面的「类别 / 难度 / 类型」翻成中文；缺映射自动回落英文原值。
 const L10N = window.__L10N__ || {category:{}, level:{}, archetype:{}};
 const lo = (kind, v) => ((L10N[kind] || {})[v] || v);
-for (const s of seriesSet) { const o = document.createElement('option'); o.value = s; o.textContent = s; $('#series').append(o); }
+for (const s of seriesSet) { const o = document.createElement('option'); o.value = s; o.textContent = seriesLabel(s); $('#series').append(o); }
 for (const s of catSet) { const o = document.createElement('option'); o.value = s; o.textContent = lo('category', s); $('#cat').append(o); }
 for (const s of lvSet) { const o = document.createElement('option'); o.value = s; o.textContent = lo('level', s); $('#lv').append(o); }
 
@@ -1835,7 +1859,7 @@ function render() {
       + '<span class="id">' + esc(j.id) + '</span>'
       + '<span class="nm">' + hl(nm, terms) + '</span>'
       + (nm2 ? '<span class="nmz">' + hl(nm2, terms) + '</span>' : '')
-      + '<span class="tag">' + esc(r.t) + (j.series ? ' · ' + esc(j.series) : '') + '</span></div>';
+      + '<span class="tag">' + esc(r.t) + (j.series ? ' · ' + esc(seriesLabel(j.series)) : '') + '</span></div>';
   }).join('') + (hits.length > max ? '<div class="empty">仅显示前 ' + max + ' 条，请细化条件</div>' : '');
   box.querySelectorAll('.row').forEach(el => el.onclick = () => { sel = +el.dataset.i; render(); detail(hits[sel]); hist(); });
   if (sel >= 0 && sel < hits.length) {
@@ -1922,7 +1946,7 @@ const EMO_STAT={range:'🏹',power:'🗡',priority:'💨',guard:'🪖'};
 /* ===== Style 卡新卡面（zh/en 共用）：正模板 1504×2106 分层定位，cqw 随卡宽缩放 ===== */
 /* crest 颜色取角标 PNG 中央区域平均色（避开深色描边）；用于背景斜纹着色。色卡层名 f2d38a 等是时点文字色 */
 /* 系列短称（两字，见 convention/值域表.md）：模板卡右下角只用短称 */
-const SERIES_ZH={'WAR':'纷争','DEV':'毁灭','FAT':'命运','TRI':'试炼','WAN':'浪客','DEX':'扩展','SLO':'独立','PUB':'公共'};
+const SERIES_ZH={'WAR':'纷争','DEV':'毁灭','FAT':'命运','TRI':'试炼','WAN':'浪客','DEX':'扩展','SLO':'独立','BCO':'战链线上','PUB':'公共'};
 function seriesShort(j){ return String(j&&(j.series_zh||SERIES_ZH[String((j&&j.series)||'').toUpperCase()]||j.series_full_zh||j.series)||''); }
 const SC_CREST={
   diamond:{i:'diamond.png',c:'#d97052',wm:'wm-diamond.png'},
@@ -2522,10 +2546,53 @@ function publicTtsHtml(r){
   if(!PUBLIC_TTS_IDS.has(id)) return '';
   return '<div class="card-wrap public-card-wrap"><div class="card-stage"><img class="public-card-img" src="assets/public/'+id+'.webp" alt=""></div></div>';
 }
+/* ===== BCO 卡面：无 PSD 模板，纯文本卡面；有 docs/assets/bco/<id>.* 时叠卡图 ===== */
+function bcoCardHtml(r, terms, zh){
+  const j=r.j||{}, id=String(j.id||''), cat=j.category||'';
+  const nm=zh?(j.name_zh||j.name||id):(j.name||id);
+  const en=zh&&j.name_zh&&j.name?j.name:'';
+  const title=zh?(j.title_zh||j.title||''):(j.title||'');
+  const full=zh?(j.full_name_zh||j.full_name||''):(j.full_name||'');
+  const st=(j.stats&&typeof j.stats==='object')?j.stats:{};
+  const order=[['range',zh?'距离':'RANGE'],['power',zh?'威力':'POWER'],['priority',zh?'速度':'PRIORITY'],['guard',zh?'韧性':'GUARD']];
+  let statHtml='';
+  for(const pair of order){
+    const k=pair[0];
+    if(k in st && !(st[k] && typeof st[k]==='object')){
+      statHtml+='<div class="bco-stat"><b>'+esc(pair[1])+'</b><span>'+rt(String(st[k]),terms)+'</span></div>';
+    }
+  }
+  for(const k in st){
+    if(['range','power','priority','guard'].includes(k)) continue;
+    const v=st[k]; if(v&&typeof v==='object') continue;
+    statHtml+='<div class="bco-stat"><b>'+esc(String(k).toUpperCase())+'</b><span>'+rt(String(v),terms)+'</span></div>';
+  }
+  const img=(window.__BCO_IMG__||{})[id];
+  const art=img?'<img class="bco-art" src="assets/bco/'+encodeURIComponent(img)+'" alt="" loading="lazy">':'';
+  const meta=[cat,title].filter(Boolean).join(' · ');
+  const fl=(cat==='Fighter'&&(j.component_list||[]).length)?compListHtml(r,terms):'';
+  const body=effBlock(j,terms,{mark:zh,prefix:'effects',emo:false});
+  return '<div class="card-wrap bco-card-wrap '+(zh?'lang-zh':'lang-en')+' cat-bco" lang="'+(zh?'zh-CN':'en')+'">'
+    +'<div class="bco-card">'
+    +'<div class="bco-badge"><img src="assets/bco/badge.svg" alt="">BCO</div>'
+    +'<div class="bco-head"><div>'
+      +'<div class="bco-title">'+rt(nm,terms)+(en?'<div class="bco-sub">'+esc(en)+'</div>':'')+'</div>'
+      +(cat==='Fighter'&&full&&full!==nm?'<div class="bco-sub">'+esc(full)+'</div>':'')
+      +(meta?'<div class="bco-sub">'+esc(meta)+'</div>':'')
+    +'</div></div>'
+    +art
+    +(statHtml?'<div class="bco-stats">'+statHtml+'</div>':'')
+    +(fl?'<div class="bco-sub">'+fl+'</div>':'')
+    +'<div class="bco-effs">'+(body||('<div class="bco-empty">'+(zh?'（P1 骨架，暂无卡文）':'No card text yet (P1 skeleton)')+'</div>'))+'</div>'
+    +'<div class="bco-foot"><span>'+esc(fighterName(r))+'</span><span>'+esc(zh?seriesShort(j):seriesLabel(j.series))+'</span></div>'
+    +'</div></div>';
+}
+
 function cardHtml(r){
   const pub=publicTtsHtml(r);
   if(pub) return pub;
   const j=r.j, terms=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), zh=r.t!=='en';
+  if(j.series==='BCO') return bcoCardHtml(r, terms, zh);
   if(TPL){
     /* 立绘卡只在 PSD 模板模式下使用；普通模式仍走旧卡面（2026-12-08 用户要求回滚） */
     const fig=fighterCardHtml(r, zh);

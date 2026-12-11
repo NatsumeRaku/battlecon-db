@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "defaultProfile": "core",
+  "profiles": {
+    "core": {
+      "description": "全库公共规范。除 BCO 外的 en / zh / zh-diy 条目均按本档与 convention/schema.json 校验。",
+      "trees": [
+        "en",
+        "zh",
+        "zh-diy"
+      ],
+      "series": null,
+      "dir": null,
+      "idPrefix": null,
+      "excludeSeries": [
+        "BCO"
+      ],
+      "schema": "convention/schema.json",
+      "terms": "convention/术语体系/core.md",
+      "termsData": "convention/官方搭配表.json",
+      "globalTermFiles": [
+        "convention/官方搭配表.json",
+        "convention/机制名对照表.json"
+      ]
+    },
+    "bco": {
+      "description": "BattleCON Online（战链线上）专用规范。仅用于 json-db/{en,zh}/11BCO/。卡文、数值、译名均按 BCO 专用来源与术语表校验，不复用 01–07 的全局搭配规则。",
+      "trees": [
+        "en",
+        "zh"
+      ],
+      "series": "BCO",
+      "seriesFull": "BattleCON Online",
+      "seriesZh": "战链线上",
+      "seriesFullZh": "战链线上",
+      "dir": "11BCO",
+      "idPrefix": "11",
+      "idPattern": "^11(?:\\d{2}|\\d{4,})b?$",
+      "schema": "convention/schema.json",
+      "terms": "convention/术语体系/bco.md",
+      "termsData": "convention/术语体系/bco/terms.json",
+      "idMap": "convention/术语体系/bco/id_map.json",
+      "verify": "convention/术语体系/bco/verify.json",
+      "source": "BCO Official",
+      "translationSource": {
+        "zh": "BCO Project"
+      },
+      "requiredKeys": [
+        "id",
+        "bco_id",
+        "name",
+        "category",
+        "series",
+        "source",
+        "translationSource"
+      ],
+      "zhExtraRequired": [
+        "name_zh",
+        "translationSource"
+      ],
+      "namePrefix": {
+        "appliesTo": "Fighter",
+        "en": "Cyber ",
+        "zh": "赛博·"
+      },
+      "cardNamePrefix": {
+        "forbiddenEn": "Cyber ",
+        "forbiddenZh": "赛博·"
+      },
+      "variantOfPrefixes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "assetDir": "docs/assets/bco",
+      "globalTermFiles": [
+        "convention/官方搭配表.json",
+        "convention/机制名对照表.json"
+      ],
+      "zeroChangeGlobs": [
+        "json-db/en/0[1-7]*/**/*.json",
+        "json-db/zh/0[1-7]*/**/*.json"
+      ]
+    }
+  }
+}
