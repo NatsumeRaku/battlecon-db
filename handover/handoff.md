@@ -15,15 +15,15 @@
 
 ## 当前数据状态
 
-- **main HEAD（本断点提交前）**：`41f4d01d`（`网页: 灰底横穿卡面并下沉卡框下`）
-- **未提交改动**：26 个文件，均为并行会话遗留，未纳入本断点提交：
+- **main HEAD（本断点提交前）**：`f1bb7cfc`（`整理: 补 DIY 导出回退与 zh-diy 卡面检查`）
+- **本轮已提交**：
+  - `97d8b818`（行647）：0702 en 嵌套「命中」标签对齐；Fool 220604/220610、Zangief UA 元数据同步。
+  - `f1bb7cfc`：`export_app.py` 的 DIY effects 回退；新增 `scripts/check_zh_face.py`。
+- **未提交改动**：**20 个文件**，仅 `json-db/zh/05WAN/0501–0510` 的 20 个终结技：
 
 | 组 | 数量 | 说明 |
 |---|---:|---|
-| `json-db/en/07SLO/0702 Andrus…` | 1 | 0702 UA 文本调整，待该会话复核 |
-| `json-db/zh-diy/22ST2、23SF6` | 3 | Fool / Zangief 文案调整 |
-| `json-db/zh/05WAN/0501–0510` | 20 | WAN 终结技中译批次，待复核 |
-| `scripts/` | 2 | `export_app.py` 并行 hunk；`check_zh_face.py` 未跟踪新脚本 |
+| `json-db/zh/05WAN` | 20 | 仅加 `mode: α/β` 并重排缩进；en 无对应字段、schema 未登记 `mode`、代码未消费，属半成品，暂不提交 |
 
   指针：`_plans/notes-data.md`、`_plans/inbox-data.md`。
 
