@@ -17,7 +17,7 @@
   {
    "eid": "edbe69a",
    "timing": "Hit",
-   "condition": "对手上个回合未移动",
+   "condition": "对手上回合未移动",
    "effect": "+4 Power and Stun the Opponent.",
    "text": "<r-b>命中，对手上回合未移动：</r-b><i-sb>+4 威力</i-sb>，且对手被眩晕。"
   }
