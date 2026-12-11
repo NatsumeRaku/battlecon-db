@@ -25,7 +25,8 @@
   指针：`_plans/notes-data.md`、`_plans/inbox-data.md`。
 
 - **OCR 引擎收敛（2026-12-12）**：唯一引擎＝PaddleOCR 3.7 + PP-OCRv6（`mt-venv`，GPU），入口 `_plans/scripts/ocr_paddle.py`。
-  - 实测 30 张 2250×3054 实拍卡：0.33 s/张，GPU 均值 37~62%、峰值 100%、显存 2.5 GB。
+  - 实测：大照片 30 张 2250×3054 → 0.33 s/张、显存 2.5 GB（batch 4 已打满）；小卡 120 张 360×504 → batch 16 最优，13.5 s（batch 4 是 16.9 s）。
+  - `--batch` 默认按图片长边自动选（≤1000→16 / ≤1500→8 / 大照片→4），不写死在文档里；多进程实测更慢，不用。
   - 与 rapidocr 对拍：Paddle 18 胜 / rapid 3 胜 / 9 平；相似度均值 0.663 vs 0.645、中位 0.813 vs 0.750。
   - 已删：`rapidocr-onnxruntime` + `onnxruntime-gpu`（mt-venv）、`D:\BattleConProject\paddle-ocr-venv`、`_plans/scripts/ocr_batch.py`、skill 的 `ocr_gpu.py`/`ocr_batch.py`/`gpu_guard.py`。
   - 旧结论「Paddle 本机不可用」已更正：那是 CPU 版 oneDNN 的 PIR bug，`enable_mkldnn=False` 可绕过，GPU 版不触发。
