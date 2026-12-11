@@ -1,0 +1,25 @@
+{
+ "id": "110110",
+ "name": "Heated",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "0~1",
+  "power": "+3",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "eid": "05fa6e4",
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "The opponent has -2 Power next beat",
+   "text": "<b>End:</b> If you were hit, the opponent has <i-sb>-2 Power</i-sb> next beat."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

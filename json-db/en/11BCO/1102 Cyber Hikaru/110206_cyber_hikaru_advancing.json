@@ -1,0 +1,25 @@
+{
+ "id": "110206",
+ "name": "Advancing",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "3b04aa2",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1; if you pass the opponent, +1 Power",
+   "text": "<b>Start:</b> Advance 1. If you pass the opponent, gain <i-sb>+1 Power</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

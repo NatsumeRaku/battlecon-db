@@ -2,11 +2,16 @@
 # -*- coding: utf-8 -*-
 """官方用语核查（报告模式，默认不阻断构建）。
 
-覆盖 en 侧不查，只查 zh 与 zh-diy 两棵树：
+默认覆盖 en 侧不查，只查 zh 与 zh-diy 两棵树，并**全局排除 BCO**：
   - zh      官方/半官方文本，用 convention/官方搭配表.json
   - zh-diy  DIY 文本，额外用 convention/DIY机制登记.json 的小标题白名单
 
-检查项：
+BCO 模式（--profile bco）：
+  - 只查 json-db/zh/11BCO/**；
+  - 只读 convention/术语体系/bco/terms.json，不套全局搭配表；
+  - 检查 BCO 禁用词、重复字、禁用词、符号间距。
+
+检查项（默认）：
   R1 术语搭配：术语前是已知动词但不在允许集合，或命中 forbid
   R2 时点/机制标题：effect 文本以「X：」开头时，X 须是时点词或已登记标题
   R3 重复字：文本开头出现叠字（如「当当」）
@@ -15,6 +20,7 @@
 
 用法：
   python scripts/check_terms.py [--strict]
+  python scripts/check_terms.py --profile bco [--strict]
 """
 import glob
 import io
@@ -29,6 +35,7 @@ TREES = [('zh', os.path.join(REPO, 'json-db', 'zh')),
          ('zh-diy', os.path.join(REPO, 'json-db', 'zh-diy'))]
 TABLE = os.path.join(REPO, 'convention', '官方搭配表.json')
 DIY_HEADS = os.path.join(REPO, 'convention', 'DIY机制登记.json')
+BCO_TERMS = os.path.join(REPO, 'convention', '术语体系', 'bco', 'terms.json')
 
 TIMING = {'命中', '前置', '开始', '展示', '结束', '后置', '伤害', '循环', '投注',
           '翻面', '被实现', '变身', '触发', '急涌', '维持', '移除', '击破', '持续',
@@ -42,13 +49,27 @@ def norm(text):
     return re.sub(r'<[^>]+>', '', text or '')
 
 
-def load_texts():
+def is_bco_path(path, doc):
+    rel = os.path.relpath(path, os.path.join(REPO, 'json-db')).replace('\\', '/')
+    return (doc.get('series') == 'BCO'
+            or rel.startswith('zh/11BCO/')
+            or rel.startswith('en/11BCO/'))
+
+
+def load_texts(profile='core'):
     for tree, db in TREES:
         for path in sorted(glob.glob(os.path.join(db, '**', '*.json'), recursive=True)):
             try:
                 doc = json.load(io.open(path, encoding='utf-8-sig'))
             except Exception:
                 continue
+            if profile == 'bco':
+                rel = os.path.relpath(path, os.path.join(REPO, 'json-db')).replace('\\', '/')
+                if not rel.startswith('zh/11BCO/'):
+                    continue
+            else:
+                if is_bco_path(path, doc):
+                    continue
             rid = str(doc.get('id') or '')
             for key in ('unique_ability_zh', 'special_mechanic_zh', 'flavor'):
                 val = doc.get(key)
@@ -70,7 +91,57 @@ def overlaps(occurrences):
     return kept
 
 
+def run_bco(strict):
+    try:
+        data = json.load(io.open(BCO_TERMS, encoding='utf-8-sig'))
+    except Exception as exc:
+        print('BCO 用语核查：无法读取 %s: %s' % (os.path.relpath(BCO_TERMS, REPO), exc))
+        return 2 if strict else 0
+    banned = data.get('banned') or {}
+    pending = set(data.get('pending') or [])
+    issues = defaultdict(list)
+    counts = Counter()
+    for tree, rid, field, text, is_effect in load_texts('bco'):
+        dup = re.match(r'\s*([\u4e00-\u9fff])\1', text)
+        if dup:
+            issues['R3 重复字'].append((tree, rid, field, dup.group(0), text[:40]))
+            counts['R3'] += 1
+        for bad, good in banned.items():
+            if bad in text:
+                issues['R1 BCO 禁用词'].append((tree, rid, field, '%s→%s' % (bad, good), text[:40]))
+                counts['R1'] += 1
+        if is_effect:
+            for bad, good in BANNED.items():
+                if bad in text:
+                    issues['R4 禁用词'].append((tree, rid, field, '%s→%s' % (bad, good), text[:40]))
+                    counts['R4'] += 1
+            for m in SYM_SPACE.finditer(text):
+                issues['R5 符号间距'].append((tree, rid, field, '<initiative>后缺空格', text[max(0, m.start()-10):m.start()+20]))
+                counts['R5'] += 1
+    print('BCO 用语核查：R1 %d、R3 %d、R4 %d、R5 %d（待核词 %d）'
+          % (counts['R1'], counts['R3'], counts['R4'], counts['R5'], len(pending)))
+    for tag in ('R1 BCO 禁用词', 'R3 重复字', 'R4 禁用词', 'R5 符号间距'):
+        items = issues.get(tag) or []
+        if not items:
+            continue
+        print('\n## %s（%d）' % (tag, len(items)))
+        agg = Counter((i[3], i[4] if len(i) > 4 else '') for i in items)
+        for (what, sample), n in agg.most_common(12):
+            print('  %-22s ×%d  %s' % (what, n, sample))
+    total = counts['R1'] + counts['R3'] + counts['R4'] + counts['R5']
+    if strict and total:
+        return 1
+    return 0
+
+
 def main():
+    profile = 'core'
+    if '--profile' in sys.argv:
+        profile = sys.argv[sys.argv.index('--profile') + 1]
+    strict = '--strict' in sys.argv
+    if profile == 'bco':
+        return run_bco(strict)
+
     table = json.load(io.open(TABLE, encoding='utf-8-sig'))
     terms = table.get('terms') or {}
     forbid = table.get('forbid') or {}
@@ -88,7 +159,7 @@ def main():
 
     issues = defaultdict(list)
     counts = Counter()
-    for tree, rid, field, text, is_effect in load_texts():
+    for tree, rid, field, text, is_effect in load_texts('core'):
         dup = re.match(r'\s*([\u4e00-\u9fff])\1', text)
         if dup:
             issues['R3 重复字'].append((tree, rid, field, dup.group(0), text[:40]))

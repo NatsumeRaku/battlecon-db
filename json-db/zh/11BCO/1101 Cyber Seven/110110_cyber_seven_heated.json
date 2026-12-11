@@ -1,0 +1,28 @@
+{
+ "id": "110110",
+ "name": "Heated",
+ "name_zh": "炽热",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "0~1",
+  "power": "+3",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "eid": "05fa6e4",
+   "timing": "End",
+   "condition": "你被命中",
+   "effect": "The opponent has -2 Power next beat",
+   "text": "<b>结束：</b>若你被命中，对手下回合 <i-sb>-2 威力</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

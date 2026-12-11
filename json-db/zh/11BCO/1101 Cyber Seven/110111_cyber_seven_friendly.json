@@ -1,0 +1,42 @@
+{
+ "id": "110111",
+ "name": "Friendly",
+ "name_zh": "友善",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "d0bb8c6",
+   "timing": "",
+   "condition": "",
+   "effect": "The opponent cannot retreat",
+   "text": "<b>对手不能后退。</b>"
+  },
+  {
+   "eid": "a62bf5e",
+   "timing": "Start",
+   "condition": "",
+   "effect": "Advance 1",
+   "text": "<b>开始：</b>前进 1。"
+  },
+  {
+   "eid": "6a82f9f",
+   "timing": "After",
+   "condition": "对手被命中且未眩晕",
+   "effect": "Regain 2 Life",
+   "text": "<b>后置：</b>若对手被命中且未眩晕，回复 <i-sb>2 生命</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

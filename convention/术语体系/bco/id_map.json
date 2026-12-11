@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "series": "BCO",
+  "prefix": "11",
+  "idPattern": "^11\\d{2,}b?$",
+  "description": "BCO 原生角色/卡牌 id 到仓库 11 号段 id 的已核验映射。桌面版对照只记录、不建立依赖。",
+  "characters": {
+    "1101": {
+      "name": "Cyber Seven",
+      "bco_id": "CHARACTER_SEVEN",
+      "kind": "native"
+    },
+    "1102": {
+      "name": "Cyber Hikaru",
+      "bco_id": "CHARACTER_HIKARU",
+      "kind": "bco_new"
+    }
+  },
+  "counterparts": {
+    "1102": {
+      "desktop_id": "0105",
+      "desktop_name": "Hikaru",
+      "policy": "reference-only",
+      "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
+    }
+  },
+  "notes": [
+    "角色 id 由 11 号段顺序分配；bco_id 保留 BCO 客户端/官方符号 id，不用数字 id 冒充原生 id。",
+    "旧角色 BCO 版按全新角色录入；counterparts 只供人工查对，脚本不据此推断任何卡文或数值。",
+    "卡牌不写 bco_id；bco_id 只在 Fighter 卡上出现一次。"
+  ]
+}

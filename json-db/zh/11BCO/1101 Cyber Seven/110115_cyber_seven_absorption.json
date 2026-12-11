@@ -1,0 +1,42 @@
+{
+ "id": "110115",
+ "name": "Absorption",
+ "name_zh": "吸收",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "N/A",
+  "power": "N/A",
+  "priority": 0,
+  "guard": 4
+ },
+ "effects": [
+  {
+   "eid": "571b3cc",
+   "timing": "",
+   "condition": "",
+   "effect": "You cannot take more than 4 damage this beat",
+   "text": "<b>本回合你不能受到超过 4 点伤害。</b>"
+  },
+  {
+   "eid": "086978f",
+   "timing": "After",
+   "condition": "",
+   "effect": "Regain 2 Life",
+   "text": "<b>后置：</b>回复 <i-sb>2 生命</i-sb>。"
+  },
+  {
+   "eid": "f78c554",
+   "timing": "End",
+   "condition": "你被命中",
+   "effect": "Gain +2 Power next beat",
+   "text": "<b>结束：</b>若你被命中，下回合 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

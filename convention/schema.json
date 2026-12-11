@@ -18,6 +18,7 @@
  ],
  "keyOrder": [
   "id",
+  "bco_id",
   "name",
   "name_zh",
   "category",
@@ -60,10 +61,12 @@
   "component_list",
   "effects",
   "linked",
-  "source"
+  "source",
+  "translationSource"
  ],
  "allowedKeys": [
   "id",
+  "bco_id",
   "name",
   "name_zh",
   "category",
@@ -106,7 +109,8 @@
   "component_list",
   "effects",
   "linked",
-  "source"
+  "source",
+  "translationSource"
  ],
  "enums": {
   "category": [
@@ -158,6 +162,7 @@
    "Official Card (Scan)",
    "Official Card",
    "Official Rules",
+   "BCO Official",
    "DIY",
    "Pending Verification"
   ],

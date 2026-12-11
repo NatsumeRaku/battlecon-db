@@ -1,0 +1,42 @@
+{
+ "id": "110109",
+ "name": "Detached",
+ "name_zh": "冷漠",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "eid": "2eaaff3",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Prevent the opponent's Hit and Damage Triggers and gain Force",
+   "text": "<b>展示：</b>对手的命中与伤害触发不生效。每以此法防止 1 个触发，获得<i-sb>1 能量</i-sb>。"
+  },
+  {
+   "eid": "ab5dfc9",
+   "timing": "After",
+   "condition": "",
+   "effect": "Move up to 1 space",
+   "text": "<b>后置：</b>移动至多 1 格。"
+  },
+  {
+   "eid": "6adf0b4",
+   "timing": "Recycle",
+   "condition": "你被命中",
+   "effect": "Upgrade this Style",
+   "text": "<b>循环：</b>若你被命中，升级此风格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

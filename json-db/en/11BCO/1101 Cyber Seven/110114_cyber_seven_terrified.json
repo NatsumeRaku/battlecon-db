@@ -1,0 +1,32 @@
+{
+ "id": "110114",
+ "name": "Terrified",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "90863ac",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Stun Immunity; opponents cannot move you",
+   "text": "<b>Reveal:</b> <b>Stun Immunity.</b> Opponents cannot move you."
+  },
+  {
+   "eid": "35249fa",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain +1 Power per damage taken",
+   "text": "<b>Before:</b> Gain <i-sb>+1 Power</i-sb> per damage taken."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

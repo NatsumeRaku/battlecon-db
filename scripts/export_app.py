@@ -31,6 +31,8 @@ WORKSPACE = os.path.dirname(ROOT)
 DB = os.path.join(ROOT, 'json-db')
 TTS = os.path.join(WORKSPACE, 'tts_card', 'cards', 'sliced_by_code')
 TREES = ('en', 'zh', 'zh-diy')
+BCO_SERIES = 'BCO'
+BCO_DIR = '11BCO'
 PUBLIC_DIR = os.path.join(TTS, '00PUBLIC')
 PUBLIC_IMAGES = {
     '000101': os.path.join(PUBLIC_DIR, '0001 Active_Reactive Cards', 'Card_deck31_01_face.jpg'),
@@ -252,6 +254,11 @@ def card_kit(fighter_ids, diy_fighter_ids=()) -> dict:
     }
 
 
+def is_bco_record(rel: str, doc: dict) -> bool:
+    """BCO 不进入 App 导出：按 series 与 11BCO 目录双重排除。"""
+    return doc.get('series') == BCO_SERIES or ('/' + rel.replace('\\', '/') + '/').find('/' + BCO_DIR + '/') >= 0
+
+
 def load_tree(tree: str):
     records = []
     for path in sorted(glob.glob(os.path.join(DB, tree, '**', '*.json'), recursive=True)):
@@ -261,6 +268,8 @@ def load_tree(tree: str):
             print('SKIP', path, exc, file=sys.stderr)
             continue
         rel = os.path.relpath(path, DB).replace('\\', '/')
+        if is_bco_record(rel, doc):
+            continue
         records.append({'tree': tree, 'path': rel, 'doc': doc})
     return records
 

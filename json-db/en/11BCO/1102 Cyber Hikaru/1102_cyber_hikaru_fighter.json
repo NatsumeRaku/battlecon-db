@@ -1,0 +1,24 @@
+{
+ "id": "1102",
+ "bco_id": "CHARACTER_HIKARU",
+ "name": "Cyber Hikaru",
+ "category": "Fighter",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "full_name": "Cyber Hikaru",
+ "special_mechanic": "Element",
+ "unique_ability": "Elements",
+ "component_list": [
+  "110201b",
+  "110204",
+  "110204b",
+  "110205",
+  "110206",
+  "110207",
+  "110208",
+  "110209",
+  "110210"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

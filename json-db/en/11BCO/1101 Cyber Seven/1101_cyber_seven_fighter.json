@@ -1,0 +1,29 @@
+{
+ "id": "1101",
+ "bco_id": "CHARACTER_SEVEN",
+ "name": "Cyber Seven",
+ "category": "Fighter",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "full_name": "Cyber Seven",
+ "special_mechanic": "Empath",
+ "unique_ability": "Empath",
+ "component_list": [
+  "110101b",
+  "110104",
+  "110104b",
+  "110105",
+  "110106",
+  "110107",
+  "110108",
+  "110109",
+  "110110",
+  "110111",
+  "110112",
+  "110113",
+  "110114",
+  "110115"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "110108",
+ "name": "Reserved",
+ "name_zh": "冷淡",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "9e8f72e",
+   "timing": "",
+   "condition": "",
+   "effect": "Opponents cannot move into spaces adjacent to you",
+   "text": "<b>对手不能移动到你相邻的格。</b>"
+  },
+  {
+   "eid": "8fd73ff",
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1 or 2",
+   "text": "<b>后置：</b>后退 1 或 2。"
+  },
+  {
+   "eid": "9f51ede",
+   "timing": "Recycle",
+   "condition": "你被命中",
+   "effect": "Upgrade this Style",
+   "text": "<b>循环：</b>若你被命中，升级此风格。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

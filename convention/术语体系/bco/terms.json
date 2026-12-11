@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "profile": "bco",
+  "description": "BCO 专用机读术语。只服务 check_terms.py --profile bco；不并入全局官方搭配表。",
+  "source": "convention/术语体系/bco.md",
+  "banned": {
+    "先攻": "破局",
+    "生命值": "生命",
+    "攻击力": "威力",
+    "防御力": "韧性",
+    "射速": "速度",
+    "射程": "距离",
+    "回收区": "弃牌堆",
+    "战链OL": "战链线上",
+    "赛博 ": "赛博·"
+  },
+  "preferred": {
+    "循环": "Recycle",
+    "战链线上": "BattleCON Online",
+    "能量": "Force",
+    "威力": "Power",
+    "速度": "Priority",
+    "韧性": "Guard",
+    "距离": "Range"
+  },
+  "pending": [
+    "Stun Guard"
+  ]
+}

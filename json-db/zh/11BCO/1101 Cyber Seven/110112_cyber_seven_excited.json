@@ -1,0 +1,28 @@
+{
+ "id": "110112",
+ "name": "Excited",
+ "name_zh": "兴奋",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "0~1",
+  "power": "+0",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "3862f41",
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Stun Guard",
+   "text": "<b>无视韧性。</b>"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

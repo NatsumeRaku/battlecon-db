@@ -1,0 +1,39 @@
+{
+ "id": "110108",
+ "name": "Reserved",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "9e8f72e",
+   "timing": "",
+   "condition": "",
+   "effect": "Opponents cannot move into spaces adjacent to you",
+   "text": "<b>Opponents cannot move into the spaces adjacent to you.</b>"
+  },
+  {
+   "eid": "8fd73ff",
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat 1 or 2",
+   "text": "<b>After:</b> Retreat 1 or 2."
+  },
+  {
+   "eid": "9f51ede",
+   "timing": "Recycle",
+   "condition": "you were hit",
+   "effect": "Upgrade this Style",
+   "text": "<b>Recycle:</b> If you were hit, upgrade this Style."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

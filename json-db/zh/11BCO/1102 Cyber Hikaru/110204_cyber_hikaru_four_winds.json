@@ -1,0 +1,46 @@
+{
+ "id": "110204",
+ "name": "Four Winds",
+ "name_zh": "四系之风",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "f7173e3",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Recover the token used this beat",
+   "text": "<b>展示：</b>回收本回合使用的元素。"
+  },
+  {
+   "eid": "3cda9ae",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance up to 2",
+   "text": "<b>前置：</b>前进至多 2。"
+  },
+  {
+   "eid": "566c5ce",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Regain all tokens; +2 Power each",
+   "text": "<b>命中：</b>回复全部元素。每以此法回复 1 枚，获得 <i-sb>+2 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110204b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

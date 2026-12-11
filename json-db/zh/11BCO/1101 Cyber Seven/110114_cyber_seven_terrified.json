@@ -1,0 +1,35 @@
+{
+ "id": "110114",
+ "name": "Terrified",
+ "name_zh": "惊恐",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "90863ac",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Stun Immunity; opponents cannot move you",
+   "text": "<b>展示：</b><b>眩晕免疫。</b>对手不能移动你。"
+  },
+  {
+   "eid": "35249fa",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Gain +1 Power per damage taken",
+   "text": "<b>前置：</b>每受到 1 点伤害，<i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

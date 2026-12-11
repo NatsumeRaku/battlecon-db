@@ -1,0 +1,32 @@
+{
+ "id": "110105",
+ "name": "Cold",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-1",
+  "guard": "+3"
+ },
+ "effects": [
+  {
+   "eid": "424d223",
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Give the opponent -1 Priority next beat",
+   "text": "<b>End:</b> If you were hit, give the opponent <i-sb>-1 Priority</i-sb> next beat. <i>(Before upgrading this Style.)</i>"
+  },
+  {
+   "eid": "0389e5e",
+   "timing": "Recycle",
+   "condition": "you were hit",
+   "effect": "Upgrade this Style",
+   "text": "<b>Recycle:</b> If you were hit, upgrade this Style."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

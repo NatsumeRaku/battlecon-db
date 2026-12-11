@@ -1,0 +1,39 @@
+{
+ "id": "110109",
+ "name": "Detached",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "0~1",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "eid": "2eaaff3",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Prevent the opponent's Hit and Damage Triggers and gain Force",
+   "text": "<b>Reveal:</b> The opponent's Hit and Damage Triggers do not activate. Gain <i-sb>1 Force</i-sb> per Trigger prevented this way."
+  },
+  {
+   "eid": "ab5dfc9",
+   "timing": "After",
+   "condition": "",
+   "effect": "Move up to 1 space",
+   "text": "<b>After:</b> Move up to 1 space."
+  },
+  {
+   "eid": "6adf0b4",
+   "timing": "Recycle",
+   "condition": "you were hit",
+   "effect": "Upgrade this Style",
+   "text": "<b>Recycle:</b> If you were hit, upgrade this Style."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

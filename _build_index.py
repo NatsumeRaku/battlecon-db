@@ -239,6 +239,34 @@ def inject_figs(html, figs):
     return html[:pos] + script + html[pos:]
 
 
+def load_bco_assets():
+    """扫描 docs/assets/bco/ 下的 BCO 卡图，返回 {id: 文件名}。"""
+    folder = os.path.join(OUT, 'assets', 'bco')
+    out = {}
+    try:
+        names = sorted(os.listdir(folder))
+    except FileNotFoundError:
+        return out
+    for name in names:
+        stem, ext = os.path.splitext(name)
+        if ext.lower() in ('.webp', '.png', '.jpg', '.jpeg'):
+            out[stem] = name
+    return out
+
+
+def inject_bco_assets(html, assets):
+    """把 BCO 卡图索引注入 <head>；无图时前端走纯文本 BCO 卡面。"""
+    if not assets:
+        return html
+    script = '<script>window.__BCO_IMG__=' + js_literal(assets) + ';</script>'
+    marker = '<head>'
+    idx = html.find(marker)
+    if idx < 0:
+        return script + html
+    pos = idx + len(marker)
+    return html[:pos] + script + html[pos:]
+
+
 def inject_noncard(html):
     """注入非卡配件 id 列表（docs/assets/noncard/ids.json），前端据此走非卡配件模板。"""
     idsf = os.path.join(OUT, 'assets', 'noncard', 'ids.json')
@@ -503,11 +531,12 @@ def main():
     data = json.dumps(recs, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     tpl = open(TEMPLATE, encoding='utf-8').read()
     figs = load_figs()
-    browse = inject_noncard(inject_artpos(inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs)))
+    bco_assets = load_bco_assets()
+    browse = inject_bco_assets(inject_noncard(inject_artpos(inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs))), bco_assets)
     browse_out = os.path.join(OUT, 'browse.html')
     open(browse_out, 'w', encoding='utf-8', newline='\n').write(browse)
     home_tpl = open(HOME_TEMPLATE, encoding='utf-8').read()
-    home = inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs)
+    home = inject_bco_assets(inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(home_tpl.replace('__DATA__', data), sug), nsrc), l10n), verified), figs), bco_assets)
     bpack = boss_pack(recs)
     bsum = {p['id']: {'s': len(p['setup']), 'p': len(p['platform']), 'f': len(p['foundation'])}
             for p in bpack['en']}
@@ -524,7 +553,7 @@ def main():
     ftpl = open(FIGHTER_TEMPLATE, encoding='utf-8').read()
     fighter_out = os.path.join(OUT, 'fighter.html')
     open(fighter_out, 'w', encoding='utf-8', newline='\n').write(
-        inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n), verified), figs))
+        inject_bco_assets(inject_figs(inject_verified(inject_l10n(inject_ledger(inject_suggestions(ftpl.replace('__FDATA__', fpack), sug), nsrc), l10n), verified), figs), bco_assets))
     # Boss 小总览详情页（Setup / Platform / Foundation）
     bdata = json.dumps(bpack, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     if os.path.exists(BOSS_TEMPLATE):
