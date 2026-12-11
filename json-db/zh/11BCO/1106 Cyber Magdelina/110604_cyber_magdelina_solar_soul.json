@@ -1,0 +1,39 @@
+{
+ "id": "110604",
+ "name": "Solar Soul",
+ "name_zh": "耀阳之魂",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "4efd230",
+   "timing": "",
+   "condition": "",
+   "effect": "Soak 2",
+   "text": "<b>吸收 2。</b>"
+  },
+  {
+   "eid": "1941d1d",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Discard any number of Trance for +1 Power each",
+   "text": "<b>命中：</b>弃置任意数量的出神标记，每枚获得 <i-sb>+1 威力</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110604b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

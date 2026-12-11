@@ -1,0 +1,35 @@
+{
+ "id": "110701b",
+ "name": "Reagents",
+ "name_zh": "试剂",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "effects": [
+  {
+   "eid": "46cfb0c",
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Start with 4 Reagent Tokens",
+   "text": "<b>初始设置：</b>你以 4 枚试剂标记开始。"
+  },
+  {
+   "eid": "4f21dea",
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 1 Reagent to permanently alter your Base",
+   "text": "<b>投注：</b>消耗 1 枚试剂标记，使本回合你的基础牌获得一项永久强化：<b>莫文的扩散</b> <i-sb>+0~1 距离</i-sb>；<b>阿尔格睿芝的升华</b> <i-sb>+1 威力</i-sb>；<b>艾蕾迈恩的加工</b> <i-sb>+1 速度</i-sb>；<b>凯特蕾的精炼</b> <i-sb>+2 韧性</i-sb>。"
+  },
+  {
+   "eid": "a149685",
+   "timing": "",
+   "condition": "",
+   "effect": "Reagents can be recovered; alterations apply to the original Base",
+   "text": "以此法消耗的试剂可经牌效果回收。强化与展示加值先于速度比较；若发生冲突，只加在原基础牌上。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

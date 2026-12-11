@@ -1,0 +1,46 @@
+{
+ "id": "110704",
+ "name": "The Grand Arcanum",
+ "name_zh": "高阶秘法",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "a0838dc",
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Stun Guard",
+   "text": "<b>无视韧性。</b>"
+  },
+  {
+   "eid": "4150d52",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Revoke any anted Reagents",
+   "text": "<b>展示：</b>取消已投注的试剂。"
+  },
+  {
+   "eid": "7a607a3",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "All your Bases gain +2 Power and +1 Priority",
+   "text": "<b>命中：</b>你的所有基础牌获得 <i-sb>+2 威力</i-sb> 与 <i-sb>+1 速度</i-sb>。"
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110704b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

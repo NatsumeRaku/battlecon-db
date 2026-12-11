@@ -1,0 +1,28 @@
+{
+ "id": "110607",
+ "name": "Spiritual",
+ "name_zh": "灵魂",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "1cd80c7",
+   "timing": "",
+   "condition": "",
+   "effect": "No Trance or Levels if you did not hit",
+   "text": "若你本回合没有命中对手，你在本回合结束时不能获得出神或升级。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

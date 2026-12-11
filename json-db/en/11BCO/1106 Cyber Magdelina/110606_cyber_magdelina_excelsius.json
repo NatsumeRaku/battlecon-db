@@ -1,0 +1,39 @@
+{
+ "id": "110606",
+ "name": "Excelsius",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "0~1",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "c5dd6a5",
+   "timing": "",
+   "condition": "",
+   "effect": "Your max range is limited to 3",
+   "text": "Your max range is limited to 3."
+  },
+  {
+   "eid": "32ac3bf",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Move up to 1",
+   "text": "<b>Before:</b> Move up to 1."
+  },
+  {
+   "eid": "05c866d",
+   "timing": "Hit",
+   "condition": "Level 2+",
+   "effect": "Push up to 2",
+   "text": "<b>Hit, Level 2+:</b> Push up to 2."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

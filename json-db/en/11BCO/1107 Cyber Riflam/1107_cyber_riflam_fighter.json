@@ -1,0 +1,24 @@
+{
+ "id": "1107",
+ "bco_id": "CHARACTER_RIFLAM",
+ "name": "Cyber Riflam",
+ "category": "Fighter",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "full_name": "Cyber Riflam",
+ "special_mechanic": "Reagent",
+ "unique_ability": "Reagents",
+ "component_list": [
+  "110701b",
+  "110704",
+  "110704b",
+  "110705",
+  "110706",
+  "110707",
+  "110708",
+  "110709",
+  "110710"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

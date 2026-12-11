@@ -1,0 +1,42 @@
+{
+ "id": "110606",
+ "name": "Excelsius",
+ "name_zh": "至高",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "0~1",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "c5dd6a5",
+   "timing": "",
+   "condition": "",
+   "effect": "Your max range is limited to 3",
+   "text": "你的最大距离限制为 3。"
+  },
+  {
+   "eid": "32ac3bf",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Move up to 1",
+   "text": "<b>前置：</b>移动至多 1。"
+  },
+  {
+   "eid": "05c866d",
+   "timing": "Hit",
+   "condition": "2 级+",
+   "effect": "Push up to 2",
+   "text": "<b>命中，2 级+：</b>推动至多 2。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

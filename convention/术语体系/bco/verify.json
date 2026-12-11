@@ -2,7 +2,7 @@
  "version": 1,
  "updatedAt": "2026-12-12",
  "profile": "bco",
- "status": "p2_expanded_5",
+ "status": "p2_expanded_7",
  "policy": {
   "mode": "P2 试点逐卡核验；卡文与数值只取 BCO 自己的资料",
   "noGuess": true,
@@ -64,6 +64,26 @@
     "desktop_counterpart": "0110",
     "counterpart_mode": "reference-only",
     "note": "按全新 BCO 角色录入；桌面版 Luc 只记录对照，不参与卡文/数值。"
+   },
+   {
+    "name": "Cyber Magdelina",
+    "name_zh": "赛博·玛格德莉娜",
+    "repo_id": "1106",
+    "bco_id": "CHARACTER_MAGDELINA",
+    "kind": "bco_new",
+    "desktop_counterpart": "0111",
+    "counterpart_mode": "reference-only",
+    "online_card_image_gap": "Blessing 无在线卡图；按旧 BCO 转录补录",
+    "note": "按全新 BCO 角色录入；桌面版只记对照。"
+   },
+   {
+    "name": "Cyber Riflam",
+    "name_zh": "赛博·瑞弗利姆",
+    "repo_id": "1107",
+    "bco_id": "CHARACTER_RIFLAM",
+    "kind": "native",
+    "online_card_image_gap": "UA 无在线卡图；按旧 BCO 转录 + 指南说明补录",
+    "note": "BCO 原生角色；无桌面版对应。"
    }
   ]
  },
@@ -1072,6 +1092,331 @@
     "translationSource"
    ],
    "accessed": "2026-12-12"
+  },
+  {
+   "id": "110601b",
+   "name": "Divine Conduit",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621708037672/0AAA10BB31601E635CF4D970E0F724BD95E89572/",
+    "https://steamcommunity.com/games/792570/announcements/detail/2417769111281323601"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110605",
+   "name": "Sanctimonious",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621708237925/E81A29DF0A9A0539149C2A6DC088928C60937535/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110606",
+   "name": "Excelsius",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621708234961/367E742B2A8AABF6B3C1B6457318A7D102C441D1/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110607",
+   "name": "Spiritual",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621708238605/CD72C4B7515038D0638755E9940E957CE9A1DD21/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110608",
+   "name": "Priestess",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621708236398/5F6C96CC3EA1B59634691BA44D56F807280959FE/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110609",
+   "name": "Safety",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621708237264/5DAEC0635FA136605FA0DF43364BFF0FE5DEC685/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110610",
+   "name": "Blessing",
+   "tree": "en+zh",
+   "sources": [
+    "old BCO transcription: convention/术语体系/bco/verify.json#magdelina-blessing"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110604",
+   "name": "Solar Soul",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621710657634/960AE4E8705B8E28EFF0DDAC8404600D70719CAA/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110604b",
+   "name": "Apotheiosis",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/945082621710467428/6BB3EE6473F3776CC9BC408918664447F392F9D2/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110701b",
+   "name": "Reagents",
+   "tree": "en+zh",
+   "sources": [
+    "old BCO transcription: convention/术语体系/bco/verify.json#riflam-ua"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110705",
+   "name": "Alchemic",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461408460/2525B7F1D1FF0BCA2C5B25DF594965156C5A412D/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110706",
+   "name": "Transformative",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461388654/00133284A31E97F282A45495F3A307D00BDF31FA/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110707",
+   "name": "Experimental",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461396254/C552D7A74B669A4B2A1B0572300F71D995AE4E5B/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110708",
+   "name": "Residual",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461403276/700158C41CB6AEC9B3F96D4A37D05DA7AECCC38F/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110709",
+   "name": "Substantial",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461378504/BC4D4A1EEF765F77A1CFDC514525A1ABC058F652/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110710",
+   "name": "Install",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461420376/16F5D4FC57125290EE7018B966B5127B6EF4B215/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110704",
+   "name": "The Grand Arcanum",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461454673/0AD5AFC57161DA85F24BA6B86B86BF8D86BC76A9/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
+  },
+  {
+   "id": "110704b",
+   "name": "Arcane Inspiration",
+   "tree": "en+zh",
+   "sources": [
+    "https://images.steamusercontent.com/ugc/954104669461464157/BFC73E54431F8085AD2A6932CC3D5794C55D6160/"
+   ],
+   "fields": [
+    "name",
+    "name_zh",
+    "category",
+    "stats",
+    "effects",
+    "source",
+    "translationSource"
+   ],
+   "accessed": "2026-12-12"
   }
  ],
  "notes": [
@@ -1090,6 +1435,13 @@
   "2026-12-12 追加 Luc；按全新 BCO 角色录入，没有用桌面版文本。",
   "Luc 的 Temporal Battery 按 UA 卡 + 三张 Time 参考卡录入：End 获得 1 时间；1/3/5 时间分别对应 Time Surge / Time Rush / Time Stop。",
   "Luc 的 Setup「2 时间（上限 5）」来自旧 BCO 转录与在线指南交叉核对；卡面只印 End 与 ante 说明。",
-  "本批仍只做五名角色，不批量。"
+  "本批仍只做五名角色，不批量。",
+  "2026-12-12 追加 Magdelina / Riflam；两者按全新 BCO 角色录入，没有用桌面版文本。",
+  "Magdelina 的 Blessing 没有在线卡图，按旧 BCO 转录补录；其余 8 张均有在线卡图。",
+  "Riflam 的 UA 没有在线卡图，按旧 BCO 转录 + 指南说明补录；其余 8 张均有在线卡图。",
+  "Magdelina UA 按 0.19 公告更新：升级时失去等同于等级的出神，不再失去全部出神。",
+  "Cadenza 未录入：在线只有文字综述，没有完整卡图；不拿旧转录批量补。",
+  "本批仍只做七名角色，不批量。",
+  "Luc 的 Memento 按 0.16 公告改为消耗 3 时间（旧卡图印 2 时间）。"
  ]
 }

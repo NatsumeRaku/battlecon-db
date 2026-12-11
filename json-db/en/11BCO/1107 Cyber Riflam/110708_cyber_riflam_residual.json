@@ -1,0 +1,32 @@
+{
+ "id": "110708",
+ "name": "Residual",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "0~1",
+  "power": "-1",
+  "priority": "-1",
+  "guard": "+2"
+ },
+ "effects": [
+  {
+   "eid": "7ef8162",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Your Base gains +1 Power and +1 Priority",
+   "text": "<b>Hit:</b> Your Base gains <i-sb>+1 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "eid": "d79cf12",
+   "timing": "End",
+   "condition": "",
+   "effect": "Move up to 1",
+   "text": "<b>End:</b> Move up to 1."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

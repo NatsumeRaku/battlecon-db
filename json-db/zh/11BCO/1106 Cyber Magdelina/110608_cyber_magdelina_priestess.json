@@ -1,0 +1,28 @@
+{
+ "id": "110608",
+ "name": "Priestess",
+ "name_zh": "祭司",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "9ad4d25",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent has -2 Power; recover 1 life",
+   "text": "<b>命中：</b>对手 <i-sb>-2 威力</i-sb>。回复 <i-sb>1 生命</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

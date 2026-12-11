@@ -1,0 +1,42 @@
+{
+ "id": "110707",
+ "name": "Experimental",
+ "name_zh": "实验性的",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "eid": "9b98125",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Your Base gains Guard 2",
+   "text": "<b>展示：</b>你的基础牌获得 <b>韧性 2</b>。"
+  },
+  {
+   "eid": "8980e12",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance up to 1",
+   "text": "<b>前置：</b>前进至多 1。"
+  },
+  {
+   "eid": "248f4f8",
+   "timing": "End",
+   "condition": "你被命中",
+   "effect": "Apply a Reagent to your Base without spending it",
+   "text": "<b>结束：</b>若你被命中，将 1 枚试剂应用于你的基础牌。该试剂不被消耗。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

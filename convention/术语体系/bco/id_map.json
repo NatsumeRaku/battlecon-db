@@ -39,6 +39,20 @@
       "repo_dir": "1105 Cyber Luc",
       "bco_id": "CHARACTER_LUC",
       "kind": "bco_new"
+    },
+    "1106": {
+      "name": "Cyber Magdelina",
+      "name_zh": "赛博·玛格德莉娜",
+      "repo_dir": "1106 Cyber Magdelina",
+      "bco_id": "CHARACTER_MAGDELINA",
+      "kind": "bco_new"
+    },
+    "1107": {
+      "name": "Cyber Riflam",
+      "name_zh": "赛博·瑞弗利姆",
+      "repo_dir": "1107 Cyber Riflam",
+      "bco_id": "CHARACTER_RIFLAM",
+      "kind": "native"
     }
   },
   "counterparts": {
@@ -63,6 +77,12 @@
     "1105": {
       "desktop_id": "0110",
       "desktop_name": "Luc",
+      "policy": "reference-only",
+      "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
+    },
+    "1106": {
+      "desktop_id": "0111",
+      "desktop_name": "Magdelina",
       "policy": "reference-only",
       "note": "只记录人工对照；BCO 版卡文/数值全部来自 BCO 资料，不读桌面版、不互转录。"
     }

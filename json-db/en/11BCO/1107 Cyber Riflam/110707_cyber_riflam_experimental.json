@@ -1,0 +1,39 @@
+{
+ "id": "110707",
+ "name": "Experimental",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<orange-pentagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "-2",
+  "guard": "+1"
+ },
+ "effects": [
+  {
+   "eid": "9b98125",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Your Base gains Guard 2",
+   "text": "<b>Reveal:</b> Your Base gains <b>Guard 2</b>."
+  },
+  {
+   "eid": "8980e12",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Advance up to 1",
+   "text": "<b>Before:</b> Advance up to 1."
+  },
+  {
+   "eid": "248f4f8",
+   "timing": "End",
+   "condition": "you were hit",
+   "effect": "Apply a Reagent to your Base without spending it",
+   "text": "<b>End:</b> If you were hit, apply a Reagent to your Base. The Reagent is not spent."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

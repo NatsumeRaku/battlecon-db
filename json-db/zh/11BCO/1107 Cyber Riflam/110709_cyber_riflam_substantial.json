@@ -1,0 +1,35 @@
+{
+ "id": "110709",
+ "name": "Substantial",
+ "name_zh": "实质性的",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "f238a37",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The opponent has +2 Power",
+   "text": "<b>展示：</b>对手获得 <i-sb>+2 威力</i-sb>。"
+  },
+  {
+   "eid": "bd9400d",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Recover a used Reagent not anted this beat",
+   "text": "<b>命中：</b>回收 1 枚本回合未投注的已用试剂。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

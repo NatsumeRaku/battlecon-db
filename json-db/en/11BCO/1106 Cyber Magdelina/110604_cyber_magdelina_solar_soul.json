@@ -1,0 +1,36 @@
+{
+ "id": "110604",
+ "name": "Solar Soul",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": "1~2",
+  "power": 2,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "4efd230",
+   "timing": "",
+   "condition": "",
+   "effect": "Soak 2",
+   "text": "<b>Soak 2.</b>"
+  },
+  {
+   "eid": "1941d1d",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Discard any number of Trance for +1 Power each",
+   "text": "<b>Hit:</b> Discard any number of Trance Counters for <i-sb>+1 Power</i-sb> each."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110604b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

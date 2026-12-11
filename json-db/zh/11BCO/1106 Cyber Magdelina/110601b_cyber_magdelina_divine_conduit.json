@@ -1,0 +1,21 @@
+{
+ "id": "110601b",
+ "name": "Divine Conduit",
+ "name_zh": "神圣导管",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "effects": [
+  {
+   "eid": "e8e38a2",
+   "timing": "",
+   "condition": "",
+   "effect": "Gain Trance and Levels; +1 Power/Priority/Stun Guard per Level",
+   "text": "玛格德莉娜从 0 级开始，每回合获得 1 枚出神标记。当她的出神多于等级时（每局第一次除外），失去等同于其等级的出神并升级。每级获得 +1 威力 / +1 速度 / +1 韧性。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

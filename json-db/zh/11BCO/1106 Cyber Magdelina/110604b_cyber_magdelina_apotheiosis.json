@@ -1,0 +1,39 @@
+{
+ "id": "110604b",
+ "name": "Apotheiosis",
+ "name_zh": "化神",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "710eea5",
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Stun Guard",
+   "text": "<b>无视韧性。</b>"
+  },
+  {
+   "eid": "c7438fa",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Gain a Level",
+   "text": "<b>命中：</b>获得 1 级。"
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110604"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

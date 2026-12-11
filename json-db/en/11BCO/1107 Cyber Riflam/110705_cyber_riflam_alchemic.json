@@ -1,0 +1,40 @@
+{
+ "id": "110705",
+ "name": "Alchemic",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "0~1",
+  "power": "-1",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "39e60c5",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Your Base gains +1 Priority",
+   "text": "<b>Reveal:</b> Your Base gains <i-sb>+1 Priority</i-sb>."
+  },
+  {
+   "eid": "950895f",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Discard a Reagent to gain 2 life",
+   "text": "<b>Hit:</b> You may discard a Reagent to gain <i-sb>2 life</i-sb>.",
+   "optional": true
+  },
+  {
+   "eid": "5ef6369",
+   "timing": "After",
+   "condition": "",
+   "effect": "Retreat up to 2",
+   "text": "<b>After:</b> Retreat up to 2 spaces."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

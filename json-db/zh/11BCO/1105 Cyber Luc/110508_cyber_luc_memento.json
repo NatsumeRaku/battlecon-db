@@ -19,8 +19,8 @@
    "eid": "3ff7fca",
    "timing": "Hit",
    "condition": "",
-   "effect": "Spend 2 Time for a Power bonus equal to printed Power",
-   "text": "<b>命中：</b>你可以消耗 <i-sb>2 时间</i-sb>，获得等同于你印刷威力的威力加值。",
+   "effect": "Spend 3 Time for a Power bonus equal to printed Power",
+   "text": "<b>命中：</b>你可以消耗 <i-sb>3 时间</i-sb>，获得等同于你印刷威力的威力加值。",
    "optional": true
   }
  ],

@@ -1,0 +1,18 @@
+{
+ "id": "110601b",
+ "name": "Divine Conduit",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "effects": [
+  {
+   "eid": "e8e38a2",
+   "timing": "",
+   "condition": "",
+   "effect": "Gain Trance and Levels; +1 Power/Priority/Stun Guard per Level",
+   "text": "Magdelina starts at Level 0, and gains a Trance Counter every beat. When she has more Trance than Levels (except the first time per game), she loses Trance equal to her Level and levels up. +1 Power/Priority/Stun Guard per Level."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

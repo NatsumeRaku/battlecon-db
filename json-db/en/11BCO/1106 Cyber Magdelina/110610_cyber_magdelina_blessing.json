@@ -1,0 +1,25 @@
+{
+ "id": "110610",
+ "name": "Blessing",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": "N/A",
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "eid": "03e92dd",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Both players regain 3 life; gain 1 Trance",
+   "text": "<b>Hit:</b> You and the opponent regain <i-sb>3 life</i-sb>. Gain <i-sb>1 Trance</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

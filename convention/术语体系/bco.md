@@ -93,13 +93,15 @@ BCO 是线上数字卡，不是实体系列；不得套用 01–07 的实卡来�
 
 ## 5. P2 状态（2026-12-12）
 
-P2 已按四个独立角色录入，逐卡来源与字段见 `bco/verify.json`：
+P2 已按七个独立角色录入，逐卡来源与字段见 `bco/verify.json`：
 
 - **原生试点**：`Ø Seven` / `赛博·Ø·七`，仓库 id `1101`（目录/文件名仍 `1101 Cyber Seven`），`bco_id: CHARACTER_SEVEN`；14 张卡（UA、5 初始风格、5 升级风格、独有招式、双面终结技）。
 - **旧角色 BCO 版**：`Cyber Hikaru` / `赛博·空山光`，仓库 id `1102`，`bco_id: CHARACTER_HIKARU`；9 张卡。按**全新 BCO 角色**录入，不写 `variant_of`，不采用桌面版文本；桌面版 `0105` 只记在 `id_map.json` 的 `counterparts`。
-- **本批追加**：`Cyber Eligor` / `赛博·埃力格`（1103，`CHARACTER_ELIGOR`，9 卡）、`Cyber Sarafina` / `赛博·萨拉菲娜`（1104，`CHARACTER_SARAFINA`，9 卡）、`Cyber Luc` / `赛博·吕克`（1105，`CHARACTER_LUC`，9 卡）；都按全新 BCO 角色录入，桌面版只记对照。
+- **本批追加**：`Cyber Eligor` / `赛博·埃力格`（1103，`CHARACTER_ELIGOR`，9 卡）、`Cyber Sarafina` / `赛博·萨拉菲娜`（1104，`CHARACTER_SARAFINA`，9 卡）、`Cyber Luc` / `赛博·吕克`（1105，`CHARACTER_LUC`，9 卡）、`Cyber Magdelina` / `赛博·玛格德莉娜`（1106，`CHARACTER_MAGDELINA`，9 卡）、`Cyber Riflam` / `赛博·瑞弗利姆`（1107，`CHARACTER_RIFLAM`，9 卡）；都按全新 BCO 角色录入，桌面版只记对照。
+- **在线卡图缺口**：Magdelina 的 `Blessing` 无在线卡图，按旧 BCO 转录补录；Riflam 的 UA 无在线卡图，按旧 BCO 转录 + 指南说明补录。两条都在 `verify.json` 标明。
+- **Cadenza 未录入**：在线只有文字综述，没有完整卡图；不拿旧转录批量补。
 - 来源：Steam 在线卡图指南 + 官方公告 0.16 / 0.17 / 0.18 / 0.19 / 0.21；Seven 另用 Fandom 做交叉核对，不把社区维基当官方来源。
-- 未做批量：只录上述五名角色，其他 BCO 角色仍留空。
+- 未做批量：只录上述七名角色，其他 BCO 角色仍留空。
 
 ## 6. 站点与资产
 

@@ -1,0 +1,25 @@
+{
+ "id": "110605",
+ "name": "Sanctimonious",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "0~1",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "6ded4ab",
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~1 Range per 2 Trance (rounded up)",
+   "text": "<b>Before:</b> <i-sb>+0~1 Range</i-sb> for every 2 Trance Counters you have (rounded up)."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

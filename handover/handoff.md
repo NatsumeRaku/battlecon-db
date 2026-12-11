@@ -44,7 +44,7 @@
 
 - **分支/worktree**：`bco` @ `D:\BattleConProject\_worktrees\battlecon-bco`，基于 main `26e9ecc2`；main 现有未提交改动未移动、未提交。
 - **P1 完成**：`json-db/{en,zh}/11BCO/` 骨架；`convention/术语体系/`（profiles / core / bco / bco/id_map / bco/verify）；schema 增加 `bco_id` / `translationSource` 与来源 `BCO Official`；`validate_json.py --profile bco`、`check_terms.py --profile bco`、`check_bco_scope.py`；站点 BCO 纯文本卡面 / `战链线上` 筛选 / BCO 徽标；`export_app.py` 排除 BCO。
-- **P2 试点**：`Ø Seven` / `赛博·Ø·七`（1101，目录/文件名仍 `1101 Cyber Seven`，`CHARACTER_SEVEN`，14 卡）、`Cyber Hikaru`（1102，`CHARACTER_HIKARU`，9 卡）、`Cyber Eligor`（1103，`CHARACTER_ELIGOR`，9 卡）、`Cyber Sarafina`（1104，`CHARACTER_SARAFINA`，9 卡）、`Cyber Luc`（1105，`CHARACTER_LUC`，9 卡）。五人都按全新 BCO 角色录入，不写 `variant_of`；桌面版只记 `counterparts`。来源与字段见 `convention/术语体系/bco/verify.json`。
+- **P2 试点**：`Ø Seven` / `赛博·Ø·七`（1101，目录/文件名仍 `1101 Cyber Seven`，`CHARACTER_SEVEN`，14 卡）、`Cyber Hikaru`（1102，`CHARACTER_HIKARU`，9 卡）、`Cyber Eligor`（1103，`CHARACTER_ELIGOR`，9 卡）、`Cyber Sarafina`（1104，`CHARACTER_SARAFINA`，9 卡）、`Cyber Luc`（1105，`CHARACTER_LUC`，9 卡）、`Cyber Magdelina`（1106，`CHARACTER_MAGDELINA`，9 卡）、`Cyber Riflam`（1107，`CHARACTER_RIFLAM`，9 卡）。七人都按全新 BCO 角色录入，不写 `variant_of`；桌面版只记 `counterparts`。Magdelina 的 Blessing、Riflam 的 UA 无在线卡图，按旧 BCO 转录补录并在 `verify.json` 标明；Cadenza 未录入（无完整在线卡图）。
 - **校验**：`validate_json.py --strict` 3433 / 0；`check_terms.py --strict` 全 0；`check_bco_scope.py --base main` 0；`export_app.py --check` 117 斗士 / 1697 卡 / 2274 effects（与 HEAD 基线一致）。
 
 ## 下一步第一条命令

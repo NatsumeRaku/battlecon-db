@@ -1,0 +1,33 @@
+{
+ "id": "110706",
+ "name": "Transformative",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "38a9871",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Your Base gains +1 Power",
+   "text": "<b>Reveal:</b> Your Base gains <i-sb>+1 Power</i-sb>."
+  },
+  {
+   "eid": "9f1b57e",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend a Reagent to gain a different Reagent",
+   "text": "<b>Hit:</b> You may spend a Reagent to gain a different Reagent.",
+   "optional": true
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

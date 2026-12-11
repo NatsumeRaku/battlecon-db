@@ -1,0 +1,32 @@
+{
+ "id": "110709",
+ "name": "Substantial",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "f238a37",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "The opponent has +2 Power",
+   "text": "<b>Reveal:</b> The opponent has <i-sb>+2 Power</i-sb>."
+  },
+  {
+   "eid": "bd9400d",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Recover a used Reagent not anted this beat",
+   "text": "<b>Hit:</b> Recover a used Reagent that you did not ante this beat."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

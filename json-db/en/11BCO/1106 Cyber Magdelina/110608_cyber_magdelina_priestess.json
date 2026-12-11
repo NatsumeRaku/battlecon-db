@@ -1,0 +1,25 @@
+{
+ "id": "110608",
+ "name": "Priestess",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<green-tri-down>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "9ad4d25",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "The opponent has -2 Power; recover 1 life",
+   "text": "<b>Hit:</b> The opponent has <i-sb>-2 Power</i-sb>. Recover <i-sb>1 life</i-sb>."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

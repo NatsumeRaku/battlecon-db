@@ -1,0 +1,35 @@
+{
+ "id": "110609",
+ "name": "Safety",
+ "name_zh": "保全",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "a471b71",
+   "timing": "",
+   "condition": "",
+   "effect": "Damage cap equal to Level +3 per attack",
+   "text": "本回合你从每次攻击中受到的伤害不能超过你的等级 +3。"
+  },
+  {
+   "eid": "fabbe1d",
+   "timing": "End",
+   "condition": "你本回合被命中",
+   "effect": "Move up to 3",
+   "text": "<b>结束：</b>若你本回合被命中，移动至多 3。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

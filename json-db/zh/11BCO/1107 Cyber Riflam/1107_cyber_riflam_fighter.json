@@ -1,0 +1,31 @@
+{
+ "id": "1107",
+ "bco_id": "CHARACTER_RIFLAM",
+ "name": "Cyber Riflam",
+ "name_zh": "赛博·瑞弗利姆",
+ "category": "Fighter",
+ "category_zh": "角色",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "full_name": "Cyber Riflam",
+ "full_name_zh": "赛博·瑞弗利姆",
+ "special_mechanic": "Reagent",
+ "special_mechanic_zh": "试剂",
+ "unique_ability": "Reagents",
+ "unique_ability_zh": "试剂",
+ "component_list": [
+  "110701b",
+  "110704",
+  "110704b",
+  "110705",
+  "110706",
+  "110707",
+  "110708",
+  "110709",
+  "110710"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

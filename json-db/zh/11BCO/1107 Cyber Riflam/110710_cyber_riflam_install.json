@@ -1,0 +1,35 @@
+{
+ "id": "110710",
+ "name": "Install",
+ "name_zh": "安装",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 2,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "5a2b7e9",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Double the alterations to this Base this beat",
+   "text": "<b>前置：</b>本回合应用到此基础牌上的强化加倍。"
+  },
+  {
+   "eid": "185f950",
+   "timing": "End",
+   "condition": "",
+   "effect": "Recover a used Reagent not anted this beat",
+   "text": "<b>结束：</b>回收 1 枚本回合未投注的已用试剂。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

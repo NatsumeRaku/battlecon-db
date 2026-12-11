@@ -1,0 +1,28 @@
+{
+ "id": "110610",
+ "name": "Blessing",
+ "name_zh": "祝福",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": "1~2",
+  "power": "N/A",
+  "priority": 3,
+  "guard": 3
+ },
+ "effects": [
+  {
+   "eid": "03e92dd",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Both players regain 3 life; gain 1 Trance",
+   "text": "<b>命中：</b>你与对手各回复 <i-sb>3 生命</i-sb>。获得 <i-sb>1 枚出神</i-sb>。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

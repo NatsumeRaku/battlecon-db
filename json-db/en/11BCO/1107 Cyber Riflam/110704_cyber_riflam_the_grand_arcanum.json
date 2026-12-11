@@ -1,0 +1,43 @@
+{
+ "id": "110704",
+ "name": "The Grand Arcanum",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<white-star8>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 6,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "a0838dc",
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Stun Guard",
+   "text": "<b>Ignore Stun Guard.</b>"
+  },
+  {
+   "eid": "4150d52",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Revoke any anted Reagents",
+   "text": "<b>Reveal:</b> Revoke any anted Reagents."
+  },
+  {
+   "eid": "7a607a3",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "All your Bases gain +2 Power and +1 Priority",
+   "text": "<b>Hit:</b> All of your Bases gain <i-sb>+2 Power</i-sb> and <i-sb>+1 Priority</i-sb>."
+  }
+ ],
+ "linked": {
+  "side": "face",
+  "id": "110704b"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

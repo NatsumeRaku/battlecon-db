@@ -1,0 +1,32 @@
+{
+ "id": "110710",
+ "name": "Install",
+ "category": "Unique Base",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-moon>",
+ "stats": {
+  "range": 1,
+  "power": 2,
+  "priority": 2,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "5a2b7e9",
+   "timing": "Before",
+   "condition": "",
+   "effect": "Double the alterations to this Base this beat",
+   "text": "<b>Before:</b> Your alterations to this base applied this beat are doubled."
+  },
+  {
+   "eid": "185f950",
+   "timing": "End",
+   "condition": "",
+   "effect": "Recover a used Reagent not anted this beat",
+   "text": "<b>End:</b> Recover a used Reagent that you did not ante this beat."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

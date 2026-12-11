@@ -1,0 +1,36 @@
+{
+ "id": "110604b",
+ "name": "Apotheiosis",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": 1,
+  "power": 1,
+  "priority": 4,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "710eea5",
+   "timing": "",
+   "condition": "",
+   "effect": "Ignore Stun Guard",
+   "text": "<b>Ignore Stun Guard.</b>"
+  },
+  {
+   "eid": "c7438fa",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Gain a Level",
+   "text": "<b>Hit:</b> Gain a Level."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110604"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "110704b",
+ "name": "Arcane Inspiration",
+ "category": "Finisher",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<gray-star8>",
+ "stats": {
+  "range": "2~3",
+  "power": 5,
+  "priority": 5,
+  "guard": 0
+ },
+ "effects": [
+  {
+   "eid": "d1055d2",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Revoke any anted Reagents",
+   "text": "<b>Reveal:</b> Revoke any anted Reagents."
+  },
+  {
+   "eid": "aa2c576",
+   "timing": "After",
+   "condition": "",
+   "effect": "Return all Reagents to your hand",
+   "text": "<b>After:</b> Return all Reagents to your hand."
+  }
+ ],
+ "linked": {
+  "side": "back",
+  "id": "110704"
+ },
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

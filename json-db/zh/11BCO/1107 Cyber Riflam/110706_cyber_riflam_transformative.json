@@ -1,0 +1,36 @@
+{
+ "id": "110706",
+ "name": "Transformative",
+ "name_zh": "变革性的",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "+0",
+  "priority": "+0",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "38a9871",
+   "timing": "Reveal",
+   "condition": "",
+   "effect": "Your Base gains +1 Power",
+   "text": "<b>展示：</b>你的基础牌获得 <i-sb>+1 威力</i-sb>。"
+  },
+  {
+   "eid": "9f1b57e",
+   "timing": "Hit",
+   "condition": "",
+   "effect": "Spend a Reagent to gain a different Reagent",
+   "text": "<b>命中：</b>你可以消耗 1 枚试剂，获得 1 枚不同的试剂。",
+   "optional": true
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

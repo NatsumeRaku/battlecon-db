@@ -1,0 +1,25 @@
+{
+ "id": "110607",
+ "name": "Spiritual",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<yellow-hexagon>",
+ "stats": {
+  "range": "+0",
+  "power": "+1",
+  "priority": "+1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "1cd80c7",
+   "timing": "",
+   "condition": "",
+   "effect": "No Trance or Levels if you did not hit",
+   "text": "If you did not hit the opponent, you cannot gain Trance or Levels at the end of this beat."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

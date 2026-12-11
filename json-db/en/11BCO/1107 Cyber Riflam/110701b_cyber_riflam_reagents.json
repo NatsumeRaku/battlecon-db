@@ -1,0 +1,32 @@
+{
+ "id": "110701b",
+ "name": "Reagents",
+ "category": "Unique Ability",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "effects": [
+  {
+   "eid": "46cfb0c",
+   "timing": "Setup",
+   "condition": "",
+   "effect": "Start with 4 Reagent Tokens",
+   "text": "<b>Setup:</b> You start with 4 Reagent Tokens."
+  },
+  {
+   "eid": "4f21dea",
+   "timing": "Ante",
+   "condition": "",
+   "effect": "Spend 1 Reagent to permanently alter your Base",
+   "text": "<b>Ante:</b> Spend 1 Reagent Token to permanently alter your Base this beat: <b>Mowen's Diffusion</b> <i-sb>+0~1 Range</i-sb>; <b>Algrezh's Sublimation</b> <i-sb>+1 Power</i-sb>; <b>Elemaine's Processing</b> <i-sb>+1 Priority</i-sb>; <b>Ketre's Refinement</b> <i-sb>+2 Guard</i-sb>."
+  },
+  {
+   "eid": "a149685",
+   "timing": "",
+   "condition": "",
+   "effect": "Reagents can be recovered; alterations apply to the original Base",
+   "text": "Reagents spent this way can be recovered by card effects. Alterations and Reveal bonuses apply before Priority comparison; if they conflict, they only add to the original Base."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}

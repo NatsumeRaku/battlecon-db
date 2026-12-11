@@ -16,8 +16,8 @@
    "eid": "3ff7fca",
    "timing": "Hit",
    "condition": "",
-   "effect": "Spend 2 Time for a Power bonus equal to printed Power",
-   "text": "<b>Hit:</b> You may spend <i-sb>2 Time</i-sb> to gain a bonus to Power equal to your printed Power.",
+   "effect": "Spend 3 Time for a Power bonus equal to printed Power",
+   "text": "<b>Hit:</b> You may spend <i-sb>3 Time</i-sb> to gain a bonus to Power equal to your printed Power.",
    "optional": true
   }
  ],

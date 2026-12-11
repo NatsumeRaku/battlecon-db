@@ -1,0 +1,28 @@
+{
+ "id": "110605",
+ "name": "Sanctimonious",
+ "name_zh": "神圣",
+ "category": "Style",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "crest": "<red-diamond>",
+ "stats": {
+  "range": "0~1",
+  "power": "-1",
+  "priority": "-2",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "6ded4ab",
+   "timing": "Before",
+   "condition": "",
+   "effect": "+0~1 Range per 2 Trance (rounded up)",
+   "text": "<b>前置：</b>你每有 2 枚出神标记，获得 <i-sb>+0~1 距离</i-sb>（向上取整）。"
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

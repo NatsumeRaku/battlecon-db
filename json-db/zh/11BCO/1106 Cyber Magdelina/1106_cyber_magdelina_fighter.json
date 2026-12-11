@@ -1,0 +1,31 @@
+{
+ "id": "1106",
+ "bco_id": "CHARACTER_MAGDELINA",
+ "name": "Cyber Magdelina",
+ "name_zh": "赛博·玛格德莉娜",
+ "category": "Fighter",
+ "category_zh": "角色",
+ "series": "BCO",
+ "series_zh": "战链线上",
+ "series_full": "BattleCON Online",
+ "series_full_zh": "战链线上",
+ "full_name": "Cyber Magdelina",
+ "full_name_zh": "赛博·玛格德莉娜",
+ "special_mechanic": "Level",
+ "special_mechanic_zh": "等级",
+ "unique_ability": "Divine Conduit",
+ "unique_ability_zh": "神圣导管",
+ "component_list": [
+  "110601b",
+  "110604",
+  "110604b",
+  "110605",
+  "110606",
+  "110607",
+  "110608",
+  "110609",
+  "110610"
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Project"
+}

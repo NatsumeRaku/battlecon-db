@@ -1,0 +1,32 @@
+{
+ "id": "110609",
+ "name": "Safety",
+ "category": "Style",
+ "series": "BCO",
+ "series_full": "BattleCON Online",
+ "crest": "<blue-circle>",
+ "stats": {
+  "range": "+0",
+  "power": "-2",
+  "priority": "-1",
+  "guard": "+0"
+ },
+ "effects": [
+  {
+   "eid": "a471b71",
+   "timing": "",
+   "condition": "",
+   "effect": "Damage cap equal to Level +3 per attack",
+   "text": "You cannot take more damage than your Level plus 3 from each attack this beat."
+  },
+  {
+   "eid": "fabbe1d",
+   "timing": "End",
+   "condition": "you were hit this beat",
+   "effect": "Move up to 3",
+   "text": "<b>End:</b> If you were hit this beat, move up to 3."
+  }
+ ],
+ "source": "BCO Official",
+ "translationSource": "BCO Official"
+}
