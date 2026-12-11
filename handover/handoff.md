@@ -40,6 +40,13 @@
 - **021201b / 021109**：errata「You do not have Switch.」与 021109 condition 已完成（台账 642）；021201b 的 TTS 卡面仍是旧版，DB 已按 errata 补句。
 - **zh-diy**：约 153 个缺失文件，提交时避开。
 
+## BCO 分支（2026-12-11）
+
+- **分支/worktree**：`bco` @ `D:\BattleConProject\_worktrees\battlecon-bco`，基于 main `26e9ecc2`；main 现有未提交改动未移动、未提交。
+- **P1 完成**：`json-db/{en,zh}/11BCO/` 骨架；`convention/术语体系/`（profiles / core / bco / bco/id_map / bco/verify）；schema 增加 `bco_id` / `variant_of` / `translationSource` 与来源 `BCO Official`；`validate_json.py --profile bco`、`check_terms.py --profile bco`、`check_bco_scope.py`；站点 BCO 纯文本卡面 / `战链线上` 筛选 / BCO 徽标；`export_app.py` 排除 BCO。
+- **P2 未启动（停在 P1）**：Seven 缺 11 号段原生数字 id（BCO 只给 `CHARACTER_SEVEN`）；Cadenza 缺可公开核对的 BCO Battery 数值。详见 `convention/术语体系/bco/verify.json`。
+- **校验**：`validate_json.py --strict` 3383 / 0；`check_terms.py --strict` 全 0；`check_bco_scope.py --base main` 0；`export_app.py --check` 117 斗士 / 1697 卡 / 2274 effects（与 HEAD 基线一致）。
+
 ## 下一步第一条命令
 
 ```powershell
