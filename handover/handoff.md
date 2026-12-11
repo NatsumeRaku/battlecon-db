@@ -11,7 +11,7 @@
 ## 状态
 
 - **日期**：2026-12-11
-- **主题**：17 名上线斗士 TTS 核验收尾；PSD 卡面渲染（时点字重、灰底全宽、Arno Pro）；赤鸮译名统一。
+- **主题**：17 名上线斗士 TTS 核验收尾；PSD 卡面渲染（时点字重、灰底全宽、Arno Pro）；赤鸮译名统一；**OCR 引擎收敛为 PaddleOCR GPU 单一引擎**。
 
 ## 当前数据状态
 
@@ -23,6 +23,13 @@
 - **未提交改动**：0。`json-db/zh/05WAN` 那 20 个仅含 `mode: α/β` 的半成品已还原丢弃（en 无对应字段、schema 未登记、代码未消费）。
 
   指针：`_plans/notes-data.md`、`_plans/inbox-data.md`。
+
+- **OCR 引擎收敛（2026-12-12）**：唯一引擎＝PaddleOCR 3.7 + PP-OCRv6（`mt-venv`，GPU），入口 `_plans/scripts/ocr_paddle.py`。
+  - 实测 30 张 2250×3054 实拍卡：0.33 s/张，GPU 均值 37~62%、峰值 100%、显存 2.5 GB。
+  - 与 rapidocr 对拍：Paddle 18 胜 / rapid 3 胜 / 9 平；相似度均值 0.663 vs 0.645、中位 0.813 vs 0.750。
+  - 已删：`rapidocr-onnxruntime` + `onnxruntime-gpu`（mt-venv）、`D:\BattleConProject\paddle-ocr-venv`、`_plans/scripts/ocr_batch.py`、skill 的 `ocr_gpu.py`/`ocr_batch.py`/`gpu_guard.py`。
+  - 旧结论「Paddle 本机不可用」已更正：那是 CPU 版 oneDNN 的 PIR bug，`enable_mkldnn=False` 可绕过，GPU 版不触发。
+  - 待办：`scripts/ua_ocr.py`、`scripts/title_gpu.py` 仍是 rapid 版，需移植到新引擎输出。
 
 - **导出状态**（2026-12-11T12:04Z 重新导出，`--shared`）：
   - `_shared/battlecon/app-export.json`：sourceHash `602f6ce5`，117 斗士 / 1697 卡 / 2527 effects（BCO 已排除）。
