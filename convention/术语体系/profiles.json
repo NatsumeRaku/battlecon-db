@@ -64,6 +64,12 @@
         "en": "Cyber ",
         "zh": "赛博·"
       },
+      "displayNameExceptions": {
+        "CHARACTER_SEVEN": {
+          "en": "Ø Seven",
+          "zh": "赛博·Ø·七"
+        }
+      },
       "cardNamePrefix": {
         "forbiddenEn": "Cyber ",
         "forbiddenZh": "赛博·"

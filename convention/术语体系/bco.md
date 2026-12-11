@@ -25,7 +25,8 @@ BCO 是线上数字卡，不是实体系列；不得套用 01–07 的实卡来�
 1. 所有 BCO 角色（原生与旧角色 BCO 版）的 `name` / `full_name` 统一为 **`Cyber <Base>`**。
    - 例：`Cyber Eligor`、`Cyber Seven`。
 2. 所有 BCO 角色的 `name_zh` / `full_name_zh` 统一为 **`赛博·<中文名>`**。
-   - 例：`赛博·埃力格`、`赛博·负七`（`负七` 为既有考据译名，待 P2 定稿）。
+   - 例：`赛博·埃力格`、`赛博·空山光`。
+   - 例外：`CHARACTER_SEVEN` 按赤鸮 `Ø Seven` → `赛博·Ø·七`；显示名为 `Ø Seven` / `赛博·Ø·七`，目录与文件名仍保持 `Cyber Seven`，不随显示名改。校验器按 `profiles.json` 的 `displayNameExceptions` 精确匹配。
 3. 角色卡以外的卡名（风格、独有招式、终结技、状态效果牌等）**不加** `Cyber ` / `赛博·` 前缀，沿用桌面版或 BCO 卡面名。
 4. 旧角色 BCO 版按**全新角色**录入：卡文与数值都来自 BCO 自己的资料，不拿桌面版文本改数值，不写 `variant_of`。
 5. 桌面版只作为对照记录：需要时写进 `bco/id_map.json` 的 `counterparts`，仅作人工参考，脚本不据此推断卡文/数值，也不建立依赖。
@@ -94,7 +95,7 @@ BCO 是线上数字卡，不是实体系列；不得套用 01–07 的实卡来�
 
 P2 已按两个独立角色录入，逐卡来源与字段见 `bco/verify.json`：
 
-- **原生试点**：`Cyber Seven` / `赛博·负七`，仓库 id `1101`，`bco_id: CHARACTER_SEVEN`；14 张卡（UA、5 初始风格、5 升级风格、独有招式、双面终结技）。
+- **原生试点**：`Ø Seven` / `赛博·Ø·七`，仓库 id `1101`（目录/文件名仍 `1101 Cyber Seven`），`bco_id: CHARACTER_SEVEN`；14 张卡（UA、5 初始风格、5 升级风格、独有招式、双面终结技）。
 - **旧角色 BCO 版**：`Cyber Hikaru` / `赛博·空山光`，仓库 id `1102`，`bco_id: CHARACTER_HIKARU`；9 张卡（UA、5 风格、独有招式、双面终结技）。按**全新 BCO 角色**录入，不写 `variant_of`，不采用桌面版文本；桌面版 `0105` 只记在 `id_map.json` 的 `counterparts`。
 - 来源：Steam 在线卡图指南 + 官方公告 0.16 / 0.17 / 0.18 / 0.21；Seven 另用 Fandom 做交叉核对，不把社区维基当官方来源。
 - 未做批量：只录上述两名角色，其他 BCO 角色仍留空。

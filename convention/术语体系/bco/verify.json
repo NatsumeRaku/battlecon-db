@@ -18,8 +18,10 @@
  },
  "p2": {
   "native": {
-   "name": "Cyber Seven",
+   "name": "Ø Seven",
+   "name_zh": "赛博·Ø·七",
    "repo_id": "1101",
+   "repo_dir": "1101 Cyber Seven",
    "bco_id": "CHARACTER_SEVEN",
    "kind": "native"
   },
@@ -536,6 +538,7 @@
  ],
  "notes": [
   "Seven 的卡文以 2018 在线卡图为基础，再按官方公告 0.16 / 0.18 / 0.21 更新；不是桌面版转录。",
+  "Seven 显示名按赤鸮为 Ø Seven / 赛博·Ø·七；repo_id 1101，目录与文件名仍为 1101 Cyber Seven。",
   "Seven Reciprocate 的 guard 采用 4（旧 BCO 转录与 Fandom 一致），并加官方 0.21 的 Soak 2；With Feeling 用 4~6/3/6 + Soak 3。",
   "Seven Sympathetic 的 0.21 公告写 Advances 1,2,3，旧卡面写 Close 1 or 2；本库按卡面术语用「逼近 1、2 或 3」，并在本文件留痕。",
   "Hikaru 按 BCO 自己的套件录入（含 Advancing，桌面版为 Crossup），不写 variant_of，不采用桌面版文本。",

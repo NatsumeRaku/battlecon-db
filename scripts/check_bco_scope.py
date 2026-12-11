@@ -9,6 +9,7 @@
   说明：BCO 不再用 variant_of 建立依赖；旧角色 BCO 版按全新角色录入，
      桌面版对照只记在 bco/id_map.json 的 counterparts，脚本不据此推断卡文/数值。
   S4 名称：BCO Fighter 的 name/full_name 必须 Cyber 开头，zh 必须 赛博· 开头；
+     profiles.json 的 displayNameExceptions 可按 bco_id 覆盖为精确显示名；
      非 Fighter 卡名不得带 Cyber / 赛博· 前缀。
   S5 bco_id：仅 BCO Fighter 必须有 bco_id，同树唯一；卡牌不要求。
   S6 全局术语与 01–07 零改动：按 git 基线检查非 BCO JSON 与全局术语表未被改动。
@@ -87,6 +88,7 @@ def main():
     id_pattern = re.compile(bco.get('idPattern') or r'^11(?:\d{2}|\d{4,})b?$')
     name_en = (bco.get('namePrefix') or {}).get('en') or 'Cyber '
     name_zh = (bco.get('namePrefix') or {}).get('zh') or '赛博·'
+    display_ex = bco.get('displayNameExceptions') or {}
     card_bad_en = (bco.get('cardNamePrefix') or {}).get('forbiddenEn') or 'Cyber '
     card_bad_zh = (bco.get('cardNamePrefix') or {}).get('forbiddenZh') or '赛博·'
 
@@ -135,15 +137,30 @@ def main():
 
                 # S4 名称
                 if cat == 'Fighter':
-                    if not str(doc.get('name') or '').startswith(name_en):
-                        errors['S4 名前缀'].append('%s: name 应以 %r 开头' % (rel, name_en))
-                    if doc.get('full_name') and not str(doc.get('full_name')).startswith(name_en):
-                        errors['S4 名前缀'].append('%s: full_name 应以 %r 开头' % (rel, name_en))
-                    if tree == 'zh':
-                        if not str(doc.get('name_zh') or '').startswith(name_zh):
-                            errors['S4 名前缀'].append('%s: name_zh 应以 %r 开头' % (rel, name_zh))
-                        if doc.get('full_name_zh') and not str(doc.get('full_name_zh')).startswith(name_zh):
-                            errors['S4 名前缀'].append('%s: full_name_zh 应以 %r 开头' % (rel, name_zh))
+                    ex = display_ex.get(str(doc.get('bco_id') or '')) or {}
+                    if ex:
+                        expected_en = ex.get('en')
+                        expected_zh = ex.get('zh')
+                        if expected_en:
+                            if str(doc.get('name') or '') != expected_en:
+                                errors['S4 名前缀'].append('%s: name 应为 %r' % (rel, expected_en))
+                            if doc.get('full_name') and str(doc.get('full_name')) != expected_en:
+                                errors['S4 名前缀'].append('%s: full_name 应为 %r' % (rel, expected_en))
+                        if tree == 'zh' and expected_zh:
+                            if str(doc.get('name_zh') or '') != expected_zh:
+                                errors['S4 名前缀'].append('%s: name_zh 应为 %r' % (rel, expected_zh))
+                            if doc.get('full_name_zh') and str(doc.get('full_name_zh')) != expected_zh:
+                                errors['S4 名前缀'].append('%s: full_name_zh 应为 %r' % (rel, expected_zh))
+                    else:
+                        if not str(doc.get('name') or '').startswith(name_en):
+                            errors['S4 名前缀'].append('%s: name 应以 %r 开头' % (rel, name_en))
+                        if doc.get('full_name') and not str(doc.get('full_name')).startswith(name_en):
+                            errors['S4 名前缀'].append('%s: full_name 应以 %r 开头' % (rel, name_en))
+                        if tree == 'zh':
+                            if not str(doc.get('name_zh') or '').startswith(name_zh):
+                                errors['S4 名前缀'].append('%s: name_zh 应以 %r 开头' % (rel, name_zh))
+                            if doc.get('full_name_zh') and not str(doc.get('full_name_zh')).startswith(name_zh):
+                                errors['S4 名前缀'].append('%s: full_name_zh 应以 %r 开头' % (rel, name_zh))
                 else:
                     if str(doc.get('name') or '').startswith(card_bad_en):
                         errors['S4 名前缀'].append('%s: 卡名不得以 %r 开头' % (rel, card_bad_en))

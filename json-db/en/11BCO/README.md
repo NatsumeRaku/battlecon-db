@@ -1,6 +1,6 @@
 # 11BCO — BattleCON Online (en)
 
-P2 pilots are entered: `1101 Cyber Seven` (14 cards) and `1102 Cyber Hikaru` (9 cards). No other BCO fighters yet; no bulk import.
+P2 pilots are entered: `1101 Cyber Seven` (display name `Ø Seven`, 14 cards) and `1102 Cyber Hikaru` (9 cards). No other BCO fighters yet; no bulk import.
 
 - `series`: `BCO`
 - `series_full`: `BattleCON Online`

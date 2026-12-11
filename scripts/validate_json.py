@@ -20,7 +20,8 @@
   R8 非卡配件 effects 必须是字符串数组
   R10 en/zh effects 对齐（条数 + eid 序列）
   R11 BCO profile：series / id 号段 / source / translationSource /
-      Fighter 的 bco_id / Cyber·赛博 名前缀 / 卡名不加前缀 / bco_id 同树唯一
+      Fighter 的 bco_id / Cyber·赛博 名前缀（displayNameExceptions 例外）/
+      卡名不加前缀 / bco_id 同树唯一
 """
 import glob
 import io
@@ -197,18 +198,34 @@ def validate_file(path, doc, tree, schema, profiles, issues):
         if cat == 'Fighter' and not doc.get('bco_id'):
             issues['R11 BCO 字段'].append('%s: Fighter 缺 bco_id' % path)
         if cat == 'Fighter':
-            np = p.get('namePrefix') or {}
-            en_pre = str(np.get('en') or '')
-            zh_pre = str(np.get('zh') or '')
-            if en_pre and not str(doc.get('name') or '').startswith(en_pre):
-                issues['R11 BCO 名前缀'].append('%s: name 应以 %r 开头' % (path, en_pre))
-            if en_pre and doc.get('full_name') and not str(doc.get('full_name')).startswith(en_pre):
-                issues['R11 BCO 名前缀'].append('%s: full_name 应以 %r 开头' % (path, en_pre))
-            if tree == 'zh' and zh_pre:
-                if not str(doc.get('name_zh') or '').startswith(zh_pre):
-                    issues['R11 BCO 名前缀'].append('%s: name_zh 应以 %r 开头' % (path, zh_pre))
-                if doc.get('full_name_zh') and not str(doc.get('full_name_zh')).startswith(zh_pre):
-                    issues['R11 BCO 名前缀'].append('%s: full_name_zh 应以 %r 开头' % (path, zh_pre))
+            exceptions = p.get('displayNameExceptions') or {}
+            ex = exceptions.get(str(doc.get('bco_id') or '')) or {}
+            if ex:
+                expected_en = ex.get('en')
+                expected_zh = ex.get('zh')
+                if expected_en:
+                    if str(doc.get('name') or '') != expected_en:
+                        issues['R11 BCO 名前缀'].append('%s: name 应为 %r' % (path, expected_en))
+                    if doc.get('full_name') and str(doc.get('full_name')) != expected_en:
+                        issues['R11 BCO 名前缀'].append('%s: full_name 应为 %r' % (path, expected_en))
+                if tree == 'zh' and expected_zh:
+                    if str(doc.get('name_zh') or '') != expected_zh:
+                        issues['R11 BCO 名前缀'].append('%s: name_zh 应为 %r' % (path, expected_zh))
+                    if doc.get('full_name_zh') and str(doc.get('full_name_zh')) != expected_zh:
+                        issues['R11 BCO 名前缀'].append('%s: full_name_zh 应为 %r' % (path, expected_zh))
+            else:
+                np = p.get('namePrefix') or {}
+                en_pre = str(np.get('en') or '')
+                zh_pre = str(np.get('zh') or '')
+                if en_pre and not str(doc.get('name') or '').startswith(en_pre):
+                    issues['R11 BCO 名前缀'].append('%s: name 应以 %r 开头' % (path, en_pre))
+                if en_pre and doc.get('full_name') and not str(doc.get('full_name')).startswith(en_pre):
+                    issues['R11 BCO 名前缀'].append('%s: full_name 应以 %r 开头' % (path, en_pre))
+                if tree == 'zh' and zh_pre:
+                    if not str(doc.get('name_zh') or '').startswith(zh_pre):
+                        issues['R11 BCO 名前缀'].append('%s: name_zh 应以 %r 开头' % (path, zh_pre))
+                    if doc.get('full_name_zh') and not str(doc.get('full_name_zh')).startswith(zh_pre):
+                        issues['R11 BCO 名前缀'].append('%s: full_name_zh 应以 %r 开头' % (path, zh_pre))
         else:
             cp = p.get('cardNamePrefix') or {}
             bad_en = str(cp.get('forbiddenEn') or '')

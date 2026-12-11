@@ -1,6 +1,6 @@
 # 11BCO — 战链线上（zh）
 
-P2 试点已录入：`1101 Cyber Seven / 赛博·负七`（14 卡）、`1102 Cyber Hikaru / 赛博·空山光`（9 卡）。其他 BCO 角色未录入，不批量。
+P2 试点已录入：`1101 Cyber Seven`（显示名 `Ø Seven` / `赛博·Ø·七`，14 卡）、`1102 Cyber Hikaru / 赛博·空山光`（9 卡）。其他 BCO 角色未录入，不批量。
 
 - `series`：`BCO`
 - `series_full`：`BattleCON Online`
