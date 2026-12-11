@@ -15,22 +15,19 @@
 
 ## 当前数据状态
 
-- **main HEAD（本断点提交前）**：`f1bb7cfc`（`整理: 补 DIY 导出回退与 zh-diy 卡面检查`）
+- **main HEAD（本断点提交前）**：`602f6ce5`（`Merge pull request #2 from NatsumeRaku/bco`）
 - **本轮已提交**：
   - `97d8b818`（行647）：0702 en 嵌套「命中」标签对齐；Fool 220604/220610、Zangief UA 元数据同步。
   - `f1bb7cfc`：`export_app.py` 的 DIY effects 回退；新增 `scripts/check_zh_face.py`。
-- **未提交改动**：**20 个文件**，仅 `json-db/zh/05WAN/0501–0510` 的 20 个终结技：
-
-| 组 | 数量 | 说明 |
-|---|---:|---|
-| `json-db/zh/05WAN` | 20 | 仅加 `mode: α/β` 并重排缩进；en 无对应字段、schema 未登记 `mode`、代码未消费，属半成品，暂不提交 |
+  - `602f6ce5`：PR #2 合并 `bco` → `main`（BCO 系列、术语层、站点、校验全套）。
+- **未提交改动**：0。`json-db/zh/05WAN` 那 20 个仅含 `mode: α/β` 的半成品已还原丢弃（en 无对应字段、schema 未登记、代码未消费）。
 
   指针：`_plans/notes-data.md`、`_plans/inbox-data.md`。
 
-- **导出状态**：
-  - `_shared/battlecon/app-export.json`：sourceHash `08eaa2d7`，2026-12-09T21:27Z，117 斗士 / 1697 卡 / 2527 effects。
-  - `docs/card-kit.json`：sourceHash `08eaa2d7`。
-  - `BattleConApp/src/content/catalog.generated.json`：generatedAt 2026-12-09T21:27Z，25 斗士 / 457 卡（未记录 sourceHash）。
+- **导出状态**（2026-12-11T12:04Z 重新导出，`--shared`）：
+  - `_shared/battlecon/app-export.json`：sourceHash `602f6ce5`，117 斗士 / 1697 卡 / 2527 effects（BCO 已排除）。
+  - `docs/card-kit.json`：sourceHash `602f6ce5`。
+  - `BattleConApp/src/content/catalog.generated.json`：generatedAt 2026-12-09T21:27Z，25 斗士 / 457 卡；导出计数未变，内容等价，未重建。
 
 ## 进行中 / 挂账
 
@@ -42,10 +39,11 @@
 
 ## BCO 分支（2026-12-11）
 
-- **分支/worktree**：`bco` @ `D:\BattleConProject\_worktrees\battlecon-bco`，基于 main `26e9ecc2`；main 现有未提交改动未移动、未提交。
+- **状态**：已合并入 `main`（PR #2，`602f6ce5`）；`bco` 分支保留（P3 继续用），worktree `D:\BattleConProject\_worktrees\battlecon-bco`。
 - **P1 完成**：`json-db/{en,zh}/11BCO/` 骨架；`convention/术语体系/`（profiles / core / bco / bco/id_map / bco/verify）；schema 增加 `bco_id` / `translationSource` 与来源 `BCO Official`；`validate_json.py --profile bco`、`check_terms.py --profile bco`、`check_bco_scope.py`；站点 BCO 纯文本卡面 / `战链线上` 筛选 / BCO 徽标；`export_app.py` 排除 BCO。
 - **P2 试点**：`Cyber Seven`（1101，`CHARACTER_SEVEN`，14 卡）+ `Cyber Hikaru`（1102，`CHARACTER_HIKARU`，9 卡）。Hikaru 按全新 BCO 角色录入，不写 `variant_of`；桌面版 `0105` 只在 `bco/id_map.json` 的 `counterparts` 记对照，不建立依赖。来源与字段见 `convention/术语体系/bco/verify.json`。
-- **校验**：`validate_json.py --strict` 3433 / 0；`check_terms.py --strict` 全 0；`check_bco_scope.py --base main` 0；`export_app.py --check` 117 斗士 / 1697 卡 / 2274 effects（与 HEAD 基线一致）。
+- **线上验收（2026-12-11）**：`build-index` on `main` = success；线上总览页第 8 个系列块「战链线上」，含 `1101 赛博·负七`、`1102 赛博·空山光`。
+- **校验**：`validate_json.py --strict` 3383 / 0；`check_terms.py --strict` 全 0；`check_bco_scope.py` 0；`check_zh_face.py` 172 文件 0；`export_app.py --check` 无错误。
 
 ## 下一步第一条命令
 
