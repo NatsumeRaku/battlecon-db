@@ -11,26 +11,31 @@
 ## 状态
 
 - **日期**：2026-12-11
-- **主题**：17 名上线斗士 TTS 核验收尾；PSD 卡面渲染（时点字重、灰底全宽、Arno Pro）；赤鸮译名统一。
+- **主题**：17 名上线斗士 TTS 核验收尾；PSD 卡面渲染（时点字重、灰底全宽、Arno Pro）；赤鸮译名统一；**OCR 引擎收敛为 PaddleOCR GPU 单一引擎**。
 
 ## 当前数据状态
 
-- **main HEAD（本断点提交前）**：`f1bb7cfc`（`整理: 补 DIY 导出回退与 zh-diy 卡面检查`）
+- **main HEAD（本断点提交前）**：`602f6ce5`（`Merge pull request #2 from NatsumeRaku/bco`）
 - **本轮已提交**：
   - `97d8b818`（行647）：0702 en 嵌套「命中」标签对齐；Fool 220604/220610、Zangief UA 元数据同步。
   - `f1bb7cfc`：`export_app.py` 的 DIY effects 回退；新增 `scripts/check_zh_face.py`。
-- **未提交改动**：**20 个文件**，仅 `json-db/zh/05WAN/0501–0510` 的 20 个终结技：
-
-| 组 | 数量 | 说明 |
-|---|---:|---|
-| `json-db/zh/05WAN` | 20 | 仅加 `mode: α/β` 并重排缩进；en 无对应字段、schema 未登记 `mode`、代码未消费，属半成品，暂不提交 |
+  - `602f6ce5`：PR #2 合并 `bco` → `main`（BCO 系列、术语层、站点、校验全套）。
+- **未提交改动**：0。`json-db/zh/05WAN` 那 20 个仅含 `mode: α/β` 的半成品已还原丢弃（en 无对应字段、schema 未登记、代码未消费）。
 
   指针：`_plans/notes-data.md`、`_plans/inbox-data.md`。
 
-- **导出状态**：
-  - `_shared/battlecon/app-export.json`：sourceHash `08eaa2d7`，2026-12-09T21:27Z，117 斗士 / 1697 卡 / 2527 effects。
-  - `docs/card-kit.json`：sourceHash `08eaa2d7`。
-  - `BattleConApp/src/content/catalog.generated.json`：generatedAt 2026-12-09T21:27Z，25 斗士 / 457 卡（未记录 sourceHash）。
+- **OCR 引擎收敛（2026-12-12）**：唯一引擎＝PaddleOCR 3.7 + PP-OCRv6（`mt-venv`，GPU），入口 `_plans/scripts/ocr_paddle.py`。
+  - 实测：大照片 30 张 2250×3054 → 0.33 s/张、显存 2.5 GB（batch 4 已打满）；小卡 120 张 360×504 → batch 16 最优，13.5 s（batch 4 是 16.9 s）。
+  - `--batch` 默认按图片长边自动选（≤1000→16 / ≤1500→8 / 大照片→4），不写死在文档里；多进程实测更慢，不用。
+  - 与 rapidocr 对拍：Paddle 18 胜 / rapid 3 胜 / 9 平；相似度均值 0.663 vs 0.645、中位 0.813 vs 0.750。
+  - 已删：`rapidocr-onnxruntime` + `onnxruntime-gpu`（mt-venv）、`D:\BattleConProject\paddle-ocr-venv`、`_plans/scripts/ocr_batch.py`、skill 的 `ocr_gpu.py`/`ocr_batch.py`/`gpu_guard.py`。
+  - 旧结论「Paddle 本机不可用」已更正：那是 CPU 版 oneDNN 的 PIR bug，`enable_mkldnn=False` 可绕过，GPU 版不触发。
+  - 待办：`scripts/ua_ocr.py`、`scripts/title_gpu.py` 仍是 rapid 版，需移植到新引擎输出。
+
+- **导出状态**（2026-12-11T12:04Z 重新导出，`--shared`）：
+  - `_shared/battlecon/app-export.json`：sourceHash `602f6ce5`，117 斗士 / 1697 卡 / 2527 effects（BCO 已排除）。
+  - `docs/card-kit.json`：sourceHash `602f6ce5`。
+  - `BattleConApp/src/content/catalog.generated.json`：generatedAt 2026-12-09T21:27Z，25 斗士 / 457 卡；导出计数未变，内容等价，未重建。
 
 ## 进行中 / 挂账
 
@@ -42,10 +47,11 @@
 
 ## BCO 分支（2026-12-11）
 
-- **分支/worktree**：`bco` @ `D:\BattleConProject\_worktrees\battlecon-bco`，基于 main `26e9ecc2`；main 现有未提交改动未移动、未提交。
+- **状态**：已合并入 `main`（PR #2，`602f6ce5`）；`bco` 分支保留（P3 继续用），worktree `D:\BattleConProject\_worktrees\battlecon-bco`。
 - **P1 完成**：`json-db/{en,zh}/11BCO/` 骨架；`convention/术语体系/`（profiles / core / bco / bco/id_map / bco/verify）；schema 增加 `bco_id` / `translationSource` 与来源 `BCO Official`；`validate_json.py --profile bco`、`check_terms.py --profile bco`、`check_bco_scope.py`；站点 BCO 纯文本卡面 / `战链线上` 筛选 / BCO 徽标；`export_app.py` 排除 BCO。
 - **P2 试点**：`Ø Seven` / `赛博·Ø·七`（1101，目录/文件名仍 `1101 Cyber Seven`，`CHARACTER_SEVEN`，14 卡）、`Cyber Hikaru`（1102，`CHARACTER_HIKARU`，9 卡）、`Cyber Eligor`（1103，`CHARACTER_ELIGOR`，9 卡）、`Cyber Sarafina`（1104，`CHARACTER_SARAFINA`，9 卡）、`Cyber Luc`（1105，`CHARACTER_LUC`，9 卡）、`Cyber Magdelina`（1106，`CHARACTER_MAGDELINA`，9 卡）、`Cyber Riflam`（1107，`CHARACTER_RIFLAM`，9 卡）。七人都按全新 BCO 角色录入，不写 `variant_of`；桌面版只记 `counterparts`。Magdelina 的 Blessing、Riflam 的 UA 无在线卡图，按旧 BCO 转录补录并在 `verify.json` 标明；Cadenza 未录入（无完整在线卡图）。
-- **校验**：`validate_json.py --strict` 3433 / 0；`check_terms.py --strict` 全 0；`check_bco_scope.py --base main` 0；`export_app.py --check` 117 斗士 / 1697 卡 / 2274 effects（与 HEAD 基线一致）。
+- **线上验收（2026-12-11）**：`build-index` on `main` = success；线上总览页第 8 个系列块「战链线上」，含 `1101`、`1102`（Seven 当时显示为「赛博·负七」，后按赤鸮改为 `Ø Seven` / `赛博·Ø·七`）。
+- **校验**：`validate_json.py --strict` 3533 / 0；`check_terms.py --strict` 全 0；`check_terms.py --profile bco` 0（待核词 1）；`check_bco_scope.py --base origin/main` 0（BCO 条目 150）；`check_zh_face.py` 0；`export_app.py --check` 无错误（117 斗士 / 1697 卡 / 2527 effects）。
 
 ## 下一步第一条命令
 

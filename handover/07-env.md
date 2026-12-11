@@ -19,8 +19,7 @@
 | 组件 | 版本 / 位置 | 备注 |
 |---|---|---|
 | 系统 Python | 3.12.1（`python`） | 跑 `scripts/*.py` |
-| OCR venv | `mt-venv\Scripts\python.exe` → 3.12.16 | rapidocr + CUDA；GPU 静默期 14:00–17:30 不要跑 |
-| PaddleOCR venv | `D:\BattleConProject\paddle-ocr-venv` | 备用，本项目基本用 rapidocr；2026-12-09 从 `D:\paddle-ocr-venv` 迁入，`pip.exe`/`paddleocr.exe` 已按新路径重建 |
+| OCR venv | `mt-venv\Scripts\python.exe` → 3.12.16 | **唯一 OCR 引擎：PaddleOCR 3.7 + PP-OCRv6（GPU）**；入口 `_plans/scripts/ocr_paddle.py`；需独显在标准/独显直连（Eco 会隐藏 dGPU）；GPU 静默期 14:00–17:30 不要跑 |
 | Node | v24.14.0 | `node --check` 校验前端脚本 |
 | git | 2.56.0.windows.4（niugit） | push 必须走代理 |
 | Playwright | `_plugins/browser-mcp/node_modules/playwright` | 用本机 Edge（`channel:'msedge'`），持久化 profile 目录在 `%TEMP%\dsh-edge-probe` |
@@ -48,8 +47,8 @@
 
 ## 7. 换机重建清单
 
-1. 装 Python 3.12 + `pip install`（校验器只用标准库，OCR 才需要 rapidocr/torch）。
-2. 建 `mt-venv` 并装 rapidocr（要 CUDA 版 torch，否则 GPU 硬闸不过）。
+1. 装 Python 3.12 + `pip install`（校验器只用标准库，OCR 才需要 paddle）。
+2. 建 `mt-venv` 并装 `paddlepaddle-gpu==3.3.1`（cu126 源）+ `paddleocr`；CPU 版 paddle 也能跑，但一张 3000×4000 要 100 秒，等于不可用。
 3. 装 Node 24 与 Playwright（`_plugins/browser-mcp` 内 `npm i`）。
 4. 配 Clash 代理 7897，写 `.git-credentials`。
 5. 拷 `_plans/`、`_refs/`（如果交接包含素材）到同路径，脚本里有少量相对路径依赖工作区结构。
