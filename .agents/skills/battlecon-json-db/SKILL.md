@@ -4,6 +4,8 @@ description: 维护 BattleConDB 的 json-db 条目。三种场景：①标准化
 agent_created: true
 ---
 
+> **2026-12-05 更新**：schema 与值域以 `.agents/skills/_shared/current-schema.md` 及库内实际 JSON 为准。本文件若与 `battlecon-diy-zh/convention/` 冲突，以 `convention/` 为准；旧中文键示例已作废。
+
 # BattleConDB JSON 维护
 
 ## 适用对象
@@ -63,7 +65,7 @@ python scripts/db_audit.py <db_root>
 
 ## 收尾
 
-- 追加简短日志到 `D:/BattleConProject/BattleConDB/.workbuddy/memory/<YYYY-MM-DD.md>`（append-only）。
+- 追加简短日志到 `.workbuddy/memory/<YYYY-MM-DD>.md`（append-only）。
 - 未获用户明确指令不得 git commit / push。
 
 ## 资源
