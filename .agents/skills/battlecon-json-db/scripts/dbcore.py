@@ -7,20 +7,38 @@ import json
 import os
 import re
 
-# ---------- 键序（convention/键序表.md） ----------
-ROOT_ORDER = [
-    'id', 'name', 'category', 'style_class', 'kind', 'shape', 'count',
-    'crest', 'alpha', 'beta', 'stats', 'blood_cost', 'flavor', 'effects',
-    'linked', 'source', 'unique_ability', 'mechanic_summary', 'special_mechanic',
-    'full_name', 'title', 'fighting_styles', 'level', 'component_list',
-]
+# ---------- 键序（优先读取 convention/schema.json） ----------
+def _load_schema_key_order():
+    repo_root = os.path.dirname(
+        os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+    )
+    schema_path = os.path.join(repo_root, 'convention', 'schema.json')
+    if os.path.isfile(schema_path):
+        with open(schema_path, encoding='utf-8') as f:
+            data = json.load(f)
+        order = data.get('keyOrder')
+        if isinstance(order, list) and order:
+            for k in ('style_class', 'alpha', 'beta', 'blood_cost', 'produced_by', 'target', 'duration'):
+                if k not in order:
+                    order.append(k)
+            return order
+    return [
+        'id', 'name', 'category', 'style_class', 'kind', 'shape', 'count',
+        'crest', 'alpha', 'beta', 'stats', 'blood_cost', 'flavor', 'effects',
+        'linked', 'source', 'unique_ability', 'mechanic_summary', 'special_mechanic',
+        'full_name', 'title', 'fighting_styles', 'level', 'component_list',
+    ]
+
+
+ROOT_ORDER = _load_schema_key_order()
 ORDERS = {
     'root': ROOT_ORDER,
-    'stats': ['range', 'power', 'priority', 'guard', 'gold_cost'],
-    'effects[]': ['timing', 'condition', 'effect', 'text', 'optional', 'background', 'notes'],
-    'effects': ['active', 'inactive'],
-    'flavor': ['active', 'inactive'],
+    'stats': ['range', 'power', 'priority', 'guard', 'gold_cost', 'Exceed', 'Stabilize', 'Transform'],
+    'effects[]': ['eid', 'timing', 'condition', 'conditionData', 'duration', 'effect', 'text', 'optional', 'background', 'notes'],
+    'effects': ['active', 'inactive', 'Transform', 'Stabilize', 'Exceed'],
+    'flavor': ['active', 'inactive', 'Transform', 'Stabilize', 'Exceed'],
     'linked': ['side', 'id'],
+    'conditionData': ['type', 'value'],
 }
 
 # ---------- 值域 ----------
@@ -94,10 +112,12 @@ def child_kind(kind, key, value):
             return key
         if key == 'effects':
             return 'effects[]' if isinstance(value, list) else 'effects'
-    if kind == 'effects' and key in ('active', 'inactive'):
+    if kind == 'effects' and key in ('active', 'inactive', 'Transform', 'Stabilize', 'Exceed'):
         return 'effects[]' if isinstance(value, list) else 'effects'
-    if kind == 'flavor' and key in ('active', 'inactive'):
+    if kind == 'flavor' and key in ('active', 'inactive', 'Transform', 'Stabilize', 'Exceed'):
         return 'flavor'
+    if kind == 'effects[]' and key == 'conditionData':
+        return 'conditionData'
     return kind
 
 
@@ -106,6 +126,8 @@ def sort_keys(obj, kind='root', strict=True, unknown=None):
     if not isinstance(obj, dict):
         if isinstance(obj, list):
             return [sort_keys(x, kind, strict, unknown) for x in obj]
+        return obj
+    if kind == 'conditionData':
         return obj
     order = ORDERS[kind]
     extra = [k for k in obj if k not in order]
