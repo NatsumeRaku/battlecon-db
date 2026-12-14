@@ -26,7 +26,7 @@
    "timing": "End",
    "condition": "你被命中",
    "effect": "Activate a Genre",
-   "text": "<g-b>结束，你被命中：</g-b>激活 1 个 <i-sb>流派</i-sb>。"
+   "text": "<g-b>结束，你被命中：</g-b>激活 1 <i-sb>流派</i-sb>。"
   }
  ],
  "source": "Official Card (TTS Mod)"

@@ -13,8 +13,8 @@
    "timing": "Ante",
    "duration": "beat",
    "condition": "",
-   "effect": "Choose a number as your Target Lock (replacing any previous selection). Then you pass (if the Opponent passes, this ends the ante)",
-   "text": "<o-b>投注：</o-b>选择一个数字作为你的锁定目标<i>（替换此前的任何选择）</i>。然后你过牌<i>（若对手也过牌，则投注结束）</i>。",
+   "effect": "Choose a number as your Target Lock (replacing any previous selection). If the Opponent's next ante is a pass, the Ante phase/step ends",
+   "text": "<o-b>投注：</o-b>选择一个数字作为你的锁定目标<i>（替换此前的任何选择）</i>。若对手的下一次投注是跳过，投注阶段结束。",
    "background": "Orange Bar"
   },
   {

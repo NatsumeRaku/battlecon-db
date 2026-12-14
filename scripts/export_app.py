@@ -403,6 +403,21 @@ def alias_pairs(fighter_id: str, zh_doc: dict, en_doc: dict, aliases: dict):
     return loc(short_zh, short_en), pairs
 
 
+def boss_enemy_count(raw):
+    """DB 的 opponent_count（"4" / "3-4"；缺键=未印）→ app-export 的 bossEnemyCount（{min,max} 或 null）。"""
+    if raw is None or raw == '':
+        return None
+    s = str(raw).strip()
+    m = re.match(r'^(\d)\s*[-~\u2013]\s*(\d)$', s)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        return {'min': min(a, b), 'max': max(a, b)}
+    if re.match(r'^\d$', s):
+        n = int(s)
+        return {'min': n, 'max': n}
+    return None
+
+
 def validate(payload):
     errors = []
     if payload.get('schemaVersion') != SCHEMA_VERSION:
@@ -444,6 +459,17 @@ def validate(payload):
                         errors.append('card %s Gar Unique Base baseColor must be %s' % (cid, expected))
                 elif card.get('baseColor') != 'gray':
                     errors.append('card %s gray-moon Unique Base must be gray' % cid)
+        if category in ('Platform', 'Foundation'):
+            if 'bossEnemyCount' not in card:
+                errors.append('card %s missing bossEnemyCount' % cid)
+            else:
+                bec = card.get('bossEnemyCount')
+                if bec is not None:
+                    ok = (isinstance(bec, dict) and set(bec.keys()) == {'min', 'max'}
+                          and all(isinstance(bec.get(k), int) and not isinstance(bec.get(k), bool) for k in ('min', 'max'))
+                          and 1 <= bec['min'] <= bec['max'] <= 4)
+                    if not ok:
+                        errors.append('card %s bossEnemyCount=%r' % (cid, bec))
         for eff in card.get('effects') or []:
             if not isinstance(eff.get('optional'), bool):
                 errors.append('card %s effect optional not bool' % cid)
@@ -560,6 +586,8 @@ def export(out_path: str, check_only: bool = False, sample: bool = False, pilot:
         }
         if category in ('Base', 'Unique Base'):
             card['baseColor'] = base_color_of(rid, category)
+        if category in ('Platform', 'Foundation'):
+            card['bossEnemyCount'] = boss_enemy_count(base.get('opponent_count'))
         cards[rid] = card
         counts['cards'] += 1
 
