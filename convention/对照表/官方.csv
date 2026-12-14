@@ -1,4 +1,4 @@
-﻿id,系列,字段,英文,中文,来源,状态,依据
+id,系列,字段,英文,中文,来源,状态,依据
 00030101,,name_zh,Strike,强袭,官方,已确认,台账：实卡录入官方译名（用户 2026-12-06 确认）
 00030102,,name_zh,Drive,猛冲,官方,已确认,台账：实卡录入官方译名（用户 2026-12-06 确认）
 00030103,,name_zh,Dodge,闪避,官方,已确认,台账：实卡录入官方译名（用户 2026-12-06 确认）
@@ -462,8 +462,8 @@
 022600,DEV,name_zh,Mikhail Isen,米哈伊尔,官方,待核,无台账行
 022600,DEV,title_zh,HAND OF DIVINITY,天神之手,官方,待核,无台账行
 022601b,DEV,name_zh,Sealed Power,被封印的力量,官方,待核,无台账行
-022604,DEV,name_zh,Magnus Malleus,巨锤,官方,待核,无台账行
-022604b,DEV,name_zh,The Fourth Seal,第四封印,官方,待核,无台账行
+022604,DEV,name_zh,Magnus Malleus,伟力之锤,官方,已确认,用户 2026-12-15 实卡确认官方译名（台账行649）
+022604b,DEV,name_zh,The Fourth Seal,第四道封印,官方,已确认,用户 2026-12-15 实卡确认官方译名（台账行649）
 022605,DEV,name_zh,Sacred,圣洁,官方,待核,无台账行
 022606,DEV,name_zh,Hallowed,受颂,官方,待核,无台账行
 022607,DEV,name_zh,Immutable,永恒,官方,待核,无台账行

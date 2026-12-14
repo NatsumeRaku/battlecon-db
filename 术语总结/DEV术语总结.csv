@@ -1,4 +1,4 @@
-﻿id,分类,类别,子类,英文,中文,角色,出处,校验,备注
+id,分类,类别,子类,英文,中文,角色,出处,校验,备注
 0001,故事背景,人名,斗士名,Adjenna Callista,阿德婕娜·卡莉丝塔,0201 Adjenna Callista,character.json,一致,en name_zh=阿德婕娜·卡莉丝塔
 0002,故事背景,人名,全名,Adjenna Callista,阿德婕娜·卡莉丝塔,0201 Adjenna Callista,character.json,参照,en 侧 name_zh 字段
 0003,故事背景,称号,角色称号,Queen of the Dragons,龙族女王,0201 Adjenna Callista,character.json / 角色盒,一致,
@@ -421,8 +421,8 @@
 0420,斗士卡表,机制名,特技名,,被封印的力量,0226 Mikhail Isen,character.json,仅 zh,zh 原文带样式标签
 0421,斗士卡表,卡名,Unique Ability,Sealed Power,被封印的力量,0226 Mikhail Isen,unique_ability.json / 特技(UA)_被封印的力量.json,一致,
 0422,斗士卡表,卡名,Unique Base,Scroll,卷轴,0226 Mikhail Isen,unique_base_scroll.json / 独有招式_卷轴.json,一致,
-0423,斗士卡表,卡名,Finisher,Magnus Malleus,神力之锤,0226 Mikhail Isen,finisher_a_magnus_malleus.json / finisher_a_神力之锤.json,一致,
-0424,斗士卡表,卡名,Finisher,The Fourth Seal,第四封印,0226 Mikhail Isen,finisher_b_fourth_seal_back.json / finisher_b_第四_i_sb_封印_i_sb_back.json,一致,
+0423,斗士卡表,卡名,Finisher,Magnus Malleus,伟力之锤,0226 Mikhail Isen,finisher_a_magnus_malleus.json / finisher_a_神力之锤.json,一致,
+0424,斗士卡表,卡名,Finisher,The Fourth Seal,第四道封印,0226 Mikhail Isen,finisher_b_fourth_seal_back.json / finisher_b_第四_i_sb_封印_i_sb_back.json,一致,
 0425,斗士卡表,卡名,Style,Sacred,圣洁,0226 Mikhail Isen,style1_sacred.json / 风格_圣洁.json,一致,
 0426,斗士卡表,卡名,Style,Hallowed,受颂,0226 Mikhail Isen,style2_hallowed.json / 风格_受颂.json,一致,
 0427,斗士卡表,卡名,Style,Immutable,永恒,0226 Mikhail Isen,style3_immutable.json / 风格_永恒.json,一致,
