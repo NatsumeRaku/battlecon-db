@@ -18,7 +18,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "For the rest of the duel, gain “Whenever the Opponent Advances or Retreats, Chip 1 per space they move.”",
-   "text": "For the rest of the duel, gain “Whenever the Opponent Advances or Retreats, <b>Chip 1</b> per space they move.”"
+   "text": "<r-b>Hit:</r-b> For the rest of the duel, gain “Whenever the Opponent Advances or Retreats, <b>Chip 1</b> per space they move.”"
   }
  ],
  "linked": {

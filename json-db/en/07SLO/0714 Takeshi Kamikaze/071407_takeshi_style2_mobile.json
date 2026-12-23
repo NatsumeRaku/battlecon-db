@@ -17,7 +17,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Advance or Retreat 1",
-   "text": "<r-b>After:</r-b> Advance or Retreat 1."
+   "text": "<bl-b>After:</bl-b> Advance or Retreat 1."
   }
  ],
  "source": "Official Card (TTS Mod)"

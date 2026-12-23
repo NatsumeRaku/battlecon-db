@@ -26,7 +26,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Shift Juto 1-6",
-   "text": "Shift <i-sb>Juto</i-sb> 1-6.",
+   "text": "<r-b>Hit, Optional:</r-b> Shift <i-sb>Juto</i-sb> 1-6.",
    "optional": true
   }
  ],

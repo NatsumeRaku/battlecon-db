@@ -26,7 +26,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Spend any amount of Trance for +1 Power each",
-   "text": "Spend any amount of <i-sb>Trance</i-sb> for <i-sb>+1 Power</i-sb> each."
+   "text": "<r-b>Hit:</r-b> Spend any amount of <i-sb>Trance</i-sb> for <i-sb>+1 Power</i-sb> each."
   }
  ],
  "linked": {

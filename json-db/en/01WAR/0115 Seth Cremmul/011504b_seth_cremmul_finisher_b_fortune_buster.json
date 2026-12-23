@@ -18,14 +18,14 @@
    "timing": "Start",
    "condition": "the Opponent's attack is a Finisher",
    "effect": "Become Active Player",
-   "text": "Become Active Player."
+   "text": "<g-b>Start, the Opponent's attack is a Finisher:</g-b> Become Active Player."
   },
   {
    "eid": "ed399fc",
    "timing": "Hit",
    "condition": "the Opponent's attack is a Finisher",
    "effect": "The Opponent is eliminated",
-   "text": "The Opponent is eliminated."
+   "text": "<r-b>Hit, the Opponent's attack is a Finisher:</r-b> The Opponent is eliminated."
   }
  ],
  "linked": {

@@ -31,7 +31,7 @@
    "timing": "After",
    "condition": "",
    "effect": "Regain 2 Magic",
-   "text": "Regain <i-sb>2 Magic</i-sb>."
+   "text": "<bl-b>After:</bl-b> Regain <i-sb>2 Magic</i-sb>."
   }
  ],
  "source": "Official Card (TTS Mod)"

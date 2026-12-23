@@ -28,14 +28,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Regain Mirror",
-   "text": "回收<i-sb>镜</i-sb>。"
+   "text": "<r-b>命中：</r-b>回收<i-sb>镜</i-sb>。"
   },
   {
    "eid": "e2fbeec",
    "timing": "Recycle",
    "condition": "本攻击命中",
    "effect": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat",
-   "text": "循环：移除对手的攻击组合。他们在本次回合中跳过弃牌堆的循环。"
+   "text": "<b>循环，本攻击命中：</b>移除对手的攻击组合。他们在本次回合中跳过弃牌堆的循环。"
   }
  ],
  "linked": {

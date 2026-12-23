@@ -26,7 +26,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have +4 Priority",
-   "text": "Next beat, you have <i-sb>+4 Priority</i-sb>."
+   "text": "<r-b>Hit:</r-b> Next beat, you have <i-sb>+4 Priority</i-sb>."
   }
  ],
  "linked": {

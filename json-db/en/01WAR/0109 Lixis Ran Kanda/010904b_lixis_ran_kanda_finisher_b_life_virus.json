@@ -18,7 +18,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Activate Virus",
-   "text": "Activate Virus."
+   "text": "<r-b>Hit:</r-b> Activate Virus."
   }
  ],
  "linked": {

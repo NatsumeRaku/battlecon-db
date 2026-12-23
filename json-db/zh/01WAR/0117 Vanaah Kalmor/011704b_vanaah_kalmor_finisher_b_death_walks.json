@@ -28,7 +28,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Next beat, you have +4 Priority",
-   "text": "下个回合，你拥有 <i-sb>+4 速度</i-sb>。"
+   "text": "<r-b>命中：</r-b>下个回合，你拥有 <i-sb>+4 速度</i-sb>。"
   }
  ],
  "linked": {

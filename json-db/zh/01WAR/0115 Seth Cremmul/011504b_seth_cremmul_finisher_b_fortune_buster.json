@@ -20,14 +20,14 @@
    "timing": "Start",
    "condition": "对手的攻击是终结技",
    "effect": "Become Active Player",
-   "text": "成为先手玩家。"
+   "text": "<g-b>开始，对手的攻击是终结技：</g-b>成为先手玩家。"
   },
   {
    "eid": "ed399fc",
    "timing": "Hit",
    "condition": "对手的攻击是终结技",
    "effect": "The Opponent is eliminated",
-   "text": "对手被消灭。"
+   "text": "<r-b>命中，对手的攻击是终结技：</r-b>对手被消灭。"
   }
  ],
  "linked": {

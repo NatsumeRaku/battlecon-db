@@ -26,14 +26,14 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Regain Mirror",
-   "text": "Regain <i-sb>Mirror</i-sb>."
+   "text": "<r-b>Hit:</r-b> Regain <i-sb>Mirror</i-sb>."
   },
   {
    "eid": "e2fbeec",
    "timing": "Recycle",
    "condition": "this attack hit",
    "effect": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat",
-   "text": "Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat."
+   "text": "<b>Recycle, this attack hit:</b> Trash the Opponent's attack pair. They skip cycling their Discard Piles this beat."
   }
  ],
  "linked": {

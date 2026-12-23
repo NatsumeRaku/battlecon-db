@@ -20,7 +20,7 @@
    "timing": "Hit",
    "condition": "",
    "effect": "Activate Virus",
-   "text": "激活病毒。"
+   "text": "<r-b>命中：</r-b>激活病毒。"
   }
  ],
  "linked": {

@@ -34,7 +34,7 @@
    "timing": "Before",
    "condition": "",
    "effect": "Advance 2-6",
-   "text": "Advance 2-6."
+   "text": "<bl-b>Before:</bl-b> Advance 2-6."
   }
  ],
  "linked": {
